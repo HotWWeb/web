@@ -120,6 +120,12 @@
     "era": "primeval",
     "region": "world",
     "place": "Ararat",
+    "locations": [
+      {
+        "place": "ararat",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -142,6 +148,12 @@
     "era": "primeval",
     "region": "mesopotamia",
     "place": "Babel (Shinar)",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -193,6 +205,21 @@
     "era": "patriarchs",
     "region": "mesopotamia",
     "place": "Haran",
+    "locations": [
+      {
+        "place": "haran",
+        "certainty": "known"
+      },
+      {
+        "place": "shechem",
+        "certainty": "known"
+      },
+      {
+        "place": "bethel",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -218,6 +245,12 @@
     "era": "patriarchs",
     "region": "holy-land",
     "place": "Salem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -245,6 +278,12 @@
     "sequence": 110,
     "era": "patriarchs",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "hebron",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -272,6 +311,12 @@
     "sequence": 120,
     "era": "patriarchs",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "beersheba",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -300,6 +345,12 @@
     "era": "patriarchs",
     "region": "holy-land",
     "place": "Dead Sea region",
+    "locations": [
+      {
+        "place": "dead-sea-plain",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -323,6 +374,12 @@
     "sequence": 140,
     "era": "patriarchs",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "beersheba",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -347,6 +404,12 @@
     "era": "patriarchs",
     "region": "holy-land",
     "place": "Land of Moriah",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -371,6 +434,12 @@
     "era": "patriarchs",
     "region": "mesopotamia",
     "place": "Aram Naharaim",
+    "locations": [
+      {
+        "place": "haran",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -394,6 +463,12 @@
     "sequence": 170,
     "era": "patriarchs",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "beersheba",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -422,6 +497,12 @@
     "era": "patriarchs",
     "region": "holy-land",
     "place": "Bethel",
+    "locations": [
+      {
+        "place": "bethel",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -446,6 +527,12 @@
     "era": "patriarchs",
     "region": "mesopotamia",
     "place": "Haran",
+    "locations": [
+      {
+        "place": "haran",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -470,6 +557,12 @@
     "era": "patriarchs",
     "region": "transjordan",
     "place": "Penuel",
+    "locations": [
+      {
+        "place": "penuel",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -493,6 +586,17 @@
     "sequence": 210,
     "era": "patriarchs",
     "region": "egypt",
+    "locations": [
+      {
+        "place": "dothan",
+        "certainty": "known"
+      },
+      {
+        "place": "goshen",
+        "certainty": "approximate"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -516,6 +620,12 @@
     "sequence": 220,
     "era": "patriarchs",
     "region": "egypt",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -540,6 +650,17 @@
     "era": "patriarchs",
     "region": "egypt",
     "place": "Goshen",
+    "locations": [
+      {
+        "place": "beersheba",
+        "certainty": "known"
+      },
+      {
+        "place": "goshen",
+        "certainty": "approximate"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -563,6 +684,12 @@
     "sequence": 240,
     "era": "exodus",
     "region": "egypt",
+    "locations": [
+      {
+        "place": "goshen",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -588,6 +715,12 @@
     "era": "exodus",
     "region": "egypt",
     "place": "River Nile",
+    "locations": [
+      {
+        "place": "goshen",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -613,6 +746,12 @@
     "era": "exodus",
     "region": "sinai",
     "place": "Mount Horeb",
+    "locations": [
+      {
+        "place": "mount-sinai",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -636,6 +775,12 @@
     "sequence": 270,
     "era": "exodus",
     "region": "egypt",
+    "locations": [
+      {
+        "place": "goshen",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -663,6 +808,12 @@
     "sequence": 280,
     "era": "exodus",
     "region": "egypt",
+    "locations": [
+      {
+        "place": "goshen",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -687,6 +838,17 @@
     "era": "exodus",
     "region": "egypt",
     "place": "Red Sea (Sea of Reeds)",
+    "locations": [
+      {
+        "place": "goshen",
+        "certainty": "approximate"
+      },
+      {
+        "place": "red-sea-crossing",
+        "certainty": "traditional"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -716,6 +878,12 @@
     "era": "exodus",
     "region": "sinai",
     "place": "Desert of Sin",
+    "locations": [
+      {
+        "place": "desert-of-sin",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -740,6 +908,12 @@
     "era": "exodus",
     "region": "sinai",
     "place": "Mount Sinai",
+    "locations": [
+      {
+        "place": "mount-sinai",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -768,6 +942,12 @@
     "era": "exodus",
     "region": "sinai",
     "place": "Mount Sinai",
+    "locations": [
+      {
+        "place": "mount-sinai",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -796,6 +976,12 @@
     "era": "exodus",
     "region": "sinai",
     "place": "Mount Sinai",
+    "locations": [
+      {
+        "place": "mount-sinai",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -824,6 +1010,12 @@
     "era": "exodus",
     "region": "sinai",
     "place": "Mount Sinai",
+    "locations": [
+      {
+        "place": "mount-sinai",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -848,6 +1040,12 @@
     "era": "exodus",
     "region": "sinai",
     "place": "Kadesh",
+    "locations": [
+      {
+        "place": "kadesh",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -871,6 +1069,12 @@
     "sequence": 360,
     "era": "exodus",
     "region": "sinai",
+    "locations": [
+      {
+        "place": "kadesh",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -898,6 +1102,12 @@
     "sequence": 370,
     "era": "exodus",
     "region": "sinai",
+    "locations": [
+      {
+        "place": "arabah",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -926,6 +1136,12 @@
     "era": "exodus",
     "region": "transjordan",
     "place": "Moab",
+    "locations": [
+      {
+        "place": "plains-of-moab",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -950,6 +1166,12 @@
     "era": "exodus",
     "region": "transjordan",
     "place": "Mount Nebo",
+    "locations": [
+      {
+        "place": "mount-nebo",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -974,6 +1196,12 @@
     "era": "conquest-judges",
     "region": "holy-land",
     "place": "River Jordan",
+    "locations": [
+      {
+        "place": "jordan-crossing",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -998,6 +1226,12 @@
     "era": "conquest-judges",
     "region": "holy-land",
     "place": "Jericho",
+    "locations": [
+      {
+        "place": "jericho",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1026,6 +1260,20 @@
     "sequence": 420,
     "era": "conquest-judges",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "jericho",
+        "certainty": "known"
+      },
+      {
+        "place": "hazor",
+        "certainty": "known"
+      },
+      {
+        "place": "shiloh",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1050,6 +1298,12 @@
     "era": "conquest-judges",
     "region": "holy-land",
     "place": "Shechem",
+    "locations": [
+      {
+        "place": "shechem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1073,6 +1327,12 @@
     "sequence": 440,
     "era": "conquest-judges",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "shiloh",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1097,6 +1357,12 @@
     "era": "conquest-judges",
     "region": "holy-land",
     "place": "Mount Tabor",
+    "locations": [
+      {
+        "place": "mount-tabor",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1121,6 +1387,12 @@
     "era": "conquest-judges",
     "region": "holy-land",
     "place": "Jezreel Valley",
+    "locations": [
+      {
+        "place": "jezreel-valley",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1145,6 +1417,12 @@
     "era": "conquest-judges",
     "region": "holy-land",
     "place": "Bethlehem",
+    "locations": [
+      {
+        "place": "bethlehem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1169,6 +1447,12 @@
     "era": "conquest-judges",
     "region": "transjordan",
     "place": "Gilead",
+    "locations": [
+      {
+        "place": "gilead",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1193,6 +1477,12 @@
     "era": "conquest-judges",
     "region": "holy-land",
     "place": "Gaza",
+    "locations": [
+      {
+        "place": "gaza",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1217,6 +1507,12 @@
     "era": "conquest-judges",
     "region": "holy-land",
     "place": "Shiloh",
+    "locations": [
+      {
+        "place": "shiloh",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1245,6 +1541,12 @@
     "era": "conquest-judges",
     "region": "holy-land",
     "place": "Aphek",
+    "locations": [
+      {
+        "place": "aphek",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1269,6 +1571,12 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Gibeah",
+    "locations": [
+      {
+        "place": "gibeah",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1297,6 +1605,12 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Bethlehem",
+    "locations": [
+      {
+        "place": "bethlehem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1322,6 +1636,12 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Valley of Elah",
+    "locations": [
+      {
+        "place": "valley-of-elah",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1346,6 +1666,12 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Mount Gilboa",
+    "locations": [
+      {
+        "place": "mount-gilboa",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1370,6 +1696,16 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Hebron, then Jerusalem",
+    "locations": [
+      {
+        "place": "hebron",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1402,6 +1738,12 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1430,6 +1772,12 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1454,6 +1802,12 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1482,6 +1836,16 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Jerusalem and Ephraim",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "gilead",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1506,6 +1870,12 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1538,6 +1908,12 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1566,6 +1942,12 @@
     "era": "united-monarchy",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1590,6 +1972,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Shechem",
+    "locations": [
+      {
+        "place": "shechem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1614,6 +2002,16 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Shechem, later Samaria",
+    "locations": [
+      {
+        "place": "shechem",
+        "certainty": "known"
+      },
+      {
+        "place": "samaria",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1642,6 +2040,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1670,6 +2074,16 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Bethel and Dan",
+    "locations": [
+      {
+        "place": "bethel",
+        "certainty": "known"
+      },
+      {
+        "place": "dan",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1694,6 +2108,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1719,6 +2139,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1743,6 +2169,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Samaria",
+    "locations": [
+      {
+        "place": "samaria",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1767,6 +2199,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Samaria",
+    "locations": [
+      {
+        "place": "samaria",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1795,6 +2233,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Mount Carmel",
+    "locations": [
+      {
+        "place": "mount-carmel",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1819,6 +2263,12 @@
     "era": "divided-kingdoms",
     "region": "sinai",
     "place": "Mount Horeb",
+    "locations": [
+      {
+        "place": "mount-sinai",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1843,6 +2293,12 @@
     "era": "divided-kingdoms",
     "region": "transjordan",
     "place": "Near the Jordan",
+    "locations": [
+      {
+        "place": "jordan-crossing",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1866,6 +2322,12 @@
     "sequence": 750,
     "era": "divided-kingdoms",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "samaria",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1894,6 +2356,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jezreel",
+    "locations": [
+      {
+        "place": "jezreel",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1919,6 +2387,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1943,6 +2417,12 @@
     "era": "divided-kingdoms",
     "region": "mesopotamia",
     "place": "Nineveh",
+    "locations": [
+      {
+        "place": "nineveh",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -1972,6 +2452,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Bethel",
+    "locations": [
+      {
+        "place": "bethel",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2003,6 +2489,12 @@
     "sequence": 800,
     "era": "divided-kingdoms",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "samaria",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2031,6 +2523,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2055,6 +2553,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2087,6 +2591,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Judah",
+    "locations": [
+      {
+        "place": "bethlehem",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2119,6 +2629,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Samaria",
+    "locations": [
+      {
+        "place": "samaria",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2143,6 +2659,12 @@
     "era": "divided-kingdoms",
     "region": "mesopotamia",
     "place": "Nineveh",
+    "locations": [
+      {
+        "place": "nineveh",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2168,6 +2690,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2196,6 +2724,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2225,6 +2759,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2251,6 +2791,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Bethulia",
+    "locations": [
+      {
+        "place": "dothan",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2276,6 +2822,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2304,6 +2856,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Anathoth",
+    "locations": [
+      {
+        "place": "anathoth",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2328,6 +2886,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2352,6 +2916,12 @@
     "era": "divided-kingdoms",
     "region": "mesopotamia",
     "place": "Nineveh",
+    "locations": [
+      {
+        "place": "nineveh",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2376,6 +2946,12 @@
     "era": "divided-kingdoms",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2404,6 +2980,17 @@
     "era": "exile",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -2429,6 +3016,12 @@
     "era": "exile",
     "region": "mesopotamia",
     "place": "River Chebar",
+    "locations": [
+      {
+        "place": "chebar",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2453,6 +3046,12 @@
     "era": "exile",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2482,6 +3081,12 @@
     "era": "exile",
     "region": "mesopotamia",
     "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2510,6 +3115,12 @@
     "era": "exile",
     "region": "holy-land",
     "place": "Mizpah",
+    "locations": [
+      {
+        "place": "mizpah",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2538,6 +3149,12 @@
     "era": "exile",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2566,6 +3183,12 @@
     "era": "exile",
     "region": "mesopotamia",
     "place": "Babylon",
+    "locations": [
+      {
+        "place": "chebar",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2590,6 +3213,12 @@
     "era": "exile",
     "region": "mesopotamia",
     "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2615,6 +3244,12 @@
     "era": "exile",
     "region": "mesopotamia",
     "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2640,6 +3275,12 @@
     "era": "exile",
     "region": "mesopotamia",
     "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2664,6 +3305,12 @@
     "era": "exile",
     "region": "mesopotamia",
     "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2689,6 +3336,12 @@
     "era": "exile",
     "region": "mesopotamia",
     "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2712,6 +3365,12 @@
     "sequence": 1070,
     "era": "return",
     "region": "persia",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2740,6 +3399,17 @@
     "era": "return",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -2764,6 +3434,12 @@
     "era": "return",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2796,6 +3472,12 @@
     "era": "return",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2820,6 +3502,12 @@
     "era": "return",
     "region": "persia",
     "place": "Susa",
+    "locations": [
+      {
+        "place": "susa",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2853,6 +3541,17 @@
     "era": "return",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -2878,6 +3577,17 @@
     "era": "return",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "susa",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -2906,6 +3616,12 @@
     "era": "return",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2930,6 +3646,12 @@
     "era": "return",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -2957,6 +3679,25 @@
     "sequence": 1160,
     "era": "maccabees",
     "region": "persia",
+    "locations": [
+      {
+        "place": "pella",
+        "certainty": "known"
+      },
+      {
+        "place": "issus",
+        "certainty": "approximate"
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      },
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -2981,6 +3722,12 @@
     "era": "maccabees",
     "region": "egypt",
     "place": "Alexandria",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3006,6 +3753,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3030,6 +3783,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3054,6 +3813,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3078,6 +3843,12 @@
     "era": "maccabees",
     "region": "syria",
     "place": "Antioch",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3106,6 +3877,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3133,6 +3910,12 @@
     "sequence": 1230,
     "era": "maccabees",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3157,6 +3940,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Modein",
+    "locations": [
+      {
+        "place": "modein",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3180,6 +3969,20 @@
     "sequence": 1250,
     "era": "maccabees",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "emmaus",
+        "certainty": "known"
+      },
+      {
+        "place": "beth-zur",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3208,6 +4011,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3236,6 +4045,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Adullam",
+    "locations": [
+      {
+        "place": "adullam",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3260,6 +4075,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3284,6 +4105,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3312,6 +4139,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Fortress of Dok, near Jericho",
+    "locations": [
+      {
+        "place": "mount-of-temptation",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3336,6 +4169,12 @@
     "era": "maccabees",
     "region": "egypt",
     "place": "Alexandria",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3364,6 +4203,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3388,6 +4233,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3417,6 +4268,12 @@
     "era": "maccabees",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3445,6 +4302,12 @@
     "era": "early-life-of-jesus",
     "region": "holy-land",
     "place": "Jerusalem or Nazareth",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3470,6 +4333,12 @@
     "era": "early-life-of-jesus",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3494,6 +4363,12 @@
     "era": "early-life-of-jesus",
     "region": "holy-land",
     "place": "Nazareth",
+    "locations": [
+      {
+        "place": "nazareth",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3518,6 +4393,12 @@
     "era": "early-life-of-jesus",
     "region": "holy-land",
     "place": "Hill country of Judah",
+    "locations": [
+      {
+        "place": "ein-karem",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3542,6 +4423,12 @@
     "era": "early-life-of-jesus",
     "region": "holy-land",
     "place": "Hill country of Judah",
+    "locations": [
+      {
+        "place": "ein-karem",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3566,6 +4453,12 @@
     "era": "early-life-of-jesus",
     "region": "holy-land",
     "place": "Bethlehem",
+    "locations": [
+      {
+        "place": "bethlehem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3595,6 +4488,12 @@
     "era": "early-life-of-jesus",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3619,6 +4518,12 @@
     "era": "early-life-of-jesus",
     "region": "holy-land",
     "place": "Bethlehem",
+    "locations": [
+      {
+        "place": "bethlehem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3642,6 +4547,21 @@
     "sequence": 1430,
     "era": "early-life-of-jesus",
     "region": "egypt",
+    "locations": [
+      {
+        "place": "bethlehem",
+        "certainty": "known"
+      },
+      {
+        "place": "goshen",
+        "certainty": "approximate"
+      },
+      {
+        "place": "nazareth",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -3666,6 +4586,12 @@
     "era": "early-life-of-jesus",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3690,6 +4616,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "River Jordan",
+    "locations": [
+      {
+        "place": "bethany-beyond-the-jordan",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3719,6 +4651,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "River Jordan",
+    "locations": [
+      {
+        "place": "bethany-beyond-the-jordan",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3747,6 +4685,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Judean desert",
+    "locations": [
+      {
+        "place": "mount-of-temptation",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3775,6 +4719,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Cana",
+    "locations": [
+      {
+        "place": "cana",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3799,6 +4749,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3823,6 +4779,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Sychar, Samaria",
+    "locations": [
+      {
+        "place": "jacobs-well",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3847,6 +4809,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Nazareth",
+    "locations": [
+      {
+        "place": "nazareth",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3871,6 +4839,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Sea of Galilee",
+    "locations": [
+      {
+        "place": "sea-of-galilee",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3899,6 +4873,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Capernaum",
+    "locations": [
+      {
+        "place": "capernaum",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3923,6 +4903,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Galilee",
+    "locations": [
+      {
+        "place": "galilee",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3951,6 +4937,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Galilee",
+    "locations": [
+      {
+        "place": "mount-of-beatitudes",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3975,6 +4967,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Sea of Galilee",
+    "locations": [
+      {
+        "place": "sea-of-galilee",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -3999,6 +4997,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Galilee",
+    "locations": [
+      {
+        "place": "capernaum",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4023,6 +5027,12 @@
     "era": "ministry-of-jesus",
     "region": "transjordan",
     "place": "Machaerus",
+    "locations": [
+      {
+        "place": "machaerus",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4052,6 +5062,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Sea of Galilee",
+    "locations": [
+      {
+        "place": "tabgha",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4080,6 +5096,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Sea of Galilee",
+    "locations": [
+      {
+        "place": "sea-of-galilee",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4104,6 +5126,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Capernaum",
+    "locations": [
+      {
+        "place": "capernaum",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4128,6 +5156,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Caesarea Philippi",
+    "locations": [
+      {
+        "place": "caesarea-philippi",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4152,6 +5186,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "A high mountain, traditionally Tabor",
+    "locations": [
+      {
+        "place": "mount-tabor",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4179,6 +5219,12 @@
     "sequence": 1640,
     "era": "ministry-of-jesus",
     "region": "holy-land",
+    "locations": [
+      {
+        "place": "jericho-road",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4226,6 +5272,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Bethany",
+    "locations": [
+      {
+        "place": "bethany",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4250,6 +5302,12 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "place": "Jericho",
+    "locations": [
+      {
+        "place": "jericho",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4274,6 +5332,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4302,6 +5366,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4331,6 +5401,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4355,6 +5431,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4387,6 +5469,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Gethsemane",
+    "locations": [
+      {
+        "place": "gethsemane",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4411,6 +5499,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4435,6 +5529,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4463,6 +5563,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Golgotha, Jerusalem",
+    "locations": [
+      {
+        "place": "golgotha",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4492,6 +5598,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "golgotha",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4520,6 +5632,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "golgotha",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4552,6 +5670,17 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Emmaus",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "emmaus",
+        "certainty": "traditional"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -4576,6 +5705,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4600,6 +5735,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Sea of Galilee",
+    "locations": [
+      {
+        "place": "tabgha",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4624,6 +5765,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Galilee",
+    "locations": [
+      {
+        "place": "galilee",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4648,6 +5795,12 @@
     "era": "passion-and-resurrection",
     "region": "holy-land",
     "place": "Mount of Olives",
+    "locations": [
+      {
+        "place": "mount-of-olives",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4676,6 +5829,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4700,6 +5859,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4724,6 +5889,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4748,6 +5919,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4772,6 +5949,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Road to Gaza",
+    "locations": [
+      {
+        "place": "gaza-road",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4796,6 +5979,12 @@
     "era": "early-church",
     "region": "syria",
     "place": "Road to Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4824,6 +6013,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Caesarea",
+    "locations": [
+      {
+        "place": "caesarea",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4848,6 +6043,12 @@
     "era": "early-church",
     "region": "syria",
     "place": "Antioch",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4872,6 +6073,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4896,6 +6103,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Caesarea",
+    "locations": [
+      {
+        "place": "caesarea",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4924,6 +6137,41 @@
     "era": "early-church",
     "region": "asia-minor",
     "place": "Cyprus and southern Asia Minor",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "known"
+      },
+      {
+        "place": "salamis",
+        "certainty": "known"
+      },
+      {
+        "place": "paphos",
+        "certainty": "known"
+      },
+      {
+        "place": "perga",
+        "certainty": "known"
+      },
+      {
+        "place": "pisidian-antioch",
+        "certainty": "known"
+      },
+      {
+        "place": "iconium",
+        "certainty": "known"
+      },
+      {
+        "place": "lystra",
+        "certainty": "known"
+      },
+      {
+        "place": "derbe",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -4948,6 +6196,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -4976,6 +6230,53 @@
     "era": "early-church",
     "region": "greece",
     "place": "Asia Minor, Macedonia and Greece",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "known"
+      },
+      {
+        "place": "derbe",
+        "certainty": "known"
+      },
+      {
+        "place": "lystra",
+        "certainty": "known"
+      },
+      {
+        "place": "troas",
+        "certainty": "known"
+      },
+      {
+        "place": "philippi",
+        "certainty": "known"
+      },
+      {
+        "place": "thessalonica",
+        "certainty": "known"
+      },
+      {
+        "place": "athens",
+        "certainty": "known"
+      },
+      {
+        "place": "corinth",
+        "certainty": "known"
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known"
+      },
+      {
+        "place": "caesarea",
+        "certainty": "known"
+      },
+      {
+        "place": "antioch",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -5000,6 +6301,12 @@
     "era": "early-church",
     "region": "greece",
     "place": "Corinth",
+    "locations": [
+      {
+        "place": "corinth",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5028,6 +6335,12 @@
     "era": "early-church",
     "region": "greece",
     "place": "Corinth",
+    "locations": [
+      {
+        "place": "corinth",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5053,6 +6366,45 @@
     "era": "early-church",
     "region": "asia-minor",
     "place": "Ephesus, Macedonia and Greece",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "known"
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known"
+      },
+      {
+        "place": "philippi",
+        "certainty": "known"
+      },
+      {
+        "place": "corinth",
+        "certainty": "approximate"
+      },
+      {
+        "place": "philippi",
+        "certainty": "known"
+      },
+      {
+        "place": "troas",
+        "certainty": "known"
+      },
+      {
+        "place": "miletus",
+        "certainty": "known"
+      },
+      {
+        "place": "caesarea",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -5077,6 +6429,16 @@
     "era": "early-church",
     "region": "asia-minor",
     "place": "Ephesus and Macedonia",
+    "locations": [
+      {
+        "place": "ephesus",
+        "certainty": "known"
+      },
+      {
+        "place": "philippi",
+        "certainty": "approximate"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5109,6 +6471,12 @@
     "era": "early-church",
     "region": "greece",
     "place": "Corinth",
+    "locations": [
+      {
+        "place": "corinth",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5137,6 +6505,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5161,6 +6535,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Caesarea",
+    "locations": [
+      {
+        "place": "caesarea",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5185,6 +6565,25 @@
     "era": "early-church",
     "region": "mediterranean",
     "place": "Malta",
+    "locations": [
+      {
+        "place": "caesarea",
+        "certainty": "known"
+      },
+      {
+        "place": "myra",
+        "certainty": "known"
+      },
+      {
+        "place": "fair-havens",
+        "certainty": "known"
+      },
+      {
+        "place": "malta",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
     "traditions": [
       "catholicism"
     ],
@@ -5209,6 +6608,12 @@
     "era": "early-church",
     "region": "italy",
     "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5233,6 +6638,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5258,6 +6669,12 @@
     "era": "early-church",
     "region": "italy",
     "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5283,6 +6700,12 @@
     "era": "early-church",
     "region": "italy",
     "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5312,6 +6735,12 @@
     "era": "early-church",
     "region": "italy",
     "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5340,6 +6769,12 @@
     "era": "early-church",
     "region": "italy",
     "place": "Traditionally Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5368,6 +6803,12 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5395,6 +6836,16 @@
     "era": "early-church",
     "region": "holy-land",
     "place": "Traditionally Jerusalem or Ephesus",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "traditional"
+      },
+      {
+        "place": "ephesus",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5420,6 +6871,12 @@
     "era": "early-church",
     "region": "syria",
     "place": "Matthew possibly at Antioch, Luke unknown",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5453,6 +6910,12 @@
     "era": "early-church",
     "region": "asia-minor",
     "place": "Traditionally Ephesus",
+    "locations": [
+      {
+        "place": "ephesus",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5485,6 +6948,12 @@
     "era": "early-church",
     "region": "greece",
     "place": "Patmos",
+    "locations": [
+      {
+        "place": "patmos",
+        "certainty": "known"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
@@ -5514,6 +6983,12 @@
     "era": "early-church",
     "region": "asia-minor",
     "place": "Ephesus",
+    "locations": [
+      {
+        "place": "ephesus",
+        "certainty": "traditional"
+      }
+    ],
     "traditions": [
       "catholicism"
     ],
