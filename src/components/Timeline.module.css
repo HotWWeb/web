@@ -1,0 +1,310 @@
+.stage {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.viewport {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  overflow: hidden auto;
+  touch-action: pan-y;
+  cursor: grab;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+.viewport:active {
+  cursor: grabbing;
+}
+
+.lanes {
+  overflow: hidden;
+}
+
+.lane {
+  position: relative;
+  overflow: hidden;
+  background: color-mix(in oklab, var(--tone) 9%, var(--bg));
+}
+
+.lane + .lane {
+  border-top: 2px solid var(--bg);
+}
+
+.era {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+}
+
+.era[data-alternate="true"] {
+  background: color-mix(in oklab, var(--tone) 8%, transparent);
+}
+
+.eraName {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  border-left: 1px solid var(--bg);
+  background: var(--tone);
+  color: var(--on-tone);
+  font-weight: 700;
+  font-size: 15px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eraName:hover {
+  background: color-mix(in oklab, var(--tone) 85%, var(--ink));
+}
+
+.eraName:focus-visible {
+  outline-color: var(--on-tone);
+  outline-offset: -5px;
+}
+
+.prologue {
+  position: absolute;
+  bottom: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(135deg, color-mix(in oklab, var(--tone) 13%, transparent) 0 1px, transparent 1px 9px);
+}
+
+.baseline {
+  position: absolute;
+  inset-inline: 0;
+  height: 2px;
+  margin-top: -1px;
+  background: var(--tone);
+}
+
+.stem {
+  position: absolute;
+  width: 1px;
+  background: color-mix(in oklab, var(--tone) 55%, transparent);
+  pointer-events: none;
+}
+
+.label {
+  position: absolute;
+  height: 40px;
+  padding: 0 0 0 7px;
+  border: 0;
+  background: none;
+  text-align: left;
+  line-height: 1.15;
+}
+
+.label[data-align="end"] {
+  padding: 0 7px 0 0;
+  text-align: right;
+}
+
+.label strong,
+.label span {
+  display: block;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.label strong {
+  font-size: 16px;
+}
+
+.label span {
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.label:hover strong,
+.label[data-selected="true"] strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.marker {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 36px;
+  padding: 0;
+  border: 0;
+  background: none;
+  transform: translate(-50%, -50%);
+}
+
+.marker span {
+  display: grid;
+  place-items: center;
+  width: 13px;
+  height: 13px;
+  border: 2px solid var(--tone);
+  border-radius: 50%;
+  background: var(--tone);
+}
+
+.marker[data-precision="traditional"] span,
+.marker[data-precision="undated"] span {
+  background: var(--bg);
+}
+
+.marker[data-precision="undated"] span {
+  border-style: dotted;
+}
+
+.marker[data-precision="cluster"] span {
+  width: 24px;
+  height: 24px;
+  color: var(--on-tone);
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.marker:hover span,
+.marker[data-selected="true"] span {
+  box-shadow: 0 0 0 2px var(--bg), 0 0 0 5px var(--ink);
+}
+
+.span {
+  position: absolute;
+  height: 22px;
+  padding: 0 0 0 7px;
+  border: 1px solid var(--tone);
+  border-radius: 4px;
+  background: color-mix(in oklab, var(--tone) 24%, var(--bg));
+  font-size: 14px;
+  line-height: 20px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.span[data-traditional="true"] {
+  background: var(--bg);
+}
+
+.span:hover,
+.span[data-selected="true"] {
+  background: var(--tone);
+  color: var(--on-tone);
+}
+
+.tip {
+  position: absolute;
+  z-index: 1;
+  width: max-content;
+  max-width: 220px;
+  padding: 6px 10px;
+  border-radius: 5px;
+  background: var(--ink);
+  color: var(--bg);
+  font-size: 15px;
+  line-height: 1.25;
+  transform: translate(-50%, calc(-100% - 6px));
+  pointer-events: none;
+}
+
+.axis {
+  position: relative;
+  height: 30px;
+  overflow: hidden;
+  border-bottom: 1px solid var(--line);
+}
+
+.axis span {
+  position: absolute;
+  top: 0;
+  padding: 7px 0 0 6px;
+  border-left: 1px solid var(--ink-soft);
+  height: 30px;
+  font-size: 15px;
+  line-height: 1;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.axis em {
+  position: absolute;
+  left: 20px;
+  top: 7px;
+  color: var(--ink-soft);
+  font-size: 15px;
+  font-style: normal;
+  line-height: 1;
+}
+
+.controls {
+  display: flex;
+  gap: 8px;
+  padding: 10px 20px 0;
+}
+
+.controls button {
+  flex: none;
+  min-width: 44px;
+  height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.controls button:hover {
+  border-color: var(--ink);
+}
+
+.overview {
+  position: relative;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  overflow: hidden;
+  touch-action: none;
+  cursor: pointer;
+}
+
+.overviewLane {
+  position: relative;
+  flex: 1;
+}
+
+.overviewLane i {
+  position: absolute;
+  inset-block: 25%;
+  width: 1px;
+  background: var(--tone);
+}
+
+.overview b {
+  position: absolute;
+  inset-block: 0;
+  min-width: 6px;
+  border: 2px solid var(--ink);
+  border-radius: 5px;
+  background: color-mix(in oklab, var(--ink) 9%, transparent);
+}
+
+@media (max-width: 700px) {
+  .controls {
+    flex-wrap: wrap;
+    padding-inline: 16px;
+  }
+
+  .overview {
+    flex-basis: 150px;
+  }
+}

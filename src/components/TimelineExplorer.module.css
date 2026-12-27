@@ -1,0 +1,168 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 24px;
+  padding: 14px 20px;
+}
+
+.header h1 {
+  font-size: 30px;
+  margin-right: auto;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.filters input,
+.filters select,
+.filters button {
+  height: 44px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.filters input {
+  width: 250px;
+}
+
+.filters select {
+  width: 160px;
+}
+
+.modes {
+  display: flex;
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.modes button {
+  height: 42px;
+  padding: 0 16px;
+  border: 0;
+  background: none;
+}
+
+.modes button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--bg);
+}
+
+.modes button:focus-visible {
+  outline-offset: -5px;
+  outline-color: currentColor;
+}
+
+.main {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.status {
+  margin: 0;
+  padding: 0 20px 10px;
+  color: var(--ink-soft);
+}
+
+.years {
+  margin: 0;
+  padding: 10px 20px 0;
+  font-weight: 700;
+}
+
+.key {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  margin: 0;
+  padding: 10px 20px 14px;
+  list-style: none;
+  color: var(--ink-soft);
+  font-size: 15px;
+}
+
+.key li {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.key i {
+  width: 12px;
+  height: 12px;
+  border: 2px solid var(--ink-soft);
+  border-radius: 50%;
+}
+
+.key i[data-precision="exact"] {
+  background: var(--ink-soft);
+}
+
+.key i[data-precision="undated"] {
+  border-style: dotted;
+}
+
+@media (max-width: 900px) {
+  .main {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 700px) {
+  /* The details take the lower half, so the filters make way for the timeline or map. */
+  .header[data-panel-open="true"] .filters,
+  .header[data-panel-open="true"] + .main .key {
+    display: none;
+  }
+
+  .header {
+    gap: 10px;
+    padding: 12px 16px;
+  }
+
+  .header h1 {
+    font-size: 21px;
+  }
+
+  .modes button {
+    padding: 0 8px;
+  }
+
+  .filters {
+    order: 1;
+    width: 100%;
+  }
+
+  .filters input {
+    width: 100%;
+  }
+
+  .filters select {
+    flex: 1;
+    width: 0;
+  }
+
+  .status,
+  .years,
+  .key {
+    padding-inline: 16px;
+  }
+
+  .key li:last-child {
+    display: none;
+  }
+}

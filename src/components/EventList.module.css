@@ -1,0 +1,73 @@
+.list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 20px 40px;
+}
+
+.list h2 {
+  font-size: 28px;
+  color: var(--tone);
+}
+
+.era {
+  max-width: 900px;
+}
+
+.era h3 {
+  position: sticky;
+  top: 0;
+  padding: 20px 0 8px;
+  border-bottom: 2px solid var(--tone);
+  background: var(--bg);
+  font-size: 21px;
+}
+
+.era ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.era li {
+  border-bottom: 1px solid var(--line);
+}
+
+.era button {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 4px 20px;
+  width: 100%;
+  padding: 11px 10px;
+  border: 0;
+  background: none;
+  text-align: left;
+}
+
+.era button:hover,
+.era button[aria-pressed="true"] {
+  background: color-mix(in oklab, var(--tone) 10%, var(--bg));
+}
+
+.era button:focus-visible {
+  outline-offset: -3px;
+}
+
+.date,
+.summary {
+  color: var(--ink-soft);
+}
+
+.summary {
+  display: block;
+}
+
+@media (max-width: 700px) {
+  .list {
+    padding-inline: 16px;
+  }
+
+  .era button {
+    grid-template-columns: minmax(0, 1fr);
+    padding-inline: 4px;
+  }
+}

@@ -1,0 +1,32 @@
+.frame {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+  display: flex;
+}
+
+.map {
+  flex: 1;
+  font: 13px/1.4 var(--font-text), system-ui, sans-serif;
+  color: #21161a;
+}
+
+.message {
+  flex: 1;
+  display: grid;
+  place-content: center;
+  padding: 20px;
+  background: color-mix(in oklab, var(--tone) 9%, var(--bg));
+  text-align: center;
+}
+
+.frame .message {
+  position: absolute;
+  inset: 0;
+}
+
+.message p {
+  max-width: 46ch;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
