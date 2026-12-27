@@ -46,7 +46,7 @@ For events from AD 100 on, `sequence` is 10000 plus 10 times the start year, plu
 A person has an `id`, `name`, `group`, `summary`, `traditions` and a `sequence` that orders the list.
 
 - `people`: ids of everyone who made the journey. List a shared journey once.
-- `basis`: how the journey is known. `scripture` is told in the tradition's scripture, `early` is first recorded within about three centuries of it (for the apostles, up to Eusebius around AD 325), and `later` is first recorded after that. In China, `scripture` means the classics or sutras of the person's own tradition, such as the Analects for Confucius, and the great histories count as `early` or `later`. Greek and Norse religion had no scripture, so their journeys are only `early` or `later`. Those of legendary heroes, such as Odysseus, are `later` with a `traditional` date and a note that says they are legend. Keep these apart: never mix a stop from later tradition into a `scripture` journey.
+- `basis`: how the journey is known. `scripture` is told in the tradition's scripture, `early` is first recorded within about three centuries of it (for the apostles, up to Eusebius around AD 325), and `later` is first recorded after that. In China, `scripture` means the classics or sutras of the person's own tradition, such as the Analects for Confucius, and the great histories count as `early` or `later`. In Buddhism, `scripture` means the early discourses and monastic rules, and the chronicles of Sri Lanka count as `later`. Greek and Norse religion had no scripture, so their journeys are only `early` or `later`. Those of legendary heroes, such as Odysseus, are `later` with a `traditional` date and a note that says they are legend. Keep these apart: never mix a stop from later tradition into a `scripture` journey.
 - `date`: as for events, but never `undated`. When the source gives no date it is the widest likely range, and the `note` says so.
 - `sequence`: order in the story, which puts one person's journeys in order.
 - `stops`: places in travel order. A journey with one stop records where someone stayed or died.
@@ -74,9 +74,11 @@ Most points in China and on the routes from it were compared with [Wikidata](htt
 
 Points added for Catholicism after AD 100 come from Wikidata, rounded. `great-moravia` and `mincio` stand for wider areas.
 
+Most points for Buddhism are taken from Wikidata, or from Wikipedia where Wikidata has none, rounded. `sri-ksetra` comes from the UNESCO World Heritage List. `pava` is placed at Fazilnagar from general knowledge, because the point given by Wikipedia and Wikidata falls at Kushinagar instead.
+
 Points for Greek and Norse religion are taken from Wikidata or Wikipedia, rounded. Sites of legend, such as those of the Odyssey, are the places that later tradition chose. `hofstadir`, `trendgarden`, `taygetus` and `svolder` use a nearby or wider place.
 
-These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp` and `sarai`.
+These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp`, `sarai`, `hara`, `jambukola`, `chishan` and `hue`.
 
 To add a religion, add it to `traditions.json`, add its eras, regions and works, and create its events file. If it shares events with a religion already here, create its readings file too. Its people need a group in `people-groups.json` and a journeys file.
 

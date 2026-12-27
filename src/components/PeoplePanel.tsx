@@ -6,19 +6,21 @@ import { BASIS_NOTES } from "./notes";
 import styles from "./EventPanel.module.css";
 
 interface Props {
+  /** As each tradition tells them, so someone shared is in a group of each. */
   people: Person[];
+  personOf: (followed: Followed) => Person | undefined;
   groups: PeopleGroup[];
   followed: Followed[];
   /** Those that pass the basis filter, in story order. */
   journeys: FollowedJourney[];
   bases: ReadonlySet<Basis>;
-  onToggle: (personId: string) => void;
+  onToggle: (personId: string, teller: string) => void;
   onToggleBasis: (basis: Basis) => void;
   onSelect: (journey: Journey) => void;
   onClose: () => void;
 }
 
-export function PeoplePanel({ people, groups, followed, journeys, bases, onToggle, onToggleBasis, onSelect, onClose }: Props) {
+export function PeoplePanel({ people, personOf, groups, followed, journeys, bases, onToggle, onToggleBasis, onSelect, onClose }: Props) {
   const isFollowed = (id: string) => followed.some((person) => person.id === id);
   const members = (group: PeopleGroup) => people.filter((person) => person.group === group.id);
   const full = followed.length >= MAX_FOLLOWED;
@@ -39,12 +41,15 @@ export function PeoplePanel({ people, groups, followed, journeys, bases, onToggl
               aria-label="Add a person"
               value=""
               disabled={full}
-              onChange={(event) => onToggle(event.target.value)}
+              onChange={(event) => {
+                const [teller, id] = event.target.value.split("/");
+                onToggle(id, teller);
+              }}
             >
               <option value="">{full ? "Remove someone to add another" : "Add a person"}</option>
               {groups.map((group) => (
                 <optgroup key={group.id} label={group.name}>
-                  {members(group).map(({ id, name }) => <option key={id} value={id} disabled={isFollowed(id)}>{name}</option>)}
+                  {members(group).map(({ id, name }) => <option key={id} value={`${group.tradition}/${id}`} disabled={isFollowed(id)}>{name}</option>)}
                 </optgroup>
               ))}
             </select>
@@ -61,15 +66,16 @@ export function PeoplePanel({ people, groups, followed, journeys, bases, onToggl
           </>
         )}
 
-        {followed.map(({ id, slot }) => {
-          const person = people.find((candidate) => candidate.id === id);
+        {followed.map((item) => {
+          const { id, slot, teller } = item;
+          const person = personOf(item);
           if (!person) return null;
           const own = journeys.filter(({ journey }) => journey.people.includes(id));
           return (
             <section key={id} className={styles.person} data-person={slot}>
               <div className={styles.personName}>
                 <h3>{person.name}</h3>
-                <button type="button" aria-label={`Remove ${person.name}`} onClick={() => onToggle(id)}>Remove</button>
+                <button type="button" aria-label={`Remove ${person.name}`} onClick={() => onToggle(id, teller)}>Remove</button>
               </div>
               <p>{person.summary}</p>
               {!own.length && <p className={styles.note}>None of their journeys match the choices above.</p>}
@@ -93,7 +99,7 @@ export function PeoplePanel({ people, groups, followed, journeys, bases, onToggl
             <h3>{group.name}</h3>
             <ul className={styles.events}>
               {members(group).map(({ id, name }) => (
-                <li key={id}><button type="button" onClick={() => onToggle(id)}><strong>{name}</strong></button></li>
+                <li key={id}><button type="button" onClick={() => onToggle(id, group.tradition)}><strong>{name}</strong></button></li>
               ))}
             </ul>
           </section>

@@ -2798,10 +2798,10 @@
     "kind": "point",
     "date": {
       "precision": "exact",
-      "start": -66,
+      "start": 66,
       "end": 67
     },
-    "sequence": 1680,
+    "sequence": 1698,
     "era": "greek-roman",
     "region": "greece",
     "locations": [

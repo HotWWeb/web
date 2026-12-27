@@ -46,7 +46,7 @@
     {
       "event": "pauls-third-journey",
       "era": "greek-roman",
-      "sequence": 1695,
+      "sequence": 1696,
       "title": "Artemis and Paul at Ephesus",
       "summary": "Silversmiths who make shrines of Artemis fear for their trade. A crowd shouts “Great is Artemis of the Ephesians” against Paul.",
       "sources": [
@@ -63,6 +63,21 @@
     {
       "event": "edict-of-thessalonica",
       "era": "greek-decline"
+    },
+    {
+      "event": "menander-and-nagasena",
+      "era": "greek-hellenistic",
+      "sequence": 1646,
+      "title": "A Greek king questions a Buddhist monk",
+      "summary": "Menander rules in the Punjab, far to the east of Greece, and puts Athena on his coins. The Buddhist Questions of King Milinda tells how he debates with the monk Nagasena.",
+      "note": "The book was written down later and is a Buddhist account. No Greek account of the talk survives."
+    },
+    {
+      "event": "first-buddha-images",
+      "era": "greek-roman",
+      "sequence": 1697,
+      "title": "Heracles guards the Buddha",
+      "summary": "In Gandhara, where Greek kings once ruled, sculptors dress the Buddha in Greek and Roman robes. They give his guardian Vajrapani the look of the hero Heracles."
     }
   ]
 }

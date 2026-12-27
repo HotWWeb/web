@@ -1,0 +1,251 @@
+{
+  "events": [
+    {
+      "event": "first-report-of-buddhism",
+      "era": "buddhism-silk-roads"
+    },
+    {
+      "event": "prince-ying-of-chu",
+      "era": "buddhism-silk-roads"
+    },
+    {
+      "event": "white-horse-temple",
+      "era": "buddhism-silk-roads"
+    },
+    {
+      "event": "an-shigao",
+      "era": "buddhism-silk-roads"
+    },
+    {
+      "event": "lokaksema",
+      "era": "buddhism-silk-roads"
+    },
+    {
+      "event": "buddhism-reaches-nanjing",
+      "era": "buddhism-silk-roads"
+    },
+    {
+      "event": "dharmaraksha-lotus-sutra",
+      "era": "buddhism-silk-roads"
+    },
+    {
+      "event": "fotucheng",
+      "era": "buddhism-silk-roads"
+    },
+    {
+      "event": "mogao-caves",
+      "era": "buddhism-silk-roads"
+    },
+    {
+      "event": "faxian-pilgrimage",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "kumarajiva-in-changan",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "huiyuan-pure-land-vow",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "monks-do-not-bow",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "northern-wei-persecution",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "yungang-caves",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "longmen-caves",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "shaolin-temple",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "yongning-pagoda",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "bodhidharma",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "emperor-wu-of-liang",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "northern-zhou-persecution",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "zhiyi-at-tiantai",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "sui-relic-pagodas",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "xuanzang-pilgrimage",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "princess-wencheng",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "shandao-pure-land",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "huineng-sixth-patriarch",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "yijing-returns",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "esoteric-masters",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "jianzhen-reaches-japan",
+      "era": "buddhism-across-asia"
+    },
+    {
+      "event": "baizhang-rule",
+      "era": "buddhism-tantra"
+    },
+    {
+      "event": "han-yu-memorial",
+      "era": "buddhism-tantra"
+    },
+    {
+      "event": "huichang-persecution",
+      "era": "buddhism-tantra"
+    },
+    {
+      "event": "diamond-sutra-printed",
+      "era": "buddhism-tantra"
+    },
+    {
+      "event": "later-zhou-suppression",
+      "era": "buddhism-tantra"
+    },
+    {
+      "event": "kaibao-canon",
+      "era": "buddhism-tantra"
+    },
+    {
+      "event": "dazu-carvings",
+      "era": "buddhism-tantra"
+    },
+    {
+      "event": "buddhist-daoist-debate",
+      "era": "buddhism-new-schools"
+    },
+    {
+      "event": "phagpa-imperial-preceptor",
+      "era": "buddhism-new-schools"
+    },
+    {
+      "event": "karmapa-in-nanjing",
+      "era": "buddhism-new-schools"
+    },
+    {
+      "event": "zheng-he-in-ceylon",
+      "era": "buddhism-new-schools"
+    },
+    {
+      "event": "third-dalai-lama",
+      "era": "buddhism-new-schools"
+    },
+    {
+      "event": "fifth-dalai-lama-in-beijing",
+      "era": "buddhism-states-and-empires"
+    },
+    {
+      "event": "yonghe-temple",
+      "era": "buddhism-states-and-empires"
+    },
+    {
+      "event": "putuo-zongcheng-temple",
+      "era": "buddhism-states-and-empires"
+    },
+    {
+      "event": "dunhuang-library-cave",
+      "era": "buddhism-modern"
+    }
+  ],
+  "people": [
+    {
+      "person": "an-shigao",
+      "group": "buddhism-missions",
+      "sequence": 2060
+    },
+    {
+      "person": "dao-an",
+      "group": "buddhism-missions",
+      "sequence": 2070
+    },
+    {
+      "person": "kumarajiva",
+      "group": "buddhism-missions",
+      "sequence": 2080
+    },
+    {
+      "person": "faxian",
+      "group": "buddhism-pilgrims",
+      "sequence": 2110
+    },
+    {
+      "person": "xuanzang",
+      "group": "buddhism-pilgrims",
+      "sequence": 2120
+    },
+    {
+      "person": "yijing",
+      "group": "buddhism-pilgrims",
+      "sequence": 2130
+    },
+    {
+      "person": "huiyuan",
+      "group": "buddhism-china-founders",
+      "sequence": 2150
+    },
+    {
+      "person": "bodhidharma",
+      "group": "buddhism-china-founders",
+      "sequence": 2160
+    },
+    {
+      "person": "zhiyi",
+      "group": "buddhism-china-founders",
+      "sequence": 2170
+    },
+    {
+      "person": "huineng",
+      "group": "buddhism-china-founders",
+      "sequence": 2180
+    },
+    {
+      "person": "jianzhen",
+      "group": "buddhism-korea-japan",
+      "sequence": 2200
+    },
+    {
+      "person": "phagpa",
+      "group": "buddhism-tibet-himalayas",
+      "sequence": 2320
+    }
+  ],
+  "journeys": []
+}

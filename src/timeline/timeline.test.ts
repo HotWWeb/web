@@ -2,14 +2,17 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { formatDate, positionToYear, yearToPosition } from "./dates.ts";
 import { NO_FILTERS, filterEvents } from "./filter.ts";
-import { BASES, followedJourneys, journeyLegs, MAX_FOLLOWED, toggleFollowed, visitedPlaces } from "./journeys.ts";
+import { BASES, followedJourneys, journeyLegs, MAX_FOLLOWED, toggleFollowed, visitedPlaces, type Followed } from "./journeys.ts";
 import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels, stackSpans, toggleOpen, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
 import { boundsOf, eventPlaces, groupByPlace } from "./map.ts";
 import { buildLane } from "./placement.ts";
-import type { EventDate, Journey, TimelineEvent } from "./types.ts";
+import { buildTellings, tellOnce } from "./readings.ts";
+import type { EventDate, Journey, TimelineData, TimelineEvent } from "./types.ts";
 
 const data = loadTimeline();
+const tellings = buildTellings(data);
+const eventsOf = (tradition: string) => [...tellings.byTradition.get(tradition)!.events.values()];
 
 const event = (id: string, sequence: number, date: EventDate, extra: Partial<TimelineEvent> = {}): TimelineEvent => ({
   id, sequence, date, title: id, summary: id, kind: "point", era: "e", region: "r", traditions: ["t"],
@@ -42,20 +45,13 @@ test("an event whose date contradicts the story order keeps its date", () => {
   assert.deepEqual(lane.points.map((point) => positionToYear(point.position)), [-100, 50, 60]);
 });
 
-test("a shared event is placed by date in the other tradition, in the era it falls in", () => {
-  const own = [event("a", 1, exact(100)), event("b", 2, exact(200), { era: "e2" }), event("c", 3, exact(300), { era: "e2" })];
-  const shared = event("s", 999, exact(200), { era: "x", traditions: ["u", "t"] });
-  const lane = buildLane("t", [shared, ...own], [...eras, { id: "e2", name: "Second", tradition: "t" }, { id: "x", name: "Other", tradition: "u" }])!;
-  assert.deepEqual(lane.events.map((item) => [item.event.id, item.era]), [["a", "e"], ["b", "e2"], ["s", "e2"], ["c", "e2"]]);
-  assert.equal(new Set(lane.points.map(({ position }) => position)).size, 4);
-});
-
 for (const tradition of data.traditions) {
   test(`${tradition.name}: every event is placed once, inside its dates`, () => {
-    const lane = buildLane(tradition.id, data.events, data.eras)!;
+    const lane = buildLane(tradition.id, eventsOf(tradition.id), data.eras)!;
     const expected = data.events.filter((item) => item.traditions.includes(tradition.id));
     assert.equal(lane.points.length + lane.spans.length, expected.length);
-    assert.equal(lane.events.length, expected.length);
+    const own = new Set(lane.eras.map(({ era }) => era.id));
+    assert.deepEqual(lane.events.filter(({ era }) => !own.has(era)).map(({ id }) => id), [], "every event is in one of its eras");
     for (const { event: { id, date }, position } of lane.points) {
       if (date.precision === "undated") continue;
       assert.ok(position >= yearToPosition(date.start) && position <= yearToPosition(date.end) + 1, id);
@@ -65,6 +61,33 @@ for (const tradition of data.traditions) {
     lane.eras.forEach((era, i) => assert.ok(era.start < era.end && (i === 0 || era.start === lane.eras[i - 1].end), era.era.id));
   });
 }
+
+test("a shared event, person or journey is told in each tradition's own words", () => {
+  const shared = event("s", 5, undated, { era: "e", traditions: ["t", "u"], note: "Theirs", sources: [{ work: "w", ref: "1" }] });
+  const journey = { id: "j", title: "Journey", people: ["p"], traditions: ["t", "u"], stops: [{ place: "x", sources: [{ work: "w", ref: "2" }] }, { place: "y", assumed: true }] };
+  const sample = {
+    ...data,
+    traditions: [{ id: "t", name: "T" }, { id: "u", name: "U" }],
+    eras: [...eras, { id: "e2", name: "Other", tradition: "u" }],
+    peopleGroups: [{ id: "g", name: "G", tradition: "t" }, { id: "g2", name: "G2", tradition: "u" }],
+    events: [shared, event("only", 6, exact(1))],
+    people: [{ id: "p", name: "Name", group: "g", summary: "", sequence: 1, traditions: ["t", "u"] }],
+    journeys: [journey],
+    readings: { u: { works: { w: "w2" }, events: [{ event: "s", era: "e2", title: "Retold", note: null }], people: [{ person: "p", group: "g2" }] } },
+  } as unknown as TimelineData;
+  const { byTradition, tellerOf, linkTo, find } = buildTellings(sample);
+  const [t, u] = ["t", "u"].map((id) => byTradition.get(id)!);
+  const [first, second] = [t.events.get("s")!, u.events.get("s")!];
+  assert.deepEqual([first.title, first.era, first.note, first.sources[0].work], ["s", "e", "Theirs", "w"]);
+  assert.deepEqual([second.title, second.era, second.note, second.sources[0].work], ["Retold", "e2", undefined, "w2"]);
+  assert.equal(u.people.get("p")!.group, "g2");
+  assert.equal(u.journeys.get("j")!.stops[0].sources![0].work, "w2");
+  assert.equal(u.events.get("only"), t.events.get("only"), "what a tradition does not tell is as its own does");
+  assert.deepEqual([first, second].map(linkTo), ["s", "u/s"]);
+  assert.deepEqual([find("s").event, find("u/s").event, find("nothing").event], [first, second, undefined]);
+  assert.deepEqual(tellOnce([first, second], ["u"], tellerOf), [second]);
+  assert.deepEqual(tellOnce([first, second], [], tellerOf), [first]);
+});
 
 test("every highlight is an event", () => {
   const ids = new Set(data.events.map(({ id }) => id));
@@ -143,10 +166,9 @@ test("filters combine, and search ignores accents and curly quotes", () => {
     event("a", 1, exact(1), { title: "Śākyamuni’s birth", region: "india" }),
     event("b", 2, exact(1), { title: "Birth", region: "syria" }),
   ];
-  const ids = (filters: object) => filterEvents(events, { ...NO_FILTERS, ...filters }, new Map([["a", ["e", "f"]], ["b", ["e"]]])).map(({ id }) => id);
+  const ids = (filters: object) => filterEvents(events, { ...NO_FILTERS, ...filters }).map(({ id }) => id);
   assert.deepEqual(ids({ query: "sakyamuni's BIRTH" }), ["a"]);
   assert.deepEqual(ids({ query: "birth", region: "syria" }), ["b"]);
-  assert.deepEqual(ids({ era: "f" }), ["a"]);
   assert.deepEqual(ids({}), ["a", "b"]);
 });
 
@@ -165,20 +187,21 @@ test("events are grouped by place once, while a route keeps every stop", () => {
 });
 
 test("people keep their colour as others come and go, up to the limit", () => {
-  const all = ["a", "b", "c", "d"].reduce(toggleFollowed, []);
+  const all = ["a", "b", "c", "d"].reduce<Followed[]>((followed, id) => toggleFollowed(followed, id, "t"), []);
   assert.deepEqual(all.map(({ id }) => id), ["a", "b", "c"]);
   assert.equal(all.length, MAX_FOLLOWED);
-  const swapped = toggleFollowed(toggleFollowed(all, "a"), "d");
-  assert.deepEqual(swapped, [{ id: "b", slot: 1 }, { id: "c", slot: 2 }, { id: "d", slot: 0 }]);
+  const swapped = toggleFollowed(toggleFollowed(all, "a", "t"), "d", "t");
+  assert.deepEqual(swapped, [{ id: "b", teller: "t", slot: 1 }, { id: "c", teller: "t", slot: 2 }, { id: "d", teller: "t", slot: 0 }]);
 });
 
 test("a shared journey is followed once, and the basis filter hides the rest", () => {
-  const followed = [{ id: "paul", slot: 0 }, { id: "barnabas", slot: 1 }];
-  const all = followedJourneys(data.journeys, followed, new Set(BASES));
+  const followed = [{ id: "paul", teller: "catholicism", slot: 0 }, { id: "barnabas", teller: "catholicism", slot: 1 }];
+  const asIs = (journey: Journey) => journey;
+  const all = followedJourneys(data.journeys, followed, new Set(BASES), asIs);
   assert.equal(new Set(all.map(({ journey }) => journey.id)).size, all.length);
   assert.equal(all.find(({ journey }) => journey.id === "paul-first-journey")?.slot, 0);
   assert.ok(all.some(({ journey, slot }) => journey.id === "barnabas-to-antioch" && slot === 1));
-  assert.ok(followedJourneys(data.journeys, followed, new Set(["later"])).every(({ journey }) => journey.basis === "later"));
+  assert.ok(followedJourneys(data.journeys, followed, new Set(["later"]), asIs).every(({ journey }) => journey.basis === "later"));
 });
 
 test("legs from an assumed start are marked, and repeat visits share one place", () => {
