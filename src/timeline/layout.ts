@@ -1,4 +1,4 @@
-import { positionToYear, formatYear, yearToPosition } from "./dates.ts";
+import { positionToYear, formatYear, SQUEEZE, SQUEEZED_BEFORE, yearToPosition } from "./dates.ts";
 import type { PlacedPoint, Range } from "./placement.ts";
 
 /** Maps positions on the timeline to pixels for the part in view. */
@@ -39,12 +39,22 @@ export interface Tick {
 
 const TICK_STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000];
 
+/** The squeezed years have their own spacing, and give way to the ticks after them. */
 export function buildTicks(scale: Scale, minGap: number): Tick[] {
-  const { view, width } = scale;
-  const yearsPerGap = ((view.end - view.start) / width) * minGap;
+  const { start, end } = scale.view;
+  const edge = yearToPosition(SQUEEZED_BEFORE);
+  const yearsPerGap = ((end - start) / scale.width) * minGap;
+  const ticks = end > edge ? ticksBetween({ start: Math.max(start, edge), end }, yearsPerGap) : [];
+  if (start >= edge) return ticks;
+  const next = ticks.length ? toPixel(scale, ticks[0].position) : Infinity;
+  const squeezed = ticksBetween({ start, end: Math.min(end, edge) }, yearsPerGap * SQUEEZE);
+  return [...squeezed.filter(({ position }) => toPixel(scale, position) <= next - minGap), ...ticks];
+}
+
+function ticksBetween(range: Range, yearsPerGap: number): Tick[] {
   const step = TICK_STEPS.find((candidate) => candidate >= yearsPerGap) ?? TICK_STEPS[TICK_STEPS.length - 1];
-  const first = Math.ceil(positionToYear(view.start) / step);
-  const last = Math.floor(positionToYear(view.end) / step);
+  const first = Math.ceil(positionToYear(range.start) / step);
+  const last = Math.floor(positionToYear(range.end) / step);
   const ticks: Tick[] = [];
   for (let i = first; i <= last; i++) {
     // There is no year 0. AD 1 stands in for it, unless every year already has a tick.

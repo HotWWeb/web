@@ -1,4 +1,4 @@
-import { yearToPosition } from "./dates.ts";
+import { yearEndToPosition, yearToPosition } from "./dates.ts";
 import type { Range } from "./placement.ts";
 import type { Basis, Journey, Place } from "./types.ts";
 
@@ -31,7 +31,7 @@ export interface FollowedJourney extends Range {
   slot: number;
 }
 
-export const journeyRange = ({ date }: Journey): Range => ({ start: yearToPosition(date.start), end: yearToPosition(date.end) + 1 });
+export const journeyRange = ({ date }: Journey): Range => ({ start: yearToPosition(date.start), end: yearEndToPosition(date.end) });
 
 /** The journeys of everyone followed, in story order. A journey they shared appears once, as `tell` has it for the first of them. */
 export function followedJourneys(
