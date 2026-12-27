@@ -3,6 +3,7 @@
 //   --check  fail if the review documents are out of date, instead of rewriting it
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { journeysDocument, validateJourneys, validatePeople } from "./journeys.mjs";
+import { applyReadings, loadReadings, validateReadings } from "./readings.mjs";
 
 const root = new URL("../", import.meta.url);
 const load = (name) => JSON.parse(readFileSync(new URL(`data/timeline/${name}.json`, root), "utf8"));
@@ -20,6 +21,7 @@ const people = load("people");
 const journeys = readdirSync(new URL("data/timeline/journeys/", root))
   .filter((file) => file.endsWith(".json"))
   .flatMap((file) => load(`journeys/${file.slice(0, -5)}`));
+const readings = loadReadings(new URL("data/timeline/readings/", root));
 
 const byId = (list) => new Map(list.map((item) => [item.id, item]));
 const lookup = { tradition: byId(traditions), era: byId(eras), region: byId(regions), work: byId(works), place: byId(places), group: byId(groups), person: byId(people), event: byId(events) };
@@ -90,7 +92,8 @@ function formatDate({ precision, start, end }) {
   return { exact: text, approximate: `c. ${text}`, traditional: `${text} (traditional)` }[precision];
 }
 
-const formatSource = ({ work, ref }) => (work === "bible" ? ref : `${lookup.work.get(work).name}, ${ref}`);
+const SCRIPTURES = new Set(["bible", "hebrew-bible"]);
+const formatSource = ({ work, ref }) => (SCRIPTURES.has(work) ? ref : `${lookup.work.get(work).name}, ${ref}`);
 
 function formatLocations({ locations, route }) {
   if (!locations) return "Not on the map";
@@ -99,7 +102,7 @@ function formatLocations({ locations, route }) {
     .join(route ? " → " : "; ");
 }
 
-function reviewDocument(tradition) {
+function reviewDocument(tradition, events) {
   const list = events.filter((event) => event.traditions.includes(tradition.id)).sort((a, b) => a.sequence - b.sequence);
   const lines = [
     `# ${tradition.name}: timeline events`,
@@ -136,13 +139,14 @@ for (const { id, name, lat, lng } of places) {
   if (!(Math.abs(lat) <= 90 && Math.abs(lng) <= 180)) errors.push(`place ${id}: lat or lng is missing or out of range`);
 }
 
-const seen = new Set();
-for (const event of events) validate(event, seen);
+const seenIds = new Set();
+for (const event of events) validate(event, seenIds);
 for (const era of eras) if (!lookup.tradition.has(era.tradition)) errors.push(`era ${era.id}: unknown tradition "${era.tradition}"`);
 
 const checks = { ID, lookup, errors, validateSources, validateTraditions, validateLocation, validateYears };
 validatePeople(people, groups, checks);
 validateJourneys(journeys, checks);
+validateReadings(readings, { events, people, journeys }, checks);
 
 function publish(name, text) {
   const file = new URL(`docs/${name}`, root);
@@ -152,8 +156,9 @@ function publish(name, text) {
 
 if (!errors.length) {
   for (const tradition of traditions) {
-    publish(`${tradition.id}-events.md`, reviewDocument(tradition));
-    publish(`${tradition.id}-journeys.md`, journeysDocument(tradition, { groups, people, journeys, lookup, formatDate, formatSource }));
+    const seen = applyReadings(readings.get(tradition.id), { events, people, journeys });
+    publish(`${tradition.id}-events.md`, reviewDocument(tradition, seen.events));
+    publish(`${tradition.id}-journeys.md`, journeysDocument(tradition, { ...seen, groups, lookup, formatDate, formatSource }));
   }
 }
 

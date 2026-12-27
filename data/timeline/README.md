@@ -11,19 +11,35 @@
 | `people.json` | People whose journeys are plotted |
 | `people-groups.json` | Headings that people are listed under, each belonging to one tradition |
 | `journeys/<tradition>.json` | Journeys, one file per tradition that introduces them |
+| `readings/<tradition>.json` | How a tradition tells events, people and journeys that another tradition introduced |
 
 ## Event fields
 
 - `kind`: `point` for something that happened at one time, `span` for something that lasted, such as a reign or dynasty.
 - `date.precision`: `exact`, `approximate`, `traditional` (rests on scripture or religious tradition, without firm outside evidence) or `undated`.
 - `date.start` and `date.end`: years, negative for BC. There is no year 0. For a `span` they are its beginning and end. For a `point` they are the earliest and latest likely year, and are equal when there is only one. Undated events have neither.
-- `sequence`: order in the story within one tradition, which places undated events and settles ties. It is not comparable between traditions. Steps of 10 leave room for additions.
+- `sequence`: order in the story within one tradition, which places undated events and settles ties. Steps of 10 leave room for additions. From AD 100 it follows the year, as described under Readings.
 - `traditions`: every tradition the event belongs to. List a shared event once and add the other tradition's id.
 - `sources`: a `work` from `works.json` and a `ref` within it.
 - `locations` (optional): map points in order, each a `place` id from `places.json` and a `certainty`. `known` means the sources name the place and its site is established, `traditional` means the site rests on tradition or is disputed, and `approximate` means the point stands for a wider area. Leave `locations` out when there is no real basis for a point.
 - `route` (optional): `true` when the locations are stops in travel order. Otherwise several locations are separate points.
 - `place` (optional): the place as readers see it in text.
 - `note` (optional): anything a reader should know about the date or source.
+
+## Readings: sharing an event between traditions
+
+An event has one era, and its wording and sources come from the tradition that introduced it. A second tradition adds its id to the event's `traditions` and says how it sees the event in its own readings file. Dates and map points are shared, and are never changed by a reading.
+
+The file holds three lists, `events`, `people` and `journeys`:
+
+- An event reading has `event` (the event's id) and `era` (one of this tradition's eras). It may also have `title`, `summary`, `note`, `place`, `sources` and `sequence`, each used in place of the event's own.
+- A person reading has `person` and `group` (one of this tradition's groups), and may have `name`, `summary` and `sequence`.
+- A journey reading has `journey`, and may have `title`, `summary` and `note`. It is needed only when the wording changes.
+- `"note": null` leaves out the shared note.
+
+The file may also have `works`, which swaps one cited work for another everywhere in this tradition. For example, `{"bible": "hebrew-bible"}` makes shared events and journeys cite the Hebrew Bible. Use it only when every reference that is swapped has the same numbering in both.
+
+For events from AD 100 on, `sequence` is 10000 plus 10 times the start year, plus 1 to 9 to order events within a year. Earlier events stay below 10000. Shared events then fall in the right order in every tradition that follows this, and a reading needs its own `sequence` only where one does not.
 
 ## People and journeys
 
@@ -58,6 +74,6 @@ Most points in China and on the routes from it were compared with [Wikidata](htt
 
 These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java` and `hindu-kush-camp`.
 
-To add a religion, add it to `traditions.json`, add its eras, regions and works, and create its events file. Its people need a group in `people-groups.json` and a journeys file.
+To add a religion, add it to `traditions.json`, add its eras, regions and works, and create its events file. If it shares events with a religion already here, create its readings file too. Its people need a group in `people-groups.json` and a journeys file.
 
 Run `node scripts/timeline.mjs` after any change. It checks the data and rebuilds the readable lists in `docs/`.
