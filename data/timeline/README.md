@@ -37,6 +37,8 @@ The file holds three lists, `events`, `people` and `journeys`:
 - A journey reading has `journey`, and may have `title`, `summary` and `note`. It is needed only when the wording changes.
 - `"note": null` leaves out the shared note.
 
+The file may also have `works`, which swaps one cited work for another everywhere in this tradition. For example, `{"bible": "hebrew-bible"}` makes shared events and journeys cite the Hebrew Bible. Use it only when every reference that is swapped has the same numbering in both.
+
 For events from AD 100 on, `sequence` is 10000 plus 10 times the start year, plus 1 to 9 to order events within a year. Earlier events stay below 10000. Shared events then fall in the right order in every tradition that follows this, and a reading needs its own `sequence` only where one does not.
 
 ## People and journeys
