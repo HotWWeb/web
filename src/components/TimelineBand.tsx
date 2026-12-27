@@ -31,8 +31,8 @@ interface Props {
   lane: Lane;
   scale: Scale;
   height: number;
-  /** Ids of the events that pass the filters. */
-  visible: ReadonlySet<string>;
+  /** The events that pass the filters. */
+  visible: ReadonlySet<TimelineEvent>;
   /** Whether filters are on, when a band shows every match and not only the key events. */
   filtering: boolean;
   ranks: Ranks;
@@ -44,7 +44,7 @@ interface Props {
 /** A closed tradition: its key events and periods in a narrow strip. */
 export function TimelineBand({ lane, scale, height, visible, filtering, ranks, selectedId, onSelect, onZoomTo }: Props) {
   const shown = useMemo(() => {
-    const isShown = ({ event: { id } }: { event: TimelineEvent }) => visible.has(id) && (filtering || ranks.has(id) || id === selectedId);
+    const isShown = ({ event }: { event: TimelineEvent }) => visible.has(event) && (filtering || ranks.has(event.id) || event.id === selectedId);
     return { points: lane.points.filter(isShown), spans: lane.spans.filter(isShown) };
   }, [lane, visible, filtering, ranks, selectedId]);
   const rank = ({ event }: { event: TimelineEvent }) => (event.id === selectedId ? -1 : (ranks.get(event.id) ?? Infinity));

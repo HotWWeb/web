@@ -96,6 +96,15 @@ export interface Person extends Named {
   traditions: string[];
 }
 
+/** How a tradition tells what another tradition introduced. Each value replaces the shared one, and a null note removes it. */
+export interface Readings {
+  /** Cited works to swap for this tradition's own, such as its own Bible. */
+  works?: Record<string, string>;
+  events?: ({ event: string; note?: string | null } & Pick<TimelineEvent, "era"> & Partial<Pick<TimelineEvent, "sequence" | "title" | "summary" | "place" | "sources">>)[];
+  people?: ({ person: string } & Pick<Person, "group"> & Partial<Pick<Person, "sequence" | "name" | "summary">>)[];
+  journeys?: ({ journey: string; note?: string | null } & Partial<Pick<Journey, "title" | "summary">>)[];
+}
+
 export interface TimelineData {
   traditions: Named[];
   eras: Era[];
@@ -106,6 +115,8 @@ export interface TimelineData {
   people: Person[];
   peopleGroups: PeopleGroup[];
   journeys: Journey[];
+  /** By tradition. */
+  readings: Record<string, Readings>;
   /** Event ids, most important first. These are named first when space is short. */
   highlights: string[];
 }

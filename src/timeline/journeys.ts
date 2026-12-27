@@ -10,17 +10,19 @@ export const MAX_FOLLOWED = 3;
 /** Someone whose journeys are shown. The slot is their colour, kept while others come and go. */
 export interface Followed {
   id: string;
+  /** The tradition they are followed in, which tells their journeys. */
+  teller: string;
   slot: number;
 }
 
 /** Adds someone in the first free colour, or removes them if they are already followed. */
-export function toggleFollowed(followed: Followed[], id: string): Followed[] {
+export function toggleFollowed(followed: Followed[], id: string, teller: string): Followed[] {
   if (followed.some((person) => person.id === id)) return followed.filter((person) => person.id !== id);
   if (followed.length >= MAX_FOLLOWED) return followed;
   const taken = new Set(followed.map(({ slot }) => slot));
   let slot = 0;
   while (taken.has(slot)) slot++;
-  return [...followed, { id, slot }];
+  return [...followed, { id, teller, slot }];
 }
 
 export interface FollowedJourney extends Range {
@@ -31,12 +33,14 @@ export interface FollowedJourney extends Range {
 
 export const journeyRange = ({ date }: Journey): Range => ({ start: yearToPosition(date.start), end: yearToPosition(date.end) + 1 });
 
-/** The journeys of everyone followed, in story order. A journey they shared appears once. */
-export function followedJourneys(journeys: Journey[], followed: Followed[], bases: ReadonlySet<Basis>): FollowedJourney[] {
+/** The journeys of everyone followed, in story order. A journey they shared appears once, as `tell` has it for the first of them. */
+export function followedJourneys(
+  journeys: Journey[], followed: Followed[], bases: ReadonlySet<Basis>, tell: (journey: Journey, teller: string) => Journey,
+): FollowedJourney[] {
   return journeys
     .flatMap((journey) => {
       const person = followed.find(({ id }) => journey.people.includes(id));
-      return person && bases.has(journey.basis) ? [{ journey, slot: person.slot, ...journeyRange(journey) }] : [];
+      return person && bases.has(journey.basis) ? [{ journey: tell(journey, person.teller), slot: person.slot, ...journeyRange(journey) }] : [];
     })
     .sort((a, b) => a.journey.sequence - b.journey.sequence);
 }

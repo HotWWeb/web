@@ -6,6 +6,8 @@ import styles from "./EventPanel.module.css";
 
 interface Props {
   event: TimelineEvent;
+  /** The tradition telling it. */
+  teller: string;
   names: { era: string; region: string; traditions: string[]; works: ReadonlyMap<string, string>; places: ReadonlyMap<string, string> };
   onPrevious?: () => void;
   onNext?: () => void;
@@ -14,14 +16,14 @@ interface Props {
   onShowMap?: () => void;
 }
 
-export function EventPanel({ event, names, onPrevious, onNext, onClose, onShowMap }: Props) {
+export function EventPanel({ event, teller, names, onPrevious, onNext, onClose, onShowMap }: Props) {
   const body = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (body.current) body.current.scrollTop = 0;
-  }, [event.id]);
+  }, [event]);
 
   return (
-    <aside className={styles.panel} aria-label="Event details" data-tradition={event.traditions[0]}>
+    <aside className={styles.panel} aria-label="Event details" data-tradition={teller}>
       <div className={styles.bar}>
         <button type="button" onClick={onPrevious} disabled={!onPrevious}>Previous</button>
         <button type="button" onClick={onNext} disabled={!onNext}>Next</button>
