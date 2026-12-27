@@ -3,10 +3,11 @@
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useEffectEvent, useMemo, useState } from "react";
 import { filterEvents, isFiltering, NO_FILTERS, type Filters } from "@/timeline/filter";
-import { coveringRange, followedJourneys, journeyRange, BASES, toggleFollowed } from "@/timeline/journeys";
+import { coveringRange, journeyRange, BASES, toggleFollowed } from "@/timeline/journeys";
 import { carryView, toggleOpen } from "@/timeline/layout";
 import { groupByPlace } from "@/timeline/map";
 import { formatYear, positionToYear } from "@/timeline/dates";
+import { buildTellings, tellOnce } from "@/timeline/readings";
 import { buildLane, type Range } from "@/timeline/placement";
 import type { Journey, Named, TimelineData, TimelineEvent } from "@/timeline/types";
 import { BasisLine } from "./BasisLine";
@@ -44,15 +45,16 @@ type Mode = (typeof MODES)[number]["id"];
 const nameById = (items: Named[]) => new Map(items.map(({ id, name }) => [id, name]));
 
 function indexData(data: TimelineData) {
-  const lanes = data.traditions.map(({ id }) => buildLane(id, data.events, data.eras)).filter((lane) => lane !== null);
-  const extents = new Map<string, Range>();
+  const tellings = buildTellings(data);
+  const lanes = data.traditions
+    .map(({ id }) => buildLane(id, [...tellings.byTradition.get(id)!.events.values()], data.eras))
+    .filter((lane) => lane !== null);
+  // By telling, since traditions can place a shared event differently.
+  const extents = new Map<TimelineEvent, Range>();
   for (const lane of lanes) {
-    for (const { event, position } of lane.points) extents.set(event.id, { start: position, end: position });
-    for (const { event, start, end } of lane.spans) extents.set(event.id, { start, end });
+    for (const { event, position } of lane.points) extents.set(event, { start: position, end: position });
+    for (const { event, start, end } of lane.spans) extents.set(event, { start, end });
   }
-  const erasOf = new Map<string, string[]>();
-  for (const { event, era } of lanes.flatMap((lane) => lane.events)) erasOf.set(event.id, [...(erasOf.get(event.id) ?? []), era]);
-  for (const journey of data.journeys) extents.set(journey.id, journeyRange(journey));
   return {
     lanes,
     extents,
@@ -67,12 +69,11 @@ function indexData(data: TimelineData) {
     }),
     eraRanges: new Map<string, Range>(lanes.flatMap((lane) => lane.eras.map(({ era, start, end }) => [era.id, { start, end }]))),
     // Sequence is only comparable within a tradition, so the lanes follow one another.
-    storyOrder: [...new Set(lanes.flatMap((lane) => lane.events.map(({ event }) => event)))],
-    erasOf,
-    eventById: new Map(data.events.map((event) => [event.id, event])),
-    journeyById: new Map(data.journeys.map((journey) => [journey.id, journey])),
-    personById: new Map(data.people.map((person) => [person.id, person])),
-    personNames: nameById(data.people),
+    storyOrder: lanes.flatMap((lane) => lane.events),
+    tellings,
+    people: data.traditions.flatMap(({ id }) =>
+      [...tellings.byTradition.get(id)!.people.values()].filter((person) => tellings.tellerOf(person) === id).sort((a, b) => a.sequence - b.sequence),
+    ),
     ranks: new Map(data.highlights.map((id, i) => [id, i])),
     traditionNames: nameById(data.traditions),
     eraNames: nameById(data.eras),
@@ -84,9 +85,13 @@ function indexData(data: TimelineData) {
 export function TimelineExplorer({ data }: { data: TimelineData }) {
   const index = useMemo(() => indexData(data), [data]);
   const [filters, setFilters] = useState<Filters>(NO_FILTERS);
-  const [selectedId, setSelectedId] = useState<string | null>(null);
+  const { byTradition, tellerOf, linkTo, find } = index.tellings;
+  // Kept as told by the tradition they were opened from.
+  const [selected, setSelected] = useState<TimelineEvent | null>(null);
+  const [journey, setJourney] = useState<Journey | null>(null);
+  const selectedId = selected?.id ?? null;
+  const journeyId = journey?.id ?? null;
   const [placeId, setPlaceId] = useState<string | null>(null);
-  const [journeyId, setJourneyId] = useState<string | null>(null);
   const [peopleOpen, setPeopleOpen] = useState(false);
   const [mode, setMode] = useState<Mode>("timeline");
   const [openedIds, setOpenedIds] = useState<string[]>([]);
@@ -99,33 +104,33 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     return range && !single ? frameRange(range) : index.limits;
   };
   const home = yearsOf(openIds);
-  const { followed, setFollowed, bases, toggleBasis, journeys, include } = useFollowedPeople(data.journeys);
+  const { followed, setFollowed, bases, toggleBasis, journeys, journeysOf, include } = useFollowedPeople(data.journeys, index.tellings);
   const following = followed.length > 0;
   const { view, jump, glide } = useTimelineView(index.limits);
 
-  const events = useMemo(() => filterEvents(index.storyOrder, filters, index.erasOf), [index, filters]);
-  const visible = useMemo(() => new Set(events.map(({ id }) => id)), [events]);
-  const selected = selectedId ? index.eventById.get(selectedId) : undefined;
-  const journey = journeyId ? index.journeyById.get(journeyId) : undefined;
+  /** Every telling that passes the filters. */
+  const matches = useMemo(() => filterEvents(index.storyOrder, filters), [index, filters]);
+  const visible = useMemo(() => new Set(matches), [matches]);
+  const events = useMemo(() => tellOnce(matches, openedIds, tellerOf), [matches, openedIds, tellerOf]);
   const tracks = useMemo(
-    () => followed.flatMap(({ id, slot }) => {
-      const person = index.personById.get(id);
+    () => followed.flatMap(({ id, slot, teller }) => {
+      const person = byTradition.get(teller)?.people.get(id);
       return person ? [buildTrack(person, slot, journeys)] : [];
     }),
-    [followed, journeys, index],
+    [followed, journeys, byTradition],
   );
 
   // Framed by the filters alone, so the map holds still while the years change.
   const framePlaces = useMemo(() => {
-    if (!following) return groupByPlace(events, index.places).map(({ place }) => place);
+    if (!following) return groupByPlace(matches, index.places).map(({ place }) => place);
     const shown = journey ? [journey] : journeys.map((item) => item.journey);
     return shown.flatMap(({ stops }) => stops.flatMap((stop) => index.places.get(stop.place) ?? []));
-  }, [events, following, journey, journeys, index]);
+  }, [matches, following, journey, journeys, index]);
   const groups = useMemo(() => {
     // Event circles would hide the journeys, so the map shows one or the other.
     if (mode !== "map" || following) return [];
-    const inYears = events.filter(({ id }) => {
-      const extent = index.extents.get(id);
+    const inYears = events.filter((event) => {
+      const extent = index.extents.get(event);
       return extent && extent.end >= view.start && extent.start <= view.end;
     });
     return groupByPlace(inYears, index.places);
@@ -145,8 +150,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   };
 
   /** Moves the timeline only as far as it takes to bring an event into view, after moving to `years` if given. */
-  const reveal = (id: string, years?: Range) => {
-    const extent = index.extents.get(id);
+  const reveal = (extent: Range | undefined, years?: Range) => {
     if (!extent) return;
     glide((view) => {
       const from = years ? carryView(view, home, years) : view;
@@ -158,37 +162,38 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     });
   };
 
-  /** Opens an event, and its tradition if every tradition it belongs to is closed. */
+  /** Opens an event, and the tradition telling it if that is closed. */
   const select = (event: TimelineEvent) => {
-    setSelectedId(event.id);
-    window.history.replaceState(null, "", `#${event.id}`);
-    if (event.traditions.some((id) => openIds.includes(id))) return reveal(event.id);
-    const next = event.traditions.slice(0, 1);
-    setOpenedIds(next);
+    setSelected(event);
+    window.history.replaceState(null, "", `#${linkTo(event)}`);
+    const extent = index.extents.get(event);
+    const teller = tellerOf(event);
+    if (openIds.includes(teller)) return reveal(extent);
+    setOpenedIds([teller]);
     // The map shows the events of the years in view, so there the years stay as they are.
-    reveal(event.id, mode === "map" ? undefined : yearsOf(next));
+    reveal(extent, mode === "map" ? undefined : yearsOf([teller]));
   };
 
   const selectJourney = (next: Journey) => {
     include(next);
-    setSelectedId(null);
-    setJourneyId(next.id);
-    window.history.replaceState(null, "", `#${next.id}`);
-    reveal(next.id);
+    setSelected(null);
+    setJourney(next);
+    window.history.replaceState(null, "", `#${linkTo(next)}`);
+    reveal(journeyRange(next));
   };
 
   // Closes what is in front and goes back to what it was opened from: event, journey, people, place.
   const close = useCallback(() => {
-    if (selectedId) setSelectedId(null);
-    else if (journeyId) setJourneyId(null);
+    if (selected) setSelected(null);
+    else if (journey) setJourney(null);
     else if (peopleOpen) setPeopleOpen(false);
     else setPlaceId(null);
-    const behind = selectedId && journeyId ? `#${journeyId}` : "";
+    const behind = selected && journey ? `#${linkTo(journey)}` : "";
     window.history.replaceState(null, "", window.location.pathname + window.location.search + behind);
-  }, [selectedId, journeyId, peopleOpen]);
+  }, [selected, journey, peopleOpen, linkTo]);
 
   const selectPlace = useCallback((id: string) => {
-    setSelectedId(null);
+    setSelected(null);
     setPeopleOpen(false);
     setPlaceId(id);
     window.history.replaceState(null, "", window.location.pathname + window.location.search);
@@ -196,24 +201,22 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
 
   const togglePeople = () => {
     setPeopleOpen(!(peopleOpen && !selected && !journey));
-    setSelectedId(null);
-    setJourneyId(null);
+    setSelected(null);
+    setJourney(null);
     window.history.replaceState(null, "", window.location.pathname + window.location.search);
   };
 
   /** Follows or stops following someone, and shows the years of everyone left. */
-  const togglePerson = (id: string) => {
-    const next = toggleFollowed(followed, id);
+  const togglePerson = (id: string, teller: string) => {
+    const next = toggleFollowed(followed, id, teller);
     setFollowed(next);
-    const range = coveringRange(followedJourneys(data.journeys, next, bases));
+    const range = coveringRange(journeysOf(next));
     glide(() => (range ? frameRange(range) : home));
   };
 
   // A link such as /#pentecost or /#paul-to-rome opens that event or journey.
   const openLinked = useEffectEvent(() => {
-    const id = window.location.hash.slice(1);
-    const event = index.eventById.get(id);
-    const linkedJourney = index.journeyById.get(id);
+    const { event, journey: linkedJourney } = find(window.location.hash.slice(1));
     if (event) select(event);
     else if (linkedJourney) {
       selectJourney(linkedJourney);
@@ -243,9 +246,9 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     glide(() => (range ? frameRange(range) : home));
   };
 
-  const place = events.findIndex(({ id }) => id === selectedId);
+  const place = selected ? matches.indexOf(selected) : -1;
   const step = (by: number) => {
-    const next = place < 0 ? undefined : events[place + by];
+    const next = place < 0 ? undefined : matches[place + by];
     return next && (() => select(next));
   };
 
@@ -281,11 +284,11 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
           </p>
           {mode === "map" && (
             <>
-              <EventMap groups={groups} places={index.places} framePlaces={framePlaces} selectedEvent={selected} selectedPlaceId={placeId} onSelectPlace={selectPlace}
+              <EventMap groups={groups} places={index.places} framePlaces={framePlaces} selectedEvent={selected ?? undefined} selectedPlaceId={placeId} onSelectPlace={selectPlace}
                 journeys={mapJourneys}
                 selectedJourneyId={journeyId}
                 onSelectJourney={(id) => {
-                  const next = index.journeyById.get(id);
+                  const next = journeys.find((item) => item.journey.id === id)?.journey;
                   if (next) selectJourney(next);
                 }}
               />
@@ -340,8 +343,9 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
         {selected && (
           <EventPanel
             event={selected}
+            teller={tellerOf(selected)}
             names={{
-              era: (index.erasOf.get(selected.id) ?? [selected.era]).map((id) => index.eraNames.get(id) ?? id).join(", "),
+              era: index.eraNames.get(selected.era) ?? selected.era,
               region: index.regionNames.get(selected.region) ?? selected.region,
               traditions: selected.traditions.map((id) => index.traditionNames.get(id) ?? id),
               works: index.workNames,
@@ -357,9 +361,9 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
           <JourneyPanel
             journey={journey}
             slot={journeys[journeyPlace]?.slot ?? 0}
-            names={{ people: index.personNames, places: index.placeNames, works: index.workNames }}
-            eventById={index.eventById}
-            conflicts={(journey.conflictsWith ?? []).flatMap((id) => index.journeyById.get(id) ?? [])}
+            names={{ places: index.placeNames, works: index.workNames }}
+            telling={byTradition.get(tellerOf(journey))!}
+            conflicts={(journey.conflictsWith ?? []).flatMap((id) => byTradition.get(tellerOf(journey))!.journeys.get(id) ?? [])}
             onSelectEvent={select}
             onSelectJourney={selectJourney}
             onPrevious={stepJourney(-1)}
@@ -370,7 +374,8 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
         )}
         {!selected && !journey && peopleOpen && (
           <PeoplePanel
-            people={data.people}
+            people={index.people}
+            personOf={({ id, teller }) => byTradition.get(teller)?.people.get(id)}
             groups={data.peopleGroups}
             followed={followed}
             journeys={journeys}

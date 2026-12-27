@@ -6,8 +6,8 @@ import styles from "./EventList.module.css";
 interface Props {
   lanes: Lane[];
   traditionNames: ReadonlyMap<string, string>;
-  /** Ids of the events that pass the filters. */
-  visible: ReadonlySet<string>;
+  /** The events that pass the filters. */
+  visible: ReadonlySet<TimelineEvent>;
   selectedId: string | null;
   onSelect: (event: TimelineEvent) => void;
 }
@@ -16,7 +16,7 @@ export function EventList({ lanes, traditionNames, visible, selectedId, onSelect
   return (
     <div className={styles.list}>
       {lanes.map((lane) => {
-        const byEra = Map.groupBy(lane.events.filter(({ event }) => visible.has(event.id)), ({ era }) => era);
+        const byEra = Map.groupBy(lane.events.filter((event) => visible.has(event)), ({ era }) => era);
         const present = lane.eras.filter(({ era }) => byEra.has(era.id));
         if (!present.length) return null;
         return (
@@ -26,7 +26,7 @@ export function EventList({ lanes, traditionNames, visible, selectedId, onSelect
               <section key={era.id} className={styles.era}>
                 <h3>{era.name}</h3>
                 <ol>
-                  {byEra.get(era.id)!.map(({ event }) => (
+                  {byEra.get(era.id)!.map((event) => (
                     <li key={event.id}>
                       <button type="button" aria-pressed={event.id === selectedId} onClick={() => onSelect(event)}>
                         <span className={styles.date}>{formatDate(event.date)}</span>

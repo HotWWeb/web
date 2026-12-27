@@ -25,8 +25,8 @@ interface Props {
   lane: Lane;
   scale: Scale;
   height: number;
-  /** Ids of the events that pass the filters. */
-  visible: ReadonlySet<string>;
+  /** The events that pass the filters. */
+  visible: ReadonlySet<TimelineEvent>;
   ranks: ReadonlyMap<string, number>;
   selectedId: string | null;
   onSelect: (event: TimelineEvent) => void;
@@ -37,7 +37,7 @@ interface Props {
 export const TimelineLane = memo(function TimelineLane(props: Props) {
   const { lane, scale, height, visible, ranks, selectedId, onSelect, onSelectEra, onZoomTo } = props;
   const { width, view } = scale;
-  const points = useMemo(() => lane.points.filter(({ event }) => visible.has(event.id)), [lane, visible]);
+  const points = useMemo(() => lane.points.filter(({ event }) => visible.has(event)), [lane, visible]);
   // Rows come from every span, so a filter does not move the ones that stay.
   const spanRows = useMemo(() => stackSpans(lane.spans), [lane]);
 
@@ -101,7 +101,7 @@ export const TimelineLane = memo(function TimelineLane(props: Props) {
       ))}
 
       {spanRows.flatMap((row, i) =>
-        row.map((span) => visible.has(span.event.id) && (
+        row.map((span) => visible.has(span.event) && (
           <SpanBar key={span.event.id} span={span} scale={scale} top={markerTop + MARKER_ROW + i * SPAN_ROW} selected={span.event.id === selectedId} onSelect={onSelect} />
         )),
       )}
