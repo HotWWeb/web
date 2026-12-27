@@ -1,0 +1,342 @@
+[
+  {
+    "id": "abraham",
+    "name": "Abraham",
+    "group": "patriarchs-and-exodus",
+    "sequence": 10,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Called by God to leave his homeland for Canaan, and honoured as the father of God's people."
+  },
+  {
+    "id": "jacob",
+    "name": "Jacob",
+    "group": "patriarchs-and-exodus",
+    "sequence": 20,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Abraham's grandson, renamed Israel, whose twelve sons gave their names to the tribes."
+  },
+  {
+    "id": "joseph-son-of-jacob",
+    "name": "Joseph, son of Jacob",
+    "group": "patriarchs-and-exodus",
+    "sequence": 30,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Sold into Egypt by his brothers, where he rose to govern the land."
+  },
+  {
+    "id": "moses",
+    "name": "Moses",
+    "group": "patriarchs-and-exodus",
+    "sequence": 40,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Led Israel out of Egypt and received the Law at Mount Sinai."
+  },
+  {
+    "id": "joshua",
+    "name": "Joshua",
+    "group": "patriarchs-and-exodus",
+    "sequence": 50,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Moses' successor, who led Israel into Canaan."
+  },
+  {
+    "id": "ruth",
+    "name": "Ruth",
+    "group": "judges-kings-and-prophets",
+    "sequence": 60,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "A Moabite widow who followed her mother-in-law to Bethlehem and became David's great-grandmother."
+  },
+  {
+    "id": "david",
+    "name": "David",
+    "group": "judges-kings-and-prophets",
+    "sequence": 70,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Shepherd, fugitive and then king, who made Jerusalem his capital."
+  },
+  {
+    "id": "elijah",
+    "name": "Elijah",
+    "group": "judges-kings-and-prophets",
+    "sequence": 80,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Prophet in the northern kingdom who opposed the worship of Baal."
+  },
+  {
+    "id": "elisha",
+    "name": "Elisha",
+    "group": "judges-kings-and-prophets",
+    "sequence": 90,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Elijah's disciple and successor."
+  },
+  {
+    "id": "jonah",
+    "name": "Jonah",
+    "group": "judges-kings-and-prophets",
+    "sequence": 100,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "The prophet sent to Nineveh who first fled the other way."
+  },
+  {
+    "id": "jeremiah",
+    "name": "Jeremiah",
+    "group": "exile-and-return",
+    "sequence": 110,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Prophet who lived through the fall of Jerusalem and was taken to Egypt."
+  },
+  {
+    "id": "ezekiel",
+    "name": "Ezekiel",
+    "group": "exile-and-return",
+    "sequence": 120,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Priest and prophet among the exiles in Babylonia."
+  },
+  {
+    "id": "daniel",
+    "name": "Daniel",
+    "group": "exile-and-return",
+    "sequence": 130,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "A young exile who served at the courts of Babylon and Persia."
+  },
+  {
+    "id": "ezra",
+    "name": "Ezra",
+    "group": "exile-and-return",
+    "sequence": 140,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Priest and scribe who led a group home from Babylon and taught the Law."
+  },
+  {
+    "id": "nehemiah",
+    "name": "Nehemiah",
+    "group": "exile-and-return",
+    "sequence": 150,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Cupbearer to the Persian king who rebuilt Jerusalem's walls."
+  },
+  {
+    "id": "peter",
+    "name": "Peter",
+    "group": "the-twelve",
+    "sequence": 160,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Simon, the fisherman Jesus named Peter, who led the apostles."
+  },
+  {
+    "id": "andrew",
+    "name": "Andrew",
+    "group": "the-twelve",
+    "sequence": 170,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Peter's brother and a former disciple of John the Baptist."
+  },
+  {
+    "id": "james-son-of-zebedee",
+    "name": "James, son of Zebedee",
+    "group": "the-twelve",
+    "sequence": 180,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Also called James the Greater, John's brother and the first of the Twelve to be martyred."
+  },
+  {
+    "id": "john",
+    "name": "John",
+    "group": "the-twelve",
+    "sequence": 190,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "James's brother, traditionally the beloved disciple and author of the fourth Gospel."
+  },
+  {
+    "id": "philip-the-apostle",
+    "name": "Philip",
+    "group": "the-twelve",
+    "sequence": 200,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "One of the Twelve, from Bethsaida. Early writers often confuse him with Philip the Evangelist."
+  },
+  {
+    "id": "bartholomew",
+    "name": "Bartholomew",
+    "group": "the-twelve",
+    "sequence": 210,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Often identified with the Nathanael of John's Gospel."
+  },
+  {
+    "id": "matthew",
+    "name": "Matthew",
+    "group": "the-twelve",
+    "sequence": 220,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "A tax collector called by Jesus, traditionally the author of the first Gospel."
+  },
+  {
+    "id": "thomas",
+    "name": "Thomas",
+    "group": "the-twelve",
+    "sequence": 230,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "The apostle who doubted and then believed, linked by tradition with Parthia and India."
+  },
+  {
+    "id": "james-son-of-alphaeus",
+    "name": "James, son of Alphaeus",
+    "group": "the-twelve",
+    "sequence": 240,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Often called James the Less. Catholic tradition has usually treated him and James, the brother of the Lord, as one man."
+  },
+  {
+    "id": "jude",
+    "name": "Jude Thaddaeus",
+    "group": "the-twelve",
+    "sequence": 250,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Called Judas, son of James, by Luke, and Thaddaeus by Mark and Matthew."
+  },
+  {
+    "id": "simon-the-zealot",
+    "name": "Simon the Zealot",
+    "group": "the-twelve",
+    "sequence": 260,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "One of the Twelve, of whom the New Testament records only his name."
+  },
+  {
+    "id": "matthias",
+    "name": "Matthias",
+    "group": "the-twelve",
+    "sequence": 270,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Chosen by lot to take the place of Judas Iscariot."
+  },
+  {
+    "id": "paul",
+    "name": "Paul",
+    "group": "early-church-figures",
+    "sequence": 280,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Saul of Tarsus, a persecutor of Christians who became the apostle to the Gentiles."
+  },
+  {
+    "id": "barnabas",
+    "name": "Barnabas",
+    "group": "early-church-figures",
+    "sequence": 290,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "A Levite from Cyprus who vouched for Paul and travelled with him."
+  },
+  {
+    "id": "mark",
+    "name": "Mark",
+    "group": "early-church-figures",
+    "sequence": 300,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "John Mark, companion of Barnabas, Paul and Peter, and traditionally the author of the second Gospel."
+  },
+  {
+    "id": "mary-magdalene",
+    "name": "Mary Magdalene",
+    "group": "early-church-figures",
+    "sequence": 310,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "The first witness of the risen Jesus."
+  },
+  {
+    "id": "mary-mother-of-jesus",
+    "name": "Mary, mother of Jesus",
+    "group": "early-church-figures",
+    "sequence": 320,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "The mother of Jesus, present with the disciples in Jerusalem after the Ascension."
+  },
+  {
+    "id": "james-brother-of-the-lord",
+    "name": "James, brother of the Lord",
+    "group": "early-church-figures",
+    "sequence": 330,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Leader of the Jerusalem church. Catholic teaching understands \"brother\" here as a close relative."
+  },
+  {
+    "id": "philip-the-evangelist",
+    "name": "Philip the Evangelist",
+    "group": "early-church-figures",
+    "sequence": 340,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "One of the Seven chosen to serve, who took the Gospel to Samaria."
+  }
+]

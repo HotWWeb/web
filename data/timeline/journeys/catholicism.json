@@ -1,0 +1,6212 @@
+[
+  {
+    "id": "abraham-ur-to-canaan",
+    "title": "From Ur to Canaan",
+    "summary": "Abraham's family leaves Ur for Haran. From there God calls him to Canaan, and famine drives him on to Egypt and back.",
+    "people": [
+      "abraham"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 10,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "call-of-abraham",
+    "stops": [
+      {
+        "place": "ur",
+        "certainty": "traditional",
+        "summary": "Abraham's father Terah sets out with the family.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 11:27–31"
+          }
+        ]
+      },
+      {
+        "place": "haran",
+        "certainty": "known",
+        "summary": "The family settles and Terah dies. God calls Abraham to go on.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 11:31–12:4"
+          }
+        ]
+      },
+      {
+        "place": "shechem",
+        "certainty": "known",
+        "summary": "God promises him the land, and he builds an altar.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 12:6–7"
+          }
+        ]
+      },
+      {
+        "place": "bethel",
+        "certainty": "known",
+        "summary": "He camps in the hills east of Bethel.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 12:8"
+          }
+        ]
+      },
+      {
+        "place": "memphis",
+        "certainty": "approximate",
+        "summary": "Famine drives him to Egypt. The text names no city.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 12:10–20"
+          }
+        ]
+      },
+      {
+        "place": "bethel",
+        "certainty": "known",
+        "summary": "He returns to his earlier camp, and Lot parts from him.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 13:1–12"
+          }
+        ]
+      },
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "summary": "He settles by the oaks of Mamre, near Hebron.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 13:18"
+          }
+        ]
+      }
+    ],
+    "note": "The site of Ur is debated. Most identify it with Tell el-Muqayyar in southern Iraq, while some prefer a place nearer Haran."
+  },
+  {
+    "id": "abraham-rescues-lot",
+    "title": "The rescue of Lot",
+    "summary": "Abraham pursues the kings who carried off his nephew Lot.",
+    "people": [
+      "abraham"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 20,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "summary": "News of Lot's capture reaches Abraham at Mamre.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 14:13"
+          }
+        ]
+      },
+      {
+        "place": "dan",
+        "certainty": "known",
+        "summary": "He pursues the raiders with 318 men.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 14:14"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "approximate",
+        "summary": "He chases them to Hobah, north of Damascus, and frees the captives.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 14:15–16"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "traditional",
+        "summary": "Melchizedek, king of Salem, blesses him.",
+        "event": "melchizedek",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 14:17–20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "abraham-in-the-south",
+    "title": "Gerar, Beer-sheba and Moriah",
+    "summary": "Abraham's later years in the south, from the birth of Isaac to his burial.",
+    "people": [
+      "abraham"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 30,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "gerar",
+        "certainty": "traditional",
+        "summary": "He stays in the land of King Abimelech.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 20:1–18"
+          }
+        ]
+      },
+      {
+        "place": "beersheba",
+        "certainty": "known",
+        "summary": "He makes a pact with Abimelech over a well.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 21:22–34"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "traditional",
+        "summary": "He is ready to offer Isaac in the land of Moriah.",
+        "event": "sacrifice-of-isaac",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 22:1–18"
+          }
+        ]
+      },
+      {
+        "place": "beersheba",
+        "certainty": "known",
+        "summary": "He returns to Beer-sheba.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 22:19"
+          }
+        ]
+      },
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "summary": "He buys the cave of Machpelah to bury Sarah, and is later buried there himself.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 23:1–20"
+          },
+          {
+            "work": "bible",
+            "ref": "Genesis 25:7–10"
+          }
+        ]
+      }
+    ],
+    "note": "2 Chronicles 3:1 identifies Moriah with the site of the Temple in Jerusalem."
+  },
+  {
+    "id": "jacob-flees-to-haran",
+    "title": "Flight to Haran",
+    "summary": "Jacob flees from his brother Esau to his uncle Laban.",
+    "people": [
+      "jacob"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1900,
+      "end": -1700
+    },
+    "sequence": 40,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "beersheba",
+        "certainty": "known",
+        "summary": "He leaves home after taking Esau's blessing.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 28:10"
+          }
+        ]
+      },
+      {
+        "place": "bethel",
+        "certainty": "known",
+        "summary": "He dreams of a stairway to heaven.",
+        "event": "jacobs-ladder",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 28:11–22"
+          }
+        ]
+      },
+      {
+        "place": "haran",
+        "certainty": "known",
+        "summary": "He works for Laban for twenty years and marries Leah and Rachel.",
+        "event": "jacob-in-haran",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 29:1–30"
+          },
+          {
+            "work": "bible",
+            "ref": "Genesis 31:38–41"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jacob-returns-to-canaan",
+    "title": "Return to Canaan",
+    "summary": "Jacob goes home with his family, meeting God and then Esau on the way.",
+    "people": [
+      "jacob"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1900,
+      "end": -1700
+    },
+    "sequence": 50,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "haran",
+        "certainty": "known",
+        "summary": "He slips away with his family and flocks.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 31:17–21"
+          }
+        ]
+      },
+      {
+        "place": "gilead",
+        "certainty": "approximate",
+        "summary": "Laban catches up with him, and they make a pact.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 31:22–32:1"
+          }
+        ]
+      },
+      {
+        "place": "mahanaim",
+        "certainty": "traditional",
+        "summary": "He is met by angels of God.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 32:2–3"
+          }
+        ]
+      },
+      {
+        "place": "penuel",
+        "certainty": "traditional",
+        "summary": "He wrestles through the night and is named Israel.",
+        "event": "jacob-named-israel",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 32:23–33"
+          }
+        ]
+      },
+      {
+        "place": "succoth",
+        "certainty": "traditional",
+        "summary": "After making peace with Esau he builds a house and shelters for his flocks.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 33:17"
+          }
+        ]
+      },
+      {
+        "place": "shechem",
+        "certainty": "known",
+        "summary": "He camps by the city and buys land.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 33:18–20"
+          }
+        ]
+      },
+      {
+        "place": "bethel",
+        "certainty": "known",
+        "summary": "He builds an altar, and God confirms the name Israel.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 35:1–15"
+          }
+        ]
+      },
+      {
+        "place": "bethlehem",
+        "certainty": "traditional",
+        "summary": "Rachel dies giving birth to Benjamin on the way to Ephrath.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 35:16–20"
+          }
+        ]
+      },
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "summary": "He reaches his father Isaac at Mamre.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 35:27–29"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jacob-goes-to-egypt",
+    "title": "Down to Egypt",
+    "summary": "In old age Jacob joins his son Joseph in Egypt. His sons carry his body home.",
+    "people": [
+      "jacob"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1750,
+      "end": -1600
+    },
+    "sequence": 60,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "jacob-family-to-egypt",
+    "stops": [
+      {
+        "place": "beersheba",
+        "certainty": "known",
+        "summary": "God tells him not to be afraid to go down to Egypt.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 46:1–7"
+          }
+        ]
+      },
+      {
+        "place": "goshen",
+        "certainty": "approximate",
+        "summary": "He is reunited with Joseph and settles in Goshen.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 46:28–47:12"
+          }
+        ]
+      },
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "summary": "His sons bury him in the cave of Machpelah.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 50:4–14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "joseph-sold-into-egypt",
+    "title": "Sold into Egypt",
+    "summary": "Sent to find his brothers, Joseph is sold to traders and taken to Egypt.",
+    "people": [
+      "joseph-son-of-jacob"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1750,
+      "end": -1600
+    },
+    "sequence": 70,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "summary": "Jacob sends him to look for his brothers.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 37:12–14"
+          }
+        ]
+      },
+      {
+        "place": "shechem",
+        "certainty": "known",
+        "summary": "He is told that they have moved on.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 37:14–17"
+          }
+        ]
+      },
+      {
+        "place": "dothan",
+        "certainty": "known",
+        "summary": "His brothers throw him into a cistern and sell him.",
+        "event": "joseph-sold",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 37:17–28"
+          }
+        ]
+      },
+      {
+        "place": "memphis",
+        "certainty": "approximate",
+        "summary": "He is enslaved and imprisoned, then set over all Egypt. The text names no city.",
+        "event": "joseph-governor",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 39:1–20"
+          },
+          {
+            "work": "bible",
+            "ref": "Genesis 41:37–46"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "joseph-buries-his-father",
+    "title": "Burying his father",
+    "summary": "Joseph leads a great procession to Canaan to bury Jacob, then goes back.",
+    "people": [
+      "joseph-son-of-jacob"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1750,
+      "end": -1600
+    },
+    "sequence": 80,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "goshen",
+        "certainty": "approximate",
+        "summary": "He asks Pharaoh for leave to go.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 50:1–9"
+          }
+        ]
+      },
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "summary": "He buries his father in the cave of Machpelah.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 50:12–13"
+          }
+        ]
+      },
+      {
+        "place": "goshen",
+        "certainty": "approximate",
+        "summary": "He returns to Egypt, where he later dies.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Genesis 50:14–26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "josephs-bones",
+    "title": "His bones carried home",
+    "summary": "Centuries after his death, Israel carries Joseph's bones out of Egypt.",
+    "people": [
+      "joseph-son-of-jacob"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1250,
+      "end": -1180
+    },
+    "sequence": 90,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "goshen",
+        "certainty": "approximate",
+        "summary": "Moses takes the bones with him, as Joseph had asked.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 13:19"
+          }
+        ]
+      },
+      {
+        "place": "shechem",
+        "certainty": "known",
+        "summary": "They are buried in the land Jacob had bought.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 24:32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moses-flees-to-midian",
+    "title": "Flight to Midian and back",
+    "summary": "Moses flees after killing an Egyptian. God calls him to go back.",
+    "people": [
+      "moses"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1330,
+      "end": -1250
+    },
+    "sequence": 100,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "goshen",
+        "certainty": "approximate",
+        "summary": "He is born to Hebrew slaves and brought up by Pharaoh's daughter.",
+        "event": "birth-of-moses",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 2:1–14"
+          }
+        ]
+      },
+      {
+        "place": "midian",
+        "certainty": "approximate",
+        "summary": "He marries Zipporah and keeps her father's sheep.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 2:15–22"
+          }
+        ]
+      },
+      {
+        "place": "mount-sinai",
+        "certainty": "traditional",
+        "summary": "God speaks to him from the burning bush.",
+        "event": "burning-bush",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 3:1–4:17"
+          }
+        ]
+      },
+      {
+        "place": "goshen",
+        "certainty": "approximate",
+        "summary": "He returns to face Pharaoh.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 4:18–31"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "moses-leads-the-exodus",
+    "title": "From Egypt to the edge of Canaan",
+    "summary": "Moses leads Israel out of Egypt and through forty years in the wilderness.",
+    "people": [
+      "moses"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1250,
+      "end": -1210
+    },
+    "sequence": 110,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "goshen",
+        "certainty": "approximate",
+        "summary": "Israel sets out from Rameses after the first Passover.",
+        "event": "first-passover",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 12:37–42"
+          },
+          {
+            "work": "bible",
+            "ref": "Numbers 33:3–5"
+          }
+        ]
+      },
+      {
+        "place": "red-sea-crossing",
+        "certainty": "traditional",
+        "summary": "The people cross the sea on dry ground.",
+        "event": "exodus-and-red-sea",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 14:1–31"
+          }
+        ]
+      },
+      {
+        "place": "marah",
+        "certainty": "traditional",
+        "summary": "Bitter water is made sweet.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 15:22–26"
+          }
+        ]
+      },
+      {
+        "place": "elim",
+        "certainty": "traditional",
+        "summary": "They camp by twelve springs and seventy palm trees.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 15:27"
+          }
+        ]
+      },
+      {
+        "place": "desert-of-sin",
+        "certainty": "approximate",
+        "summary": "God feeds them with quail and manna.",
+        "event": "manna-in-the-desert",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 16:1–36"
+          }
+        ]
+      },
+      {
+        "place": "rephidim",
+        "certainty": "traditional",
+        "summary": "Water flows from the rock, and Joshua fights Amalek.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 17:1–16"
+          }
+        ]
+      },
+      {
+        "place": "mount-sinai",
+        "certainty": "traditional",
+        "summary": "They receive the Law and stay for almost a year.",
+        "event": "ten-commandments",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Exodus 19:1–20:21"
+          },
+          {
+            "work": "bible",
+            "ref": "Numbers 10:11–12"
+          }
+        ]
+      },
+      {
+        "place": "kadesh",
+        "certainty": "known",
+        "summary": "Scouts are sent into Canaan, and the people refuse to go on.",
+        "event": "twelve-scouts",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Numbers 13:1–14:38"
+          }
+        ]
+      },
+      {
+        "place": "mount-hor",
+        "certainty": "traditional",
+        "summary": "Moses' brother Aaron dies.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Numbers 20:22–29"
+          }
+        ]
+      },
+      {
+        "place": "arabah",
+        "certainty": "approximate",
+        "summary": "Moses raises the bronze serpent on the way around Edom.",
+        "event": "bronze-serpent",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Numbers 21:4–9"
+          }
+        ]
+      },
+      {
+        "place": "plains-of-moab",
+        "certainty": "approximate",
+        "summary": "He gives his last speeches to the people.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Numbers 22:1"
+          },
+          {
+            "work": "bible",
+            "ref": "Deuteronomy 1:1–5"
+          }
+        ]
+      },
+      {
+        "place": "mount-nebo",
+        "certainty": "known",
+        "summary": "He sees the promised land and dies.",
+        "event": "death-of-moses",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Deuteronomy 34:1–8"
+          }
+        ]
+      }
+    ],
+    "note": "The route through Sinai is debated. This follows the traditional southern route. Numbers 33 lists more stops, most of them unidentified."
+  },
+  {
+    "id": "joshua-scouts-canaan",
+    "title": "Scouting Canaan",
+    "summary": "Joshua is one of twelve men sent to explore the land.",
+    "people": [
+      "joshua"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1249,
+      "end": -1249
+    },
+    "sequence": 120,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "twelve-scouts",
+    "stops": [
+      {
+        "place": "kadesh",
+        "certainty": "approximate",
+        "summary": "Moses sends the scouts from the desert of Paran.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Numbers 13:1–20"
+          }
+        ]
+      },
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "summary": "They go up through the Negeb to Hebron and cut a huge cluster of grapes nearby.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Numbers 13:21–24"
+          }
+        ]
+      },
+      {
+        "place": "kadesh",
+        "certainty": "known",
+        "summary": "They report back. Only Joshua and Caleb urge the people to go on.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Numbers 13:25–14:9"
+          }
+        ]
+      }
+    ],
+    "note": "Numbers 13:21 says that they went as far north as Lebo-hamath."
+  },
+  {
+    "id": "joshua-enters-canaan",
+    "title": "Into Canaan",
+    "summary": "Joshua leads Israel across the Jordan and through campaigns in the south and north.",
+    "people": [
+      "joshua"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1210,
+      "end": -1180
+    },
+    "sequence": 130,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "plains-of-moab",
+        "certainty": "approximate",
+        "summary": "Israel sets out from Shittim.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 2:1"
+          },
+          {
+            "work": "bible",
+            "ref": "Joshua 3:1"
+          }
+        ]
+      },
+      {
+        "place": "jordan-crossing",
+        "certainty": "approximate",
+        "summary": "The river stops, and the people cross.",
+        "event": "crossing-the-jordan",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 3:14–17"
+          }
+        ]
+      },
+      {
+        "place": "gilgal",
+        "certainty": "traditional",
+        "summary": "They set up twelve stones and keep the Passover.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 4:19–5:12"
+          }
+        ]
+      },
+      {
+        "place": "jericho",
+        "certainty": "known",
+        "summary": "The walls fall.",
+        "event": "fall-of-jericho",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 6:1–27"
+          }
+        ]
+      },
+      {
+        "place": "ai",
+        "certainty": "traditional",
+        "summary": "The city is taken at the second attempt.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 7:2–8:29"
+          }
+        ]
+      },
+      {
+        "place": "shechem",
+        "certainty": "known",
+        "summary": "Joshua builds an altar on Mount Ebal and reads out the Law.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 8:30–35"
+          }
+        ]
+      },
+      {
+        "place": "gibeon",
+        "certainty": "known",
+        "summary": "He marches through the night from Gilgal to defend the Gibeonites.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 10:1–14"
+          }
+        ]
+      },
+      {
+        "place": "lachish",
+        "certainty": "known",
+        "summary": "He takes the city during the southern campaign.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 10:31–32"
+          }
+        ]
+      },
+      {
+        "place": "hazor",
+        "certainty": "known",
+        "summary": "He burns the city after a battle at the waters of Merom.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 11:1–13"
+          }
+        ]
+      },
+      {
+        "place": "shiloh",
+        "certainty": "known",
+        "summary": "The Tent of Meeting is set up and the land is divided.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 18:1–10"
+          }
+        ]
+      },
+      {
+        "place": "shechem",
+        "certainty": "known",
+        "summary": "He renews the covenant with the tribes.",
+        "event": "covenant-at-shechem",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 24:1–28"
+          }
+        ]
+      },
+      {
+        "place": "timnath-serah",
+        "certainty": "traditional",
+        "summary": "He dies and is buried on his own land.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Joshua 24:29–30"
+          }
+        ]
+      }
+    ],
+    "note": "Archaeologists disagree about how closely this account matches the evidence, above all at Jericho and Ai."
+  },
+  {
+    "id": "ruth-goes-to-bethlehem",
+    "title": "From Moab to Bethlehem",
+    "summary": "Widowed in Moab, Ruth goes with Naomi to Bethlehem.",
+    "people": [
+      "ruth"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -1100,
+      "end": -1100
+    },
+    "sequence": 140,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "ruth",
+    "stops": [
+      {
+        "place": "moab",
+        "certainty": "approximate",
+        "summary": "Ruth refuses to leave Naomi: \"Wherever you go I will go.\"",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Ruth 1:1–18"
+          }
+        ]
+      },
+      {
+        "place": "bethlehem",
+        "certainty": "known",
+        "summary": "She gleans in the fields of Boaz, marries him and has a son, Obed.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Ruth 1:19–2:3"
+          },
+          {
+            "work": "bible",
+            "ref": "Ruth 4:13–17"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "david-the-fugitive",
+    "title": "Hunted by Saul",
+    "summary": "David flees from King Saul through Judah, Moab and Philistia.",
+    "people": [
+      "david"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -1020,
+      "end": -1010
+    },
+    "sequence": 150,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "gibeah",
+        "certainty": "known",
+        "summary": "Saul tries to kill him.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 19:1–17"
+          }
+        ]
+      },
+      {
+        "place": "ramah",
+        "certainty": "traditional",
+        "summary": "He takes refuge with Samuel.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 19:18–24"
+          }
+        ]
+      },
+      {
+        "place": "nob",
+        "certainty": "traditional",
+        "summary": "The priest gives him holy bread and Goliath's sword.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 21:2–10"
+          }
+        ]
+      },
+      {
+        "place": "gath",
+        "certainty": "known",
+        "summary": "He feigns madness before the Philistine king.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 21:11–16"
+          }
+        ]
+      },
+      {
+        "place": "adullam",
+        "certainty": "known",
+        "summary": "Outcasts gather round him at a cave.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 22:1–2"
+          }
+        ]
+      },
+      {
+        "place": "moab",
+        "certainty": "approximate",
+        "summary": "He leaves his parents with the king of Moab.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 22:3–4"
+          }
+        ]
+      },
+      {
+        "place": "keilah",
+        "certainty": "known",
+        "summary": "He saves the town from the Philistines.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 23:1–13"
+          }
+        ]
+      },
+      {
+        "place": "ziph",
+        "certainty": "known",
+        "summary": "He hides in the wilderness, and Jonathan visits him.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 23:14–24"
+          }
+        ]
+      },
+      {
+        "place": "en-gedi",
+        "certainty": "known",
+        "summary": "He spares Saul's life in a cave.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 24:1–23"
+          }
+        ]
+      },
+      {
+        "place": "maon",
+        "certainty": "known",
+        "summary": "He meets Abigail, whom he later marries.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 25:2–42"
+          }
+        ]
+      },
+      {
+        "place": "gath",
+        "certainty": "known",
+        "summary": "He goes over to the Philistines with six hundred men.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 27:1–4"
+          }
+        ]
+      },
+      {
+        "place": "ziklag",
+        "certainty": "traditional",
+        "summary": "The town is given to him as a base.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Samuel 27:5–7"
+          },
+          {
+            "work": "bible",
+            "ref": "1 Samuel 30:1–31"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "david-becomes-king",
+    "title": "From Ziklag to Jerusalem",
+    "summary": "After Saul's death David is made king, first of Judah and then of all Israel.",
+    "people": [
+      "david"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -1010,
+      "end": -1003
+    },
+    "sequence": 160,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "ziklag",
+        "certainty": "traditional",
+        "summary": "He hears that Saul and Jonathan are dead.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Samuel 1:1–12"
+          }
+        ]
+      },
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "summary": "He is anointed king of Judah and reigns there for seven and a half years.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Samuel 2:1–4"
+          },
+          {
+            "work": "bible",
+            "ref": "2 Samuel 5:1–5"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He takes the city and makes it his capital.",
+        "event": "jerusalem-captured",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Samuel 5:6–10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "david-flees-absalom",
+    "title": "Flight from Absalom",
+    "summary": "David leaves Jerusalem when his son Absalom rebels, and returns after Absalom's death.",
+    "people": [
+      "david"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -977,
+      "end": -977
+    },
+    "sequence": 170,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "absaloms-revolt",
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He leaves the city with his household.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Samuel 15:13–17"
+          }
+        ]
+      },
+      {
+        "place": "mount-of-olives",
+        "certainty": "known",
+        "summary": "He climbs the hill weeping and barefoot.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Samuel 15:30–32"
+          }
+        ]
+      },
+      {
+        "place": "jordan-crossing",
+        "certainty": "approximate",
+        "summary": "He crosses the river by night.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Samuel 17:21–22"
+          }
+        ]
+      },
+      {
+        "place": "mahanaim",
+        "certainty": "traditional",
+        "summary": "He waits there while his army defeats Absalom.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Samuel 17:24–18:5"
+          }
+        ]
+      },
+      {
+        "place": "gilgal",
+        "certainty": "traditional",
+        "summary": "The men of Judah meet him as he crosses back.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Samuel 19:16–41"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He returns to his house.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Samuel 20:1–3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elijah-against-ahab",
+    "title": "From Cherith to Horeb",
+    "summary": "Elijah hides during a drought, confronts the prophets of Baal and flees to the mountain of God.",
+    "people": [
+      "elijah"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -870,
+      "end": -853
+    },
+    "sequence": 180,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "cherith",
+        "certainty": "approximate",
+        "summary": "Ravens feed him by a stream east of the Jordan.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Kings 17:2–7"
+          }
+        ]
+      },
+      {
+        "place": "zarephath",
+        "certainty": "known",
+        "summary": "He stays with a widow and raises her son.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Kings 17:8–24"
+          }
+        ]
+      },
+      {
+        "place": "mount-carmel",
+        "certainty": "known",
+        "summary": "Fire from heaven consumes his offering.",
+        "event": "elijah-at-carmel",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Kings 18:19–40"
+          }
+        ]
+      },
+      {
+        "place": "jezreel",
+        "certainty": "known",
+        "summary": "He runs ahead of Ahab's chariot in the rain.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Kings 18:41–46"
+          }
+        ]
+      },
+      {
+        "place": "beersheba",
+        "certainty": "known",
+        "summary": "Jezebel threatens him, and he flees south.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Kings 19:1–3"
+          }
+        ]
+      },
+      {
+        "place": "mount-sinai",
+        "certainty": "traditional",
+        "summary": "At Horeb he meets God in a quiet sound.",
+        "event": "elijah-at-horeb",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Kings 19:4–18"
+          }
+        ]
+      },
+      {
+        "place": "abel-meholah",
+        "certainty": "approximate",
+        "summary": "He calls Elisha to follow him.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Kings 19:16–21"
+          }
+        ]
+      },
+      {
+        "place": "jezreel",
+        "certainty": "known",
+        "summary": "He confronts Ahab in Naboth's vineyard.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Kings 21:1–24"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elijahs-last-journey",
+    "title": "Elijah's last journey",
+    "summary": "Elisha refuses to leave Elijah as he travels to the Jordan for the last time.",
+    "people": [
+      "elijah",
+      "elisha"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -850,
+      "end": -850
+    },
+    "sequence": 190,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "elijah-taken-up",
+    "stops": [
+      {
+        "place": "gilgal",
+        "certainty": "traditional",
+        "summary": "They set out together.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 2:1"
+          }
+        ]
+      },
+      {
+        "place": "bethel",
+        "certainty": "known",
+        "summary": "The prophets there tell Elisha what will happen.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 2:2–3"
+          }
+        ]
+      },
+      {
+        "place": "jericho",
+        "certainty": "known",
+        "summary": "The prophets there say the same.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 2:4–5"
+          }
+        ]
+      },
+      {
+        "place": "jordan-crossing",
+        "certainty": "approximate",
+        "summary": "They cross, and Elijah is taken up in a whirlwind.",
+        "event": "elijah-taken-up",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 2:6–14"
+          }
+        ]
+      }
+    ],
+    "note": "The Gilgal in this story may be a different place, north of Bethel."
+  },
+  {
+    "id": "elisha-the-prophet",
+    "title": "Elisha's ministry",
+    "summary": "Elisha takes up Elijah's work, travelling through Israel and as far as Damascus.",
+    "people": [
+      "elisha"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -850,
+      "end": -797
+    },
+    "sequence": 200,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "ministry-of-elisha",
+    "stops": [
+      {
+        "place": "jericho",
+        "certainty": "known",
+        "summary": "He makes the city's water wholesome.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 2:15–22"
+          }
+        ]
+      },
+      {
+        "place": "bethel",
+        "certainty": "known",
+        "summary": "Boys jeer at him on the road.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 2:23–24"
+          }
+        ]
+      },
+      {
+        "place": "mount-carmel",
+        "certainty": "known",
+        "summary": "He goes on to Mount Carmel, and from there to Samaria.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 2:25"
+          }
+        ]
+      },
+      {
+        "place": "samaria",
+        "certainty": "known",
+        "summary": "He often stays in the capital.",
+        "event": "ministry-of-elisha",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 2:25"
+          },
+          {
+            "work": "bible",
+            "ref": "2 Kings 6:24–7:2"
+          }
+        ]
+      },
+      {
+        "place": "shunem",
+        "certainty": "known",
+        "summary": "He raises the son of a woman who gives him lodging.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 4:8–37"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "summary": "He tells Hazael that he will be king of Aram.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 8:7–15"
+          }
+        ]
+      }
+    ],
+    "note": "The stories are not all in time order, so the order of the later stops is uncertain."
+  },
+  {
+    "id": "jonah-goes-to-nineveh",
+    "title": "The long way to Nineveh",
+    "summary": "Told to go to Nineveh, Jonah takes a ship in the opposite direction before he obeys.",
+    "people": [
+      "jonah"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -780,
+      "end": -750
+    },
+    "sequence": 210,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "jonah",
+    "stops": [
+      {
+        "place": "gath-hepher",
+        "certainty": "known",
+        "summary": "His home town, named in the Books of Kings.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 14:25"
+          }
+        ]
+      },
+      {
+        "place": "joppa",
+        "certainty": "known",
+        "summary": "He boards a ship for Tarshish. After a storm he is swallowed by a great fish and brought back to land.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Jonah 1:1–2:11"
+          }
+        ]
+      },
+      {
+        "place": "nineveh",
+        "certainty": "known",
+        "summary": "The city repents at his preaching.",
+        "event": "jonah",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Jonah 3:1–4:11"
+          }
+        ]
+      }
+    ],
+    "note": "Tarshish was probably far to the west, perhaps in Spain, but Jonah never arrived. The text does not say where he came ashore. Many scholars, Catholics included, read the book as a parable."
+  },
+  {
+    "id": "jeremiah-in-jerusalem",
+    "title": "Prophet in Jerusalem",
+    "summary": "Jeremiah leaves his village to warn Jerusalem of the disaster to come.",
+    "people": [
+      "jeremiah"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -627,
+      "end": -587
+    },
+    "sequence": 220,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "anathoth",
+        "certainty": "known",
+        "summary": "God calls him while he is still young.",
+        "event": "call-of-jeremiah",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Jeremiah 1:1–10"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He preaches in the Temple, is imprisoned and sees the city fall.",
+        "event": "fall-of-jerusalem",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Jeremiah 26:1–19"
+          },
+          {
+            "work": "bible",
+            "ref": "Jeremiah 38:1–28"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jeremiah-taken-to-egypt",
+    "title": "Taken to Egypt",
+    "summary": "After the fall of Jerusalem the survivors flee to Egypt and take Jeremiah with them.",
+    "people": [
+      "jeremiah"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -587,
+      "end": -582
+    },
+    "sequence": 230,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "ramah",
+        "certainty": "traditional",
+        "summary": "The Babylonians free him from a line of captives.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Jeremiah 40:1–5"
+          }
+        ]
+      },
+      {
+        "place": "mizpah",
+        "certainty": "known",
+        "summary": "He joins the governor Gedaliah.",
+        "event": "gedaliah-murdered",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Jeremiah 40:6"
+          }
+        ]
+      },
+      {
+        "place": "bethlehem",
+        "certainty": "approximate",
+        "summary": "The survivors stop nearby. He warns them not to go to Egypt.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Jeremiah 41:17–42:22"
+          }
+        ]
+      },
+      {
+        "place": "tahpanhes",
+        "certainty": "known",
+        "summary": "He is taken there and goes on prophesying.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Jeremiah 43:4–13"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ezekiel-into-exile",
+    "title": "Into exile",
+    "summary": "Ezekiel is deported with King Jehoiachin and becomes a prophet in Babylonia.",
+    "people": [
+      "ezekiel"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -597,
+      "end": -571
+    },
+    "sequence": 240,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": -597,
+          "end": -597
+        },
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "chebar",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": -593,
+          "end": -571
+        },
+        "summary": "He sees visions of God by the river Chebar and lives among the exiles.",
+        "event": "call-of-ezekiel",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Ezekiel 1:1–3"
+          },
+          {
+            "work": "bible",
+            "ref": "Ezekiel 3:15"
+          }
+        ]
+      }
+    ],
+    "note": "In Ezekiel 8:3 he is carried to Jerusalem in a vision, which is not shown as a journey."
+  },
+  {
+    "id": "daniel-in-babylon",
+    "title": "At foreign courts",
+    "summary": "Daniel is taken to Babylon as a young man and serves its kings.",
+    "people": [
+      "daniel"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -605,
+      "end": -530
+    },
+    "sequence": 250,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He is taken away with other young nobles.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Daniel 1:1–6"
+          }
+        ]
+      },
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "summary": "He interprets dreams and survives the lions' den.",
+        "event": "daniel-lions-den",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Daniel 2:24–49"
+          },
+          {
+            "work": "bible",
+            "ref": "Daniel 6:2–29"
+          }
+        ]
+      },
+      {
+        "place": "susa",
+        "certainty": "known",
+        "summary": "He finds himself there in a vision.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Daniel 8:1–2"
+          }
+        ]
+      }
+    ],
+    "note": "Most scholars date the book to the second century BC and read these stories as teaching rather than history. Daniel 8 may mean that he was in Susa only in his vision."
+  },
+  {
+    "id": "ezra-goes-to-jerusalem",
+    "title": "Return to Jerusalem",
+    "summary": "Ezra leads a group of exiles home with gifts for the Temple.",
+    "people": [
+      "ezra"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -458,
+      "end": -458
+    },
+    "sequence": 260,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "ezra-returns",
+    "stops": [
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "summary": "King Artaxerxes gives him leave to go.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Ezra 7:1–28"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He arrives after a journey of four months.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Ezra 7:8–9"
+          },
+          {
+            "work": "bible",
+            "ref": "Ezra 8:31–36"
+          }
+        ]
+      }
+    ],
+    "note": "The group gathered at the river Ahava, which has not been identified. Some scholars place this journey in 398 BC."
+  },
+  {
+    "id": "nehemiah-goes-to-jerusalem",
+    "title": "To Jerusalem and back",
+    "summary": "Nehemiah leaves the Persian court to rebuild Jerusalem's walls, and later comes back a second time.",
+    "people": [
+      "nehemiah"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -445,
+      "end": -430
+    },
+    "sequence": 270,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "susa",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -445,
+          "end": -445
+        },
+        "summary": "He asks the king to let him go.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Nehemiah 1:1–2:8"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -445,
+          "end": -433
+        },
+        "summary": "He inspects the ruined walls and has them rebuilt.",
+        "event": "nehemiah-rebuilds-walls",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Nehemiah 2:11–18"
+          },
+          {
+            "work": "bible",
+            "ref": "Nehemiah 6:15"
+          }
+        ]
+      },
+      {
+        "place": "babylon",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": -433,
+          "end": -433
+        },
+        "summary": "He goes back to the king, whom the text calls king of Babylon.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Nehemiah 13:6"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -432,
+          "end": -430
+        },
+        "summary": "He returns and corrects abuses.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Nehemiah 13:7–31"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eleven-after-the-resurrection",
+    "title": "From the Resurrection to Pentecost",
+    "summary": "The remaining eleven apostles meet the risen Jesus in Jerusalem and Galilee, and wait in Jerusalem for the Holy Spirit.",
+    "people": [
+      "peter",
+      "andrew",
+      "james-son-of-zebedee",
+      "john",
+      "philip-the-apostle",
+      "bartholomew",
+      "matthew",
+      "thomas",
+      "james-son-of-alphaeus",
+      "jude",
+      "simon-the-zealot"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 280,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later.",
+        "event": "doubting-thomas",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "John 20:19–29"
+          }
+        ]
+      },
+      {
+        "place": "galilee",
+        "certainty": "approximate",
+        "summary": "He meets them on a mountain and sends them to all nations.",
+        "event": "great-commission",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Matthew 28:16–20"
+          }
+        ]
+      },
+      {
+        "place": "mount-of-olives",
+        "certainty": "known",
+        "summary": "They see him taken up to heaven.",
+        "event": "ascension",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 1:6–12"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "They wait in prayer, and the Holy Spirit comes upon them.",
+        "event": "pentecost",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 1:12–14"
+          },
+          {
+            "work": "bible",
+            "ref": "Acts 2:1–13"
+          }
+        ]
+      }
+    ],
+    "note": "The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered."
+  },
+  {
+    "id": "peter-and-john-in-samaria",
+    "title": "Peter and John in Samaria",
+    "summary": "The apostles send Peter and John to the new believers in Samaria.",
+    "people": [
+      "peter",
+      "john"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 33,
+      "end": 36
+    },
+    "sequence": 290,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "The apostles hear that Samaria has accepted the word of God.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 8:14"
+          }
+        ]
+      },
+      {
+        "place": "samaria",
+        "certainty": "approximate",
+        "summary": "They lay hands on the believers, who receive the Holy Spirit.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 8:15–24"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "They preach in Samaritan villages on the way back.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 8:25"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peter-on-the-coast",
+    "title": "Lydda, Joppa and Caesarea",
+    "summary": "Peter travels to the coast, where he baptises the first Gentile household in Acts.",
+    "people": [
+      "peter"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 35,
+      "end": 41
+    },
+    "sequence": 300,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "lydda",
+        "certainty": "known",
+        "summary": "He heals Aeneas.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 9:32–35"
+          }
+        ]
+      },
+      {
+        "place": "joppa",
+        "certainty": "known",
+        "summary": "He raises Tabitha and sees a vision of clean and unclean animals.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 9:36–43"
+          },
+          {
+            "work": "bible",
+            "ref": "Acts 10:9–23"
+          }
+        ]
+      },
+      {
+        "place": "caesarea",
+        "certainty": "known",
+        "summary": "He baptises the centurion Cornelius and his household.",
+        "event": "cornelius-baptised",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 10:24–48"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He explains himself to the believers there.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 11:1–18"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "peter-leaves-jerusalem",
+    "title": "Prison, the council and Antioch",
+    "summary": "Peter escapes from prison, speaks at the council and clashes with Paul at Antioch.",
+    "people": [
+      "peter"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 41,
+      "end": 50
+    },
+    "sequence": 310,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 41,
+          "end": 44
+        },
+        "summary": "An angel frees him from Herod Agrippa's prison. He leaves for \"another place\", which Acts does not name.",
+        "event": "james-killed-peter-freed",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 12:1–17"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 49,
+          "end": 50
+        },
+        "summary": "He speaks for the Gentile believers at the council.",
+        "event": "council-of-jerusalem",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:6–11"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 48,
+          "end": 50
+        },
+        "summary": "Paul rebukes him for no longer eating with Gentiles.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Galatians 2:11–14"
+          }
+        ]
+      }
+    ],
+    "note": "Scholars disagree about whether the quarrel at Antioch came before or after the council."
+  },
+  {
+    "id": "peter-to-rome",
+    "title": "To Rome",
+    "summary": "Early Christian writers connect Peter with Antioch and Corinth, and place his death in Rome.",
+    "people": [
+      "peter"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 42,
+      "end": 67
+    },
+    "sequence": 320,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "Eusebius counts Ignatius as the second bishop after Peter.",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "3.36"
+          }
+        ]
+      },
+      {
+        "place": "corinth",
+        "certainty": "known",
+        "summary": "Bishop Dionysius of Corinth, writing around 170, says that Peter and Paul both taught there.",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "2.25"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "traditional",
+          "start": 64,
+          "end": 67
+        },
+        "summary": "He preaches in the city and is crucified under Nero.",
+        "event": "martyrdom-of-peter",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "2.14"
+          },
+          {
+            "work": "church-history",
+            "ref": "2.25"
+          },
+          {
+            "work": "bible",
+            "ref": "1 Peter 5:13"
+          }
+        ]
+      }
+    ],
+    "note": "Eusebius has Peter reach Rome under Claudius (41–54). Many historians think that he came later, partly because Paul's letter to Rome does not mention him. The \"Babylon\" of 1 Peter 5:13 is usually read as Rome. Eusebius (3.1) also says that he preached in Pontus, Galatia, Bithynia, Cappadocia and Asia."
+  },
+  {
+    "id": "andrew-in-scythia",
+    "title": "Scythia",
+    "summary": "The oldest tradition gives Andrew Scythia, north of the Black Sea, as his mission field.",
+    "people": [
+      "andrew"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 60
+    },
+    "sequence": 330,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "scythia",
+        "certainty": "approximate",
+        "summary": "He preaches to the Scythians.",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "3.1"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "andrew-to-patras"
+    ],
+    "note": "Eusebius appears to take this from Origen, who died around 253. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "andrew-to-patras",
+    "title": "Black Sea to Patras",
+    "summary": "The Acts of Andrew take him from the Black Sea through Thrace and Macedonia to his death in Greece.",
+    "people": [
+      "andrew"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 60
+    },
+    "sequence": 340,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "sinope",
+        "certainty": "known",
+        "summary": "He heals a family in the city.",
+        "sources": [
+          {
+            "work": "acts-of-andrew",
+            "ref": "summary by Gregory of Tours, 5"
+          }
+        ]
+      },
+      {
+        "place": "nicaea",
+        "certainty": "known",
+        "summary": "He drives out demons that attack travellers.",
+        "sources": [
+          {
+            "work": "acts-of-andrew",
+            "ref": "summary by Gregory of Tours, 6"
+          }
+        ]
+      },
+      {
+        "place": "nicomedia",
+        "certainty": "known",
+        "summary": "He raises a dead man at the city gate.",
+        "sources": [
+          {
+            "work": "acts-of-andrew",
+            "ref": "summary by Gregory of Tours, 7"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He calms a storm on the voyage there.",
+        "sources": [
+          {
+            "work": "acts-of-andrew",
+            "ref": "summary by Gregory of Tours, 8"
+          }
+        ]
+      },
+      {
+        "place": "perinthus",
+        "certainty": "known",
+        "summary": "He finds a ship for Macedonia.",
+        "sources": [
+          {
+            "work": "acts-of-andrew",
+            "ref": "summary by Gregory of Tours, 10"
+          }
+        ]
+      },
+      {
+        "place": "philippi",
+        "certainty": "known",
+        "summary": "He teaches and heals in the city.",
+        "sources": [
+          {
+            "work": "acts-of-andrew",
+            "ref": "summary by Gregory of Tours, 11"
+          }
+        ]
+      },
+      {
+        "place": "thessalonica",
+        "certainty": "known",
+        "summary": "He preaches and is brought before the governor.",
+        "sources": [
+          {
+            "work": "acts-of-andrew",
+            "ref": "summary by Gregory of Tours, 13–18"
+          }
+        ]
+      },
+      {
+        "place": "patras",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "traditional",
+          "start": 60,
+          "end": 60
+        },
+        "summary": "He is crucified by the governor Aegeates.",
+        "sources": [
+          {
+            "work": "acts-of-andrew",
+            "ref": "summary by Gregory of Tours, 22–36"
+          },
+          {
+            "work": "pseudo-hippolytus",
+            "ref": "2"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "andrew-in-scythia",
+      "andrew-to-kyiv"
+    ],
+    "note": "The Acts of Andrew are legendary, and Eusebius rejected them (3.25). The text survives only in part, so this route follows a summary made by Gregory of Tours in the sixth century. The X-shaped cross is a medieval addition. The usual date of his death, AD 60, is a later tradition."
+  },
+  {
+    "id": "andrew-to-kyiv",
+    "title": "Up the Dnieper to Kyiv and Novgorod",
+    "summary": "A twelfth-century chronicle from Kyiv sends Andrew north through the lands of the Rus.",
+    "people": [
+      "andrew"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 60
+    },
+    "sequence": 350,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "sinope",
+        "certainty": "known",
+        "summary": "He teaches in the city.",
+        "sources": [
+          {
+            "work": "primary-chronicle",
+            "ref": "introduction"
+          }
+        ]
+      },
+      {
+        "place": "chersonesus",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He learns that the mouth of the Dnieper is near.",
+        "sources": [
+          {
+            "work": "primary-chronicle",
+            "ref": "introduction"
+          }
+        ]
+      },
+      {
+        "place": "kyiv",
+        "certainty": "known",
+        "summary": "He blesses the hills and foretells a great city.",
+        "sources": [
+          {
+            "work": "primary-chronicle",
+            "ref": "introduction"
+          }
+        ]
+      },
+      {
+        "place": "novgorod",
+        "certainty": "known",
+        "summary": "He is amazed by the bath houses.",
+        "sources": [
+          {
+            "work": "primary-chronicle",
+            "ref": "introduction"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He goes on to Rome and tells what he has seen.",
+        "sources": [
+          {
+            "work": "primary-chronicle",
+            "ref": "introduction"
+          }
+        ]
+      },
+      {
+        "place": "sinope",
+        "certainty": "known",
+        "summary": "He returns to Sinope.",
+        "sources": [
+          {
+            "work": "primary-chronicle",
+            "ref": "introduction"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "andrew-to-patras"
+    ],
+    "note": "No earlier source supports this journey, and neither city existed in his day. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "james-son-of-zebedee-martyred",
+    "title": "Martyrdom in Jerusalem",
+    "summary": "James is the first of the Twelve to be martyred, and the only one whose death the New Testament records.",
+    "people": [
+      "james-son-of-zebedee"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 41,
+      "end": 44
+    },
+    "sequence": 360,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "Herod Agrippa I has him killed with a sword.",
+        "event": "james-killed-peter-freed",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 12:1–2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "james-in-spain",
+    "title": "Mission to Spain",
+    "summary": "Spanish tradition says that James preached in Spain before his death in Jerusalem.",
+    "people": [
+      "james-son-of-zebedee"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 44
+    },
+    "sequence": 370,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "zaragoza",
+        "certainty": "traditional",
+        "date": {
+          "precision": "traditional",
+          "start": 40,
+          "end": 40
+        },
+        "summary": "Mary appears to him on a pillar by the river Ebro.",
+        "sources": [
+          {
+            "work": "our-lady-of-the-pillar",
+            "ref": "foundation story"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 41,
+          "end": 44
+        },
+        "summary": "He returns to Judea and is martyred.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 12:1–2"
+          },
+          {
+            "work": "historia-compostelana",
+            "ref": "1.1"
+          }
+        ]
+      }
+    ],
+    "note": "The claim that he preached in Spain first appears in Latin lists of the apostles from around 600. Few historians accept it, since his death came so early."
+  },
+  {
+    "id": "james-body-to-galicia",
+    "title": "His body carried to Galicia",
+    "summary": "According to legend his disciples bring his body by boat to north-western Spain.",
+    "people": [
+      "james-son-of-zebedee"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 44,
+      "end": 44
+    },
+    "sequence": 380,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "His disciples take his body after his execution.",
+        "sources": [
+          {
+            "work": "historia-compostelana",
+            "ref": "1.1"
+          }
+        ]
+      },
+      {
+        "place": "iria-flavia",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "The boat comes ashore in Galicia.",
+        "sources": [
+          {
+            "work": "historia-compostelana",
+            "ref": "1.1"
+          }
+        ]
+      },
+      {
+        "place": "santiago-de-compostela",
+        "certainty": "known",
+        "summary": "He is buried inland, where a tomb said to be his was found in the ninth century.",
+        "sources": [
+          {
+            "work": "historia-compostelana",
+            "ref": "1.1–1.2"
+          }
+        ]
+      }
+    ],
+    "note": "The legend grew after the tomb was found. The site became one of the great pilgrim shrines of the Christian world."
+  },
+  {
+    "id": "john-in-ephesus",
+    "title": "Ephesus, Rome and Patmos",
+    "summary": "Early writers say that John lived at Ephesus, was exiled to Patmos and returned to die in old age.",
+    "people": [
+      "john"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 50,
+      "end": 100
+    },
+    "sequence": 390,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "summary": "He leads the churches of Asia.",
+        "sources": [
+          {
+            "work": "against-heresies",
+            "ref": "3.1.1"
+          },
+          {
+            "work": "church-history",
+            "ref": "3.1"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He is plunged into boiling oil and comes out unharmed.",
+        "sources": [
+          {
+            "work": "prescription-against-heretics",
+            "ref": "36"
+          }
+        ]
+      },
+      {
+        "place": "patmos",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 95,
+          "end": 95
+        },
+        "summary": "He is exiled to the island, where he sees his visions.",
+        "event": "book-of-revelation",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Revelation 1:9"
+          },
+          {
+            "work": "church-history",
+            "ref": "3.18"
+          }
+        ]
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "traditional",
+          "start": 96,
+          "end": 100
+        },
+        "summary": "He returns after Domitian's death and lives on into the reign of Trajan.",
+        "event": "death-of-john",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "3.23"
+          },
+          {
+            "work": "against-heresies",
+            "ref": "3.3.4"
+          }
+        ]
+      }
+    ],
+    "note": "Only Tertullian, writing around 200, tells the story of the oil. Some scholars think that the John of Ephesus or of Patmos was a different man from the apostle."
+  },
+  {
+    "id": "philip-to-hierapolis",
+    "title": "To Hierapolis",
+    "summary": "Philip is said to have ended his life at Hierapolis in Asia Minor, where his daughters also lived.",
+    "people": [
+      "philip-the-apostle"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 80
+    },
+    "sequence": 400,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "hierapolis",
+        "certainty": "known",
+        "summary": "He is buried there with two of his daughters, according to Bishop Polycrates of Ephesus around 190.",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "3.31"
+          }
+        ]
+      }
+    ],
+    "note": "Early writers mix up this Philip with Philip the Evangelist, who also had daughters (Acts 21:8–9). Later accounts say that he was crucified there. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "philip-in-the-acts-of-philip",
+    "title": "Greece and Phrygia",
+    "summary": "The legendary Acts of Philip send him through Greece before his martyrdom.",
+    "people": [
+      "philip-the-apostle"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 80
+    },
+    "sequence": 410,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "athens",
+        "certainty": "known",
+        "summary": "He debates with philosophers.",
+        "sources": [
+          {
+            "work": "acts-of-philip",
+            "ref": "2"
+          }
+        ]
+      },
+      {
+        "place": "hierapolis",
+        "certainty": "known",
+        "summary": "He preaches with his sister Mariamne and Bartholomew, and is crucified upside down.",
+        "sources": [
+          {
+            "work": "acts-of-philip",
+            "ref": "martyrdom"
+          },
+          {
+            "work": "pseudo-hippolytus",
+            "ref": "5"
+          }
+        ]
+      }
+    ],
+    "note": "Written in the fourth century or later. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "bartholomew-to-india",
+    "title": "India",
+    "summary": "A visitor to \"India\" in the late second century is said to have found Christians who owed their faith to Bartholomew.",
+    "people": [
+      "bartholomew"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 70
+    },
+    "sequence": 420,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "western-india",
+        "certainty": "approximate",
+        "summary": "He leaves the people a copy of Matthew's Gospel in Hebrew.",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "5.10"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "bartholomew-to-armenia"
+    ],
+    "note": "Ancient writers used \"India\" loosely, and many scholars think that Ethiopia or southern Arabia is meant. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "bartholomew-to-armenia",
+    "title": "Armenia",
+    "summary": "Later tradition says that Bartholomew was martyred in Armenia, where he is honoured as a founder of the Church.",
+    "people": [
+      "bartholomew"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 70
+    },
+    "sequence": 430,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "albanopolis",
+        "certainty": "traditional",
+        "summary": "He is put to death, by some accounts flayed alive.",
+        "sources": [
+          {
+            "work": "breviary-of-the-apostles",
+            "ref": "Bartholomew"
+          },
+          {
+            "work": "history-of-the-armenians",
+            "ref": "2.34"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "bartholomew-to-india"
+    ],
+    "note": "The sources call the city Albanopolis, Allanum or Arebanus, and it has not been identified. The point marks the ruined monastery of Saint Bartholomew in eastern Turkey, built where tradition places his death. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "matthew-in-judea",
+    "title": "Among his own people",
+    "summary": "Early writers say that Matthew first preached to his fellow Jews and wrote his Gospel for them.",
+    "people": [
+      "matthew"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 30,
+      "end": 45
+    },
+    "sequence": 440,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "approximate",
+        "summary": "He writes a Gospel in the language of the Hebrews before leaving for other peoples.",
+        "sources": [
+          {
+            "work": "against-heresies",
+            "ref": "3.1.1"
+          },
+          {
+            "work": "church-history",
+            "ref": "3.24"
+          }
+        ]
+      }
+    ],
+    "note": "The sources do not name a town. Most modern scholars think that the Gospel of Matthew was written in Greek, and later. One early writer, Heracleon, implies that Matthew was not martyred."
+  },
+  {
+    "id": "matthew-to-ethiopia",
+    "title": "Ethiopia",
+    "summary": "By the fifth century writers name Ethiopia as Matthew's mission field.",
+    "people": [
+      "matthew"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 45,
+      "end": 70
+    },
+    "sequence": 450,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "ethiopia",
+        "certainty": "approximate",
+        "summary": "He preaches and, in the Roman tradition, is martyred there.",
+        "sources": [
+          {
+            "work": "socrates-church-history",
+            "ref": "1.19"
+          },
+          {
+            "work": "roman-martyrology",
+            "ref": "21 September"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "matthew-to-parthia"
+    ],
+    "note": "Some think that a different Ethiopia, near the Caspian Sea, was meant. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "matthew-to-parthia",
+    "title": "Parthia",
+    "summary": "Other lists of the apostles say that Matthew died in Parthia.",
+    "people": [
+      "matthew"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 45,
+      "end": 70
+    },
+    "sequence": 460,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He publishes his Gospel there.",
+        "sources": [
+          {
+            "work": "pseudo-hippolytus",
+            "ref": "7"
+          }
+        ]
+      },
+      {
+        "place": "parthia",
+        "certainty": "approximate",
+        "summary": "He dies at Hierees, a town that has not been identified.",
+        "sources": [
+          {
+            "work": "pseudo-hippolytus",
+            "ref": "7"
+          },
+          {
+            "work": "breviary-of-the-apostles",
+            "ref": "Matthew"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "matthew-to-ethiopia"
+    ],
+    "note": "The Breviary of the Apostles adds that he preached in Macedonia. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "thomas-to-parthia",
+    "title": "Parthia",
+    "summary": "The oldest tradition gives Thomas Parthia, the empire east of the Euphrates.",
+    "people": [
+      "thomas"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 72
+    },
+    "sequence": 470,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "parthia",
+        "certainty": "approximate",
+        "summary": "He preaches to the Parthians.",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "3.1"
+          }
+        ]
+      }
+    ],
+    "note": "Parthian princes also ruled in north-west India at this time, so this may fit with the Indian traditions. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "thomas-in-the-acts-of-thomas",
+    "title": "India and King Gondophares",
+    "summary": "The Acts of Thomas say that he was sold as a carpenter to an Indian merchant and came to the court of King Gondophares.",
+    "people": [
+      "thomas"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 72
+    },
+    "sequence": 480,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "India falls to him by lot. He refuses to go, and Jesus sells him to the merchant Habban.",
+        "sources": [
+          {
+            "work": "acts-of-thomas",
+            "ref": "1–2"
+          }
+        ]
+      },
+      {
+        "place": "taxila",
+        "certainty": "traditional",
+        "summary": "He is told to build a palace for King Gondophares, and gives the money to the poor.",
+        "sources": [
+          {
+            "work": "acts-of-thomas",
+            "ref": "17–27"
+          }
+        ]
+      },
+      {
+        "place": "mylapore",
+        "certainty": "traditional",
+        "date": {
+          "precision": "traditional",
+          "start": 72,
+          "end": 72
+        },
+        "summary": "He is speared to death in the realm of King Mazdai. The text does not name the place, and Indian tradition says that it was here.",
+        "sources": [
+          {
+            "work": "acts-of-thomas",
+            "ref": "159–170"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "thomas-in-kerala"
+    ],
+    "note": "The Acts of Thomas were written at or near Edessa in the early third century and are largely legend. Coins show that Gondophares was a real king of the first century."
+  },
+  {
+    "id": "thomas-bones-to-edessa",
+    "title": "His bones carried to Edessa",
+    "summary": "The bones of Thomas are taken from India to the west.",
+    "people": [
+      "thomas"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 72,
+      "end": 232
+    },
+    "sequence": 490,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "mylapore",
+        "certainty": "traditional",
+        "summary": "His grave is opened, and one of the believers has already taken the bones away.",
+        "sources": [
+          {
+            "work": "acts-of-thomas",
+            "ref": "170"
+          }
+        ]
+      },
+      {
+        "place": "edessa",
+        "certainty": "known",
+        "summary": "A merchant brings the bones to the city, where they are honoured.",
+        "sources": [
+          {
+            "work": "ephrem-nisibene-hymns",
+            "ref": "42"
+          }
+        ]
+      }
+    ],
+    "note": "The Acts of Thomas say only that the bones went to the west. The city later kept a famous shrine to him."
+  },
+  {
+    "id": "thomas-in-kerala",
+    "title": "Kerala and Mylapore",
+    "summary": "The Saint Thomas Christians of Kerala trace their Church to his arrival by sea in AD 52.",
+    "people": [
+      "thomas"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 52,
+      "end": 72
+    },
+    "sequence": 500,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "muziris",
+        "certainty": "traditional",
+        "by": "sea",
+        "date": {
+          "precision": "traditional",
+          "start": 52,
+          "end": 52
+        },
+        "summary": "He lands at the port of Muziris and founds seven churches.",
+        "sources": [
+          {
+            "work": "saint-thomas-christians",
+            "ref": "founding tradition"
+          }
+        ]
+      },
+      {
+        "place": "mylapore",
+        "certainty": "traditional",
+        "date": {
+          "precision": "traditional",
+          "start": 72,
+          "end": 72
+        },
+        "summary": "He is martyred near Mylapore, in modern Chennai.",
+        "sources": [
+          {
+            "work": "saint-thomas-christians",
+            "ref": "founding tradition"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "thomas-in-the-acts-of-thomas"
+    ],
+    "note": "Christians were certainly in southern India by the sixth century, and probably earlier. The dated story was written down much later, and historians disagree about whether Thomas came. Roman ships did sail regularly to Muziris at this time."
+  },
+  {
+    "id": "james-son-of-alphaeus-in-jerusalem",
+    "title": "Martyrdom in Jerusalem",
+    "summary": "One tradition says that he preached in Jerusalem and was stoned there.",
+    "people": [
+      "james-son-of-alphaeus"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 62
+    },
+    "sequence": 510,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He is stoned and buried beside the Temple.",
+        "sources": [
+          {
+            "work": "pseudo-hippolytus",
+            "ref": "9"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "james-son-of-alphaeus-in-egypt"
+    ],
+    "note": "This looks like the story of James, the brother of the Lord, told of another man with the same name. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "james-son-of-alphaeus-in-egypt",
+    "title": "Egypt",
+    "summary": "Another tradition says that he preached in Egypt and was crucified at Ostrakine.",
+    "people": [
+      "james-son-of-alphaeus"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 70
+    },
+    "sequence": 520,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "ostrakine",
+        "certainty": "known",
+        "summary": "He is crucified while preaching.",
+        "sources": [
+          {
+            "work": "nicephorus-church-history",
+            "ref": "2.40"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "james-son-of-alphaeus-in-jerusalem"
+    ],
+    "note": "Written down in the fourteenth century. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "jude-to-beirut",
+    "title": "Edessa and Beirut",
+    "summary": "Lists of the apostles say that Jude preached in Mesopotamia and died at Beirut.",
+    "people": [
+      "jude"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 70
+    },
+    "sequence": 530,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "edessa",
+        "certainty": "known",
+        "summary": "He preaches to the people of Edessa and all Mesopotamia.",
+        "sources": [
+          {
+            "work": "pseudo-hippolytus",
+            "ref": "10"
+          }
+        ]
+      },
+      {
+        "place": "beirut",
+        "certainty": "known",
+        "summary": "He dies and is buried there.",
+        "sources": [
+          {
+            "work": "pseudo-hippolytus",
+            "ref": "10"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "jude-in-armenia",
+      "simon-and-jude-in-persia"
+    ],
+    "note": "Eusebius (1.13) says that the Thaddaeus who went to Edessa was one of the seventy disciples and not one of the Twelve. The two are often confused. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "jude-in-armenia",
+    "title": "Armenia",
+    "summary": "The Armenian Church honours Thaddaeus, with Bartholomew, as its founder.",
+    "people": [
+      "jude"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 43,
+      "end": 66
+    },
+    "sequence": 540,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "edessa",
+        "certainty": "known",
+        "summary": "He travels on from Edessa.",
+        "sources": [
+          {
+            "work": "history-of-the-armenians",
+            "ref": "2.33"
+          }
+        ]
+      },
+      {
+        "place": "monastery-of-saint-thaddeus",
+        "certainty": "traditional",
+        "summary": "He is martyred under King Sanatruk in the district of Artaz.",
+        "sources": [
+          {
+            "work": "history-of-the-armenians",
+            "ref": "2.34"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "jude-to-beirut",
+      "simon-and-jude-in-persia"
+    ],
+    "note": "The Armenian sources may mean Thaddaeus the disciple and not the apostle. The monastery is now in north-western Iran. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "simon-and-jude-in-persia",
+    "title": "Simon and Jude in Persia",
+    "summary": "In the western Church the two are remembered together as martyrs in Persia.",
+    "people": [
+      "simon-the-zealot",
+      "jude"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 70
+    },
+    "sequence": 550,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "summary": "They win over a Persian general and found a church.",
+        "sources": [
+          {
+            "work": "passion-of-simon-and-jude",
+            "ref": "whole text"
+          }
+        ]
+      },
+      {
+        "place": "persia",
+        "certainty": "approximate",
+        "summary": "They are killed at Suanir, a place that has not been identified, for refusing to worship the sun and moon.",
+        "sources": [
+          {
+            "work": "passion-of-simon-and-jude",
+            "ref": "whole text"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "jude-to-beirut",
+      "jude-in-armenia",
+      "simon-to-britain"
+    ],
+    "note": "This legend is why they share a feast day, 28 October. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "simon-to-britain",
+    "title": "North Africa and Britain",
+    "summary": "A medieval Greek account sends Simon across North Africa and on to Britain.",
+    "people": [
+      "simon-the-zealot"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 70
+    },
+    "sequence": 560,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "alexandria",
+        "certainty": "approximate",
+        "summary": "He preaches in Egypt. No city is named.",
+        "sources": [
+          {
+            "work": "nicephorus-church-history",
+            "ref": "2.40"
+          }
+        ]
+      },
+      {
+        "place": "cyrene",
+        "certainty": "known",
+        "summary": "He goes on to Cyrene.",
+        "sources": [
+          {
+            "work": "nicephorus-church-history",
+            "ref": "2.40"
+          }
+        ]
+      },
+      {
+        "place": "mauretania",
+        "certainty": "approximate",
+        "summary": "He crosses Africa to Mauretania.",
+        "sources": [
+          {
+            "work": "nicephorus-church-history",
+            "ref": "2.40"
+          }
+        ]
+      },
+      {
+        "place": "britain",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He reaches the British Isles, where he is crucified.",
+        "sources": [
+          {
+            "work": "nicephorus-church-history",
+            "ref": "2.40"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "simon-and-jude-in-persia"
+    ],
+    "note": "Written down in the fourteenth century, and not accepted by historians. Other traditions place his death in Georgia, Edessa or Jerusalem. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "matthias-joins-the-twelve",
+    "title": "Chosen in Jerusalem",
+    "summary": "Matthias had followed Jesus from the beginning, and is chosen to replace Judas.",
+    "people": [
+      "matthias"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 570,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "The lot falls on him, and he joins the eleven.",
+        "event": "matthias-chosen",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 1:15–26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "matthias-in-jerusalem",
+    "title": "Jerusalem",
+    "summary": "One tradition says that Matthias stayed in Jerusalem.",
+    "people": [
+      "matthias"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 80
+    },
+    "sequence": 580,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He preaches, dies and is buried there.",
+        "sources": [
+          {
+            "work": "pseudo-hippolytus",
+            "ref": "12"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "matthias-to-colchis"
+    ],
+    "note": "The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "matthias-to-colchis",
+    "title": "Colchis",
+    "summary": "Greek tradition sends Matthias to the eastern shore of the Black Sea.",
+    "people": [
+      "matthias"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 80
+    },
+    "sequence": 590,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "approximate",
+        "summary": "He first preaches in Judea. No city is named.",
+        "sources": [
+          {
+            "work": "nicephorus-church-history",
+            "ref": "2.40"
+          }
+        ]
+      },
+      {
+        "place": "gonio",
+        "certainty": "traditional",
+        "summary": "He preaches in a land the source calls Ethiopia, near Colchis, and is crucified. A grave in the Roman fort at Gonio in Georgia is said to be his.",
+        "sources": [
+          {
+            "work": "nicephorus-church-history",
+            "ref": "2.40"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "matthias-in-jerusalem"
+    ],
+    "note": "The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "paul-damascus-and-arabia",
+    "title": "Damascus, Arabia and home to Tarsus",
+    "summary": "Saul sets out to arrest Christians in Damascus and becomes one himself.",
+    "people": [
+      "paul"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 33,
+      "end": 44
+    },
+    "sequence": 600,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 33,
+          "end": 36
+        },
+        "summary": "He persecutes the Church and asks for letters to Damascus.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 8:1–3"
+          },
+          {
+            "work": "bible",
+            "ref": "Acts 9:1–2"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 33,
+          "end": 36
+        },
+        "summary": "The risen Jesus appears to him on the road, and he is baptised in the city.",
+        "event": "conversion-of-paul",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 9:3–19"
+          }
+        ]
+      },
+      {
+        "place": "arabia",
+        "certainty": "approximate",
+        "summary": "He goes into Arabia, probably the Nabataean kingdom around Petra.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Galatians 1:17"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "summary": "He returns, and escapes from the city in a basket.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Galatians 1:17"
+          },
+          {
+            "work": "bible",
+            "ref": "Acts 9:23–25"
+          },
+          {
+            "work": "bible",
+            "ref": "2 Corinthians 11:32–33"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 36,
+          "end": 39
+        },
+        "summary": "After three years he spends fifteen days with Peter.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Galatians 1:18–19"
+          },
+          {
+            "work": "bible",
+            "ref": "Acts 9:26–29"
+          }
+        ]
+      },
+      {
+        "place": "caesarea",
+        "certainty": "known",
+        "summary": "The believers take him down to the coast.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 9:30"
+          }
+        ]
+      },
+      {
+        "place": "tarsus",
+        "certainty": "known",
+        "summary": "He goes back to his home city.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 9:30"
+          },
+          {
+            "work": "bible",
+            "ref": "Galatians 1:21"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 40,
+          "end": 44
+        },
+        "summary": "Barnabas fetches him to help teach the new church.",
+        "event": "christians-at-antioch",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 11:25–26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barnabas-to-antioch",
+    "title": "From Jerusalem to Antioch",
+    "summary": "Barnabas introduces Saul to the apostles, and is later sent to guide the new church at Antioch.",
+    "people": [
+      "barnabas"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 37,
+      "end": 44
+    },
+    "sequence": 610,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He sells a field for the community and vouches for Saul.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 4:36–37"
+          },
+          {
+            "work": "bible",
+            "ref": "Acts 9:27"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "He is sent to encourage the new believers.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 11:22–24"
+          }
+        ]
+      },
+      {
+        "place": "tarsus",
+        "certainty": "known",
+        "summary": "He goes to look for Saul.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 11:25"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "The two teach there for a year.",
+        "event": "christians-at-antioch",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 11:26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "famine-relief-visit",
+    "title": "Relief for Jerusalem",
+    "summary": "Paul and Barnabas take aid from Antioch to the believers in Judea.",
+    "people": [
+      "paul",
+      "barnabas"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 44,
+      "end": 47
+    },
+    "sequence": 620,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "The church collects money after a prophet foretells a famine.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 11:27–30"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "They deliver the gift.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 11:30"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "They return and bring John Mark with them.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 12:25"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mark-with-paul-and-barnabas",
+    "title": "With Paul and Barnabas",
+    "summary": "Mark joins the first missionary journey but turns back early.",
+    "people": [
+      "mark"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 44,
+      "end": 49
+    },
+    "sequence": 630,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "The believers meet at his mother's house.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 12:12"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "Barnabas and Paul bring him back with them.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 12:25"
+          }
+        ]
+      },
+      {
+        "place": "salamis",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He helps them in Cyprus.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:4–5"
+          }
+        ]
+      },
+      {
+        "place": "paphos",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They cross the island.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:6"
+          }
+        ]
+      },
+      {
+        "place": "perga",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He leaves the others here.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:13"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He goes home.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:13"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paul-first-journey",
+    "title": "First missionary journey",
+    "summary": "Paul and Barnabas preach in Cyprus and southern Asia Minor.",
+    "people": [
+      "paul",
+      "barnabas"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 46,
+      "end": 49
+    },
+    "sequence": 640,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "pauls-first-journey",
+    "stops": [
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "The church sends them out.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:1–3"
+          }
+        ]
+      },
+      {
+        "place": "seleucia",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They sail from Antioch's port.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:4"
+          }
+        ]
+      },
+      {
+        "place": "salamis",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They preach in the synagogues.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:5"
+          }
+        ]
+      },
+      {
+        "place": "paphos",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The governor Sergius Paulus believes.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:6–12"
+          }
+        ]
+      },
+      {
+        "place": "perga",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They land in Pamphylia, and Mark leaves them.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:13"
+          }
+        ]
+      },
+      {
+        "place": "pisidian-antioch",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Paul preaches, and they are driven out.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:14–50"
+          }
+        ]
+      },
+      {
+        "place": "iconium",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They stay until there is a plot to stone them.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 13:51–14:5"
+          }
+        ]
+      },
+      {
+        "place": "lystra",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They are taken for gods. Then Paul is stoned and left for dead.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 14:6–20"
+          }
+        ]
+      },
+      {
+        "place": "derbe",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They make many disciples.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 14:20–21"
+          }
+        ]
+      },
+      {
+        "place": "lystra",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They turn back to strengthen the new communities.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 14:21–22"
+          }
+        ]
+      },
+      {
+        "place": "iconium",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They appoint elders in each church.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 14:21–23"
+          }
+        ]
+      },
+      {
+        "place": "pisidian-antioch",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They continue back through Pisidia.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 14:21–24"
+          }
+        ]
+      },
+      {
+        "place": "perga",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They preach in the city.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 14:25"
+          }
+        ]
+      },
+      {
+        "place": "attalia",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They go down to the port.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 14:25"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They report what God has done.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 14:26–28"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "journey-to-the-council",
+    "title": "To the Council of Jerusalem",
+    "summary": "Paul and Barnabas go to Jerusalem to settle whether Gentile believers must be circumcised.",
+    "people": [
+      "paul",
+      "barnabas"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 49,
+      "end": 50
+    },
+    "sequence": 650,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "A dispute breaks out, and they are sent to Jerusalem.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:1–2"
+          }
+        ]
+      },
+      {
+        "place": "tyre",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "They bring news to the believers in Phoenicia. No city is named.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:3"
+          }
+        ]
+      },
+      {
+        "place": "samaria",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "They pass through Samaria.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:3"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The council decides in favour of the Gentiles.",
+        "event": "council-of-jerusalem",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:4–29"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "They return with the council's letter.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:30–35"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barnabas-and-mark-to-cyprus",
+    "title": "Barnabas and Mark return to Cyprus",
+    "summary": "Paul will not take Mark again, so Barnabas takes him to Cyprus.",
+    "people": [
+      "barnabas",
+      "mark"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 50,
+      "end": 50
+    },
+    "sequence": 660,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "The two friends part after a sharp disagreement.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:36–39"
+          }
+        ]
+      },
+      {
+        "place": "salamis",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "Barnabas and Mark sail to Cyprus. Acts does not say where they land.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:39"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "death-of-barnabas",
+    "title": "Martyrdom at Salamis",
+    "summary": "Cypriot tradition says that Barnabas was killed in his home island.",
+    "people": [
+      "barnabas"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 50,
+      "end": 61
+    },
+    "sequence": 670,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "paphos",
+        "certainty": "known",
+        "summary": "He and Mark travel across the island and are often turned away.",
+        "sources": [
+          {
+            "work": "acts-of-barnabas",
+            "ref": "whole text"
+          }
+        ]
+      },
+      {
+        "place": "salamis",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "traditional",
+          "start": 61,
+          "end": 61
+        },
+        "summary": "He is killed outside the city, and Mark hides his remains.",
+        "sources": [
+          {
+            "work": "acts-of-barnabas",
+            "ref": "whole text"
+          }
+        ]
+      }
+    ],
+    "note": "The Acts of Barnabas were written in the fifth century or later. A tomb said to be his was found near Salamis around 478. Another late tradition makes him the first bishop of Milan."
+  },
+  {
+    "id": "paul-second-journey",
+    "title": "Second missionary journey",
+    "summary": "Paul travels with Silas and Timothy through Asia Minor to Macedonia and Greece.",
+    "people": [
+      "paul"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 50,
+      "end": 52
+    },
+    "sequence": 680,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "pauls-second-journey",
+    "stops": [
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "He chooses Silas and sets out.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:40"
+          }
+        ]
+      },
+      {
+        "place": "tarsus",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "They visit the churches of Syria and Cilicia. No city is named.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:41"
+          }
+        ]
+      },
+      {
+        "place": "derbe",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They return to the churches of the first journey.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 16:1"
+          }
+        ]
+      },
+      {
+        "place": "lystra",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Timothy joins them.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 16:1–5"
+          }
+        ]
+      },
+      {
+        "place": "troas",
+        "certainty": "known",
+        "by": "land",
+        "summary": "In a vision a man of Macedonia asks for help.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 16:6–10"
+          }
+        ]
+      },
+      {
+        "place": "samothrace",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They sail straight to the island.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 16:11"
+          }
+        ]
+      },
+      {
+        "place": "neapolis",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They land in Europe.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 16:11"
+          }
+        ]
+      },
+      {
+        "place": "philippi",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Lydia is baptised. Paul and Silas are beaten and jailed.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 16:12–40"
+          }
+        ]
+      },
+      {
+        "place": "amphipolis",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They pass through on the way to Thessalonica.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 17:1"
+          }
+        ]
+      },
+      {
+        "place": "apollonia",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They pass through on the way to Thessalonica.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 17:1"
+          }
+        ]
+      },
+      {
+        "place": "thessalonica",
+        "certainty": "known",
+        "by": "land",
+        "summary": "A riot forces them to leave by night.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 17:1–10"
+          }
+        ]
+      },
+      {
+        "place": "beroea",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The people examine the scriptures daily.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 17:10–14"
+          }
+        ]
+      },
+      {
+        "place": "athens",
+        "certainty": "known",
+        "summary": "He speaks at the Areopagus.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 17:15–34"
+          }
+        ]
+      },
+      {
+        "place": "corinth",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 50,
+          "end": 52
+        },
+        "summary": "He stays for eighteen months with Aquila and Priscilla.",
+        "event": "paul-before-gallio",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 18:1–17"
+          }
+        ]
+      },
+      {
+        "place": "cenchreae",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He has his hair cut because of a vow.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 18:18"
+          }
+        ]
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He makes a short visit and promises to return.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 18:19–21"
+          }
+        ]
+      },
+      {
+        "place": "caesarea",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He lands in Judea.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 18:22"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He goes up and greets the church, which is usually taken to mean Jerusalem.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 18:22"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "He returns to Antioch.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 18:22"
+          }
+        ]
+      }
+    ],
+    "note": "Acts 16:6 also mentions the region of Phrygia and Galatia. Its route there is debated."
+  },
+  {
+    "id": "paul-third-journey",
+    "title": "Third missionary journey",
+    "summary": "Paul spends more than two years at Ephesus, revisits Greece and sails for Jerusalem.",
+    "people": [
+      "paul"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 53,
+      "end": 58
+    },
+    "sequence": 690,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "pauls-third-journey",
+    "stops": [
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "He sets out again.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 18:23"
+          }
+        ]
+      },
+      {
+        "place": "pisidian-antioch",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He travels through Galatia and Phrygia. No city is named.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 18:23"
+          }
+        ]
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 53,
+          "end": 56
+        },
+        "summary": "He teaches for over two years, until the silversmiths riot.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 19:1–40"
+          }
+        ]
+      },
+      {
+        "place": "troas",
+        "certainty": "known",
+        "summary": "He looks for Titus and does not find him.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Corinthians 2:12–13"
+          }
+        ]
+      },
+      {
+        "place": "philippi",
+        "certainty": "approximate",
+        "summary": "He travels through Macedonia. No city is named.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 20:1–2"
+          },
+          {
+            "work": "bible",
+            "ref": "2 Corinthians 7:5–7"
+          }
+        ]
+      },
+      {
+        "place": "corinth",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": 56,
+          "end": 58
+        },
+        "summary": "He spends three months in Greece.",
+        "event": "letter-to-romans",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 20:2–3"
+          }
+        ]
+      },
+      {
+        "place": "philippi",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He keeps Passover there.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 20:3–6"
+          }
+        ]
+      },
+      {
+        "place": "troas",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He raises Eutychus, who had fallen from a window.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 20:6–12"
+          }
+        ]
+      },
+      {
+        "place": "assos",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He walks there while the others sail.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 20:13"
+          }
+        ]
+      },
+      {
+        "place": "mitylene",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He joins the ship and sails along the coast.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 20:14"
+          }
+        ]
+      },
+      {
+        "place": "chios",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "They pass the island.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 20:15"
+          }
+        ]
+      },
+      {
+        "place": "samos",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "They reach the island the next day.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 20:15"
+          }
+        ]
+      },
+      {
+        "place": "miletus",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He says goodbye to the elders of Ephesus.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 20:15–38"
+          }
+        ]
+      },
+      {
+        "place": "cos",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They sail straight there.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 21:1"
+          }
+        ]
+      },
+      {
+        "place": "rhodes",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They go on to Rhodes.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 21:1"
+          }
+        ]
+      },
+      {
+        "place": "patara",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They change ships for Phoenicia.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 21:1–2"
+          }
+        ]
+      },
+      {
+        "place": "tyre",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They stay with the believers for a week.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 21:3–6"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They stay for one day.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 21:7"
+          }
+        ]
+      },
+      {
+        "place": "caesarea",
+        "certainty": "known",
+        "summary": "At Philip the Evangelist's house Agabus warns him of arrest.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 21:8–14"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He is welcomed by James and the elders.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 21:15–19"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paul-to-rome",
+    "title": "Prisoner to Rome",
+    "summary": "Arrested in Jerusalem, Paul appeals to Caesar and is sent to Rome by sea.",
+    "people": [
+      "paul"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 58,
+      "end": 63
+    },
+    "sequence": 700,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 58,
+          "end": 58
+        },
+        "summary": "He is seized at the Temple.",
+        "event": "paul-arrested",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 21:27–36"
+          }
+        ]
+      },
+      {
+        "place": "antipatris",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 58,
+          "end": 58
+        },
+        "summary": "Soldiers take him there by night.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 23:31"
+          }
+        ]
+      },
+      {
+        "place": "caesarea",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 58,
+          "end": 60
+        },
+        "summary": "He is held for two years.",
+        "event": "paul-in-caesarea",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 23:33–26:32"
+          }
+        ]
+      },
+      {
+        "place": "sidon",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 60,
+          "end": 60
+        },
+        "summary": "He is allowed to visit friends.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 27:3"
+          }
+        ]
+      },
+      {
+        "place": "myra",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 60,
+          "end": 60
+        },
+        "summary": "They change to an Alexandrian ship.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 27:5–6"
+          }
+        ]
+      },
+      {
+        "place": "cnidus",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 60,
+          "end": 60
+        },
+        "summary": "They come level with Cnidus against the wind.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 27:7"
+          }
+        ]
+      },
+      {
+        "place": "fair-havens",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 60,
+          "end": 60
+        },
+        "summary": "Paul warns against sailing on.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 27:8–12"
+          }
+        ]
+      },
+      {
+        "place": "malta",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 60,
+          "end": 61
+        },
+        "summary": "The ship is wrecked, and they spend the winter.",
+        "event": "paul-shipwrecked",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 27:39–28:10"
+          }
+        ]
+      },
+      {
+        "place": "syracuse",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 61,
+          "end": 61
+        },
+        "summary": "They stop for three days.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 28:11–12"
+          }
+        ]
+      },
+      {
+        "place": "rhegium",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 61,
+          "end": 61
+        },
+        "summary": "They wait a day for a south wind.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 28:13"
+          }
+        ]
+      },
+      {
+        "place": "puteoli",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 61,
+          "end": 61
+        },
+        "summary": "They stay a week with fellow believers.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 28:13–14"
+          }
+        ]
+      },
+      {
+        "place": "forum-of-appius",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 61,
+          "end": 61
+        },
+        "summary": "Christians from Rome come out to meet him.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 28:15"
+          }
+        ]
+      },
+      {
+        "place": "three-taverns",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 61,
+          "end": 61
+        },
+        "summary": "More of them meet him here.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 28:15"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 61,
+          "end": 63
+        },
+        "summary": "He lives under guard for two years and preaches freely.",
+        "event": "paul-in-rome",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 28:16–31"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paul-in-the-pastoral-letters",
+    "title": "Later travels in the letters",
+    "summary": "The letters to Timothy and Titus mention journeys that do not fit into Acts, and may come after his first stay in Rome.",
+    "people": [
+      "paul"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 63,
+      "end": 67
+    },
+    "sequence": 710,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "crete",
+        "certainty": "approximate",
+        "summary": "He leaves Titus there to organise the church. No town is named.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Titus 1:5"
+          }
+        ]
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "summary": "He asks Timothy to stay there.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Timothy 1:3"
+          }
+        ]
+      },
+      {
+        "place": "philippi",
+        "certainty": "approximate",
+        "summary": "He goes to Macedonia. No city is named.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "1 Timothy 1:3"
+          }
+        ]
+      },
+      {
+        "place": "nicopolis",
+        "certainty": "traditional",
+        "summary": "He plans to spend the winter there.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Titus 3:12"
+          }
+        ]
+      },
+      {
+        "place": "troas",
+        "certainty": "known",
+        "summary": "He leaves his cloak and scrolls behind.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Timothy 4:13"
+          }
+        ]
+      },
+      {
+        "place": "miletus",
+        "certainty": "known",
+        "summary": "He leaves Trophimus there, ill.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Timothy 4:20"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "traditional",
+          "start": 64,
+          "end": 67
+        },
+        "summary": "He is in chains and expects to die.",
+        "event": "martyrdom-of-paul",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Timothy 1:16–17"
+          },
+          {
+            "work": "bible",
+            "ref": "2 Timothy 4:6–8"
+          }
+        ]
+      }
+    ],
+    "note": "The letters do not give the order of these stops, so this is one reconstruction. Many scholars think that the letters were written after Paul's death."
+  },
+  {
+    "id": "paul-to-spain",
+    "title": "Spain",
+    "summary": "Paul told the Romans that he hoped to go to Spain. Two early sources suggest that he did.",
+    "people": [
+      "paul"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 63,
+      "end": 67
+    },
+    "sequence": 720,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He is said to have been released after two years.",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "2.22"
+          }
+        ]
+      },
+      {
+        "place": "tarragona",
+        "certainty": "approximate",
+        "summary": "He reaches \"the limits of the west\". No town is named.",
+        "sources": [
+          {
+            "work": "first-clement",
+            "ref": "5"
+          },
+          {
+            "work": "muratorian-fragment",
+            "ref": "lines 35–39"
+          },
+          {
+            "work": "bible",
+            "ref": "Romans 15:24–28"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "traditional",
+          "start": 64,
+          "end": 67
+        },
+        "summary": "He is beheaded under Nero.",
+        "event": "martyrdom-of-paul",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "2.25"
+          }
+        ]
+      }
+    ],
+    "note": "Historians disagree about whether this journey took place. Tarragona is a guess, as the main Roman port on that coast."
+  },
+  {
+    "id": "mark-in-rome",
+    "title": "With Paul and Peter in Rome",
+    "summary": "Letters of the New Testament place Mark with Paul in prison, and with Peter.",
+    "people": [
+      "mark"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 60,
+      "end": 65
+    },
+    "sequence": 730,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "traditional",
+        "summary": "He sends greetings from beside Paul, and from beside Peter in \"Babylon\".",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Colossians 4:10"
+          },
+          {
+            "work": "bible",
+            "ref": "Philemon 1:24"
+          },
+          {
+            "work": "bible",
+            "ref": "1 Peter 5:13"
+          }
+        ]
+      }
+    ],
+    "note": "The \"Babylon\" of 1 Peter is usually read as Rome. Colossians and Philemon do not say where they were written, and Ephesus and Caesarea have also been suggested."
+  },
+  {
+    "id": "mark-to-alexandria",
+    "title": "To Alexandria",
+    "summary": "Early tradition honours Mark as the founder of the Church in Egypt.",
+    "people": [
+      "mark"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 43,
+      "end": 68
+    },
+    "sequence": 740,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He writes down Peter's preaching.",
+        "event": "gospel-of-mark",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "2.15"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "summary": "He is the first to preach the Gospel in Egypt and founds churches in the city.",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "2.16"
+          }
+        ]
+      }
+    ],
+    "note": "Eusebius places this before AD 62, when Annianus took over as leader (2.24), so he puts Mark's writing earlier than most scholars do. Writers before him do not mention Mark in Egypt."
+  },
+  {
+    "id": "mark-martyred-in-alexandria",
+    "title": "Cyrene and martyrdom",
+    "summary": "The Coptic Church remembers Mark as its first pope and martyr.",
+    "people": [
+      "mark"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 49,
+      "end": 68
+    },
+    "sequence": 750,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "cyrene",
+        "certainty": "known",
+        "summary": "He preaches in his home region.",
+        "sources": [
+          {
+            "work": "acts-of-mark",
+            "ref": "whole text"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "summary": "He founds a church and heals the cobbler Annianus.",
+        "sources": [
+          {
+            "work": "acts-of-mark",
+            "ref": "whole text"
+          }
+        ]
+      },
+      {
+        "place": "cyrene",
+        "certainty": "known",
+        "summary": "He goes back for two years.",
+        "sources": [
+          {
+            "work": "acts-of-mark",
+            "ref": "whole text"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "date": {
+          "precision": "traditional",
+          "start": 68,
+          "end": 68
+        },
+        "summary": "He is dragged through the streets until he dies.",
+        "sources": [
+          {
+            "work": "acts-of-mark",
+            "ref": "whole text"
+          }
+        ]
+      }
+    ],
+    "note": "In 828 merchants took relics said to be his from Alexandria to Venice."
+  },
+  {
+    "id": "mary-magdalene-at-the-tomb",
+    "title": "At the cross and the tomb",
+    "summary": "Mary Magdalene sees Jesus die, finds the tomb empty and is the first to meet him risen.",
+    "people": [
+      "mary-magdalene"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 760,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "golgotha",
+        "certainty": "traditional",
+        "summary": "She stands by the cross. On the third day she meets the risen Jesus at the tomb nearby.",
+        "event": "resurrection",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "John 19:25"
+          },
+          {
+            "work": "bible",
+            "ref": "John 20:1–17"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "She tells the disciples, \"I have seen the Lord.\"",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "John 20:18"
+          }
+        ]
+      }
+    ],
+    "note": "The New Testament does not say what became of her. She may be among the women with the apostles in Acts 1:14."
+  },
+  {
+    "id": "mary-magdalene-to-ephesus",
+    "title": "Ephesus",
+    "summary": "Eastern tradition says that she went to Ephesus and was buried there.",
+    "people": [
+      "mary-magdalene"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 70
+    },
+    "sequence": 770,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "summary": "She is buried in the city.",
+        "sources": [
+          {
+            "work": "glory-of-the-martyrs",
+            "ref": "29"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "mary-magdalene-to-provence"
+    ],
+    "note": "Recorded by Gregory of Tours in the sixth century. Her relics are said to have been moved to Constantinople in 886. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "mary-magdalene-to-provence",
+    "title": "Provence",
+    "summary": "A medieval legend brings her across the sea to southern France.",
+    "people": [
+      "mary-magdalene"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 70
+    },
+    "sequence": 780,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "marseille",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "Put to sea in a boat without a rudder, she lands here and preaches to the people.",
+        "sources": [
+          {
+            "work": "golden-legend",
+            "ref": "Mary Magdalene"
+          }
+        ]
+      },
+      {
+        "place": "sainte-baume",
+        "certainty": "known",
+        "by": "land",
+        "summary": "She lives for thirty years as a hermit in a cave.",
+        "sources": [
+          {
+            "work": "golden-legend",
+            "ref": "Mary Magdalene"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "mary-magdalene-to-ephesus"
+    ],
+    "note": "The legend dates from about the tenth century onwards and has no earlier support. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "mary-with-the-disciples",
+    "title": "With the disciples in Jerusalem",
+    "summary": "Mary stands by the cross, and is with the disciples as they wait for the Holy Spirit.",
+    "people": [
+      "mary-mother-of-jesus"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 790,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "golgotha",
+        "certainty": "traditional",
+        "summary": "Jesus entrusts her to the disciple he loved.",
+        "event": "crucifixion",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "John 19:25–27"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "She prays with the apostles after the Ascension.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 1:14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mary-in-jerusalem",
+    "title": "Last years in Jerusalem",
+    "summary": "The older tradition says that Mary's earthly life ended in Jerusalem.",
+    "people": [
+      "mary-mother-of-jesus"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 30,
+      "end": 60
+    },
+    "sequence": 800,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "traditional",
+        "summary": "The apostles gather around her. Her empty tomb is shown beside Gethsemane.",
+        "event": "assumption-of-mary",
+        "sources": [
+          {
+            "work": "dormition-of-mary",
+            "ref": "whole text"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "mary-to-ephesus"
+    ],
+    "note": "The surviving accounts were mostly written in the fourth century and later, though some may go back to the third. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "mary-to-ephesus",
+    "title": "To Ephesus with John",
+    "summary": "Another tradition says that Mary went to live near Ephesus with the apostle John.",
+    "people": [
+      "mary-mother-of-jesus"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 33,
+      "end": 60
+    },
+    "sequence": 810,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "assumed": true,
+        "summary": "Starting point assumed. The source does not name one."
+      },
+      {
+        "place": "ephesus",
+        "certainty": "traditional",
+        "summary": "She lives in a house above the city, now a place of pilgrimage.",
+        "sources": [
+          {
+            "work": "house-of-mary",
+            "ref": "local tradition"
+          }
+        ]
+      }
+    ],
+    "conflictsWith": [
+      "mary-in-jerusalem"
+    ],
+    "note": "This tradition is much more recent. The house was identified in the nineteenth century from the visions of Anne Catherine Emmerich. The source gives no dates, so the years shown are only the widest likely range."
+  },
+  {
+    "id": "james-leads-jerusalem",
+    "title": "Leader in Jerusalem",
+    "summary": "James stays in Jerusalem while others travel, and becomes the leader of the church there.",
+    "people": [
+      "james-brother-of-the-lord"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 58
+    },
+    "sequence": 820,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 36,
+          "end": 39
+        },
+        "summary": "Paul meets him on his first visit after his conversion.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Galatians 1:18–19"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 49,
+          "end": 50
+        },
+        "summary": "He gives the council's judgment on Gentile believers.",
+        "event": "council-of-jerusalem",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 15:13–21"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 58,
+          "end": 58
+        },
+        "summary": "He receives Paul after the third journey.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 21:17–26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "death-of-james-of-jerusalem",
+    "title": "Death in Jerusalem",
+    "summary": "The Jewish historian Josephus records that James was stoned. Christian writers add that he was thrown from the Temple.",
+    "people": [
+      "james-brother-of-the-lord"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 62,
+      "end": 62
+    },
+    "sequence": 830,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He is stoned on the orders of the high priest Ananus.",
+        "event": "james-of-jerusalem-killed",
+        "sources": [
+          {
+            "work": "antiquities",
+            "ref": "20.9.1"
+          },
+          {
+            "work": "church-history",
+            "ref": "2.23"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "philip-the-evangelist-to-caesarea",
+    "title": "Samaria, the Gaza road and Caesarea",
+    "summary": "Philip takes the Gospel out of Jerusalem when the believers are scattered.",
+    "people": [
+      "philip-the-evangelist"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": 31,
+      "end": 58
+    },
+    "sequence": 840,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 31,
+          "end": 34
+        },
+        "summary": "He is one of the Seven chosen to serve.",
+        "event": "first-deacons",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 6:1–6"
+          }
+        ]
+      },
+      {
+        "place": "samaria",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": 33,
+          "end": 36
+        },
+        "summary": "He preaches and heals, and many are baptised.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 8:4–13"
+          }
+        ]
+      },
+      {
+        "place": "gaza-road",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": 33,
+          "end": 36
+        },
+        "summary": "He baptises an Ethiopian official.",
+        "event": "philip-and-the-ethiopian",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 8:26–39"
+          }
+        ]
+      },
+      {
+        "place": "azotus",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 33,
+          "end": 36
+        },
+        "summary": "He is next seen here, and preaches along the coast.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 8:40"
+          }
+        ]
+      },
+      {
+        "place": "caesarea",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 33,
+          "end": 58
+        },
+        "summary": "He settles here with his four daughters, and Paul later stays with them.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "Acts 8:40"
+          },
+          {
+            "work": "bible",
+            "ref": "Acts 21:8–9"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -7,7 +7,10 @@
 | `eras.json` | Eras, each belonging to one tradition |
 | `regions.json` | Broad regions for filtering |
 | `places.json` | Map points: WGS84 `lat` and `lng` in decimal degrees |
-| `works.json` | Texts that events cite, scripture or otherwise |
+| `works.json` | Texts that events and journeys cite, scripture or otherwise |
+| `people.json` | People whose journeys are plotted |
+| `people-groups.json` | Headings that people are listed under, each belonging to one tradition |
+| `journeys/<tradition>.json` | Journeys, one file per tradition that introduces them |
 
 ## Event fields
 
@@ -22,6 +25,29 @@
 - `place` (optional): the place as readers see it in text.
 - `note` (optional): anything a reader should know about the date or source.
 
-To add a religion, add it to `traditions.json`, add its eras, regions and works, and create its events file.
+## People and journeys
 
-Run `node scripts/timeline.mjs` after any change. It checks the data and rebuilds the readable list in `docs/`.
+A person has an `id`, `name`, `group`, `summary`, `traditions` and a `sequence` that orders the list.
+
+- `people`: ids of everyone who made the journey. List a shared journey once.
+- `basis`: how the journey is known. `scripture` is told in the tradition's scripture, `early` is first recorded within about three centuries of it (for the apostles, up to Eusebius around AD 325), and `later` is first recorded after that. Keep these apart: never mix a stop from later tradition into a `scripture` journey.
+- `date`: as for events, but never `undated`. When the source gives no date it is the widest likely range, and the `note` says so.
+- `sequence`: order in the story, which puts one person's journeys in order.
+- `stops`: places in travel order. A journey with one stop records where someone stayed or died.
+- `event` (optional): the event that tells the same story.
+- `conflictsWith` (optional): ids of journeys that give a different account of the same years. Each lists the other.
+- `note` (optional): anything a reader should know about the sources or doubts.
+
+Each stop has a `summary` and `sources`, and:
+
+- `place` and `certainty`: as for event locations. This is how sure the site is on the map. `basis` tells how well attested the journey is.
+- `by` (optional): `land` or `sea`, how they reached this stop, when the source or the map makes it clear.
+- `date` (optional): when it differs from the journey's, and always inside it.
+- `event` (optional): the event that happened there.
+- `assumed` (optional): `true` when the source does not state the stop and it only gives the line somewhere to start. It has no sources.
+
+Lines between stops show their order. They are not the roads or sea lanes people took.
+
+To add a religion, add it to `traditions.json`, add its eras, regions and works, and create its events file. Its people need a group in `people-groups.json` and a journeys file.
+
+Run `node scripts/timeline.mjs` after any change. It checks the data and rebuilds the readable lists in `docs/`.

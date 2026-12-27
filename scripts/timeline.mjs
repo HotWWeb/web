@@ -1,7 +1,8 @@
-// Checks the timeline data and rebuilds docs/catholicism-events.md from it.
+// Checks the timeline data and rebuilds the review documents in docs/ from it.
 // Usage: node scripts/timeline.mjs [--check]
-//   --check  fail if the review document is out of date, instead of rewriting it
+//   --check  fail if the review documents are out of date, instead of rewriting it
 import { existsSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
+import { journeysDocument, validateJourneys, validatePeople } from "./journeys.mjs";
 
 const root = new URL("../", import.meta.url);
 const load = (name) => JSON.parse(readFileSync(new URL(`data/timeline/${name}.json`, root), "utf8"));
@@ -14,14 +15,45 @@ const places = load("places");
 const events = readdirSync(new URL("data/timeline/events/", root))
   .filter((file) => file.endsWith(".json"))
   .flatMap((file) => load(`events/${file.slice(0, -5)}`));
+const groups = load("people-groups");
+const people = load("people");
+const journeys = readdirSync(new URL("data/timeline/journeys/", root))
+  .filter((file) => file.endsWith(".json"))
+  .flatMap((file) => load(`journeys/${file.slice(0, -5)}`));
 
 const byId = (list) => new Map(list.map((item) => [item.id, item]));
-const lookup = { tradition: byId(traditions), era: byId(eras), region: byId(regions), work: byId(works), place: byId(places) };
+const lookup = { tradition: byId(traditions), era: byId(eras), region: byId(regions), work: byId(works), place: byId(places), group: byId(groups), person: byId(people), event: byId(events) };
 const errors = [];
+const ID = /^[a-z0-9]+(-[a-z0-9]+)*$/;
+const CERTAINTIES = ["known", "traditional", "approximate"];
+
+function validateSources(sources, fail) {
+  if (!sources?.length) fail("at least one source is required");
+  for (const source of sources ?? []) {
+    if (!lookup.work.has(source.work)) fail(`unknown work "${source.work}"`);
+    if (!source.ref) fail("source ref is required");
+  }
+}
+
+function validateTraditions(ids, fail) {
+  if (!ids?.length) fail("at least one tradition is required");
+  for (const id of ids ?? []) if (!lookup.tradition.has(id)) fail(`unknown tradition "${id}"`);
+}
+
+function validateLocation({ place, certainty }, fail) {
+  if (!lookup.place.has(place)) fail(`unknown place "${place}"`);
+  if (!CERTAINTIES.includes(certainty)) fail(`unknown location certainty "${certainty}"`);
+}
+
+function validateYears({ precision, start, end } = {}, fail) {
+  if (!["exact", "approximate", "traditional"].includes(precision)) return fail(`unknown date precision "${precision}"`);
+  if (![start, end].every((year) => Number.isInteger(year) && year !== 0)) fail("start and end must be non-zero years");
+  if (start > end) fail("start is after end");
+}
 
 function validate(event, seen) {
   const fail = (message) => errors.push(`${event.id ?? "(no id)"}: ${message}`);
-  if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(event.id ?? "")) fail("id must be lowercase words joined by hyphens");
+  if (!ID.test(event.id ?? "")) fail("id must be lowercase words joined by hyphens");
   if (seen.has(event.id)) fail("duplicate id");
   seen.add(event.id);
   if (!event.title || !event.summary) fail("title and summary are required");
@@ -29,30 +61,21 @@ function validate(event, seen) {
   if (!Number.isInteger(event.sequence)) fail("sequence must be a whole number");
   if (!lookup.era.has(event.era)) fail(`unknown era "${event.era}"`);
   if (!lookup.region.has(event.region)) fail(`unknown region "${event.region}"`);
-  if (!event.traditions?.length) fail("at least one tradition is required");
-  for (const id of event.traditions ?? []) if (!lookup.tradition.has(id)) fail(`unknown tradition "${id}"`);
-  if (!event.sources?.length) fail("at least one source is required");
-  for (const source of event.sources ?? []) {
-    if (!lookup.work.has(source.work)) fail(`unknown work "${source.work}"`);
-    if (!source.ref) fail("source ref is required");
-  }
+  validateTraditions(event.traditions, fail);
+  validateSources(event.sources, fail);
 
   if (event.locations !== undefined && !event.locations.length) fail("leave locations out when there are none");
-  for (const { place, certainty } of event.locations ?? []) {
-    if (!lookup.place.has(place)) fail(`unknown place "${place}"`);
-    if (!["known", "traditional", "approximate"].includes(certainty)) fail(`unknown location certainty "${certainty}"`);
-  }
+  for (const location of event.locations ?? []) validateLocation(location, fail);
   if (event.route !== undefined && (event.route !== true || !(event.locations?.length > 1))) fail("route must be true and needs at least two locations");
 
   const { precision, start, end } = event.date ?? {};
-  if (precision === "undated") {
+  if (precision !== "undated") {
+    validateYears(event.date, fail);
+    if (event.kind === "span" && start === end) fail("a span needs different start and end years");
+  } else {
     if (start !== undefined || end !== undefined) fail("undated events cannot have years");
     if (event.kind === "span") fail("a span needs years");
-  } else if (["exact", "approximate", "traditional"].includes(precision)) {
-    if (![start, end].every((year) => Number.isInteger(year) && year !== 0)) fail("start and end must be non-zero years");
-    if (start > end) fail("start is after end");
-    if (event.kind === "span" && start === end) fail("a span needs different start and end years");
-  } else fail(`unknown date precision "${precision}"`);
+  }
 }
 
 function formatDate({ precision, start, end }) {
@@ -117,12 +140,20 @@ const seen = new Set();
 for (const event of events) validate(event, seen);
 for (const era of eras) if (!lookup.tradition.has(era.tradition)) errors.push(`era ${era.id}: unknown tradition "${era.tradition}"`);
 
+const checks = { ID, lookup, errors, validateSources, validateTraditions, validateLocation, validateYears };
+validatePeople(people, groups, checks);
+validateJourneys(journeys, checks);
+
+function publish(name, text) {
+  const file = new URL(`docs/${name}`, root);
+  if (!process.argv.includes("--check")) writeFileSync(file, text);
+  else if (!existsSync(file) || readFileSync(file, "utf8") !== text) errors.push(`docs/${name} is out of date; run node scripts/timeline.mjs`);
+}
+
 if (!errors.length) {
   for (const tradition of traditions) {
-    const file = new URL(`docs/${tradition.id}-events.md`, root);
-    const text = reviewDocument(tradition);
-    if (!process.argv.includes("--check")) writeFileSync(file, text);
-    else if (!existsSync(file) || readFileSync(file, "utf8") !== text) errors.push(`docs/${tradition.id}-events.md is out of date; run node scripts/timeline.mjs`);
+    publish(`${tradition.id}-events.md`, reviewDocument(tradition));
+    publish(`${tradition.id}-journeys.md`, journeysDocument(tradition, { groups, people, journeys, lookup, formatDate, formatSource }));
   }
 }
 
@@ -130,4 +161,4 @@ if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
 }
-console.log(`${events.length} events OK`);
+console.log(`${events.length} events, ${people.length} people and ${journeys.length} journeys OK`);
