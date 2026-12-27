@@ -30,14 +30,109 @@
   flex: none;
 }
 
-.lane {
+.tradition {
   position: relative;
-  overflow: hidden;
   background: color-mix(in oklab, var(--tone) 9%, var(--bg));
 }
 
-.lane + .lane {
-  border-top: 2px solid var(--bg);
+.tradition + .tradition {
+  border-top: 4px solid var(--bg);
+}
+
+.heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 0 20px;
+  border: 0;
+  background: none;
+  font-size: 15px;
+  text-align: left;
+  white-space: nowrap;
+}
+
+.heading::before {
+  content: "";
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border: solid var(--tone);
+  border-width: 0 3px 3px 0;
+  transform: rotate(-45deg);
+}
+
+.heading[aria-expanded="true"]::before {
+  transform: translateY(-2px) rotate(45deg);
+}
+
+/* A closed band opens from anywhere that is not a mark. */
+.heading[aria-expanded="false"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+.heading:hover strong {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.heading:focus-visible {
+  outline-offset: -4px;
+}
+
+.heading strong {
+  font-size: 17px;
+}
+
+.heading span {
+  color: var(--ink-soft);
+}
+
+.alongside {
+  position: absolute;
+  top: 3px;
+  right: 12px;
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--tone);
+  border-radius: 6px;
+  background: var(--bg);
+  font-size: 14px;
+}
+
+.alongside:hover {
+  background: var(--tone);
+  color: var(--on-tone);
+}
+
+.tradition:has(> .heading[aria-expanded="false"]:hover) {
+  background: color-mix(in oklab, var(--tone) 16%, var(--bg));
+}
+
+.lane,
+.band {
+  position: relative;
+  overflow: hidden;
+}
+
+.band {
+  pointer-events: none;
+}
+
+.band button {
+  pointer-events: auto;
+}
+
+.band .label {
+  height: 22px;
+}
+
+.band .label strong {
+  font-size: 15px;
+  line-height: 22px;
 }
 
 .era {

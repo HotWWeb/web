@@ -8,6 +8,8 @@ const ANIMATION_MS = 380;
 export function useTimelineView(limits: Range) {
   const [view, setView] = useState(limits);
   const current = useRef(limits);
+  /** Where the view is heading, so a glide that interrupts another builds on where that one was going. */
+  const target = useRef(limits);
   const frame = useRef(0);
 
   const show = useCallback((next: Range) => {
@@ -18,12 +20,14 @@ export function useTimelineView(limits: Range) {
   const jump = useCallback((change: (view: Range) => Range) => {
     cancelAnimationFrame(frame.current);
     show(change(current.current));
+    target.current = current.current;
   }, [show]);
 
   const glide = useCallback((change: (view: Range) => Range) => {
     cancelAnimationFrame(frame.current);
     const from = current.current;
-    const to = clampView(change(from), limits);
+    const to = clampView(change(target.current), limits);
+    target.current = to;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return show(to);
     const began = performance.now();
     const step = (now: number) => {
