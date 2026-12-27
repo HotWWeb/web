@@ -1,0 +1,3410 @@
+[
+  {
+    "id": "ahura-mazda-creates-the-world",
+    "title": "Ahura Mazda creates the world",
+    "summary": "The Wise Lord, Ahura Mazda, makes a good creation: sky, water, earth, plants, animals, the first human and fire. The Evil Spirit, Angra Mainyu, breaks in and brings death. The world becomes the place where evil is fought and at last defeated.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "zoroastrianism-beginnings",
+    "region": "world",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "gathas",
+        "ref": "Yasna 30:3–5"
+      },
+      {
+        "work": "gathas",
+        "ref": "Yasna 44:3–7"
+      },
+      {
+        "work": "bundahishn",
+        "ref": "Chapter 1"
+      }
+    ],
+    "note": "The hymns of Zoroaster speak of two spirits, one choosing good and one evil. The full story, set in 12,000 years, is known from the Bundahishn, written down in the 9th century AD."
+  },
+  {
+    "id": "yima-and-the-golden-age",
+    "title": "Yima and the golden age",
+    "summary": "King Yima rules a world without cold, age or death. Warned of a terrible winter, he builds a shelter for the best people, animals and plants. He loses his glory when he turns to lies.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "zoroastrianism-beginnings",
+    "region": "world",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "vendidad",
+        "ref": "Chapter 2"
+      },
+      {
+        "work": "yashts",
+        "ref": "Yasht 19:30–38"
+      }
+    ],
+    "note": "Known in later Persian as Jamshid. He matches Yama in the Hindu Vedas, a sign that the story is older than either religion."
+  },
+  {
+    "id": "thraetaona-binds-the-dragon",
+    "title": "Thraetaona defeats the dragon",
+    "summary": "The hero Thraetaona overcomes Azhi Dahaka, a dragon with three heads. In later books he is chained inside Mount Damavand until the end of the world.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "zoroastrianism-beginnings",
+    "region": "persia",
+    "place": "Mount Damavand",
+    "locations": [
+      {
+        "place": "mount-damavand",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "yashts",
+        "ref": "Yasht 19:36–37"
+      },
+      {
+        "work": "bundahishn",
+        "ref": "Chapter 29"
+      },
+      {
+        "work": "shahnameh",
+        "ref": "The reigns of Zahhak and Fereydun"
+      }
+    ],
+    "note": "The Avesta does not name the mountain. The link with Damavand comes from later books."
+  },
+  {
+    "id": "indo-iranian-religion",
+    "title": "Shared gods of Iran and India",
+    "summary": "The ancestors of the Iranians and of the Vedic Indians worship with fire and a sacred drink, haoma or soma. They share gods such as Mithra or Mitra.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2000,
+      "end": -1500
+    },
+    "sequence": 40,
+    "era": "zoroastrianism-beginnings",
+    "region": "western-regions",
+    "place": "Central Asia",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "yashts",
+        "ref": "Yasht 10, to Mithra"
+      },
+      {
+        "work": "rigveda",
+        "ref": "3.59, to Mitra"
+      },
+      {
+        "work": "boyce-history",
+        "ref": "Volume 1, chapters 1–6"
+      }
+    ],
+    "note": "Worked out by comparing the languages and hymns of the Avesta and the Rigveda. There is no writing from the time, and the dates are estimates."
+  },
+  {
+    "id": "zoroaster-vision",
+    "title": "Zoroaster is called by Ahura Mazda",
+    "summary": "Zarathushtra, a priest whom the Greeks call Zoroaster, comes to know Ahura Mazda as the one to be worshipped above all. Tradition says he was thirty, drawing water from a river, when the spirit Vohu Manah led him into God’s presence.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -900
+    },
+    "sequence": 50,
+    "era": "zoroastrianism-beginnings",
+    "region": "western-regions",
+    "place": "Somewhere in eastern Iran or Central Asia",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "gathas",
+        "ref": "Yasna 43:5–15"
+      },
+      {
+        "work": "zadspram",
+        "ref": "Chapters 20–21"
+      },
+      {
+        "work": "denkard",
+        "ref": "Book 7, chapter 3"
+      }
+    ],
+    "note": "His date is disputed. Many scholars favour about 1000 BC because the language of his hymns is close to the oldest Indian hymns. Serious proposals run from about 1500 BC to the 500s BC. His homeland is unknown."
+  },
+  {
+    "id": "gathas",
+    "title": "The Gathas of Zoroaster",
+    "summary": "Zoroaster’s own hymns ask people to choose between truth, asha, and the lie, druj. Each person will be judged at a bridge after death. The Gathas are the oldest part of the Avesta and are still recited.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -900
+    },
+    "sequence": 60,
+    "era": "zoroastrianism-beginnings",
+    "region": "western-regions",
+    "place": "Somewhere in eastern Iran or Central Asia",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "gathas",
+        "ref": "Yasna 28–34, 43–51 and 53"
+      },
+      {
+        "work": "gathas",
+        "ref": "Yasna 46:10–11"
+      }
+    ],
+    "note": "Passed on by memory for well over a thousand years. Most scholars accept them as his work, though a few doubt it."
+  },
+  {
+    "id": "vishtaspa-accepts-the-faith",
+    "title": "King Vishtaspa accepts the faith",
+    "summary": "Driven from his home, Zoroaster finds a protector in Vishtaspa, a ruler who defends the new faith. Tradition says that this was twelve years after his vision.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -900
+    },
+    "sequence": 70,
+    "era": "zoroastrianism-beginnings",
+    "region": "western-regions",
+    "place": "Balkh, in later tradition",
+    "locations": [
+      {
+        "place": "bactra",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "gathas",
+        "ref": "Yasna 46:1–2 and 46:14"
+      },
+      {
+        "work": "denkard",
+        "ref": "Book 7, chapter 4"
+      },
+      {
+        "work": "shahnameh",
+        "ref": "The reign of Goshtasp"
+      }
+    ],
+    "note": "The hymns name Vishtaspa but not his country. He is not the Vishtaspa who was the father of King Darius."
+  },
+  {
+    "id": "death-of-zoroaster",
+    "title": "Death of Zoroaster",
+    "summary": "Later books say that he died at 77, killed by an enemy priest named Bradres. The Persian Book of Kings sets his death in the fire temple at Balkh.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -900
+    },
+    "sequence": 80,
+    "era": "zoroastrianism-beginnings",
+    "region": "western-regions",
+    "place": "Balkh, in later tradition",
+    "locations": [
+      {
+        "place": "bactra",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "denkard",
+        "ref": "Book 7, chapter 5"
+      },
+      {
+        "work": "denkard",
+        "ref": "Book 5, chapter 3"
+      },
+      {
+        "work": "shahnameh",
+        "ref": "The reign of Goshtasp"
+      }
+    ],
+    "note": "The accounts were written well over a thousand years later. Others say that he died naturally."
+  },
+  {
+    "id": "younger-avesta",
+    "title": "Hymns and laws of the Younger Avesta",
+    "summary": "Priests in eastern Iran compose hymns to Mithra, Anahita and other beings worthy of worship, and rules on purity. They look forward to a saviour, the Saoshyant, who will raise the dead and make the world new.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -900,
+      "end": -400
+    },
+    "sequence": 90,
+    "era": "zoroastrianism-beginnings",
+    "region": "western-regions",
+    "place": "Eastern Iran, Afghanistan and Central Asia",
+    "locations": [
+      {
+        "place": "sistan",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "yashts",
+        "ref": "Yasht 19:88–96"
+      },
+      {
+        "work": "vendidad",
+        "ref": "Chapter 1"
+      },
+      {
+        "work": "vendidad",
+        "ref": "Chapter 19"
+      }
+    ],
+    "note": "The point marks the lake in Sistan from which the saviour is expected. The texts had no writing until Sasanian times."
+  },
+  {
+    "id": "magi-of-the-medes",
+    "title": "The magi, priests of the Medes",
+    "summary": "Herodotus calls the magi a tribe of the Medes who read dreams and take part in every sacrifice. They become the priests of western Iran, and later of Zoroastrianism.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -625,
+      "end": -550
+    },
+    "sequence": 100,
+    "era": "zoroastrianism-beginnings",
+    "region": "persia",
+    "place": "Ecbatana, now Hamadan",
+    "locations": [
+      {
+        "place": "hamadan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "1.101"
+      },
+      {
+        "work": "herodotus",
+        "ref": "1.107–108"
+      },
+      {
+        "work": "herodotus",
+        "ref": "1.132"
+      }
+    ],
+    "note": "When the magi first took up Zoroaster’s teaching is not known."
+  },
+  {
+    "id": "traditional-date-of-zoroaster",
+    "title": "The date Zoroastrian tradition gives its prophet",
+    "summary": "Books of the Sasanian and later periods put Zoroaster 258 years before Alexander, which means the early 500s BC.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -588,
+      "end": -588
+    },
+    "sequence": 110,
+    "era": "zoroastrianism-beginnings",
+    "region": "world",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "bundahishn",
+        "ref": "Chapter 36"
+      },
+      {
+        "work": "al-biruni-chronology",
+        "ref": "On the eras of the nations"
+      },
+      {
+        "work": "iranica",
+        "ref": "Zoroaster ii. General survey"
+      }
+    ],
+    "note": "Some scholars have defended it. Many think that it was worked out later to fit a scheme of world ages. The year shown counts back from Alexander’s conquest in 330 BC."
+  },
+  {
+    "id": "achaemenid-empire",
+    "title": "Achaemenid Persian Empire",
+    "summary": "Cyrus and his heirs build the largest empire yet seen, from Egypt to India. From Darius on, its kings give thanks to Ahura Mazda.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -550,
+      "end": -330
+    },
+    "sequence": 1000,
+    "era": "zoroastrianism-achaemenids",
+    "region": "persia",
+    "place": "Persepolis, Susa and Pasargadae",
+    "locations": [
+      {
+        "place": "pasargadae",
+        "certainty": "known"
+      },
+      {
+        "place": "persia",
+        "certainty": "known"
+      },
+      {
+        "place": "susa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "Books 1–9"
+      },
+      {
+        "work": "old-persian-inscriptions",
+        "ref": "Darius, Xerxes and Artaxerxes II"
+      }
+    ],
+    "note": "Whether these kings were Zoroastrians is debated. They worship Ahura Mazda, but none of their inscriptions names Zoroaster."
+  },
+  {
+    "id": "tomb-of-cyrus",
+    "title": "Magi guard the tomb of Cyrus",
+    "summary": "Cyrus is buried in a stone tomb at Pasargadae. Magi keep watch over it from father to son and offer a horse each month.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -530,
+      "end": -530
+    },
+    "sequence": 1080,
+    "era": "zoroastrianism-achaemenids",
+    "region": "persia",
+    "place": "Pasargadae",
+    "locations": [
+      {
+        "place": "pasargadae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "arrian",
+        "ref": "6.29.4–11"
+      },
+      {
+        "work": "strabo",
+        "ref": "15.3.7"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 1106"
+      }
+    ],
+    "note": "Cyrus honoured the gods of the peoples he ruled, and his own faith is uncertain."
+  },
+  {
+    "id": "darius-at-behistun",
+    "title": "Darius gives thanks to Ahura Mazda",
+    "summary": "Darius kills Gaumata, a magus who had taken the throne, and puts down revolts across the empire. On a cliff at Behistun he says again and again that he won by the favour of Ahura Mazda.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -522,
+      "end": -519
+    },
+    "sequence": 1090,
+    "era": "zoroastrianism-achaemenids",
+    "region": "persia",
+    "place": "Behistun (Bisotun)",
+    "locations": [
+      {
+        "place": "bisotun",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "old-persian-inscriptions",
+        "ref": "Darius at Behistun"
+      },
+      {
+        "work": "herodotus",
+        "ref": "3.61–79"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 1222"
+      }
+    ],
+    "note": "Some historians suspect that Gaumata was the real prince Bardiya and that Darius invented the impostor."
+  },
+  {
+    "id": "persepolis-offerings",
+    "title": "Offerings at Persepolis",
+    "summary": "Clay records from Darius’s new capital list grain and wine for Ahura Mazda. They also list offerings to other Iranian gods, and to Humban, a god of Elam.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -509,
+      "end": -493
+    },
+    "sequence": 1100,
+    "era": "zoroastrianism-achaemenids",
+    "region": "persia",
+    "place": "Persepolis",
+    "locations": [
+      {
+        "place": "persia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "persepolis-tablets",
+        "ref": "Fortification tablets"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 114"
+      }
+    ],
+    "note": "The tablets show that worship under the kings was mixed."
+  },
+  {
+    "id": "xerxes-daiva-inscription",
+    "title": "Xerxes bans the worship of demons",
+    "summary": "Xerxes says that he destroyed a place where the daivas, or false gods, were worshipped, and worshipped Ahura Mazda there instead.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -486,
+      "end": -465
+    },
+    "sequence": 1106,
+    "era": "zoroastrianism-achaemenids",
+    "region": "persia",
+    "place": "Persepolis",
+    "locations": [
+      {
+        "place": "persia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "old-persian-inscriptions",
+        "ref": "Xerxes, the Daiva inscription (XPh)"
+      }
+    ],
+    "note": "Some read it as the act of a Zoroastrian, since Zoroaster also rejected the daivas. Others think it is a general claim of royal power. The place is not named."
+  },
+  {
+    "id": "herodotus-on-the-persians",
+    "title": "Herodotus describes Persian religion",
+    "summary": "He writes that the Persians have no statues, temples or altars, sacrifice on mountain tops, and hate lying above all. A magus must be there at every sacrifice, and magi leave their dead to birds and dogs.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -440,
+      "end": -425
+    },
+    "sequence": 1140,
+    "era": "zoroastrianism-achaemenids",
+    "region": "persia",
+    "locations": [
+      {
+        "place": "persia",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "1.131–140"
+      }
+    ],
+    "note": "He never mentions Zoroaster."
+  },
+  {
+    "id": "persian-ideas-and-judaism",
+    "title": "Did Persian faith shape Jewish ideas?",
+    "summary": "Jews live under Persian rule for two centuries. Later Jewish books speak more of angels, an evil adversary, the raising of the dead and a last judgement, all of which Zoroastrians also teach. Many scholars see some influence. How much is debated.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -539,
+      "end": -165
+    },
+    "sequence": 1148,
+    "era": "zoroastrianism-achaemenids",
+    "region": "mesopotamia",
+    "place": "Babylonia, Persia and Judea",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "approximate"
+      },
+      {
+        "place": "susa",
+        "certainty": "approximate"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism",
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Tobit 3:8"
+      },
+      {
+        "work": "bible",
+        "ref": "Daniel 12:1–3"
+      },
+      {
+        "work": "shaked-influence",
+        "ref": "Iranian influence on Judaism"
+      },
+      {
+        "work": "barr-influence",
+        "ref": "The question of religious influence"
+      },
+      {
+        "work": "silverman-influence",
+        "ref": "Iranian influence on Judaism"
+      }
+    ],
+    "note": "Firm evidence: Hebrew and Aramaic took in Persian words, and the demon Asmodeus in Tobit probably has an Iranian name. For the larger ideas the evidence is weaker. The clearest Zoroastrian accounts were written down much later, and the ideas could have grown within Judaism."
+  },
+  {
+    "id": "zoroastrian-calendar",
+    "title": "A calendar named for divine beings",
+    "summary": "The months and days are named after Ahura Mazda, the holy immortals and other beings. Zoroastrians still use these names, and Iran still uses them for its months.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -500,
+      "end": -400
+    },
+    "sequence": 1138,
+    "era": "zoroastrianism-achaemenids",
+    "region": "persia",
+    "locations": [
+      {
+        "place": "persia",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "boyce-history",
+        "ref": "Volume 2"
+      },
+      {
+        "work": "iranica",
+        "ref": "Calendars"
+      }
+    ],
+    "note": "The date is debated. Proposals run from the 400s BC to later."
+  },
+  {
+    "id": "artaxerxes-ii-anahita",
+    "title": "Artaxerxes II honours Anahita and Mithra",
+    "summary": "He is the first Persian king to name Anahita and Mithra beside Ahura Mazda. A Babylonian writer says that he set up statues of Anahita in the great cities.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -404,
+      "end": -358
+    },
+    "sequence": 1150,
+    "era": "zoroastrianism-achaemenids",
+    "region": "persia",
+    "place": "Susa, Ecbatana, Babylon, Sardis and Bactra",
+    "locations": [
+      {
+        "place": "susa",
+        "certainty": "known"
+      },
+      {
+        "place": "hamadan",
+        "certainty": "known"
+      },
+      {
+        "place": "babylon",
+        "certainty": "known"
+      },
+      {
+        "place": "persia",
+        "certainty": "known"
+      },
+      {
+        "place": "bactra",
+        "certainty": "known"
+      },
+      {
+        "place": "sardis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "old-persian-inscriptions",
+        "ref": "Artaxerxes II at Susa and Hamadan"
+      },
+      {
+        "work": "berossus",
+        "ref": "Quoted by Clement, Exhortation to the Greeks 5"
+      }
+    ],
+    "note": "Statues were new to Persian worship. Some scholars think that temples with a sacred fire began as a response."
+  },
+  {
+    "id": "zoroaster-among-the-greeks",
+    "title": "The Greeks hear of Zoroaster",
+    "summary": "A dialogue under Plato’s name says that Persian princes learn the teaching of Zoroaster, son of Horomazes. Greek writers place him 6,000 years before Xerxes and describe two powers, one good and one evil.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -400,
+      "end": -320
+    },
+    "sequence": 1155,
+    "era": "zoroastrianism-achaemenids",
+    "region": "greece",
+    "place": "Athens",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism",
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "plato",
+        "ref": "Alcibiades I 122a"
+      },
+      {
+        "work": "diogenes-laertius",
+        "ref": "1.2 and 1.6–9"
+      },
+      {
+        "work": "plutarch-moralia",
+        "ref": "Isis and Osiris 46–47"
+      }
+    ],
+    "note": "Whether Plato wrote the dialogue is debated. Later Greeks and Romans credited Zoroaster with books of magic and astrology that he had nothing to do with."
+  },
+  {
+    "id": "persepolis-burned",
+    "title": "Alexander burns Persepolis",
+    "summary": "Alexander’s men set fire to the royal palace. Zoroastrian books call him “the accursed” and say that he burned the Avesta and killed priests.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -330,
+      "end": -330
+    },
+    "sequence": 1161,
+    "era": "zoroastrianism-achaemenids",
+    "region": "persia",
+    "place": "Persepolis",
+    "locations": [
+      {
+        "place": "persia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "arrian",
+        "ref": "3.18.11–12"
+      },
+      {
+        "work": "arda-wiraz",
+        "ref": "Chapter 1"
+      },
+      {
+        "work": "denkard",
+        "ref": "Book 4"
+      }
+    ],
+    "note": "The fire is certain. The burning of a written Avesta is legend: there is no evidence that it had been written down yet."
+  },
+  {
+    "id": "frataraka-of-persis",
+    "title": "Fire on the coins of Persis",
+    "summary": "Local rulers of Persis, the Persian homeland, strike coins that show a worshipper before a tower or fire altar, with the winged figure above.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -300,
+      "end": -150
+    },
+    "sequence": 1200,
+    "era": "zoroastrianism-parthians",
+    "region": "persia",
+    "place": "Istakhr, near Persepolis",
+    "locations": [
+      {
+        "place": "istakhr",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "coins",
+        "ref": "Frataraka of Persis"
+      },
+      {
+        "work": "iranica",
+        "ref": "Frataraka"
+      }
+    ],
+    "note": "Their dates are disputed, from soon after 300 BC to the 100s BC."
+  },
+  {
+    "id": "parthian-empire",
+    "title": "Parthian Empire",
+    "summary": "The Arsacid kings of Parthia take Iran back from Alexander’s heirs. They let many religions live side by side, and fire temples and magi flourish among them.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -247,
+      "end": 224
+    },
+    "sequence": 1210,
+    "era": "zoroastrianism-parthians",
+    "region": "persia",
+    "place": "Nisa, Hecatompylos and Ctesiphon",
+    "locations": [
+      {
+        "place": "parthia",
+        "certainty": "known"
+      },
+      {
+        "place": "ctesiphon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "strabo",
+        "ref": "11.9"
+      },
+      {
+        "work": "strabo",
+        "ref": "15.3.13–15"
+      }
+    ],
+    "note": "Little Zoroastrian writing survives from this time."
+  },
+  {
+    "id": "antiochus-of-commagene",
+    "title": "Greek and Persian gods on Mount Nemrut",
+    "summary": "King Antiochus I, who claims descent from both Darius and Alexander, builds his tomb among giant statues. Zeus is named as Ahura Mazda, and Apollo as Mithra.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -69,
+      "end": -34
+    },
+    "sequence": 1300,
+    "era": "zoroastrianism-parthians",
+    "region": "asia-minor",
+    "place": "Mount Nemrut",
+    "locations": [
+      {
+        "place": "mount-nemrut",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism",
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "greek-inscriptions",
+        "ref": "Nemrut Dag, law of Antiochus I"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 448"
+      }
+    ]
+  },
+  {
+    "id": "strabo-fire-temples",
+    "title": "Strabo sees fire temples in Cappadocia",
+    "summary": "He writes of enclosures where magi keep a fire that never goes out and chant before it for about an hour a day, holding bundles of rods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -20,
+      "end": 23
+    },
+    "sequence": 1430,
+    "era": "zoroastrianism-parthians",
+    "region": "asia-minor",
+    "place": "Cappadocia",
+    "locations": [
+      {
+        "place": "caesarea-cappadocia",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "strabo",
+        "ref": "15.3.15"
+      }
+    ],
+    "note": "One of the earliest clear accounts of temples with an ever-burning fire."
+  },
+  {
+    "id": "tiridates-meets-nero",
+    "title": "A magus king is crowned in Rome",
+    "summary": "Tiridates of Armenia, a priest as well as a king, goes to Rome to be crowned by Nero. He travels by land because he will not pollute the sea.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 66,
+      "end": 66
+    },
+    "sequence": 1440,
+    "era": "zoroastrianism-parthians",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "artaxata",
+        "certainty": "known"
+      },
+      {
+        "place": "naples",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "pliny-natural-history",
+        "ref": "30.6"
+      },
+      {
+        "work": "cassius-dio",
+        "ref": "63.1–7"
+      },
+      {
+        "work": "annals",
+        "ref": "15.24 and 15.29"
+      }
+    ]
+  },
+  {
+    "id": "valakhsh-collects-the-avesta",
+    "title": "A Parthian king has the Avesta collected",
+    "summary": "Zoroastrian tradition says that King Valakhsh ordered the scattered pieces of the Avesta to be saved, whether written or remembered.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 51,
+      "end": 191
+    },
+    "sequence": 1450,
+    "era": "zoroastrianism-parthians",
+    "region": "persia",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "denkard",
+        "ref": "Book 4"
+      }
+    ],
+    "note": "Several Parthian kings had this name, in Greek Vologases. Scholars often suggest the first, who ruled from about AD 51 to 78. Many doubt that a written Avesta existed then."
+  },
+  {
+    "id": "mani-founds-a-religion",
+    "title": "Mani founds a new religion",
+    "summary": "Mani, born near Ctesiphon in 216, calls himself the last prophet after Zoroaster, the Buddha and Jesus. He teaches that light and darkness are at war, and that matter itself is evil. King Shapur I lets him preach.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 240,
+      "end": 243
+    },
+    "sequence": 12401,
+    "era": "zoroastrianism-sasanians",
+    "region": "mesopotamia",
+    "place": "Ctesiphon",
+    "locations": [
+      {
+        "place": "ctesiphon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "cologne-mani-codex",
+        "ref": "On Mani’s youth and calling"
+      },
+      {
+        "work": "kephalaia",
+        "ref": "Chapter 1"
+      },
+      {
+        "work": "ibn-al-nadim",
+        "ref": "On the Manichaeans"
+      }
+    ],
+    "note": "Zoroastrians by contrast hold that the material world is good. Manichaeism spread from Roman Africa to China, and lasted longest in south China."
+  },
+  {
+    "id": "sasanian-empire",
+    "title": "Sasanian Empire",
+    "summary": "Ardashir overthrows the Parthians and founds a dynasty that makes Zoroastrianism the religion of the state. Its priests gather the scriptures, judge law cases and keep great fires.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 224,
+      "end": 651
+    },
+    "sequence": 12241,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "place": "Istakhr, Firuzabad and Ctesiphon",
+    "locations": [
+      {
+        "place": "istakhr",
+        "certainty": "known"
+      },
+      {
+        "place": "firuzabad",
+        "certainty": "known"
+      },
+      {
+        "place": "ctesiphon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "The Sasanian kings"
+      },
+      {
+        "work": "sasanian-inscriptions",
+        "ref": "Ardashir I to Narseh"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 1568"
+      }
+    ],
+    "note": "Jews, Christians and others lived in the empire throughout, at times protected and at times persecuted."
+  },
+  {
+    "id": "ardashir-crowned-by-god",
+    "title": "Ardashir receives his crown from Ahura Mazda",
+    "summary": "Rock carvings show the first Sasanian king and Ahura Mazda on horseback, each trampling an enemy: the last Parthian king and the Evil Spirit. His coins show a fire altar.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 224,
+      "end": 241
+    },
+    "sequence": 12242,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "place": "Naqsh-e Rostam",
+    "locations": [
+      {
+        "place": "naqsh-e-rostam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "sasanian-inscriptions",
+        "ref": "Ardashir I at Naqsh-e Rostam"
+      },
+      {
+        "work": "coins",
+        "ref": "Ardashir I"
+      }
+    ]
+  },
+  {
+    "id": "tansar-gathers-the-scriptures",
+    "title": "Tansar gathers the scriptures",
+    "summary": "Tradition says that Ardashir’s chief priest Tansar chose which holy texts were to be accepted. A letter in his name defends the king for putting out the fires of rival rulers.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 224,
+      "end": 241
+    },
+    "sequence": 12243,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "place": "Istakhr",
+    "locations": [
+      {
+        "place": "istakhr",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "denkard",
+        "ref": "Book 4"
+      },
+      {
+        "work": "letter-of-tansar",
+        "ref": "To the king of Tabaristan"
+      }
+    ],
+    "note": "The letter survives only in a much later Persian version, and many think that it was written or reworked in the 500s."
+  },
+  {
+    "id": "shapur-founds-sacred-fires",
+    "title": "Shapur I founds fires for his family",
+    "summary": "After his victories over Rome, Shapur I sets up sacred fires for the souls of himself, his daughter and three sons. He records daily offerings of lambs, bread and wine.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 260,
+      "end": 262
+    },
+    "sequence": 12601,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "place": "Naqsh-e Rostam",
+    "locations": [
+      {
+        "place": "naqsh-e-rostam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "sasanian-inscriptions",
+        "ref": "Shapur I on the Ka‘ba-ye Zartosht"
+      }
+    ]
+  },
+  {
+    "id": "death-of-mani",
+    "title": "Mani dies in prison",
+    "summary": "King Bahram I turns against Mani, urged on by the Zoroastrian priest Kartir. He dies in chains at Gundeshapur, and his followers flee east and west.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 274,
+      "end": 277
+    },
+    "sequence": 12741,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "place": "Gundeshapur",
+    "locations": [
+      {
+        "place": "gundeshapur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "manichaean-psalms",
+        "ref": "Psalms of the Bema"
+      },
+      {
+        "work": "ibn-al-nadim",
+        "ref": "On the Manichaeans"
+      }
+    ],
+    "note": "The sources give 274, 276 or 277."
+  },
+  {
+    "id": "kartir-high-priest",
+    "title": "Kartir makes the priesthood powerful",
+    "summary": "The high priest Kartir serves several kings and has his career carved in stone. He founds fires, tells of a vision of heaven and hell, and boasts that Jews, Buddhists, Hindus, Christians and Manichaeans were struck down.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 276,
+      "end": 293
+    },
+    "sequence": 12761,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "place": "Naqsh-e Rostam and Naqsh-e Rajab",
+    "locations": [
+      {
+        "place": "naqsh-e-rostam",
+        "certainty": "known"
+      },
+      {
+        "place": "naqsh-e-rajab",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "sasanian-inscriptions",
+        "ref": "Kartir on the Ka‘ba-ye Zartosht"
+      },
+      {
+        "work": "sasanian-inscriptions",
+        "ref": "Kartir at Naqsh-e Rajab and Sar Mashhad"
+      }
+    ],
+    "note": "Few other sources mention these persecutions, so their scale is uncertain."
+  },
+  {
+    "id": "shapur-ii-persecutes-christians",
+    "title": "Shapur II persecutes Christians",
+    "summary": "While Persia is at war with Christian Rome, Shapur II doubles the tax on Christians and then has many killed. Among them is Simeon, bishop of Ctesiphon.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 340,
+      "end": 379
+    },
+    "sequence": 13401,
+    "era": "zoroastrianism-sasanians",
+    "region": "mesopotamia",
+    "place": "Ctesiphon and Karka d-Ledan, near Susa",
+    "locations": [
+      {
+        "place": "ctesiphon",
+        "certainty": "known"
+      },
+      {
+        "place": "susa",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "sozomen",
+        "ref": "2.9–14"
+      },
+      {
+        "work": "persian-martyrs",
+        "ref": "Simeon bar Sabbae"
+      }
+    ],
+    "note": "Christian writers give 16,000 named martyrs, a number that cannot be checked. War with Rome was a cause as well as religion."
+  },
+  {
+    "id": "adurbad-ordeal",
+    "title": "Adurbad proves the faith by ordeal",
+    "summary": "Tradition says that the priest Adurbad, son of Mahraspand, has molten metal poured on his chest to show which teaching is true, and is unharmed. Many wise sayings are given under his name.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 309,
+      "end": 379
+    },
+    "sequence": 13091,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "denkard",
+        "ref": "Book 4"
+      },
+      {
+        "work": "arda-wiraz",
+        "ref": "Chapter 1"
+      },
+      {
+        "work": "adurbad-counsels",
+        "ref": "Counsels to his son"
+      }
+    ]
+  },
+  {
+    "id": "great-fire-at-shiz",
+    "title": "The great fire of Adur Gushnasp",
+    "summary": "One of the three holiest fires of Iran is set beside a lake in the mountains of Azerbaijan. New kings visit it after they are crowned.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 400,
+      "end": 500
+    },
+    "sequence": 14001,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "place": "Shiz, now Takht-e Soleyman",
+    "locations": [
+      {
+        "place": "takht-e-soleyman",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "ibn-khordadbeh",
+        "ref": "On Shiz"
+      },
+      {
+        "work": "excavations",
+        "ref": "Takht-e Soleyman"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 1077"
+      }
+    ],
+    "note": "It was linked with warriors. The other two, Adur Farnbag for priests and Adur Burzen-Mihr for farmers, have not been found for certain."
+  },
+  {
+    "id": "avestan-alphabet",
+    "title": "The Avesta is written down",
+    "summary": "Priests invent an alphabet with a letter for every sound, so that prayers in a language no longer spoken can be recited exactly. The Avesta is set down in 21 books.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 350,
+      "end": 600
+    },
+    "sequence": 13501,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "locations": [
+      {
+        "place": "istakhr",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "denkard",
+        "ref": "Book 8"
+      },
+      {
+        "work": "iranica",
+        "ref": "Avesta i. Survey of the history and contents"
+      }
+    ],
+    "note": "Scholars put this between the 300s and 500s. About a quarter of the 21 books is often said to survive, though that is hard to measure."
+  },
+  {
+    "id": "yazdegerd-i-tolerance",
+    "title": "Yazdegerd I protects Christians and Jews",
+    "summary": "He lets the Christians of Persia hold a council near Ctesiphon. Christian writers praise him, while Zoroastrian tradition calls him “the sinner”.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 410,
+      "end": 410
+    },
+    "sequence": 14101,
+    "era": "zoroastrianism-sasanians",
+    "region": "mesopotamia",
+    "place": "Seleucia-Ctesiphon",
+    "locations": [
+      {
+        "place": "ctesiphon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "synodicon-orientale",
+        "ref": "The synod of Isaac, 410"
+      },
+      {
+        "work": "tabari",
+        "ref": "Yazdegerd I"
+      }
+    ],
+    "note": "Late in his reign a fire temple was destroyed by a Christian, and he allowed punishment to begin."
+  },
+  {
+    "id": "zurvan-father-of-the-two-spirits",
+    "title": "Zurvan, father of the two spirits",
+    "summary": "Armenian and Syriac Christians report a Persian teaching that Time, Zurvan, was the father of both Ahura Mazda and the Evil Spirit.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 440,
+      "end": 450
+    },
+    "sequence": 14401,
+    "era": "zoroastrianism-sasanians",
+    "region": "caucasus",
+    "place": "Armenia",
+    "locations": [
+      {
+        "place": "artaxata",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "eznik",
+        "ref": "Book 2"
+      },
+      {
+        "work": "elishe",
+        "ref": "Chapter 2"
+      }
+    ],
+    "note": "The books of the Zoroastrians themselves hardly mention it. Scholars disagree on whether it was a separate sect or simply one way of telling the creation story."
+  },
+  {
+    "id": "battle-of-avarayr",
+    "title": "Armenia fights to stay Christian",
+    "summary": "Yazdegerd II orders the Armenians to become Zoroastrian. Vardan Mamikonian leads a revolt and is killed at Avarayr. The Persians win the battle, but Armenia keeps its faith.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 451,
+      "end": 451
+    },
+    "sequence": 14512,
+    "era": "zoroastrianism-sasanians",
+    "region": "caucasus",
+    "place": "Avarayr",
+    "locations": [
+      {
+        "place": "avarayr",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "elishe",
+        "ref": "Chapters 2–6"
+      },
+      {
+        "work": "lazar-parpetsi",
+        "ref": "Book 2"
+      }
+    ],
+    "note": "A treaty in 484 confirmed the Armenians’ freedom of worship."
+  },
+  {
+    "id": "mazdak",
+    "title": "Mazdak preaches sharing",
+    "summary": "The priest Mazdak teaches that greed and envy come from inequality, and that goods should be shared. King Kavad supports him against the nobles. In the end Mazdak and many followers are killed by Prince Khosrow.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 494,
+      "end": 529
+    },
+    "sequence": 14941,
+    "era": "zoroastrianism-sasanians",
+    "region": "mesopotamia",
+    "place": "Ctesiphon",
+    "locations": [
+      {
+        "place": "ctesiphon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Kavad I and Khosrow I"
+      },
+      {
+        "work": "ibn-al-nadim",
+        "ref": "On the Mazdakites"
+      },
+      {
+        "work": "siyasatnama",
+        "ref": "Chapter 44"
+      }
+    ],
+    "note": "All accounts were written by enemies, who say that women were shared too. The year of the killing is given as about 524 to 531."
+  },
+  {
+    "id": "khosrow-i-restores-order",
+    "title": "Khosrow I and the state religion",
+    "summary": "Khosrow, called “of the immortal soul”, ends the Mazdakite movement, strengthens the priests and has religious books checked. He also welcomes Greek and Indian learning.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 531,
+      "end": 579
+    },
+    "sequence": 15311,
+    "era": "zoroastrianism-sasanians",
+    "region": "mesopotamia",
+    "place": "Ctesiphon",
+    "locations": [
+      {
+        "place": "ctesiphon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "denkard",
+        "ref": "Book 4"
+      },
+      {
+        "work": "tabari",
+        "ref": "Khosrow I"
+      }
+    ]
+  },
+  {
+    "id": "sogdian-fire-worship-in-china",
+    "title": "Fire worship travels to China",
+    "summary": "An Jia, a Sogdian leader of the foreign merchants, is buried near Chang’an. Over the door of his tomb, priests with covered mouths tend a sacred fire.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 579,
+      "end": 579
+    },
+    "sequence": 15791,
+    "era": "zoroastrianism-sasanians",
+    "region": "north-china",
+    "place": "Chang’an, now Xi’an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Tomb of An Jia, Xi’an"
+      }
+    ],
+    "note": "Sogdian religion was a local form of Zoroastrianism with gods of its own."
+  },
+  {
+    "id": "zoroastrian-temple-in-changan",
+    "title": "A temple for the fire god in the Tang capital",
+    "summary": "An official shrine for the foreign “heaven god” stands in the west of Chang’an. Its keepers are Iranians given Chinese rank.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 621,
+      "end": 621
+    },
+    "sequence": 16211,
+    "era": "zoroastrianism-sasanians",
+    "region": "north-china",
+    "place": "Chang’an, now Xi’an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "tongdian",
+        "ref": "Chapter 40"
+      },
+      {
+        "work": "changan-zhi",
+        "ref": "Buzheng ward"
+      }
+    ]
+  },
+  {
+    "id": "heraclius-sacks-shiz",
+    "title": "Heraclius sacks the great fire temple",
+    "summary": "In the long war after Persia took Jerusalem, the Roman emperor Heraclius strikes into Azerbaijan and wrecks the temple of Adur Gushnasp. The fire itself is saved and brought back.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 623,
+      "end": 624
+    },
+    "sequence": 16231,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "place": "Shiz, now Takht-e Soleyman",
+    "locations": [
+      {
+        "place": "takht-e-soleyman",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "theophanes",
+        "ref": "Year 623"
+      },
+      {
+        "work": "sebeos",
+        "ref": "Chapter 38"
+      }
+    ]
+  },
+  {
+    "id": "yazdegerd-iii-crowned",
+    "title": "The last Zoroastrian king is crowned",
+    "summary": "Yazdegerd III is made king as a boy after years of civil war. Zoroastrians still count their years from his crowning.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 632,
+      "end": 632
+    },
+    "sequence": 16321,
+    "era": "zoroastrianism-sasanians",
+    "region": "persia",
+    "place": "Istakhr",
+    "locations": [
+      {
+        "place": "istakhr",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Yazdegerd III"
+      },
+      {
+        "work": "al-biruni-chronology",
+        "ref": "On the eras of the nations"
+      }
+    ],
+    "note": "Year 1 begins on 16 June 632. The letters Y.Z. mark years in this count."
+  },
+  {
+    "id": "magians-people-of-the-book",
+    "title": "Are Zoroastrians people of the Book?",
+    "summary": "The caliph Umar hesitates to accept tax from the Magians, as Muslims call Zoroastrians. He is told that Muhammad took it from those of Hajar, so they are protected like Jews and Christians.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 634,
+      "end": 644
+    },
+    "sequence": 16341,
+    "era": "zoroastrianism-conquest",
+    "region": "arabia",
+    "place": "Medina and Hajar in eastern Arabia",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      },
+      {
+        "place": "bahrain",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "bukhari",
+        "ref": "3156–3157"
+      },
+      {
+        "work": "muwatta",
+        "ref": "Book 17, on the jizya of the Magians"
+      },
+      {
+        "work": "quran",
+        "ref": "22:17"
+      }
+    ],
+    "note": "The protection was less full than for Jews and Christians: most jurists did not let Muslims marry their women or eat meat they had killed."
+  },
+  {
+    "id": "death-of-yazdegerd-iii",
+    "title": "Death of the last Sasanian king",
+    "summary": "Yazdegerd III flees from city to city before the Arab armies and is murdered near Merv, tradition says by a miller. The empire that protected the faith is gone.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 651,
+      "end": 651
+    },
+    "sequence": 16511,
+    "era": "zoroastrianism-conquest",
+    "region": "western-regions",
+    "place": "Merv",
+    "locations": [
+      {
+        "place": "merv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 31 AH"
+      },
+      {
+        "work": "baladhuri",
+        "ref": "The conquest of Khurasan"
+      }
+    ]
+  },
+  {
+    "id": "peroz-in-china",
+    "title": "A Persian prince at the Tang court",
+    "summary": "Peroz, son of Yazdegerd III, asks China for help. The Tang name him governor and then king of Persia, but he never wins the country back.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 661,
+      "end": 679
+    },
+    "sequence": 16611,
+    "era": "zoroastrianism-conquest",
+    "region": "north-china",
+    "place": "Chang’an, now Xi’an",
+    "locations": [
+      {
+        "place": "sistan",
+        "certainty": "approximate"
+      },
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 198"
+      },
+      {
+        "work": "xin-tangshu",
+        "ref": "Chapter 221"
+      }
+    ],
+    "note": "The Chinese histories disagree on when he died."
+  },
+  {
+    "id": "zoroastrian-echoes-in-islam",
+    "title": "Did Zoroastrian ideas reach early Islam?",
+    "summary": "Muslims and Zoroastrians both pray five times a day and speak of a narrow bridge that the dead must cross. Some scholars have argued for Persian influence. Muslims hold that these teachings came by revelation.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 632,
+      "end": 900
+    },
+    "sequence": 16329,
+    "era": "zoroastrianism-conquest",
+    "region": "mesopotamia",
+    "place": "Iraq and Iran",
+    "traditions": [
+      "zoroastrianism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "18:107"
+      },
+      {
+        "work": "bukhari",
+        "ref": "7439"
+      },
+      {
+        "work": "gathas",
+        "ref": "Yasna 46:10–11"
+      },
+      {
+        "work": "goldziher-parsism",
+        "ref": "Islam and Parsism"
+      }
+    ],
+    "note": "Firm evidence: the word firdaws, “paradise”, goes back to an Iranian word. The rest rests on likeness, and no early source describes borrowing. Persian converts did shape later Islamic learning and government."
+  },
+  {
+    "id": "behafarid",
+    "title": "Behafarid tries to renew the faith",
+    "summary": "Near Nishapur, Behafarid claims a revelation and teaches seven prayers a day. Zoroastrian priests complain to the Muslim commander Abu Muslim, who has him put to death.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 747,
+      "end": 749
+    },
+    "sequence": 17471,
+    "era": "zoroastrianism-conquest",
+    "region": "persia",
+    "place": "Khwaf, near Nishapur",
+    "locations": [
+      {
+        "place": "nishapur",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "al-biruni-chronology",
+        "ref": "On false prophets"
+      },
+      {
+        "work": "ibn-al-nadim",
+        "ref": "On Behafarid"
+      }
+    ]
+  },
+  {
+    "id": "settling-at-sanjan",
+    "title": "The Parsis settle at Sanjan",
+    "summary": "A group of Zoroastrians leaves Iran by sea and lands in Gujarat. A Hindu king lets them stay if they learn the local language, lay down their arms and hold weddings at evening. They become the Parsis, the Persians.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 716,
+      "end": 936
+    },
+    "sequence": 17161,
+    "era": "zoroastrianism-conquest",
+    "region": "india",
+    "place": "Sanjan, Gujarat",
+    "locations": [
+      {
+        "place": "hormuz",
+        "certainty": "traditional"
+      },
+      {
+        "place": "diu",
+        "certainty": "traditional"
+      },
+      {
+        "place": "sanjan",
+        "certainty": "traditional"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "qissa-i-sanjan",
+        "ref": "The voyage and the landing"
+      }
+    ],
+    "note": "The only full account is a poem of 1599. Scholars have argued for 716, 785 and 936 among others. The well-known tale of sugar stirred into a full bowl of milk is not in it."
+  },
+  {
+    "id": "babak-khorramdin",
+    "title": "Babak’s revolt",
+    "summary": "Babak leads the Khurramites, whose beliefs owe much to Mazdak, against the caliphs for some twenty years from a mountain fort in Azerbaijan. He is captured and executed at Samarra.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 816,
+      "end": 838
+    },
+    "sequence": 18161,
+    "era": "zoroastrianism-conquest",
+    "region": "persia",
+    "place": "Babak’s fort, Azerbaijan",
+    "locations": [
+      {
+        "place": "babak-fort",
+        "certainty": "known"
+      },
+      {
+        "place": "samarra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Years 201–223 AH"
+      },
+      {
+        "work": "ibn-al-nadim",
+        "ref": "On the Khurramites"
+      }
+    ],
+    "note": "The Khurramites were not orthodox Zoroastrians, but drew on the same Persian past."
+  },
+  {
+    "id": "debate-before-al-mamun",
+    "title": "A priest debates before the caliph",
+    "summary": "The high priest Adurfarnbag answers a man who has left the faith, in front of the caliph al-Ma’mun. He also begins the great collection later called the Denkard.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 813,
+      "end": 833
+    },
+    "sequence": 18133,
+    "era": "zoroastrianism-conquest",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "gujastak-abalish",
+        "ref": "The debate"
+      },
+      {
+        "work": "denkard",
+        "ref": "Book 3"
+      }
+    ],
+    "note": "Known only from Zoroastrian books."
+  },
+  {
+    "id": "cypress-of-kashmar",
+    "title": "The caliph fells Zoroaster’s cypress",
+    "summary": "Tradition says that Zoroaster planted a great cypress at Kashmar when Vishtaspa accepted the faith. The caliph al-Mutawakkil has it cut down for his palace, but is murdered before it arrives.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 861,
+      "end": 861
+    },
+    "sequence": 18611,
+    "era": "zoroastrianism-conquest",
+    "region": "persia",
+    "place": "Kashmar, Khurasan",
+    "locations": [
+      {
+        "place": "kashmar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "shahnameh",
+        "ref": "The reign of Goshtasp"
+      },
+      {
+        "work": "tarikh-i-bayhaq",
+        "ref": "The cypress of Kashmar"
+      }
+    ]
+  },
+  {
+    "id": "letters-of-manushchihr",
+    "title": "A quarrel over purity",
+    "summary": "The high priest Manushchihr writes letters against his brother Zadspram, who wants a simpler form of the great cleansing rite. They show a community trying to hold together with fewer priests.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 881,
+      "end": 881
+    },
+    "sequence": 18811,
+    "era": "zoroastrianism-conquest",
+    "region": "persia",
+    "place": "Shiraz, Kerman and Sirkan",
+    "locations": [
+      {
+        "place": "shiraz",
+        "certainty": "approximate"
+      },
+      {
+        "place": "kerman",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "manushchihr-letters",
+        "ref": "The three letters"
+      }
+    ]
+  },
+  {
+    "id": "pahlavi-books",
+    "title": "The Pahlavi books save the tradition",
+    "summary": "As numbers fall, priests write down what they fear will be lost: the Bundahishn on creation, the Denkard on the whole faith, and guides to law and ritual. Most of what is known of older belief comes from them.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 850,
+      "end": 1000
+    },
+    "sequence": 18501,
+    "era": "zoroastrianism-conquest",
+    "region": "mesopotamia",
+    "place": "Baghdad and Fars",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "approximate"
+      },
+      {
+        "place": "shiraz",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "bundahishn",
+        "ref": "Chapters 1–36"
+      },
+      {
+        "work": "denkard",
+        "ref": "Books 3–9"
+      }
+    ]
+  },
+  {
+    "id": "arda-wiraz-visits-heaven-and-hell",
+    "title": "Arda Wiraz sees heaven and hell",
+    "summary": "A righteous man’s soul leaves his body for seven days. Guided by two divine beings, he crosses the bridge of judgement and sees how the good are rewarded and the wicked punished.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 1000
+    },
+    "sequence": 18002,
+    "era": "zoroastrianism-conquest",
+    "region": "persia",
+    "place": "Fars",
+    "locations": [
+      {
+        "place": "shiraz",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "arda-wiraz",
+        "ref": "Chapters 1–101"
+      }
+    ],
+    "note": "The story is older than the version we have. It is often compared with the Muslim story of Muhammad’s ascent and with Dante, but no direct link has been shown."
+  },
+  {
+    "id": "iran-becomes-mostly-muslim",
+    "title": "Iran becomes mostly Muslim",
+    "summary": "Over about three centuries most Iranians become Muslim. Taxes, social rules and marriage play a part as well as belief, and force at some times and places. Zoroastrians become a minority, strongest in Fars, Kerman and Yazd.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 1000
+    },
+    "sequence": 18003,
+    "era": "zoroastrianism-conquest",
+    "region": "persia",
+    "place": "Fars, Kerman and Yazd",
+    "locations": [
+      {
+        "place": "shiraz",
+        "certainty": "approximate"
+      },
+      {
+        "place": "kerman",
+        "certainty": "approximate"
+      },
+      {
+        "place": "yazd",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "bulliet-conversion",
+        "ref": "Iran"
+      },
+      {
+        "work": "istakhri",
+        "ref": "On Fars"
+      }
+    ],
+    "note": "The pace is an estimate. One well-known study worked it out from the family names of scholars."
+  },
+  {
+    "id": "shahnameh-completed",
+    "title": "The Book of Kings",
+    "summary": "Ferdowsi, a Muslim, finishes the Shahnameh, a vast poem on Iran’s kings from the first man to the Arab conquest. It keeps alive Jamshid, Fereydun and the story of Zoroaster.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1010,
+      "end": 1010
+    },
+    "sequence": 20101,
+    "era": "zoroastrianism-conquest",
+    "region": "persia",
+    "place": "Tus",
+    "locations": [
+      {
+        "place": "tus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "shahnameh",
+        "ref": "Epilogue"
+      }
+    ],
+    "note": "About a thousand lines on Zoroaster are by an earlier poet, Daqiqi."
+  },
+  {
+    "id": "kanheri-inscriptions",
+    "title": "Zoroastrian visitors at the Kanheri caves",
+    "summary": "Visitors with Persian names carve their names and the date in Pahlavi script at a Buddhist cave monastery near today’s Mumbai. These are among the first firm dates for Zoroastrians in western India.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1009,
+      "end": 1021
+    },
+    "sequence": 20091,
+    "era": "zoroastrianism-survival",
+    "region": "india",
+    "place": "Kanheri caves, Mumbai",
+    "locations": [
+      {
+        "place": "kanheri",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "kanheri-pahlavi",
+        "ref": "Inscriptions of 1009 and 1021"
+      }
+    ]
+  },
+  {
+    "id": "neryosang-translates-into-sanskrit",
+    "title": "The Avesta in Sanskrit",
+    "summary": "The Parsi priest Neryosang Dhaval puts parts of the Avesta and other books into Sanskrit, so that Indian Zoroastrians can study them.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1100,
+      "end": 1200
+    },
+    "sequence": 21001,
+    "era": "zoroastrianism-survival",
+    "region": "india",
+    "place": "Sanjan, Gujarat",
+    "locations": [
+      {
+        "place": "sanjan",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "neryosang-sanskrit",
+        "ref": "Yasna"
+      }
+    ],
+    "note": "His date is not certain."
+  },
+  {
+    "id": "sanjan-falls",
+    "title": "Sanjan falls and the sacred fire is hidden",
+    "summary": "A Muslim army takes Sanjan. The priests carry their holiest fire, the Iranshah, into a cave on Bahrot hill for twelve years, and then to Vansda and Navsari.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1465,
+      "end": 1490
+    },
+    "sequence": 24651,
+    "era": "zoroastrianism-survival",
+    "region": "india",
+    "place": "Sanjan and Bahrot",
+    "locations": [
+      {
+        "place": "sanjan",
+        "certainty": "known"
+      },
+      {
+        "place": "bahrot",
+        "certainty": "traditional"
+      },
+      {
+        "place": "vansda",
+        "certainty": "known"
+      },
+      {
+        "place": "navsari",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "qissa-i-sanjan",
+        "ref": "The fall of Sanjan"
+      }
+    ],
+    "note": "Scholars disagree on the year. Some connect it with a much earlier invasion, in 1297."
+  },
+  {
+    "id": "persian-rivayats",
+    "title": "Letters between India and Iran",
+    "summary": "The Parsis send Nariman Hoshang to Iran with questions about ritual. The priests of the Yazd region reply, glad to learn that fellow believers live in India. Twenty-six such letters follow over three centuries.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1478,
+      "end": 1773
+    },
+    "sequence": 24781,
+    "era": "zoroastrianism-survival",
+    "region": "persia",
+    "place": "Yazd and Sharifabad",
+    "locations": [
+      {
+        "place": "yazd",
+        "certainty": "known"
+      },
+      {
+        "place": "sharifabad",
+        "certainty": "known"
+      },
+      {
+        "place": "navsari",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "rivayats",
+        "ref": "Nariman Hoshang, 1478"
+      },
+      {
+        "work": "iranica",
+        "ref": "Parsi communities i. Early history"
+      }
+    ]
+  },
+  {
+    "id": "meherji-rana-meets-akbar",
+    "title": "Meherji Rana at Akbar’s court",
+    "summary": "The Navsari priest Meherji Rana explains the faith to the Mughal emperor Akbar, who has a fire kept burning at his palace. Akbar gives him land, and the Parsis make him their high priest.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1578,
+      "end": 1578
+    },
+    "sequence": 25781,
+    "era": "zoroastrianism-survival",
+    "region": "india",
+    "place": "Fatehpur Sikri",
+    "locations": [
+      {
+        "place": "navsari",
+        "certainty": "known"
+      },
+      {
+        "place": "fatehpur-sikri",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "badauni",
+        "ref": "Akbar and the fire-worshippers of Navsari"
+      },
+      {
+        "work": "akbarnama",
+        "ref": "The Ibadat Khana"
+      }
+    ]
+  },
+  {
+    "id": "qissa-i-sanjan-written",
+    "title": "The story of Sanjan is written",
+    "summary": "The priest Bahman Kaikobad sets down in Persian verse what elders have told him of the flight from Iran and the travels of the sacred fire.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1599,
+      "end": 1599
+    },
+    "sequence": 25991,
+    "era": "zoroastrianism-survival",
+    "region": "india",
+    "place": "Navsari",
+    "locations": [
+      {
+        "place": "navsari",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "qissa-i-sanjan",
+        "ref": "Closing verses"
+      }
+    ],
+    "note": "Sometimes dated 1600."
+  },
+  {
+    "id": "shah-abbas-moves-zoroastrians",
+    "title": "Shah Abbas moves Zoroastrians to Isfahan",
+    "summary": "The shah brings families from Yazd and Kerman to work at his new capital. They live in their own suburb, Gabrabad, which European travellers describe.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1598,
+      "end": 1629
+    },
+    "sequence": 25982,
+    "era": "zoroastrianism-survival",
+    "region": "persia",
+    "place": "Isfahan",
+    "locations": [
+      {
+        "place": "isfahan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "della-valle",
+        "ref": "Letters from Isfahan"
+      },
+      {
+        "work": "chardin",
+        "ref": "Description of Isfahan"
+      }
+    ]
+  },
+  {
+    "id": "first-tower-of-silence-in-bombay",
+    "title": "Bombay’s first Tower of Silence",
+    "summary": "Parsis move to Bombay under English rule. Hirji Modi builds a round stone tower on Malabar Hill, where the dead are left to birds so that they do not pollute earth or fire.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1672,
+      "end": 1673
+    },
+    "sequence": 26721,
+    "era": "zoroastrianism-survival",
+    "region": "india",
+    "place": "Malabar Hill, Mumbai",
+    "locations": [
+      {
+        "place": "malabar-hill",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "parsee-prakash",
+        "ref": "Volume 1"
+      },
+      {
+        "work": "karaka",
+        "ref": "Volume 1"
+      }
+    ]
+  },
+  {
+    "id": "forced-conversion-at-isfahan",
+    "title": "Forced conversion under the last Safavids",
+    "summary": "Shah Sultan Husayn orders Zoroastrians to become Muslim. Many at Isfahan are forced to convert, flee or are killed, and their fire temple is destroyed.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1694,
+      "end": 1722
+    },
+    "sequence": 26941,
+    "era": "zoroastrianism-survival",
+    "region": "persia",
+    "place": "Isfahan",
+    "locations": [
+      {
+        "place": "isfahan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "de-bruyn",
+        "ref": "Travels, Isfahan"
+      }
+    ],
+    "note": "The numbers killed in later accounts cannot be checked."
+  },
+  {
+    "id": "iranshah-reaches-udvada",
+    "title": "The Iranshah fire comes to Udvada",
+    "summary": "After quarrels between priests at Navsari, the oldest Parsi fire is moved to the seaside village of Udvada. It still burns there and draws pilgrims.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1742,
+      "end": 1742
+    },
+    "sequence": 27421,
+    "era": "zoroastrianism-survival",
+    "region": "india",
+    "place": "Udvada, Gujarat",
+    "locations": [
+      {
+        "place": "navsari",
+        "certainty": "known"
+      },
+      {
+        "place": "surat",
+        "certainty": "known"
+      },
+      {
+        "place": "valsad",
+        "certainty": "known"
+      },
+      {
+        "place": "udvada",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "iranica",
+        "ref": "Parsi communities i. Early history"
+      }
+    ],
+    "note": "Tradition holds that it was first lit at Sanjan. Navsari then lit a great fire of its own in 1765."
+  },
+  {
+    "id": "calendar-split",
+    "title": "A calendar divides the Parsis",
+    "summary": "Parsis learn that their calendar is a month behind that of Iran. A group at Surat adopts the Iranian reckoning and becomes the Kadmis. Most keep the old one and are called Shahanshahis.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1745,
+      "end": 1745
+    },
+    "sequence": 27451,
+    "era": "zoroastrianism-survival",
+    "region": "india",
+    "place": "Surat",
+    "locations": [
+      {
+        "place": "surat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "iranica",
+        "ref": "Parsi communities i. Early history"
+      },
+      {
+        "work": "parsee-prakash",
+        "ref": "Volume 1"
+      }
+    ],
+    "note": "A third calendar, the Fasli, was put forward in 1906 to follow the seasons. Many Iranian Zoroastrians use a form of it."
+  },
+  {
+    "id": "avesta-reaches-europe",
+    "title": "The Avesta reaches Europe",
+    "summary": "Anquetil-Duperron studies with priests at Surat, brings about 180 manuscripts to Paris and prints the first European translation. The scholar William Jones calls it a fake, but later work proves it real.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1771,
+      "end": 1771
+    },
+    "sequence": 27711,
+    "era": "zoroastrianism-reform",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "surat",
+        "certainty": "known"
+      },
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "anquetil-zend-avesta",
+        "ref": "Volumes 1–3"
+      },
+      {
+        "work": "jones-letter",
+        "ref": "Letter to Monsieur Anquetil du Perron"
+      }
+    ]
+  },
+  {
+    "id": "missionaries-challenge-the-parsis",
+    "title": "Missionaries challenge the Parsis",
+    "summary": "Two Parsi students in Bombay become Christians, and the Scottish missionary John Wilson attacks Zoroastrian belief in print. The shock pushes Parsis to study their own scriptures.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1839,
+      "end": 1843
+    },
+    "sequence": 28391,
+    "era": "zoroastrianism-reform",
+    "region": "india",
+    "place": "Mumbai",
+    "locations": [
+      {
+        "place": "mumbai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "wilson-parsi-religion",
+        "ref": "The Parsi Religion, 1843"
+      }
+    ]
+  },
+  {
+    "id": "reform-society-founded",
+    "title": "A society to reform the faith",
+    "summary": "Naoroji Furdunji, Dadabhai Naoroji and others found the Rahnumai Mazdayasnan Sabha, the guides on the Mazdayasnan path. They want simpler ritual and education for women.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1851,
+      "end": 1851
+    },
+    "sequence": 28511,
+    "era": "zoroastrianism-reform",
+    "region": "india",
+    "place": "Mumbai",
+    "locations": [
+      {
+        "place": "mumbai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "karaka",
+        "ref": "Volume 2"
+      },
+      {
+        "work": "naoroji-writings",
+        "ref": "The Parsee Religion"
+      }
+    ]
+  },
+  {
+    "id": "manekji-goes-to-iran",
+    "title": "Manekji Hataria goes to help Iran’s Zoroastrians",
+    "summary": "Sent by the Parsis of Bombay, Manekji finds only about 7,000 believers, poor and ill-treated. He opens schools, mends fire temples and argues their case with the shah.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1854,
+      "end": 1854
+    },
+    "sequence": 28541,
+    "era": "zoroastrianism-reform",
+    "region": "persia",
+    "place": "Yazd, Kerman and Tehran",
+    "locations": [
+      {
+        "place": "bushehr",
+        "certainty": "known"
+      },
+      {
+        "place": "yazd",
+        "certainty": "known"
+      },
+      {
+        "place": "kerman",
+        "certainty": "known"
+      },
+      {
+        "place": "tehran",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "hataria-report",
+        "ref": "Report of his journey to Iran"
+      },
+      {
+        "work": "iranica",
+        "ref": "Hataria, Manekji Limji"
+      }
+    ]
+  },
+  {
+    "id": "gathas-recognised-as-oldest",
+    "title": "The Gathas are found to be Zoroaster’s own words",
+    "summary": "Martin Haug, teaching at Poona, shows that the Gathas are in an older language than the rest of the Avesta and argues that only they are Zoroaster’s. Reformers take them as the true core of the faith.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1862,
+      "end": 1862
+    },
+    "sequence": 28621,
+    "era": "zoroastrianism-reform",
+    "region": "india",
+    "place": "Pune",
+    "locations": [
+      {
+        "place": "pune",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "haug-essays",
+        "ref": "Essays on the Parsis, 1862"
+      }
+    ],
+    "note": "His view that Zoroaster taught strict belief in one God has been debated ever since."
+  },
+  {
+    "id": "zoroastrians-of-europe",
+    "title": "A Zoroastrian society in London",
+    "summary": "Muncherjee Cama and Dadabhai Naoroji found the first Zoroastrian association in Europe, to provide burial and a place of prayer.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1861,
+      "end": 1861
+    },
+    "sequence": 28611,
+    "era": "zoroastrianism-reform",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "ztfe-history",
+        "ref": "Foundation, 1861"
+      }
+    ]
+  },
+  {
+    "id": "poll-tax-ended",
+    "title": "Iran ends the poll tax on Zoroastrians",
+    "summary": "After years of appeals by Manekji and the Parsis, the shah lifts the jizya, the tax that Zoroastrians had paid as non-Muslims since the Arab conquest.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1882,
+      "end": 1882
+    },
+    "sequence": 28821,
+    "era": "zoroastrianism-reform",
+    "region": "persia",
+    "place": "Tehran",
+    "locations": [
+      {
+        "place": "tehran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "qajar-farman",
+        "ref": "Naser al-Din Shah, August 1882"
+      },
+      {
+        "work": "iranica",
+        "ref": "Hataria, Manekji Limji"
+      }
+    ]
+  },
+  {
+    "id": "nietzsche-zarathustra",
+    "title": "Nietzsche borrows Zarathustra",
+    "summary": "The German philosopher makes the prophet speak for his own ideas in Thus Spoke Zarathustra. He chose him because Zarathustra was, he said, the first to see life as a fight between good and evil.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1883,
+      "end": 1885
+    },
+    "sequence": 28831,
+    "era": "zoroastrianism-reform",
+    "region": "western-europe",
+    "place": "Sils Maria, Switzerland",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "nietzsche-zarathustra-book",
+        "ref": "Parts 1–4"
+      },
+      {
+        "work": "nietzsche-ecce-homo",
+        "ref": "Why I am a destiny, 3"
+      }
+    ],
+    "note": "The book does not teach Zoroastrianism."
+  },
+  {
+    "id": "ilm-e-khshnoom",
+    "title": "A hidden meaning in the Avesta",
+    "summary": "Behramshah Shroff teaches that prayers and rites hold secret knowledge. He says that he learned it from hidden Zoroastrians living in Mount Damavand. His movement defends every traditional rite.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1907,
+      "end": 1907
+    },
+    "sequence": 29071,
+    "era": "zoroastrianism-reform",
+    "region": "india",
+    "place": "Surat and Mumbai",
+    "locations": [
+      {
+        "place": "surat",
+        "certainty": "known"
+      },
+      {
+        "place": "mumbai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "ilm-e-khshnoom-writings",
+        "ref": "Teachings of Behramshah Shroff"
+      },
+      {
+        "work": "iranica",
+        "ref": "Behramshah Naoroji Shroff"
+      }
+    ],
+    "note": "There is no evidence for the hidden community outside his own account."
+  },
+  {
+    "id": "who-is-a-parsi",
+    "title": "A court decides who is a Parsi",
+    "summary": "Can the French wife of a Parsi, who has taken up his faith, use Parsi temples and towers? The Bombay High Court says no. It accepts the children of Parsi fathers, but not of Parsi mothers married outside.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1908,
+      "end": 1908
+    },
+    "sequence": 29081,
+    "era": "zoroastrianism-reform",
+    "region": "india",
+    "place": "Mumbai",
+    "locations": [
+      {
+        "place": "mumbai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "petit-v-jeejeebhoy",
+        "ref": "Petit v. Jijibhai"
+      }
+    ],
+    "note": "The case is known as Petit v. Jijibhai, and its report is dated 1909. Its effect is still argued over."
+  },
+  {
+    "id": "seat-in-parliament",
+    "title": "A Zoroastrian sits in Iran’s parliament",
+    "summary": "After the Constitutional Revolution, the merchant Jamshid Jamshidian enters the first Iranian parliament. Zoroastrians have kept a reserved seat since.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1906,
+      "end": 1909
+    },
+    "sequence": 29061,
+    "era": "zoroastrianism-reform",
+    "region": "persia",
+    "place": "Tehran",
+    "locations": [
+      {
+        "place": "tehran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "iran-electoral-laws",
+        "ref": "1906 and 1909"
+      }
+    ]
+  },
+  {
+    "id": "yazd-fire-temple",
+    "title": "Yazd’s great fire gets a new home",
+    "summary": "Iran’s highest-ranking fire is housed in a new temple at Yazd, paid for by Parsis and local believers. Tradition says that it has burned since about AD 470.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1934,
+      "end": 1934
+    },
+    "sequence": 29341,
+    "era": "zoroastrianism-reform",
+    "region": "persia",
+    "place": "Yazd",
+    "locations": [
+      {
+        "place": "yazd",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "yazd-inscription",
+        "ref": "Dedication of the temple"
+      }
+    ],
+    "note": "The early date rests on tradition."
+  },
+  {
+    "id": "first-world-congress",
+    "title": "The first World Zoroastrian Congress",
+    "summary": "Delegates from India, Pakistan and Iran meet in Tehran. Congresses have been held every few years since, most recently in cities as far apart as Perth and New York.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1960,
+      "end": 1960
+    },
+    "sequence": 29601,
+    "era": "zoroastrianism-today",
+    "region": "persia",
+    "place": "Tehran",
+    "locations": [
+      {
+        "place": "tehran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "world-zoroastrian-congress",
+        "ref": "First congress, 1960"
+      }
+    ]
+  },
+  {
+    "id": "fezana-founded",
+    "title": "Zoroastrians organise in North America",
+    "summary": "As families move from India, Pakistan and Iran, local groups form a federation, FEZANA. North America becomes one of the largest Zoroastrian communities.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1987,
+      "end": 1987
+    },
+    "sequence": 29871,
+    "era": "zoroastrianism-today",
+    "region": "americas",
+    "place": "Chicago",
+    "locations": [
+      {
+        "place": "chicago",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "fezana",
+        "ref": "Foundation, 1987"
+      }
+    ]
+  },
+  {
+    "id": "vultures-vanish",
+    "title": "The vultures disappear",
+    "summary": "A cattle drug poisons almost all of India’s vultures, and the Towers of Silence no longer work as they should. Mumbai’s Parsis turn to mirrors that focus the sun’s heat on the bodies, and some choose cremation.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1992,
+      "end": 2007
+    },
+    "sequence": 29921,
+    "era": "zoroastrianism-today",
+    "region": "india",
+    "place": "Malabar Hill, Mumbai",
+    "locations": [
+      {
+        "place": "malabar-hill",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "vulture-study",
+        "ref": "Loss of South Asian vultures"
+      }
+    ],
+    "note": "In Iran the towers had already gone out of use by the 1970s, and most believers there bury their dead."
+  },
+  {
+    "id": "avesta-3000-years",
+    "title": "Three thousand years of the faith",
+    "summary": "UNESCO joins in marking 3,000 years of Zoroastrian culture, and lists Takht-e Soleyman, once home of the great fire Adur Gushnasp, as World Heritage.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2003,
+      "end": 2003
+    },
+    "sequence": 30031,
+    "era": "zoroastrianism-today",
+    "region": "persia",
+    "place": "Takht-e Soleyman",
+    "locations": [
+      {
+        "place": "takht-e-soleyman",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "No. 1077"
+      },
+      {
+        "work": "unesco-general-conference",
+        "ref": "Anniversaries, 2002–2003"
+      }
+    ],
+    "note": "The figure of 3,000 years follows the view that Zoroaster lived around 1000 BC."
+  },
+  {
+    "id": "nowruz-recognised",
+    "title": "The world marks Nowruz",
+    "summary": "The United Nations recognises 21 March as the International Day of Nowruz. The spring new year, one of the seven holy feasts of Zoroastrians, is kept by some 300 million people of many faiths.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2010,
+      "end": 2010
+    },
+    "sequence": 30101,
+    "era": "zoroastrianism-today",
+    "region": "world",
+    "place": "New York",
+    "locations": [
+      {
+        "place": "un-headquarters",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "un-nowruz",
+        "ref": "General Assembly resolution 64/253"
+      }
+    ],
+    "note": "Its first origin is unknown. It is much older than its first clear descriptions."
+  },
+  {
+    "id": "women-assist-as-priests",
+    "title": "Women become assistant priests in Iran",
+    "summary": "Iran’s council of priests accepts women as mobedyars, who may lead some ceremonies. Parsi priests in India do not follow.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 2011,
+      "end": 2011
+    },
+    "sequence": 30111,
+    "era": "zoroastrianism-today",
+    "region": "persia",
+    "place": "Tehran",
+    "locations": [
+      {
+        "place": "tehran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "press-zoroastrian",
+        "ref": "Middle East Eye, 2015"
+      }
+    ],
+    "note": "The year comes from press reports."
+  },
+  {
+    "id": "zoroastrians-counted",
+    "title": "A small and scattered people",
+    "summary": "A survey by North American Zoroastrians counts between 111,000 and 122,000 believers in the world. India’s Parsis fell from about 115,000 in 1941 to 57,264 in 2011.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2011,
+      "end": 2012
+    },
+    "sequence": 30112,
+    "era": "zoroastrianism-today",
+    "region": "world",
+    "place": "India, Iran, North America and elsewhere",
+    "locations": [
+      {
+        "place": "mumbai",
+        "certainty": "known"
+      },
+      {
+        "place": "yazd",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "fezana",
+        "ref": "Demographic survey, 2012"
+      },
+      {
+        "work": "india-census",
+        "ref": "1941 and 2011"
+      }
+    ],
+    "note": "Numbers for Iran are uncertain: estimates run from about 10,000 to over 23,000."
+  },
+  {
+    "id": "jiyo-parsi",
+    "title": "India tries to slow the decline",
+    "summary": "The government launches Jiyo Parsi, a scheme that pays for fertility treatment and encourages Parsis to have children.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2013,
+      "end": 2013
+    },
+    "sequence": 30131,
+    "era": "zoroastrianism-today",
+    "region": "india",
+    "place": "Mumbai",
+    "locations": [
+      {
+        "place": "mumbai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "jiyo-parsi-scheme",
+        "ref": "Ministry of Minority Affairs, 2013"
+      }
+    ],
+    "note": "Deaths still far outnumber births."
+  },
+  {
+    "id": "kurdistan-fire-temple",
+    "title": "A temple opens in Iraqi Kurdistan",
+    "summary": "Some Kurds, shaken by the violence of the Islamic State group, turn to Zoroastrianism as the faith of their ancestors. Their first official temple opens at Sulaymaniyah.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2016,
+      "end": 2016
+    },
+    "sequence": 30161,
+    "era": "zoroastrianism-today",
+    "region": "mesopotamia",
+    "place": "Sulaymaniyah",
+    "locations": [
+      {
+        "place": "sulaymaniyah",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "press-zoroastrian",
+        "ref": "Rudaw, 21 September 2016"
+      }
+    ],
+    "note": "How many have joined is unclear. Many still have to be registered as Muslims."
+  },
+  {
+    "id": "zoroastrian-councillor-returns",
+    "title": "A Zoroastrian councillor gets his seat back",
+    "summary": "Sepanta Niknam, elected in Yazd, is suspended because he is not a Muslim. After an outcry, a state council rules that he may serve.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2017,
+      "end": 2018
+    },
+    "sequence": 30171,
+    "era": "zoroastrianism-today",
+    "region": "persia",
+    "place": "Yazd",
+    "locations": [
+      {
+        "place": "yazd",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "press-zoroastrian",
+        "ref": "Radio Free Europe, July 2018"
+      }
+    ]
+  },
+  {
+    "id": "supreme-court-hears-parsi-women",
+    "title": "India’s top court considers Parsi women",
+    "summary": "Nine judges hear arguments on religious custom and equality. One question is whether a Parsi woman who marries outside the faith can be kept out of fire temples and funerals.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2026,
+      "end": 2026
+    },
+    "sequence": 30261,
+    "era": "zoroastrianism-today",
+    "region": "india",
+    "place": "New Delhi",
+    "locations": [
+      {
+        "place": "supreme-court-of-india",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sources": [
+      {
+        "work": "press-zoroastrian",
+        "ref": "LiveLaw, May and December 2026"
+      }
+    ],
+    "note": "Judgment was reserved on 14 May 2026 and had not been given by late December 2026."
+  }
+]

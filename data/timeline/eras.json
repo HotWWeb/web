@@ -668,5 +668,45 @@
     "id": "mesopotamia-rediscovery",
     "tradition": "mesopotamia",
     "name": "Rediscovery"
+  },
+  {
+    "id": "zoroastrianism-beginnings",
+    "tradition": "zoroastrianism",
+    "name": "Creation and Zoroaster"
+  },
+  {
+    "id": "zoroastrianism-achaemenids",
+    "tradition": "zoroastrianism",
+    "name": "The Achaemenid kings"
+  },
+  {
+    "id": "zoroastrianism-parthians",
+    "tradition": "zoroastrianism",
+    "name": "Greeks and Parthians"
+  },
+  {
+    "id": "zoroastrianism-sasanians",
+    "tradition": "zoroastrianism",
+    "name": "The Sasanian state religion"
+  },
+  {
+    "id": "zoroastrianism-conquest",
+    "tradition": "zoroastrianism",
+    "name": "The Arab conquest and after"
+  },
+  {
+    "id": "zoroastrianism-survival",
+    "tradition": "zoroastrianism",
+    "name": "Holding on in India and Iran"
+  },
+  {
+    "id": "zoroastrianism-reform",
+    "tradition": "zoroastrianism",
+    "name": "Parsis, scholars and reform"
+  },
+  {
+    "id": "zoroastrianism-today",
+    "tradition": "zoroastrianism",
+    "name": "Zoroastrians today"
   }
 ]

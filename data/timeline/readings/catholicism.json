@@ -192,6 +192,14 @@
     {
       "event": "pope-visits-synagogue",
       "era": "modern-church"
+    },
+    {
+      "event": "shapur-ii-persecutes-christians",
+      "era": "christian-empire"
+    },
+    {
+      "event": "battle-of-avarayr",
+      "era": "christian-empire"
     }
   ],
   "people": [

@@ -3166,5 +3166,175 @@
       "mesopotamia"
     ],
     "summary": "Banknote engraver who taught himself cuneiform and found the flood story on a tablet from Nineveh."
+  },
+  {
+    "id": "zoroaster",
+    "name": "Zoroaster (Zarathushtra)",
+    "group": "zoroastrianism-prophets",
+    "summary": "The prophet of Ahura Mazda, whose own hymns survive but whose date and homeland are disputed.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9010
+  },
+  {
+    "id": "kartir",
+    "name": "Kartir",
+    "group": "zoroastrianism-prophets",
+    "summary": "High priest under the early Sasanian kings, who left his life story carved in stone.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9020
+  },
+  {
+    "id": "mani",
+    "name": "Mani",
+    "group": "zoroastrianism-prophets",
+    "summary": "Founder of Manichaeism, who saw himself as the last prophet after Zoroaster, the Buddha and Jesus.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9030
+  },
+  {
+    "id": "mar-ammo",
+    "name": "Mar Ammo",
+    "group": "zoroastrianism-prophets",
+    "summary": "Mani’s apostle to the east, who took his teaching to Central Asia.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9040
+  },
+  {
+    "id": "cyrus",
+    "name": "Cyrus the Great",
+    "group": "zoroastrianism-kings",
+    "summary": "Founder of the Persian Empire. Whether he was a Zoroastrian is not known.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9050
+  },
+  {
+    "id": "xerxes",
+    "name": "Xerxes I",
+    "group": "zoroastrianism-kings",
+    "summary": "King of Persia who worshipped Ahura Mazda and invaded Greece.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9060
+  },
+  {
+    "id": "tiridates-of-armenia",
+    "name": "Tiridates I of Armenia",
+    "group": "zoroastrianism-kings",
+    "summary": "King and magus who went to Rome by land so as not to pollute the sea.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9070
+  },
+  {
+    "id": "yazdegerd-iii",
+    "name": "Yazdegerd III",
+    "group": "zoroastrianism-kings",
+    "summary": "The last Zoroastrian king of Iran, from whose reign Zoroastrians still count their years.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9080
+  },
+  {
+    "id": "peroz-iii",
+    "name": "Peroz",
+    "group": "zoroastrianism-kings",
+    "summary": "Son of Yazdegerd III, who sought help at the Chinese court.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9090
+  },
+  {
+    "id": "settlers-of-sanjan",
+    "name": "The settlers of Sanjan",
+    "group": "zoroastrianism-keepers",
+    "summary": "The Zoroastrians who sailed to Gujarat and became the Parsis, and the priests who later kept their fire.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9100
+  },
+  {
+    "id": "nariman-hoshang",
+    "name": "Nariman Hoshang",
+    "group": "zoroastrianism-keepers",
+    "summary": "Parsi layman who brought back the first letter from the priests of Iran.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9110
+  },
+  {
+    "id": "meherji-rana",
+    "name": "Meherji Rana",
+    "group": "zoroastrianism-keepers",
+    "summary": "Priest of Navsari who explained the faith to the emperor Akbar.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9120
+  },
+  {
+    "id": "manekji-hataria",
+    "name": "Manekji Limji Hataria",
+    "group": "zoroastrianism-keepers",
+    "summary": "Parsi envoy who spent 36 years helping the Zoroastrians of Iran.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9130
+  },
+  {
+    "id": "anquetil-duperron",
+    "name": "Anquetil-Duperron",
+    "group": "zoroastrianism-modern",
+    "summary": "French scholar who brought the Avesta to Europe.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9140
+  },
+  {
+    "id": "dadabhai-naoroji",
+    "name": "Dadabhai Naoroji",
+    "group": "zoroastrianism-modern",
+    "summary": "Parsi reformer who became the first Indian elected to the British parliament.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9150
+  },
+  {
+    "id": "behramshah-shroff",
+    "name": "Behramshah Shroff",
+    "group": "zoroastrianism-modern",
+    "summary": "Founder of Ilm-e-Khshnoom, a mystical reading of the Avesta.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9160
+  },
+  {
+    "id": "freddie-mercury",
+    "name": "Freddie Mercury",
+    "group": "zoroastrianism-modern",
+    "summary": "Singer of Queen, born Farrokh Bulsara to a Parsi family in Zanzibar.",
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "sequence": 9170
   }
 ]

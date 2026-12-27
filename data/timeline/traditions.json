@@ -63,5 +63,10 @@
     "id": "mesopotamia",
     "name": "Ancient Mesopotamian religion",
     "beginning": "heaven-and-earth-divided"
+  },
+  {
+    "id": "zoroastrianism",
+    "name": "Zoroastrianism",
+    "beginning": "ahura-mazda-creates-the-world"
   }
 ]
