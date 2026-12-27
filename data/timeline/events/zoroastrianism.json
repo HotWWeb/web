@@ -107,7 +107,8 @@
     "region": "western-regions",
     "place": "Central Asia",
     "traditions": [
-      "zoroastrianism"
+      "zoroastrianism",
+      "hinduism"
     ],
     "sources": [
       {
@@ -1048,7 +1049,8 @@
       }
     ],
     "traditions": [
-      "zoroastrianism"
+      "zoroastrianism",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -1962,7 +1964,8 @@
     ],
     "route": true,
     "traditions": [
-      "zoroastrianism"
+      "zoroastrianism",
+      "india"
     ],
     "sources": [
       {
