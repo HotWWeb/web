@@ -1964,7 +1964,7 @@
     "place": "York",
     "locations": [
       {
-        "place": "york",
+        "place": "york-cliffords-tower",
         "certainty": "known"
       }
     ],
@@ -2751,7 +2751,7 @@
     "place": "New Amsterdam, now New York",
     "locations": [
       {
-        "place": "new-york",
+        "place": "lower-manhattan",
         "certainty": "known"
       }
     ],
@@ -3394,7 +3394,7 @@
     "place": "New York",
     "locations": [
       {
-        "place": "new-york",
+        "place": "lower-manhattan",
         "certainty": "known"
       }
     ],
