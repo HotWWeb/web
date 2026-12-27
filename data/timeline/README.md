@@ -72,6 +72,8 @@ Some points are taken from, and most of the biblical ones were compared with, th
 
 Most points in China and on the routes from it were compared with [Wikidata](https://www.wikidata.org/) (CC0), Wikipedia or GeoNames, and many archaeological and temple sites are taken from Wikidata, rounded. For towns, the reference is the modern place.
 
+Points added for Catholicism after AD 100 come from Wikidata, rounded. `great-moravia` and `mincio` stand for wider areas.
+
 The points for Islam are taken from [Wikidata](https://www.wikidata.org/) (CC0), or from Wikipedia or GeoNames coordinates where Wikidata had none, and rounded. A town is often marked by its main mosque, shrine or monument.
 
 These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp`, `hudaybiyya` and `sifawa`.

@@ -285,7 +285,7 @@
     },
     "sequence": 16151,
     "era": "islam-muhammad",
-    "region": "east-africa",
+    "region": "sub-saharan-africa",
     "place": "Kingdom of Aksum",
     "locations": [
       {
@@ -1178,7 +1178,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -1695,7 +1696,8 @@
     ],
     "route": true,
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -1823,7 +1825,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -2202,7 +2205,7 @@
       "start": 800,
       "end": 909
     },
-    "sequence": 18001,
+    "sequence": 18002,
     "era": "islam-abbasids",
     "region": "north-africa",
     "place": "Kairouan",
@@ -2263,7 +2266,7 @@
       "start": 813,
       "end": 833
     },
-    "sequence": 18131,
+    "sequence": 18132,
     "era": "islam-abbasids",
     "region": "mesopotamia",
     "place": "Baghdad",
@@ -2381,7 +2384,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -2421,36 +2425,6 @@
       {
         "work": "tabari",
         "ref": "Year 218 AH"
-      }
-    ]
-  },
-  {
-    "id": "sack-of-st-peters",
-    "title": "Raiders sack Saint Peter's in Rome",
-    "summary": "Arab raiders from the sea plunder the basilicas of Peter and Paul outside the walls. Pope Leo IV then builds a wall around the Vatican.",
-    "kind": "point",
-    "date": {
-      "precision": "exact",
-      "start": 846,
-      "end": 846
-    },
-    "sequence": 18461,
-    "era": "islam-abbasids",
-    "region": "italy",
-    "place": "Rome",
-    "locations": [
-      {
-        "place": "rome",
-        "certainty": "known"
-      }
-    ],
-    "traditions": [
-      "islam"
-    ],
-    "sources": [
-      {
-        "work": "liber-pontificalis",
-        "ref": "Life of Sergius II"
       }
     ]
   },
@@ -2637,7 +2611,7 @@
     },
     "sequence": 19211,
     "era": "islam-abbasids",
-    "region": "russia-caucasus",
+    "region": "eastern-europe",
     "place": "Bolghar, on the Volga",
     "locations": [
       {
@@ -2911,7 +2885,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -3039,7 +3014,7 @@
     },
     "sequence": 20301,
     "era": "islam-abbasids",
-    "region": "west-africa",
+    "region": "sub-saharan-africa",
     "place": "Takrur, Ghana and Gao",
     "locations": [
       {
@@ -3193,7 +3168,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -3247,7 +3223,7 @@
       "start": 1096,
       "end": 1106
     },
-    "sequence": 20961,
+    "sequence": 20963,
     "era": "islam-crusades",
     "region": "persia",
     "place": "Damascus, Jerusalem and Tus",
@@ -3310,44 +3286,6 @@
     ]
   },
   {
-    "id": "field-of-blood",
-    "title": "The Field of Blood",
-    "summary": "Ilghazi of Mardin destroys the army of crusader Antioch. Its regent Roger of Salerno is killed.",
-    "kind": "point",
-    "date": {
-      "precision": "exact",
-      "start": 1119,
-      "end": 1119
-    },
-    "sequence": 21191,
-    "era": "islam-crusades",
-    "region": "syria",
-    "place": "Near Aleppo",
-    "locations": [
-      {
-        "place": "sarmada",
-        "certainty": "known"
-      }
-    ],
-    "traditions": [
-      "islam"
-    ],
-    "sources": [
-      {
-        "work": "ibn-al-qalanisi",
-        "ref": "Year 513 AH"
-      },
-      {
-        "work": "ibn-al-athir",
-        "ref": "Year 513 AH"
-      },
-      {
-        "work": "usama",
-        "ref": "On the battles of Ilghazi"
-      }
-    ]
-  },
-  {
     "id": "almohad-caliphate",
     "title": "Almohad caliphate",
     "summary": "Ibn Tumart preaches strict belief in God's unity in the Atlas mountains. His followers replace the Almoravids in Morocco and Spain.",
@@ -3396,7 +3334,7 @@
       "start": 1127,
       "end": 1250
     },
-    "sequence": 21271,
+    "sequence": 21272,
     "era": "islam-crusades",
     "region": "syria",
     "place": "Mosul and Aleppo",
@@ -3540,7 +3478,7 @@
       "start": 1192,
       "end": 1236
     },
-    "sequence": 21921,
+    "sequence": 21922,
     "era": "islam-crusades",
     "region": "india",
     "place": "Ajmer",
@@ -3570,7 +3508,7 @@
       "start": 1198,
       "end": 1198
     },
-    "sequence": 21981,
+    "sequence": 21982,
     "era": "islam-crusades",
     "region": "north-africa",
     "place": "Marrakesh",
@@ -3638,7 +3576,7 @@
       "start": 1219,
       "end": 1221
     },
-    "sequence": 22191,
+    "sequence": 22192,
     "era": "islam-crusades",
     "region": "western-regions",
     "place": "Bukhara, Samarkand and Merv",
@@ -3716,7 +3654,7 @@
     },
     "sequence": 22351,
     "era": "islam-crusades",
-    "region": "west-africa",
+    "region": "sub-saharan-africa",
     "place": "Niani and Timbuktu",
     "locations": [
       {
@@ -3861,7 +3799,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -4020,9 +3959,9 @@
       "start": 1300,
       "end": 1331
     },
-    "sequence": 23001,
+    "sequence": 23002,
     "era": "islam-sultanates",
-    "region": "east-africa",
+    "region": "sub-saharan-africa",
     "place": "Kilwa Kisiwani, Tanzania",
     "locations": [
       {
@@ -4060,7 +3999,7 @@
     },
     "sequence": 23131,
     "era": "islam-sultanates",
-    "region": "russia-caucasus",
+    "region": "eastern-europe",
     "place": "Sarai, on the Volga",
     "locations": [
       {
@@ -4134,7 +4073,7 @@
     },
     "sequence": 23251,
     "era": "islam-sultanates",
-    "region": "west-africa",
+    "region": "sub-saharan-africa",
     "place": "Timbuktu",
     "locations": [
       {
@@ -4265,7 +4204,7 @@
       "start": 1377,
       "end": 1377
     },
-    "sequence": 23771,
+    "sequence": 23772,
     "era": "islam-sultanates",
     "region": "north-africa",
     "place": "Qal'at Ibn Salama, Algeria",
@@ -4346,40 +4285,6 @@
     ]
   },
   {
-    "id": "battle-of-nicopolis",
-    "title": "Battle of Nicopolis",
-    "summary": "Sultan Bayezid I defeats a crusade led by the king of Hungary with knights from France and Burgundy.",
-    "kind": "point",
-    "date": {
-      "precision": "exact",
-      "start": 1396,
-      "end": 1396
-    },
-    "sequence": 23961,
-    "era": "islam-sultanates",
-    "region": "balkans",
-    "place": "Nikopol, Bulgaria",
-    "locations": [
-      {
-        "place": "nikopol",
-        "certainty": "known"
-      }
-    ],
-    "traditions": [
-      "islam"
-    ],
-    "sources": [
-      {
-        "work": "ottoman-chronicles",
-        "ref": "The reign of Bayezid I"
-      },
-      {
-        "work": "froissart",
-        "ref": "Book 4"
-      }
-    ]
-  },
-  {
     "id": "malacca-sultanate",
     "title": "Malacca becomes a Muslim port",
     "summary": "The rulers of Malacca accept Islam in the early 1400s. Its trade helps make Malay a language of Islam until the Portuguese take the city in 1511.",
@@ -4431,7 +4336,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -4457,7 +4363,7 @@
     },
     "sequence": 24641,
     "era": "islam-sultanates",
-    "region": "west-africa",
+    "region": "sub-saharan-africa",
     "place": "Gao and Timbuktu",
     "locations": [
       {
@@ -4489,7 +4395,7 @@
       "start": 1478,
       "end": 1554
     },
-    "sequence": 24781,
+    "sequence": 24782,
     "era": "islam-sultanates",
     "region": "southeast-asia",
     "place": "Demak, Java",
@@ -4520,7 +4426,7 @@
       "start": 1492,
       "end": 1492
     },
-    "sequence": 24921,
+    "sequence": 24922,
     "era": "islam-sultanates",
     "region": "iberia",
     "place": "Granada",
@@ -4531,7 +4437,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -4718,7 +4625,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -4739,7 +4647,7 @@
     },
     "sequence": 25292,
     "era": "islam-empires",
-    "region": "east-africa",
+    "region": "sub-saharan-africa",
     "place": "Harar and the Ethiopian highlands",
     "locations": [
       {
@@ -4803,7 +4711,7 @@
     },
     "sequence": 25521,
     "era": "islam-empires",
-    "region": "russia-caucasus",
+    "region": "eastern-europe",
     "place": "Kazan",
     "locations": [
       {
@@ -4907,7 +4815,7 @@
       "start": 1609,
       "end": 1614
     },
-    "sequence": 26091,
+    "sequence": 26092,
     "era": "islam-empires",
     "region": "iberia",
     "place": "Valencia and the rest of Spain",
@@ -4918,7 +4826,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -5038,7 +4947,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {
@@ -5226,7 +5136,7 @@
     },
     "sequence": 28041,
     "era": "islam-colonial",
-    "region": "west-africa",
+    "region": "sub-saharan-africa",
     "place": "Gudu and Sokoto, Nigeria",
     "locations": [
       {
@@ -5324,7 +5234,7 @@
     },
     "sequence": 28341,
     "era": "islam-colonial",
-    "region": "russia-caucasus",
+    "region": "caucasus",
     "place": "Dagestan and Chechnya",
     "locations": [
       {
@@ -5474,7 +5384,7 @@
     },
     "sequence": 28811,
     "era": "islam-colonial",
-    "region": "east-africa",
+    "region": "sub-saharan-africa",
     "place": "Omdurman, Sudan",
     "locations": [
       {
@@ -5504,7 +5414,7 @@
     },
     "sequence": 28871,
     "era": "islam-colonial",
-    "region": "west-africa",
+    "region": "sub-saharan-africa",
     "place": "Touba, Senegal",
     "locations": [
       {
@@ -6014,7 +5924,7 @@
       "start": 2001,
       "end": 2001
     },
-    "sequence": 30011,
+    "sequence": 30012,
     "era": "islam-modern",
     "region": "americas",
     "place": "New York and Washington",
@@ -6089,7 +5999,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "catholicism"
     ],
     "sources": [
       {

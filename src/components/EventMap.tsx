@@ -124,6 +124,8 @@ const placeCollection = (places: Place[]): FeatureCollection => ({
 function frame(map: MapboxMap | null, points: Point[], maxZoom: number) {
   const bounds = boundsOf(points);
   if (!map || !bounds) return;
+  // A panel that has just opened leaves the map less room, which it has not noticed yet.
+  map.resize();
   const { clientWidth, clientHeight } = map.getContainer();
   // Names sit beside their places, so the sides need more room.
   const x = Math.min(130, clientWidth * 0.15);

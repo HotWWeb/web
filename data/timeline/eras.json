@@ -120,6 +120,46 @@
     "name": "The Qing"
   },
   {
+    "id": "persecuted-church",
+    "tradition": "catholicism",
+    "name": "The persecuted Church"
+  },
+  {
+    "id": "christian-empire",
+    "tradition": "catholicism",
+    "name": "The Christian Roman Empire"
+  },
+  {
+    "id": "early-medieval",
+    "tradition": "catholicism",
+    "name": "The conversion of Europe"
+  },
+  {
+    "id": "age-of-crusades",
+    "tradition": "catholicism",
+    "name": "Reform and the Crusades"
+  },
+  {
+    "id": "late-medieval",
+    "tradition": "catholicism",
+    "name": "Plague, schism and Renaissance"
+  },
+  {
+    "id": "reformation-and-missions",
+    "tradition": "catholicism",
+    "name": "Reformation and world missions"
+  },
+  {
+    "id": "revolutions",
+    "tradition": "catholicism",
+    "name": "Enlightenment and revolutions"
+  },
+  {
+    "id": "modern-church",
+    "tradition": "catholicism",
+    "name": "The Church in the modern world"
+  },
+  {
     "id": "islam-prophets",
     "tradition": "islam",
     "name": "Prophets before Muhammad"

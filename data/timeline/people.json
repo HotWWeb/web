@@ -626,9 +626,390 @@
     "group": "china-other-faiths",
     "sequence": 1290,
     "traditions": [
-      "china"
+      "china",
+      "catholicism"
     ],
     "summary": "Italian Jesuit who learned Chinese, dressed as a scholar and won a place at the Ming capital."
+  },
+  {
+    "id": "ignatius-of-antioch",
+    "name": "Ignatius of Antioch",
+    "group": "martyrs-and-fathers",
+    "sequence": 350,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Bishop of Antioch, whose letters written on the way to execution are among the oldest Christian texts outside the Bible."
+  },
+  {
+    "id": "helena",
+    "name": "Helena",
+    "group": "martyrs-and-fathers",
+    "sequence": 360,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Mother of Constantine, remembered for her pilgrimage to the Holy Land and, in later accounts, for finding the True Cross."
+  },
+  {
+    "id": "athanasius",
+    "name": "Athanasius",
+    "group": "martyrs-and-fathers",
+    "sequence": 370,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Bishop of Alexandria and defender of the Council of Nicaea, exiled five times."
+  },
+  {
+    "id": "jerome",
+    "name": "Jerome",
+    "group": "martyrs-and-fathers",
+    "sequence": 380,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Scholar and monk who translated much of the Bible into Latin."
+  },
+  {
+    "id": "augustine-of-hippo",
+    "name": "Augustine of Hippo",
+    "group": "martyrs-and-fathers",
+    "sequence": 390,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "North African bishop whose writings on grace, sin and the Church shaped western Christianity more than any since Paul."
+  },
+  {
+    "id": "patrick",
+    "name": "Patrick",
+    "group": "missionaries-to-europe",
+    "sequence": 400,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Romano-British missionary, honoured as the apostle of Ireland."
+  },
+  {
+    "id": "columbanus",
+    "name": "Columbanus",
+    "group": "missionaries-to-europe",
+    "sequence": 410,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Irish monk who founded monasteries in Burgundy and Italy."
+  },
+  {
+    "id": "augustine-of-canterbury",
+    "name": "Augustine of Canterbury",
+    "group": "missionaries-to-europe",
+    "sequence": 420,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Roman monk sent by Gregory the Great, and first archbishop of Canterbury."
+  },
+  {
+    "id": "boniface",
+    "name": "Boniface",
+    "group": "missionaries-to-europe",
+    "sequence": 430,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "English monk who organised the Church in Germany and died a martyr in Frisia."
+  },
+  {
+    "id": "ansgar",
+    "name": "Ansgar",
+    "group": "missionaries-to-europe",
+    "sequence": 440,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Frankish monk who first took Christianity to Denmark and Sweden."
+  },
+  {
+    "id": "cyril",
+    "name": "Cyril (Constantine)",
+    "group": "missionaries-to-europe",
+    "sequence": 450,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Scholar of Thessalonica who devised the first Slavic alphabet."
+  },
+  {
+    "id": "methodius",
+    "name": "Methodius",
+    "group": "missionaries-to-europe",
+    "sequence": 460,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Cyril's brother, who became archbishop for the Slavs."
+  },
+  {
+    "id": "urban-ii",
+    "name": "Pope Urban II",
+    "group": "crusaders",
+    "sequence": 470,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Pope who launched the First Crusade."
+  },
+  {
+    "id": "peter-the-hermit",
+    "name": "Peter the Hermit",
+    "group": "crusaders",
+    "sequence": 480,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Preacher from Amiens who led the first wave of the crusade."
+  },
+  {
+    "id": "godfrey-of-bouillon",
+    "name": "Godfrey of Bouillon",
+    "group": "crusaders",
+    "sequence": 490,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Duke of Lower Lorraine, and first ruler of crusader Jerusalem."
+  },
+  {
+    "id": "raymond-of-toulouse",
+    "name": "Raymond IV of Toulouse",
+    "group": "crusaders",
+    "sequence": 500,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Oldest and richest leader of the First Crusade."
+  },
+  {
+    "id": "bohemond",
+    "name": "Bohemond of Taranto",
+    "group": "crusaders",
+    "sequence": 510,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Norman lord from southern Italy who made himself prince of Antioch."
+  },
+  {
+    "id": "sigurd-the-crusader",
+    "name": "Sigurd I of Norway",
+    "group": "crusaders",
+    "sequence": 520,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "The first European king to go on crusade in person."
+  },
+  {
+    "id": "bernard-of-clairvaux",
+    "name": "Bernard of Clairvaux",
+    "group": "crusaders",
+    "sequence": 530,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Cistercian abbot, writer and preacher of the Second Crusade."
+  },
+  {
+    "id": "louis-vii",
+    "name": "Louis VII of France",
+    "group": "crusaders",
+    "sequence": 540,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "King who led the French on the Second Crusade."
+  },
+  {
+    "id": "eleanor-of-aquitaine",
+    "name": "Eleanor of Aquitaine",
+    "group": "crusaders",
+    "sequence": 550,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Queen of France, and later of England, who went on the Second Crusade."
+  },
+  {
+    "id": "conrad-iii",
+    "name": "Conrad III of Germany",
+    "group": "crusaders",
+    "sequence": 560,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "German king who led an army on the Second Crusade."
+  },
+  {
+    "id": "frederick-barbarossa",
+    "name": "Frederick I Barbarossa",
+    "group": "crusaders",
+    "sequence": 570,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Holy Roman Emperor who drowned on the way to the Third Crusade."
+  },
+  {
+    "id": "richard-i",
+    "name": "Richard I of England",
+    "group": "crusaders",
+    "sequence": 580,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "King called the Lionheart, the main leader of the Third Crusade."
+  },
+  {
+    "id": "philip-ii",
+    "name": "Philip II of France",
+    "group": "crusaders",
+    "sequence": 590,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "King who joined the Third Crusade and left it early."
+  },
+  {
+    "id": "enrico-dandolo",
+    "name": "Enrico Dandolo",
+    "group": "crusaders",
+    "sequence": 600,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Blind and aged doge of Venice who steered the Fourth Crusade."
+  },
+  {
+    "id": "francis-of-assisi",
+    "name": "Francis of Assisi",
+    "group": "saints-and-reformers",
+    "sequence": 610,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Founder of the Franciscans, who crossed the battle lines to meet a sultan."
+  },
+  {
+    "id": "frederick-ii",
+    "name": "Frederick II",
+    "group": "crusaders",
+    "sequence": 620,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Holy Roman Emperor and king of Sicily who regained Jerusalem without a battle."
+  },
+  {
+    "id": "louis-ix",
+    "name": "Louis IX of France",
+    "group": "crusaders",
+    "sequence": 630,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "King and saint who led two crusades and died on the second."
+  },
+  {
+    "id": "edward-i",
+    "name": "Edward I of England",
+    "group": "crusaders",
+    "sequence": 640,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "As Lord Edward, leader of the last big crusade to reach the Holy Land."
+  },
+  {
+    "id": "william-of-rubruck",
+    "name": "William of Rubruck",
+    "group": "saints-and-reformers",
+    "sequence": 650,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Franciscan who visited the Mongol court and wrote a careful account of it."
+  },
+  {
+    "id": "catherine-of-siena",
+    "name": "Catherine of Siena",
+    "group": "saints-and-reformers",
+    "sequence": 660,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Mystic and letter writer who urged the pope to go back to Rome."
+  },
+  {
+    "id": "joan-of-arc",
+    "name": "Joan of Arc",
+    "group": "saints-and-reformers",
+    "sequence": 670,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Peasant girl who led French troops, was burned as a heretic and is now a saint."
+  },
+  {
+    "id": "ignatius-of-loyola",
+    "name": "Ignatius of Loyola",
+    "group": "saints-and-reformers",
+    "sequence": 680,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Basque soldier who founded the Jesuits."
+  },
+  {
+    "id": "francis-xavier",
+    "name": "Francis Xavier",
+    "group": "missionaries-to-the-world",
+    "sequence": 690,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Jesuit who preached in India, the Moluccas and Japan."
+  },
+  {
+    "id": "bartolome-de-las-casas",
+    "name": "Bartolomé de las Casas",
+    "group": "missionaries-to-the-world",
+    "sequence": 700,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Settler turned friar who fought for the rights of Native Americans."
+  },
+  {
+    "id": "paul-vi",
+    "name": "Pope Paul VI",
+    "group": "modern-popes",
+    "sequence": 710,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "The first pope to leave Italy in more than 150 years, and the first to fly."
+  },
+  {
+    "id": "john-paul-ii",
+    "name": "Pope John Paul II",
+    "group": "modern-popes",
+    "sequence": 720,
+    "traditions": [
+      "catholicism"
+    ],
+    "summary": "Polish pope who visited well over a hundred countries."
   },
   {
     "id": "hagar",

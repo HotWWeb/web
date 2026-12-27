@@ -15,6 +15,6 @@ export const CERTAINTY_NOTES: Record<LocationCertainty, string> = {
 
 export const BASIS_NOTES: Record<Basis, { name: string; detail: string }> = {
   scripture: { name: "Told in scripture", detail: "Told in scripture" },
-  early: { name: "Early tradition", detail: "Early tradition, first written down within about three centuries" },
+  early: { name: "Early account", detail: "Early account, first written down within about three centuries" },
   later: { name: "Later tradition", detail: "Later tradition, first written down more than about three centuries afterwards" },
 };

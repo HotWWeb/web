@@ -42,11 +42,20 @@ test("an event whose date contradicts the story order keeps its date", () => {
   assert.deepEqual(lane.points.map((point) => positionToYear(point.position)), [-100, 50, 60]);
 });
 
+test("a shared event is placed by date in the other tradition, in the era it falls in", () => {
+  const own = [event("a", 1, exact(100)), event("b", 2, exact(200), { era: "e2" }), event("c", 3, exact(300), { era: "e2" })];
+  const shared = event("s", 999, exact(200), { era: "x", traditions: ["u", "t"] });
+  const lane = buildLane("t", [shared, ...own], [...eras, { id: "e2", name: "Second", tradition: "t" }, { id: "x", name: "Other", tradition: "u" }])!;
+  assert.deepEqual(lane.events.map((item) => [item.event.id, item.era]), [["a", "e"], ["b", "e2"], ["s", "e2"], ["c", "e2"]]);
+  assert.equal(new Set(lane.points.map(({ position }) => position)).size, 4);
+});
+
 for (const tradition of data.traditions) {
   test(`${tradition.name}: every event is placed once, inside its dates`, () => {
     const lane = buildLane(tradition.id, data.events, data.eras)!;
     const expected = data.events.filter((item) => item.traditions.includes(tradition.id));
     assert.equal(lane.points.length + lane.spans.length, expected.length);
+    assert.equal(lane.events.length, expected.length);
     for (const { event: { id, date }, position } of lane.points) {
       if (date.precision === "undated") continue;
       assert.ok(position >= yearToPosition(date.start) && position <= yearToPosition(date.end) + 1, id);
@@ -134,9 +143,10 @@ test("filters combine, and search ignores accents and curly quotes", () => {
     event("a", 1, exact(1), { title: "Śākyamuni’s birth", region: "india" }),
     event("b", 2, exact(1), { title: "Birth", region: "syria" }),
   ];
-  const ids = (filters: object) => filterEvents(events, { ...NO_FILTERS, ...filters }).map(({ id }) => id);
+  const ids = (filters: object) => filterEvents(events, { ...NO_FILTERS, ...filters }, new Map([["a", ["e", "f"]], ["b", ["e"]]])).map(({ id }) => id);
   assert.deepEqual(ids({ query: "sakyamuni's BIRTH" }), ["a"]);
   assert.deepEqual(ids({ query: "birth", region: "syria" }), ["b"]);
+  assert.deepEqual(ids({ era: "f" }), ["a"]);
   assert.deepEqual(ids({}), ["a", "b"]);
 });
 

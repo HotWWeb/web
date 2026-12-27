@@ -407,11 +407,11 @@ Zengid ruler who united Muslim Syria and first planned the recovery of Jerusalem
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Aleppo | AD 1146 | He takes power here after his father Zengi is murdered. | Ibn al-Qalanisi, The Damascus Chronicle (by Hijri year), Year 541 AH |
-| Inab | AD 1149 | He defeats and kills Raymond, prince of Antioch. | Ibn al-Qalanisi, The Damascus Chronicle (by Hijri year), Year 544 AH |
-| Damascus | AD 1154 | The city opens to him. | Ibn al-Qalanisi, The Damascus Chronicle (by Hijri year), Year 549 AH |
-| Harim | AD 1164 | He captures several crusader leaders in one battle. | Ibn al-Athir, The Complete History (by Hijri year), Year 559 AH |
-| Damascus | AD 1174 | He dies while preparing to march on Egypt. A pulpit he had made for Jerusalem is later installed there by Saladin. | Ibn al-Athir, The Complete History (by Hijri year), Year 569 AH |
+| Aleppo | AD 1146 | He takes power here after his father Zengi is murdered. | Ibn al-Qalanisi, Damascus Chronicle, Year 541 AH |
+| Inab | AD 1149 | He defeats and kills Raymond, prince of Antioch. | Ibn al-Qalanisi, Damascus Chronicle, Year 544 AH |
+| Damascus | AD 1154 | The city opens to him. | Ibn al-Qalanisi, Damascus Chronicle, Year 549 AH |
+| Harim | AD 1164 | He captures several crusader leaders in one battle. | Ibn al-Athir, The Complete History, Year 559 AH |
+| Damascus | AD 1174 | He dies while preparing to march on Egypt. A pulpit he had made for Jerusalem is later installed there by Saladin. | Ibn al-Athir, The Complete History, Year 569 AH |
 
 ### Saladin (Salah al-Din)
 
@@ -423,9 +423,9 @@ Kurdish founder of the Ayyubid dynasty, who retook Jerusalem in 1187. Muslims an
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Damascus | AD 1164 | He joins the first expedition, unwillingly by his own account. | Baha al-Din Ibn Shaddad, The Rare and Excellent History of Saladin, Part 2, on the expeditions to Egypt |
-| Alexandria | AD 1167 | He holds the city through a siege. | Baha al-Din Ibn Shaddad, The Rare and Excellent History of Saladin, Part 2, on the expeditions to Egypt |
-| Cairo | AD 1169–1171 | He becomes vizier and then ends the Fatimid caliphate. | Ibn al-Athir, The Complete History (by Hijri year), Year 567 AH |
+| Damascus | AD 1164 | He joins the first expedition, unwillingly by his own account. | Baha al-Din Ibn Shaddad, History of Saladin, Part 2, on the expeditions to Egypt |
+| Alexandria | AD 1167 | He holds the city through a siege. | Baha al-Din Ibn Shaddad, History of Saladin, Part 2, on the expeditions to Egypt |
+| Cairo | AD 1169–1171 | He becomes vizier and then ends the Fatimid caliphate. | Ibn al-Athir, The Complete History, Year 567 AH |
 
 #### The recovery of Jerusalem
 
@@ -433,11 +433,11 @@ Kurdish founder of the Ayyubid dynasty, who retook Jerusalem in 1187. Muslims an
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Damascus | AD 1174 | He takes the city soon after Nur al-Din's death. | Baha al-Din Ibn Shaddad, The Rare and Excellent History of Saladin, Part 2, on the taking of Damascus |
-| Aleppo | AD 1183 | The city surrenders after years of rivalry with other Muslims. | Baha al-Din Ibn Shaddad, The Rare and Excellent History of Saladin, Part 2, on the taking of Aleppo |
-| Horns of Hattin | AD 1187 | He destroys the crusader army. | Imad al-Din al-Isfahani, The Conquest of the Holy City, The battle of Hattin; Baha al-Din Ibn Shaddad, The Rare and Excellent History of Saladin, Part 2, on the battle of Hattin |
-| Ptolemais (Acre) | AD 1187 | Acre surrenders within days. | Ibn al-Athir, The Complete History (by Hijri year), Year 583 AH |
-| Jerusalem | AD 1187 | The city surrenders on 2 October. Most of its people may leave on paying a ransom, and there is no massacre. | Imad al-Din al-Isfahani, The Conquest of the Holy City, The conquest of Jerusalem; Ibn al-Athir, The Complete History (by Hijri year), Year 583 AH |
+| Damascus | AD 1174 | He takes the city soon after Nur al-Din's death. | Baha al-Din Ibn Shaddad, History of Saladin, Part 2, on the taking of Damascus |
+| Aleppo | AD 1183 | The city surrenders after years of rivalry with other Muslims. | Baha al-Din Ibn Shaddad, History of Saladin, Part 2, on the taking of Aleppo |
+| Horns of Hattin | AD 1187 | He destroys the crusader army. | Imad al-Din al-Isfahani, The Conquest of Jerusalem, The battle of Hattin; Baha al-Din Ibn Shaddad, History of Saladin, Part 2, on the battle of Hattin |
+| Ptolemais (Acre) | AD 1187 | Acre surrenders within days. | Ibn al-Athir, The Complete History, Year 583 AH |
+| Jerusalem | AD 1187 | The city surrenders on 2 October. There is no massacre. Most people may leave on paying a ransom, though thousands who cannot pay are enslaved. | Imad al-Din al-Isfahani, The Conquest of Jerusalem, The conquest of Jerusalem; Ibn al-Athir, The Complete History, Year 583 AH |
 
 #### Facing the Third Crusade
 
@@ -445,11 +445,11 @@ Kurdish founder of the Ayyubid dynasty, who retook Jerusalem in 1187. Muslims an
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Ptolemais (Acre) | AD 1189–1191 | He cannot save Acre, and Richard has its garrison killed. | Baha al-Din Ibn Shaddad, The Rare and Excellent History of Saladin, Part 2, on the siege of Acre |
-| Arsuf | AD 1191 | Richard defeats him on the coast road. | Baha al-Din Ibn Shaddad, The Rare and Excellent History of Saladin, Part 2, on the battle of Arsuf |
-| Jerusalem | AD 1192 | He prepares the city for a siege that never comes. | Baha al-Din Ibn Shaddad, The Rare and Excellent History of Saladin, Part 2, on Jerusalem in 588 AH |
-| Joppa | AD 1192 | After fighting here the two sides make a truce. Christian pilgrims may visit Jerusalem. | Baha al-Din Ibn Shaddad, The Rare and Excellent History of Saladin, Part 2, on the peace |
-| Damascus | AD 1193 | He dies with almost no money, having given it away. | Baha al-Din Ibn Shaddad, The Rare and Excellent History of Saladin, Part 2, on his death |
+| Ptolemais (Acre) | AD 1189–1191 | He cannot save Acre, and Richard has its garrison killed. | Baha al-Din Ibn Shaddad, History of Saladin, Part 2, on the siege of Acre |
+| Arsuf | AD 1191 | Richard defeats him on the coast road. | Baha al-Din Ibn Shaddad, History of Saladin, Part 2, on the battle of Arsuf |
+| Jerusalem | AD 1192 | He prepares the city for a siege that never comes. | Baha al-Din Ibn Shaddad, History of Saladin, Part 2, on Jerusalem in 588 AH |
+| Joppa | AD 1192 | After fighting here the two sides make a truce. Christian pilgrims may visit Jerusalem. | Baha al-Din Ibn Shaddad, History of Saladin, Part 2, on the peace |
+| Damascus | AD 1193 | He dies with almost no money, having given it away. | Baha al-Din Ibn Shaddad, History of Saladin, Part 2, on his death |
 
 ### Baybars
 
@@ -461,10 +461,10 @@ A Kipchak Turk sold as a slave, who became sultan and broke the power of the cru
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Al-Mansura | AD 1250 | He helps defeat the army of Louis IX of France. | Ibn Wasil, The Dissipater of Anxieties (Mufarrij al-kurub), The battle of al-Mansura |
-| Spring of Harod, Jezreel Valley | AD 1260 | He leads the vanguard against the Mongols. | Ibn Abd al-Zahir, The Shining Garden (life of Baybars), The battle of Ayn Jalut |
-| Cairo | AD 1260–1261 | He takes the throne after the murder of Qutuz and sets up an Abbasid as caliph. | Ibn Abd al-Zahir, The Shining Garden (life of Baybars), The accession |
-| Antioch | AD 1268 | He takes the city with great slaughter and writes a mocking letter to its absent prince. | Ibn Abd al-Zahir, The Shining Garden (life of Baybars), The conquest of Antioch |
+| Mansura | AD 1250 | He helps defeat the army of Louis IX of France. | Ibn Wasil, The Dissipater of Anxieties (Mufarrij al-kurub), The battle of al-Mansura |
+| Spring of Harod, Jezreel Valley | AD 1260 | He leads the vanguard against the Mongols. | Ibn Abd al-Zahir, Life of Baybars, The battle of Ayn Jalut |
+| Cairo | AD 1260–1261 | He takes the throne after the murder of Qutuz and sets up an Abbasid as caliph. | Ibn Abd al-Zahir, Life of Baybars, The accession |
+| Antioch | AD 1268 | He takes the city with great slaughter and writes a mocking letter to its absent prince. | Ibn Abd al-Zahir, Life of Baybars, The conquest of Antioch |
 | Krak des Chevaliers | AD 1271 | The great castle of the Hospitallers surrenders. | Izz al-Din Ibn Shaddad, History of al-Zahir Baybars, The conquest of Hisn al-Akrad |
 | Damascus | AD 1277 | He dies here. | Ibn Kathir, The Beginning and the End (by Hijri year), Year 676 AH |
 
@@ -736,7 +736,7 @@ _He dictated his book from memory, and some of its dates do not agree. Only the 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Iconium | c. AD 1332 | Religious brotherhoods host him across Anatolia. | Ibn Battuta, Travels, Konya |
-| Sarai, on the lower Volga | c. AD 1332–1334 | He meets Uzbek Khan of the Golden Horde. | Ibn Battuta, Travels, Sarai |
+| Sarai (lower Volga) | c. AD 1332–1334 | He meets Uzbek Khan of the Golden Horde. | Ibn Battuta, Travels, Sarai |
 | Delhi | AD 1334–1341 | Sultan Muhammad ibn Tughluq makes him a judge. | Ibn Battuta, Travels, Delhi |
 | Malé, Maldives, by sea | c. AD 1343–1344 | He is a judge in the Maldives and leaves after quarrels. | Ibn Battuta, Travels, The Maldives |
 | Samudera Pasai, by sea | c. AD 1345–1346 | He meets the Muslim sultan of Sumatra. | Ibn Battuta, Travels, Sumatra |

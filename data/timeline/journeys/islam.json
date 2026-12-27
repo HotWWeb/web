@@ -2553,7 +2553,8 @@
             "work": "baha-al-din",
             "ref": "Part 2, on the battle of Hattin"
           }
-        ]
+        ],
+        "event": "battle-of-hattin"
       },
       {
         "place": "ptolemais",
@@ -2579,7 +2580,7 @@
           "start": 1187,
           "end": 1187
         },
-        "summary": "The city surrenders on 2 October. Most of its people may leave on paying a ransom, and there is no massacre.",
+        "summary": "The city surrenders on 2 October. There is no massacre. Most people may leave on paying a ransom, though thousands who cannot pay are enslaved.",
         "sources": [
           {
             "work": "imad-al-din",
@@ -2589,7 +2590,8 @@
             "work": "ibn-al-athir",
             "ref": "Year 583 AH"
           }
-        ]
+        ],
+        "event": "saladin-takes-jerusalem"
       }
     ]
   },
@@ -2625,7 +2627,8 @@
             "work": "baha-al-din",
             "ref": "Part 2, on the siege of Acre"
           }
-        ]
+        ],
+        "event": "siege-of-acre-1191"
       },
       {
         "place": "arsuf",
@@ -2641,7 +2644,8 @@
             "work": "baha-al-din",
             "ref": "Part 2, on the battle of Arsuf"
           }
-        ]
+        ],
+        "event": "battle-of-arsuf"
       },
       {
         "place": "jerusalem",
@@ -2673,7 +2677,8 @@
             "work": "baha-al-din",
             "ref": "Part 2, on the peace"
           }
-        ]
+        ],
+        "event": "treaty-of-jaffa-1192"
       },
       {
         "place": "damascus",
@@ -2722,7 +2727,7 @@
         "summary": "He sets out, by a later story to atone for having drunk wine.",
         "sources": [
           {
-            "work": "ibn-jubayr-travels",
+            "work": "ibn-jubayr",
             "ref": "The departure"
           }
         ]
@@ -2739,7 +2744,7 @@
         "summary": "Customs officers search the pilgrims, and he praises Saladin's hospitals and schools.",
         "sources": [
           {
-            "work": "ibn-jubayr-travels",
+            "work": "ibn-jubayr",
             "ref": "Alexandria"
           }
         ]
@@ -2755,7 +2760,7 @@
         "summary": "He spends more than eight months in the city.",
         "sources": [
           {
-            "work": "ibn-jubayr-travels",
+            "work": "ibn-jubayr",
             "ref": "Mecca"
           }
         ]
@@ -2771,7 +2776,7 @@
         "summary": "He finds the capital faded but still full of scholars.",
         "sources": [
           {
-            "work": "ibn-jubayr-travels",
+            "work": "ibn-jubayr",
             "ref": "Baghdad"
           }
         ]
@@ -2787,7 +2792,7 @@
         "summary": "He calls it the paradise of the East.",
         "sources": [
           {
-            "work": "ibn-jubayr-travels",
+            "work": "ibn-jubayr",
             "ref": "Damascus"
           }
         ]
@@ -2803,7 +2808,7 @@
         "summary": "In crusader Acre he sees Muslims and Christians trading while their armies fight.",
         "sources": [
           {
-            "work": "ibn-jubayr-travels",
+            "work": "ibn-jubayr",
             "ref": "Acre"
           }
         ]
@@ -2820,7 +2825,7 @@
         "summary": "He is shipwrecked, and finds a Christian king of Sicily who reads Arabic.",
         "sources": [
           {
-            "work": "ibn-jubayr-travels",
+            "work": "ibn-jubayr",
             "ref": "Sicily"
           }
         ]
@@ -2836,7 +2841,7 @@
         "summary": "He comes home.",
         "sources": [
           {
-            "work": "ibn-jubayr-travels",
+            "work": "ibn-jubayr",
             "ref": "The return"
           }
         ]
@@ -3169,7 +3174,8 @@
             "work": "ibn-wasil",
             "ref": "The battle of al-Mansura"
           }
-        ]
+        ],
+        "event": "seventh-crusade"
       },
       {
         "place": "jezreel-valley",
@@ -3218,7 +3224,8 @@
             "work": "ibn-abd-al-zahir",
             "ref": "The conquest of Antioch"
           }
-        ]
+        ],
+        "event": "baybars-takes-antioch"
       },
       {
         "place": "krak-des-chevaliers",

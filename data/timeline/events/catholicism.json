@@ -7018,5 +7018,7084 @@
         "ref": "3.3.4"
       }
     ]
+  },
+  {
+    "id": "ignatius-to-rome",
+    "title": "Ignatius of Antioch is taken to Rome",
+    "summary": "Condemned for his faith, Bishop Ignatius writes letters to the churches along his road to death in Rome. In one of them he uses the words \"Catholic Church\", the earliest known use.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 107,
+      "end": 117
+    },
+    "sequence": 11071,
+    "era": "persecuted-church",
+    "region": "asia-minor",
+    "place": "From Antioch to Rome",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "known"
+      },
+      {
+        "place": "smyrna",
+        "certainty": "known"
+      },
+      {
+        "place": "troas",
+        "certainty": "known"
+      },
+      {
+        "place": "neapolis",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "ignatius-letters",
+        "ref": "Smyrnaeans 8"
+      },
+      {
+        "work": "ignatius-letters",
+        "ref": "Romans 4–5"
+      },
+      {
+        "work": "church-history",
+        "ref": "3.36"
+      }
+    ],
+    "note": "Eusebius places this under Trajan (AD 98–117). Some scholars date it later."
+  },
+  {
+    "id": "pliny-and-trajan",
+    "title": "Pliny asks the emperor about Christians",
+    "summary": "The governor Pliny describes Christians singing to Christ \"as to a god\". Trajan replies that they should not be hunted down, but punished if they are accused and refuse to recant.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 110,
+      "end": 113
+    },
+    "sequence": 11101,
+    "era": "persecuted-church",
+    "region": "asia-minor",
+    "place": "Bithynia and Pontus",
+    "locations": [
+      {
+        "place": "nicomedia",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "pliny-letters",
+        "ref": "10.96–97"
+      }
+    ]
+  },
+  {
+    "id": "marcion-expelled",
+    "title": "Marcion breaks with the church of Rome",
+    "summary": "Marcion rejects the Old Testament and accepts only an edited Luke and ten letters of Paul. The dispute pushes the Church to say which books are scripture.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 144,
+      "end": 144
+    },
+    "sequence": 11441,
+    "era": "persecuted-church",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "against-marcion",
+        "ref": "1.19, 4.2–5, 5.21"
+      }
+    ]
+  },
+  {
+    "id": "justin-describes-the-eucharist",
+    "title": "Justin describes Sunday worship",
+    "summary": "Justin Martyr's defence of Christians to the emperor describes baptism, readings, prayers and the Eucharist, much as in the later Mass.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 150,
+      "end": 157
+    },
+    "sequence": 11501,
+    "era": "persecuted-church",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "justin-first-apology",
+        "ref": "61–67"
+      }
+    ]
+  },
+  {
+    "id": "martyrdom-of-polycarp",
+    "title": "Martyrdom of Polycarp",
+    "summary": "The aged bishop of Smyrna, said to have known the apostle John, is burned for refusing to curse Christ.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 155,
+      "end": 156
+    },
+    "sequence": 11551,
+    "era": "persecuted-church",
+    "region": "asia-minor",
+    "place": "Smyrna (Izmir)",
+    "locations": [
+      {
+        "place": "smyrna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "martyrdom-of-polycarp",
+        "ref": "9–18"
+      },
+      {
+        "work": "against-heresies",
+        "ref": "3.3.4"
+      }
+    ],
+    "note": "Eusebius places his death about ten years later."
+  },
+  {
+    "id": "martyrs-of-lyon",
+    "title": "The martyrs of Lyon",
+    "summary": "A mob and the governor put Christians of Lyon and Vienne to death, among them the slave Blandina and the aged bishop Pothinus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 177,
+      "end": 177
+    },
+    "sequence": 11771,
+    "era": "persecuted-church",
+    "region": "western-europe",
+    "place": "Lugdunum (Lyon)",
+    "locations": [
+      {
+        "place": "lyon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "church-history",
+        "ref": "5.1"
+      }
+    ]
+  },
+  {
+    "id": "irenaeus-against-heresies",
+    "title": "Irenaeus writes Against Heresies",
+    "summary": "Bishop Irenaeus answers the Gnostics by pointing to the four Gospels and to bishops in line from the apostles, above all at Rome.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 180,
+      "end": 189
+    },
+    "sequence": 11801,
+    "era": "persecuted-church",
+    "region": "western-europe",
+    "place": "Lugdunum (Lyon)",
+    "locations": [
+      {
+        "place": "lyon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "against-heresies",
+        "ref": "3.3, 3.11.8"
+      }
+    ]
+  },
+  {
+    "id": "perpetua-and-felicity",
+    "title": "Martyrdom of Perpetua and Felicity",
+    "summary": "A young noblewoman and an enslaved mother die in the arena at Carthage. The account includes Perpetua's own prison diary.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 203,
+      "end": 203
+    },
+    "sequence": 12031,
+    "era": "persecuted-church",
+    "region": "north-africa",
+    "place": "Carthage",
+    "locations": [
+      {
+        "place": "carthage",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "passion-of-perpetua",
+        "ref": "3–21"
+      }
+    ]
+  },
+  {
+    "id": "origen-at-caesarea",
+    "title": "Origen teaches at Caesarea",
+    "summary": "Driven from Alexandria, the scholar Origen opens a school at Caesarea and compares the Hebrew and Greek texts of the Old Testament side by side.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 231,
+      "end": 250
+    },
+    "sequence": 12311,
+    "era": "persecuted-church",
+    "region": "holy-land",
+    "place": "Caesarea",
+    "locations": [
+      {
+        "place": "caesarea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "church-history",
+        "ref": "6.16, 6.26–32"
+      }
+    ]
+  },
+  {
+    "id": "dura-europos-church",
+    "title": "A house church at Dura-Europos",
+    "summary": "A house is turned into a church with a painted baptistery, the oldest known church building. The town falls to the Persians about 256.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 232,
+      "end": 256
+    },
+    "sequence": 12321,
+    "era": "persecuted-church",
+    "region": "syria",
+    "place": "Dura-Europos on the Euphrates",
+    "locations": [
+      {
+        "place": "dura-europos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Dura-Europos, house church"
+      }
+    ]
+  },
+  {
+    "id": "decian-persecution",
+    "title": "Decius orders everyone to sacrifice",
+    "summary": "The emperor requires a certificate of sacrifice to the gods. Many Christians die or give way, and the Church argues over how to take back those who lapsed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 250,
+      "end": 250
+    },
+    "sequence": 12501,
+    "era": "persecuted-church",
+    "region": "world",
+    "place": "Across the Roman Empire",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "carthage",
+        "certainty": "known"
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "church-history",
+        "ref": "6.39–42"
+      },
+      {
+        "work": "cyprian-on-the-lapsed",
+        "ref": "7–9"
+      }
+    ],
+    "note": "The order was given in late 249 or early 250."
+  },
+  {
+    "id": "cyprian-martyred",
+    "title": "Martyrdom of Cyprian",
+    "summary": "Cyprian, bishop of Carthage and a leading voice on Church unity, is beheaded under the emperor Valerian.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 258,
+      "end": 258
+    },
+    "sequence": 12581,
+    "era": "persecuted-church",
+    "region": "north-africa",
+    "place": "Carthage",
+    "locations": [
+      {
+        "place": "carthage",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "acts-of-cyprian",
+        "ref": "3–5"
+      }
+    ]
+  },
+  {
+    "id": "antony-in-the-desert",
+    "title": "Antony goes into the desert",
+    "summary": "Antony gives away his land and lives alone in prayer in the Egyptian desert. Others follow, and Christian monastic life begins to spread.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 270,
+      "end": 285
+    },
+    "sequence": 12701,
+    "era": "persecuted-church",
+    "region": "egypt",
+    "place": "Lower Egypt",
+    "locations": [
+      {
+        "place": "mount-colzim",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "life-of-antony",
+        "ref": "2–14"
+      }
+    ],
+    "note": "The point is the later monastery of Saint Anthony, where he settled in old age."
+  },
+  {
+    "id": "armenia-becomes-christian",
+    "title": "Armenia becomes a Christian kingdom",
+    "summary": "Gregory the Illuminator converts King Tiridates, and Armenia becomes the first kingdom to adopt Christianity.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 301,
+      "end": 314
+    },
+    "sequence": 13011,
+    "era": "persecuted-church",
+    "region": "caucasus",
+    "place": "Vagharshapat (Etchmiadzin)",
+    "locations": [
+      {
+        "place": "etchmiadzin",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "agathangelos",
+        "ref": "The conversion of Tiridates"
+      }
+    ],
+    "note": "301 is the traditional year. Many scholars prefer about 314."
+  },
+  {
+    "id": "great-persecution",
+    "title": "The Great Persecution",
+    "summary": "Diocletian orders churches destroyed, scriptures burned and clergy jailed. The persecution is harshest in the east.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 303,
+      "end": 311
+    },
+    "sequence": 13031,
+    "era": "persecuted-church",
+    "region": "world",
+    "place": "Across the Roman Empire",
+    "locations": [
+      {
+        "place": "nicomedia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "on-the-deaths-of-the-persecutors",
+        "ref": "10–16"
+      },
+      {
+        "work": "church-history",
+        "ref": "8.1–13"
+      }
+    ],
+    "note": "It went on in parts of the east until 313."
+  },
+  {
+    "id": "edict-of-galerius",
+    "title": "Galerius ends the persecution",
+    "summary": "The dying emperor Galerius lets Christians meet again and asks for their prayers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 311,
+      "end": 311
+    },
+    "sequence": 13111,
+    "era": "persecuted-church",
+    "region": "balkans",
+    "place": "Serdica (Sofia) and Nicomedia",
+    "locations": [
+      {
+        "place": "nicomedia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "on-the-deaths-of-the-persecutors",
+        "ref": "33–35"
+      },
+      {
+        "work": "church-history",
+        "ref": "8.17"
+      }
+    ]
+  },
+  {
+    "id": "milvian-bridge",
+    "title": "Constantine wins at the Milvian Bridge",
+    "summary": "Constantine defeats Maxentius and takes Rome. Christian writers say he fought under the sign of Christ after a dream or a vision.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 312,
+      "end": 312
+    },
+    "sequence": 13121,
+    "era": "christian-empire",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "milvian-bridge",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "on-the-deaths-of-the-persecutors",
+        "ref": "44"
+      },
+      {
+        "work": "life-of-constantine",
+        "ref": "1.28–32"
+      }
+    ],
+    "note": "The two accounts of the sign differ."
+  },
+  {
+    "id": "edict-of-milan",
+    "title": "The Edict of Milan",
+    "summary": "Constantine and Licinius agree to let everyone, Christians included, follow the religion they choose, and to give back property taken from the churches.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 313,
+      "end": 313
+    },
+    "sequence": 13131,
+    "era": "christian-empire",
+    "region": "italy",
+    "place": "Milan",
+    "locations": [
+      {
+        "place": "milan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "on-the-deaths-of-the-persecutors",
+        "ref": "48"
+      },
+      {
+        "work": "church-history",
+        "ref": "10.5"
+      }
+    ],
+    "note": "The surviving text is a letter from Licinius to governors in the east."
+  },
+  {
+    "id": "lateran-basilica",
+    "title": "Rome's first great basilicas",
+    "summary": "Constantine gives the bishop of Rome the Lateran, still the pope's cathedral, and builds a church over the place honoured as Peter's tomb.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 313,
+      "end": 333
+    },
+    "sequence": 13132,
+    "era": "christian-empire",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "liber-pontificalis",
+        "ref": "Life of Silvester"
+      }
+    ]
+  },
+  {
+    "id": "council-of-nicaea",
+    "title": "First Council of Nicaea",
+    "summary": "Bishops called by Constantine reject Arius' teaching that the Son was created, and declare him \"of one substance\" with the Father. It is the first ecumenical council.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 325,
+      "end": 325
+    },
+    "sequence": 13251,
+    "era": "christian-empire",
+    "region": "asia-minor",
+    "place": "Nicaea (Iznik)",
+    "locations": [
+      {
+        "place": "nicaea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Nicaea I, creed and canons"
+      },
+      {
+        "work": "life-of-constantine",
+        "ref": "3.6–14"
+      }
+    ]
+  },
+  {
+    "id": "helena-and-the-holy-sepulchre",
+    "title": "Helena in the Holy Land, and the Holy Sepulchre",
+    "summary": "Constantine builds a church over the place identified as Jesus' tomb, and his mother Helena founds churches at Bethlehem and the Mount of Olives. Jerusalem becomes a goal of pilgrims.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 326,
+      "end": 335
+    },
+    "sequence": 13261,
+    "era": "christian-empire",
+    "region": "holy-land",
+    "place": "Jerusalem and Bethlehem",
+    "locations": [
+      {
+        "place": "golgotha",
+        "certainty": "known"
+      },
+      {
+        "place": "bethlehem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "life-of-constantine",
+        "ref": "3.25–47"
+      },
+      {
+        "work": "socrates-church-history",
+        "ref": "1.17"
+      }
+    ],
+    "note": "The story that Helena found the True Cross is first recorded about 60 years later."
+  },
+  {
+    "id": "frumentius-in-aksum",
+    "title": "Christianity comes to Aksum",
+    "summary": "Frumentius, once a captive at court, is made bishop by Athanasius. King Ezana's coins change from pagan signs to the cross.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 328,
+      "end": 356
+    },
+    "sequence": 13281,
+    "era": "christian-empire",
+    "region": "sub-saharan-africa",
+    "place": "Aksum, Ethiopia",
+    "locations": [
+      {
+        "place": "ethiopia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "rufinus-church-history",
+        "ref": "10.9–10"
+      },
+      {
+        "work": "socrates-church-history",
+        "ref": "1.19"
+      }
+    ]
+  },
+  {
+    "id": "constantinople-founded",
+    "title": "Constantinople is dedicated",
+    "summary": "Constantine opens his new capital on the Bosporus. Its bishop later ranks next after Rome.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 330,
+      "end": 330
+    },
+    "sequence": 13301,
+    "era": "christian-empire",
+    "region": "greece",
+    "place": "Constantinople (Istanbul)",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "socrates-church-history",
+        "ref": "1.16"
+      }
+    ]
+  },
+  {
+    "id": "athanasius-exiled",
+    "title": "The exiles of Athanasius",
+    "summary": "The bishop of Alexandria is driven out five times by emperors for defending the faith of Nicaea.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 335,
+      "end": 366
+    },
+    "sequence": 13351,
+    "era": "christian-empire",
+    "region": "egypt",
+    "place": "Alexandria",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      },
+      {
+        "place": "trier",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "athanasius-history-of-the-arians",
+        "ref": "1–81"
+      },
+      {
+        "work": "socrates-church-history",
+        "ref": "1.35, 2.3–26, 4.13"
+      }
+    ]
+  },
+  {
+    "id": "death-of-constantine",
+    "title": "Constantine is baptised and dies",
+    "summary": "The first Christian emperor is baptised on his deathbed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 337,
+      "end": 337
+    },
+    "sequence": 13371,
+    "era": "christian-empire",
+    "region": "asia-minor",
+    "place": "Near Nicomedia",
+    "locations": [
+      {
+        "place": "nicomedia",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "life-of-constantine",
+        "ref": "4.61–64"
+      }
+    ]
+  },
+  {
+    "id": "martin-of-tours",
+    "title": "Martin becomes bishop of Tours",
+    "summary": "The former soldier Martin becomes bishop and founds the monastery of Marmoutier, one of the first in Gaul.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 371,
+      "end": 372
+    },
+    "sequence": 13711,
+    "era": "christian-empire",
+    "region": "western-europe",
+    "place": "Tours and Marmoutier",
+    "locations": [
+      {
+        "place": "tours",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "life-of-martin",
+        "ref": "2–10"
+      }
+    ]
+  },
+  {
+    "id": "edict-of-thessalonica",
+    "title": "Nicene Christianity becomes the official faith",
+    "summary": "Theodosius I orders all his peoples to follow the faith of the bishops of Rome and Alexandria, and calls its followers \"Catholic Christians\".",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 380,
+      "end": 380
+    },
+    "sequence": 13801,
+    "era": "christian-empire",
+    "region": "greece",
+    "place": "Thessalonica",
+    "locations": [
+      {
+        "place": "thessalonica",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "theodosian-code",
+        "ref": "16.1.2"
+      }
+    ]
+  },
+  {
+    "id": "council-of-constantinople",
+    "title": "First Council of Constantinople",
+    "summary": "The council affirms the divinity of the Holy Spirit. The creed linked with it is still said at Mass.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 381,
+      "end": 381
+    },
+    "sequence": 13811,
+    "era": "christian-empire",
+    "region": "greece",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Constantinople I, creed and canons 1–3"
+      }
+    ]
+  },
+  {
+    "id": "jerome-translates-the-bible",
+    "title": "Jerome's Latin Bible",
+    "summary": "Asked by Pope Damasus to revise the Latin Gospels, Jerome goes on to translate most of the Old Testament from Hebrew. His work becomes the core of the Vulgate.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 382,
+      "end": 405
+    },
+    "sequence": 13821,
+    "era": "christian-empire",
+    "region": "holy-land",
+    "place": "Rome, then Bethlehem",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "bethlehem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "jerome-prefaces",
+        "ref": "Preface to the Gospels, Preface to Samuel and Kings"
+      },
+      {
+        "work": "jerome-on-illustrious-men",
+        "ref": "135"
+      }
+    ]
+  },
+  {
+    "id": "conversion-of-augustine",
+    "title": "Conversion of Augustine",
+    "summary": "In a garden in Milan, Augustine hears a child say \"take and read\", and opens Paul's letters. Ambrose baptises him the next Easter.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 386,
+      "end": 386
+    },
+    "sequence": 13861,
+    "era": "christian-empire",
+    "region": "italy",
+    "place": "Milan",
+    "locations": [
+      {
+        "place": "milan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "confessions",
+        "ref": "8.12, 9.6"
+      }
+    ]
+  },
+  {
+    "id": "ambrose-and-theodosius",
+    "title": "Ambrose makes an emperor do penance",
+    "summary": "After a massacre at Thessalonica, Bishop Ambrose refuses Theodosius communion until he repents in public.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 390,
+      "end": 390
+    },
+    "sequence": 13901,
+    "era": "christian-empire",
+    "region": "italy",
+    "place": "Milan",
+    "locations": [
+      {
+        "place": "milan",
+        "certainty": "known"
+      },
+      {
+        "place": "thessalonica",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "ambrose-letters",
+        "ref": "51"
+      },
+      {
+        "work": "theodoret-church-history",
+        "ref": "5.17"
+      }
+    ]
+  },
+  {
+    "id": "canon-of-scripture",
+    "title": "African councils list the books of the Bible",
+    "summary": "Councils at Hippo and Carthage list the books read as scripture. The list matches the 73 books of the Catholic Bible.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 393,
+      "end": 397
+    },
+    "sequence": 13931,
+    "era": "christian-empire",
+    "region": "north-africa",
+    "place": "Hippo and Carthage",
+    "locations": [
+      {
+        "place": "hippo",
+        "certainty": "known"
+      },
+      {
+        "place": "carthage",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Council of Carthage (397), canon on the scriptures"
+      }
+    ]
+  },
+  {
+    "id": "sack-of-rome-410",
+    "title": "The Goths sack Rome",
+    "summary": "Alaric's Goths plunder Rome for three days. The shock leads Augustine to write The City of God.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 410,
+      "end": 410
+    },
+    "sequence": 14101,
+    "era": "christian-empire",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "city-of-god",
+        "ref": "1.1–7"
+      },
+      {
+        "work": "jerome-letters",
+        "ref": "127.12"
+      }
+    ]
+  },
+  {
+    "id": "city-of-god",
+    "title": "Augustine writes The City of God",
+    "summary": "Augustine answers the charge that Christianity ruined Rome, and sets the city of God against the earthly city.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 413,
+      "end": 426
+    },
+    "sequence": 14131,
+    "era": "christian-empire",
+    "region": "north-africa",
+    "place": "Hippo Regius (Annaba)",
+    "locations": [
+      {
+        "place": "hippo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "city-of-god",
+        "ref": "1, 14.28, 19"
+      },
+      {
+        "work": "augustine-retractations",
+        "ref": "2.43"
+      }
+    ]
+  },
+  {
+    "id": "council-of-carthage-418",
+    "title": "Pelagius' teaching is condemned",
+    "summary": "African bishops reject the view that people can live without sin by their own effort, and affirm original sin and the need for grace.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 418,
+      "end": 418
+    },
+    "sequence": 14181,
+    "era": "christian-empire",
+    "region": "north-africa",
+    "place": "Carthage",
+    "locations": [
+      {
+        "place": "carthage",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Council of Carthage (418), canons 1–8"
+      }
+    ]
+  },
+  {
+    "id": "death-of-augustine",
+    "title": "Augustine dies as Hippo is besieged",
+    "summary": "Augustine dies in the third month of the Vandal siege of his city.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 430,
+      "end": 430
+    },
+    "sequence": 14301,
+    "era": "christian-empire",
+    "region": "north-africa",
+    "place": "Hippo Regius (Annaba)",
+    "locations": [
+      {
+        "place": "hippo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "life-of-augustine",
+        "ref": "28–31"
+      }
+    ]
+  },
+  {
+    "id": "council-of-ephesus",
+    "title": "Council of Ephesus",
+    "summary": "The council condemns Nestorius and upholds the title \"Mother of God\" for Mary. The Church of the East did not accept it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 431,
+      "end": 431
+    },
+    "sequence": 14311,
+    "era": "christian-empire",
+    "region": "asia-minor",
+    "place": "Ephesus",
+    "locations": [
+      {
+        "place": "ephesus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Ephesus, session of 22 June 431"
+      }
+    ]
+  },
+  {
+    "id": "patrick-in-ireland",
+    "title": "Patrick preaches in Ireland",
+    "summary": "Once a slave in Ireland, Patrick returns as a bishop and baptises thousands.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 432,
+      "end": 461
+    },
+    "sequence": 14321,
+    "era": "christian-empire",
+    "region": "western-europe",
+    "place": "Ireland, with Armagh as his main church",
+    "locations": [
+      {
+        "place": "armagh",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "patrick-confession",
+        "ref": "1, 16–23, 50"
+      },
+      {
+        "work": "annals-of-ulster",
+        "ref": "Year 432"
+      }
+    ],
+    "note": "Patrick gives no dates. 432 comes from later annals, and many scholars place him somewhat later."
+  },
+  {
+    "id": "council-of-chalcedon",
+    "title": "Council of Chalcedon",
+    "summary": "Drawing on a letter from Pope Leo, the council teaches that Christ is one person in two natures, divine and human. Many in Egypt, Syria and Armenia reject it, which leads to the Oriental Orthodox churches.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 451,
+      "end": 451
+    },
+    "sequence": 14511,
+    "era": "christian-empire",
+    "region": "asia-minor",
+    "place": "Chalcedon (Kadikoy)",
+    "locations": [
+      {
+        "place": "chalcedon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Chalcedon, definition of faith"
+      },
+      {
+        "work": "leo-letters",
+        "ref": "28"
+      }
+    ]
+  },
+  {
+    "id": "leo-meets-attila",
+    "title": "Pope Leo meets Attila",
+    "summary": "Leo the Great goes out to meet Attila, and the Huns leave Italy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 452,
+      "end": 452
+    },
+    "sequence": 14521,
+    "era": "christian-empire",
+    "region": "italy",
+    "place": "Near Mantua",
+    "locations": [
+      {
+        "place": "mincio",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "prosper-chronicle",
+        "ref": "Year 452"
+      }
+    ],
+    "note": "Hunger, disease and an eastern attack may also have turned Attila back."
+  },
+  {
+    "id": "end-of-the-western-empire",
+    "title": "The last emperor in the west is deposed",
+    "summary": "Odoacer removes Romulus Augustulus. With no emperor in the west, the pope becomes a leading figure in Rome.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 476,
+      "end": 476
+    },
+    "sequence": 14761,
+    "era": "early-medieval",
+    "region": "italy",
+    "place": "Ravenna",
+    "locations": [
+      {
+        "place": "ravenna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "getica",
+        "ref": "46"
+      }
+    ]
+  },
+  {
+    "id": "acacian-schism",
+    "title": "The Acacian Schism",
+    "summary": "Rome and Constantinople break communion for 35 years over a formula meant to win back opponents of Chalcedon.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 484,
+      "end": 519
+    },
+    "sequence": 14841,
+    "era": "early-medieval",
+    "region": "greece",
+    "place": "Rome and Constantinople",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "liber-pontificalis",
+        "ref": "Lives of Felix III and Hormisdas"
+      }
+    ]
+  },
+  {
+    "id": "baptism-of-clovis",
+    "title": "Baptism of Clovis",
+    "summary": "The Frankish king Clovis is baptised a Catholic by Bishop Remigius, while most other Germanic kings are Arian Christians.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 496,
+      "end": 508
+    },
+    "sequence": 14961,
+    "era": "early-medieval",
+    "region": "western-europe",
+    "place": "Reims",
+    "locations": [
+      {
+        "place": "reims",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "gregory-of-tours-histories",
+        "ref": "2.29–31"
+      }
+    ]
+  },
+  {
+    "id": "benedict-at-monte-cassino",
+    "title": "Benedict founds Monte Cassino",
+    "summary": "Benedict of Nursia founds a monastery on the site of a temple of Apollo, and writes the Rule that shapes monastic life in the west.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 529,
+      "end": 540
+    },
+    "sequence": 15291,
+    "era": "early-medieval",
+    "region": "italy",
+    "place": "Monte Cassino",
+    "locations": [
+      {
+        "place": "monte-cassino",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "gregory-dialogues",
+        "ref": "2.8, 2.36"
+      },
+      {
+        "work": "rule-of-benedict",
+        "ref": "Prologue, 48"
+      }
+    ],
+    "note": "529 is the traditional year."
+  },
+  {
+    "id": "hagia-sophia",
+    "title": "Hagia Sophia is completed",
+    "summary": "Justinian's great church is finished in under six years, and stays the largest in Christendom for centuries.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 537,
+      "end": 537
+    },
+    "sequence": 15371,
+    "era": "early-medieval",
+    "region": "greece",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "hagia-sophia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "procopius-buildings",
+        "ref": "1.1.20–78"
+      }
+    ]
+  },
+  {
+    "id": "second-council-of-constantinople",
+    "title": "Second Council of Constantinople",
+    "summary": "Justinian's council condemns writings thought to favour Nestorius. Pope Vigilius resists, then agrees.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 553,
+      "end": 553
+    },
+    "sequence": 15531,
+    "era": "early-medieval",
+    "region": "greece",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Constantinople II"
+      }
+    ]
+  },
+  {
+    "id": "visigoths-become-catholic",
+    "title": "The Visigoths become Catholic",
+    "summary": "King Reccared gives up Arian Christianity at the Third Council of Toledo.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 589,
+      "end": 589
+    },
+    "sequence": 15891,
+    "era": "early-medieval",
+    "region": "iberia",
+    "place": "Toledo",
+    "locations": [
+      {
+        "place": "toledo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Third Council of Toledo (589)"
+      }
+    ]
+  },
+  {
+    "id": "gregory-the-great",
+    "title": "Gregory the Great becomes pope",
+    "summary": "A former monk takes office amid plague and war. He feeds the city, negotiates with the Lombards and reshapes the liturgy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 590,
+      "end": 590
+    },
+    "sequence": 15901,
+    "era": "early-medieval",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "gregory-of-tours-histories",
+        "ref": "10.1"
+      },
+      {
+        "work": "liber-pontificalis",
+        "ref": "Life of Gregory I"
+      }
+    ]
+  },
+  {
+    "id": "augustine-of-canterbury",
+    "title": "Gregory's mission to the English",
+    "summary": "Augustine and about forty monks land in Kent. King Æthelberht is baptised and gives them a church at Canterbury.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 597,
+      "end": 597
+    },
+    "sequence": 15971,
+    "era": "early-medieval",
+    "region": "western-europe",
+    "place": "Canterbury",
+    "locations": [
+      {
+        "place": "canterbury",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bede",
+        "ref": "1.23–26"
+      }
+    ]
+  },
+  {
+    "id": "persians-take-jerusalem-614",
+    "title": "The Persians take Jerusalem and the Cross",
+    "summary": "A Persian army captures Jerusalem, kills many Christians and carries off the relic of the Cross. The emperor Heraclius brings it back about 630.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 614,
+      "end": 614
+    },
+    "sequence": 16141,
+    "era": "early-medieval",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "strategos",
+        "ref": "The capture of Jerusalem"
+      },
+      {
+        "work": "theophanes",
+        "ref": "Years 614 and 628–630"
+      }
+    ]
+  },
+  {
+    "id": "synod-of-whitby",
+    "title": "Synod of Whitby",
+    "summary": "King Oswiu of Northumbria chooses the Roman date for Easter over the custom of Iona.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 664,
+      "end": 664
+    },
+    "sequence": 16641,
+    "era": "early-medieval",
+    "region": "western-europe",
+    "place": "Whitby",
+    "locations": [
+      {
+        "place": "whitby",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bede",
+        "ref": "3.25"
+      }
+    ]
+  },
+  {
+    "id": "third-council-of-constantinople",
+    "title": "Third Council of Constantinople",
+    "summary": "The council teaches that Christ has both a divine and a human will, and condemns the late Pope Honorius for having favoured the opposite view.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 681,
+      "end": 681
+    },
+    "sequence": 16811,
+    "era": "early-medieval",
+    "region": "greece",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Constantinople III"
+      }
+    ],
+    "note": "It opened in November 680 and closed in September 681."
+  },
+  {
+    "id": "iconoclasm",
+    "title": "The quarrel over images",
+    "summary": "Byzantine emperors ban and destroy holy images, with a pause from 787 to about 814. Popes condemn the ban.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 726,
+      "end": 843
+    },
+    "sequence": 17261,
+    "era": "early-medieval",
+    "region": "greece",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "theophanes",
+        "ref": "Years 726 and 730"
+      },
+      {
+        "work": "liber-pontificalis",
+        "ref": "Lives of Gregory II and Gregory III"
+      }
+    ]
+  },
+  {
+    "id": "martyrdom-of-boniface",
+    "title": "Boniface is killed in Frisia",
+    "summary": "The English missionary who organised the Church in Germany is killed with his companions near Dokkum.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 754,
+      "end": 754
+    },
+    "sequence": 17541,
+    "era": "early-medieval",
+    "region": "western-europe",
+    "place": "Dokkum",
+    "locations": [
+      {
+        "place": "dokkum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "life-of-boniface",
+        "ref": "8"
+      }
+    ]
+  },
+  {
+    "id": "papal-states-begin",
+    "title": "The Papal States begin",
+    "summary": "Pope Stephen II crosses the Alps to ask King Pepin for help. Pepin defeats the Lombards and gives the lands he takes to the pope.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 754,
+      "end": 756
+    },
+    "sequence": 17542,
+    "era": "early-medieval",
+    "region": "italy",
+    "place": "Rome and Ravenna",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "ravenna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "liber-pontificalis",
+        "ref": "Life of Stephen II"
+      },
+      {
+        "work": "royal-frankish-annals",
+        "ref": "Years 753–756"
+      }
+    ]
+  },
+  {
+    "id": "second-council-of-nicaea",
+    "title": "Second Council of Nicaea",
+    "summary": "The council allows holy images to be honoured, though not worshipped. It is the last council that both Catholics and Orthodox accept as ecumenical.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 787,
+      "end": 787
+    },
+    "sequence": 17871,
+    "era": "early-medieval",
+    "region": "asia-minor",
+    "place": "Nicaea (Iznik)",
+    "locations": [
+      {
+        "place": "nicaea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Nicaea II, definition"
+      }
+    ]
+  },
+  {
+    "id": "charlemagne-crowned",
+    "title": "Charlemagne is crowned emperor",
+    "summary": "On Christmas Day Pope Leo III crowns the Frankish king as emperor, to the anger of Constantinople.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 800,
+      "end": 800
+    },
+    "sequence": 18001,
+    "era": "early-medieval",
+    "region": "italy",
+    "place": "Old St Peter's, Rome",
+    "locations": [
+      {
+        "place": "st-peters",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "royal-frankish-annals",
+        "ref": "Year 801"
+      },
+      {
+        "work": "einhard",
+        "ref": "28"
+      }
+    ],
+    "note": "The annals begin the new year at Christmas."
+  },
+  {
+    "id": "tomb-of-saint-james",
+    "title": "A tomb is found at Compostela",
+    "summary": "Bishop Theodemir of Iria declares a newly found tomb to be that of the apostle James. It grows into one of the great pilgrim shrines.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 813,
+      "end": 835
+    },
+    "sequence": 18131,
+    "era": "early-medieval",
+    "region": "iberia",
+    "place": "Santiago de Compostela",
+    "locations": [
+      {
+        "place": "santiago-de-compostela",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "historia-compostelana",
+        "ref": "1.2"
+      }
+    ]
+  },
+  {
+    "id": "raid-on-rome-846",
+    "title": "A Muslim fleet raids Rome",
+    "summary": "Raiders from the south plunder the basilicas outside the walls. Pope Leo IV then walls in the Vatican hill.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 846,
+      "end": 846
+    },
+    "sequence": 18461,
+    "era": "early-medieval",
+    "region": "italy",
+    "place": "St Peter's and St Paul's, Rome",
+    "locations": [
+      {
+        "place": "st-peters",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "liber-pontificalis",
+        "ref": "Lives of Sergius II and Leo IV"
+      },
+      {
+        "work": "annals-of-st-bertin",
+        "ref": "Year 846"
+      }
+    ]
+  },
+  {
+    "id": "cyril-and-methodius",
+    "title": "Cyril and Methodius among the Slavs",
+    "summary": "Two brothers from Thessalonica translate the Gospels and liturgy into Slavonic, in a new alphabet. The pope approves their work.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 863,
+      "end": 863
+    },
+    "sequence": 18631,
+    "era": "early-medieval",
+    "region": "eastern-europe",
+    "place": "Great Moravia",
+    "locations": [
+      {
+        "place": "great-moravia",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "life-of-constantine-cyril",
+        "ref": "14–17"
+      },
+      {
+        "work": "life-of-methodius",
+        "ref": "5–8"
+      }
+    ]
+  },
+  {
+    "id": "photian-schism",
+    "title": "The Photian Schism",
+    "summary": "Pope Nicholas I and Patriarch Photius each reject the other, over who is rightful patriarch, over Bulgaria and over the words \"and the Son\" added to the creed.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 863,
+      "end": 867
+    },
+    "sequence": 18632,
+    "era": "early-medieval",
+    "region": "greece",
+    "place": "Rome and Constantinople",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "liber-pontificalis",
+        "ref": "Life of Nicholas I"
+      },
+      {
+        "work": "photius-encyclical",
+        "ref": "Letter to the eastern patriarchs (867)"
+      }
+    ]
+  },
+  {
+    "id": "bulgaria-baptised",
+    "title": "Boris of Bulgaria is baptised",
+    "summary": "Khan Boris becomes a Christian, asks both Rome and Constantinople for guidance, and in the end joins the eastern Church.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 864,
+      "end": 865
+    },
+    "sequence": 18641,
+    "era": "early-medieval",
+    "region": "balkans",
+    "place": "Pliska",
+    "locations": [
+      {
+        "place": "pliska",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "annals-of-st-bertin",
+        "ref": "Year 866"
+      },
+      {
+        "work": "nicholas-i-responses",
+        "ref": "Responses to the Bulgars (866)"
+      }
+    ]
+  },
+  {
+    "id": "cluny-founded",
+    "title": "The abbey of Cluny is founded",
+    "summary": "Duke William of Aquitaine founds an abbey that answers only to the pope. It becomes the head of a reform movement with hundreds of houses.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 910,
+      "end": 910
+    },
+    "sequence": 19101,
+    "era": "early-medieval",
+    "region": "western-europe",
+    "place": "Cluny",
+    "locations": [
+      {
+        "place": "cluny",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "cluny-charter",
+        "ref": "Foundation charter"
+      }
+    ],
+    "note": "Some historians date the charter to 909."
+  },
+  {
+    "id": "otto-crowned-emperor",
+    "title": "Otto I is crowned emperor",
+    "summary": "Pope John XII crowns the German king, linking the papacy and the German emperors for centuries.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 962,
+      "end": 962
+    },
+    "sequence": 19621,
+    "era": "early-medieval",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "st-peters",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "liutprand-king-otto",
+        "ref": "3"
+      }
+    ]
+  },
+  {
+    "id": "baptism-of-poland",
+    "title": "The baptism of Poland",
+    "summary": "Duke Mieszko, husband of the Christian princess Dobrawa, is baptised.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 966,
+      "end": 966
+    },
+    "sequence": 19661,
+    "era": "early-medieval",
+    "region": "eastern-europe",
+    "place": "Gniezno or Poznan",
+    "locations": [
+      {
+        "place": "gniezno",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "thietmar",
+        "ref": "4.55–56"
+      }
+    ],
+    "note": "The place is not recorded."
+  },
+  {
+    "id": "baptism-of-vladimir",
+    "title": "Vladimir of Kyiv is baptised",
+    "summary": "The ruler of the Rus takes Christianity from Constantinople, before the churches of east and west split.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 988,
+      "end": 988
+    },
+    "sequence": 19881,
+    "era": "early-medieval",
+    "region": "eastern-europe",
+    "place": "Chersonesus and Kyiv",
+    "locations": [
+      {
+        "place": "chersonesus",
+        "certainty": "traditional"
+      },
+      {
+        "place": "kyiv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "primary-chronicle",
+        "ref": "Year 988"
+      }
+    ],
+    "note": "The chronicle itself notes that people disagreed about where he was baptised."
+  },
+  {
+    "id": "peace-of-god",
+    "title": "The Peace of God",
+    "summary": "Bishops at Charroux threaten to excommunicate those who rob churches or attack the poor. The idea spreads, and shapes the later call to crusade.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 989,
+      "end": 989
+    },
+    "sequence": 19891,
+    "era": "early-medieval",
+    "region": "western-europe",
+    "place": "Charroux",
+    "locations": [
+      {
+        "place": "charroux",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Council of Charroux (989), canons 1–3"
+      }
+    ]
+  },
+  {
+    "id": "stephen-of-hungary",
+    "title": "Stephen is crowned king of Hungary",
+    "summary": "Stephen receives a crown with the pope's blessing and organises the Church in Hungary.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1000,
+      "end": 1001
+    },
+    "sequence": 20001,
+    "era": "early-medieval",
+    "region": "eastern-europe",
+    "place": "Esztergom",
+    "locations": [
+      {
+        "place": "esztergom",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "thietmar",
+        "ref": "4.59"
+      }
+    ]
+  },
+  {
+    "id": "east-west-schism",
+    "title": "The split between Rome and Constantinople",
+    "summary": "Cardinal Humbert lays a sentence of excommunication on the altar of Hagia Sophia, and Patriarch Michael Cerularius answers in kind. The Catholic and Orthodox churches slowly drift apart.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1054,
+      "end": 1054
+    },
+    "sequence": 20541,
+    "era": "age-of-crusades",
+    "region": "greece",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "hagia-sophia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "humbert-commemoratio",
+        "ref": "Brief account of events at Constantinople (1054)"
+      },
+      {
+        "work": "cerularius-edict",
+        "ref": "Synodal edict (1054)"
+      }
+    ],
+    "note": "At the time few saw it as final. The sack of Constantinople in 1204 did much more to harden the split."
+  },
+  {
+    "id": "cardinals-elect-the-pope",
+    "title": "Cardinals are to elect the pope",
+    "summary": "Nicholas II gives cardinal bishops the leading part in papal elections, to keep them from emperors and Roman nobles.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1059,
+      "end": 1059
+    },
+    "sequence": 20591,
+    "era": "age-of-crusades",
+    "region": "italy",
+    "place": "Lateran, Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "In nomine Domini (1059)"
+      }
+    ]
+  },
+  {
+    "id": "investiture-controversy",
+    "title": "The Investiture Controversy",
+    "summary": "Popes and emperors fight over who appoints bishops. The Concordat of Worms settles it: the Church gives the ring and staff, the emperor the lands.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1075,
+      "end": 1122
+    },
+    "sequence": 20751,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "Rome and the German empire",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "worms",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "gregory-vii-register",
+        "ref": "2.55a, 3.10a"
+      },
+      {
+        "work": "papal-documents",
+        "ref": "Concordat of Worms (1122)"
+      }
+    ]
+  },
+  {
+    "id": "canossa",
+    "title": "Henry IV at Canossa",
+    "summary": "The excommunicated king waits three days in the winter cold until Gregory VII absolves him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1077,
+      "end": 1077
+    },
+    "sequence": 20771,
+    "era": "age-of-crusades",
+    "region": "italy",
+    "place": "Canossa",
+    "locations": [
+      {
+        "place": "canossa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "gregory-vii-register",
+        "ref": "4.12"
+      },
+      {
+        "work": "lambert-annals",
+        "ref": "Year 1077"
+      }
+    ]
+  },
+  {
+    "id": "carthusians-founded",
+    "title": "Bruno founds the Carthusians",
+    "summary": "Bruno of Cologne and six companions settle in the Alps to live in silence and solitude.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1084,
+      "end": 1084
+    },
+    "sequence": 20841,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "La Grande Chartreuse",
+    "locations": [
+      {
+        "place": "grande-chartreuse",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "guigo-life-of-hugh",
+        "ref": "11–12"
+      }
+    ]
+  },
+  {
+    "id": "toledo-taken",
+    "title": "Toledo falls to Castile",
+    "summary": "Alfonso VI takes the old Visigothic capital from its Muslim ruler. Its archbishop becomes head of the Church in Spain, and its libraries feed a wave of translation from Arabic.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1085,
+      "end": 1085
+    },
+    "sequence": 20851,
+    "era": "age-of-crusades",
+    "region": "iberia",
+    "place": "Toledo",
+    "locations": [
+      {
+        "place": "toledo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "rodrigo-de-rebus-hispaniae",
+        "ref": "6.22–24"
+      }
+    ]
+  },
+  {
+    "id": "council-of-piacenza",
+    "title": "Byzantium asks the pope for help",
+    "summary": "Envoys of the emperor Alexios I ask for soldiers against the Seljuk Turks.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1095,
+      "end": 1095
+    },
+    "sequence": 20951,
+    "era": "age-of-crusades",
+    "region": "italy",
+    "place": "Piacenza",
+    "locations": [
+      {
+        "place": "piacenza",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bernold-chronicle",
+        "ref": "Year 1095"
+      }
+    ]
+  },
+  {
+    "id": "council-of-clermont",
+    "title": "Urban II calls the First Crusade",
+    "summary": "Pope Urban II urges knights to go to the aid of eastern Christians and to free Jerusalem, and offers remission of penance. Crowds take the cross.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1095,
+      "end": 1095
+    },
+    "sequence": 20952,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "Clermont",
+    "locations": [
+      {
+        "place": "clermont",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "fulcher",
+        "ref": "1.1–4"
+      },
+      {
+        "work": "robert-the-monk",
+        "ref": "1.1–2"
+      },
+      {
+        "work": "councils",
+        "ref": "Council of Clermont (1095), canon 2"
+      }
+    ],
+    "note": "The versions of his speech were written down after the crusade, and they differ."
+  },
+  {
+    "id": "peoples-crusade",
+    "title": "The People's Crusade",
+    "summary": "Peter the Hermit and others lead tens of thousands of poorly armed people east ahead of the armies. The Turks destroy most of them near Nicaea.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1096,
+      "end": 1096
+    },
+    "sequence": 20961,
+    "era": "age-of-crusades",
+    "region": "asia-minor",
+    "place": "From Cologne to Civetot, near Nicaea",
+    "locations": [
+      {
+        "place": "cologne",
+        "certainty": "known"
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      },
+      {
+        "place": "civetot",
+        "certainty": "approximate"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "albert-of-aachen",
+        "ref": "1.2–24"
+      },
+      {
+        "work": "alexiad",
+        "ref": "10.5–6"
+      }
+    ]
+  },
+  {
+    "id": "first-crusade",
+    "title": "The First Crusade",
+    "summary": "Armies led by Godfrey of Bouillon, Raymond of Toulouse, Bohemond and others cross Asia Minor and take Antioch and Jerusalem. Other bands attack the Jews of the Rhineland on the way.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1096,
+      "end": 1099
+    },
+    "sequence": 20962,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "From western Europe to Jerusalem",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      },
+      {
+        "place": "nicaea",
+        "certainty": "known"
+      },
+      {
+        "place": "dorylaeum",
+        "certainty": "known"
+      },
+      {
+        "place": "antioch",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "gesta-francorum",
+        "ref": "1–10"
+      },
+      {
+        "work": "fulcher",
+        "ref": "1.6–33"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Years 490–492 AH"
+      }
+    ],
+    "note": "Muslim rulers were divided at the time, and at first many took the crusaders for Byzantine hired troops."
+  },
+  {
+    "id": "siege-of-nicaea-1097",
+    "title": "The crusaders besiege Nicaea",
+    "summary": "The capital of the Seljuk sultan Kilij Arslan gives itself up to the Byzantines rather than to the crusaders, who feel cheated.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1097,
+      "end": 1097
+    },
+    "sequence": 20971,
+    "era": "age-of-crusades",
+    "region": "asia-minor",
+    "place": "Nicaea (Iznik)",
+    "locations": [
+      {
+        "place": "nicaea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "gesta-francorum",
+        "ref": "2.7–8"
+      },
+      {
+        "work": "alexiad",
+        "ref": "11.1–2"
+      }
+    ]
+  },
+  {
+    "id": "siege-of-antioch",
+    "title": "The siege of Antioch",
+    "summary": "After eight months the crusaders get in through a betrayed tower and kill many of the people. Besieged in turn by Kerbogha of Mosul, they break out and win, heartened by the claimed finding of the Holy Lance.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1097,
+      "end": 1098
+    },
+    "sequence": 20972,
+    "era": "age-of-crusades",
+    "region": "syria",
+    "place": "Antioch",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "gesta-francorum",
+        "ref": "5.12–9.29"
+      },
+      {
+        "work": "raymond-of-aguilers",
+        "ref": "The siege of Antioch"
+      },
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "Year 491 AH"
+      }
+    ]
+  },
+  {
+    "id": "county-of-edessa",
+    "title": "Baldwin takes Edessa",
+    "summary": "Baldwin of Boulogne becomes ruler of the largely Armenian city of Edessa, the first of the crusader states.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1098,
+      "end": 1098
+    },
+    "sequence": 20981,
+    "era": "age-of-crusades",
+    "region": "mesopotamia",
+    "place": "Edessa (Urfa)",
+    "locations": [
+      {
+        "place": "edessa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "fulcher",
+        "ref": "1.14"
+      },
+      {
+        "work": "matthew-of-edessa",
+        "ref": "Year 547 of the Armenian era"
+      }
+    ]
+  },
+  {
+    "id": "cistercians-founded",
+    "title": "The Cistercians are founded",
+    "summary": "Monks leave Molesme for Citeaux to live Benedict's Rule more strictly. Under Bernard of Clairvaux the order spreads across Europe.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1098,
+      "end": 1098
+    },
+    "sequence": 20982,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "Citeaux",
+    "locations": [
+      {
+        "place": "citeaux",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "exordium-parvum",
+        "ref": "1–3"
+      }
+    ]
+  },
+  {
+    "id": "crusader-states",
+    "title": "The crusader states",
+    "summary": "Western settlers rule four states along the eastern Mediterranean, over a mostly Muslim and eastern Christian population.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1098,
+      "end": 1291
+    },
+    "sequence": 20983,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Edessa, Antioch, Tripoli and Jerusalem",
+    "locations": [
+      {
+        "place": "edessa",
+        "certainty": "known"
+      },
+      {
+        "place": "antioch",
+        "certainty": "known"
+      },
+      {
+        "place": "tripoli",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "william-of-tyre",
+        "ref": "9–22"
+      },
+      {
+        "work": "ibn-jubayr",
+        "ref": "The journey from Damascus to Acre (1184)"
+      }
+    ]
+  },
+  {
+    "id": "first-crusade-takes-jerusalem",
+    "title": "The crusaders capture Jerusalem",
+    "summary": "After a five-week siege the crusaders storm the city, then held by the Fatimids of Egypt, on 15 July. They massacre many of its Muslims and Jews, while others are captured and ransomed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1099,
+      "end": 1099
+    },
+    "sequence": 20991,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "gesta-francorum",
+        "ref": "10.37–39"
+      },
+      {
+        "work": "raymond-of-aguilers",
+        "ref": "The capture of Jerusalem"
+      },
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "Year 492 AH"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 492 AH"
+      },
+      {
+        "work": "cairo-geniza",
+        "ref": "Letters of 1099–1100 on the captives of Jerusalem"
+      }
+    ],
+    "note": "The numbers of dead in medieval accounts, up to 70,000, are far too high. Many historians now think of some thousands."
+  },
+  {
+    "id": "crusade-of-1101",
+    "title": "The Crusade of 1101",
+    "summary": "Three new armies set out to follow the First Crusade, and the Turks destroy them one after another in Asia Minor.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1101,
+      "end": 1101
+    },
+    "sequence": 21011,
+    "era": "age-of-crusades",
+    "region": "asia-minor",
+    "place": "Near Mersivan and Heraclea",
+    "locations": [
+      {
+        "place": "merzifon",
+        "certainty": "approximate"
+      },
+      {
+        "place": "eregli",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "albert-of-aachen",
+        "ref": "8.1–48"
+      },
+      {
+        "work": "alexiad",
+        "ref": "11.8"
+      }
+    ]
+  },
+  {
+    "id": "archdiocese-of-lund",
+    "title": "Lund becomes the archbishopric of the north",
+    "summary": "The Nordic countries get their own archbishop and no longer depend on Hamburg-Bremen.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1103,
+      "end": 1104
+    },
+    "sequence": 21031,
+    "era": "age-of-crusades",
+    "region": "scandinavia",
+    "place": "Lund",
+    "locations": [
+      {
+        "place": "lund",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "saxo",
+        "ref": "12.6"
+      }
+    ]
+  },
+  {
+    "id": "norwegian-crusade",
+    "title": "Sigurd of Norway's crusade",
+    "summary": "King Sigurd sails round Spain to the Holy Land and helps King Baldwin take Sidon. He is the first European king to go on crusade in person.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1107,
+      "end": 1111
+    },
+    "sequence": 21071,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "From Norway to Sidon",
+    "locations": [
+      {
+        "place": "bergen",
+        "certainty": "traditional"
+      },
+      {
+        "place": "lisbon",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "sidon",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "heimskringla",
+        "ref": "Saga of the Sons of Magnus 1–12"
+      },
+      {
+        "work": "fulcher",
+        "ref": "2.44"
+      },
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "Year 503 AH"
+      }
+    ]
+  },
+  {
+    "id": "hospitallers-recognised",
+    "title": "The Knights Hospitaller are recognised",
+    "summary": "Paschal II takes the pilgrims' hospital in Jerusalem under his protection. The brothers later become a fighting order too.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1113,
+      "end": 1113
+    },
+    "sequence": 21131,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "hospital-of-jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Pie postulatio voluntatis (1113)"
+      }
+    ]
+  },
+  {
+    "id": "field-of-blood",
+    "title": "The Field of Blood",
+    "summary": "Ilghazi of Mardin destroys the army of Antioch and kills its ruler, Roger.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1119,
+      "end": 1119
+    },
+    "sequence": 21191,
+    "era": "age-of-crusades",
+    "region": "syria",
+    "place": "Near Sarmada, west of Aleppo",
+    "locations": [
+      {
+        "place": "sarmada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "walter-the-chancellor",
+        "ref": "2.1–6"
+      },
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "Year 513 AH"
+      }
+    ]
+  },
+  {
+    "id": "knights-templar-founded",
+    "title": "The Knights Templar are founded",
+    "summary": "A few knights vow to protect pilgrims on the roads. They are given quarters on the Temple Mount, and the Council of Troyes approves their rule in 1129.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1119,
+      "end": 1120
+    },
+    "sequence": 21192,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "temple-mount",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "william-of-tyre",
+        "ref": "12.7"
+      },
+      {
+        "work": "templar-rule",
+        "ref": "Prologue (1129)"
+      }
+    ]
+  },
+  {
+    "id": "first-lateran-council",
+    "title": "First Lateran Council",
+    "summary": "The first general council held in the west confirms the peace with the emperor and the protection given to crusaders and their families.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1123,
+      "end": 1123
+    },
+    "sequence": 21231,
+    "era": "age-of-crusades",
+    "region": "italy",
+    "place": "Lateran, Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Lateran I, canons"
+      }
+    ]
+  },
+  {
+    "id": "gothic-saint-denis",
+    "title": "The first Gothic church",
+    "summary": "Abbot Suger's new choir at Saint-Denis fills with coloured light. The style spreads to cathedrals across Europe.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1144,
+      "end": 1144
+    },
+    "sequence": 21441,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "Saint-Denis",
+    "locations": [
+      {
+        "place": "saint-denis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "suger",
+        "ref": "On the consecration of the church"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-edessa",
+    "title": "Zengi captures Edessa",
+    "summary": "Imad al-Din Zengi of Mosul and Aleppo takes the first of the crusader capitals on Christmas Eve. The news prompts the Second Crusade.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1144,
+      "end": 1144
+    },
+    "sequence": 21442,
+    "era": "age-of-crusades",
+    "region": "mesopotamia",
+    "place": "Edessa (Urfa)",
+    "locations": [
+      {
+        "place": "edessa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "william-of-tyre",
+        "ref": "16.4–5"
+      },
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "Year 539 AH"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 539 AH"
+      }
+    ]
+  },
+  {
+    "id": "bernard-preaches-second-crusade",
+    "title": "Bernard preaches the Second Crusade",
+    "summary": "Sent by Pope Eugene III, Bernard of Clairvaux wins over Louis VII of France and Conrad III of Germany. He also speaks out to stop a monk who is rousing attacks on Jews.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1146,
+      "end": 1146
+    },
+    "sequence": 21461,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "Vezelay and Speyer",
+    "locations": [
+      {
+        "place": "vezelay",
+        "certainty": "known"
+      },
+      {
+        "place": "speyer",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "odo-of-deuil",
+        "ref": "1"
+      },
+      {
+        "work": "bernard-letters",
+        "ref": "To the English people, on the crusade"
+      },
+      {
+        "work": "ephraim-of-bonn",
+        "ref": "The events of 1146"
+      }
+    ],
+    "note": "The letter to the English people carries different numbers in different editions."
+  },
+  {
+    "id": "second-crusade",
+    "title": "The Second Crusade",
+    "summary": "The kings of France and Germany lose most of their men in Asia Minor and fail before Damascus.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1147,
+      "end": 1149
+    },
+    "sequence": 21471,
+    "era": "age-of-crusades",
+    "region": "syria",
+    "place": "From Europe to Damascus",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      },
+      {
+        "place": "dorylaeum",
+        "certainty": "known"
+      },
+      {
+        "place": "antioch",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "odo-of-deuil",
+        "ref": "1–7"
+      },
+      {
+        "work": "william-of-tyre",
+        "ref": "16.18–17.8"
+      },
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "Year 543 AH"
+      }
+    ]
+  },
+  {
+    "id": "lisbon-taken",
+    "title": "Crusaders help take Lisbon",
+    "summary": "English, Flemish and German crusaders sailing east stop to help Afonso Henriques of Portugal take the city from the Muslims.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1147,
+      "end": 1147
+    },
+    "sequence": 21472,
+    "era": "age-of-crusades",
+    "region": "iberia",
+    "place": "Lisbon",
+    "locations": [
+      {
+        "place": "lisbon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "conquest-of-lisbon",
+        "ref": "The siege of 1147"
+      }
+    ]
+  },
+  {
+    "id": "wendish-crusade",
+    "title": "A crusade against the Wends",
+    "summary": "The pope extends the crusade to the pagan Slavs of the Baltic coast. It changes little at the time, but sets a pattern for later wars there.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1147,
+      "end": 1147
+    },
+    "sequence": 21473,
+    "era": "age-of-crusades",
+    "region": "eastern-europe",
+    "place": "Dobin and Demmin",
+    "locations": [
+      {
+        "place": "demmin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "helmold",
+        "ref": "1.59, 1.62–65"
+      }
+    ]
+  },
+  {
+    "id": "siege-of-damascus-1148",
+    "title": "The siege of Damascus fails",
+    "summary": "The crusaders retreat after four days as Muslim relief armies approach.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1148,
+      "end": 1148
+    },
+    "sequence": 21481,
+    "era": "age-of-crusades",
+    "region": "syria",
+    "place": "Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "william-of-tyre",
+        "ref": "17.3–7"
+      },
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "Year 543 AH"
+      }
+    ]
+  },
+  {
+    "id": "archdiocese-of-nidaros",
+    "title": "Nidaros gets an archbishop",
+    "summary": "Cardinal Nicholas Breakspear, later Pope Adrian IV, sets up a church province for Norway, Iceland and Greenland around the shrine of Saint Olaf.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1152,
+      "end": 1153
+    },
+    "sequence": 21521,
+    "era": "age-of-crusades",
+    "region": "scandinavia",
+    "place": "Nidaros (Trondheim)",
+    "locations": [
+      {
+        "place": "nidaros",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "heimskringla",
+        "ref": "Saga of the Sons of Harald 23"
+      }
+    ]
+  },
+  {
+    "id": "becket-murdered",
+    "title": "Thomas Becket is murdered",
+    "summary": "Four knights kill the archbishop in his cathedral after his long quarrel with Henry II over the rights of the Church.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1170,
+      "end": 1170
+    },
+    "sequence": 21701,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "Canterbury",
+    "locations": [
+      {
+        "place": "canterbury",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "edward-grim",
+        "ref": "The murder of Thomas Becket"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-hattin",
+    "title": "The Battle of Hattin",
+    "summary": "Saladin traps the thirsty army of the kingdom of Jerusalem, captures King Guy and takes the relic of the Cross.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1187,
+      "end": 1187
+    },
+    "sequence": 21871,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Horns of Hattin, Galilee",
+    "locations": [
+      {
+        "place": "hattin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "old-french-continuation",
+        "ref": "The battle of Hattin"
+      },
+      {
+        "work": "baha-al-din",
+        "ref": "Year 583 AH"
+      },
+      {
+        "work": "imad-al-din",
+        "ref": "The battle of Hattin"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 583 AH"
+      }
+    ]
+  },
+  {
+    "id": "saladin-takes-jerusalem",
+    "title": "Saladin takes Jerusalem",
+    "summary": "After Balian of Ibelin surrenders the city on 2 October, most of its Latin Christians may leave for a ransom, though thousands who cannot pay are enslaved. The Dome of the Rock and al-Aqsa return to Muslim worship.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1187,
+      "end": 1187
+    },
+    "sequence": 21872,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "old-french-continuation",
+        "ref": "The surrender of Jerusalem"
+      },
+      {
+        "work": "baha-al-din",
+        "ref": "Year 583 AH"
+      },
+      {
+        "work": "imad-al-din",
+        "ref": "The capture of Jerusalem"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 583 AH"
+      }
+    ]
+  },
+  {
+    "id": "third-crusade",
+    "title": "The Third Crusade",
+    "summary": "Frederick Barbarossa, Philip II of France and Richard I of England answer the loss of Jerusalem. They win back the coast, but not the city.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1189,
+      "end": 1192
+    },
+    "sequence": 21891,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "From Europe to Acre and Jaffa",
+    "locations": [
+      {
+        "place": "ptolemais",
+        "certainty": "known"
+      },
+      {
+        "place": "arsuf",
+        "certainty": "known"
+      },
+      {
+        "place": "joppa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "itinerarium",
+        "ref": "1–6"
+      },
+      {
+        "work": "baha-al-din",
+        "ref": "Years 585–588 AH"
+      }
+    ]
+  },
+  {
+    "id": "siege-of-acre-1191",
+    "title": "The siege of Acre",
+    "summary": "After nearly two years Acre surrenders to Richard and Philip. When the terms stall, Richard has some 2,700 Muslim prisoners killed, and Saladin has Christian captives killed in return.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1189,
+      "end": 1191
+    },
+    "sequence": 21892,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Acre",
+    "locations": [
+      {
+        "place": "ptolemais",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "itinerarium",
+        "ref": "1.26–4.4"
+      },
+      {
+        "work": "baha-al-din",
+        "ref": "Years 585–587 AH"
+      }
+    ]
+  },
+  {
+    "id": "barbarossa-drowns",
+    "title": "Frederick Barbarossa drowns",
+    "summary": "The German emperor dies crossing a river, and most of his large army goes home.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1190,
+      "end": 1190
+    },
+    "sequence": 21901,
+    "era": "age-of-crusades",
+    "region": "asia-minor",
+    "place": "River Saleph (Goksu), near Silifke",
+    "locations": [
+      {
+        "place": "silifke",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "expedition-of-frederick",
+        "ref": "The death of the emperor"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 586 AH"
+      }
+    ]
+  },
+  {
+    "id": "teutonic-knights-founded",
+    "title": "The Teutonic Knights are founded",
+    "summary": "A field hospital set up by Germans outside Acre grows into a third great military order.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1190,
+      "end": 1198
+    },
+    "sequence": 21902,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Acre",
+    "locations": [
+      {
+        "place": "ptolemais",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "narratio-teutonic-order",
+        "ref": "On the beginnings of the Teutonic Order"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-arsuf",
+    "title": "The Battle of Arsuf",
+    "summary": "Richard beats off Saladin's attack on the march south from Acre, and goes on to take Jaffa.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1191,
+      "end": 1191
+    },
+    "sequence": 21911,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Arsuf",
+    "locations": [
+      {
+        "place": "arsuf",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "itinerarium",
+        "ref": "4.17–19"
+      },
+      {
+        "work": "baha-al-din",
+        "ref": "Year 587 AH"
+      }
+    ]
+  },
+  {
+    "id": "treaty-of-jaffa-1192",
+    "title": "Richard and Saladin make a truce",
+    "summary": "Jerusalem stays Muslim, the crusaders keep the coast from Tyre to Jaffa, and Christian pilgrims may visit the holy places.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1192,
+      "end": 1192
+    },
+    "sequence": 21921,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Jaffa",
+    "locations": [
+      {
+        "place": "joppa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "itinerarium",
+        "ref": "6.27–29"
+      },
+      {
+        "work": "baha-al-din",
+        "ref": "Year 588 AH"
+      }
+    ]
+  },
+  {
+    "id": "innocent-iii-elected",
+    "title": "Innocent III becomes pope",
+    "summary": "At 37, Lotario dei Conti begins one of the most powerful reigns of any medieval pope.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1198,
+      "end": 1198
+    },
+    "sequence": 21981,
+    "era": "age-of-crusades",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "gesta-innocentii",
+        "ref": "5–7"
+      }
+    ]
+  },
+  {
+    "id": "fourth-crusade",
+    "title": "The Fourth Crusade",
+    "summary": "Unable to pay Venice for their ships, the crusaders take the Christian city of Zara for it, against the pope's orders. An exiled Byzantine prince then draws them to Constantinople.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1202,
+      "end": 1204
+    },
+    "sequence": 22021,
+    "era": "age-of-crusades",
+    "region": "greece",
+    "place": "From Venice to Zara and Constantinople",
+    "locations": [
+      {
+        "place": "venice",
+        "certainty": "known"
+      },
+      {
+        "place": "zara",
+        "certainty": "known"
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "villehardouin",
+        "ref": "The Conquest of Constantinople"
+      },
+      {
+        "work": "robert-of-clari",
+        "ref": "The Conquest of Constantinople"
+      }
+    ]
+  },
+  {
+    "id": "sack-of-constantinople-1204",
+    "title": "Crusaders sack Constantinople",
+    "summary": "For three days in April, western soldiers loot the greatest Christian city, its churches included, and set up a Latin empire that lasts until 1261.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1204,
+      "end": 1204
+    },
+    "sequence": 22041,
+    "era": "age-of-crusades",
+    "region": "greece",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      },
+      {
+        "place": "hagia-sophia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "choniates",
+        "ref": "The capture of the city"
+      },
+      {
+        "work": "villehardouin",
+        "ref": "The events of April 1204"
+      },
+      {
+        "work": "papal-documents",
+        "ref": "Innocent III, letter to Peter Capuano (1205)"
+      }
+    ],
+    "note": "Innocent III condemned the violence, but accepted the Latin patriarch who followed."
+  },
+  {
+    "id": "franciscans-founded",
+    "title": "Francis of Assisi and the Franciscans",
+    "summary": "Innocent III approves the way of life of Francis and his first companions, who own nothing and preach in towns.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1209,
+      "end": 1210
+    },
+    "sequence": 22091,
+    "era": "age-of-crusades",
+    "region": "italy",
+    "place": "Assisi and Rome",
+    "locations": [
+      {
+        "place": "assisi",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "celano-first-life",
+        "ref": "32–33"
+      }
+    ]
+  },
+  {
+    "id": "albigensian-crusade",
+    "title": "The Albigensian Crusade",
+    "summary": "A crusade is launched in southern France against the Cathars, whom the Church calls heretics. It opens with a massacre at Beziers.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1209,
+      "end": 1229
+    },
+    "sequence": 22092,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "Languedoc",
+    "locations": [
+      {
+        "place": "beziers",
+        "certainty": "known"
+      },
+      {
+        "place": "carcassonne",
+        "certainty": "known"
+      },
+      {
+        "place": "toulouse",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "peter-of-les-vaux-de-cernay",
+        "ref": "84–92"
+      },
+      {
+        "work": "papal-documents",
+        "ref": "Innocent III, letters of March 1208"
+      }
+    ]
+  },
+  {
+    "id": "las-navas-de-tolosa",
+    "title": "Las Navas de Tolosa",
+    "summary": "The kings of Castile, Aragon and Navarre, with the standing of a crusade, defeat the Almohad caliph al-Nasir. Almohad power in Spain does not recover.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1212,
+      "end": 1212
+    },
+    "sequence": 22121,
+    "era": "age-of-crusades",
+    "region": "iberia",
+    "place": "Las Navas de Tolosa",
+    "locations": [
+      {
+        "place": "las-navas-de-tolosa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "rodrigo-de-rebus-hispaniae",
+        "ref": "8.1–12"
+      }
+    ]
+  },
+  {
+    "id": "childrens-crusade",
+    "title": "The Children's Crusade",
+    "summary": "Crowds of poor and young people set off for Jerusalem, and none is known to have arrived.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1212,
+      "end": 1212
+    },
+    "sequence": 22122,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "Cologne to Genoa",
+    "locations": [
+      {
+        "place": "cologne",
+        "certainty": "known"
+      },
+      {
+        "place": "genoa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "royal-chronicle-of-cologne",
+        "ref": "Year 1212"
+      }
+    ],
+    "note": "Later stories of children sold as slaves are doubtful, and the word used for them, pueri, may also mean poor people of any age."
+  },
+  {
+    "id": "fourth-lateran-council",
+    "title": "Fourth Lateran Council",
+    "summary": "Innocent III's council defines the change of bread and wine as transubstantiation, asks every Catholic to confess and take communion yearly, plans a new crusade, and orders Jews and Muslims to wear distinctive dress.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1215,
+      "end": 1215
+    },
+    "sequence": 22151,
+    "era": "age-of-crusades",
+    "region": "italy",
+    "place": "Lateran, Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Lateran IV, constitutions 1, 21, 68 and 71"
+      }
+    ]
+  },
+  {
+    "id": "dominicans-founded",
+    "title": "The Dominicans are approved",
+    "summary": "Honorius III confirms Dominic's order of preachers, formed to argue with heretics and teach.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1216,
+      "end": 1216
+    },
+    "sequence": 22161,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "Toulouse and Rome",
+    "locations": [
+      {
+        "place": "toulouse",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Religiosam vitam (1216)"
+      }
+    ]
+  },
+  {
+    "id": "fifth-crusade",
+    "title": "The Fifth Crusade",
+    "summary": "The crusaders attack Egypt to win Jerusalem. They take Damietta, turn down an offer of Jerusalem in exchange, march on Cairo and are trapped by the Nile flood.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1217,
+      "end": 1221
+    },
+    "sequence": 22171,
+    "era": "age-of-crusades",
+    "region": "egypt",
+    "place": "Damietta",
+    "locations": [
+      {
+        "place": "damietta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "oliver-of-paderborn",
+        "ref": "The Capture of Damietta"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Years 614–618 AH"
+      }
+    ]
+  },
+  {
+    "id": "francis-meets-al-kamil",
+    "title": "Francis meets Sultan al-Kamil",
+    "summary": "During the siege Francis of Assisi crosses the lines to preach to the sultan of Egypt, who hears him courteously and sends him back unharmed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1219,
+      "end": 1219
+    },
+    "sequence": 22191,
+    "era": "age-of-crusades",
+    "region": "egypt",
+    "place": "Near Damietta",
+    "locations": [
+      {
+        "place": "damietta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "jacques-de-vitry",
+        "ref": "Letter 6"
+      },
+      {
+        "work": "bonaventure-life-of-francis",
+        "ref": "9.7–9"
+      }
+    ],
+    "note": "What they said is not known. Later accounts add a trial by fire."
+  },
+  {
+    "id": "sixth-crusade-regains-jerusalem",
+    "title": "Frederick II regains Jerusalem by treaty",
+    "summary": "While excommunicated, the emperor makes a ten-year truce with al-Kamil. Christians get Jerusalem, Bethlehem and Nazareth, and Muslims keep the Temple Mount. Both sides complain.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1229,
+      "end": 1229
+    },
+    "sequence": 22291,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Jaffa and Jerusalem",
+    "locations": [
+      {
+        "place": "joppa",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "matthew-paris",
+        "ref": "Year 1229"
+      },
+      {
+        "work": "ibn-wasil",
+        "ref": "Year 626 AH"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 626 AH"
+      }
+    ]
+  },
+  {
+    "id": "prussian-crusade",
+    "title": "The Teutonic Knights conquer Prussia",
+    "summary": "The order wages a long war to conquer and convert the pagan Prussians, and builds its own state on the Baltic.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1230,
+      "end": 1283
+    },
+    "sequence": 22301,
+    "era": "age-of-crusades",
+    "region": "eastern-europe",
+    "place": "Prussia",
+    "locations": [
+      {
+        "place": "torun",
+        "certainty": "known"
+      },
+      {
+        "place": "marienburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "peter-of-dusburg",
+        "ref": "3.1–221"
+      }
+    ],
+    "note": "Some accounts begin the war in 1226, when the order was invited in."
+  },
+  {
+    "id": "papal-inquisition",
+    "title": "The pope appoints inquisitors",
+    "summary": "Gregory IX begins to send judges, mostly Dominicans, to seek out heresy. In 1252 Innocent IV allows torture.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1231,
+      "end": 1231
+    },
+    "sequence": 22311,
+    "era": "age-of-crusades",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Ille humani generis (1231)"
+      },
+      {
+        "work": "papal-documents",
+        "ref": "Ad extirpanda (1252)"
+      }
+    ]
+  },
+  {
+    "id": "barons-crusade",
+    "title": "The Barons' Crusade",
+    "summary": "Theobald of Navarre and Richard of Cornwall lose a battle near Gaza, but play rival Ayyubid princes against each other and regain Jerusalem, Ascalon and most of Galilee by treaty.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1239,
+      "end": 1241
+    },
+    "sequence": 22391,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Acre, Gaza and Ascalon",
+    "locations": [
+      {
+        "place": "ptolemais",
+        "certainty": "known"
+      },
+      {
+        "place": "gaza",
+        "certainty": "known"
+      },
+      {
+        "place": "ascalon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "rothelin-continuation",
+        "ref": "The crusade of Theobald of Navarre"
+      },
+      {
+        "work": "matthew-paris",
+        "ref": "Years 1239–1241"
+      }
+    ]
+  },
+  {
+    "id": "jerusalem-lost-1244",
+    "title": "Jerusalem is lost to the crusaders for good",
+    "summary": "Khwarazmian horsemen allied to Egypt sack the city. In October they and the Egyptians crush the crusaders and their Syrian Muslim allies at La Forbie.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1244,
+      "end": 1244
+    },
+    "sequence": 22441,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Jerusalem and La Forbie",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "la-forbie",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "rothelin-continuation",
+        "ref": "The Khwarazmians in Jerusalem"
+      },
+      {
+        "work": "matthew-paris",
+        "ref": "Year 1244"
+      },
+      {
+        "work": "ibn-wasil",
+        "ref": "Year 642 AH"
+      }
+    ]
+  },
+  {
+    "id": "seventh-crusade",
+    "title": "Louis IX's first crusade",
+    "summary": "The king of France takes Damietta but is captured with his army in 1250. After paying a huge ransom he spends four years strengthening the crusader towns.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1248,
+      "end": 1254
+    },
+    "sequence": 22481,
+    "era": "age-of-crusades",
+    "region": "egypt",
+    "place": "Damietta and Mansura",
+    "locations": [
+      {
+        "place": "damietta",
+        "certainty": "known"
+      },
+      {
+        "place": "mansura",
+        "certainty": "known"
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "joinville",
+        "ref": "110–663"
+      },
+      {
+        "work": "ibn-wasil",
+        "ref": "Years 647–648 AH"
+      }
+    ]
+  },
+  {
+    "id": "summa-theologiae",
+    "title": "Thomas Aquinas writes the Summa Theologiae",
+    "summary": "The Dominican Thomas Aquinas sets out Catholic teaching with the help of Aristotle, whose works had come west largely through Arabic and Hebrew. He dies with it unfinished.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1265,
+      "end": 1274
+    },
+    "sequence": 22651,
+    "era": "age-of-crusades",
+    "region": "italy",
+    "place": "Rome, Paris and Naples",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "paris",
+        "certainty": "known"
+      },
+      {
+        "place": "naples",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "summa-theologiae",
+        "ref": "I, q. 1–2"
+      }
+    ]
+  },
+  {
+    "id": "baybars-takes-antioch",
+    "title": "Baybars destroys Antioch",
+    "summary": "The Mamluk sultan takes the city in days, and its people are killed or enslaved. The principality had lasted 170 years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1268,
+      "end": 1268
+    },
+    "sequence": 22681,
+    "era": "age-of-crusades",
+    "region": "syria",
+    "place": "Antioch",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "templar-of-tyre",
+        "ref": "Year 1268"
+      },
+      {
+        "work": "ibn-abd-al-zahir",
+        "ref": "Letter of Baybars to Bohemond VI"
+      }
+    ]
+  },
+  {
+    "id": "eighth-crusade",
+    "title": "Louis IX dies at Tunis",
+    "summary": "On his second crusade Louis lands at Tunis, where disease breaks out and kills him. He is declared a saint in 1297.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1270,
+      "end": 1270
+    },
+    "sequence": 22701,
+    "era": "age-of-crusades",
+    "region": "north-africa",
+    "place": "Carthage, near Tunis",
+    "locations": [
+      {
+        "place": "carthage",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "joinville",
+        "ref": "730–759"
+      }
+    ]
+  },
+  {
+    "id": "lord-edwards-crusade",
+    "title": "Lord Edward's crusade",
+    "summary": "The future Edward I of England reaches Acre with a small force and gets a truce with Baybars. He survives an attempt to murder him.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1271,
+      "end": 1272
+    },
+    "sequence": 22711,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Acre",
+    "locations": [
+      {
+        "place": "ptolemais",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "templar-of-tyre",
+        "ref": "Years 1271–1272"
+      }
+    ],
+    "note": "Often called the Ninth Crusade."
+  },
+  {
+    "id": "second-council-of-lyon",
+    "title": "A short reunion with the Greeks",
+    "summary": "Envoys of the Byzantine emperor accept reunion with Rome, but most of the eastern clergy and people reject it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1274,
+      "end": 1274
+    },
+    "sequence": 22741,
+    "era": "age-of-crusades",
+    "region": "western-europe",
+    "place": "Lyon",
+    "locations": [
+      {
+        "place": "lyon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Lyon II, constitution on the Holy Trinity"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-tripoli",
+    "title": "Tripoli falls to the Mamluks",
+    "summary": "Sultan Qalawun takes and levels the city after a month's siege.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1289,
+      "end": 1289
+    },
+    "sequence": 22891,
+    "era": "age-of-crusades",
+    "region": "syria",
+    "place": "Tripoli",
+    "locations": [
+      {
+        "place": "tripoli",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "templar-of-tyre",
+        "ref": "Year 1289"
+      },
+      {
+        "work": "abu-l-fida",
+        "ref": "Year 688 AH"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-acre",
+    "title": "The fall of Acre",
+    "summary": "Sultan al-Ashraf Khalil storms the last great crusader city on 18 May. The remaining coastal towns are given up within months, and the crusader states come to an end.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1291,
+      "end": 1291
+    },
+    "sequence": 22911,
+    "era": "age-of-crusades",
+    "region": "holy-land",
+    "place": "Acre",
+    "locations": [
+      {
+        "place": "ptolemais",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "templar-of-tyre",
+        "ref": "Year 1291"
+      },
+      {
+        "work": "abu-l-fida",
+        "ref": "Year 690 AH"
+      }
+    ]
+  },
+  {
+    "id": "first-jubilee",
+    "title": "The first Jubilee",
+    "summary": "Boniface VIII offers a full indulgence to pilgrims who come to Rome. Holy Years have been held ever since, now every 25 years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1300,
+      "end": 1300
+    },
+    "sequence": 23001,
+    "era": "late-medieval",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "st-peters",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Antiquorum habet (1300)"
+      }
+    ]
+  },
+  {
+    "id": "unam-sanctam",
+    "title": "Unam sanctam, and the attack at Anagni",
+    "summary": "Boniface VIII claims that all are subject to the pope. Agents of Philip IV of France seize him at Anagni, and he dies soon after.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1302,
+      "end": 1303
+    },
+    "sequence": 23021,
+    "era": "late-medieval",
+    "region": "italy",
+    "place": "Anagni",
+    "locations": [
+      {
+        "place": "anagni",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Unam sanctam (1302)"
+      }
+    ]
+  },
+  {
+    "id": "templars-suppressed",
+    "title": "The Templars are suppressed",
+    "summary": "Philip IV arrests the Templars of France and draws confessions by torture. Clement V dissolves the order in 1312, and its last grand master is burned in 1314.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1307,
+      "end": 1314
+    },
+    "sequence": 23071,
+    "era": "late-medieval",
+    "region": "western-europe",
+    "place": "Paris and Vienne",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      },
+      {
+        "place": "vienne",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Vox in excelso (1312)"
+      },
+      {
+        "work": "templar-trial",
+        "ref": "The trial at Paris, 1307–1311"
+      }
+    ]
+  },
+  {
+    "id": "divine-comedy",
+    "title": "Dante writes the Divine Comedy",
+    "summary": "Dante's poem travels through hell, purgatory and heaven, and puts several popes among the damned.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1308,
+      "end": 1321
+    },
+    "sequence": 23081,
+    "era": "late-medieval",
+    "region": "italy",
+    "place": "Ravenna and northern Italy",
+    "locations": [
+      {
+        "place": "ravenna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "divine-comedy",
+        "ref": "Inferno 19"
+      }
+    ]
+  },
+  {
+    "id": "avignon-papacy",
+    "title": "The popes at Avignon",
+    "summary": "Seven popes in a row, all French, live at Avignon. Critics call it a Babylonian captivity.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1309,
+      "end": 1377
+    },
+    "sequence": 23091,
+    "era": "late-medieval",
+    "region": "western-europe",
+    "place": "Avignon",
+    "locations": [
+      {
+        "place": "avignon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "petrarch-sine-nomine",
+        "ref": "Letters 5 and 18"
+      }
+    ]
+  },
+  {
+    "id": "black-death",
+    "title": "The Black Death",
+    "summary": "Plague kills perhaps a third or more of Europe's people, many clergy among them. When mobs blame Jews, Clement VI forbids attacks on them, with little effect.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1347,
+      "end": 1351
+    },
+    "sequence": 23471,
+    "era": "late-medieval",
+    "region": "world",
+    "place": "Across Europe",
+    "locations": [
+      {
+        "place": "messina",
+        "certainty": "known"
+      },
+      {
+        "place": "avignon",
+        "certainty": "known"
+      },
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Clement VI, letters of July and September 1348"
+      },
+      {
+        "work": "decameron",
+        "ref": "Introduction to the First Day"
+      }
+    ]
+  },
+  {
+    "id": "pope-returns-to-rome",
+    "title": "The pope returns to Rome",
+    "summary": "Urged by Catherine of Siena among others, Gregory XI brings the papacy back from Avignon.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1377,
+      "end": 1377
+    },
+    "sequence": 23771,
+    "era": "late-medieval",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "avignon",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "catherine-letters",
+        "ref": "Letters to Gregory XI"
+      }
+    ]
+  },
+  {
+    "id": "western-schism",
+    "title": "The Western Schism",
+    "summary": "Two and later three men claim to be pope, and Europe's kingdoms take sides.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1378,
+      "end": 1417
+    },
+    "sequence": 23781,
+    "era": "late-medieval",
+    "region": "western-europe",
+    "place": "Rome, Avignon and Pisa",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "avignon",
+        "certainty": "known"
+      },
+      {
+        "place": "pisa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Pisa (1409)"
+      },
+      {
+        "work": "councils",
+        "ref": "Constance, session 39"
+      }
+    ]
+  },
+  {
+    "id": "lithuania-baptised",
+    "title": "Lithuania is baptised",
+    "summary": "Grand Duke Jogaila, now also king of Poland, brings Europe's last pagan state into the Catholic Church.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1387,
+      "end": 1387
+    },
+    "sequence": 23871,
+    "era": "late-medieval",
+    "region": "eastern-europe",
+    "place": "Vilnius",
+    "locations": [
+      {
+        "place": "vilnius",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "dlugosz",
+        "ref": "Year 1387"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-nicopolis",
+    "title": "The Crusade of Nicopolis",
+    "summary": "Sultan Bayezid I crushes a large French, Burgundian and Hungarian crusade on the Danube.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1396,
+      "end": 1396
+    },
+    "sequence": 23961,
+    "era": "late-medieval",
+    "region": "balkans",
+    "place": "Nicopolis (Nikopol)",
+    "locations": [
+      {
+        "place": "nicopolis-danube",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "froissart",
+        "ref": "Book 4, the battle of Nicopolis"
+      },
+      {
+        "work": "schiltberger",
+        "ref": "The battle of Nicopolis"
+      }
+    ]
+  },
+  {
+    "id": "council-of-constance",
+    "title": "Council of Constance",
+    "summary": "The council ends the schism by electing Martin V. In 1415 it has the Czech reformer Jan Hus burned, despite a promise of safe passage.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1414,
+      "end": 1418
+    },
+    "sequence": 24141,
+    "era": "late-medieval",
+    "region": "western-europe",
+    "place": "Constance",
+    "locations": [
+      {
+        "place": "constance",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Constance, sessions 5, 15 and 41"
+      },
+      {
+        "work": "peter-of-mladonovice",
+        "ref": "The trial and death of Jan Hus"
+      }
+    ]
+  },
+  {
+    "id": "joan-of-arc",
+    "title": "Joan of Arc is burned",
+    "summary": "The young woman who led French troops after hearing the voices of saints is condemned as a heretic by a pro-English court. The verdict is overturned in 1456, and she is made a saint in 1920.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1431,
+      "end": 1431
+    },
+    "sequence": 24311,
+    "era": "late-medieval",
+    "region": "western-europe",
+    "place": "Rouen",
+    "locations": [
+      {
+        "place": "rouen",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "joan-trial",
+        "ref": "Trial of condemnation (1431) and of rehabilitation (1455–1456)"
+      }
+    ]
+  },
+  {
+    "id": "council-of-florence",
+    "title": "Union is signed at Florence",
+    "summary": "Facing the Ottomans, the Byzantine emperor and most of his bishops accept union with Rome. It finds little support at home.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1439,
+      "end": 1439
+    },
+    "sequence": 24391,
+    "era": "late-medieval",
+    "region": "italy",
+    "place": "Florence",
+    "locations": [
+      {
+        "place": "florence",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Florence, Laetentur caeli"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-varna",
+    "title": "The Crusade of Varna",
+    "summary": "Murad II defeats the last big crusade meant to save Constantinople, and King Wladyslaw of Poland and Hungary is killed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1444,
+      "end": 1444
+    },
+    "sequence": 24441,
+    "era": "late-medieval",
+    "region": "balkans",
+    "place": "Varna",
+    "locations": [
+      {
+        "place": "varna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "dlugosz",
+        "ref": "Year 1444"
+      }
+    ]
+  },
+  {
+    "id": "gutenberg-bible",
+    "title": "Gutenberg prints the Bible",
+    "summary": "The Latin Vulgate is the first major book printed in Europe with movable metal type.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1454,
+      "end": 1455
+    },
+    "sequence": 24541,
+    "era": "late-medieval",
+    "region": "western-europe",
+    "place": "Mainz",
+    "locations": [
+      {
+        "place": "mainz",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "gutenberg-bible-evidence",
+        "ref": "Letter of Enea Silvio Piccolomini, March 1455"
+      }
+    ]
+  },
+  {
+    "id": "spanish-inquisition",
+    "title": "The Spanish Inquisition",
+    "summary": "Sixtus IV lets Ferdinand and Isabella name inquisitors, who mainly pursue Jewish converts accused of keeping their old faith. It lasts until 1834.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1478,
+      "end": 1478
+    },
+    "sequence": 24781,
+    "era": "late-medieval",
+    "region": "iberia",
+    "place": "Seville and Castile",
+    "locations": [
+      {
+        "place": "seville",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Exigit sincerae devotionis (1478)"
+      }
+    ]
+  },
+  {
+    "id": "kongo-baptism",
+    "title": "The king of Kongo is baptised",
+    "summary": "Nzinga a Nkuwu is baptised as João I. His son Afonso I makes Kongo a lasting Catholic kingdom.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1491,
+      "end": 1491
+    },
+    "sequence": 24911,
+    "era": "late-medieval",
+    "region": "sub-saharan-africa",
+    "place": "Mbanza Kongo",
+    "locations": [
+      {
+        "place": "mbanza-kongo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "rui-de-pina",
+        "ref": "Chronicle of King John II, on Kongo"
+      }
+    ]
+  },
+  {
+    "id": "columbus-reaches-the-americas",
+    "title": "Columbus reaches the Americas",
+    "summary": "Columbus' landing opens the way to Spanish and Portuguese missions, and to conquest. In 1493 Alexander VI grants Spain rights over newly found lands on condition that it spreads the faith.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1492,
+      "end": 1492
+    },
+    "sequence": 24921,
+    "era": "late-medieval",
+    "region": "americas",
+    "place": "San Salvador, Bahamas",
+    "locations": [
+      {
+        "place": "san-salvador",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "columbus-journal",
+        "ref": "11–12 October 1492"
+      },
+      {
+        "work": "papal-documents",
+        "ref": "Inter caetera (1493)"
+      }
+    ],
+    "note": "Which island he landed on is disputed."
+  },
+  {
+    "id": "new-st-peters",
+    "title": "A new St Peter's is begun",
+    "summary": "Julius II lays the first stone. Paying for it with indulgences helps to set off the Reformation. The church is consecrated in 1626.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1506,
+      "end": 1506
+    },
+    "sequence": 25061,
+    "era": "late-medieval",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "st-peters",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "vasari",
+        "ref": "Life of Bramante"
+      }
+    ]
+  },
+  {
+    "id": "sistine-ceiling",
+    "title": "Michelangelo paints the Sistine ceiling",
+    "summary": "Working for Julius II, Michelangelo covers the ceiling with scenes from Genesis.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1508,
+      "end": 1512
+    },
+    "sequence": 25081,
+    "era": "late-medieval",
+    "region": "italy",
+    "place": "Sistine Chapel, Rome",
+    "locations": [
+      {
+        "place": "sistine-chapel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "vasari",
+        "ref": "Life of Michelangelo"
+      }
+    ]
+  },
+  {
+    "id": "montesinos-sermon",
+    "title": "Montesinos speaks for the Taino",
+    "summary": "The Dominican Antonio de Montesinos asks Spanish settlers by what right they enslave the people of the island. Bartolomé de las Casas later takes up the cause.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1511,
+      "end": 1511
+    },
+    "sequence": 25111,
+    "era": "late-medieval",
+    "region": "americas",
+    "place": "Santo Domingo",
+    "locations": [
+      {
+        "place": "santo-domingo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "las-casas-history",
+        "ref": "3.3–5"
+      }
+    ]
+  },
+  {
+    "id": "ninety-five-theses",
+    "title": "Luther's Ninety-five Theses",
+    "summary": "Martin Luther's challenge to the sale of indulgences grows into the Protestant Reformation. He is excommunicated in 1521.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1517,
+      "end": 1517
+    },
+    "sequence": 25171,
+    "era": "reformation-and-missions",
+    "region": "western-europe",
+    "place": "Wittenberg",
+    "locations": [
+      {
+        "place": "wittenberg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "luther-theses",
+        "ref": "1–95"
+      },
+      {
+        "work": "papal-documents",
+        "ref": "Decet Romanum Pontificem (1521)"
+      }
+    ],
+    "note": "Whether he nailed them to the church door is debated."
+  },
+  {
+    "id": "our-lady-of-guadalupe",
+    "title": "Our Lady of Guadalupe",
+    "summary": "By tradition Mary appears to Juan Diego, a Nahua convert, and leaves her image on his cloak. The shrine becomes one of the most visited in the world.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1531,
+      "end": 1531
+    },
+    "sequence": 25311,
+    "era": "reformation-and-missions",
+    "region": "americas",
+    "place": "Tepeyac, Mexico City",
+    "locations": [
+      {
+        "place": "tepeyac",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "nican-mopohua",
+        "ref": "The apparitions"
+      }
+    ],
+    "note": "The first full accounts were printed in 1648 and 1649."
+  },
+  {
+    "id": "act-of-supremacy",
+    "title": "England breaks with Rome",
+    "summary": "Refused an annulment by the pope, Henry VIII has Parliament name him head of the Church of England. Thomas More and John Fisher are executed the next year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1534,
+      "end": 1534
+    },
+    "sequence": 25341,
+    "era": "reformation-and-missions",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "westminster",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "english-statutes",
+        "ref": "Act of Supremacy (1534)"
+      }
+    ]
+  },
+  {
+    "id": "sublimis-deus",
+    "title": "The pope defends the freedom of Native Americans",
+    "summary": "Paul III declares that the peoples of the Americas are fully human and must not be enslaved or robbed. Settlers largely ignore it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1537,
+      "end": 1537
+    },
+    "sequence": 25371,
+    "era": "reformation-and-missions",
+    "region": "americas",
+    "place": "Rome, about the Americas",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Sublimis Deus (1537)"
+      }
+    ]
+  },
+  {
+    "id": "jesuits-founded",
+    "title": "The Jesuits are founded",
+    "summary": "Paul III approves the Society of Jesus, led by Ignatius of Loyola. It turns to schools and to missions as far as India, Japan and Brazil.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1540,
+      "end": 1540
+    },
+    "sequence": 25401,
+    "era": "reformation-and-missions",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Regimini militantis Ecclesiae (1540)"
+      },
+      {
+        "work": "ignatius-autobiography",
+        "ref": "85–98"
+      }
+    ]
+  },
+  {
+    "id": "council-of-trent",
+    "title": "Council of Trent",
+    "summary": "Over 18 years the council answers the Protestants on scripture, grace and the sacraments, and reforms the training of priests.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1545,
+      "end": 1563
+    },
+    "sequence": 25451,
+    "era": "reformation-and-missions",
+    "region": "italy",
+    "place": "Trent",
+    "locations": [
+      {
+        "place": "trent",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Trent, sessions 4, 6, 7, 13 and 23"
+      }
+    ]
+  },
+  {
+    "id": "xavier-in-japan",
+    "title": "Francis Xavier reaches Japan",
+    "summary": "After years in India and the Moluccas, the Jesuit Francis Xavier brings Christianity to Japan.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1549,
+      "end": 1549
+    },
+    "sequence": 25491,
+    "era": "reformation-and-missions",
+    "region": "japan",
+    "place": "Kagoshima",
+    "locations": [
+      {
+        "place": "kagoshima",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "xavier-letters",
+        "ref": "Letter from Kagoshima, 5 November 1549"
+      }
+    ]
+  },
+  {
+    "id": "teresa-of-avila",
+    "title": "Teresa of Avila reforms the Carmelites",
+    "summary": "Teresa opens a small, poor convent, the first of 17. Her books on prayer make her, in 1970, the first woman named a Doctor of the Church.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1562,
+      "end": 1562
+    },
+    "sequence": 25621,
+    "era": "reformation-and-missions",
+    "region": "iberia",
+    "place": "Avila",
+    "locations": [
+      {
+        "place": "avila",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "teresa-life",
+        "ref": "32–36"
+      }
+    ]
+  },
+  {
+    "id": "great-siege-of-malta",
+    "title": "The Great Siege of Malta",
+    "summary": "The Knights Hospitaller hold the island for nearly four months against an Ottoman army.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1565,
+      "end": 1565
+    },
+    "sequence": 25651,
+    "era": "reformation-and-missions",
+    "region": "mediterranean",
+    "place": "Birgu, Malta",
+    "locations": [
+      {
+        "place": "birgu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "balbi",
+        "ref": "Diary of the siege, May to September 1565"
+      }
+    ]
+  },
+  {
+    "id": "philippines-mission",
+    "title": "The Philippine mission begins",
+    "summary": "Augustinian friars arrive with Miguel López de Legazpi. The Philippines becomes the largest Catholic country in Asia.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1565,
+      "end": 1565
+    },
+    "sequence": 25652,
+    "era": "reformation-and-missions",
+    "region": "southeast-asia",
+    "place": "Cebu",
+    "locations": [
+      {
+        "place": "cebu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "legazpi-documents",
+        "ref": "The Cebu expedition (1565)"
+      }
+    ],
+    "note": "Magellan's crew had baptised a ruler of Cebu in 1521."
+  },
+  {
+    "id": "tridentine-missal",
+    "title": "One Latin Mass for the west",
+    "summary": "Pius V publishes the Roman Missal asked for by Trent. It stays in use, with small changes, for 400 years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1570,
+      "end": 1570
+    },
+    "sequence": 25701,
+    "era": "reformation-and-missions",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Quo primum (1570)"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-lepanto",
+    "title": "The Battle of Lepanto",
+    "summary": "A Catholic fleet brought together by Pius V destroys most of the Ottoman navy. The pope credits the rosary, and a feast on 7 October still marks the day.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1571,
+      "end": 1571
+    },
+    "sequence": 25711,
+    "era": "reformation-and-missions",
+    "region": "greece",
+    "place": "Gulf of Patras",
+    "locations": [
+      {
+        "place": "lepanto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "lepanto-relations",
+        "ref": "Accounts of 7 October 1571"
+      },
+      {
+        "work": "roman-martyrology",
+        "ref": "7 October"
+      }
+    ],
+    "note": "The Ottomans rebuilt their fleet within a year and kept Cyprus."
+  },
+  {
+    "id": "st-bartholomews-day",
+    "title": "The St Bartholomew's Day massacre",
+    "summary": "Catholic mobs and soldiers kill thousands of Protestants in Paris and other French towns during the wars of religion.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1572,
+      "end": 1572
+    },
+    "sequence": 25721,
+    "era": "reformation-and-missions",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "de-thou",
+        "ref": "Book 52"
+      }
+    ]
+  },
+  {
+    "id": "gregorian-calendar",
+    "title": "The Gregorian calendar",
+    "summary": "Gregory XIII drops ten days to bring Easter back in line with the seasons. Most of the world now uses this calendar.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1582,
+      "end": 1582
+    },
+    "sequence": 25821,
+    "era": "reformation-and-missions",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Inter gravissimas (1582)"
+      }
+    ]
+  },
+  {
+    "id": "martyrs-of-nagasaki",
+    "title": "The martyrs of Nagasaki",
+    "summary": "Hideyoshi has 26 Christians crucified, both Japanese and foreign.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1597,
+      "end": 1597
+    },
+    "sequence": 25971,
+    "era": "reformation-and-missions",
+    "region": "japan",
+    "place": "Nagasaki",
+    "locations": [
+      {
+        "place": "nagasaki",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "frois-martyrs",
+        "ref": "Account of the 26 martyrs (1597)"
+      }
+    ]
+  },
+  {
+    "id": "jesuit-reductions",
+    "title": "The Jesuit missions of Paraguay",
+    "summary": "Jesuits gather Guarani people in self-run mission towns, partly to protect them from slave raiders. Spain ends the missions by expelling the Jesuits.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1609,
+      "end": 1767
+    },
+    "sequence": 26091,
+    "era": "reformation-and-missions",
+    "region": "americas",
+    "place": "Paraguay, Argentina and Brazil",
+    "locations": [
+      {
+        "place": "trinidad-paraguay",
+        "certainty": "known"
+      },
+      {
+        "place": "san-ignacio-mini",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "montoya",
+        "ref": "The Spiritual Conquest (1639)"
+      },
+      {
+        "work": "unesco",
+        "ref": "Jesuit Missions of the Guaranis"
+      }
+    ]
+  },
+  {
+    "id": "christianity-banned-in-japan",
+    "title": "Japan bans Christianity",
+    "summary": "The shogunate expels missionaries, and thousands are later killed for refusing to give up the faith. Hidden Christians keep it alive without priests until 1865.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1614,
+      "end": 1614
+    },
+    "sequence": 26141,
+    "era": "reformation-and-missions",
+    "region": "japan",
+    "place": "Edo and Nagasaki",
+    "locations": [
+      {
+        "place": "tokyo",
+        "certainty": "known"
+      },
+      {
+        "place": "nagasaki",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "tokugawa-edict",
+        "ref": "Edict expelling the Christians (1614)"
+      }
+    ]
+  },
+  {
+    "id": "thirty-years-war",
+    "title": "The Thirty Years' War",
+    "summary": "A war that starts between Catholics and Protestants in Bohemia kills millions. The Peace of Westphalia accepts a divided Europe, over the pope's protest.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1618,
+      "end": 1648
+    },
+    "sequence": 26181,
+    "era": "reformation-and-missions",
+    "region": "western-europe",
+    "place": "Central Europe",
+    "locations": [
+      {
+        "place": "prague",
+        "certainty": "known"
+      },
+      {
+        "place": "munster",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "treaty-texts",
+        "ref": "Peace of Westphalia (1648)"
+      }
+    ]
+  },
+  {
+    "id": "propaganda-fide",
+    "title": "Rome sets up a mission office",
+    "summary": "Gregory XV founds the congregation that directs Catholic missions around the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1622,
+      "end": 1622
+    },
+    "sequence": 26221,
+    "era": "reformation-and-missions",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Inscrutabili divinae (1622)"
+      }
+    ]
+  },
+  {
+    "id": "galileo-condemned",
+    "title": "Galileo is condemned",
+    "summary": "The Inquisition makes Galileo deny that the earth goes round the sun. In 1992 John Paul II says that the judges were wrong.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1633,
+      "end": 1633
+    },
+    "sequence": 26331,
+    "era": "reformation-and-missions",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "galileo-trial",
+        "ref": "Sentence and abjuration, 22 June 1633"
+      },
+      {
+        "work": "papal-documents",
+        "ref": "John Paul II, address of 31 October 1992"
+      }
+    ]
+  },
+  {
+    "id": "daughters-of-charity",
+    "title": "Sisters who serve in the streets",
+    "summary": "Vincent de Paul and Louise de Marillac found the Daughters of Charity, who nurse the poor outside convent walls.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1633,
+      "end": 1633
+    },
+    "sequence": 26332,
+    "era": "reformation-and-missions",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "vincent-de-paul",
+        "ref": "Conferences to the Daughters of Charity"
+      }
+    ]
+  },
+  {
+    "id": "jesuits-suppressed",
+    "title": "The Jesuits are suppressed",
+    "summary": "Under pressure from Catholic kings, Clement XIV dissolves the order. Pius VII restores it in 1814.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1773,
+      "end": 1773
+    },
+    "sequence": 27731,
+    "era": "revolutions",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Dominus ac Redemptor (1773)"
+      }
+    ]
+  },
+  {
+    "id": "church-in-korea",
+    "title": "Lay people start a church in Korea",
+    "summary": "Yi Seung-hun is baptised in Beijing and goes home to baptise others, long before any priest arrives. Thousands die in the persecutions that follow.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1784,
+      "end": 1784
+    },
+    "sequence": 27841,
+    "era": "revolutions",
+    "region": "east-asia",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "dallet",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "french-revolution-and-the-church",
+    "title": "The French Revolution turns on the Church",
+    "summary": "Church land is seized, priests must swear loyalty to the state, and many are killed or exiled. Napoleon and Pius VII make peace in the Concordat of 1801.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1789,
+      "end": 1801
+    },
+    "sequence": 27891,
+    "era": "revolutions",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "french-laws",
+        "ref": "Civil Constitution of the Clergy (1790)"
+      },
+      {
+        "work": "treaty-texts",
+        "ref": "Concordat of 1801"
+      }
+    ]
+  },
+  {
+    "id": "catholic-emancipation",
+    "title": "British and Irish Catholics gain rights",
+    "summary": "After Daniel O'Connell's campaign, Catholics may sit in the British Parliament.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1829,
+      "end": 1829
+    },
+    "sequence": 28291,
+    "era": "revolutions",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "westminster",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "english-statutes",
+        "ref": "Roman Catholic Relief Act 1829"
+      }
+    ]
+  },
+  {
+    "id": "in-supremo",
+    "title": "The pope condemns the slave trade",
+    "summary": "Gregory XVI forbids Catholics to take part in or defend the trade in Africans.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1839,
+      "end": 1839
+    },
+    "sequence": 28391,
+    "era": "revolutions",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "In supremo apostolatus (1839)"
+      }
+    ]
+  },
+  {
+    "id": "immaculate-conception",
+    "title": "The Immaculate Conception is defined",
+    "summary": "Pius IX teaches as dogma that Mary was free from original sin from the moment she was conceived.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1854,
+      "end": 1854
+    },
+    "sequence": 28541,
+    "era": "revolutions",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Ineffabilis Deus (1854)"
+      }
+    ]
+  },
+  {
+    "id": "lourdes",
+    "title": "Bernadette's visions at Lourdes",
+    "summary": "Bernadette Soubirous, aged 14, reports 18 visions of Mary at a grotto. Millions of pilgrims, many of them sick, now come each year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1858,
+      "end": 1858
+    },
+    "sequence": 28581,
+    "era": "revolutions",
+    "region": "western-europe",
+    "place": "Lourdes",
+    "locations": [
+      {
+        "place": "lourdes",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "lourdes-documents",
+        "ref": "Ruling of the bishop of Tarbes (1862)"
+      }
+    ]
+  },
+  {
+    "id": "first-vatican-council",
+    "title": "First Vatican Council",
+    "summary": "The council declares that the pope cannot err when he formally defines a teaching on faith or morals. War cuts it short.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1869,
+      "end": 1870
+    },
+    "sequence": 28691,
+    "era": "revolutions",
+    "region": "italy",
+    "place": "St Peter's, Rome",
+    "locations": [
+      {
+        "place": "st-peters",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Vatican I, Pastor aeternus"
+      }
+    ]
+  },
+  {
+    "id": "end-of-the-papal-states",
+    "title": "Italy takes Rome",
+    "summary": "Italian troops enter Rome and end more than a thousand years of papal rule. Pius IX calls himself a prisoner in the Vatican.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1870,
+      "end": 1870
+    },
+    "sequence": 28701,
+    "era": "revolutions",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Respicientes ea (1870)"
+      }
+    ]
+  },
+  {
+    "id": "uganda-martyrs",
+    "title": "The Uganda martyrs",
+    "summary": "Kabaka Mwanga II of Buganda has 22 Catholic converts killed, along with Anglicans. Many are burned at Namugongo in June 1886.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1885,
+      "end": 1887
+    },
+    "sequence": 28851,
+    "era": "revolutions",
+    "region": "sub-saharan-africa",
+    "place": "Namugongo",
+    "locations": [
+      {
+        "place": "namugongo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "uganda-martyrs-canonization",
+        "ref": "Homily of Paul VI, 18 October 1964"
+      }
+    ]
+  },
+  {
+    "id": "rerum-novarum",
+    "title": "Leo XIII on the rights of workers",
+    "summary": "The letter Rerum novarum backs fair wages and trade unions, and founds modern Catholic social teaching.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1891,
+      "end": 1891
+    },
+    "sequence": 28911,
+    "era": "revolutions",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Rerum novarum (1891)"
+      }
+    ]
+  },
+  {
+    "id": "benedict-xv-peace-note",
+    "title": "Benedict XV calls for peace",
+    "summary": "The pope asks the warring powers to end what he calls a useless slaughter. None accepts his plan.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1917,
+      "end": 1917
+    },
+    "sequence": 29171,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "vatican-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Dès le début, 1 August 1917"
+      }
+    ]
+  },
+  {
+    "id": "fatima",
+    "title": "The visions at Fatima",
+    "summary": "Three shepherd children report visions of Mary. On 13 October a large crowd says it saw the sun move strangely in the sky.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1917,
+      "end": 1917
+    },
+    "sequence": 29172,
+    "era": "modern-church",
+    "region": "iberia",
+    "place": "Fatima",
+    "locations": [
+      {
+        "place": "fatima",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "fatima-documents",
+        "ref": "Pastoral letter of the bishop of Leiria (1930)"
+      }
+    ]
+  },
+  {
+    "id": "lateran-treaty",
+    "title": "Vatican City is created",
+    "summary": "Italy and Pius XI end their quarrel, and the pope becomes head of a tiny independent state.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1929,
+      "end": 1929
+    },
+    "sequence": 29291,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Vatican City",
+    "locations": [
+      {
+        "place": "vatican-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "treaty-texts",
+        "ref": "Lateran Treaty (1929)"
+      }
+    ]
+  },
+  {
+    "id": "mit-brennender-sorge",
+    "title": "Pius XI condemns Nazi ideas",
+    "summary": "A letter smuggled into Germany is read from Catholic pulpits. It rejects the worship of race and state.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1937,
+      "end": 1937
+    },
+    "sequence": 29371,
+    "era": "modern-church",
+    "region": "western-europe",
+    "place": "Read across Germany",
+    "locations": [
+      {
+        "place": "vatican-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Mit brennender Sorge (1937)"
+      }
+    ],
+    "note": "How much the next pope, Pius XII, said and did about the murder of the Jews is still debated."
+  },
+  {
+    "id": "kolbe-at-auschwitz",
+    "title": "Maximilian Kolbe dies at Auschwitz",
+    "summary": "The Polish friar offers his life in place of a father of a family.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1941,
+      "end": 1941
+    },
+    "sequence": 29411,
+    "era": "modern-church",
+    "region": "eastern-europe",
+    "place": "Auschwitz",
+    "locations": [
+      {
+        "place": "auschwitz",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "kolbe-canonization",
+        "ref": "Homily of John Paul II, 10 October 1982"
+      }
+    ]
+  },
+  {
+    "id": "assumption-defined",
+    "title": "The Assumption is defined",
+    "summary": "Pius XII declares it a dogma that Mary was taken up body and soul into heaven.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1950,
+      "end": 1950
+    },
+    "sequence": 29501,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "vatican-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "munificentissimus-deus",
+        "ref": "44"
+      }
+    ]
+  },
+  {
+    "id": "missionaries-of-charity",
+    "title": "Mother Teresa's order is approved",
+    "summary": "The Missionaries of Charity care for the dying and the poorest. She is made a saint in 2016.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1950,
+      "end": 1950
+    },
+    "sequence": 29502,
+    "era": "modern-church",
+    "region": "india",
+    "place": "Calcutta (Kolkata)",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "teresa-canonization",
+        "ref": "Homily of Pope Francis, 4 September 2016"
+      }
+    ]
+  },
+  {
+    "id": "second-vatican-council",
+    "title": "Second Vatican Council",
+    "summary": "More than 2,000 bishops, called by John XXIII, open the way to Mass in local languages, closer ties with other Christians, and respect for other religions.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1962,
+      "end": 1965
+    },
+    "sequence": 29621,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "St Peter's, Rome",
+    "locations": [
+      {
+        "place": "st-peters",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Vatican II, Sacrosanctum concilium 36"
+      },
+      {
+        "work": "councils",
+        "ref": "Vatican II, Unitatis redintegratio 1–4"
+      }
+    ]
+  },
+  {
+    "id": "paul-vi-meets-athenagoras",
+    "title": "Pope and patriarch meet in Jerusalem",
+    "summary": "Paul VI and Athenagoras of Constantinople embrace, the first such meeting since 1439. In 1965 they lift the sentences of 1054.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1964,
+      "end": 1964
+    },
+    "sequence": 29641,
+    "era": "modern-church",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "mount-of-olives",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Joint declaration of Paul VI and Athenagoras, 7 December 1965"
+      }
+    ],
+    "note": "Lifting the sentences did not restore full communion."
+  },
+  {
+    "id": "humanae-vitae",
+    "title": "Humanae vitae",
+    "summary": "Paul VI upholds the ban on artificial birth control. Many Catholics disagree in public.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1968,
+      "end": 1968
+    },
+    "sequence": 29681,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "vatican-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Humanae vitae (1968)"
+      }
+    ]
+  },
+  {
+    "id": "medellin-conference",
+    "title": "Latin America's bishops side with the poor",
+    "summary": "Bishops meeting at Medellin denounce unjust structures. Liberation theology grows from the same years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1968,
+      "end": 1968
+    },
+    "sequence": 29682,
+    "era": "modern-church",
+    "region": "americas",
+    "place": "Medellin",
+    "locations": [
+      {
+        "place": "medellin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "medellin-documents",
+        "ref": "Document on Justice"
+      },
+      {
+        "work": "medellin-documents",
+        "ref": "Document on Poverty"
+      }
+    ]
+  },
+  {
+    "id": "john-paul-ii-elected",
+    "title": "John Paul II is elected",
+    "summary": "Karol Wojtyla of Krakow is the first pope from outside Italy since Adrian VI, who died in 1523. His visit to Poland in 1979 gives strength to opponents of communist rule.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1978,
+      "end": 1978
+    },
+    "sequence": 29781,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "vatican-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "John Paul II, homily in Warsaw, 2 June 1979"
+      }
+    ]
+  },
+  {
+    "id": "romero-murdered",
+    "title": "Oscar Romero is murdered",
+    "summary": "The archbishop, who spoke out against killings by the army, is shot while saying Mass. He is made a saint in 2018.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1980,
+      "end": 1980
+    },
+    "sequence": 29801,
+    "era": "modern-church",
+    "region": "americas",
+    "place": "San Salvador, El Salvador",
+    "locations": [
+      {
+        "place": "san-salvador-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "romero-homilies",
+        "ref": "Homily of 23 March 1980"
+      }
+    ]
+  },
+  {
+    "id": "assisi-prayer-for-peace",
+    "title": "Religions pray for peace at Assisi",
+    "summary": "John Paul II hosts leaders of many faiths, among them Muslims, Jews, Buddhists, Hindus and other Christians.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1986,
+      "end": 1986
+    },
+    "sequence": 29861,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Assisi",
+    "locations": [
+      {
+        "place": "assisi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "John Paul II, address at Assisi, 27 October 1986"
+      }
+    ]
+  },
+  {
+    "id": "catechism-1992",
+    "title": "A new Catechism",
+    "summary": "The first Catechism for the whole Church since the one that followed Trent sums up Catholic teaching.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1992,
+      "end": 1992
+    },
+    "sequence": 29921,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "vatican-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Fidei depositum (1992)"
+      }
+    ]
+  },
+  {
+    "id": "day-of-pardon",
+    "title": "John Paul II asks forgiveness",
+    "summary": "In the Jubilee year the pope asks God's pardon for sins of Catholics, among them violence in the name of truth and wrongs against Jews. Two weeks later he prays at the Western Wall.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2000,
+      "end": 2000
+    },
+    "sequence": 30001,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Rome and Jerusalem",
+    "locations": [
+      {
+        "place": "st-peters",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Universal Prayer for the Day of Pardon, 12 March 2000"
+      }
+    ]
+  },
+  {
+    "id": "john-paul-ii-in-athens-and-damascus",
+    "title": "Regret for 1204, and a pope in a mosque",
+    "summary": "In Athens John Paul II asks forgiveness for the sack of Constantinople. In Damascus he becomes the first pope known to have entered a mosque.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2001,
+      "end": 2001
+    },
+    "sequence": 30011,
+    "era": "modern-church",
+    "region": "greece",
+    "place": "Athens and Damascus",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      },
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "John Paul II, address to Archbishop Christodoulos, 4 May 2001"
+      },
+      {
+        "work": "papal-documents",
+        "ref": "John Paul II, address at the Umayyad Mosque, 6 May 2001"
+      }
+    ]
+  },
+  {
+    "id": "abuse-crisis",
+    "title": "The abuse crisis",
+    "summary": "Reports in the Boston Globe show that bishops had moved priests who abused children from parish to parish. Inquiries in many countries find the same.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2002,
+      "end": 2002
+    },
+    "sequence": 30021,
+    "era": "modern-church",
+    "region": "americas",
+    "place": "Boston, then worldwide",
+    "locations": [
+      {
+        "place": "boston",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "boston-globe",
+        "ref": "Spotlight investigation, from 6 January 2002"
+      },
+      {
+        "work": "john-jay-report",
+        "ref": "2004 report"
+      }
+    ],
+    "note": "Cases had come to light earlier in the United States, Ireland and elsewhere."
+  },
+  {
+    "id": "benedict-resigns-francis-elected",
+    "title": "Benedict XVI resigns and Francis is elected",
+    "summary": "Benedict is the first pope to resign since 1415. Jorge Mario Bergoglio of Buenos Aires becomes the first pope from the Americas and the first Jesuit pope.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2013,
+      "end": 2013
+    },
+    "sequence": 30131,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Vatican City",
+    "locations": [
+      {
+        "place": "vatican-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Benedict XVI, declaration of 11 February 2013"
+      }
+    ]
+  },
+  {
+    "id": "laudato-si",
+    "title": "Laudato si'",
+    "summary": "Pope Francis' letter calls for care of the earth, \"our common home\", and links it to justice for the poor.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2015,
+      "end": 2015
+    },
+    "sequence": 30151,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "vatican-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Laudato si' (2015)"
+      }
+    ]
+  },
+  {
+    "id": "havana-declaration",
+    "title": "Pope and Russian patriarch meet",
+    "summary": "Francis and Kirill hold the first meeting ever between a pope and a patriarch of Moscow.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2016,
+      "end": 2016
+    },
+    "sequence": 30161,
+    "era": "modern-church",
+    "region": "americas",
+    "place": "Havana",
+    "locations": [
+      {
+        "place": "havana",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Joint declaration of Francis and Kirill, 12 February 2016"
+      }
+    ]
+  },
+  {
+    "id": "human-fraternity",
+    "title": "Pope and grand imam sign a joint document",
+    "summary": "On the first visit by a pope to the Arabian Peninsula, Francis and Ahmad al-Tayyeb of al-Azhar call for an end to violence in the name of religion.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2019,
+      "end": 2019
+    },
+    "sequence": 30191,
+    "era": "modern-church",
+    "region": "arabia",
+    "place": "Abu Dhabi",
+    "locations": [
+      {
+        "place": "abu-dhabi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Document on Human Fraternity, 4 February 2019"
+      }
+    ]
+  },
+  {
+    "id": "francis-in-iraq",
+    "title": "Francis visits Iraq",
+    "summary": "The first papal visit to Iraq includes a meeting with Grand Ayatollah al-Sistani and prayers with other faiths near Ur, linked with Abraham.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2021,
+      "end": 2021
+    },
+    "sequence": 30211,
+    "era": "modern-church",
+    "region": "mesopotamia",
+    "place": "Najaf, Ur and Mosul",
+    "locations": [
+      {
+        "place": "najaf",
+        "certainty": "known"
+      },
+      {
+        "place": "ur",
+        "certainty": "known"
+      },
+      {
+        "place": "mosul",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "catholicism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Francis, address at Ur, 6 March 2021"
+      }
+    ]
+  },
+  {
+    "id": "apology-in-canada",
+    "title": "Francis apologises in Canada",
+    "summary": "The pope asks forgiveness for the part Catholics played in schools that took Indigenous children from their families.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2022,
+      "end": 2022
+    },
+    "sequence": 30221,
+    "era": "modern-church",
+    "region": "americas",
+    "place": "Maskwacis, Alberta",
+    "locations": [
+      {
+        "place": "maskwacis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Francis, address at Maskwacis, 25 July 2022"
+      }
+    ]
+  },
+  {
+    "id": "leo-xiv-elected",
+    "title": "Francis dies and Leo XIV is elected",
+    "summary": "Francis dies on 21 April. On 8 May Robert Prevost, born in Chicago and long a missionary in Peru, becomes the first pope from the United States.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2025,
+      "end": 2025
+    },
+    "sequence": 30251,
+    "era": "modern-church",
+    "region": "italy",
+    "place": "Vatican City",
+    "locations": [
+      {
+        "place": "vatican-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Leo XIV, first greeting, 8 May 2025"
+      }
+    ]
+  },
+  {
+    "id": "nicaea-anniversary",
+    "title": "Leo XIV at Nicaea, 1,700 years on",
+    "summary": "Leo XIV and Patriarch Bartholomew pray together where the first ecumenical council met in 325.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2025,
+      "end": 2025
+    },
+    "sequence": 30252,
+    "era": "modern-church",
+    "region": "asia-minor",
+    "place": "Iznik (Nicaea)",
+    "locations": [
+      {
+        "place": "nicaea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Leo XIV, address at Iznik, 28 November 2025"
+      }
+    ]
   }
 ]

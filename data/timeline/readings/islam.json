@@ -127,13 +127,14 @@
       "era": "islam-prophets",
       "title": "Abraham is told to sacrifice his son",
       "summary": "Abraham dreams that he must sacrifice his son, who agrees. God stops him and ransoms the boy with a great sacrifice. Muslims remember this at Eid al-Adha.",
-      "note": "The Qur'an does not name the son. Early Muslim scholars were divided, but most Muslims now hold that he was Ishmael.",
+      "note": "The Qur'an does not name the son. Early Muslim scholars were divided, but most Muslims now hold that he was Ishmael. The map point is the biblical place, Jerusalem.",
       "sources": [
         {
           "work": "quran",
           "ref": "37:100–113"
         }
-      ]
+      ],
+      "place": "Near Mecca, in most Muslim tradition"
     },
     {
       "event": "joseph-sold",
@@ -346,6 +347,424 @@
     {
       "event": "zheng-he-in-ceylon",
       "era": "islam-sultanates"
+    },
+    {
+      "event": "raid-on-rome-846",
+      "era": "islam-abbasids",
+      "title": "Raiders reach Rome",
+      "summary": "Arab raiders plunder the churches of Peter and Paul outside the walls. They belong to the years when Muslim armies from Tunisia are taking Sicily and holding bases in southern Italy."
+    },
+    {
+      "event": "toledo-taken",
+      "era": "islam-abbasids",
+      "title": "Toledo is lost",
+      "summary": "Alfonso VI takes the first great Muslim city to fall in Spain. The frightened rulers of al-Andalus call in the Almoravids from Morocco, who defeat him the next year.",
+      "sources": [
+        {
+          "work": "ibn-idhari",
+          "ref": "The fall of Toledo"
+        }
+      ]
+    },
+    {
+      "event": "first-crusade",
+      "era": "islam-crusades",
+      "title": "The Franks invade Syria",
+      "summary": "Western armies, whom Muslims call the Franks, cross Anatolia and take Antioch and Jerusalem. The Seljuk princes are quarrelling with one another and with the Fatimids of Egypt, and no common defence is made.",
+      "sources": [
+        {
+          "work": "ibn-al-athir",
+          "ref": "Years 490–492 AH"
+        },
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Years 490–492 AH"
+        }
+      ],
+      "note": "Writing about 130 years later, Ibn al-Athir linked the invasion with Christian gains in Spain and Sicily."
+    },
+    {
+      "event": "siege-of-antioch",
+      "era": "islam-crusades",
+      "title": "Antioch falls to the Franks",
+      "summary": "The governor Yaghi-Siyan loses the city when a guard lets the Franks in, and is killed in flight. Kerbogha of Mosul comes too late, and his army breaks up because its leaders do not trust one another.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Year 491 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 491 AH"
+        }
+      ]
+    },
+    {
+      "event": "crusader-states",
+      "era": "islam-crusades",
+      "title": "The Franks in Syria and Palestine",
+      "summary": "Four Frankish states hold the coast for almost two centuries. War is often broken by truces, trade and alliances across religious lines. Usama ibn Munqidh writes of friends among the Franks as well as of battles.",
+      "sources": [
+        {
+          "work": "usama",
+          "ref": "On the character of the Franks"
+        },
+        {
+          "work": "ibn-jubayr",
+          "ref": "The journey from Damascus to Acre (1184)"
+        }
+      ]
+    },
+    {
+      "event": "first-crusade-takes-jerusalem",
+      "era": "islam-crusades",
+      "title": "Jerusalem falls to the Franks",
+      "summary": "The Franks storm the city, held by the Fatimids of Egypt, and kill many of its Muslims and Jews. The Dome of the Rock becomes a church. Refugees reach Baghdad and weep in the mosque, but the caliph can offer little.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Year 492 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 492 AH"
+        }
+      ],
+      "note": "Ibn al-Athir gives 70,000 dead in the al-Aqsa Mosque. Historians think this far too high. Ibn al-Qalanisi, writing earlier, gives no such number."
+    },
+    {
+      "event": "field-of-blood",
+      "era": "islam-crusades",
+      "summary": "Ilghazi of Mardin, called in by the people of Aleppo, destroys the army of Antioch. It is the first great victory over the Franks, but he does not follow it up.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Year 513 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 513 AH"
+        }
+      ]
+    },
+    {
+      "event": "fall-of-edessa",
+      "era": "islam-crusades",
+      "title": "Zengi retakes Edessa",
+      "summary": "Zengi of Mosul and Aleppo captures the first capital the Franks had founded. Muslim writers praise it as the victory that turned the tide.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Year 539 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 539 AH"
+        }
+      ]
+    },
+    {
+      "event": "siege-of-damascus-1148",
+      "era": "islam-crusades",
+      "title": "Damascus is saved",
+      "summary": "The people of Damascus defend their city against the kings of France, Germany and Jerusalem. An old jurist, al-Findalawi, is killed fighting. Damascus had been an ally of Jerusalem, and now turns towards Nur al-Din.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Year 543 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 543 AH"
+        }
+      ]
+    },
+    {
+      "event": "second-crusade",
+      "era": "islam-crusades",
+      "summary": "The kings of France and Germany lose most of their men to the Seljuk Turks in Anatolia and fail before Damascus. The failure strengthens Nur al-Din.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Years 542–543 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 543 AH"
+        }
+      ]
+    },
+    {
+      "event": "lisbon-taken",
+      "era": "islam-crusades",
+      "title": "Lisbon is lost",
+      "summary": "Crusaders on their way east help the king of Portugal take Lisbon after a siege of four months. In the same year the Almohads capture Marrakesh from the Almoravids."
+    },
+    {
+      "event": "battle-of-hattin",
+      "era": "islam-crusades",
+      "title": "Victory at Hattin",
+      "summary": "Saladin cuts the Frankish army off from water in the July heat and destroys it. He spares King Guy but has Reynald of Châtillon, who had attacked caravans in time of truce, put to death, along with the captured Templars and Hospitallers.",
+      "sources": [
+        {
+          "work": "imad-al-din",
+          "ref": "The battle of Hattin"
+        },
+        {
+          "work": "baha-al-din",
+          "ref": "Year 583 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 583 AH"
+        }
+      ]
+    },
+    {
+      "event": "saladin-takes-jerusalem",
+      "era": "islam-crusades",
+      "title": "Saladin recovers Jerusalem",
+      "summary": "After 88 years the city returns to Muslim rule, by tradition on the anniversary of the Night Journey. Saladin accepts a ransom for the people, though thousands who cannot pay are enslaved. The al-Aqsa Mosque is purified and Friday prayer is held again.",
+      "sources": [
+        {
+          "work": "imad-al-din",
+          "ref": "The capture of Jerusalem"
+        },
+        {
+          "work": "baha-al-din",
+          "ref": "Year 583 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 583 AH"
+        }
+      ],
+      "note": "Muslim writers contrasted this with the killings of 1099. Ibn al-Athir says that Saladin first meant to take the city by force and was persuaded to accept terms."
+    },
+    {
+      "event": "third-crusade",
+      "era": "islam-crusades",
+      "title": "Saladin faces the kings of the West",
+      "summary": "Saladin holds together a tired army for three years. He loses Acre and the coast but keeps Jerusalem.",
+      "sources": [
+        {
+          "work": "baha-al-din",
+          "ref": "Years 585–588 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Years 585–588 AH"
+        }
+      ]
+    },
+    {
+      "event": "siege-of-acre-1191",
+      "era": "islam-crusades",
+      "title": "Acre is lost",
+      "summary": "The garrison surrenders after nearly two years. Richard has about 2,700 of the prisoners killed when the exchange is delayed, and Saladin has Frankish captives killed in return.",
+      "sources": [
+        {
+          "work": "baha-al-din",
+          "ref": "Years 585–587 AH"
+        }
+      ]
+    },
+    {
+      "event": "battle-of-arsuf",
+      "era": "islam-crusades",
+      "sources": [
+        {
+          "work": "baha-al-din",
+          "ref": "Year 587 AH"
+        }
+      ]
+    },
+    {
+      "event": "treaty-of-jaffa-1192",
+      "era": "islam-crusades",
+      "title": "Saladin and Richard agree a truce",
+      "summary": "Al-Adil, Saladin's brother, leads the talks. Jerusalem stays Muslim, the Franks keep the coast from Tyre to Jaffa, and pilgrims of both faiths may travel freely.",
+      "sources": [
+        {
+          "work": "baha-al-din",
+          "ref": "Year 588 AH"
+        }
+      ],
+      "note": "Baha al-Din, who was there, says that Saladin accepted the peace unwillingly because his men were worn out."
+    },
+    {
+      "event": "las-navas-de-tolosa",
+      "era": "islam-crusades",
+      "title": "The defeat at al-Iqab",
+      "summary": "The Almohad caliph al-Nasir loses to the kings of Castile, Aragon and Navarre. Within forty years Córdoba and Seville are lost, and only Granada remains.",
+      "sources": [
+        {
+          "work": "al-marrakushi",
+          "ref": "The reign of al-Nasir"
+        }
+      ],
+      "note": "Muslim historians call the battle al-Iqab."
+    },
+    {
+      "event": "fifth-crusade",
+      "era": "islam-crusades",
+      "title": "The Franks attack Egypt",
+      "summary": "The Franks take Damietta. Sultan al-Kamil offers to give up Jerusalem in exchange, and is refused. His forces trap the invaders in the Nile flood, and he lets them leave.",
+      "sources": [
+        {
+          "work": "ibn-al-athir",
+          "ref": "Years 614–618 AH"
+        },
+        {
+          "work": "ibn-wasil",
+          "ref": "Years 615–618 AH"
+        }
+      ]
+    },
+    {
+      "event": "francis-meets-al-kamil",
+      "era": "islam-crusades",
+      "summary": "During the siege of Damietta Francis of Assisi crosses the lines to preach to Sultan al-Kamil, who listens with courtesy and sends him back unharmed.",
+      "note": "No Muslim historian of the time clearly mentions the visit. An inscription on the tomb of the Egyptian Sufi al-Farisi may refer to it."
+    },
+    {
+      "event": "sixth-crusade-regains-jerusalem",
+      "era": "islam-crusades",
+      "title": "Al-Kamil hands Jerusalem to Frederick II",
+      "summary": "Al-Kamil, at odds with his family, gives up the city by treaty but keeps the Haram al-Sharif in Muslim hands. There is anger and public mourning in Damascus.",
+      "sources": [
+        {
+          "work": "ibn-wasil",
+          "ref": "Year 626 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 626 AH"
+        }
+      ]
+    },
+    {
+      "event": "jerusalem-lost-1244",
+      "era": "islam-crusades",
+      "title": "Jerusalem returns to Muslim rule",
+      "summary": "Khwarazmian horsemen allied to Egypt sack the city. Near Gaza the Egyptian army defeats the Franks, who are fighting beside the Muslim rulers of Damascus and Homs.",
+      "sources": [
+        {
+          "work": "ibn-wasil",
+          "ref": "Year 642 AH"
+        }
+      ]
+    },
+    {
+      "event": "seventh-crusade",
+      "era": "islam-crusades",
+      "title": "Louis IX is captured in Egypt",
+      "summary": "The Franks take Damietta as Sultan al-Salih lies dying. His widow Shajar al-Durr hides his death until his heir arrives. The Bahri Mamluks win at al-Mansura, capture the French king, and soon take power themselves.",
+      "sources": [
+        {
+          "work": "ibn-wasil",
+          "ref": "Years 647–648 AH"
+        }
+      ]
+    },
+    {
+      "event": "baybars-takes-antioch",
+      "era": "islam-crusades",
+      "title": "Baybars takes Antioch",
+      "summary": "The sultan storms the city, and its people are killed or enslaved. His secretary Ibn Abd al-Zahir preserves the taunting letter sent to its prince.",
+      "sources": [
+        {
+          "work": "ibn-abd-al-zahir",
+          "ref": "The conquest of Antioch"
+        }
+      ]
+    },
+    {
+      "event": "fall-of-tripoli",
+      "era": "islam-crusades",
+      "title": "Qalawun takes Tripoli",
+      "summary": "Sultan Qalawun captures the city after a month and has it rebuilt a little inland. The historian Abu'l-Fida was there as a young man.",
+      "sources": [
+        {
+          "work": "abu-l-fida",
+          "ref": "Year 688 AH"
+        }
+      ]
+    },
+    {
+      "event": "fall-of-acre",
+      "era": "islam-crusades",
+      "title": "Al-Ashraf Khalil takes Acre",
+      "summary": "The young sultan ends almost two centuries of Frankish rule on the coast. Abu'l-Fida, who helped bring a great siege engine from Krak des Chevaliers, describes the siege.",
+      "sources": [
+        {
+          "work": "abu-l-fida",
+          "ref": "Year 690 AH"
+        }
+      ]
+    },
+    {
+      "event": "battle-of-nicopolis",
+      "era": "islam-sultanates",
+      "summary": "Sultan Bayezid I defeats a large army of French, Burgundian and Hungarian crusaders. The Ottomans become the leading power in the Balkans.",
+      "sources": [
+        {
+          "work": "ottoman-chronicles",
+          "ref": "The reign of Bayezid I"
+        }
+      ]
+    },
+    {
+      "event": "battle-of-varna",
+      "era": "islam-sultanates",
+      "summary": "Murad II comes back from retirement to defeat the Hungarian and Polish crusaders. Constantinople is left almost without help.",
+      "sources": [
+        {
+          "work": "ottoman-chronicles",
+          "ref": "The reign of Murad II"
+        }
+      ]
+    },
+    {
+      "event": "great-siege-of-malta",
+      "era": "islam-empires",
+      "title": "The Ottomans fail at Malta",
+      "summary": "Suleiman's army lands to drive out the Hospitallers but withdraws after nearly four months. The corsair admiral Turgut Reis is killed.",
+      "sources": [
+        {
+          "work": "ottoman-chronicles",
+          "ref": "The reign of Suleiman I"
+        }
+      ]
+    },
+    {
+      "event": "battle-of-lepanto",
+      "era": "islam-empires",
+      "summary": "The Ottoman fleet is destroyed by an alliance of Catholic states. It is rebuilt within a year, and Venice gives up Cyprus.",
+      "sources": [
+        {
+          "work": "ottoman-chronicles",
+          "ref": "The reign of Selim II"
+        }
+      ]
+    },
+    {
+      "event": "john-paul-ii-in-athens-and-damascus",
+      "era": "islam-modern",
+      "title": "A pope visits the Great Mosque of Damascus",
+      "summary": "John Paul II is welcomed to the Umayyad Mosque by the grand mufti of Syria. He is the first pope known to have entered a mosque."
+    },
+    {
+      "event": "human-fraternity",
+      "era": "islam-modern",
+      "title": "The imam of al-Azhar and the pope sign a joint document",
+      "summary": "In Abu Dhabi Ahmad al-Tayyeb, grand imam of al-Azhar, and Pope Francis call for an end to violence in the name of religion."
+    },
+    {
+      "event": "francis-in-iraq",
+      "era": "islam-modern",
+      "title": "Ayatollah al-Sistani receives the pope",
+      "summary": "Grand Ayatollah Ali al-Sistani, the most senior Shia scholar in Iraq, meets Pope Francis at his home in Najaf and says that Christians should live in peace and security."
     }
   ],
   "people": [
