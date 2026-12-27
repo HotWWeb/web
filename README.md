@@ -13,6 +13,8 @@ npm run dev
 
 Then open http://localhost:3000.
 
+The map needs a Mapbox public token. Copy `.env.example` to `.env.local` and add it there, then restart. The rest of the site works without one.
+
 | Command | Does |
 | --- | --- |
 | `npm run build` | Builds the site for production |
@@ -30,6 +32,8 @@ Then open http://localhost:3000.
 | `src/app/` | The page and global styles |
 
 `src/timeline/placement.ts` decides where each event sits on the shared scale. `src/timeline/layout.ts` decides what fits on screen at the current zoom.
+
+`src/components/EventMap.tsx` is the only file that uses Mapbox.
 
 ## Add a religion
 

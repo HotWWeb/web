@@ -13,6 +13,7 @@ export function loadTimeline(): TimelineData {
     eras: readJson("eras.json"),
     regions: readJson("regions.json"),
     works: readJson("works.json"),
+    places: readJson("places.json"),
     highlights: readJson("highlights.json"),
     events: readdirSync(path.join(DATA, "events"))
       .filter((file) => file.endsWith(".json"))

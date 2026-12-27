@@ -4,6 +4,7 @@ import { formatDate, positionToYear, yearToPosition } from "./dates.ts";
 import { NO_FILTERS, filterEvents } from "./filter.ts";
 import { buildTicks, clampView, clusterPoints, placeLabels, stackSpans, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
+import { boundsOf, eventPlaces, groupByPlace } from "./map.ts";
 import { buildLane } from "./placement.ts";
 import type { EventDate, TimelineEvent } from "./types.ts";
 
@@ -109,4 +110,18 @@ test("filters combine, and search ignores accents and curly quotes", () => {
   assert.deepEqual(ids({ query: "sakyamuni's BIRTH" }), ["a"]);
   assert.deepEqual(ids({ query: "birth", region: "syria" }), ["b"]);
   assert.deepEqual(ids({}), ["a", "b"]);
+});
+
+test("events are grouped by place once, while a route keeps every stop", () => {
+  const places = new Map([
+    ["a", { id: "a", name: "A", lat: 1, lng: 10 }],
+    ["b", { id: "b", name: "B", lat: 5, lng: 20 }],
+  ]);
+  const stop = (place: string) => ({ place, certainty: "known" as const });
+  const journey = event("journey", 1, exact(1), { route: true, locations: [stop("a"), stop("b"), stop("a")] });
+  const groups = groupByPlace([journey, event("nowhere", 2, exact(1)), event("stay", 3, exact(1), { locations: [stop("b")] })], places);
+  assert.deepEqual(groups.map(({ place, events }) => [place.id, events.map(({ id }) => id)]), [["a", ["journey"]], ["b", ["journey", "stay"]]]);
+  assert.deepEqual(eventPlaces(journey, places).map(({ id }) => id), ["a", "b", "a"]);
+  assert.deepEqual(boundsOf([[20, 1], [10, 5]]), [[10, 1], [20, 5]]);
+  assert.equal(boundsOf([]), null);
 });

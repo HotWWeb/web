@@ -78,6 +78,12 @@
   color: var(--ink-soft);
 }
 
+.years {
+  margin: 0;
+  padding: 10px 20px 0;
+  font-weight: 700;
+}
+
 .key {
   display: flex;
   flex-wrap: wrap;
@@ -110,18 +116,30 @@
   border-style: dotted;
 }
 
+@media (max-width: 900px) {
+  .main {
+    flex-direction: column;
+  }
+}
+
 @media (max-width: 700px) {
+  /* The details take the lower half, so the filters make way for the timeline or map. */
+  .header[data-panel-open="true"] .filters,
+  .header[data-panel-open="true"] + .main .key {
+    display: none;
+  }
+
   .header {
     gap: 10px;
     padding: 12px 16px;
   }
 
   .header h1 {
-    font-size: 23px;
+    font-size: 21px;
   }
 
   .modes button {
-    padding: 0 11px;
+    padding: 0 8px;
   }
 
   .filters {
@@ -139,6 +157,7 @@
   }
 
   .status,
+  .years,
   .key {
     padding-inline: 16px;
   }

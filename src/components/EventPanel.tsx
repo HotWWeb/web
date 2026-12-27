@@ -1,6 +1,6 @@
 import { useEffect, useRef } from "react";
 import { formatDate } from "@/timeline/dates";
-import type { DatePrecision, TimelineEvent } from "@/timeline/types";
+import type { DatePrecision, LocationCertainty, TimelineEvent } from "@/timeline/types";
 import styles from "./EventPanel.module.css";
 
 const PRECISION_NOTES: Record<DatePrecision, string> = {
@@ -10,15 +10,23 @@ const PRECISION_NOTES: Record<DatePrecision, string> = {
   undated: "No agreed date, so it is placed by its order in the story",
 };
 
+const CERTAINTY_NOTES: Record<LocationCertainty, string> = {
+  known: "known site",
+  traditional: "traditional or disputed site",
+  approximate: "approximate area",
+};
+
 interface Props {
   event: TimelineEvent;
-  names: { era: string; region: string; traditions: string[]; works: ReadonlyMap<string, string> };
+  names: { era: string; region: string; traditions: string[]; works: ReadonlyMap<string, string>; places: ReadonlyMap<string, string> };
   onPrevious?: () => void;
   onNext?: () => void;
   onClose: () => void;
+  /** Left out when the event is not on the map, or the map is already showing. */
+  onShowMap?: () => void;
 }
 
-export function EventPanel({ event, names, onPrevious, onNext, onClose }: Props) {
+export function EventPanel({ event, names, onPrevious, onNext, onClose, onShowMap }: Props) {
   const body = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (body.current) body.current.scrollTop = 0;
@@ -36,11 +44,20 @@ export function EventPanel({ event, names, onPrevious, onNext, onClose }: Props)
         <h2>{event.title}</h2>
         <p>{event.summary}</p>
         {event.note && <p className={styles.note}>{event.note}</p>}
+        {onShowMap && <button type="button" className={styles.mapLink} onClick={onShowMap}>Show on map</button>}
         <dl>
           <dt>Date</dt>
           <dd>{PRECISION_NOTES[event.date.precision]}</dd>
           <dt>Place</dt>
           <dd>{event.place ? `${event.place} (${names.region})` : names.region}</dd>
+          <dt>On the map</dt>
+          {!event.locations?.length && <dd>Not shown, because no location is known</dd>}
+          {event.locations?.map(({ place, certainty }, i) => (
+            <dd key={i}>
+              {event.route && `${i + 1}. `}{names.places.get(place)}
+              <small>{CERTAINTY_NOTES[certainty]}</small>
+            </dd>
+          ))}
           <dt>Era</dt>
           <dd>{names.era}</dd>
           <dt>{names.traditions.length > 1 ? "Traditions" : "Tradition"}</dt>

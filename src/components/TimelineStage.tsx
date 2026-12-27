@@ -1,10 +1,10 @@
 import { useRef, useState, type SyntheticEvent } from "react";
 import { formatYear, positionToYear } from "@/timeline/dates";
-import { buildTicks, padRange, toPixel, zoomView } from "@/timeline/layout";
+import { buildTicks, padRange, toPixel } from "@/timeline/layout";
 import type { Lane, Range } from "@/timeline/placement";
 import type { TimelineEvent } from "@/timeline/types";
 import { TimelineLane, laneMinHeight } from "./TimelineLane";
-import { TimelineOverview } from "./TimelineOverview";
+import { TimelineControls } from "./TimelineControls";
 import { useElementSize } from "./useElementSize";
 import { usePanAndZoom } from "./usePanAndZoom";
 import styles from "./Timeline.module.css";
@@ -22,6 +22,8 @@ interface Props {
   onSelect: (event: TimelineEvent) => void;
   onSelectEra: (id: string) => void;
 }
+
+const LABELS = { less: "−", lessHint: "Zoom out", more: "+", moreHint: "Zoom in", all: "Show all" };
 
 interface Tip {
   text: string;
@@ -42,7 +44,6 @@ export function TimelineStage(props: Props) {
   // Names the left edge when no tick is near it, so a close view still says when it is.
   const needsStart = !ticks.some(({ position }) => toPixel(scale, position) >= 0 && toPixel(scale, position) < 84);
   const startLabel = view.start < firstDated ? "Undated" : formatYear(positionToYear(view.start));
-  const zoom = (factor: number) => glide((from) => zoomView(from, factor, (from.start + from.end) / 2));
 
   const showTip = (event: SyntheticEvent) => {
     const mark = (event.target as Element).closest<HTMLElement>("[data-tip]");
@@ -94,12 +95,7 @@ export function TimelineStage(props: Props) {
         ))}
       </div>
 
-      <div className={styles.controls}>
-        <button type="button" onClick={() => zoom(0.5)} aria-label="Zoom out">−</button>
-        <button type="button" onClick={() => zoom(2)} aria-label="Zoom in">+</button>
-        <button type="button" className={styles.wide} onClick={() => glide(() => limits)}>Show all</button>
-        <TimelineOverview lanes={lanes} limits={limits} view={view} jump={jump} />
-      </div>
+      <TimelineControls lanes={lanes} limits={limits} view={view} jump={jump} glide={glide} labels={LABELS} />
     </div>
   );
 }
