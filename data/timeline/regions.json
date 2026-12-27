@@ -134,5 +134,9 @@
   {
     "id": "europe",
     "name": "Western and northern Europe"
+  },
+  {
+    "id": "iceland-and-greenland",
+    "name": "Iceland and Greenland"
   }
 ]

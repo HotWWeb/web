@@ -7100,6 +7100,7 @@
           "end": 732
         },
         "summary": "He fells an oak sacred to Donar near here and builds a chapel from the wood.",
+        "event": "donars-oak",
         "sources": [
           {
             "work": "life-of-boniface",
@@ -7220,6 +7221,7 @@
           "end": 831
         },
         "summary": "King Björn lets him preach, and a royal steward builds a church.",
+        "event": "ansgar-at-birka",
         "sources": [
           {
             "work": "life-of-ansgar",

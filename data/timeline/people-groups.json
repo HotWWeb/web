@@ -153,5 +153,30 @@
     "id": "islam-modern-figures",
     "name": "Modern figures",
     "tradition": "islam"
+  },
+  {
+    "id": "greek-heroes",
+    "name": "Heroes of legend",
+    "tradition": "greek"
+  },
+  {
+    "id": "greek-people",
+    "name": "Philosophers, travellers and rulers",
+    "tradition": "greek"
+  },
+  {
+    "id": "norse-kings",
+    "name": "Kings and warriors",
+    "tradition": "norse"
+  },
+  {
+    "id": "norse-icelanders",
+    "name": "Icelanders and Greenlanders",
+    "tradition": "norse"
+  },
+  {
+    "id": "norse-observers",
+    "name": "Outside observers",
+    "tradition": "norse"
   }
 ]
