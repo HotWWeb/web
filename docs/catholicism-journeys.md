@@ -539,7 +539,7 @@ Differs from: Black Sea to Patras.
 | Sinope |  | He heals a family in the city. | Acts of Andrew, summary by Gregory of Tours, 5 |
 | Nicaea |  | He drives out demons that attack travellers. | Acts of Andrew, summary by Gregory of Tours, 6 |
 | Nicomedia |  | He raises a dead man at the city gate. | Acts of Andrew, summary by Gregory of Tours, 7 |
-| Constantinople (Byzantium, now Istanbul), by sea |  | He calms a storm on the voyage there. | Acts of Andrew, summary by Gregory of Tours, 8 |
+| Byzantium, by sea |  | He calms a storm on the voyage there. | Acts of Andrew, summary by Gregory of Tours, 8 |
 | Perinthus |  | He finds a ship for Macedonia. | Acts of Andrew, summary by Gregory of Tours, 10 |
 | Philippi |  | He teaches and heals in the city. | Acts of Andrew, summary by Gregory of Tours, 11 |
 | Thessalonica |  | He preaches and is brought before the governor. | Acts of Andrew, summary by Gregory of Tours, 13–18 |
@@ -1551,7 +1551,7 @@ Bishop of Alexandria and defender of the Council of Nicaea, exiled five times.
 | --- | --- | --- | --- |
 | Alexandria | AD 335 | He is bishop here. | Socrates Scholasticus, Church History, 1.15 |
 | Tyre, by sea | AD 335 | A council of his opponents condemns him. | Socrates Scholasticus, Church History, 1.28–32 |
-| Constantinople (Byzantium, now Istanbul) | AD 335 | He appeals to Constantine, who sends him to Gaul. | Socrates Scholasticus, Church History, 1.34–35 |
+| Byzantium | AD 335 | He appeals to Constantine, who sends him to Gaul. | Socrates Scholasticus, Church History, 1.34–35 |
 | Trier | c. AD 335–337 | He spends his first exile at the court in Trier. | Athanasius, History of the Arians, 33, 50 |
 | Alexandria | c. AD 337–339 | He returns after Constantine's death and is driven out again. | Athanasius, History of the Arians, 8–11 |
 | Rome, by sea | c. AD 339–343 | Pope Julius takes his side. | Athanasius, Defence against the Arians, 20–35 |
@@ -1690,7 +1690,7 @@ With Methodius.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Constantinople (Byzantium, now Istanbul) | AD 863 | The emperor sends them at the request of Prince Rastislav. | Life of Constantine-Cyril, 14 |
+| Byzantium | AD 863 | The emperor sends them at the request of Prince Rastislav. | Life of Constantine-Cyril, 14 |
 | Great Moravia (Mikulcice) (approximate), by land | c. AD 863–867 | They teach in Slavonic, over the protests of Frankish clergy. | Life of Constantine-Cyril, 15 |
 | Venice, by land | AD 867 | They argue with clergy who hold that God may be praised only in Hebrew, Greek and Latin. | Life of Constantine-Cyril, 16 |
 | Rome, by land | c. AD 867–869 | Pope Hadrian II blesses the Slavonic books. Cyril dies here in 869. | Life of Constantine-Cyril, 17–18 |
@@ -1707,7 +1707,7 @@ With Cyril (Constantine).
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Constantinople (Byzantium, now Istanbul) | AD 863 | The emperor sends them at the request of Prince Rastislav. | Life of Constantine-Cyril, 14 |
+| Byzantium | AD 863 | The emperor sends them at the request of Prince Rastislav. | Life of Constantine-Cyril, 14 |
 | Great Moravia (Mikulcice) (approximate), by land | c. AD 863–867 | They teach in Slavonic, over the protests of Frankish clergy. | Life of Constantine-Cyril, 15 |
 | Venice, by land | AD 867 | They argue with clergy who hold that God may be praised only in Hebrew, Greek and Latin. | Life of Constantine-Cyril, 16 |
 | Rome, by land | c. AD 867–869 | Pope Hadrian II blesses the Slavonic books. Cyril dies here in 869. | Life of Constantine-Cyril, 17–18 |
@@ -1757,7 +1757,7 @@ Preacher from Amiens who led the first wave of the crusade.
 | Cologne | AD 1096 | He gathers followers at Easter. | Albert of Aachen, History of the Journey to Jerusalem, 1.6–7; Orderic Vitalis, Ecclesiastical History, 9.4 |
 | Belgrade, by land | AD 1096 | His people storm Semlin nearby and find Belgrade deserted. | Albert of Aachen, History of the Journey to Jerusalem, 1.7–8 |
 | Nish, by land | AD 1096 | A fight with the Byzantine garrison costs him many followers. | Albert of Aachen, History of the Journey to Jerusalem, 1.9–12 |
-| Constantinople (Byzantium, now Istanbul), by land | AD 1096 | The emperor Alexios advises him to wait for the knights. | Anna Komnene, Alexiad, 10.5–6 |
+| Byzantium, by land | AD 1096 | The emperor Alexios advises him to wait for the knights. | Anna Komnene, Alexiad, 10.5–6 |
 | Civetot (Helenopolis) (approximate) | AD 1096 | The Turks destroy his army while he is away in Constantinople. | Deeds of the Franks (Gesta Francorum), 1.2; Anna Komnene, Alexiad, 10.6 |
 | Antioch, by land | AD 1098 | He is sent to parley with Kerbogha. | Deeds of the Franks (Gesta Francorum), 9.28 |
 | Jerusalem, by land | AD 1099 | He preaches to the army on the Mount of Olives before the assault. | Raymond of Aguilers, History of the Franks Who Captured Jerusalem, The siege of Jerusalem |
@@ -1774,7 +1774,7 @@ Duke of Lower Lorraine, and first ruler of crusader Jerusalem.
 | --- | --- | --- | --- |
 | Bouillon | AD 1096 | He pledges his castle to raise money, and leaves in August. | Albert of Aachen, History of the Journey to Jerusalem, 2.1 |
 | Belgrade, by land | AD 1096 | He crosses Hungary in peace and enters the Byzantine empire. | Albert of Aachen, History of the Journey to Jerusalem, 2.6–7 |
-| Constantinople (Byzantium, now Istanbul), by land | c. AD 1096–1097 | After a tense winter he swears an oath to Alexios. | Albert of Aachen, History of the Journey to Jerusalem, 2.10–16; Anna Komnene, Alexiad, 10.9 |
+| Byzantium, by land | c. AD 1096–1097 | After a tense winter he swears an oath to Alexios. | Albert of Aachen, History of the Journey to Jerusalem, 2.10–16; Anna Komnene, Alexiad, 10.9 |
 | Nicaea, by land | AD 1097 | He joins the siege. | Deeds of the Franks (Gesta Francorum), 2.7–8 |
 | Dorylaeum (Eskisehir) (approximate), by land | AD 1097 | His knights help to rescue Bohemond's half of the army. | Deeds of the Franks (Gesta Francorum), 3.9 |
 | Antioch, by land | c. AD 1097–1098 | He fights through the long siege. | Albert of Aachen, History of the Journey to Jerusalem, 3.36–4.56 |
@@ -1792,7 +1792,7 @@ Oldest and richest leader of the First Crusade.
 | --- | --- | --- | --- |
 | Toulouse | AD 1096 | He leaves with the papal legate, Adhemar of Le Puy. | Raymond of Aguilers, History of the Franks Who Captured Jerusalem, The march through Slavonia |
 | Dyrrachium (Durres), by land | AD 1097 | He reaches Byzantine land after a hard winter march down the Dalmatian side. | Raymond of Aguilers, History of the Franks Who Captured Jerusalem, The march through Slavonia |
-| Constantinople (Byzantium, now Istanbul), by land | AD 1097 | He will swear only a limited oath to Alexios. | Raymond of Aguilers, History of the Franks Who Captured Jerusalem, Constantinople; Anna Komnene, Alexiad, 10.11 |
+| Byzantium, by land | AD 1097 | He will swear only a limited oath to Alexios. | Raymond of Aguilers, History of the Franks Who Captured Jerusalem, Constantinople; Anna Komnene, Alexiad, 10.11 |
 | Nicaea, by land | AD 1097 | He joins the siege. | Deeds of the Franks (Gesta Francorum), 2.8 |
 | Antioch, by land | c. AD 1097–1098 | One of his followers claims to find the Holy Lance. | Raymond of Aguilers, History of the Franks Who Captured Jerusalem, The finding of the Lance |
 | Maarrat al-Numan, by land | c. AD 1098–1099 | The crusaders take the town and kill its people. Starving soldiers are said to have eaten the dead. | Deeds of the Franks (Gesta Francorum), 10.33; Ibn al-Qalanisi, Damascus Chronicle, Year 492 AH |
@@ -1810,7 +1810,7 @@ Norman lord from southern Italy who made himself prince of Antioch.
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Bari | AD 1096 | He crosses the Adriatic with a small Norman army. | Deeds of the Franks (Gesta Francorum), 1.4 |
-| Constantinople (Byzantium, now Istanbul), by land | AD 1097 | He readily swears the oath to Alexios. | Anna Komnene, Alexiad, 10.11; Deeds of the Franks (Gesta Francorum), 2.6 |
+| Byzantium, by land | AD 1097 | He readily swears the oath to Alexios. | Anna Komnene, Alexiad, 10.11; Deeds of the Franks (Gesta Francorum), 2.6 |
 | Nicaea, by land | AD 1097 | He joins the siege. | Deeds of the Franks (Gesta Francorum), 2.7 |
 | Dorylaeum (Eskisehir) (approximate), by land | AD 1097 | He holds off Kilij Arslan until the rest of the army arrives. | Deeds of the Franks (Gesta Francorum), 3.9 |
 | Antioch, by land | c. AD 1097–1098 | He arranges the betrayal of a tower, and keeps the city. | Deeds of the Franks (Gesta Francorum), 8.20 |
@@ -1832,7 +1832,7 @@ The first European king to go on crusade in person.
 | Palermo, by sea | c. AD 1109–1110 | Roger of Sicily receives him. | Snorri Sturluson, Heimskringla, Saga of the Sons of Magnus 8 |
 | Jerusalem, by sea | AD 1110 | King Baldwin rides with him to the Jordan and gives him a splinter of the Cross. | Snorri Sturluson, Heimskringla, Saga of the Sons of Magnus 10–11 |
 | Sidon, by land | AD 1110 | His fleet helps to capture the city. | Snorri Sturluson, Heimskringla, Saga of the Sons of Magnus 11; Fulcher of Chartres, History of the Expedition to Jerusalem, 2.44 |
-| Constantinople (Byzantium, now Istanbul), by sea | c. AD 1110–1111 | He leaves his ships with the emperor and rides home. | Snorri Sturluson, Heimskringla, Saga of the Sons of Magnus 12–13 |
+| Byzantium, by sea | c. AD 1110–1111 | He leaves his ships with the emperor and rides home. | Snorri Sturluson, Heimskringla, Saga of the Sons of Magnus 12–13 |
 
 _The main account was written about 1230, from older poems._
 
@@ -1865,7 +1865,7 @@ With Eleanor of Aquitaine.
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Saint-Denis | AD 1147 | The king takes the pilgrim's staff and the abbey's banner. | Odo of Deuil, The Journey of Louis VII to the East, 1 |
-| Constantinople (Byzantium, now Istanbul), by land | AD 1147 | Manuel I entertains them. | Odo of Deuil, The Journey of Louis VII to the East, 3–4 |
+| Byzantium, by land | AD 1147 | Manuel I entertains them. | Odo of Deuil, The Journey of Louis VII to the East, 3–4 |
 | Ephesus, by land | AD 1147 | They spend Christmas in the valley nearby. | Odo of Deuil, The Journey of Louis VII to the East, 6 |
 | Attalia, by land | AD 1148 | After heavy losses the king sails on and leaves most of the foot soldiers behind. | Odo of Deuil, The Journey of Louis VII to the East, 6–7 |
 | Antioch, by sea | AD 1148 | Eleanor's closeness to her uncle, Prince Raymond, causes a scandal. | William of Tyre, History of Deeds Done Beyond the Sea, 16.27 |
@@ -1885,7 +1885,7 @@ With Louis VII of France.
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Saint-Denis | AD 1147 | The king takes the pilgrim's staff and the abbey's banner. | Odo of Deuil, The Journey of Louis VII to the East, 1 |
-| Constantinople (Byzantium, now Istanbul), by land | AD 1147 | Manuel I entertains them. | Odo of Deuil, The Journey of Louis VII to the East, 3–4 |
+| Byzantium, by land | AD 1147 | Manuel I entertains them. | Odo of Deuil, The Journey of Louis VII to the East, 3–4 |
 | Ephesus, by land | AD 1147 | They spend Christmas in the valley nearby. | Odo of Deuil, The Journey of Louis VII to the East, 6 |
 | Attalia, by land | AD 1148 | After heavy losses the king sails on and leaves most of the foot soldiers behind. | Odo of Deuil, The Journey of Louis VII to the East, 6–7 |
 | Antioch, by sea | AD 1148 | Eleanor's closeness to her uncle, Prince Raymond, causes a scandal. | William of Tyre, History of Deeds Done Beyond the Sea, 16.27 |
@@ -1903,9 +1903,9 @@ German king who led an army on the Second Crusade.
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Regensburg | AD 1147 | The army gathers on the Danube. | Otto of Freising, The Deeds of Frederick Barbarossa, 1.46 |
-| Constantinople (Byzantium, now Istanbul), by land | AD 1147 | He crosses to Asia ahead of the French. | Odo of Deuil, The Journey of Louis VII to the East, 3 |
+| Byzantium, by land | AD 1147 | He crosses to Asia ahead of the French. | Odo of Deuil, The Journey of Louis VII to the East, 3 |
 | Dorylaeum (Eskisehir) (approximate), by land | AD 1147 | The Turks destroy most of his army near here. | Odo of Deuil, The Journey of Louis VII to the East, 5; William of Tyre, History of Deeds Done Beyond the Sea, 16.21–22 |
-| Constantinople (Byzantium, now Istanbul) | c. AD 1147–1148 | He falls ill and recovers under the emperor's care. | William of Tyre, History of Deeds Done Beyond the Sea, 16.23 |
+| Byzantium | c. AD 1147–1148 | He falls ill and recovers under the emperor's care. | William of Tyre, History of Deeds Done Beyond the Sea, 16.23 |
 | Ptolemais (Acre), by sea | AD 1148 | He lands and joins the great council of the crusade. | William of Tyre, History of Deeds Done Beyond the Sea, 16.28, 17.1 |
 | Damascus, by land | AD 1148 | The siege fails after four days. | William of Tyre, History of Deeds Done Beyond the Sea, 17.2–7 |
 
@@ -1985,7 +1985,7 @@ Blind and aged doge of Venice who steered the Fourth Crusade.
 | Venice | AD 1202 | He takes the cross and sails in October. | Geoffrey of Villehardouin, memoir, The Conquest of Constantinople |
 | Zara (Zadar), by sea | AD 1202 | The fleet takes this Christian city for Venice. | Geoffrey of Villehardouin, memoir, The Conquest of Constantinople |
 | Corfu, by sea | AD 1203 | The leaders agree to put a Byzantine prince on his throne. | Geoffrey of Villehardouin, memoir, The Conquest of Constantinople |
-| Constantinople (Byzantium, now Istanbul), by sea | c. AD 1203–1205 | The city falls twice, and is sacked in 1204. He dies here the next year. | Geoffrey of Villehardouin, memoir, The Conquest of Constantinople; Robert of Clari, memoir, The Conquest of Constantinople |
+| Byzantium, by sea | c. AD 1203–1205 | The city falls twice, and is sacked in 1204. He dies here the next year. | Geoffrey of Villehardouin, memoir, The Conquest of Constantinople; Robert of Clari, memoir, The Conquest of Constantinople |
 
 ### Frederick II
 
@@ -2074,7 +2074,7 @@ Franciscan who visited the Mongol court and wrote a careful account of it.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Constantinople (Byzantium, now Istanbul) | AD 1253 | He sets out in May. | William of Rubruck, Journey to the Eastern Parts of the World, 1 |
+| Byzantium | AD 1253 | He sets out in May. | William of Rubruck, Journey to the Eastern Parts of the World, 1 |
 | Sudak, by sea | AD 1253 | He lands in Crimea. | William of Rubruck, Journey to the Eastern Parts of the World, 1 |
 | Sarai (lower Volga) (approximate), by land | AD 1253 | Batu Khan, camped on the Volga, sends him on to the Great Khan. | William of Rubruck, Journey to the Eastern Parts of the World, 19 |
 | Karakorum, by land | AD 1254 | He takes part in a debate between the faiths before Möngke's judges. | William of Rubruck, Journey to the Eastern Parts of the World, 30–33 |

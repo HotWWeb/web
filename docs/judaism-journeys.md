@@ -617,7 +617,7 @@ Traveller who recorded Jewish communities from Spain to Iraq.
 | Marseille |  | He finds two communities of Jews. | Benjamin of Tudela, Itinerary, Marseilles |
 | Rome |  | He describes the city's ruins and its respected Jews. | Benjamin of Tudela, Itinerary, Rome |
 | Thessalonica |  | He counts about 500 Jews. | Benjamin of Tudela, Itinerary, Salonica |
-| Constantinople (Byzantium, now Istanbul) |  | He marvels at the capital, where Jews must live across the water. | Benjamin of Tudela, Itinerary, Constantinople |
+| Byzantium |  | He marvels at the capital, where Jews must live across the water. | Benjamin of Tudela, Itinerary, Constantinople |
 | Antioch |  | He reaches the lands of the Crusaders. | Benjamin of Tudela, Itinerary, Antioch |
 | Jerusalem |  | He finds a small group of Jewish dyers. | Benjamin of Tudela, Itinerary, Jerusalem |
 | Damascus |  | He admires the great mosque and a large community. | Benjamin of Tudela, Itinerary, Damascus |
@@ -675,7 +675,7 @@ Banker who helped converts escape the Inquisition and supported Jewish life in t
 | Antwerp | c. AD 1537–1544 | She runs the family bank and helps other converts to flee. | Samuel Usque, Consolation for the Tribulations of Israel (1553), third dialogue |
 | Venice | c. AD 1544–1549 | She moves her household and fortune to Italy. | Samuel Usque, Consolation for the Tribulations of Israel (1553), third dialogue |
 | Ferrara | c. AD 1549–1552 | She lives more openly as a Jew and supports Jewish printing. | Ferrara Bible (1553), dedication |
-| Constantinople (Byzantium, now Istanbul) | c. AD 1553–1569 | She settles in Constantinople, where she funds synagogues and scholars. | Moses Almosnino, Sermons, on Gracia Nasi |
+| Byzantium | c. AD 1553–1569 | She settles in Constantinople, where she funds synagogues and scholars. | Moses Almosnino, Sermons, on Gracia Nasi |
 
 ### Joseph Karo
 
@@ -736,7 +736,7 @@ Claimed as the Messiah in 1665, he converted to Islam a year later.
 | Cairo | AD 1664 | He marries Sarah, a refugee from the massacres in Ukraine. | Jacob Sasportas, Tzitzat Novel Tzvi (letters on Sabbatai Zevi), whole work |
 | Gaza | AD 1665 | The young mystic Nathan of Gaza declares him the Messiah. | Jacob Sasportas, Tzitzat Novel Tzvi (letters on Sabbatai Zevi), whole work |
 | Smyrna (Izmir) | AD 1665 | He returns to the city of his birth, Smyrna, and crowds hail him. | Jacob Sasportas, Tzitzat Novel Tzvi (letters on Sabbatai Zevi), whole work |
-| Constantinople (Byzantium, now Istanbul), by sea | AD 1666 | He is arrested on his way to the capital. | Jacob Sasportas, Tzitzat Novel Tzvi (letters on Sabbatai Zevi), whole work |
+| Byzantium, by sea | AD 1666 | He is arrested on his way to the capital. | Jacob Sasportas, Tzitzat Novel Tzvi (letters on Sabbatai Zevi), whole work |
 | Adrianople (Edirne) | AD 1666 | Brought before the sultan, he becomes a Muslim. | Jacob Sasportas, Tzitzat Novel Tzvi (letters on Sabbatai Zevi), whole work |
 | Ulcinj | AD 1673–1676 | He is banished to the Adriatic coast and dies there. | Letters of Sabbatai Zevi and his followers, letters of the last years |
 
