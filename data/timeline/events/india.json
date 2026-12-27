@@ -1,0 +1,3439 @@
+[
+  {
+    "id": "rishabhanatha",
+    "title": "Rishabhanatha, first of the Jain teachers",
+    "summary": "Jains tell of 24 teachers, the tirthankaras, who find the way to freedom in each age of the world. The first, Rishabhanatha, teaches people farming, crafts and laws before he gives up his throne.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 7,
+    "era": "india-first-cities",
+    "region": "india",
+    "place": "Ayodhya in tradition",
+    "locations": [
+      {
+        "place": "ayodhya",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Lives of the Jinas"
+      }
+    ]
+  },
+  {
+    "id": "indus-valley-civilisation",
+    "title": "Indus Valley civilisation",
+    "summary": "Planned cities with drains, wells and standard weights spread over a huge area. Their short writing on seals has not been read, so their beliefs can only be guessed.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -2600,
+      "end": -1900
+    },
+    "sequence": 15,
+    "era": "india-first-cities",
+    "region": "india",
+    "place": "Mohenjo-daro and Harappa",
+    "locations": [
+      {
+        "place": "mohenjo-daro",
+        "certainty": "known"
+      },
+      {
+        "place": "harappa",
+        "certainty": "known"
+      },
+      {
+        "place": "dholavira",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Mohenjo-daro, Harappa and Dholavira"
+      },
+      {
+        "work": "unesco",
+        "ref": "Archaeological Ruins at Moenjodaro (site 138)"
+      }
+    ]
+  },
+  {
+    "id": "great-bath",
+    "title": "The Great Bath of Mohenjo-daro",
+    "summary": "A watertight brick pool stands on the high mound of the city. Many think that it was used for ritual washing.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2500,
+      "end": -2000
+    },
+    "sequence": 22,
+    "era": "india-first-cities",
+    "region": "india",
+    "place": "Mohenjo-daro",
+    "locations": [
+      {
+        "place": "mohenjo-daro",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Mohenjo-daro, citadel mound"
+      }
+    ]
+  },
+  {
+    "id": "horned-figure-seal",
+    "title": "The horned figure on a seal",
+    "summary": "A small seal shows a seated figure with horns, ringed by animals.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2350,
+      "end": -2000
+    },
+    "sequence": 30,
+    "era": "india-first-cities",
+    "region": "india",
+    "place": "Mohenjo-daro",
+    "locations": [
+      {
+        "place": "mohenjo-daro",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Mohenjo-daro, seal 420"
+      }
+    ],
+    "note": "Its finder saw an early form of the god Shiva. Many scholars now doubt this."
+  },
+  {
+    "id": "vedic-period",
+    "title": "Vedic period",
+    "summary": "Speakers of an early form of Sanskrit herd cattle, move slowly east and honour their gods with fire, song and offerings.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1500,
+      "end": -500
+    },
+    "sequence": 37,
+    "era": "india-first-cities",
+    "region": "india",
+    "place": "Punjab and the Ganges plain",
+    "locations": [
+      {
+        "place": "kurukshetra",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "rigveda",
+        "ref": "Whole collection"
+      }
+    ],
+    "note": "How their language came to India is still debated in public. Most scholars think that it was brought from Central Asia."
+  },
+  {
+    "id": "rigveda",
+    "title": "The hymns of the Rigveda",
+    "summary": "Priests compose 1,028 hymns to Agni, Indra and other gods. They are passed on by heart, word for word, for centuries before anyone writes them down.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1500,
+      "end": -1000
+    },
+    "sequence": 45,
+    "era": "india-first-cities",
+    "region": "india",
+    "place": "Punjab",
+    "locations": [
+      {
+        "place": "punjab",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "rigveda",
+        "ref": "Books 1–10"
+      },
+      {
+        "work": "unesco",
+        "ref": "Rigveda manuscripts, Memory of the World"
+      }
+    ]
+  },
+  {
+    "id": "kuru-kingdom",
+    "title": "The Kuru kings and the great sacrifices",
+    "summary": "Chiefs become kings through long public rites, such as the horse sacrifice. Priests, warriors, farmers and servants are ranked in four classes.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1000,
+      "end": -700
+    },
+    "sequence": 52,
+    "era": "india-first-cities",
+    "region": "india",
+    "place": "Kurukshetra",
+    "locations": [
+      {
+        "place": "kurukshetra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "shatapatha-brahmana",
+        "ref": "Books 1–13"
+      }
+    ]
+  },
+  {
+    "id": "parshvanatha",
+    "title": "Parshvanatha teaches four vows",
+    "summary": "The 23rd tirthankara asks his followers not to harm, lie, steal or own. He is the first whom many historians think may have lived.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -877,
+      "end": -777
+    },
+    "sequence": 60,
+    "era": "india-first-cities",
+    "region": "india",
+    "place": "Varanasi",
+    "locations": [
+      {
+        "place": "varanasi",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Life of Parshva"
+      }
+    ],
+    "note": "Tradition places him 250 years before Mahavira, so his date moves with Mahavira's."
+  },
+  {
+    "id": "janaka-and-yajnavalkya",
+    "title": "Debates at the court of Videha",
+    "summary": "King Janaka offers a thousand cows to the wisest. Yajnavalkya wins, and teaches that the self within is one with all that is. The woman philosopher Gargi presses him hardest.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -700,
+      "end": -500
+    },
+    "sequence": 67,
+    "era": "india-first-cities",
+    "region": "india",
+    "place": "Mithila",
+    "locations": [
+      {
+        "place": "mithila",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "brihadaranyaka",
+        "ref": "Chapters 3–4"
+      }
+    ]
+  },
+  {
+    "id": "sixteen-great-kingdoms",
+    "title": "Sixteen great kingdoms",
+    "summary": "Cities, coins and iron tools spread. Among the new kingdoms and clan republics, wandering teachers question the old sacrifices.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -600,
+      "end": -345
+    },
+    "sequence": 75,
+    "era": "india-kingdoms",
+    "region": "india",
+    "place": "The Ganges plain",
+    "locations": [
+      {
+        "place": "rajagriha",
+        "certainty": "known"
+      },
+      {
+        "place": "kosambi",
+        "certainty": "known"
+      },
+      {
+        "place": "shravasti",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "anguttara-nikaya",
+        "ref": "3.70"
+      },
+      {
+        "work": "bhagavati-sutra",
+        "ref": "Book 15"
+      }
+    ]
+  },
+  {
+    "id": "mahavira",
+    "title": "Mahavira teaches non-violence",
+    "summary": "A prince leaves home at 30, goes naked and fasts for twelve years until he knows all things. He teaches that every living being has a soul, and that harming none is the highest duty. Jains honour him as the 24th tirthankara.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -599,
+      "end": -527
+    },
+    "sequence": 82,
+    "era": "india-kingdoms",
+    "region": "india",
+    "place": "Vaishali to Pava",
+    "locations": [
+      {
+        "place": "vaishali",
+        "certainty": "known"
+      },
+      {
+        "place": "pawapuri",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Life of Mahavira"
+      }
+    ],
+    "note": "These are the traditional dates. Many historians place his death around 425 BC."
+  },
+  {
+    "id": "bimbisara",
+    "title": "Magadha begins to rise",
+    "summary": "King Bimbisara makes Magadha strong by war and marriage. Both Buddhists and Jains claim him as a follower. His son Ajatashatru takes his throne.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -543,
+      "end": -491
+    },
+    "sequence": 193,
+    "era": "india-kingdoms",
+    "region": "india",
+    "place": "Rajagriha",
+    "locations": [
+      {
+        "place": "rajagriha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "mahavamsa",
+        "ref": "Chapter 2"
+      },
+      {
+        "work": "digha-nikaya",
+        "ref": "2"
+      }
+    ],
+    "note": "If the Buddha lived later, as most scholars think, so did Bimbisara."
+  },
+  {
+    "id": "persians-on-the-indus",
+    "title": "Persia rules the Indus",
+    "summary": "Darius I adds Gandhara and the Indus lands to the Persian empire. Its script, Aramaic, is the likely source of the local Kharoshthi writing.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -518,
+      "end": -518
+    },
+    "sequence": 196,
+    "era": "india-kingdoms",
+    "region": "india",
+    "place": "Taxila and the Indus",
+    "locations": [
+      {
+        "place": "taxila",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "behistun-inscriptions",
+        "ref": "Lists of the king's lands"
+      }
+    ]
+  },
+  {
+    "id": "ajivikas",
+    "title": "The Ajivikas, believers in fate",
+    "summary": "Makkhali Gosala, once a companion of Mahavira, teaches that fate rules everything and effort changes nothing. His order lasts for well over a thousand years, but only its rivals' words about it survive.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -500,
+      "end": -400
+    },
+    "sequence": 200,
+    "era": "india-kingdoms",
+    "region": "india",
+    "place": "Shravasti",
+    "locations": [
+      {
+        "place": "shravasti",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "bhagavati-sutra",
+        "ref": "Book 15"
+      },
+      {
+        "work": "digha-nikaya",
+        "ref": "2"
+      }
+    ]
+  },
+  {
+    "id": "nanda-dynasty",
+    "title": "Nanda dynasty",
+    "summary": "Kings of humble birth build a rich empire with a vast army on the Ganges.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -345,
+      "end": -322
+    },
+    "sequence": 203,
+    "era": "india-kingdoms",
+    "region": "india",
+    "place": "Pataliputra",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "puranas-kings",
+        "ref": "Dynasties of Magadha"
+      },
+      {
+        "work": "arrian",
+        "ref": "Book 5"
+      }
+    ]
+  },
+  {
+    "id": "alexander-in-india",
+    "title": "Alexander in India",
+    "summary": "Alexander crosses the Indus and defeats King Porus. At Taxila he meets naked holy men. One of them, Kalanos, goes with him and later burns himself on a pyre in Persia.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -327,
+      "end": -325
+    },
+    "sequence": 206,
+    "era": "india-kingdoms",
+    "region": "india",
+    "place": "Taxila and the Hydaspes",
+    "locations": [
+      {
+        "place": "taxila",
+        "certainty": "known"
+      },
+      {
+        "place": "jhelum",
+        "certainty": "approximate"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "arrian",
+        "ref": "Books 4–6"
+      },
+      {
+        "work": "plutarch-alexander",
+        "ref": "Chapters 57–66"
+      }
+    ]
+  },
+  {
+    "id": "maurya-empire",
+    "title": "Maurya Empire",
+    "summary": "Chandragupta overthrows the Nandas and founds the first empire to hold most of India. His grandson Ashoka spreads the Buddha's teaching.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -322,
+      "end": -185
+    },
+    "sequence": 210,
+    "era": "india-maurya",
+    "region": "india",
+    "place": "Pataliputra",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "puranas-kings",
+        "ref": "Dynasties of Magadha"
+      },
+      {
+        "work": "ashoka-edicts",
+        "ref": "Rock and pillar edicts"
+      }
+    ]
+  },
+  {
+    "id": "megasthenes",
+    "title": "A Greek at the Maurya court",
+    "summary": "Megasthenes, envoy of Seleucus, describes a great wooden city and two kinds of philosophers, the Brahmans and the shramanas. His book survives only in quotations.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -302,
+      "end": -298
+    },
+    "sequence": 213,
+    "era": "india-maurya",
+    "region": "india",
+    "place": "Pataliputra",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "strabo",
+        "ref": "Book 15"
+      },
+      {
+        "work": "arrian-indica",
+        "ref": "Chapters 10–12"
+      }
+    ]
+  },
+  {
+    "id": "chandragupta-dies-a-jain",
+    "title": "An emperor starves himself to death",
+    "summary": "Jains tell that Chandragupta gives up his throne, follows the teacher Bhadrabahu south and ends his life by fasting, a holy death in their faith.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -298,
+      "end": -293
+    },
+    "sequence": 216,
+    "era": "india-maurya",
+    "region": "india",
+    "place": "Shravanabelagola",
+    "locations": [
+      {
+        "place": "shravanabelagola",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "brihatkathakosha",
+        "ref": "Story 131"
+      },
+      {
+        "work": "shravanabelagola-inscriptions",
+        "ref": "Inscription 1"
+      }
+    ],
+    "note": "The oldest inscription there is from about AD 600, and historians disagree over whether it happened."
+  },
+  {
+    "id": "barabar-caves",
+    "title": "Caves for the Ajivikas",
+    "summary": "Ashoka and his grandson give the Ajivikas rooms cut from solid granite and polished like glass. They are the oldest rock-cut caves in India.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -261,
+      "end": -214
+    },
+    "sequence": 235,
+    "era": "india-maurya",
+    "region": "india",
+    "place": "Barabar Hills",
+    "locations": [
+      {
+        "place": "barabar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "barabar-inscriptions",
+        "ref": "Inscriptions of Ashoka and Dasharatha"
+      }
+    ]
+  },
+  {
+    "id": "shunga-dynasty",
+    "title": "Shunga dynasty",
+    "summary": "The general Pushyamitra kills the last Maurya and brings back the old horse sacrifice. Buddhist stupas still grow in his dynasty's lands.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -185,
+      "end": -73
+    },
+    "sequence": 320,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Pataliputra and Vidisha",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      },
+      {
+        "place": "vidisha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "puranas-kings",
+        "ref": "Dynasties of Magadha"
+      }
+    ]
+  },
+  {
+    "id": "kharavela",
+    "title": "Kharavela, a Jain king",
+    "summary": "A king of Kalinga records that he brought back the image of a Jina taken by the kings of Magadha, cut caves for monks and honoured every sect.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -150,
+      "end": -50
+    },
+    "sequence": 350,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Udayagiri, Bhubaneswar",
+    "locations": [
+      {
+        "place": "udayagiri-odisha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "hathigumpha-inscription",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "heliodorus-pillar",
+    "title": "A Greek who worships Vasudeva",
+    "summary": "Heliodorus, envoy of the Greek king of Taxila, sets up a pillar to Vasudeva, a god later known as Krishna, and calls himself his devotee.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -113,
+      "end": -113
+    },
+    "sequence": 360,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Besnagar, Vidisha",
+    "locations": [
+      {
+        "place": "vidisha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "heliodorus-inscription",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "satavahana-dynasty",
+    "title": "Satavahana dynasty",
+    "summary": "Kings of the Deccan perform Vedic rites, while their queens and merchants give caves to Buddhist monks.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -100,
+      "end": 224
+    },
+    "sequence": 370,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Pratishthana, now Paithan",
+    "locations": [
+      {
+        "place": "paithan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "nashik-inscriptions",
+        "ref": "Inscriptions of Naganika and Gautami Balashri"
+      }
+    ],
+    "note": "Scholars differ by up to two centuries on when the dynasty began."
+  },
+  {
+    "id": "jains-of-mathura",
+    "title": "The Jain stupa at Mathura",
+    "summary": "Merchants and women pay for images of the Jinas at a great stupa. They are among the oldest that can be dated.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -100,
+      "end": 200
+    },
+    "sequence": 380,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Kankali Tila, Mathura",
+    "locations": [
+      {
+        "place": "mathura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Kankali Tila, Mathura"
+      }
+    ]
+  },
+  {
+    "id": "sangam-poems",
+    "title": "Tamil poets of love and war",
+    "summary": "Poets sing of kings, lovers and landscapes, each with its own god. Later legend tells of academies of poets, some with gods among their members.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -100,
+      "end": 250
+    },
+    "sequence": 390,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Madurai",
+    "locations": [
+      {
+        "place": "madurai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "sangam-poems",
+        "ref": "Purananuru and Akananuru"
+      }
+    ],
+    "note": "Some date the first poems as early as 300 BC."
+  },
+  {
+    "id": "kushan-empire",
+    "title": "Kushan Empire",
+    "summary": "Rulers from Central Asia hold the roads between India, Persia and China. Their coins show Greek, Persian and Indian gods, and the Buddha.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 375
+    },
+    "sequence": 400,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Peshawar and Mathura",
+    "locations": [
+      {
+        "place": "peshawar",
+        "certainty": "known"
+      },
+      {
+        "place": "mathura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "houhanshu",
+        "ref": "Chapter 88"
+      },
+      {
+        "work": "kushan-coins",
+        "ref": "Coins of Kanishka"
+      }
+    ]
+  },
+  {
+    "id": "apostle-thomas-tradition",
+    "title": "The tradition of Saint Thomas in India",
+    "summary": "The Christians of Kerala hold that the apostle Thomas landed in AD 52, founded seven churches and was killed near today's Chennai.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 52,
+      "end": 72
+    },
+    "sequence": 650,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Kerala and Mylapore",
+    "locations": [
+      {
+        "place": "muziris",
+        "certainty": "traditional"
+      },
+      {
+        "place": "mylapore",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "acts-of-thomas",
+        "ref": "Whole work"
+      },
+      {
+        "work": "saint-thomas-christians",
+        "ref": "Tradition of the seven churches"
+      }
+    ],
+    "note": "The oldest account, from the 3rd century, sends him to a king in the north-west. Christians in India are well attested from later centuries."
+  },
+  {
+    "id": "saka-era",
+    "title": "The Shaka era begins",
+    "summary": "A count of years begins that India's national calendar still uses. It may start from a Shaka or Kushan king.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 78,
+      "end": 78
+    },
+    "sequence": 660,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Western India",
+    "locations": [
+      {
+        "place": "ujjain",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "junagadh-inscription",
+        "ref": "Dated year 72"
+      }
+    ]
+  },
+  {
+    "id": "jains-divide",
+    "title": "The Jains divide",
+    "summary": "The \"sky-clad\" Digambaras hold that monks must own nothing, not even clothes. The \"white-clad\" Shvetambaras disagree, and hold that women can reach freedom too.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 79,
+      "end": 82
+    },
+    "sequence": 670,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Mathura and Gujarat",
+    "locations": [
+      {
+        "place": "mathura",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "darshanasara",
+        "ref": "Verses on the schism"
+      }
+    ],
+    "note": "Each side tells the story its own way. The split was probably slow."
+  },
+  {
+    "id": "rudradaman-inscription",
+    "title": "A foreign king writes in Sanskrit",
+    "summary": "Rudradaman, of Shaka descent, repairs a dam and tells of it in polished Sanskrit on the rock that holds Ashoka's edicts. The old language of priests becomes the language of kings.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 150,
+      "end": 150
+    },
+    "sequence": 11500,
+    "era": "india-crossroads",
+    "region": "india",
+    "place": "Girnar, Junagadh",
+    "locations": [
+      {
+        "place": "girnar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "junagadh-inscription",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "pallava-dynasty",
+    "title": "Pallava dynasty",
+    "summary": "The kings of Kanchi rule the Tamil country. Their city is a home of learning for Hindus, Buddhists and Jains, and their script shapes the writing of Southeast Asia.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 275,
+      "end": 897
+    },
+    "sequence": 12750,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Kanchipuram",
+    "locations": [
+      {
+        "place": "kanchipuram",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "pallava-inscriptions",
+        "ref": "Copper plates and temple inscriptions"
+      }
+    ]
+  },
+  {
+    "id": "gupta-empire",
+    "title": "Gupta Empire",
+    "summary": "Kings devoted to Vishnu rule the north. Stone temples begin, the great epics and Puranas take shape, and Buddhists and Jains flourish too.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 319,
+      "end": 550
+    },
+    "sequence": 13190,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Pataliputra",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "gupta-inscriptions",
+        "ref": "Inscriptions of Chandragupta II and his heirs"
+      }
+    ]
+  },
+  {
+    "id": "samudragupta",
+    "title": "Samudragupta and the horse sacrifice",
+    "summary": "A poem on a pillar of Ashoka lists the kings whom Samudragupta defeated. His coins recall the old Vedic horse sacrifice.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 350,
+      "end": 375
+    },
+    "sequence": 13500,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Prayagraj",
+    "locations": [
+      {
+        "place": "prayagraj",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "allahabad-pillar",
+        "ref": "Whole inscription"
+      },
+      {
+        "work": "gupta-inscriptions",
+        "ref": "Gold coins of the horse sacrifice"
+      }
+    ]
+  },
+  {
+    "id": "udayagiri-varaha",
+    "title": "Vishnu lifts the earth",
+    "summary": "Under Chandragupta II, artists carve Vishnu as a giant boar raising the earth goddess from the sea, one of the first great works of Hindu art.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 401,
+      "end": 402
+    },
+    "sequence": 14010,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Udayagiri, near Vidisha",
+    "locations": [
+      {
+        "place": "udayagiri-vidisha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "gupta-inscriptions",
+        "ref": "Udayagiri cave inscription of year 82"
+      }
+    ]
+  },
+  {
+    "id": "jain-canon-at-valabhi",
+    "title": "The Jain scriptures are written down",
+    "summary": "After famines have killed many of the monks who knew the texts by heart, Devardhi leads a council that writes the Shvetambara canon down. Digambaras hold that the true texts were already lost.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 454,
+      "end": 466
+    },
+    "sequence": 14540,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Valabhi",
+    "locations": [
+      {
+        "place": "valabhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Closing dates in the Life of Mahavira"
+      }
+    ]
+  },
+  {
+    "id": "aryabhata",
+    "title": "Aryabhata measures the heavens",
+    "summary": "At 23, Aryabhata writes that the earth turns on its axis, and explains eclipses by shadows, not by a demon who swallows the moon.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 499,
+      "end": 499
+    },
+    "sequence": 14990,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Pataliputra",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "aryabhatiya",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "chalukya-dynasty",
+    "title": "Chalukya dynasty of Badami",
+    "summary": "The Chalukyas rule the Deccan and cut cave temples for Hindu gods and Jain teachers side by side. The poem at Aihole that praises them is by a Jain.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 543,
+      "end": 753
+    },
+    "sequence": 15430,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Badami",
+    "locations": [
+      {
+        "place": "badami",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "aihole-inscription",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "tamil-saints",
+    "title": "Poet saints of the Tamil land",
+    "summary": "Sixty-three devotees of Shiva and twelve of Vishnu, some of them women or people of low caste, sing of love for God in Tamil. Their songs win people from Jainism and Buddhism, and are still sung in temples.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 550,
+      "end": 850
+    },
+    "sequence": 15500,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Tamil Nadu",
+    "locations": [
+      {
+        "place": "chidambaram",
+        "certainty": "known"
+      },
+      {
+        "place": "srirangam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "tevaram",
+        "ref": "Whole collections"
+      }
+    ]
+  },
+  {
+    "id": "harsha",
+    "title": "Harsha, king of Kannauj",
+    "summary": "Harsha rules the north, worships Shiva and favours Buddhism. The Chinese pilgrim Xuanzang tells of his great assembly and of gifts to every faith.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 606,
+      "end": 647
+    },
+    "sequence": 16060,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Kannauj",
+    "locations": [
+      {
+        "place": "kannauj",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "harshacharita",
+        "ref": "Whole work"
+      },
+      {
+        "work": "datang-xiyuji",
+        "ref": "Book 5"
+      }
+    ]
+  },
+  {
+    "id": "mahendravarman",
+    "title": "A king leaves the Jains for Shiva",
+    "summary": "The Pallava king Mahendravarman turns to Shiva, by tradition through the saint Appar, himself once a Jain monk. He cuts temples into rock and writes a comedy that mocks holy men.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 610,
+      "end": 630
+    },
+    "sequence": 16100,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Tiruchirappalli",
+    "locations": [
+      {
+        "place": "tiruchirappalli",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "pallava-inscriptions",
+        "ref": "Tiruchirappalli cave inscription"
+      }
+    ]
+  },
+  {
+    "id": "mamallapuram",
+    "title": "Temples of rock by the sea",
+    "summary": "The Pallavas carve chariots, caves and a great scene of the river Ganges coming down from heaven, and build a temple on the shore.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 630,
+      "end": 728
+    },
+    "sequence": 16300,
+    "era": "india-gupta",
+    "region": "india",
+    "place": "Mamallapuram",
+    "locations": [
+      {
+        "place": "mamallapuram",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Group of Monuments at Mahabalipuram (site 249)"
+      }
+    ]
+  },
+  {
+    "id": "parsis-reach-india",
+    "title": "The Parsis find a home",
+    "summary": "Zoroastrians leave Persia after the Muslim conquest and land in Gujarat. The king lets them stay if they speak his language and wear local dress, and they light a sacred fire.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 716,
+      "end": 936
+    },
+    "sequence": 17160,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Sanjan, Gujarat",
+    "locations": [
+      {
+        "place": "sanjan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "qissa-i-sanjan",
+        "ref": "Whole poem"
+      }
+    ],
+    "note": "The story was written down in 1599. Dates between 716 and 936 have been proposed."
+  },
+  {
+    "id": "martand-temple",
+    "title": "The sun temple of Kashmir",
+    "summary": "King Lalitaditya builds a great temple to the sun, and Buddhist monasteries as well.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 725,
+      "end": 760
+    },
+    "sequence": 17250,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Martand, Kashmir",
+    "locations": [
+      {
+        "place": "martand",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "rajatarangini",
+        "ref": "Book 4"
+      }
+    ]
+  },
+  {
+    "id": "pratihara-dynasty",
+    "title": "Gurjara-Pratihara dynasty",
+    "summary": "Rulers of the north who hold back the Arab armies of Sindh, and fight the Palas and Rashtrakutas for Kannauj.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 730,
+      "end": 1036
+    },
+    "sequence": 17300,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Kannauj",
+    "locations": [
+      {
+        "place": "kannauj",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "regional-inscriptions",
+        "ref": "Gwalior inscription of Bhoja"
+      }
+    ]
+  },
+  {
+    "id": "pala-dynasty",
+    "title": "Pala dynasty",
+    "summary": "The Palas of Bengal are the last great Buddhist kings of India. Their monasteries draw students from Tibet and Sumatra.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 750,
+      "end": 1161
+    },
+    "sequence": 17500,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Bengal and Bihar",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "regional-inscriptions",
+        "ref": "Khalimpur copper plate of Dharmapala"
+      },
+      {
+        "work": "taranatha",
+        "ref": "Chapters 28–37"
+      }
+    ]
+  },
+  {
+    "id": "rashtrakuta-dynasty",
+    "title": "Rashtrakuta dynasty",
+    "summary": "Kings of the Deccan support Hindu and Jain temples and let Muslim traders build mosques.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 753,
+      "end": 982
+    },
+    "sequence": 17530,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Manyakheta, now Malkhed",
+    "locations": [
+      {
+        "place": "malkhed",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "regional-inscriptions",
+        "ref": "Copper plates of the Rashtrakutas"
+      }
+    ]
+  },
+  {
+    "id": "kailasa-at-ellora",
+    "title": "A mountain carved into a temple",
+    "summary": "Under Krishna I, workers cut down through solid rock to free a whole temple of Shiva. Buddhist and Jain caves lie beside it on the same cliff.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 756,
+      "end": 773
+    },
+    "sequence": 17560,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Ellora",
+    "locations": [
+      {
+        "place": "ellora",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Ellora Caves (site 243)"
+      },
+      {
+        "work": "regional-inscriptions",
+        "ref": "Baroda copper plates"
+      }
+    ]
+  },
+  {
+    "id": "amoghavarsha",
+    "title": "A Jain poet on the throne",
+    "summary": "Amoghavarsha, a pupil of the Jain monk Jinasena, rules for 64 years and supports writing in Kannada. It is said that he gave up his throne in the end to live as a holy man.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 814,
+      "end": 878
+    },
+    "sequence": 18140,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Malkhed",
+    "locations": [
+      {
+        "place": "malkhed",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "regional-inscriptions",
+        "ref": "Sanjan copper plates"
+      }
+    ]
+  },
+  {
+    "id": "chola-empire",
+    "title": "Chola Empire",
+    "summary": "Tamil kings devoted to Shiva rule the south, take part of Sri Lanka and send fleets to Southeast Asia. Temples run farms, schools, hospitals and dance.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 848,
+      "end": 1279
+    },
+    "sequence": 18480,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Thanjavur",
+    "locations": [
+      {
+        "place": "thanjavur",
+        "certainty": "known"
+      },
+      {
+        "place": "gangaikonda",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "chola-inscriptions",
+        "ref": "Inscriptions of Rajaraja I and Rajendra I"
+      }
+    ]
+  },
+  {
+    "id": "quilon-copper-plates",
+    "title": "A king's gift to the Christians of Kollam",
+    "summary": "A ruler in Kerala grants land and rights to a church founded by Mar Sapir Iso. Witnesses sign in Arabic, Persian and in Persian written with Hebrew letters.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 849,
+      "end": 849
+    },
+    "sequence": 18490,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Kollam",
+    "locations": [
+      {
+        "place": "kollam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "quilon-plates",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "khajuraho",
+    "title": "The temples of Khajuraho",
+    "summary": "The Chandela kings build some 85 temples, Hindu and Jain, covered with gods, dancers and lovers. About 25 still stand.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 950,
+      "end": 1050
+    },
+    "sequence": 19500,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Khajuraho",
+    "locations": [
+      {
+        "place": "khajuraho",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Khajuraho Group of Monuments (site 240)"
+      }
+    ]
+  },
+  {
+    "id": "gommateshwara",
+    "title": "The giant of Shravanabelagola",
+    "summary": "The general Chavundaraya has a figure of the Jain saint Bahubali, 17 metres high, carved from a hilltop. Every twelve years it is bathed in milk, saffron and flowers.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 981,
+      "end": 981
+    },
+    "sequence": 19810,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Shravanabelagola",
+    "locations": [
+      {
+        "place": "shravanabelagola",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "shravanabelagola-inscriptions",
+        "ref": "Inscriptions at the feet of the statue"
+      }
+    ]
+  },
+  {
+    "id": "great-temple-of-thanjavur",
+    "title": "Rajaraja's great temple",
+    "summary": "Rajaraja I builds a temple to Shiva with a tower more than 60 metres high. Its walls list the gifts, the priests and 400 dancers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1003,
+      "end": 1010
+    },
+    "sequence": 20030,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Thanjavur",
+    "locations": [
+      {
+        "place": "thanjavur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "chola-inscriptions",
+        "ref": "Inscriptions on the temple walls"
+      },
+      {
+        "work": "unesco",
+        "ref": "Great Living Chola Temples (site 250)"
+      }
+    ]
+  },
+  {
+    "id": "cholas-reach-the-ganges",
+    "title": "Rajendra fetches the Ganges",
+    "summary": "Rajendra I marches to the Ganges, brings its holy water home and pours it into a lake at his new capital. In 1025 his fleet raids Srivijaya in Southeast Asia.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1022,
+      "end": 1025
+    },
+    "sequence": 20220,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Gangaikonda Cholapuram",
+    "locations": [
+      {
+        "place": "gangaikonda",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "chola-inscriptions",
+        "ref": "Tiruvalangadu copper plates"
+      }
+    ]
+  },
+  {
+    "id": "dilwara-temples",
+    "title": "White marble for the Jinas",
+    "summary": "Jain ministers of the kings of Gujarat pay for temples on Mount Abu, with marble cut as fine as lace.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1031,
+      "end": 1230
+    },
+    "sequence": 20310,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Mount Abu",
+    "locations": [
+      {
+        "place": "mount-abu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "vimala-vasahi-inscriptions",
+        "ref": "Inscriptions of 1031 and 1230"
+      }
+    ]
+  },
+  {
+    "id": "jagannath-puri",
+    "title": "The temple of Jagannath",
+    "summary": "Anantavarman Chodaganga begins the great temple of Jagannath, Lord of the World. His chariot, pulled through the streets each summer, gave English the word \"juggernaut\".",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1112,
+      "end": 1150
+    },
+    "sequence": 21120,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Puri",
+    "locations": [
+      {
+        "place": "puri",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "regional-inscriptions",
+        "ref": "Inscriptions of Anantavarman Chodaganga"
+      }
+    ]
+  },
+  {
+    "id": "hoysaleswara",
+    "title": "The Hoysala temples",
+    "summary": "King Vishnuvardhana and his people raise star-shaped temples to Vishnu and Shiva. By tradition the teacher Ramanuja won him from Jainism, though his queen stayed a Jain.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1117,
+      "end": 1160
+    },
+    "sequence": 21170,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Belur and Halebidu",
+    "locations": [
+      {
+        "place": "belur",
+        "certainty": "known"
+      },
+      {
+        "place": "halebidu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Sacred Ensembles of the Hoysalas (site 1670)"
+      }
+    ]
+  },
+  {
+    "id": "hemachandra",
+    "title": "A Jain monk advises a king",
+    "summary": "The scholar Hemachandra writes on grammar, history and yoga. Under his influence King Kumarapala of Gujarat bans the killing of animals.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1143,
+      "end": 1172
+    },
+    "sequence": 21430,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Patan",
+    "locations": [
+      {
+        "place": "patan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "kumarapala-lives",
+        "ref": "Life of Hemachandra"
+      },
+      {
+        "work": "parishishtaparvan",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "basava",
+    "title": "Basava and the Lingayats",
+    "summary": "Basava, minister of King Bijjala, teaches in plain Kannada that work is worship and that caste and temples mean nothing. His followers wear a small linga. A marriage across castes ends in riots and his fall.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1157,
+      "end": 1167
+    },
+    "sequence": 21570,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Basavakalyan",
+    "locations": [
+      {
+        "place": "basavakalyan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "vachanas",
+        "ref": "Sayings of Basava"
+      },
+      {
+        "work": "basava-purana",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-tarain",
+    "title": "Delhi falls to the Ghurids",
+    "summary": "Muhammad of Ghor defeats the Rajput king Prithviraj. Within a few years his generals hold the Ganges plain.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1192,
+      "end": 1192
+    },
+    "sequence": 21920,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Tarain, north of Delhi",
+    "locations": [
+      {
+        "place": "tarain",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "tabaqat-i-nasiri",
+        "ref": "Section 19"
+      }
+    ]
+  },
+  {
+    "id": "qutb-minar",
+    "title": "The tower of Delhi",
+    "summary": "The first sultans build a mosque and a tower 73 metres high. An inscription says that 27 Hindu and Jain temples were taken down for the stone.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1199,
+      "end": 1220
+    },
+    "sequence": 21990,
+    "era": "india-regional",
+    "region": "india",
+    "place": "Qutb complex, Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "qutb-inscriptions",
+        "ref": "Inscriptions on the mosque and tower"
+      },
+      {
+        "work": "unesco",
+        "ref": "Qutb Minar (site 233)"
+      }
+    ]
+  },
+  {
+    "id": "ahom-kingdom",
+    "title": "Ahom kingdom",
+    "summary": "Tai people cross the hills into Assam and rule it for 600 years. They bury kings in great mounds and worship their own gods, and later turn to Hinduism.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1228,
+      "end": 1826
+    },
+    "sequence": 22280,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Charaideo and Sivasagar, Assam",
+    "locations": [
+      {
+        "place": "charaideo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "ahom-buranji",
+        "ref": "Whole work"
+      },
+      {
+        "work": "unesco",
+        "ref": "Moidams (site 1711)"
+      }
+    ]
+  },
+  {
+    "id": "konark",
+    "title": "A chariot for the sun",
+    "summary": "King Narasimha I builds a temple as a huge stone chariot, with 24 wheels and seven horses, for the sun god Surya.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1250,
+      "end": 1250
+    },
+    "sequence": 22500,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Konark",
+    "locations": [
+      {
+        "place": "konark",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Sun Temple, Konarak (site 246)"
+      }
+    ]
+  },
+  {
+    "id": "nizamuddin-auliya",
+    "title": "The saint of Delhi",
+    "summary": "The Sufi Nizamuddin Auliya feeds the poor and keeps away from sultans. His friend, the poet Amir Khusrau, is linked with the birth of qawwali song.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1265,
+      "end": 1325
+    },
+    "sequence": 22650,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Nizamuddin, Delhi",
+    "locations": [
+      {
+        "place": "nizamuddin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "fawaid-al-fuad",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "delhi-raids-the-south",
+    "title": "Delhi's armies reach the far south",
+    "summary": "Malik Kafur, general of Sultan Alauddin, plunders rich temple cities as far as Madurai. The old kingdoms of the south collapse.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1310,
+      "end": 1311
+    },
+    "sequence": 23100,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Halebidu and Madurai",
+    "locations": [
+      {
+        "place": "halebidu",
+        "certainty": "known"
+      },
+      {
+        "place": "madurai",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "khazain-al-futuh",
+        "ref": "Campaigns in the south"
+      }
+    ]
+  },
+  {
+    "id": "vijayanagara-empire",
+    "title": "Vijayanagara Empire",
+    "summary": "A Hindu empire holds the south. Its kings rule in the name of the god Virupaksha, rebuild temples and employ Muslim soldiers. In 1368 one settles a quarrel between Jains and Vaishnavas.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1336,
+      "end": 1646
+    },
+    "sequence": 23360,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Vijayanagara, now Hampi",
+    "locations": [
+      {
+        "place": "hampi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "vijayanagara-inscriptions",
+        "ref": "Inscriptions of the Sangama kings"
+      },
+      {
+        "work": "unesco",
+        "ref": "Group of Monuments at Hampi (site 241)"
+      }
+    ]
+  },
+  {
+    "id": "bahmani-sultanate",
+    "title": "Bahmani Sultanate",
+    "summary": "The first independent Muslim kingdom of the Deccan brings scholars and Sufis from Persia, and fights Vijayanagara for its borders.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1347,
+      "end": 1527
+    },
+    "sequence": 23470,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Gulbarga and Bidar",
+    "locations": [
+      {
+        "place": "gulbarga",
+        "certainty": "known"
+      },
+      {
+        "place": "bidar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "firishta",
+        "ref": "Book 3"
+      }
+    ]
+  },
+  {
+    "id": "timur-sacks-delhi",
+    "title": "Timur sacks Delhi",
+    "summary": "Timur kills tens of thousands of captives and strips the city. The sultanate never fully recovers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1398,
+      "end": 1398
+    },
+    "sequence": 23980,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "zafarnama",
+        "ref": "Campaign in India"
+      }
+    ]
+  },
+  {
+    "id": "kabir",
+    "title": "Kabir, the weaver poet",
+    "summary": "A weaver from a Muslim family sings that God is found in neither temple nor mosque, but in the heart. Hindus, Muslims and Sikhs all claim him.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1398,
+      "end": 1518
+    },
+    "sequence": 23981,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Varanasi",
+    "locations": [
+      {
+        "place": "varanasi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "kabir-bijak",
+        "ref": "Whole collections"
+      }
+    ],
+    "note": "The dates give him 120 years. Most scholars place him in the 15th century."
+  },
+  {
+    "id": "vasco-da-gama",
+    "title": "Vasco da Gama reaches India",
+    "summary": "The Portuguese arrive by sea \"in search of Christians and spices\". They pray in a Hindu temple, thinking that it is a church.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1498,
+      "end": 1498
+    },
+    "sequence": 24980,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Calicut",
+    "locations": [
+      {
+        "place": "calicut",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "da-gama-journal",
+        "ref": "Entries for May 1498"
+      }
+    ]
+  },
+  {
+    "id": "guru-nanak",
+    "title": "Guru Nanak founds the Sikh faith",
+    "summary": "After three days lost in a river, Nanak says: \"There is no Hindu, there is no Muslim.\" He teaches one God, honest work and sharing, and starts a kitchen where all sit and eat as equals.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1499,
+      "end": 1539
+    },
+    "sequence": 24990,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Sultanpur and Kartarpur",
+    "locations": [
+      {
+        "place": "sultanpur-lodhi",
+        "certainty": "known"
+      },
+      {
+        "place": "kartarpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "adi-granth",
+        "ref": "Hymns of Guru Nanak"
+      },
+      {
+        "work": "janamsakhis",
+        "ref": "Life of Guru Nanak"
+      }
+    ]
+  },
+  {
+    "id": "krishnadevaraya",
+    "title": "The golden age of Vijayanagara",
+    "summary": "Krishnadevaraya, a warrior and poet devoted to Vishnu, gives richly to temples. A Portuguese visitor finds the city as large as Rome.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1509,
+      "end": 1529
+    },
+    "sequence": 25090,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Hampi",
+    "locations": [
+      {
+        "place": "hampi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "paes",
+        "ref": "Whole work"
+      },
+      {
+        "work": "vijayanagara-inscriptions",
+        "ref": "Inscriptions of Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "id": "portuguese-take-goa",
+    "title": "The Portuguese take Goa",
+    "summary": "Afonso de Albuquerque makes Goa the capital of Portugal in Asia. It becomes a bishop's seat, and from 1540 its Hindu temples are pulled down.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1510,
+      "end": 1510
+    },
+    "sequence": 25100,
+    "era": "india-sultans",
+    "region": "india",
+    "place": "Goa",
+    "locations": [
+      {
+        "place": "goa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "goa-inquisition-records",
+        "ref": "Conquest and early laws of Goa"
+      }
+    ]
+  },
+  {
+    "id": "goa-inquisition",
+    "title": "The Inquisition in Goa",
+    "summary": "The Inquisition hunts converts who keep Jewish, Hindu or Muslim customs. Thousands are tried and dozens burned before it ends in 1812.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1560,
+      "end": 1812
+    },
+    "sequence": 25600,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Goa",
+    "locations": [
+      {
+        "place": "goa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "goa-inquisition-records",
+        "ref": "Lists of the condemned"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-talikota",
+    "title": "Vijayanagara is destroyed",
+    "summary": "Four sultans of the Deccan join to defeat Vijayanagara, and its great city is left in ruins.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1565,
+      "end": 1565
+    },
+    "sequence": 25650,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Talikota and Hampi",
+    "locations": [
+      {
+        "place": "talikota",
+        "certainty": "known"
+      },
+      {
+        "place": "hampi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "firishta",
+        "ref": "Book 3"
+      }
+    ]
+  },
+  {
+    "id": "cochin-synagogue",
+    "title": "A synagogue beside the palace",
+    "summary": "Jews from Spain, Portugal and elsewhere build a synagogue next to the palace of the raja of Cochin, who protects them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1568,
+      "end": 1568
+    },
+    "sequence": 25680,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Kochi",
+    "locations": [
+      {
+        "place": "kochi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Records of the Paradesi Synagogue"
+      }
+    ]
+  },
+  {
+    "id": "jesuits-at-the-mughal-court",
+    "title": "Jesuits at Akbar's court",
+    "summary": "Akbar invites priests from Goa, kisses their Bible and enjoys the debates, but does not become a Christian.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1580,
+      "end": 1583
+    },
+    "sequence": 25800,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Fatehpur Sikri",
+    "locations": [
+      {
+        "place": "fatehpur-sikri",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "monserrate",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "golden-temple",
+    "title": "The Golden Temple and the Sikh scripture",
+    "summary": "Guru Arjan completes a temple in the middle of a pool, with a door on each side for all people. In 1604 he places in it the Adi Granth, hymns by the Gurus and by Hindu and Muslim saints.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1589,
+      "end": 1604
+    },
+    "sequence": 25890,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Amritsar",
+    "locations": [
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "adi-granth",
+        "ref": "Whole work"
+      },
+      {
+        "work": "bhai-gurdas",
+        "ref": "Var 1"
+      }
+    ],
+    "note": "The gold was added in the 19th century."
+  },
+  {
+    "id": "synod-of-diamper",
+    "title": "Rome takes over the Saint Thomas Christians",
+    "summary": "The archbishop of Goa makes the old church of Kerala cut its ties with the East and burns many of its books. In 1653 thousands swear not to obey the Jesuits, and the community splits.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1599,
+      "end": 1599
+    },
+    "sequence": 25990,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Udayamperoor, Kerala",
+    "locations": [
+      {
+        "place": "udayamperoor",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "diamper-acts",
+        "ref": "Decrees"
+      }
+    ]
+  },
+  {
+    "id": "guru-arjan-killed",
+    "title": "Guru Arjan dies in Mughal hands",
+    "summary": "The emperor Jahangir has the fifth Guru put to death after a rebel prince visits him. His son, Guru Hargobind, puts on two swords, for faith and for worldly power.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1606,
+      "end": 1606
+    },
+    "sequence": 26060,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Lahore",
+    "locations": [
+      {
+        "place": "lahore",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "jahangirnama",
+        "ref": "First year of the reign"
+      },
+      {
+        "work": "bhai-gurdas",
+        "ref": "Var 24"
+      }
+    ]
+  },
+  {
+    "id": "dara-shukoh-upanishads",
+    "title": "A Mughal prince translates the Upanishads",
+    "summary": "Dara Shukoh believes that the Upanishads are the \"hidden book\" named in the Qur'an. His brother Aurangzeb has him killed as a heretic in 1659. His Persian version later brings the Upanishads to Europe.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1657,
+      "end": 1657
+    },
+    "sequence": 26570,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "sirr-i-akbar",
+        "ref": "Preface"
+      }
+    ]
+  },
+  {
+    "id": "maratha-empire",
+    "title": "Maratha Empire",
+    "summary": "From the hills of the west, the Marathas spread over much of India as Mughal power fades.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1674,
+      "end": 1818
+    },
+    "sequence": 26740,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Raigad and Pune",
+    "locations": [
+      {
+        "place": "raigad",
+        "certainty": "known"
+      },
+      {
+        "place": "pune",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "sabhasad",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "shivaji-crowned",
+    "title": "Shivaji is crowned with Vedic rites",
+    "summary": "A priest from Varanasi, Gaga Bhatt, crowns Shivaji as a Hindu king after local Brahmans doubt his rank. Shivaji also orders that mosques and the Qur'an be respected.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1674,
+      "end": 1674
+    },
+    "sequence": 26741,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Raigad",
+    "locations": [
+      {
+        "place": "raigad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "sabhasad",
+        "ref": "Coronation"
+      }
+    ]
+  },
+  {
+    "id": "guru-tegh-bahadur",
+    "title": "Guru Tegh Bahadur is beheaded",
+    "summary": "The ninth Guru refuses to become a Muslim and is killed in Delhi. Sikhs remember that he died to defend the right of Hindus to their own faith.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1675,
+      "end": 1675
+    },
+    "sequence": 26750,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Chandni Chowk, Delhi",
+    "locations": [
+      {
+        "place": "chandni-chowk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "bachittar-natak",
+        "ref": "Chapter 5"
+      },
+      {
+        "work": "maasir-i-alamgiri",
+        "ref": "Entries on the Sikhs"
+      }
+    ],
+    "note": "Mughal writers give a different reason, unrest in the Punjab."
+  },
+  {
+    "id": "jizya-restored",
+    "title": "The tax on non-Muslims returns",
+    "summary": "Aurangzeb brings back the jizya that Akbar had dropped in 1564, and crowds protest in Delhi. He destroys some temples and gives grants to others.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1679,
+      "end": 1679
+    },
+    "sequence": 26790,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "maasir-i-alamgiri",
+        "ref": "Year 22 of the reign"
+      }
+    ]
+  },
+  {
+    "id": "khalsa",
+    "title": "Guru Gobind Singh founds the Khalsa",
+    "summary": "At the spring festival the tenth Guru asks who will give their head. Five men step forward, and he baptises them with sweetened water stirred by a sword. Sikhs of the Khalsa keep five signs, among them uncut hair.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1699,
+      "end": 1699
+    },
+    "sequence": 26990,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Anandpur Sahib",
+    "locations": [
+      {
+        "place": "anandpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "sri-gur-sobha",
+        "ref": "Chapter 5"
+      }
+    ]
+  },
+  {
+    "id": "tranquebar-mission",
+    "title": "The first Protestant mission",
+    "summary": "Two Germans sent by the king of Denmark land at Tranquebar. Bartholomaus Ziegenbalg learns Tamil, prints the New Testament in it and writes with respect about Hindu gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1706,
+      "end": 1706
+    },
+    "sequence": 27060,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Tranquebar",
+    "locations": [
+      {
+        "place": "tranquebar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "halle-reports",
+        "ref": "Reports from 1706"
+      }
+    ]
+  },
+  {
+    "id": "granth-becomes-guru",
+    "title": "The book becomes the Guru",
+    "summary": "Before he dies of wounds, Guru Gobind Singh ends the line of living Gurus. From now on the scripture itself is the Guru.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1708,
+      "end": 1708
+    },
+    "sequence": 27080,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Nanded",
+    "locations": [
+      {
+        "place": "nanded",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "sri-gur-sobha",
+        "ref": "Chapter 18"
+      }
+    ]
+  },
+  {
+    "id": "nadir-shah-sacks-delhi",
+    "title": "The Peacock Throne is carried off",
+    "summary": "Nadir Shah of Persia sacks Delhi and kills many thousands. The Mughal emperors keep little more than their name.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1739,
+      "end": 1739
+    },
+    "sequence": 27390,
+    "era": "india-mughal",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "nadir-shah-history",
+        "ref": "Campaign in India"
+      }
+    ]
+  },
+  {
+    "id": "company-rule",
+    "title": "Rule of the East India Company",
+    "summary": "After the battle of Plassey a trading company takes over province after province. At first it keeps missionaries out and manages Hindu temples for the income.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1757,
+      "end": 1858
+    },
+    "sequence": 27570,
+    "era": "india-british",
+    "region": "india",
+    "place": "Kolkata",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "company-records",
+        "ref": "Treaties and dispatches from 1757"
+      }
+    ]
+  },
+  {
+    "id": "asiatic-society",
+    "title": "Europe discovers Sanskrit",
+    "summary": "The judge William Jones founds a society to study Asia. In 1786 he says that Sanskrit, Greek and Latin must come from one source.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1784,
+      "end": 1786
+    },
+    "sequence": 27840,
+    "era": "india-british",
+    "region": "india",
+    "place": "Asiatic Society, Kolkata",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "asiatick-researches",
+        "ref": "Volume 1"
+      }
+    ]
+  },
+  {
+    "id": "sikh-empire",
+    "title": "Sikh Empire",
+    "summary": "Ranjit Singh unites the Punjab. He covers the temple at Amritsar with gold, and Hindus and Muslims serve at his court. Britain annexes the kingdom after his death.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1799,
+      "end": 1849
+    },
+    "sequence": 27990,
+    "era": "india-british",
+    "region": "india",
+    "place": "Lahore",
+    "locations": [
+      {
+        "place": "lahore",
+        "certainty": "known"
+      },
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "umdat-ut-tawarikh",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "serampore-mission",
+    "title": "Bibles from Serampore",
+    "summary": "William Carey and his friends, safe in a Danish town, print the Bible in dozens of Indian languages and found a college.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1800,
+      "end": 1818
+    },
+    "sequence": 28000,
+    "era": "india-british",
+    "region": "india",
+    "place": "Serampore",
+    "locations": [
+      {
+        "place": "serampore",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "serampore-letters",
+        "ref": "Accounts from 1800"
+      }
+    ]
+  },
+  {
+    "id": "brahmo-samaj",
+    "title": "Ram Mohan Roy and the Brahmo Samaj",
+    "summary": "Ram Mohan Roy, who has read the scriptures of several faiths, founds a society to worship one God without images. It inspires many later reformers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1828,
+      "end": 1828
+    },
+    "sequence": 28280,
+    "era": "india-british",
+    "region": "india",
+    "place": "Kolkata",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "roy-works",
+        "ref": "Trust deed and tracts"
+      }
+    ]
+  },
+  {
+    "id": "sati-banned",
+    "title": "Widow burning is banned",
+    "summary": "After a campaign by Roy and others, the governor William Bentinck forbids sati, the burning of widows with their husbands.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1829,
+      "end": 1829
+    },
+    "sequence": 28290,
+    "era": "india-british",
+    "region": "india",
+    "place": "Kolkata",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "raj-documents",
+        "ref": "Bengal Regulation 17 of 1829"
+      }
+    ]
+  },
+  {
+    "id": "british-raj",
+    "title": "British Raj",
+    "summary": "The Crown takes over from the Company and promises not to interfere with religion. Its censuses count people by faith and caste, which hardens the lines between them.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1858,
+      "end": 1947
+    },
+    "sequence": 28580,
+    "era": "india-british",
+    "region": "india",
+    "place": "Kolkata, then Delhi",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      },
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "raj-documents",
+        "ref": "Queen's Proclamation of 1858"
+      }
+    ]
+  },
+  {
+    "id": "arya-samaj",
+    "title": "Back to the Vedas",
+    "summary": "Dayananda Saraswati founds the Arya Samaj. He rejects images and caste by birth, and holds that all truth is in the Vedas.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1875,
+      "end": 1875
+    },
+    "sequence": 28750,
+    "era": "india-british",
+    "region": "india",
+    "place": "Mumbai",
+    "locations": [
+      {
+        "place": "mumbai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "satyarth-prakash",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "vivekananda-in-chicago",
+    "title": "Vivekananda speaks in Chicago",
+    "summary": "A young monk greets the \"sisters and brothers of America\" and tells them that all religions are true. He makes Hindu thought known in the West, and founds the Ramakrishna Mission in 1897.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1893,
+      "end": 1893
+    },
+    "sequence": 28930,
+    "era": "india-british",
+    "region": "americas",
+    "place": "Parliament of the World's Religions, Chicago",
+    "locations": [
+      {
+        "place": "chicago",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "vivekananda-works",
+        "ref": "Volume 1, Addresses at the Parliament"
+      },
+      {
+        "work": "parliament-1893",
+        "ref": "Addresses of September 1893"
+      }
+    ]
+  },
+  {
+    "id": "partition-of-bengal",
+    "title": "Bengal is divided",
+    "summary": "The British split Bengal into a mostly Muslim east and a mostly Hindu west. Protests fill the streets, and in 1906 the Muslim League is founded in Dhaka. The division is undone in 1911.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1905,
+      "end": 1911
+    },
+    "sequence": 29050,
+    "era": "india-british",
+    "region": "india",
+    "place": "Bengal",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      },
+      {
+        "place": "dhaka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "raj-documents",
+        "ref": "Partition of Bengal, 1905"
+      }
+    ]
+  },
+  {
+    "id": "amritsar-massacre",
+    "title": "The massacre at Amritsar",
+    "summary": "On the Sikh festival of Baisakhi, British troops fire without warning on a crowd in a walled garden. At least 379 people die, and Indian estimates are far higher.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1919,
+      "end": 1919
+    },
+    "sequence": 29190,
+    "era": "india-british",
+    "region": "india",
+    "place": "Jallianwala Bagh, Amritsar",
+    "locations": [
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Hunter Committee report, 1920"
+      }
+    ]
+  },
+  {
+    "id": "sikhs-win-their-shrines",
+    "title": "Sikhs win back their shrines",
+    "summary": "Sikh volunteers march peacefully to take their gurdwaras from corrupt managers, and hundreds are killed. A law of 1925 gives the shrines to an elected committee.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1920,
+      "end": 1925
+    },
+    "sequence": 29200,
+    "era": "india-british",
+    "region": "india",
+    "place": "Amritsar and Nankana Sahib",
+    "locations": [
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      },
+      {
+        "place": "nankana-sahib",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "sikh-gurdwaras-act",
+        "ref": "Whole act"
+      }
+    ]
+  },
+  {
+    "id": "indus-cities-found",
+    "title": "The Indus cities are found again",
+    "summary": "Daya Ram Sahni and Rakhaldas Banerji dig at Harappa and Mohenjo-daro. In 1924 John Marshall announces a forgotten civilisation, and Indian history grows by 2,000 years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1921,
+      "end": 1924
+    },
+    "sequence": 29210,
+    "era": "india-british",
+    "region": "india",
+    "place": "Harappa and Mohenjo-daro",
+    "locations": [
+      {
+        "place": "harappa",
+        "certainty": "known"
+      },
+      {
+        "place": "mohenjo-daro",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "asi-reports",
+        "ref": "Reports of 1921–1924"
+      }
+    ]
+  },
+  {
+    "id": "salt-march",
+    "title": "Gandhi walks to the sea",
+    "summary": "Gandhi walks some 390 kilometres to make salt against the law. His way of truth and non-violence draws on Hindu, Jain and Christian teaching.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1930,
+      "end": 1930
+    },
+    "sequence": 29300,
+    "era": "india-british",
+    "region": "india",
+    "place": "Sabarmati to Dandi",
+    "locations": [
+      {
+        "place": "sabarmati",
+        "certainty": "known"
+      },
+      {
+        "place": "dandi",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "gandhi-works",
+        "ref": "Writings of March and April 1930"
+      }
+    ]
+  },
+  {
+    "id": "poona-pact",
+    "title": "Untouchability is challenged",
+    "summary": "Gandhi fasts against separate elections for the so-called untouchables, and their leader B. R. Ambedkar gives way in return for reserved seats. In 1936 Travancore opens its temples to all Hindus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1932,
+      "end": 1936
+    },
+    "sequence": 29320,
+    "era": "india-british",
+    "region": "india",
+    "place": "Pune and Travancore",
+    "locations": [
+      {
+        "place": "pune",
+        "certainty": "known"
+      },
+      {
+        "place": "thiruvananthapuram",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "gandhi-works",
+        "ref": "Poona Pact, 1932"
+      },
+      {
+        "work": "raj-documents",
+        "ref": "Travancore Temple Entry Proclamation, 1936"
+      }
+    ]
+  },
+  {
+    "id": "gandhi-killed",
+    "title": "Gandhi is murdered",
+    "summary": "On his way to prayers, Gandhi is shot by a Hindu nationalist who thinks him too kind to Muslims. He had just fasted to stop the killing between the faiths.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1948,
+      "end": 1948
+    },
+    "sequence": 29480,
+    "era": "india-british",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of 30 January 1948"
+      }
+    ]
+  },
+  {
+    "id": "republic-of-india",
+    "title": "A republic for all faiths",
+    "summary": "The constitution promises freedom of religion and ends untouchability. More than two thousand years after Ashoka, the lions of his pillar become the emblem of the state.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1950,
+      "end": 1950
+    },
+    "sequence": 29500,
+    "era": "india-british",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "constitution-of-india",
+        "ref": "Articles 14–17 and 25–30"
+      }
+    ]
+  }
+]

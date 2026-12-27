@@ -1,0 +1,1149 @@
+[
+  {
+    "id": "mahavira-wanders",
+    "title": "Mahavira's years of wandering",
+    "summary": "Mahavira walks from place to place for 42 years, and rests only in the rains.",
+    "people": [
+      "mahavira"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -569,
+      "end": -527
+    },
+    "sequence": 10,
+    "traditions": [
+      "india"
+    ],
+    "event": "mahavira",
+    "stops": [
+      {
+        "place": "vaishali",
+        "certainty": "traditional",
+        "summary": "He leaves his family at 30, near Vaishali, and pulls out his hair.",
+        "sources": [
+          {
+            "work": "kalpa-sutra",
+            "ref": "Life of Mahavira"
+          }
+        ]
+      },
+      {
+        "place": "rajagriha",
+        "certainty": "known",
+        "summary": "He spends 14 rainy seasons in and around the capital of Magadha.",
+        "sources": [
+          {
+            "work": "kalpa-sutra",
+            "ref": "Life of Mahavira"
+          }
+        ]
+      },
+      {
+        "place": "shravasti",
+        "certainty": "known",
+        "summary": "He keeps one rainy season here.",
+        "sources": [
+          {
+            "work": "kalpa-sutra",
+            "ref": "Life of Mahavira"
+          }
+        ]
+      },
+      {
+        "place": "pawapuri",
+        "certainty": "traditional",
+        "summary": "He dies at 72, and kings light lamps in his memory. Jains remember this night at Diwali.",
+        "event": "mahavira",
+        "sources": [
+          {
+            "work": "kalpa-sutra",
+            "ref": "Life of Mahavira"
+          }
+        ]
+      }
+    ],
+    "note": "The Kalpa Sutra lists where he spent each rainy season. Only a few stops are shown, and the site of his birth is disputed. The dates are traditional."
+  },
+  {
+    "id": "kalanos-with-alexander",
+    "title": "Kalanos leaves with Alexander",
+    "summary": "An old holy man follows Alexander out of India.",
+    "people": [
+      "kalanos"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "exact",
+      "start": -326,
+      "end": -324
+    },
+    "sequence": 20,
+    "traditions": [
+      "india"
+    ],
+    "event": "alexander-in-india",
+    "stops": [
+      {
+        "place": "taxila",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": -326,
+          "end": -326
+        },
+        "summary": "He tells Alexander's envoy to take off his clothes if he wants to hear him. Other holy men blame him for serving a master other than God.",
+        "event": "alexander-in-india",
+        "sources": [
+          {
+            "work": "plutarch-alexander",
+            "ref": "Chapter 65"
+          },
+          {
+            "work": "strabo",
+            "ref": "Book 15"
+          }
+        ]
+      },
+      {
+        "place": "susa",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -324,
+          "end": -324
+        },
+        "summary": "Falling ill, he climbs on a funeral pyre in front of the army and burns without moving.",
+        "sources": [
+          {
+            "work": "arrian",
+            "ref": "Book 7"
+          }
+        ]
+      }
+    ],
+    "note": "Our sources were written over three centuries later, but use the books of men who were there."
+  },
+  {
+    "id": "bhadrabahu-goes-south",
+    "title": "Bhadrabahu leads the monks south",
+    "summary": "Bhadrabahu foresees twelve years of famine and takes his monks away. Chandragupta goes with them.",
+    "people": [
+      "bhadrabahu",
+      "chandragupta-maurya"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -310,
+      "end": -293
+    },
+    "sequence": 30,
+    "traditions": [
+      "india"
+    ],
+    "event": "chandragupta-dies-a-jain",
+    "stops": [
+      {
+        "place": "pataliputra",
+        "certainty": "known",
+        "summary": "The emperor has bad dreams, and gives up his throne to become a monk.",
+        "sources": [
+          {
+            "work": "brihatkathakosha",
+            "ref": "Story 131"
+          }
+        ]
+      },
+      {
+        "place": "shravanabelagola",
+        "certainty": "traditional",
+        "summary": "The teacher dies on a hill here. Chandragupta, by tradition, stays by his footprints and fasts to death.",
+        "event": "chandragupta-dies-a-jain",
+        "sources": [
+          {
+            "work": "shravanabelagola-inscriptions",
+            "ref": "Inscription 1"
+          }
+        ]
+      }
+    ],
+    "note": "The Digambara story, first written down more than a thousand years later. Shvetambaras say that Bhadrabahu went to Nepal."
+  },
+  {
+    "id": "samudragupta-goes-south",
+    "title": "Samudragupta's march to the south",
+    "summary": "Samudragupta defeats twelve southern kings and gives them back their thrones.",
+    "people": [
+      "samudragupta-king"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 350,
+      "end": 360
+    },
+    "sequence": 13500,
+    "traditions": [
+      "india"
+    ],
+    "event": "samudragupta",
+    "stops": [
+      {
+        "place": "pataliputra",
+        "certainty": "traditional",
+        "summary": "He sets out from the heart of his kingdom.",
+        "sources": [
+          {
+            "work": "allahabad-pillar",
+            "ref": "Lines 19–20"
+          }
+        ]
+      },
+      {
+        "place": "kanchipuram",
+        "certainty": "known",
+        "summary": "He captures and frees Vishnugopa of Kanchi, the furthest king on the list.",
+        "sources": [
+          {
+            "work": "allahabad-pillar",
+            "ref": "Lines 19–20"
+          }
+        ]
+      }
+    ],
+    "note": "Known only from his own inscription. Many of the places that it names can't be found on the map for certain, so the line is only a guide."
+  },
+  {
+    "id": "rajendra-to-the-ganges",
+    "title": "The army that fetched the Ganges",
+    "summary": "Rajendra's army fights its way north to bring holy water home.",
+    "people": [
+      "rajendra-chola"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1022,
+      "end": 1025
+    },
+    "sequence": 20220,
+    "traditions": [
+      "india"
+    ],
+    "event": "cholas-reach-the-ganges",
+    "stops": [
+      {
+        "place": "thanjavur",
+        "certainty": "known",
+        "summary": "The army leaves the Chola capital.",
+        "sources": [
+          {
+            "work": "chola-inscriptions",
+            "ref": "Tiruvalangadu copper plates"
+          }
+        ]
+      },
+      {
+        "place": "puri",
+        "certainty": "approximate",
+        "summary": "It passes through Odisha.",
+        "sources": [
+          {
+            "work": "chola-inscriptions",
+            "ref": "Tiruvalangadu copper plates"
+          }
+        ]
+      },
+      {
+        "place": "bengal",
+        "certainty": "approximate",
+        "summary": "It defeats the Pala king Mahipala and reaches the Ganges.",
+        "sources": [
+          {
+            "work": "chola-inscriptions",
+            "ref": "Tirumalai inscription"
+          }
+        ]
+      },
+      {
+        "place": "gangaikonda",
+        "certainty": "known",
+        "summary": "The water is poured into a great lake, \"a liquid pillar of victory\".",
+        "event": "cholas-reach-the-ganges",
+        "sources": [
+          {
+            "work": "chola-inscriptions",
+            "ref": "Tiruvalangadu copper plates"
+          }
+        ]
+      }
+    ],
+    "note": "The king himself may have met his army on the way back."
+  },
+  {
+    "id": "basava-path",
+    "title": "Basava between palace and river",
+    "summary": "Basava leaves his Brahman home, serves a king and returns to the river where he studied.",
+    "people": [
+      "basava"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1150,
+      "end": 1167
+    },
+    "sequence": 21500,
+    "traditions": [
+      "india"
+    ],
+    "event": "basava",
+    "stops": [
+      {
+        "place": "basavana-bagewadi",
+        "certainty": "known",
+        "summary": "He refuses the sacred thread of the Brahmans.",
+        "sources": [
+          {
+            "work": "basava-purana",
+            "ref": "Early life"
+          }
+        ]
+      },
+      {
+        "place": "kudalasangama",
+        "certainty": "known",
+        "summary": "He studies at a temple of Shiva where two rivers meet.",
+        "sources": [
+          {
+            "work": "basava-purana",
+            "ref": "Early life"
+          }
+        ]
+      },
+      {
+        "place": "basavakalyan",
+        "certainty": "known",
+        "summary": "He becomes a minister and opens a hall where people of all castes talk about God.",
+        "event": "basava",
+        "sources": [
+          {
+            "work": "basava-purana",
+            "ref": "Life at Kalyana"
+          },
+          {
+            "work": "vachanas",
+            "ref": "Sayings of Basava"
+          }
+        ]
+      },
+      {
+        "place": "kudalasangama",
+        "certainty": "known",
+        "summary": "After the riots he comes back here and dies.",
+        "sources": [
+          {
+            "work": "basava-purana",
+            "ref": "Death"
+          }
+        ]
+      }
+    ],
+    "note": "His life is known mostly from poems written after his death, and other dates are given too."
+  },
+  {
+    "id": "da-gama-first-voyage",
+    "title": "Vasco da Gama's first voyage",
+    "summary": "Da Gama rounds Africa and finds the sea road to India.",
+    "people": [
+      "da-gama"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1497,
+      "end": 1499
+    },
+    "sequence": 24970,
+    "traditions": [
+      "india"
+    ],
+    "event": "vasco-da-gama",
+    "stops": [
+      {
+        "place": "lisbon",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1497,
+          "end": 1497
+        },
+        "summary": "He sails with four ships.",
+        "sources": [
+          {
+            "work": "da-gama-journal",
+            "ref": "July 1497"
+          }
+        ]
+      },
+      {
+        "place": "malindi",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1498,
+          "end": 1498
+        },
+        "summary": "The sultan lends him a pilot who knows the monsoon.",
+        "sources": [
+          {
+            "work": "da-gama-journal",
+            "ref": "April 1498"
+          }
+        ]
+      },
+      {
+        "place": "calicut",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1498,
+          "end": 1498
+        },
+        "summary": "The ruler is not impressed by his gifts of cloth, hats and honey.",
+        "event": "vasco-da-gama",
+        "sources": [
+          {
+            "work": "da-gama-journal",
+            "ref": "May to August 1498"
+          }
+        ]
+      },
+      {
+        "place": "lisbon",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1499,
+          "end": 1499
+        },
+        "summary": "He comes home with spices. More than half of his men have died.",
+        "sources": [
+          {
+            "work": "da-gama-journal",
+            "ref": "Return voyage"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nanak-travels",
+    "title": "The travels of Guru Nanak",
+    "summary": "Sikhs tell of four great journeys to the holy places of every faith, with the Muslim musician Mardana at his side.",
+    "people": [
+      "nanak"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1500,
+      "end": 1524
+    },
+    "sequence": 25000,
+    "traditions": [
+      "india"
+    ],
+    "event": "guru-nanak",
+    "stops": [
+      {
+        "place": "sultanpur-lodhi",
+        "certainty": "known",
+        "summary": "He comes out of the river after three days and sets out.",
+        "event": "guru-nanak",
+        "sources": [
+          {
+            "work": "janamsakhis",
+            "ref": "Life of Guru Nanak"
+          }
+        ]
+      },
+      {
+        "place": "haridwar",
+        "certainty": "traditional",
+        "summary": "Pilgrims throw water to the east for their ancestors. He throws it west, to his fields, and asks which is further.",
+        "sources": [
+          {
+            "work": "janamsakhis",
+            "ref": "Life of Guru Nanak"
+          }
+        ]
+      },
+      {
+        "place": "varanasi",
+        "certainty": "traditional",
+        "summary": "He talks with the scholars of the city.",
+        "sources": [
+          {
+            "work": "janamsakhis",
+            "ref": "Life of Guru Nanak"
+          }
+        ]
+      },
+      {
+        "place": "puri",
+        "certainty": "traditional",
+        "summary": "He sings that the whole sky, with its stars for lamps, is God's temple.",
+        "sources": [
+          {
+            "work": "janamsakhis",
+            "ref": "Life of Guru Nanak"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "traditional",
+        "summary": "Told off for sleeping with his feet towards the Kaaba, he asks the man to turn them to where God is not.",
+        "sources": [
+          {
+            "work": "janamsakhis",
+            "ref": "Life of Guru Nanak"
+          },
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 1"
+          }
+        ]
+      },
+      {
+        "place": "baghdad",
+        "certainty": "traditional",
+        "summary": "He talks with a holy man of the city.",
+        "sources": [
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 1"
+          }
+        ]
+      },
+      {
+        "place": "kartarpur",
+        "certainty": "known",
+        "summary": "He settles as a farmer, with a community around him.",
+        "event": "guru-nanak",
+        "sources": [
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 1"
+          }
+        ]
+      }
+    ],
+    "note": "Told in the janamsakhis, collected some decades after his death. Scholars doubt the furthest journeys, such as those to Mecca and Baghdad."
+  },
+  {
+    "id": "nanak-at-kartarpur",
+    "title": "Guru Nanak's last years",
+    "summary": "At Kartarpur Nanak works his fields, leads prayers and names his successor.",
+    "people": [
+      "nanak"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1520,
+      "end": 1539
+    },
+    "sequence": 25200,
+    "traditions": [
+      "india"
+    ],
+    "event": "guru-nanak",
+    "stops": [
+      {
+        "place": "kartarpur",
+        "certainty": "known",
+        "summary": "He passes over his sons and chooses his follower Lehna, now called Angad. The story says that Hindus and Muslims both claimed his body, and found only flowers.",
+        "event": "guru-nanak",
+        "sources": [
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 1"
+          },
+          {
+            "work": "adi-granth",
+            "ref": "Hymns of Guru Nanak"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shivaji-escapes-from-agra",
+    "title": "Shivaji escapes from Agra",
+    "summary": "Shivaji goes to the court of Aurangzeb, is held prisoner and gets away.",
+    "people": [
+      "shivaji"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1666,
+      "end": 1674
+    },
+    "sequence": 26660,
+    "traditions": [
+      "india"
+    ],
+    "event": "shivaji-crowned",
+    "stops": [
+      {
+        "place": "raigad",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1666,
+          "end": 1666
+        },
+        "summary": "He leaves his hill country under a promise of safety.",
+        "sources": [
+          {
+            "work": "sabhasad",
+            "ref": "Visit to Agra"
+          }
+        ]
+      },
+      {
+        "place": "agra",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1666,
+          "end": 1666
+        },
+        "summary": "Placed among lesser nobles, he protests and is put under guard.",
+        "sources": [
+          {
+            "work": "sabhasad",
+            "ref": "Visit to Agra"
+          }
+        ]
+      },
+      {
+        "place": "raigad",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1666,
+          "end": 1674
+        },
+        "summary": "He comes home, by tradition dressed as a holy man, and is crowned eight years later.",
+        "event": "shivaji-crowned",
+        "sources": [
+          {
+            "work": "sabhasad",
+            "ref": "Return and coronation"
+          }
+        ]
+      }
+    ],
+    "note": "How he escaped is told in several ways. The most famous has him hidden in a basket of sweets."
+  },
+  {
+    "id": "tegh-bahadur-to-delhi",
+    "title": "The last journey of Guru Tegh Bahadur",
+    "summary": "Guru Tegh Bahadur goes to Delhi, ready to die.",
+    "people": [
+      "tegh-bahadur"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1675,
+      "end": 1675
+    },
+    "sequence": 26750,
+    "traditions": [
+      "india"
+    ],
+    "event": "guru-tegh-bahadur",
+    "stops": [
+      {
+        "place": "anandpur",
+        "certainty": "known",
+        "summary": "By tradition Hindus from Kashmir ask for his help, and his young son says that no one is worthier than he to give his life.",
+        "sources": [
+          {
+            "work": "bachittar-natak",
+            "ref": "Chapter 5"
+          }
+        ]
+      },
+      {
+        "place": "sirhind",
+        "certainty": "known",
+        "summary": "He is arrested and held on the way.",
+        "sources": [
+          {
+            "work": "sri-gur-sobha",
+            "ref": "Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "chandni-chowk",
+        "certainty": "known",
+        "summary": "Three companions are killed before him, and then he is beheaded in public.",
+        "event": "guru-tegh-bahadur",
+        "sources": [
+          {
+            "work": "bachittar-natak",
+            "ref": "Chapter 5"
+          }
+        ]
+      },
+      {
+        "place": "anandpur",
+        "certainty": "known",
+        "summary": "A follower carries his head home to be burned with honour.",
+        "sources": [
+          {
+            "work": "sri-gur-sobha",
+            "ref": "Chapter 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gobind-singh-last-years",
+    "title": "Guru Gobind Singh loses all and goes on",
+    "summary": "Driven from his fortress, the Guru loses his four sons and still holds his people together.",
+    "people": [
+      "gobind-singh"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1699,
+      "end": 1708
+    },
+    "sequence": 26990,
+    "traditions": [
+      "india"
+    ],
+    "event": "khalsa",
+    "stops": [
+      {
+        "place": "anandpur",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1699,
+          "end": 1704
+        },
+        "summary": "He founds the Khalsa, and is besieged by hill kings and Mughals.",
+        "event": "khalsa",
+        "sources": [
+          {
+            "work": "sri-gur-sobha",
+            "ref": "Chapters 5–11"
+          }
+        ]
+      },
+      {
+        "place": "chamkaur",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1704,
+          "end": 1704
+        },
+        "summary": "His two older sons die in battle. The two younger are killed at Sirhind.",
+        "sources": [
+          {
+            "work": "sri-gur-sobha",
+            "ref": "Chapter 12"
+          }
+        ]
+      },
+      {
+        "place": "talwandi-sabo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1705,
+          "end": 1706
+        },
+        "summary": "He rests here and prepares the final text of the scripture.",
+        "sources": [
+          {
+            "work": "sri-gur-sobha",
+            "ref": "Chapter 14"
+          }
+        ]
+      },
+      {
+        "place": "nanded",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1708,
+          "end": 1708
+        },
+        "summary": "Travelling with the new emperor, he is stabbed and dies, naming the scripture as Guru.",
+        "event": "granth-becomes-guru",
+        "sources": [
+          {
+            "work": "sri-gur-sobha",
+            "ref": "Chapter 18"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "roy-to-england",
+    "title": "Ram Mohan Roy sails to England",
+    "summary": "Roy crosses the sea, which strict Brahmans forbid, to speak for the ban on widow burning.",
+    "people": [
+      "ram-mohan-roy"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1830,
+      "end": 1833
+    },
+    "sequence": 28300,
+    "traditions": [
+      "india"
+    ],
+    "event": "sati-banned",
+    "stops": [
+      {
+        "place": "kolkata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1830,
+          "end": 1830
+        },
+        "summary": "The Mughal emperor makes him his envoy with the title of raja.",
+        "sources": [
+          {
+            "work": "roy-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "liverpool",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1831,
+          "end": 1831
+        },
+        "summary": "Crowds come to see him land.",
+        "sources": [
+          {
+            "work": "roy-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1831,
+          "end": 1833
+        },
+        "summary": "The appeal against the ban is thrown out in 1832.",
+        "sources": [
+          {
+            "work": "roy-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "bristol",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1833,
+          "end": 1833
+        },
+        "summary": "He dies of fever among his Unitarian friends.",
+        "sources": [
+          {
+            "work": "roy-works",
+            "ref": "Accounts of his last days"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vivekananda-to-chicago",
+    "title": "Vivekananda crosses the world",
+    "summary": "After years as a wandering monk, Vivekananda goes to America almost unknown and comes home famous.",
+    "people": [
+      "vivekananda"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1888,
+      "end": 1897
+    },
+    "sequence": 28880,
+    "traditions": [
+      "india"
+    ],
+    "event": "vivekananda-in-chicago",
+    "stops": [
+      {
+        "place": "kolkata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1888,
+          "end": 1888
+        },
+        "summary": "He leaves the monastery and walks through India.",
+        "sources": [
+          {
+            "work": "vivekananda-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "cape-comorin",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1892,
+          "end": 1892
+        },
+        "summary": "On a rock at the southern tip of India he thinks about how to help the poor.",
+        "sources": [
+          {
+            "work": "vivekananda-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "mumbai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1893,
+          "end": 1893
+        },
+        "summary": "He takes a ship by way of Japan.",
+        "sources": [
+          {
+            "work": "vivekananda-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "chicago",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1893,
+          "end": 1893
+        },
+        "summary": "His first words bring the hall to its feet.",
+        "event": "vivekananda-in-chicago",
+        "sources": [
+          {
+            "work": "vivekananda-works",
+            "ref": "Volume 1, Addresses at the Parliament"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1895,
+          "end": 1896
+        },
+        "summary": "He teaches here and wins new helpers.",
+        "sources": [
+          {
+            "work": "vivekananda-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "colombo",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1897,
+          "end": 1897
+        },
+        "summary": "He is welcomed like a prince.",
+        "sources": [
+          {
+            "work": "vivekananda-works",
+            "ref": "Volume 3, Lectures from Colombo to Almora"
+          }
+        ]
+      },
+      {
+        "place": "kolkata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1897,
+          "end": 1897
+        },
+        "summary": "He founds the Ramakrishna Mission to serve the poor.",
+        "sources": [
+          {
+            "work": "vivekananda-works",
+            "ref": "Volume 3, Lectures from Colombo to Almora"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gandhi-salt-march",
+    "title": "Gandhi's walk to Dandi",
+    "summary": "Gandhi walks for 24 days with 78 followers.",
+    "people": [
+      "gandhi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1930,
+      "end": 1930
+    },
+    "sequence": 29300,
+    "traditions": [
+      "india"
+    ],
+    "event": "salt-march",
+    "stops": [
+      {
+        "place": "sabarmati",
+        "certainty": "known",
+        "summary": "He leaves his ashram on 12 March and vows not to return until India is free.",
+        "sources": [
+          {
+            "work": "gandhi-works",
+            "ref": "Writings of March and April 1930"
+          }
+        ]
+      },
+      {
+        "place": "dandi",
+        "certainty": "known",
+        "summary": "On 6 April he picks up a lump of salty mud. More than 60,000 people are jailed in the months that follow.",
+        "event": "salt-march",
+        "sources": [
+          {
+            "work": "gandhi-works",
+            "ref": "Writings of March and April 1930"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "gandhi-last-months",
+    "title": "Gandhi walks for peace",
+    "summary": "As India breaks apart, Gandhi goes where the killing is worst.",
+    "people": [
+      "gandhi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1946,
+      "end": 1948
+    },
+    "sequence": 29460,
+    "traditions": [
+      "india"
+    ],
+    "event": "gandhi-killed",
+    "stops": [
+      {
+        "place": "noakhali",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1946,
+          "end": 1947
+        },
+        "summary": "At 77 he walks barefoot from village to village where Hindus have been killed.",
+        "sources": [
+          {
+            "work": "gandhi-works",
+            "ref": "Writings of 1946–1947"
+          }
+        ]
+      },
+      {
+        "place": "kolkata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1947,
+          "end": 1947
+        },
+        "summary": "On the day of independence he fasts and prays. A later fast stops the riots in the city.",
+        "sources": [
+          {
+            "work": "gandhi-works",
+            "ref": "Writings of 1947"
+          }
+        ]
+      },
+      {
+        "place": "delhi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1947,
+          "end": 1948
+        },
+        "summary": "His last fast, for the safety of Muslims in Delhi, ends twelve days before he is shot.",
+        "event": "gandhi-killed",
+        "sources": [
+          {
+            "work": "gandhi-works",
+            "ref": "Writings of 1947–1948"
+          }
+        ]
+      }
+    ]
+  }
+]

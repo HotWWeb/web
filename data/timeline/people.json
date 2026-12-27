@@ -537,7 +537,8 @@
     "sequence": 1180,
     "traditions": [
       "china",
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "summary": "Monk who walked to India around the age of 60 and wrote the earliest surviving Chinese account of such a journey."
   },
@@ -570,7 +571,8 @@
     "sequence": 1210,
     "traditions": [
       "china",
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "summary": "Tang monk who spent 16 years travelling to India and back, the model for the novel Journey to the West."
   },
@@ -1048,7 +1050,8 @@
     "summary": "Teacher from the Shakya people of the Himalayan foothills whose awakening and teaching began Buddhism.",
     "sequence": 2010,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ]
   },
   {
@@ -1068,7 +1071,8 @@
     "summary": "Mauryan emperor who turned from conquest to dharma and became the model of a Buddhist king.",
     "sequence": 2030,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ]
   },
   {
@@ -1278,7 +1282,8 @@
     "summary": "Sri Lankan reformer who fought to win back Bodh Gaya and spoke for Buddhism in Chicago.",
     "sequence": 2350,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ]
   },
   {
@@ -1599,7 +1604,8 @@
     "group": "islam-scholars",
     "sequence": 2290,
     "traditions": [
-      "islam"
+      "islam",
+      "india"
     ],
     "summary": "The saint of Ajmer, known as the Helper of the Poor."
   },
@@ -1659,7 +1665,8 @@
     "group": "islam-rulers",
     "sequence": 2350,
     "traditions": [
-      "islam"
+      "islam",
+      "india"
     ],
     "summary": "Descendant of Timur and Genghis Khan, poet, and founder of the Mughal Empire."
   },
@@ -2433,5 +2440,155 @@
       "japan"
     ],
     "summary": "Farmer's wife who founded Tenrikyo."
+  },
+  {
+    "id": "mahavira",
+    "name": "Mahavira",
+    "group": "india-teachers",
+    "sequence": 7010,
+    "traditions": [
+      "india"
+    ],
+    "summary": "The 24th tirthankara of the Jains, who taught non-violence to all living beings."
+  },
+  {
+    "id": "bhadrabahu",
+    "name": "Bhadrabahu",
+    "group": "india-teachers",
+    "sequence": 7020,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Jain teacher said to have led monks to the south to escape a famine."
+  },
+  {
+    "id": "basava",
+    "name": "Basava",
+    "group": "india-teachers",
+    "sequence": 7030,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Minister and poet who founded the Lingayat movement against caste."
+  },
+  {
+    "id": "chandragupta-maurya",
+    "name": "Chandragupta Maurya",
+    "group": "india-rulers",
+    "sequence": 7040,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Founder of the Maurya Empire, who in Jain tradition died as a monk."
+  },
+  {
+    "id": "samudragupta-king",
+    "name": "Samudragupta",
+    "group": "india-rulers",
+    "sequence": 7050,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Gupta king whose wars are listed on Ashoka's pillar at Prayagraj."
+  },
+  {
+    "id": "rajendra-chola",
+    "name": "Rajendra I",
+    "group": "india-rulers",
+    "sequence": 7060,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Chola king who marched to the Ganges and sent a fleet to Southeast Asia."
+  },
+  {
+    "id": "shivaji",
+    "name": "Shivaji",
+    "group": "india-rulers",
+    "sequence": 7070,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Founder of the Maratha kingdom."
+  },
+  {
+    "id": "kalanos",
+    "name": "Kalanos",
+    "group": "india-visitors",
+    "sequence": 7080,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Naked holy man of Taxila who left India with Alexander."
+  },
+  {
+    "id": "da-gama",
+    "name": "Vasco da Gama",
+    "group": "india-visitors",
+    "sequence": 7090,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Portuguese captain who opened the sea route from Europe to India."
+  },
+  {
+    "id": "nanak",
+    "name": "Guru Nanak",
+    "group": "india-sikh-gurus",
+    "sequence": 7100,
+    "traditions": [
+      "india"
+    ],
+    "summary": "First Sikh Guru, who taught one God and the equality of all people."
+  },
+  {
+    "id": "tegh-bahadur",
+    "name": "Guru Tegh Bahadur",
+    "group": "india-sikh-gurus",
+    "sequence": 7110,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Ninth Sikh Guru, beheaded in Delhi in 1675."
+  },
+  {
+    "id": "gobind-singh",
+    "name": "Guru Gobind Singh",
+    "group": "india-sikh-gurus",
+    "sequence": 7120,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Tenth Sikh Guru, who founded the Khalsa and made the scripture his successor."
+  },
+  {
+    "id": "ram-mohan-roy",
+    "name": "Ram Mohan Roy",
+    "group": "india-modern",
+    "sequence": 7130,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Reformer who founded the Brahmo Samaj and fought the burning of widows."
+  },
+  {
+    "id": "vivekananda",
+    "name": "Swami Vivekananda",
+    "group": "india-modern",
+    "sequence": 7140,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Monk who brought Hindu thought to the West."
+  },
+  {
+    "id": "gandhi",
+    "name": "Mohandas Gandhi",
+    "group": "india-modern",
+    "sequence": 7150,
+    "traditions": [
+      "india"
+    ],
+    "summary": "Leader of the struggle for independence through non-violence."
   }
 ]
