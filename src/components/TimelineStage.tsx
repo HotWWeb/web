@@ -40,6 +40,8 @@ const HEADING = 34;
 const BAND_HEADING = 24;
 /** The border between traditions. */
 const GAP = 4;
+/** The room the name of the dawn takes on the scale. */
+const DAWN_LABEL = 100;
 const LABELS = { less: "−", lessHint: "Zoom out", more: "+", moreHint: "Zoom in", all: "Show all" };
 
 interface Tip {
@@ -71,9 +73,12 @@ export function TimelineStage(props: Props) {
     return heights.reduce((sum, height) => sum + height, 0) + BAND_HEADING + BAND_LINE;
   };
   const firstDated = Math.min(...lanes.map((lane) => lane.firstDated));
-  const ticks = buildTicks(scale, 84).filter(({ position }) => position >= firstDated);
+  // Every story of the beginning is at one point while all bands are closed.
+  const dawnAt = opened ? undefined : lanes.find((lane) => lane.dawn)?.dawn?.position;
+  const dawnX = dawnAt === undefined ? -Infinity : toPixel(scale, dawnAt);
+  const ticks = buildTicks(scale, 84).filter(({ position }) => position >= firstDated && toPixel(scale, position) > dawnX + DAWN_LABEL);
   // Names the left edge when no tick is near it, so a close view still says when it is.
-  const needsStart = !ticks.some(({ position }) => toPixel(scale, position) >= 0 && toPixel(scale, position) < 84);
+  const needsStart = !(dawnX >= 0) && !ticks.some(({ position }) => toPixel(scale, position) >= 0 && toPixel(scale, position) < 84);
   const startLabel = view.start < firstDated ? "Undated" : formatYear(positionToYear(view.start));
 
   // An open tradition can be further down than the part in view.
@@ -140,7 +145,7 @@ export function TimelineStage(props: Props) {
                 )}
                 {open
                   ? <TimelineLane {...shared} height={openHeight(lane)} onSelectEra={onSelectEra} />
-                  : <TimelineBand {...shared} lane={merged.lanes[i]} merged={merged} traditionNames={traditionNames} filtering={filtering} />}
+                  : <TimelineBand {...shared} lane={merged.lanes[i]} dawnAt={dawnAt} merged={merged} traditionNames={traditionNames} filtering={filtering} />}
               </section>
             );
           })}
@@ -156,6 +161,7 @@ export function TimelineStage(props: Props) {
 
       <div className={styles.axis} aria-hidden="true">
         {needsStart && <em>{startLabel}</em>}
+        {dawnX >= 0 && <span style={{ left: dawnX }}>Dawn of time</span>}
         {ticks.filter(({ position }) => !needsStart || toPixel(scale, position) >= 0).map(({ position, label }) => (
           <span key={position} style={{ left: toPixel(scale, position) }}>{label}</span>
         ))}

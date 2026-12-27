@@ -76,6 +76,11 @@ export interface Named {
   name: string;
 }
 
+export interface Tradition extends Named {
+  /** The event that tells how it sees the beginning, if it has one. */
+  beginning?: string;
+}
+
 export interface Era extends Named {
   tradition: string;
 }
@@ -120,7 +125,7 @@ export interface Link {
 }
 
 export interface TimelineData {
-  traditions: Named[];
+  traditions: Tradition[];
   eras: Era[];
   regions: Named[];
   works: Named[];

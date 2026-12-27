@@ -41,11 +41,12 @@ test("undated events sit between their neighbours, and openings come before all 
   assert.equal(lane.prologue?.end, yearToPosition(-100));
 });
 
-test("openings line up in every tradition, apart from its first date", () => {
+test("stories of the beginning line up in every tradition, apart from its first date", () => {
   const story = (id: string, first: number) => [event(`${id}1`, 1, undated, { traditions: [id] }), event(`${id}2`, 2, undated, { traditions: [id] }), event(`${id}3`, 3, exact(first), { traditions: [id] })];
   const all = [...story("t", -3000), ...story("u", -600)];
-  const [t, u] = ["t", "u"].map((id) => buildLane(id, all, eras, sharedPrologue(all))!);
-  assert.equal(t.points[0].position, u.points[0].position);
+  const [t, u] = ["t", "u"].map((id) => buildLane(id, all, eras, sharedPrologue(all), `${id}1`)!);
+  assert.equal(t.dawn!.position, u.dawn!.position);
+  assert.equal(buildLane("t", all, eras, sharedPrologue(all))!.dawn, null, "only an event named as the beginning is one");
   assert.ok(u.points[1].position < yearToPosition(-3000));
   assert.equal(u.firstDated, yearToPosition(-600));
 });
@@ -64,6 +65,8 @@ test("closed neighbours share a line until they part, with nothing lost or drawn
   assert.equal(merged.guests.get(all[1]), "u");
   assert.deepEqual(idsOf(merge(["v"])), ["abcd", "d", "v"]);
   assert.deepEqual(idsOf(merge(["u"])), ["acd", "abcd", "v"], "an open tradition has its whole line");
+  const withDawn = lanes.map((lane) => ({ ...lane, dawn: lane.points[0] }));
+  assert.deepEqual(idsOf(mergeBands(withDawn, [link], [], new Set(all))), ["abcd", "ad", "v"], "each band keeps its own beginning");
   assert.equal(merge([], [{ ...link, tradition: "t", with: "v", until: "a" }]).branches.size, 0, "lines never cross a band between them");
 });
 

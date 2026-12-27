@@ -1,11 +1,12 @@
 import { useMemo } from "react";
-import { clusterPoints, fitSpans, stackSpans, toPixel, type Scale } from "@/timeline/layout";
+import { fitSpans, stackSpans, type Scale } from "@/timeline/layout";
 import type { MergedBands } from "@/timeline/merge";
 import type { Lane, Range } from "@/timeline/placement";
 import type { TimelineEvent } from "@/timeline/types";
+import { Baseline } from "./Baseline";
 import { EventMarker } from "./EventMarker";
-import { onScreen, rangeBox } from "./laneGeometry";
-import { curveOf } from "./MergedLines";
+import { onScreen, placeMarkers, rangeBox } from "./laneGeometry";
+import { curveOf, joinOf } from "./MergedLines";
 import { SpanBar } from "./SpanBar";
 import styles from "./Timeline.module.css";
 
@@ -29,6 +30,8 @@ const spanRowCount = (lane: Lane, ranks: Ranks) =>
 export const bandHeight = (lane: Lane, ranks: Ranks) => MARKER_ROW + spanRowCount(lane, ranks) * SPAN_ROW + 2;
 
 interface Props {
+  /** Where the lines of every tradition start, when they share it. */
+  dawnAt?: number;
   /** The bands whose lines join. */
   merged: MergedBands;
   traditionNames: ReadonlyMap<string, string>;
@@ -45,7 +48,7 @@ interface Props {
 }
 
 /** A closed tradition: its key events and periods in a narrow strip, named only when pointed at. */
-export function TimelineBand({ lane, merged, traditionNames, scale, visible, filtering, ranks, selectedId, onSelect, onZoomTo }: Props) {
+export function TimelineBand({ lane, dawnAt, merged, traditionNames, scale, visible, filtering, ranks, selectedId, onSelect, onZoomTo }: Props) {
   const shown = useMemo(() => {
     const isShown = ({ event }: { event: TimelineEvent }) => visible.has(event) && (filtering || ranks.has(event.id) || event.id === selectedId);
     return { points: lane.points.filter(isShown), spans: lane.spans.filter(isShown) };
@@ -53,13 +56,10 @@ export function TimelineBand({ lane, merged, traditionNames, scale, visible, fil
   const rank = ({ event }: { event: TimelineEvent }) => (event.id === selectedId ? -1 : (ranks.get(event.id) ?? Infinity));
 
   const spanRows = spanRowCount(lane, ranks);
-  const [opening] = lane.points;
-  const markers = clusterPoints(shown.points, scale, MARKER_GAP).map((marker) =>
-    // Stories of the beginning stay in line across the bands, even when later events join them in a count.
-    lane.prologue && marker.points[0] === opening ? { ...marker, x: toPixel(scale, opening.position) } : marker,
-  );
+  const markers = placeMarkers(shown.points, lane.dawn, scale, MARKER_GAP);
   const branch = merged.branches.get(lane.tradition);
-  const captionEnd = branch ? curveOf(scale, branch.end, lane).from - CAPTION_LEFT - 12 : 0;
+  const captionLeft = Math.max(CAPTION_LEFT, joinOf(scale, lane) + 12);
+  const captionWidth = branch ? curveOf(scale, branch.end, lane).from - captionLeft - 12 : 0;
   const tellerOf = (events: TimelineEvent[]) => {
     const [teller, ...others] = new Set(events.map((event) => merged.guests.get(event)));
     return others.length ? undefined : teller;
@@ -69,7 +69,6 @@ export function TimelineBand({ lane, merged, traditionNames, scale, visible, fil
     const others = event.traditions.filter((id) => id !== teller).map((id) => traditionNames.get(id) ?? id);
     return others.length ? `Also told in ${others.join(", ")}` : undefined;
   };
-  const dated = Math.max(0, toPixel(scale, lane.firstDated));
 
   return (
     <div className={styles.band} style={{ height: bandHeight(lane, ranks) }}>
@@ -80,15 +79,13 @@ export function TimelineBand({ lane, merged, traditionNames, scale, visible, fil
         );
       })}
       {lane.prologue && scale.view.start < lane.prologue.end && <div className={styles.prologue} style={{ ...rangeBox(scale, lane.prologue).style, top: 0 }} />}
-      {/* The line breaks where the prologue ends, since what follows is not a length of time. */}
-      {lane.prologue && <div className={styles.baseline} style={{ ...rangeBox(scale, lane.prologue).style, top: BAND_LINE }} />}
-      {!branch && <div className={styles.baseline} style={{ left: dated, top: BAND_LINE }} />}
-      {branch && captionEnd > CAPTION_MIN && (
-        <p className={styles.caption} style={{ left: CAPTION_LEFT, maxWidth: captionEnd }} data-tip={branch.link.note}>{branch.link.label}</p>
+      {!branch && <Baseline lane={lane} scale={scale} top={BAND_LINE} dawnAt={dawnAt} />}
+      {branch && captionWidth > CAPTION_MIN && (
+        <p className={styles.caption} style={{ left: captionLeft, maxWidth: captionWidth }} data-tip={branch.link.note}>{branch.link.label}</p>
       )}
 
       {markers.map((marker) => onScreen(scale, marker.x) && (
-        <EventMarker key={marker.points[0].event.id} marker={marker} y={BAND_LINE} teller={tellerOf(marker.points.map(({ event }) => event))} also={alsoIn(marker.points[0].event)} selectedId={selectedId} onSelect={onSelect} onZoomTo={onZoomTo} />
+        <EventMarker key={marker.points[0].event.id} marker={marker} dawn={marker.points[0] === lane.dawn} y={BAND_LINE} teller={tellerOf(marker.points.map(({ event }) => event))} also={alsoIn(marker.points[0].event)} selectedId={selectedId} onSelect={onSelect} onZoomTo={onZoomTo} />
       ))}
       {fitSpans(shown.spans, rank, spanRows).map(({ span, row }) => (
         <SpanBar key={span.event.id} span={span} scale={scale} top={MARKER_ROW + row * SPAN_ROW} slim teller={tellerOf([span.event])} also={alsoIn(span.event)} selected={span.event.id === selectedId} onSelect={onSelect} />

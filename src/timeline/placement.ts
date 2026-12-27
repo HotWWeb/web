@@ -30,12 +30,14 @@ export interface Lane {
   range: Range;
   /** The stretch that holds its undated openings, in story order. Closed bands all share one. */
   prologue: Range | null;
-  /** Where its dated events begin. The gap after the prologue stands for no length of time. */
+  /** Its story of the beginning, if it has one. */
+  dawn: PlacedPoint | null;
+  /** Where its dated events begin. */
   firstDated: number;
 }
 
 const PROLOGUE_YEARS = 600;
-/** Openings all start here, so that stories of the beginning line up. */
+/** Every story of the beginning is placed here, so that they line up. */
 const PROLOGUE_MARGIN = 80;
 const EPILOGUE_YEARS = 10;
 
@@ -57,7 +59,7 @@ export function sharedPrologue(events: TimelineEvent[]): Range {
  * Events that share a range are spread evenly, so they separate when zoomed in.
  * An event whose dates contradict the story order keeps its dates and does not move the others.
  */
-function placePoints(events: TimelineEvent[], prologue: Range, lastDated: number): PlacedPoint[] {
+function placePoints(events: TimelineEvent[], prologue: Range, lastDated: number, beginning?: string): PlacedPoint[] {
   const windows = events.map((event) => ({ event, dated: datedRange(event), start: 0, end: 0, inOrder: true }));
 
   let earliest = prologue.start;
@@ -83,9 +85,9 @@ function placePoints(events: TimelineEvent[], prologue: Range, lastDated: number
   for (const { end } of ordered) waitingAtEnd.set(end, (waitingAtEnd.get(end) ?? 0) + 1);
 
   let previous = -Infinity;
-  return windows.map(({ event, start, end, inOrder }, i) => {
+  return windows.map(({ event, start, end, inOrder }) => {
     if (!inOrder) return { event, position: (start + end) / 2 };
-    if (i === 0 && firstDatedIndex !== 0) {
+    if (event.id === beginning) {
       waitingAtEnd.set(end, waitingAtEnd.get(end)! - 1);
       previous = start + PROLOGUE_MARGIN;
       return { event, position: previous };
@@ -118,7 +120,7 @@ function placeEras(eras: Era[], points: PlacedPoint[], spans: PlacedSpan[], rang
 }
 
 /** Expects events as the tradition tells them, and the prologue it shares with others, if it does. */
-export function buildLane(tradition: string, allEvents: TimelineEvent[], allEras: Era[], shared?: Range): Lane | null {
+export function buildLane(tradition: string, allEvents: TimelineEvent[], allEras: Era[], shared?: Range, beginning?: string): Lane | null {
   const events = allEvents.filter((event) => event.traditions.includes(tradition)).sort(byStoryOrder);
   const dated = events.map(datedRange).filter((range) => range !== null);
   if (!dated.length) return null;
@@ -126,7 +128,7 @@ export function buildLane(tradition: string, allEvents: TimelineEvent[], allEras
   const firstDated = Math.min(...dated.map((range) => range.start));
   const prologue = shared ?? sharedPrologue(events);
   const lastDated = Math.max(...dated.map((range) => range.end));
-  const points = placePoints(events.filter((event) => event.kind === "point"), prologue, lastDated);
+  const points = placePoints(events.filter((event) => event.kind === "point"), prologue, lastDated, beginning);
   const spans = events.flatMap((event) => {
     const range = event.kind === "span" ? datedRange(event) : null;
     return range ? [{ event, ...range }] : [];
@@ -145,6 +147,7 @@ export function buildLane(tradition: string, allEvents: TimelineEvent[], allEras
     eras: placeEras(allEras.filter((era) => era.tradition === tradition), points, spans, range, prologue),
     range,
     prologue: hasPrologue ? prologue : null,
+    dawn: points.find(({ event }) => event.id === beginning) ?? null,
     firstDated,
   };
 }
