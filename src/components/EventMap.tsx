@@ -4,8 +4,10 @@ import type { FeatureCollection } from "geojson";
 import mapboxgl, { type GeoJSONSource, type Map as MapboxMap } from "mapbox-gl";
 import "mapbox-gl/dist/mapbox-gl.css";
 import { useEffect, useMemo, useRef, useState } from "react";
+import type { FollowedJourney } from "@/timeline/journeys";
 import { boundsOf, eventPlaces, type PlaceEvents, type Point } from "@/timeline/map";
 import type { Place, TimelineEvent } from "@/timeline/types";
+import { addJourneyLayers, drawJourneys, JOURNEY_TARGETS } from "./journeyLayers";
 import styles from "./EventMap.module.css";
 
 const TOKEN = process.env.NEXT_PUBLIC_MAPBOX_ACCESS_TOKEN;
@@ -25,26 +27,32 @@ interface Props {
   selectedEvent?: TimelineEvent;
   selectedPlaceId: string | null;
   onSelectPlace: (id: string) => void;
+  journeys: FollowedJourney[];
+  selectedJourneyId: string | null;
+  onSelectJourney: (id: string) => void;
 }
 
 /** Mapbox cannot read CSS variables, so this resolves them to plain colours. */
 function readColours(container: HTMLElement) {
   const probe = container.appendChild(document.createElement("i"));
-  const read = (variable: string, tradition = "") => {
-    probe.dataset.tradition = tradition;
+  const read = (variable: string, data: { tradition?: string; person?: string } = {}) => {
+    probe.dataset.tradition = data.tradition ?? "";
+    probe.dataset.person = data.person ?? "";
     probe.style.color = `var(${variable})`;
     return getComputedStyle(probe).color;
+  };
+  const readTone = (data: Parameters<typeof read>[1]) => {
+    container.append(probe);
+    const colour = read("--tone", data);
+    probe.remove();
+    return colour;
   };
   const colours = {
     ink: read("--ink"),
     background: read("--bg"),
     shared: read("--tone"),
-    tradition: (id: string) => {
-      container.append(probe);
-      const colour = read("--tone", id);
-      probe.remove();
-      return colour;
-    },
+    tradition: (id: string) => readTone({ tradition: id }),
+    person: (slot: number) => readTone({ person: String(slot) }),
   };
   probe.remove();
   return colours;
@@ -95,6 +103,7 @@ function addLayers(map: MapboxMap, { ink, background }: ReturnType<typeof readCo
     layout: { "text-field": ["get", "name"], "text-size": 14, "text-font": FONT, "text-anchor": "left", "text-offset": [1.2, 0], "text-justify": "left", "text-optional": true },
     paint: { "text-color": ink, "text-halo-color": background, "text-halo-width": 1.5 },
   });
+  addJourneyLayers(map, { ink, background, font: FONT });
   // Names every chosen place, including those merged into a cluster. Neighbours move aside to make room.
   map.addLayer({
     id: "selection-names", type: "symbol", source: "selection",
@@ -116,13 +125,17 @@ function frame(map: MapboxMap | null, points: Point[], maxZoom: number) {
   const bounds = boundsOf(points);
   if (!map || !bounds) return;
   const { clientWidth, clientHeight } = map.getContainer();
-  map.fitBounds(bounds, { padding: Math.min(70, clientWidth * 0.15, clientHeight * 0.15), maxZoom, duration: 700 });
+  // Names sit beside their places, so the sides need more room.
+  const x = Math.min(130, clientWidth * 0.15);
+  const y = Math.min(70, clientHeight * 0.15);
+  map.fitBounds(bounds, { padding: { left: x, right: x, top: y, bottom: y }, maxZoom, duration: 700 });
 }
 
-export default function EventMap({ groups, places, framePlaces, selectedEvent, selectedPlaceId, onSelectPlace }: Props) {
+export default function EventMap({ groups, places, framePlaces, selectedEvent, selectedPlaceId, onSelectPlace, journeys, selectedJourneyId, onSelectJourney }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapboxMap | null>(null);
   const selectPlace = useRef(onSelectPlace);
+  const selectJourney = useRef(onSelectJourney);
   /** Counts style loads. A new style starts empty, so its layers and data are added again. */
   const [styleLoads, setStyleLoads] = useState(0);
   const [problem, setProblem] = useState<string | null>(() =>
@@ -131,7 +144,8 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
 
   useEffect(() => {
     selectPlace.current = onSelectPlace;
-  }, [onSelectPlace]);
+    selectJourney.current = onSelectJourney;
+  }, [onSelectPlace, onSelectJourney]);
 
   useEffect(() => {
     if (!TOKEN || !container.current || !mapboxgl.supported()) return;
@@ -167,7 +181,11 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
         frame(map, leaves.flatMap(({ geometry }) => (geometry.type === "Point" ? [geometry.coordinates as Point] : [])), 15);
       });
     });
-    for (const layer of ["places", "clusters"]) {
+    map.on("click", JOURNEY_TARGETS, ({ features }) => {
+      const id = features?.[0]?.properties?.journey;
+      if (id) selectJourney.current(id);
+    });
+    for (const layer of ["places", "clusters", ...JOURNEY_TARGETS]) {
       map.on("mouseenter", layer, () => { map.getCanvas().style.cursor = "pointer"; });
       map.on("mouseleave", layer, () => { map.getCanvas().style.cursor = ""; });
     }
@@ -200,6 +218,11 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
       }),
     });
   }, [groups, styleLoads]);
+
+  useEffect(() => {
+    if (!mapRef.current || !container.current || !styleLoads) return;
+    drawJourneys(mapRef.current, journeys, places, selectedJourneyId, readColours(container.current).person);
+  }, [journeys, places, selectedJourneyId, styleLoads]);
 
   const selectedPlaces = useMemo(() => {
     if (selectedEvent) return eventPlaces(selectedEvent, places);

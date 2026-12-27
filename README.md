@@ -1,6 +1,6 @@
 # History of the World
 
-An interactive timeline of the world's religions and beliefs, built with Next.js. It starts with Catholicism, from Creation to the early Church.
+An interactive timeline and map of the world's religions and beliefs, built with Next.js. It starts with Catholicism, from Creation to the early Church, and follows the journeys of its key people.
 
 ## Run it
 
@@ -31,7 +31,7 @@ The map needs a Mapbox public token. Copy `.env.example` to `.env.local` and add
 | `src/components/` | The interface |
 | `src/app/` | The page and global styles |
 
-`src/timeline/placement.ts` decides where each event sits on the shared scale. `src/timeline/layout.ts` decides what fits on screen at the current zoom.
+`src/timeline/placement.ts` decides where each event sits on the shared scale. `src/timeline/layout.ts` decides what fits on screen at the current zoom. `src/timeline/journeys.ts` works out whose journeys to show, and `src/components/journeyLayers.ts` draws them on the map.
 
 `src/components/EventMap.tsx` is the only file that uses Mapbox.
 

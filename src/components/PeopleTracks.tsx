@@ -1,0 +1,70 @@
+import { formatDate } from "@/timeline/dates";
+import type { FollowedJourney } from "@/timeline/journeys";
+import { stackSpans, toPixel, type Scale } from "@/timeline/layout";
+import type { Journey, Person } from "@/timeline/types";
+import { BASIS_NOTES } from "./notes";
+import styles from "./Timeline.module.css";
+
+const NAME_ROW = 28;
+const BAR_ROW = 28;
+const PADDING = 8;
+const MIN_BAR = 10;
+
+/** One followed person's journeys, stacked where their years overlap. */
+export interface Track {
+  person: Person;
+  slot: number;
+  rows: FollowedJourney[][];
+}
+
+export const buildTrack = (person: Person, slot: number, journeys: FollowedJourney[]): Track => ({
+  person,
+  slot,
+  rows: stackSpans(journeys.filter(({ journey }) => journey.people.includes(person.id)).sort((a, b) => a.start - b.start)),
+});
+
+const trackHeight = ({ rows }: Track) => NAME_ROW + rows.length * BAR_ROW + PADDING;
+
+export const tracksHeight = (tracks: Track[]) => tracks.reduce((sum, track) => sum + trackHeight(track), 0);
+
+interface Props {
+  tracks: Track[];
+  scale: Scale;
+  selectedId: string | null;
+  onSelect: (journey: Journey) => void;
+}
+
+/** The followed people's journeys, on the same scale as the events above them. */
+export function PeopleTracks({ tracks, scale, selectedId, onSelect }: Props) {
+  return tracks.map((track) => (
+    <section key={track.person.id} className={styles.track} data-person={track.slot} style={{ height: trackHeight(track) }} aria-label={`Journeys of ${track.person.name}`}>
+      <h3>{track.person.name}</h3>
+      {track.rows.flatMap((row, i) =>
+        row.map(({ journey, start, end }) => {
+          const from = toPixel(scale, start);
+          const to = Math.max(toPixel(scale, end), from + MIN_BAR);
+          if (to < 0 || from > scale.width) return null;
+          // Kept inside the view, so the title stays readable on a bar that runs past the edge.
+          const left = Math.max(from, -4);
+          const width = Math.min(to, scale.width + 4) - left;
+          const text = `${journey.title}, ${formatDate(journey.date)}. ${BASIS_NOTES[journey.basis].name}`;
+          return (
+            <button
+              key={journey.id}
+              type="button"
+              className={styles.journey}
+              data-basis={journey.basis}
+              data-selected={journey.id === selectedId}
+              data-tip={text}
+              aria-label={text}
+              style={{ left, width, top: NAME_ROW + i * BAR_ROW }}
+              onClick={() => onSelect(journey)}
+            >
+              {width > 40 && journey.title}
+            </button>
+          );
+        }),
+      )}
+    </section>
+  ));
+}

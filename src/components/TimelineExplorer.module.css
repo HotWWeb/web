@@ -59,6 +59,10 @@
   outline-color: currentColor;
 }
 
+.filters button[aria-expanded="true"] {
+  border-color: var(--ink);
+}
+
 .main {
   flex: 1;
   min-height: 0;
@@ -160,6 +164,10 @@
   .years,
   .key {
     padding-inline: 16px;
+  }
+
+  .key[data-following="true"] {
+    display: none;
   }
 
   .key li:last-child {

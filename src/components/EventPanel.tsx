@@ -1,20 +1,8 @@
 import { useEffect, useRef } from "react";
 import { formatDate } from "@/timeline/dates";
-import type { DatePrecision, LocationCertainty, TimelineEvent } from "@/timeline/types";
+import type { TimelineEvent } from "@/timeline/types";
+import { CERTAINTY_NOTES, PRECISION_NOTES } from "./notes";
 import styles from "./EventPanel.module.css";
-
-const PRECISION_NOTES: Record<DatePrecision, string> = {
-  exact: "Well-attested date",
-  approximate: "Approximate date",
-  traditional: "Traditional date, resting on scripture or religious tradition without firm outside evidence",
-  undated: "No agreed date, so it is placed by its order in the story",
-};
-
-const CERTAINTY_NOTES: Record<LocationCertainty, string> = {
-  known: "known site",
-  traditional: "traditional or disputed site",
-  approximate: "approximate area",
-};
 
 interface Props {
   event: TimelineEvent;

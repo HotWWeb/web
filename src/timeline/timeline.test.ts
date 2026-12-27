@@ -2,11 +2,12 @@ import assert from "node:assert/strict";
 import { test } from "node:test";
 import { formatDate, positionToYear, yearToPosition } from "./dates.ts";
 import { NO_FILTERS, filterEvents } from "./filter.ts";
+import { BASES, followedJourneys, journeyLegs, MAX_FOLLOWED, toggleFollowed, visitedPlaces } from "./journeys.ts";
 import { buildTicks, clampView, clusterPoints, placeLabels, stackSpans, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
 import { boundsOf, eventPlaces, groupByPlace } from "./map.ts";
 import { buildLane } from "./placement.ts";
-import type { EventDate, TimelineEvent } from "./types.ts";
+import type { EventDate, Journey, TimelineEvent } from "./types.ts";
 
 const data = loadTimeline();
 
@@ -124,4 +125,35 @@ test("events are grouped by place once, while a route keeps every stop", () => {
   assert.deepEqual(eventPlaces(journey, places).map(({ id }) => id), ["a", "b", "a"]);
   assert.deepEqual(boundsOf([[20, 1], [10, 5]]), [[10, 1], [20, 5]]);
   assert.equal(boundsOf([]), null);
+});
+
+test("people keep their colour as others come and go, up to the limit", () => {
+  const all = ["a", "b", "c", "d"].reduce(toggleFollowed, []);
+  assert.deepEqual(all.map(({ id }) => id), ["a", "b", "c"]);
+  assert.equal(all.length, MAX_FOLLOWED);
+  const swapped = toggleFollowed(toggleFollowed(all, "a"), "d");
+  assert.deepEqual(swapped, [{ id: "b", slot: 1 }, { id: "c", slot: 2 }, { id: "d", slot: 0 }]);
+});
+
+test("a shared journey is followed once, and the basis filter hides the rest", () => {
+  const followed = [{ id: "paul", slot: 0 }, { id: "barnabas", slot: 1 }];
+  const all = followedJourneys(data.journeys, followed, new Set(BASES));
+  assert.equal(new Set(all.map(({ journey }) => journey.id)).size, all.length);
+  assert.equal(all.find(({ journey }) => journey.id === "paul-first-journey")?.slot, 0);
+  assert.ok(all.some(({ journey, slot }) => journey.id === "barnabas-to-antioch" && slot === 1));
+  assert.ok(followedJourneys(data.journeys, followed, new Set(["later"])).every(({ journey }) => journey.basis === "later"));
+});
+
+test("legs from an assumed start are marked, and repeat visits share one place", () => {
+  const places = new Map(["a", "b"].map((id, i) => [id, { id, name: id, lat: i, lng: i }]));
+  const stop = (place: string, assumed = false) => ({ place, assumed, certainty: "known" as const, summary: "" });
+  const journey = { stops: [stop("a", true), stop("b"), stop("b"), stop("a")] } as Journey;
+  assert.deepEqual(journeyLegs(journey, places).map(({ from, to, assumed }) => [from.id, to.id, assumed]), [["a", "b", true], ["b", "a", false]]);
+  assert.deepEqual(visitedPlaces(journey, places).map(({ place, visits, assumed }) => [place.id, visits, assumed]), [["a", [1, 4], false], ["b", [2, 3], false]]);
+});
+
+test("everyone has a journey to follow, and links to events and journeys cannot be confused", () => {
+  for (const { id } of data.people) assert.ok(data.journeys.some(({ people }) => people.includes(id)), id);
+  const events = new Set(data.events.map(({ id }) => id));
+  assert.deepEqual(data.journeys.filter(({ id }) => events.has(id)), []);
 });
