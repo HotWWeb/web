@@ -74,5 +74,25 @@
   {
     "id": "japan",
     "name": "Japan"
+  },
+  {
+    "id": "korea",
+    "name": "Korea"
+  },
+  {
+    "id": "southeast-asia",
+    "name": "Southeast Asia"
+  },
+  {
+    "id": "himalayas",
+    "name": "Bhutan and the Himalayas"
+  },
+  {
+    "id": "europe",
+    "name": "Western and northern Europe"
+  },
+  {
+    "id": "americas",
+    "name": "The Americas"
   }
 ]

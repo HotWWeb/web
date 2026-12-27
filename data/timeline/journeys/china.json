@@ -1380,7 +1380,8 @@
     },
     "sequence": 190,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "an-shigao",
     "stops": [
@@ -1431,7 +1432,8 @@
     },
     "sequence": 200,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "stops": [
       {
@@ -1496,7 +1498,8 @@
     },
     "sequence": 210,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "stops": [
       {
@@ -1564,7 +1567,8 @@
     },
     "sequence": 220,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "huiyuan-pure-land-vow",
     "stops": [
@@ -1634,7 +1638,8 @@
     },
     "sequence": 230,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "stops": [
       {
@@ -1698,7 +1703,8 @@
     },
     "sequence": 240,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "kumarajiva-in-changan",
     "stops": [
@@ -1771,7 +1777,8 @@
     },
     "sequence": 250,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "faxian-pilgrimage",
     "stops": [
@@ -2064,7 +2071,8 @@
     },
     "sequence": 260,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "faxian-pilgrimage",
     "stops": [
@@ -2169,7 +2177,8 @@
     },
     "sequence": 270,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "bodhidharma",
     "conflictsWith": [
@@ -2232,7 +2241,8 @@
     },
     "sequence": 280,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "bodhidharma",
     "conflictsWith": [
@@ -2292,7 +2302,8 @@
     },
     "sequence": 290,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "zhiyi-at-tiantai",
     "stops": [
@@ -2410,7 +2421,8 @@
     },
     "sequence": 300,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "xuanzang-pilgrimage",
     "stops": [
@@ -2651,7 +2663,8 @@
     },
     "sequence": 310,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "xuanzang-pilgrimage",
     "stops": [
@@ -2839,7 +2852,8 @@
     },
     "sequence": 320,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "huineng-sixth-patriarch",
     "stops": [
@@ -2906,7 +2920,8 @@
     },
     "sequence": 330,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "stops": [
       {
@@ -2949,7 +2964,8 @@
     },
     "sequence": 340,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "yijing-returns",
     "stops": [
@@ -3076,7 +3092,8 @@
     },
     "sequence": 350,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "stops": [
       {
@@ -3193,7 +3210,8 @@
     },
     "sequence": 360,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "jianzhen-reaches-japan",
     "stops": [
@@ -3298,7 +3316,8 @@
     },
     "sequence": 370,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "event": "phagpa-imperial-preceptor",
     "stops": [
