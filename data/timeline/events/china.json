@@ -2099,7 +2099,7 @@
       "start": 142,
       "end": 142
     },
-    "sequence": 690,
+    "sequence": 11420,
     "era": "china-qin-han",
     "region": "south-china",
     "place": "Mount Heming, Sichuan",
@@ -2133,7 +2133,7 @@
       "start": 148,
       "end": 170
     },
-    "sequence": 700,
+    "sequence": 11480,
     "era": "china-qin-han",
     "region": "north-china",
     "place": "Luoyang",
@@ -2163,7 +2163,7 @@
       "start": 165,
       "end": 166
     },
-    "sequence": 710,
+    "sequence": 11650,
     "era": "china-qin-han",
     "region": "north-china",
     "place": "Laozi's birthplace and Luoyang",
@@ -2197,7 +2197,7 @@
       "start": 175,
       "end": 183
     },
-    "sequence": 720,
+    "sequence": 11750,
     "era": "china-qin-han",
     "region": "north-china",
     "place": "Luoyang",
@@ -2227,7 +2227,7 @@
       "start": 178,
       "end": 189
     },
-    "sequence": 730,
+    "sequence": 11780,
     "era": "china-qin-han",
     "region": "north-china",
     "place": "Luoyang",
@@ -2257,7 +2257,7 @@
       "start": 184,
       "end": 184
     },
-    "sequence": 740,
+    "sequence": 11840,
     "era": "china-qin-han",
     "region": "north-china",
     "place": "Julu",
@@ -2287,7 +2287,7 @@
       "start": 215,
       "end": 215
     },
-    "sequence": 750,
+    "sequence": 12150,
     "era": "china-qin-han",
     "region": "north-china",
     "place": "Hanzhong",
@@ -2317,7 +2317,7 @@
       "start": 220,
       "end": 280
     },
-    "sequence": 760,
+    "sequence": 12200,
     "era": "china-division",
     "region": "north-china",
     "place": "Luoyang, Chengdu and Nanjing",
@@ -2355,7 +2355,7 @@
       "start": 240,
       "end": 249
     },
-    "sequence": 770,
+    "sequence": 12400,
     "era": "china-division",
     "region": "north-china",
     "place": "Luoyang",
@@ -2385,7 +2385,7 @@
       "start": 247,
       "end": 247
     },
-    "sequence": 780,
+    "sequence": 12470,
     "era": "china-division",
     "region": "south-china",
     "place": "Jianye, now Nanjing",
@@ -2415,7 +2415,7 @@
       "start": 260,
       "end": 260
     },
-    "sequence": 790,
+    "sequence": 12600,
     "era": "china-division",
     "region": "western-regions",
     "place": "Khotan",
@@ -2449,7 +2449,7 @@
       "start": 266,
       "end": 316
     },
-    "sequence": 800,
+    "sequence": 12660,
     "era": "china-division",
     "region": "north-china",
     "place": "Luoyang",
@@ -2480,7 +2480,7 @@
       "start": 286,
       "end": 286
     },
-    "sequence": 810,
+    "sequence": 12860,
     "era": "china-division",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -2510,7 +2510,7 @@
       "start": 304,
       "end": 439
     },
-    "sequence": 820,
+    "sequence": 13040,
     "era": "china-division",
     "region": "north-china",
     "place": "North China",
@@ -2534,7 +2534,7 @@
       "start": 311,
       "end": 312
     },
-    "sequence": 830,
+    "sequence": 13110,
     "era": "china-division",
     "region": "north-china",
     "place": "Xiangguo, now Xingtai",
@@ -2564,7 +2564,7 @@
       "start": 317,
       "end": 420
     },
-    "sequence": 840,
+    "sequence": 13170,
     "era": "china-division",
     "region": "south-china",
     "place": "Jiankang, now Nanjing",
@@ -2594,7 +2594,7 @@
       "start": 317,
       "end": 330
     },
-    "sequence": 850,
+    "sequence": 13171,
     "era": "china-division",
     "region": "south-china",
     "place": "Jurong, near Nanjing",
@@ -2624,7 +2624,7 @@
       "start": 364,
       "end": 370
     },
-    "sequence": 860,
+    "sequence": 13640,
     "era": "china-division",
     "region": "south-china",
     "place": "Mount Mao",
@@ -2654,7 +2654,7 @@
       "start": 366,
       "end": 366
     },
-    "sequence": 870,
+    "sequence": 13660,
     "era": "china-division",
     "region": "western-regions",
     "place": "Mogao Caves, Dunhuang",
@@ -2688,7 +2688,7 @@
       "start": 386,
       "end": 581
     },
-    "sequence": 880,
+    "sequence": 13860,
     "era": "china-division",
     "region": "north-china",
     "place": "Datong, Luoyang and other capitals",
@@ -2723,7 +2723,7 @@
       "start": 397,
       "end": 402
     },
-    "sequence": 890,
+    "sequence": 13970,
     "era": "china-division",
     "region": "south-china",
     "place": "Near Nanjing",
@@ -2753,7 +2753,7 @@
       "start": 399,
       "end": 412
     },
-    "sequence": 900,
+    "sequence": 13990,
     "era": "china-division",
     "region": "india",
     "place": "India and Sri Lanka",
@@ -2801,7 +2801,7 @@
       "start": 401,
       "end": 402
     },
-    "sequence": 910,
+    "sequence": 14010,
     "era": "china-division",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -2832,7 +2832,7 @@
       "start": 402,
       "end": 402
     },
-    "sequence": 920,
+    "sequence": 14020,
     "era": "china-division",
     "region": "south-china",
     "place": "Donglin Temple, Mount Lu",
@@ -2862,7 +2862,7 @@
       "start": 404,
       "end": 404
     },
-    "sequence": 930,
+    "sequence": 14040,
     "era": "china-division",
     "region": "south-china",
     "place": "Mount Lu",
@@ -2892,7 +2892,7 @@
       "start": 420,
       "end": 589
     },
-    "sequence": 940,
+    "sequence": 14200,
     "era": "china-division",
     "region": "south-china",
     "place": "Jiankang, now Nanjing",
@@ -2922,7 +2922,7 @@
       "start": 424,
       "end": 442
     },
-    "sequence": 950,
+    "sequence": 14240,
     "era": "china-division",
     "region": "north-china",
     "place": "Pingcheng, now Datong",
@@ -2952,7 +2952,7 @@
       "start": 446,
       "end": 446
     },
-    "sequence": 960,
+    "sequence": 14460,
     "era": "china-division",
     "region": "north-china",
     "place": "Northern Wei lands",
@@ -2982,7 +2982,7 @@
       "start": 460,
       "end": 465
     },
-    "sequence": 970,
+    "sequence": 14600,
     "era": "china-division",
     "region": "north-china",
     "place": "Yungang, near Datong",
@@ -3016,7 +3016,7 @@
       "start": 471,
       "end": 471
     },
-    "sequence": 980,
+    "sequence": 14710,
     "era": "china-division",
     "region": "south-china",
     "place": "Jiankang, now Nanjing",
@@ -3046,7 +3046,7 @@
       "start": 492,
       "end": 492
     },
-    "sequence": 990,
+    "sequence": 14920,
     "era": "china-division",
     "region": "south-china",
     "place": "Mount Mao",
@@ -3076,7 +3076,7 @@
       "start": 493,
       "end": 495
     },
-    "sequence": 1000,
+    "sequence": 14930,
     "era": "china-division",
     "region": "north-china",
     "place": "Longmen, near Luoyang",
@@ -3110,7 +3110,7 @@
       "start": 495,
       "end": 496
     },
-    "sequence": 1010,
+    "sequence": 14950,
     "era": "china-division",
     "region": "north-china",
     "place": "Mount Song",
@@ -3140,7 +3140,7 @@
       "start": 516,
       "end": 516
     },
-    "sequence": 1020,
+    "sequence": 15160,
     "era": "china-division",
     "region": "north-china",
     "place": "Yongning Temple, Luoyang",
@@ -3170,7 +3170,7 @@
       "start": 520,
       "end": 527
     },
-    "sequence": 1030,
+    "sequence": 15200,
     "era": "china-division",
     "region": "north-china",
     "place": "Shaolin Temple",
@@ -3205,7 +3205,7 @@
       "start": 527,
       "end": 527
     },
-    "sequence": 1040,
+    "sequence": 15270,
     "era": "china-division",
     "region": "south-china",
     "place": "Tongtai Temple, Nanjing",
@@ -3235,7 +3235,7 @@
       "start": 574,
       "end": 577
     },
-    "sequence": 1050,
+    "sequence": 15740,
     "era": "china-division",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -3269,7 +3269,7 @@
       "start": 575,
       "end": 575
     },
-    "sequence": 1060,
+    "sequence": 15750,
     "era": "china-division",
     "region": "south-china",
     "place": "Mount Tiantai",
@@ -3299,7 +3299,7 @@
       "start": 581,
       "end": 618
     },
-    "sequence": 1070,
+    "sequence": 15810,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Daxing, now Xi'an",
@@ -3329,7 +3329,7 @@
       "start": 601,
       "end": 604
     },
-    "sequence": 1080,
+    "sequence": 16010,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Daxing, now Xi'an",
@@ -3359,7 +3359,7 @@
       "start": 618,
       "end": 907
     },
-    "sequence": 1090,
+    "sequence": 16180,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -3390,7 +3390,7 @@
       "start": 629,
       "end": 645
     },
-    "sequence": 1100,
+    "sequence": 16290,
     "era": "china-sui-tang",
     "region": "india",
     "place": "Central Asia and India",
@@ -3446,7 +3446,7 @@
       "start": 635,
       "end": 635
     },
-    "sequence": 1110,
+    "sequence": 16350,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -3476,7 +3476,7 @@
       "start": 641,
       "end": 641
     },
-    "sequence": 1120,
+    "sequence": 16410,
     "era": "china-sui-tang",
     "region": "tibet",
     "place": "Lhasa",
@@ -3506,7 +3506,7 @@
       "start": 645,
       "end": 681
     },
-    "sequence": 1130,
+    "sequence": 16450,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -3536,7 +3536,7 @@
       "start": 651,
       "end": 651
     },
-    "sequence": 1140,
+    "sequence": 16510,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -3567,7 +3567,7 @@
       "start": 653,
       "end": 653
     },
-    "sequence": 1150,
+    "sequence": 16530,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -3597,7 +3597,7 @@
       "start": 661,
       "end": 677
     },
-    "sequence": 1160,
+    "sequence": 16610,
     "era": "china-sui-tang",
     "region": "south-china",
     "place": "Huangmei and Caoxi",
@@ -3633,7 +3633,7 @@
       "start": 666,
       "end": 666
     },
-    "sequence": 1170,
+    "sequence": 16660,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Mount Tai and Laozi's birthplace",
@@ -3668,7 +3668,7 @@
       "start": 690,
       "end": 705
     },
-    "sequence": 1180,
+    "sequence": 16900,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Luoyang",
@@ -3698,7 +3698,7 @@
       "start": 690,
       "end": 712
     },
-    "sequence": 1190,
+    "sequence": 16901,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Luoyang and Chang'an",
@@ -3732,7 +3732,7 @@
       "start": 695,
       "end": 695
     },
-    "sequence": 1200,
+    "sequence": 16950,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Luoyang",
@@ -3762,7 +3762,7 @@
       "start": 716,
       "end": 720
     },
-    "sequence": 1210,
+    "sequence": 17160,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Chang'an and Luoyang",
@@ -3796,7 +3796,7 @@
       "start": 741,
       "end": 741
     },
-    "sequence": 1220,
+    "sequence": 17410,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -3826,7 +3826,7 @@
       "start": 753,
       "end": 754
     },
-    "sequence": 1230,
+    "sequence": 17530,
     "era": "china-sui-tang",
     "region": "japan",
     "place": "Nara",
@@ -3861,7 +3861,7 @@
       "start": 755,
       "end": 763
     },
-    "sequence": 1240,
+    "sequence": 17550,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Fanyang to Chang'an",
@@ -3900,7 +3900,7 @@
       "start": 768,
       "end": 771
     },
-    "sequence": 1250,
+    "sequence": 17680,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -3930,7 +3930,7 @@
       "start": 780,
       "end": 814
     },
-    "sequence": 1260,
+    "sequence": 17800,
     "era": "china-sui-tang",
     "region": "south-china",
     "place": "Mount Baizhang, Jiangxi",
@@ -3961,7 +3961,7 @@
       "start": 781,
       "end": 781
     },
-    "sequence": 1270,
+    "sequence": 17810,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -3991,7 +3991,7 @@
       "start": 819,
       "end": 819
     },
-    "sequence": 1280,
+    "sequence": 18190,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Famen Temple and Chang'an",
@@ -4026,7 +4026,7 @@
       "start": 845,
       "end": 845
     },
-    "sequence": 1290,
+    "sequence": 18450,
     "era": "china-sui-tang",
     "region": "north-china",
     "place": "Chang'an, now Xi'an",
@@ -4056,7 +4056,7 @@
       "start": 868,
       "end": 868
     },
-    "sequence": 1300,
+    "sequence": 18680,
     "era": "china-sui-tang",
     "region": "western-regions",
     "place": "Found at Dunhuang",
@@ -4087,7 +4087,7 @@
       "start": 878,
       "end": 879
     },
-    "sequence": 1310,
+    "sequence": 18780,
     "era": "china-sui-tang",
     "region": "south-china",
     "place": "Guangzhou",
@@ -4118,7 +4118,7 @@
       "start": 907,
       "end": 960
     },
-    "sequence": 1320,
+    "sequence": 19070,
     "era": "china-song",
     "region": "north-china",
     "place": "Kaifeng and regional courts",
@@ -4149,7 +4149,7 @@
       "start": 916,
       "end": 1125
     },
-    "sequence": 1330,
+    "sequence": 19160,
     "era": "china-song",
     "region": "mongolia-manchuria",
     "place": "Shangjing, Inner Mongolia",
@@ -4180,7 +4180,7 @@
       "start": 955,
       "end": 955
     },
-    "sequence": 1340,
+    "sequence": 19550,
     "era": "china-song",
     "region": "north-china",
     "place": "Kaifeng",
@@ -4210,7 +4210,7 @@
       "start": 960,
       "end": 1127
     },
-    "sequence": 1350,
+    "sequence": 19600,
     "era": "china-song",
     "region": "north-china",
     "place": "Kaifeng",
@@ -4240,7 +4240,7 @@
       "start": 971,
       "end": 983
     },
-    "sequence": 1360,
+    "sequence": 19710,
     "era": "china-song",
     "region": "south-china",
     "place": "Chengdu",
@@ -4270,7 +4270,7 @@
       "start": 1008,
       "end": 1008
     },
-    "sequence": 1370,
+    "sequence": 20080,
     "era": "china-song",
     "region": "north-china",
     "place": "Kaifeng and Mount Tai",
@@ -4306,7 +4306,7 @@
       "start": 1009,
       "end": 1010
     },
-    "sequence": 1380,
+    "sequence": 20090,
     "era": "china-song",
     "region": "south-china",
     "place": "Quanzhou",
@@ -4336,7 +4336,7 @@
       "start": 1019,
       "end": 1019
     },
-    "sequence": 1390,
+    "sequence": 20190,
     "era": "china-song",
     "region": "north-china",
     "place": "Kaifeng",
@@ -4366,7 +4366,7 @@
       "start": 1038,
       "end": 1227
     },
-    "sequence": 1400,
+    "sequence": 20380,
     "era": "china-song",
     "region": "western-regions",
     "place": "Yinchuan",
@@ -4396,7 +4396,7 @@
       "start": 1060,
       "end": 1107
     },
-    "sequence": 1410,
+    "sequence": 20600,
     "era": "china-song",
     "region": "north-china",
     "place": "Luoyang",
@@ -4426,7 +4426,7 @@
       "start": 1115,
       "end": 1234
     },
-    "sequence": 1420,
+    "sequence": 21150,
     "era": "china-song",
     "region": "mongolia-manchuria",
     "place": "Shangjing, then Beijing",
@@ -4460,7 +4460,7 @@
       "start": 1117,
       "end": 1119
     },
-    "sequence": 1430,
+    "sequence": 21170,
     "era": "china-song",
     "region": "north-china",
     "place": "Kaifeng",
@@ -4494,7 +4494,7 @@
       "start": 1123,
       "end": 1123
     },
-    "sequence": 1440,
+    "sequence": 21230,
     "era": "china-song",
     "region": "south-china",
     "place": "Meizhou Island, Fujian",
@@ -4525,7 +4525,7 @@
       "start": 1127,
       "end": 1279
     },
-    "sequence": 1450,
+    "sequence": 21270,
     "era": "china-song",
     "region": "south-china",
     "place": "Lin'an, now Hangzhou",
@@ -4555,7 +4555,7 @@
       "start": 1127,
       "end": 1127
     },
-    "sequence": 1460,
+    "sequence": 21271,
     "era": "china-song",
     "region": "north-china",
     "place": "Kaifeng",
@@ -4585,7 +4585,7 @@
       "start": 1163,
       "end": 1163
     },
-    "sequence": 1470,
+    "sequence": 21630,
     "era": "china-song",
     "region": "north-china",
     "place": "Kaifeng",
@@ -4616,7 +4616,7 @@
       "start": 1167,
       "end": 1170
     },
-    "sequence": 1480,
+    "sequence": 21670,
     "era": "china-song",
     "region": "north-china",
     "place": "Ninghai, Shandong",
@@ -4646,7 +4646,7 @@
       "start": 1174,
       "end": 1252
     },
-    "sequence": 1490,
+    "sequence": 21740,
     "era": "china-song",
     "region": "south-china",
     "place": "Dazu, near Chongqing",
@@ -4676,7 +4676,7 @@
       "start": 1175,
       "end": 1175
     },
-    "sequence": 1500,
+    "sequence": 21750,
     "era": "china-song",
     "region": "south-china",
     "place": "Goose Lake Temple, Jiangxi",
@@ -4706,7 +4706,7 @@
       "start": 1190,
       "end": 1190
     },
-    "sequence": 1510,
+    "sequence": 21900,
     "era": "china-song",
     "region": "south-china",
     "place": "Zhangzhou",
@@ -4736,7 +4736,7 @@
       "start": 1196,
       "end": 1202
     },
-    "sequence": 1520,
+    "sequence": 21960,
     "era": "china-song",
     "region": "south-china",
     "place": "Lin'an, now Hangzhou",
@@ -4766,7 +4766,7 @@
       "start": 1222,
       "end": 1222
     },
-    "sequence": 1530,
+    "sequence": 22220,
     "era": "china-song",
     "region": "western-regions",
     "place": "Hindu Kush, Afghanistan",
@@ -4796,7 +4796,7 @@
       "start": 1241,
       "end": 1241
     },
-    "sequence": 1540,
+    "sequence": 22410,
     "era": "china-song",
     "region": "south-china",
     "place": "Lin'an, now Hangzhou",
@@ -4826,7 +4826,7 @@
       "start": 1258,
       "end": 1258
     },
-    "sequence": 1550,
+    "sequence": 22580,
     "era": "china-yuan",
     "region": "mongolia-manchuria",
     "place": "Kaiping, later Shangdu",
@@ -4856,7 +4856,7 @@
       "start": 1260,
       "end": 1270
     },
-    "sequence": 1560,
+    "sequence": 22600,
     "era": "china-yuan",
     "region": "north-china",
     "place": "Beijing",
@@ -4886,7 +4886,7 @@
       "start": 1271,
       "end": 1368
     },
-    "sequence": 1570,
+    "sequence": 22710,
     "era": "china-yuan",
     "region": "north-china",
     "place": "Dadu, now Beijing",
@@ -4916,7 +4916,7 @@
       "start": 1281,
       "end": 1281
     },
-    "sequence": 1580,
+    "sequence": 22810,
     "era": "china-yuan",
     "region": "north-china",
     "place": "Dadu, now Beijing",
@@ -4951,7 +4951,7 @@
       "start": 1294,
       "end": 1294
     },
-    "sequence": 1590,
+    "sequence": 22940,
     "era": "china-yuan",
     "region": "north-china",
     "place": "Khanbaliq, now Beijing",
@@ -4983,7 +4983,7 @@
       "start": 1313,
       "end": 1315
     },
-    "sequence": 1600,
+    "sequence": 23130,
     "era": "china-yuan",
     "region": "north-china",
     "place": "Dadu, now Beijing",
@@ -5013,7 +5013,7 @@
       "start": 1351,
       "end": 1351
     },
-    "sequence": 1610,
+    "sequence": 23510,
     "era": "china-yuan",
     "region": "north-china",
     "place": "Yingzhou, now Fuyang",
@@ -5047,7 +5047,7 @@
       "start": 1368,
       "end": 1644
     },
-    "sequence": 1620,
+    "sequence": 23680,
     "era": "china-ming",
     "region": "north-china",
     "place": "Nanjing, then Beijing",
@@ -5081,7 +5081,7 @@
       "start": 1382,
       "end": 1382
     },
-    "sequence": 1630,
+    "sequence": 23820,
     "era": "china-ming",
     "region": "south-china",
     "place": "Nanjing",
@@ -5111,7 +5111,7 @@
       "start": 1407,
       "end": 1407
     },
-    "sequence": 1640,
+    "sequence": 24070,
     "era": "china-ming",
     "region": "south-china",
     "place": "Nanjing",
@@ -5141,7 +5141,7 @@
       "start": 1409,
       "end": 1411
     },
-    "sequence": 1650,
+    "sequence": 24090,
     "era": "china-ming",
     "region": "india",
     "place": "Galle, Sri Lanka",
@@ -5171,7 +5171,7 @@
       "start": 1412,
       "end": 1424
     },
-    "sequence": 1660,
+    "sequence": 24120,
     "era": "china-ming",
     "region": "south-china",
     "place": "Mount Wudang",
@@ -5205,7 +5205,7 @@
       "start": 1415,
       "end": 1415
     },
-    "sequence": 1670,
+    "sequence": 24150,
     "era": "china-ming",
     "region": "north-china",
     "place": "Beijing",
@@ -5235,7 +5235,7 @@
       "start": 1420,
       "end": 1420
     },
-    "sequence": 1680,
+    "sequence": 24200,
     "era": "china-ming",
     "region": "north-china",
     "place": "Beijing",
@@ -5270,7 +5270,7 @@
       "start": 1445,
       "end": 1445
     },
-    "sequence": 1690,
+    "sequence": 24450,
     "era": "china-ming",
     "region": "north-china",
     "place": "Beijing",
@@ -5300,7 +5300,7 @@
       "start": 1508,
       "end": 1508
     },
-    "sequence": 1700,
+    "sequence": 25080,
     "era": "china-ming",
     "region": "south-china",
     "place": "Longchang, Guizhou",
@@ -5334,7 +5334,7 @@
       "start": 1530,
       "end": 1530
     },
-    "sequence": 1710,
+    "sequence": 25300,
     "era": "china-ming",
     "region": "north-china",
     "place": "Beijing",
@@ -5364,7 +5364,7 @@
       "start": 1578,
       "end": 1578
     },
-    "sequence": 1720,
+    "sequence": 25780,
     "era": "china-ming",
     "region": "tibet",
     "place": "Near Qinghai Lake",
@@ -5395,7 +5395,7 @@
       "start": 1583,
       "end": 1583
     },
-    "sequence": 1730,
+    "sequence": 25830,
     "era": "china-ming",
     "region": "south-china",
     "place": "Zhaoqing",
@@ -5426,7 +5426,7 @@
       "start": 1592,
       "end": 1592
     },
-    "sequence": 1740,
+    "sequence": 25920,
     "era": "china-ming",
     "region": "south-china",
     "place": "Nanjing",
@@ -5457,7 +5457,7 @@
       "start": 1601,
       "end": 1601
     },
-    "sequence": 1750,
+    "sequence": 26010,
     "era": "china-ming",
     "region": "north-china",
     "place": "Beijing",
@@ -5492,7 +5492,7 @@
       "start": 1644,
       "end": 1912
     },
-    "sequence": 1760,
+    "sequence": 26440,
     "era": "china-qing",
     "region": "north-china",
     "place": "Beijing",
@@ -5523,7 +5523,7 @@
       "start": 1653,
       "end": 1653
     },
-    "sequence": 1770,
+    "sequence": 26530,
     "era": "china-qing",
     "region": "north-china",
     "place": "Beijing",
@@ -5554,7 +5554,7 @@
       "start": 1670,
       "end": 1670
     },
-    "sequence": 1780,
+    "sequence": 26700,
     "era": "china-qing",
     "region": "north-china",
     "place": "Beijing",
@@ -5584,7 +5584,7 @@
       "start": 1692,
       "end": 1692
     },
-    "sequence": 1790,
+    "sequence": 26920,
     "era": "china-qing",
     "region": "north-china",
     "place": "Beijing",
@@ -5615,7 +5615,7 @@
       "start": 1715,
       "end": 1724
     },
-    "sequence": 1800,
+    "sequence": 27150,
     "era": "china-qing",
     "region": "north-china",
     "place": "Beijing",
@@ -5651,7 +5651,7 @@
       "start": 1744,
       "end": 1744
     },
-    "sequence": 1810,
+    "sequence": 27440,
     "era": "china-qing",
     "region": "north-china",
     "place": "Yonghe Temple, Beijing",
@@ -5681,7 +5681,7 @@
       "start": 1771,
       "end": 1771
     },
-    "sequence": 1820,
+    "sequence": 27710,
     "era": "china-qing",
     "region": "north-china",
     "place": "Chengde",
@@ -5711,7 +5711,7 @@
       "start": 1773,
       "end": 1782
     },
-    "sequence": 1830,
+    "sequence": 27730,
     "era": "china-qing",
     "region": "north-china",
     "place": "Beijing",
@@ -5741,7 +5741,7 @@
       "start": 1796,
       "end": 1804
     },
-    "sequence": 1840,
+    "sequence": 27960,
     "era": "china-qing",
     "region": "south-china",
     "place": "Hubei, Sichuan and Shaanxi",
@@ -5771,7 +5771,7 @@
       "start": 1851,
       "end": 1864
     },
-    "sequence": 1850,
+    "sequence": 28510,
     "era": "china-qing",
     "region": "south-china",
     "place": "Jintian to Nanjing",
@@ -5810,7 +5810,7 @@
       "start": 1899,
       "end": 1901
     },
-    "sequence": 1860,
+    "sequence": 28990,
     "era": "china-qing",
     "region": "north-china",
     "place": "Shandong and Beijing",
@@ -5840,7 +5840,7 @@
       "start": 1900,
       "end": 1900
     },
-    "sequence": 1870,
+    "sequence": 29000,
     "era": "china-qing",
     "region": "western-regions",
     "place": "Mogao Caves, Dunhuang",
@@ -5870,7 +5870,7 @@
       "start": 1905,
       "end": 1905
     },
-    "sequence": 1880,
+    "sequence": 29050,
     "era": "china-qing",
     "region": "north-china",
     "place": "Beijing",
@@ -5900,7 +5900,7 @@
       "start": 1912,
       "end": 1912
     },
-    "sequence": 1890,
+    "sequence": 29120,
     "era": "china-qing",
     "region": "north-china",
     "place": "Beijing",
