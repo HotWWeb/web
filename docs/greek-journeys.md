@@ -45,7 +45,7 @@ Leader of the Argonauts, who sailed to Colchis for the Golden Fleece.
 | Lemnos (traditional), by sea |  | The crew stay with the women of Lemnos. | Apollonius of Rhodes, Argonautica, 1.601–909 |
 | Samothrace (traditional), by sea |  | They are initiated into the island’s secret rites. | Apollonius of Rhodes, Argonautica, 1.915–921 |
 | Cyzicus (traditional), by sea |  | They kill their host, King Cyzicus, by mistake in the dark. | Apollonius of Rhodes, Argonautica, 1.936–1077 |
-| Byzantium (traditional), by sea |  | They pass the Clashing Rocks at the mouth of the Black Sea. | Apollonius of Rhodes, Argonautica, 2.549–606 |
+| Constantinople (Byzantium, now Istanbul) (traditional), by sea |  | They pass the Clashing Rocks at the mouth of the Black Sea. | Apollonius of Rhodes, Argonautica, 2.549–606 |
 | Sinope (traditional), by sea |  | They call at Sinope on the southern shore. | Apollonius of Rhodes, Argonautica, 2.946–961 |
 | Colchis (Phasis) (traditional), by sea |  | Medea helps Jason to take the Fleece from the dragon that guards it. | Apollonius of Rhodes, Argonautica, 3.1–4.182 |
 
@@ -215,7 +215,7 @@ The last pagan emperor of Rome, who tried to restore the old gods.
 | Athens | AD 355 | He studies here briefly and is initiated at Eleusis. | Eunapius, Lives of the Philosophers and Sophists, 475–476 |
 | Vienne, by land |  | He takes up command in Gaul as junior emperor. | Ammianus Marcellinus, Roman History, 15.8.21–22 |
 | Paris, by land |  | His troops proclaim him emperor. | Ammianus Marcellinus, Roman History, 20.4 |
-| Byzantium, by land |  | He enters Constantinople as sole ruler and orders the temples to be opened. | Ammianus Marcellinus, Roman History, 22.2; Ammianus Marcellinus, Roman History, 22.5 |
+| Constantinople (Byzantium, now Istanbul), by land |  | He enters Constantinople as sole ruler and orders the temples to be opened. | Ammianus Marcellinus, Roman History, 22.2; Ammianus Marcellinus, Roman History, 22.5 |
 | Pessinus, by land |  | He honours the Mother of the Gods. | Ammianus Marcellinus, Roman History, 22.9.5–8; Julian, Orations and Letters, Oration 5 |
 | Antioch, by land |  | The city laughs at his many sacrifices. The temple of Apollo at nearby Daphne burns down. | Ammianus Marcellinus, Roman History, 22.12–14; Julian, Orations and Letters, Misopogon |
 | Haran, by land |  | He sacrifices to the Moon on the way to Persia. | Ammianus Marcellinus, Roman History, 23.3.1–2 |
@@ -247,7 +247,7 @@ Byzantine philosopher who secretly hoped to bring back the gods of Greece.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Byzantium |  | He teaches in Constantinople until the emperor sends him away, perhaps for his ideas. | Gennadios Scholarios, Letters, Letter to the Exarch Joseph |
+| Constantinople (Byzantium, now Istanbul) |  | He teaches in Constantinople until the emperor sends him away, perhaps for his ideas. | Gennadios Scholarios, Letters, Letter to the Exarch Joseph |
 | Mistra (Mystras) |  | He gathers pupils and writes in secret about the old gods. | Gemistos Plethon, Book of Laws, surviving chapters |
 | Ferrara, by sea | AD 1438–1439 | He attends the council on reuniting the Churches. | Sylvester Syropoulos, Memoirs on the Council of Florence, Memoirs, book 5 |
 | Florence, by land | AD 1439 | The council moves here and he lectures on Plato. | Marsilio Ficino, translation of Plotinus, Preface |

@@ -56,9 +56,9 @@ Half-brother of St Olaf who served the emperor in Constantinople and visited Jer
 | --- | --- | --- | --- |
 | Stiklestad | AD 1030 | He is wounded at his half-brother’s last battle. | Snorri Sturluson, Heimskringla, Saga of Harald Hardrada 1 |
 | Kyiv | c. AD 1031–1034 | He enters the service of Yaroslav the Wise. | Snorri Sturluson, Heimskringla, Saga of Harald Hardrada 2 |
-| Byzantium | c. AD 1034–1042 | He joins the emperor’s Varangian Guard. | Kekaumenos, Strategikon, 81; Snorri Sturluson, Heimskringla, Saga of Harald Hardrada 3 |
+| Constantinople (Byzantium, now Istanbul) | c. AD 1034–1042 | He joins the emperor’s Varangian Guard. | Kekaumenos, Strategikon, 81; Snorri Sturluson, Heimskringla, Saga of Harald Hardrada 3 |
 | Jerusalem | c. AD 1034–1042 | He visits the holy places and gives gifts to the Holy Sepulchre. | Snorri Sturluson, Heimskringla, Saga of Harald Hardrada 12 |
-| Byzantium | c. AD 1041–1043 | He quarrels with the court and escapes by ship. | Snorri Sturluson, Heimskringla, Saga of Harald Hardrada 13–15 |
+| Constantinople (Byzantium, now Istanbul) | c. AD 1041–1043 | He quarrels with the court and escapes by ship. | Snorri Sturluson, Heimskringla, Saga of Harald Hardrada 13–15 |
 | Nidaros (Trondheim) | c. AD 1046–1066 | He rules Norway and builds a church there. | Snorri Sturluson, Heimskringla, Saga of Harald Hardrada 38 |
 | Stamford Bridge, by sea | AD 1066 | He dies trying to conquer England, an event often used to mark the end of the Viking Age. | Anglo-Saxon Chronicle, Year 1066 |
 

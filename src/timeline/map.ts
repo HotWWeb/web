@@ -28,6 +28,23 @@ export function eventPlaces(event: TimelineEvent, places: ReadonlyMap<string, Pl
   return (event.locations ?? []).flatMap(({ place }) => places.get(place) ?? []);
 }
 
+/** A line through some points, in pieces. A step that is shorter over the date line leaves one edge of the map and returns at the other. */
+export function mapLine(points: Point[]): Point[][] {
+  const lines: Point[][] = [points.slice(0, 1)];
+  points.slice(1).forEach(([lng, lat], i) => {
+    const [fromLng, fromLat] = points[i];
+    if (Math.abs(lng - fromLng) > 180) {
+      const edge = fromLng > 0 ? 180 : -180;
+      const share = (edge - fromLng) / (lng + 2 * edge - fromLng);
+      const crossing = fromLat + (lat - fromLat) * share;
+      lines.at(-1)!.push([edge, crossing]);
+      lines.push([[-edge, crossing]]);
+    }
+    lines.at(-1)!.push([lng, lat]);
+  });
+  return lines;
+}
+
 /** The south-west and north-east corners around some points, or null if there are none. */
 export function boundsOf(points: Point[]): [Point, Point] | null {
   if (!points.length) return null;
