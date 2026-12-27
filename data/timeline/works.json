@@ -3068,5 +3068,780 @@
     "id": "vastgota-law",
     "name": "Västgöta Law, list of kings",
     "kind": "medieval history"
+  },
+  {
+    "id": "juzjani",
+    "name": "Juzjani, Tabaqat-i Nasiri",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "hebrew-bible",
+    "name": "Hebrew Bible (Tanakh), Jewish chapter and verse numbering",
+    "kind": "scripture"
+  },
+  {
+    "id": "mishnah",
+    "name": "Mishnah",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "babylonian-talmud",
+    "name": "Babylonian Talmud",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "jerusalem-talmud",
+    "name": "Jerusalem Talmud",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "song-of-songs-rabbah",
+    "name": "Song of Songs Rabbah",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "seder-olam",
+    "name": "Seder Olam Rabbah",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "first-maccabees",
+    "name": "1 Maccabees (not in the Hebrew Bible)",
+    "kind": "ancient history"
+  },
+  {
+    "id": "second-maccabees",
+    "name": "2 Maccabees (not in the Hebrew Bible)",
+    "kind": "ancient history"
+  },
+  {
+    "id": "ben-sira",
+    "name": "Wisdom of Ben Sira (not in the Hebrew Bible)",
+    "kind": "ancient text"
+  },
+  {
+    "id": "merneptah-stele",
+    "name": "Merneptah Stele, Egyptian Museum, Cairo",
+    "kind": "inscription"
+  },
+  {
+    "id": "tel-dan-stele",
+    "name": "Tel Dan Stele, Israel Museum",
+    "kind": "inscription"
+  },
+  {
+    "id": "mesha-stele",
+    "name": "Mesha Stele, Louvre",
+    "kind": "inscription"
+  },
+  {
+    "id": "ketef-hinnom-scrolls",
+    "name": "Ketef Hinnom scrolls, Israel Museum",
+    "kind": "inscription"
+  },
+  {
+    "id": "elephantine-papyri",
+    "name": "Elephantine papyri",
+    "kind": "ancient text"
+  },
+  {
+    "id": "dead-sea-scrolls",
+    "name": "Dead Sea Scrolls",
+    "kind": "ancient text"
+  },
+  {
+    "id": "philo-embassy",
+    "name": "Philo of Alexandria, On the Embassy to Gaius",
+    "kind": "ancient text"
+  },
+  {
+    "id": "josephus-life",
+    "name": "Josephus, Life",
+    "kind": "ancient history"
+  },
+  {
+    "id": "constitutio-antoniniana",
+    "name": "Constitutio Antoniniana, Giessen papyrus 40",
+    "kind": "Roman law"
+  },
+  {
+    "id": "digest",
+    "name": "Digest of Justinian",
+    "kind": "Roman law"
+  },
+  {
+    "id": "novellae-of-justinian",
+    "name": "Novels of Justinian",
+    "kind": "Roman law"
+  },
+  {
+    "id": "dura-europos-inscription",
+    "name": "Inscriptions of the Dura-Europos synagogue",
+    "kind": "inscription"
+  },
+  {
+    "id": "himyarite-inscriptions",
+    "name": "Royal inscriptions of Himyar",
+    "kind": "inscription"
+  },
+  {
+    "id": "book-of-the-himyarites",
+    "name": "Book of the Himyarites",
+    "kind": "ancient history"
+  },
+  {
+    "id": "visigothic-code",
+    "name": "Visigothic Code",
+    "kind": "law"
+  },
+  {
+    "id": "sherira-letter",
+    "name": "Letter of Sherira Gaon (986–987)",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "sefer-ha-ibbur",
+    "name": "Abraham bar Hiyya, Sefer ha-Ibbur (Book of Intercalation)",
+    "kind": "medieval text"
+  },
+  {
+    "id": "aleppo-codex",
+    "name": "Aleppo Codex, Israel Museum",
+    "kind": "manuscript"
+  },
+  {
+    "id": "khazar-correspondence",
+    "name": "Khazar Correspondence",
+    "kind": "letter"
+  },
+  {
+    "id": "book-of-lights",
+    "name": "Al-Qirqisani, Book of Lights and Watchtowers",
+    "kind": "Karaite text"
+  },
+  {
+    "id": "seder-rav-amram",
+    "name": "Amram Gaon, Seder Rav Amram",
+    "kind": "prayer book"
+  },
+  {
+    "id": "beliefs-and-opinions",
+    "name": "Saadia Gaon, Book of Beliefs and Opinions",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "saadia-letters",
+    "name": "Saadia Gaon, Letters",
+    "kind": "letter"
+  },
+  {
+    "id": "al-masudi-tanbih",
+    "name": "Al-Masudi, Book of Notification and Revision",
+    "kind": "medieval text"
+  },
+  {
+    "id": "sefer-ha-qabbalah",
+    "name": "Abraham ibn Daud, Book of Tradition (Sefer ha-Qabbalah)",
+    "kind": "medieval text"
+  },
+  {
+    "id": "meir-of-rothenburg-responsa",
+    "name": "Meir of Rothenburg, Responsa",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "cochin-plates",
+    "name": "Copper plates of the Jews of Cochin",
+    "kind": "inscription"
+  },
+  {
+    "id": "abd-allah-memoirs",
+    "name": "Abd Allah ibn Buluggin, Memoirs",
+    "kind": "medieval text"
+  },
+  {
+    "id": "rashi-commentary",
+    "name": "Rashi, Commentaries on the Bible and Talmud",
+    "kind": "Jewish commentary"
+  },
+  {
+    "id": "rashi-responsa",
+    "name": "Rashi, Responsa",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "solomon-bar-simson",
+    "name": "Chronicle of Solomon bar Simson",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "eliezer-bar-nathan",
+    "name": "Chronicle of Eliezer bar Nathan",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "mainz-anonymous",
+    "name": "Mainz Anonymous",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "kuzari",
+    "name": "Judah Halevi, The Kuzari",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "halevi-poems",
+    "name": "Judah Halevi, Poems",
+    "kind": "poetry"
+  },
+  {
+    "id": "thomas-of-monmouth",
+    "name": "Thomas of Monmouth, Life and Passion of William of Norwich",
+    "kind": "medieval text"
+  },
+  {
+    "id": "epistle-on-martyrdom",
+    "name": "Maimonides, Epistle on Martyrdom",
+    "kind": "letter"
+  },
+  {
+    "id": "maimonides-letters",
+    "name": "Maimonides, Letters",
+    "kind": "letter"
+  },
+  {
+    "id": "mishneh-torah",
+    "name": "Maimonides, Mishneh Torah",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "guide-for-the-perplexed",
+    "name": "Maimonides, Guide for the Perplexed",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "benjamin-itinerary",
+    "name": "Benjamin of Tudela, Itinerary",
+    "kind": "travel account"
+  },
+  {
+    "id": "william-of-newburgh",
+    "name": "William of Newburgh, History of English Affairs",
+    "kind": "medieval text"
+  },
+  {
+    "id": "vikuah-rabbenu-yehiel",
+    "name": "Disputation of Rabbi Yehiel of Paris (Hebrew account)",
+    "kind": "medieval text"
+  },
+  {
+    "id": "shaali-serufah",
+    "name": "Meir of Rothenburg, Ask, You Who Are Burned in Fire (Sha'ali serufah ba-esh)",
+    "kind": "poetry"
+  },
+  {
+    "id": "nahmanides-disputation",
+    "name": "Nahmanides, The Disputation",
+    "kind": "medieval text"
+  },
+  {
+    "id": "nahmanides-letter",
+    "name": "Nahmanides, Letters",
+    "kind": "letter"
+  },
+  {
+    "id": "nahmanides-torah",
+    "name": "Nahmanides, Commentary on the Torah",
+    "kind": "Jewish commentary"
+  },
+  {
+    "id": "statute-of-kalisz",
+    "name": "Statute of Kalisz (1264)",
+    "kind": "law"
+  },
+  {
+    "id": "zohar",
+    "name": "Zohar",
+    "kind": "Kabbalah"
+  },
+  {
+    "id": "sefer-yuhasin",
+    "name": "Abraham Zacuto, Book of Genealogies (Sefer Yuhasin)",
+    "kind": "chronicle"
+  },
+  {
+    "id": "edict-of-expulsion-england",
+    "name": "Edict of Expulsion and royal orders of 1290, England",
+    "kind": "law"
+  },
+  {
+    "id": "philip-iv-orders",
+    "name": "Orders of Philip IV of France",
+    "kind": "law"
+  },
+  {
+    "id": "konigshofen-chronicle",
+    "name": "Jakob Twinger von Königshofen, Chronicle",
+    "kind": "chronicle"
+  },
+  {
+    "id": "crescas-letter",
+    "name": "Hasdai Crescas, Letter on the massacres of 1391",
+    "kind": "letter"
+  },
+  {
+    "id": "shevet-yehudah",
+    "name": "Solomon ibn Verga, Sceptre of Judah (Shevet Yehudah)",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "reggio-rashi",
+    "name": "Rashi on the Torah, Reggio di Calabria (1475)",
+    "kind": "printed book"
+  },
+  {
+    "id": "alhambra-decree",
+    "name": "Alhambra Decree (1492)",
+    "kind": "law"
+  },
+  {
+    "id": "seder-eliyahu-zuta",
+    "name": "Elijah Capsali, Seder Eliyahu Zuta",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "manuel-i-edict",
+    "name": "Edict of Manuel I of Portugal (1496)",
+    "kind": "law"
+  },
+  {
+    "id": "venice-ghetto-decree",
+    "name": "Decree of the Venetian Senate (1516)",
+    "kind": "law"
+  },
+  {
+    "id": "bomberg-talmud",
+    "name": "Babylonian Talmud, Bomberg edition, Venice",
+    "kind": "printed book"
+  },
+  {
+    "id": "abravanel-commentaries",
+    "name": "Isaac Abravanel, Commentaries on the Bible",
+    "kind": "Jewish commentary"
+  },
+  {
+    "id": "abravanel-biography",
+    "name": "Baruch Hazketto, Life of Isaac Abravanel (1551)",
+    "kind": "biography"
+  },
+  {
+    "id": "luther-jews",
+    "name": "Martin Luther, On the Jews and Their Lies",
+    "kind": "Christian text"
+  },
+  {
+    "id": "consolation-for-tribulations",
+    "name": "Samuel Usque, Consolation for the Tribulations of Israel (1553)",
+    "kind": "chronicle"
+  },
+  {
+    "id": "ferrara-bible",
+    "name": "Ferrara Bible (1553)",
+    "kind": "printed book"
+  },
+  {
+    "id": "almosnino-sermons",
+    "name": "Moses Almosnino, Sermons",
+    "kind": "sermon"
+  },
+  {
+    "id": "maggid-meisharim",
+    "name": "Joseph Karo, Maggid Meisharim",
+    "kind": "Kabbalah"
+  },
+  {
+    "id": "karo-responsa",
+    "name": "Joseph Karo, Responsa",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "beit-yosef",
+    "name": "Joseph Karo, Beit Yosef",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "shulchan-aruch",
+    "name": "Joseph Karo, Shulchan Aruch",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "etz-hayyim",
+    "name": "Hayyim Vital, Tree of Life (Etz Hayyim)",
+    "kind": "Kabbalah"
+  },
+  {
+    "id": "shivhei-ha-ari",
+    "name": "In Praise of the Ari (Shivhei ha-Ari)",
+    "kind": "Kabbalah"
+  },
+  {
+    "id": "shalshelet-ha-kabbalah",
+    "name": "Gedaliah ibn Yahya, Chain of Tradition (1587)",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "council-of-four-lands-records",
+    "name": "Records of the Council of Four Lands",
+    "kind": "community record"
+  },
+  {
+    "id": "amsterdam-regulations",
+    "name": "Hugo Grotius, Remonstrance on the Jews (1615)",
+    "kind": "state record"
+  },
+  {
+    "id": "yeven-metzulah",
+    "name": "Nathan Hannover, Abyss of Despair (Yeven Metzulah, 1653)",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "west-india-company-letter",
+    "name": "Dutch West India Company, letter to Peter Stuyvesant",
+    "kind": "letter"
+  },
+  {
+    "id": "menasseh-humble-addresses",
+    "name": "Menasseh ben Israel, Humble Addresses (1655)",
+    "kind": "petition"
+  },
+  {
+    "id": "menasseh-grave",
+    "name": "Gravestone of Menasseh ben Israel, Ouderkerk aan de Amstel",
+    "kind": "inscription"
+  },
+  {
+    "id": "spinoza-ban",
+    "name": "Ban on Baruch Spinoza, Portuguese community of Amsterdam",
+    "kind": "community record"
+  },
+  {
+    "id": "theological-political-treatise",
+    "name": "Baruch Spinoza, Theological-Political Treatise",
+    "kind": "philosophy"
+  },
+  {
+    "id": "sasportas-letters",
+    "name": "Jacob Sasportas, Tzitzat Novel Tzvi (letters on Sabbatai Zevi)",
+    "kind": "letter"
+  },
+  {
+    "id": "sabbatean-letters",
+    "name": "Letters of Sabbatai Zevi and his followers",
+    "kind": "letter"
+  },
+  {
+    "id": "glikl-memoirs",
+    "name": "Glikl of Hameln, Memoirs",
+    "kind": "memoir"
+  },
+  {
+    "id": "shivhei-ha-besht",
+    "name": "In Praise of the Baal Shem Tov (Shivhei ha-Besht, 1814)",
+    "kind": "Hasidic text"
+  },
+  {
+    "id": "medzhybizh-tax-rolls",
+    "name": "Polish tax rolls of Medzhybizh",
+    "kind": "state record"
+  },
+  {
+    "id": "zemir-aritzim",
+    "name": "Zemir Aritzim (1772)",
+    "kind": "community record"
+  },
+  {
+    "id": "mendelssohn-jerusalem",
+    "name": "Moses Mendelssohn, Jerusalem (1783)",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "mendelssohn-letters",
+    "name": "Moses Mendelssohn, Letters",
+    "kind": "letter"
+  },
+  {
+    "id": "washington-newport-letter",
+    "name": "George Washington, Letter to the Hebrew Congregation in Newport",
+    "kind": "letter"
+  },
+  {
+    "id": "french-emancipation-decree",
+    "name": "French National Assembly, decree on the Jews",
+    "kind": "law"
+  },
+  {
+    "id": "catherine-ii-decree",
+    "name": "Catherine II, decree on the Jews",
+    "kind": "law"
+  },
+  {
+    "id": "nefesh-hahayyim",
+    "name": "Hayyim of Volozhin, Nefesh Ha-Hayyim",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "grand-sanhedrin-decisions",
+    "name": "Decisions of the Grand Sanhedrin (1807)",
+    "kind": "community record"
+  },
+  {
+    "id": "hamburg-prayer-book",
+    "name": "Prayer book of the Hamburg Temple",
+    "kind": "prayer book"
+  },
+  {
+    "id": "damascus-firman",
+    "name": "Decree of Sultan Abdulmejid I on the blood libel (1840)",
+    "kind": "law"
+  },
+  {
+    "id": "hirsch-nineteen-letters",
+    "name": "Samson Raphael Hirsch, Nineteen Letters (1836)",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "frankel-darkhei-hamishnah",
+    "name": "Zacharias Frankel, Darkhei ha-Mishnah (1859)",
+    "kind": "scholarship"
+  },
+  {
+    "id": "mortara-petition",
+    "name": "Petitions and records of the Mortara case",
+    "kind": "legal record"
+  },
+  {
+    "id": "german-emancipation-law",
+    "name": "North German Confederation, law on equality of religions",
+    "kind": "law"
+  },
+  {
+    "id": "may-laws",
+    "name": "May Laws of the Russian Empire",
+    "kind": "law"
+  },
+  {
+    "id": "us-immigration-act",
+    "name": "United States Immigration Act",
+    "kind": "law"
+  },
+  {
+    "id": "ben-yehuda-dictionary",
+    "name": "Eliezer Ben-Yehuda, Dictionary of the Hebrew Language",
+    "kind": "reference work"
+  },
+  {
+    "id": "mandate-for-palestine",
+    "name": "League of Nations, Mandate for Palestine",
+    "kind": "treaty"
+  },
+  {
+    "id": "bilu-manifesto",
+    "name": "Manifesto of the Bilu",
+    "kind": "political document"
+  },
+  {
+    "id": "pittsburgh-platform",
+    "name": "Pittsburgh Platform (1885)",
+    "kind": "religious statement"
+  },
+  {
+    "id": "jts-charter",
+    "name": "Charter of the Jewish Theological Seminary",
+    "kind": "institutional record"
+  },
+  {
+    "id": "zola-jaccuse",
+    "name": "Émile Zola, J'Accuse...!",
+    "kind": "newspaper"
+  },
+  {
+    "id": "basel-program",
+    "name": "Basel Program of the First Zionist Congress",
+    "kind": "political document"
+  },
+  {
+    "id": "bialik-slaughter",
+    "name": "Hayim Nahman Bialik, In the City of Slaughter (1904)",
+    "kind": "poetry"
+  },
+  {
+    "id": "times-protocols",
+    "name": "The Times, articles by Philip Graves on the Protocols",
+    "kind": "newspaper"
+  },
+  {
+    "id": "ahuzat-bayit-records",
+    "name": "Records of Ahuzat Bayit",
+    "kind": "community record"
+  },
+  {
+    "id": "schenirer-writings",
+    "name": "Sarah Schenirer, Writings",
+    "kind": "memoir"
+  },
+  {
+    "id": "balfour-declaration",
+    "name": "Balfour Declaration",
+    "kind": "letter"
+  },
+  {
+    "id": "kyiv-red-cross-report",
+    "name": "Red Cross reports on the pogroms in Ukraine",
+    "kind": "report"
+  },
+  {
+    "id": "jwa-encyclopedia",
+    "name": "Shalvi/Hyman Encyclopedia of Jewish Women",
+    "kind": "reference work"
+  },
+  {
+    "id": "shaw-report",
+    "name": "Report of the Shaw Commission",
+    "kind": "report"
+  },
+  {
+    "id": "ushmm",
+    "name": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+    "kind": "reference work"
+  },
+  {
+    "id": "wannsee-protocol",
+    "name": "Protocol of the Wannsee Conference",
+    "kind": "state record"
+  },
+  {
+    "id": "judaism-as-a-civilization",
+    "name": "Mordecai Kaplan, Judaism as a Civilization (1934)",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "nuremberg-laws",
+    "name": "Nuremberg Laws",
+    "kind": "law"
+  },
+  {
+    "id": "einsatzgruppen-reports",
+    "name": "Einsatzgruppen operational reports",
+    "kind": "state record"
+  },
+  {
+    "id": "ringelblum-archive",
+    "name": "Emanuel Ringelblum and others, Underground Archive of the Warsaw Ghetto",
+    "kind": "testimony"
+  },
+  {
+    "id": "stroop-report",
+    "name": "Stroop Report",
+    "kind": "state record"
+  },
+  {
+    "id": "anne-frank-diary",
+    "name": "Anne Frank, The Diary of a Young Girl",
+    "kind": "diary"
+  },
+  {
+    "id": "anne-frank-house",
+    "name": "Anne Frank House, Amsterdam",
+    "kind": "reference work"
+  },
+  {
+    "id": "israel-declaration",
+    "name": "Declaration of the Establishment of the State of Israel",
+    "kind": "political document"
+  },
+  {
+    "id": "un-resolution-181",
+    "name": "United Nations General Assembly Resolution 181",
+    "kind": "UN document"
+  },
+  {
+    "id": "un-resolution-194",
+    "name": "United Nations General Assembly Resolution 194",
+    "kind": "UN document"
+  },
+  {
+    "id": "un-resolution-242",
+    "name": "United Nations Security Council Resolution 242",
+    "kind": "UN document"
+  },
+  {
+    "id": "un-resolution-338",
+    "name": "United Nations Security Council Resolution 338",
+    "kind": "UN document"
+  },
+  {
+    "id": "armistice-agreements",
+    "name": "Armistice agreements between Israel and its neighbours",
+    "kind": "treaty"
+  },
+  {
+    "id": "iraq-denaturalisation-law",
+    "name": "Iraq, law on giving up nationality",
+    "kind": "law"
+  },
+  {
+    "id": "law-of-return",
+    "name": "Israel, Law of Return",
+    "kind": "law"
+  },
+  {
+    "id": "schneerson-basi-legani",
+    "name": "Menachem Mendel Schneerson, Basi LeGani (first discourse)",
+    "kind": "Hasidic text"
+  },
+  {
+    "id": "schneerson-days-in-chabad",
+    "name": "Chabad, chronologies of the life of Menachem Mendel Schneerson",
+    "kind": "biography"
+  },
+  {
+    "id": "eichmann-judgment",
+    "name": "Judgment in the trial of Adolf Eichmann",
+    "kind": "legal record"
+  },
+  {
+    "id": "ovadia-yosef-ruling",
+    "name": "Ovadia Yosef, ruling on the Beta Israel",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "israel-statistics",
+    "name": "Israel Central Bureau of Statistics",
+    "kind": "statistics"
+  },
+  {
+    "id": "oslo-accords",
+    "name": "Declaration of Principles on Interim Self-Government Arrangements",
+    "kind": "treaty"
+  },
+  {
+    "id": "us-v-bowers",
+    "name": "United States v. Robert Bowers",
+    "kind": "legal record"
+  },
+  {
+    "id": "un-coi-reports",
+    "name": "United Nations Commission of Inquiry on the Occupied Palestinian Territory and Israel",
+    "kind": "UN document"
+  },
+  {
+    "id": "gaza-health-ministry",
+    "name": "Gaza Ministry of Health",
+    "kind": "statistics"
+  },
+  {
+    "id": "sefer-zerubbabel",
+    "name": "Book of Zerubbabel (Sefer Zerubbabel)",
+    "kind": "Jewish apocalypse"
   }
 ]

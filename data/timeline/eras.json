@@ -318,5 +318,90 @@
     "id": "norse-afterlife",
     "tradition": "norse",
     "name": "Afterlife and revival"
+  },
+  {
+    "id": "judaism-beginnings",
+    "tradition": "judaism",
+    "name": "Creation and the first generations"
+  },
+  {
+    "id": "judaism-patriarchs",
+    "tradition": "judaism",
+    "name": "The patriarchs and matriarchs"
+  },
+  {
+    "id": "judaism-exodus",
+    "tradition": "judaism",
+    "name": "The Exodus and Sinai"
+  },
+  {
+    "id": "judaism-judges",
+    "tradition": "judaism",
+    "name": "Settlement and the judges"
+  },
+  {
+    "id": "judaism-united-kingdom",
+    "tradition": "judaism",
+    "name": "The united kingdom"
+  },
+  {
+    "id": "judaism-two-kingdoms",
+    "tradition": "judaism",
+    "name": "Israel and Judah"
+  },
+  {
+    "id": "judaism-exile",
+    "tradition": "judaism",
+    "name": "Exile in Babylon"
+  },
+  {
+    "id": "judaism-return",
+    "tradition": "judaism",
+    "name": "Return and the Second Temple"
+  },
+  {
+    "id": "judaism-hasmoneans",
+    "tradition": "judaism",
+    "name": "Greek rule and the Hasmoneans"
+  },
+  {
+    "id": "judaism-rome",
+    "tradition": "judaism",
+    "name": "Rome and the end of the Temple"
+  },
+  {
+    "id": "judaism-rabbis",
+    "tradition": "judaism",
+    "name": "The Mishnah and the Talmuds"
+  },
+  {
+    "id": "judaism-geonim",
+    "tradition": "judaism",
+    "name": "The geonim and the lands of Islam"
+  },
+  {
+    "id": "judaism-medieval",
+    "tradition": "judaism",
+    "name": "Medieval Europe and Egypt"
+  },
+  {
+    "id": "judaism-early-modern",
+    "tradition": "judaism",
+    "name": "After the expulsion from Spain"
+  },
+  {
+    "id": "judaism-emancipation",
+    "tradition": "judaism",
+    "name": "Enlightenment and emancipation"
+  },
+  {
+    "id": "judaism-upheaval",
+    "tradition": "judaism",
+    "name": "Migration, Zionism and the Holocaust"
+  },
+  {
+    "id": "judaism-today",
+    "tradition": "judaism",
+    "name": "Israel and the Jewish world today"
   }
 ]

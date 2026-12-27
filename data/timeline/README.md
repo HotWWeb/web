@@ -80,6 +80,8 @@ The points for Islam are taken from [Wikidata](https://www.wikidata.org/) (CC0),
 
 Points for Greek and Norse religion are taken from Wikidata or Wikipedia, rounded. Sites of legend, such as those of the Odyssey, are the places that later tradition chose. `hofstadir`, `trendgarden`, `taygetus` and `svolder` use a nearby or wider place.
 
+Most points added for Judaism are taken from Wikidata, rounded. `betar`, `usha`, `tudela` and `khmelnytskyi` come from Wikipedia. `tluste` has no reference behind it, and `gaza-border`, `sinai-peninsula` and `golan-heights` stand for wide areas.
+
 These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp`, `sarai`, `hara`, `jambukola`, `chishan`, `hue`, `hudaybiyya` and `sifawa`.
 
 To add a religion, add it to `traditions.json`, add its eras, regions and works, and create its events file. If it shares events with a religion already here, create its readings file too. Its people need a group in `people-groups.json` and a journeys file.

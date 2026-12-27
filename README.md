@@ -1,6 +1,6 @@
 # History of the World
 
-An interactive timeline and map of the world's religions and beliefs, built with Next.js. It starts with Catholicism, from Creation to the early Church, and follows the journeys of its key people.
+An interactive timeline and map of the world's religions and beliefs, built with Next.js. It covers Catholicism, Judaism, Islam and China so far, and follows the journeys of its key people.
 
 ## Run it
 

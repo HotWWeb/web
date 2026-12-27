@@ -497,7 +497,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "judaism"
     ],
     "sources": [
       {
@@ -634,7 +635,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "judaism"
     ],
     "sources": [
       {
@@ -703,7 +705,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "judaism"
     ],
     "sources": [
       {
@@ -1179,7 +1182,8 @@
     ],
     "traditions": [
       "islam",
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "sources": [
       {
@@ -1587,7 +1591,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "judaism"
     ],
     "sources": [
       {
@@ -5930,7 +5935,7 @@
     "place": "New York and Washington",
     "locations": [
       {
-        "place": "new-york",
+        "place": "lower-manhattan",
         "certainty": "known"
       },
       {
