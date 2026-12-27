@@ -1,32 +1,32 @@
-import { useMemo } from "react";
 import { formatDate } from "@/timeline/dates";
-import type { Era, Named, TimelineEvent } from "@/timeline/types";
+import type { Lane } from "@/timeline/placement";
+import type { TimelineEvent } from "@/timeline/types";
 import styles from "./EventList.module.css";
 
 interface Props {
-  /** In story order. */
-  events: TimelineEvent[];
-  eras: Era[];
-  traditions: Named[];
+  lanes: Lane[];
+  traditionNames: ReadonlyMap<string, string>;
+  /** Ids of the events that pass the filters. */
+  visible: ReadonlySet<string>;
   selectedId: string | null;
   onSelect: (event: TimelineEvent) => void;
 }
 
-export function EventList({ events, eras, traditions, selectedId, onSelect }: Props) {
-  const byEra = useMemo(() => Map.groupBy(events, (event) => event.era), [events]);
+export function EventList({ lanes, traditionNames, visible, selectedId, onSelect }: Props) {
   return (
     <div className={styles.list}>
-      {traditions.map((tradition) => {
-        const present = eras.filter((era) => era.tradition === tradition.id && byEra.has(era.id));
+      {lanes.map((lane) => {
+        const byEra = Map.groupBy(lane.events.filter(({ event }) => visible.has(event.id)), ({ era }) => era);
+        const present = lane.eras.filter(({ era }) => byEra.has(era.id));
         if (!present.length) return null;
         return (
-          <section key={tradition.id} data-tradition={tradition.id}>
-            <h2>{tradition.name}</h2>
-            {present.map((era) => (
+          <section key={lane.tradition} data-tradition={lane.tradition}>
+            <h2>{traditionNames.get(lane.tradition) ?? lane.tradition}</h2>
+            {present.map(({ era }) => (
               <section key={era.id} className={styles.era}>
                 <h3>{era.name}</h3>
                 <ol>
-                  {byEra.get(era.id)!.map((event) => (
+                  {byEra.get(era.id)!.map(({ event }) => (
                     <li key={event.id}>
                       <button type="button" aria-pressed={event.id === selectedId} onClick={() => onSelect(event)}>
                         <span className={styles.date}>{formatDate(event.date)}</span>
