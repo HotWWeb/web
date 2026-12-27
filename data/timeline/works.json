@@ -1418,5 +1418,610 @@
     "id": "john-jay-report",
     "name": "John Jay College, study of the abuse of minors by priests",
     "kind": "report"
+  },
+  {
+    "id": "quran",
+    "name": "The Qur'an",
+    "kind": "scripture"
+  },
+  {
+    "id": "bukhari",
+    "name": "Al-Bukhari, Sahih al-Bukhari (hadith numbers)",
+    "kind": "Sunni hadith collection"
+  },
+  {
+    "id": "muslim",
+    "name": "Muslim ibn al-Hajjaj, Sahih Muslim (hadith numbers)",
+    "kind": "Sunni hadith collection"
+  },
+  {
+    "id": "musnad-ahmad",
+    "name": "Ahmad ibn Hanbal, Musnad",
+    "kind": "Sunni hadith collection"
+  },
+  {
+    "id": "muwatta",
+    "name": "Malik ibn Anas, Al-Muwatta",
+    "kind": "early law book"
+  },
+  {
+    "id": "al-kafi",
+    "name": "Al-Kulayni, Al-Kafi",
+    "kind": "Shia hadith collection"
+  },
+  {
+    "id": "al-irshad",
+    "name": "Al-Shaykh al-Mufid, Kitab al-Irshad",
+    "kind": "Shia history"
+  },
+  {
+    "id": "ibn-ishaq",
+    "name": "Ibn Ishaq, Life of Muhammad, edited by Ibn Hisham",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "ibn-sad",
+    "name": "Ibn Sa'd, Book of the Major Classes",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "baladhuri",
+    "name": "Al-Baladhuri, The Origins of the Islamic State",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "ibn-abd-al-hakam",
+    "name": "Ibn Abd al-Hakam, The Conquest of Egypt",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "yaqubi",
+    "name": "Al-Ya'qubi, History",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "tabari",
+    "name": "Al-Tabari, History of the Prophets and Kings (by Hijri year)",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "ibn-shaddad-izz",
+    "name": "Izz al-Din Ibn Shaddad, History of al-Zahir Baybars",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "usama",
+    "name": "Usama ibn Munqidh, The Book of Contemplation",
+    "kind": "memoir"
+  },
+  {
+    "id": "al-sulami",
+    "name": "Al-Sulami, The Book of Jihad",
+    "kind": "medieval Muslim text"
+  },
+  {
+    "id": "ibn-kathir",
+    "name": "Ibn Kathir, The Beginning and the End (by Hijri year)",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "ibn-khallikan",
+    "name": "Ibn Khallikan, Biographical Dictionary",
+    "kind": "biographies"
+  },
+  {
+    "id": "tarikh-baghdad",
+    "name": "Al-Khatib al-Baghdadi, History of Baghdad",
+    "kind": "biographies"
+  },
+  {
+    "id": "ibn-idhari",
+    "name": "Ibn Idhari, Al-Bayan al-Mughrib",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "akhbar-majmua",
+    "name": "Akhbar Majmu'a",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "al-marrakushi",
+    "name": "Abd al-Wahid al-Marrakushi, History of the Almohads",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "al-baydhaq",
+    "name": "Al-Baydhaq, Memoirs",
+    "kind": "memoir"
+  },
+  {
+    "id": "al-bakri",
+    "name": "Al-Bakri, Book of Routes and Realms",
+    "kind": "geography"
+  },
+  {
+    "id": "ibn-khaldun",
+    "name": "Ibn Khaldun, Book of Lessons (Kitab al-Ibar)",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "muqaddimah-work",
+    "name": "Ibn Khaldun, Muqaddimah",
+    "kind": "medieval Muslim text"
+  },
+  {
+    "id": "ibn-khaldun-autobiography",
+    "name": "Ibn Khaldun, Autobiography",
+    "kind": "memoir"
+  },
+  {
+    "id": "ibn-al-khatib",
+    "name": "Ibn al-Khatib, The Shining of the Full Moon",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "nubdhat-al-asr",
+    "name": "Nubdhat al-Asr (anonymous account of the end of Granada)",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "granada-treaty",
+    "name": "Treaty of Granada (1491)",
+    "kind": "treaty"
+  },
+  {
+    "id": "narshakhi",
+    "name": "Narshakhi, History of Bukhara",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "utbi",
+    "name": "Al-Utbi, Kitab al-Yamini",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "al-biruni",
+    "name": "Al-Biruni, India",
+    "kind": "medieval Muslim text"
+  },
+  {
+    "id": "ibn-al-nadim",
+    "name": "Ibn al-Nadim, Fihrist",
+    "kind": "catalogue of books"
+  },
+  {
+    "id": "risala",
+    "name": "Al-Shafi'i, Al-Risala",
+    "kind": "early law book"
+  },
+  {
+    "id": "maqrizi",
+    "name": "Al-Maqrizi, Histories of Egypt",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "yahya-of-antioch",
+    "name": "Yahya of Antioch, Chronicle",
+    "kind": "medieval Christian history"
+  },
+  {
+    "id": "epistles-of-wisdom",
+    "name": "Epistles of Wisdom",
+    "kind": "Druze scripture"
+  },
+  {
+    "id": "canon-of-medicine",
+    "name": "Ibn Sina, The Canon of Medicine",
+    "kind": "medical text"
+  },
+  {
+    "id": "ghazali-deliverer",
+    "name": "Al-Ghazali, The Deliverer from Error",
+    "kind": "memoir"
+  },
+  {
+    "id": "ihya",
+    "name": "Al-Ghazali, The Revival of the Religious Sciences",
+    "kind": "religious text"
+  },
+  {
+    "id": "decisive-treatise",
+    "name": "Ibn Rushd (Averroes), The Decisive Treatise",
+    "kind": "philosophy"
+  },
+  {
+    "id": "fusus",
+    "name": "Ibn Arabi, The Bezels of Wisdom",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "futuhat",
+    "name": "Ibn Arabi, The Meccan Revelations",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "masnavi",
+    "name": "Rumi, Masnavi",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "aflaki",
+    "name": "Aflaki, The Feats of the Knowers of God",
+    "kind": "Sufi biography"
+  },
+  {
+    "id": "dawlatshah",
+    "name": "Dawlatshah, Memorial of the Poets",
+    "kind": "biographies"
+  },
+  {
+    "id": "attar",
+    "name": "Farid al-Din Attar, Memorial of the Saints",
+    "kind": "Sufi biography"
+  },
+  {
+    "id": "siyar-al-awliya",
+    "name": "Amir Khwurd, Siyar al-Awliya",
+    "kind": "Sufi biography"
+  },
+  {
+    "id": "rashahat",
+    "name": "Ali Safi, Beads of Dew from the Source of Life",
+    "kind": "Sufi biography"
+  },
+  {
+    "id": "juvayni",
+    "name": "Juvayni, History of the World Conqueror",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "juzjani",
+    "name": "Juzjani, Tabaqat-i Nasiri",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "rashid-al-din",
+    "name": "Rashid al-Din, Compendium of Chronicles",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "al-umari",
+    "name": "Al-Umari, Pathways of Vision",
+    "kind": "geography"
+  },
+  {
+    "id": "ibn-fadlan",
+    "name": "Ibn Fadlan, Report",
+    "kind": "travel account"
+  },
+  {
+    "id": "safarnama",
+    "name": "Nasir Khusraw, Book of Travels",
+    "kind": "travel account"
+  },
+  {
+    "id": "ibn-battuta",
+    "name": "Ibn Battuta, Travels",
+    "kind": "travel account"
+  },
+  {
+    "id": "kilwa-chronicle",
+    "name": "Kilwa Chronicle",
+    "kind": "local history"
+  },
+  {
+    "id": "tarikh-al-sudan",
+    "name": "Al-Sa'di, Tarikh al-Sudan",
+    "kind": "African history"
+  },
+  {
+    "id": "yazdi",
+    "name": "Sharaf al-Din Ali Yazdi, Zafarnama",
+    "kind": "court history"
+  },
+  {
+    "id": "ibn-arabshah",
+    "name": "Ibn Arabshah, The Wonders of Destiny in the Story of Timur",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "sejarah-melayu",
+    "name": "Malay Annals (Sejarah Melayu)",
+    "kind": "court history"
+  },
+  {
+    "id": "babad-tanah-jawi",
+    "name": "Babad Tanah Jawi",
+    "kind": "court history"
+  },
+  {
+    "id": "babad-diponegoro",
+    "name": "Babad Diponegoro",
+    "kind": "memoir"
+  },
+  {
+    "id": "pasai-gravestone",
+    "name": "Gravestone of al-Malik al-Salih, Samudera Pasai",
+    "kind": "inscription"
+  },
+  {
+    "id": "ottoman-chronicles",
+    "name": "Ottoman court chronicles",
+    "kind": "court history"
+  },
+  {
+    "id": "kritovoulos",
+    "name": "Kritovoulos, History of Mehmed the Conqueror",
+    "kind": "Greek history"
+  },
+  {
+    "id": "chronicle-of-754",
+    "name": "Chronicle of 754",
+    "kind": "medieval Christian history"
+  },
+  {
+    "id": "psellus",
+    "name": "Michael Psellus, Chronographia",
+    "kind": "medieval Christian history"
+  },
+  {
+    "id": "dome-inscription",
+    "name": "Inscription in the Dome of the Rock",
+    "kind": "inscription"
+  },
+  {
+    "id": "iskandar-munshi",
+    "name": "Iskandar Beg Munshi, History of Shah Abbas the Great",
+    "kind": "court history"
+  },
+  {
+    "id": "ibn-iyas",
+    "name": "Ibn Iyas, Chronicle of Egypt",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "baburnama",
+    "name": "Babur, Baburnama",
+    "kind": "memoir"
+  },
+  {
+    "id": "akbarnama",
+    "name": "Abu'l-Fazl, Akbarnama",
+    "kind": "court history"
+  },
+  {
+    "id": "badauni",
+    "name": "Al-Badayuni, Selection of Chronicles",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "futuh-al-habasha",
+    "name": "Shihab al-Din Ahmad, The Conquest of Abyssinia",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "kazan-chronicle",
+    "name": "Kazan Chronicle",
+    "kind": "Russian history"
+  },
+  {
+    "id": "morisco-decree",
+    "name": "Decree expelling the Moriscos of Valencia (1609)",
+    "kind": "state record"
+  },
+  {
+    "id": "maktubat",
+    "name": "Ahmad Sirhindi, Letters",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "fatawa-alamgiri",
+    "name": "Fatawa Alamgiri",
+    "kind": "law book"
+  },
+  {
+    "id": "ibn-ghannam",
+    "name": "Ibn Ghannam, History of Najd",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "ibn-bishr",
+    "name": "Ibn Bishr, The Sign of Glory in the History of Najd",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "hujjat-allah",
+    "name": "Shah Waliullah, The Conclusive Argument from God",
+    "kind": "religious text"
+  },
+  {
+    "id": "bluett",
+    "name": "Thomas Bluett, Memoirs of the Life of Job, the Son of Solomon (1734)",
+    "kind": "biography"
+  },
+  {
+    "id": "bahia-trial",
+    "name": "Records of the Malê revolt trials, Bahia",
+    "kind": "state record"
+  },
+  {
+    "id": "jabarti",
+    "name": "Al-Jabarti, History of Egypt (by Hijri year)",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "infaq-al-maysur",
+    "name": "Muhammad Bello, Infaq al-Maysur",
+    "kind": "African history"
+  },
+  {
+    "id": "bayan-wujub",
+    "name": "Usman dan Fodio, Bayan Wujub al-Hijra",
+    "kind": "religious text"
+  },
+  {
+    "id": "sokoto-tradition",
+    "name": "Tradition of the Hubbare, Sokoto",
+    "kind": "local tradition"
+  },
+  {
+    "id": "tuhfat-al-zair",
+    "name": "Muhammad ibn Abd al-Qadir, Tuhfat al-Za'ir",
+    "kind": "biography"
+  },
+  {
+    "id": "qarakhi",
+    "name": "Al-Qarakhi, The Shining of Daghestani Swords",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "dawn-breakers",
+    "name": "Nabil-i-A'zam, The Dawn-Breakers",
+    "kind": "Baha'i history"
+  },
+  {
+    "id": "dastanbu",
+    "name": "Ghalib, Dastanbu",
+    "kind": "diary"
+  },
+  {
+    "id": "deoband-history",
+    "name": "Records of Darul Uloom Deoband",
+    "kind": "school record"
+  },
+  {
+    "id": "asbab",
+    "name": "Sayyid Ahmad Khan, Writings and Speeches",
+    "kind": "modern text"
+  },
+  {
+    "id": "mahdi-proclamations",
+    "name": "Letters of Muhammad Ahmad, the Mahdi",
+    "kind": "modern text"
+  },
+  {
+    "id": "masalik",
+    "name": "Amadou Bamba, Masalik al-Jinan",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "barahin",
+    "name": "Mirza Ghulam Ahmad, Collected works",
+    "kind": "Ahmadi text"
+  },
+  {
+    "id": "woking-listing",
+    "name": "National Heritage List for England",
+    "kind": "reference work"
+  },
+  {
+    "id": "risalat-al-tawhid",
+    "name": "Muhammad Abduh, The Theology of Unity",
+    "kind": "modern text"
+  },
+  {
+    "id": "urwa",
+    "name": "Al-Afghani and Abduh, Al-Urwa al-Wuthqa, and early biographies",
+    "kind": "modern text"
+  },
+  {
+    "id": "hejaz-railway-reports",
+    "name": "Reports of the Hejaz Railway",
+    "kind": "state record"
+  },
+  {
+    "id": "statutes-indonesia",
+    "name": "Statutes of Muhammadiyah and Nahdlatul Ulama",
+    "kind": "modern document"
+  },
+  {
+    "id": "turkish-law-431",
+    "name": "Law No. 431 of the Republic of Turkey",
+    "kind": "law"
+  },
+  {
+    "id": "treaty-of-jeddah",
+    "name": "Treaty of Jeddah (1927)",
+    "kind": "treaty"
+  },
+  {
+    "id": "al-banna",
+    "name": "Hasan al-Banna, Memoirs",
+    "kind": "memoir"
+  },
+  {
+    "id": "malcolm-x",
+    "name": "The Autobiography of Malcolm X",
+    "kind": "memoir"
+  },
+  {
+    "id": "independence-act",
+    "name": "Acts of the United Kingdom Parliament",
+    "kind": "law"
+  },
+  {
+    "id": "shaltut-fatwa",
+    "name": "Mahmud Shaltut, Fatwa on the Shia school of law",
+    "kind": "modern document"
+  },
+  {
+    "id": "oic-charter",
+    "name": "Charter of the Organisation of Islamic Cooperation",
+    "kind": "modern document"
+  },
+  {
+    "id": "iran-constitution",
+    "name": "Constitution of the Islamic Republic of Iran",
+    "kind": "law"
+  },
+  {
+    "id": "khomeini",
+    "name": "Ruhollah Khomeini, Islamic Government",
+    "kind": "modern text"
+  },
+  {
+    "id": "saudi-ulama-fatwa",
+    "name": "Fatwa of the Saudi scholars on the Grand Mosque",
+    "kind": "modern document"
+  },
+  {
+    "id": "icty-krstic",
+    "name": "International Criminal Tribunal for the former Yugoslavia, Prosecutor v. Krstić",
+    "kind": "court judgment"
+  },
+  {
+    "id": "nine-eleven-report",
+    "name": "The 9/11 Commission Report",
+    "kind": "state record"
+  },
+  {
+    "id": "amman-message-text",
+    "name": "The Amman Message",
+    "kind": "modern document"
+  },
+  {
+    "id": "common-word-text",
+    "name": "A Common Word Between Us and You",
+    "kind": "modern document"
+  },
+  {
+    "id": "letter-to-baghdadi",
+    "name": "Open Letter to al-Baghdadi (2014)",
+    "kind": "modern document"
+  },
+  {
+    "id": "saudi-hajj-statement",
+    "name": "Saudi Ministry of Hajj and Umrah",
+    "kind": "state record"
+  },
+  {
+    "id": "hagia-sophia-decree",
+    "name": "Decree on Hagia Sophia, Republic of Turkey",
+    "kind": "state record"
+  },
+  {
+    "id": "pew",
+    "name": "Pew Research Center",
+    "kind": "research report"
   }
 ]

@@ -158,5 +158,55 @@
     "id": "modern-church",
     "tradition": "catholicism",
     "name": "The Church in the modern world"
+  },
+  {
+    "id": "islam-prophets",
+    "tradition": "islam",
+    "name": "Prophets before Muhammad"
+  },
+  {
+    "id": "islam-muhammad",
+    "tradition": "islam",
+    "name": "The life of Muhammad"
+  },
+  {
+    "id": "islam-first-caliphs",
+    "tradition": "islam",
+    "name": "The first caliphs"
+  },
+  {
+    "id": "islam-umayyads",
+    "tradition": "islam",
+    "name": "The Umayyad caliphate"
+  },
+  {
+    "id": "islam-abbasids",
+    "tradition": "islam",
+    "name": "The Abbasids and their rivals"
+  },
+  {
+    "id": "islam-crusades",
+    "tradition": "islam",
+    "name": "The age of the Crusades and the Mongols"
+  },
+  {
+    "id": "islam-sultanates",
+    "tradition": "islam",
+    "name": "Sultanates and new lands"
+  },
+  {
+    "id": "islam-empires",
+    "tradition": "islam",
+    "name": "Ottomans, Safavids and Mughals"
+  },
+  {
+    "id": "islam-colonial",
+    "tradition": "islam",
+    "name": "Reform and colonial rule"
+  },
+  {
+    "id": "islam-modern",
+    "tradition": "islam",
+    "name": "Islam in the modern world"
   }
 ]

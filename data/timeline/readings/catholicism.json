@@ -24,6 +24,58 @@
       "event": "rites-controversy",
       "era": "reformation-and-missions",
       "sequence": 27151
+    },
+    {
+      "event": "muslim-conquest-of-jerusalem",
+      "era": "early-medieval"
+    },
+    {
+      "event": "conquest-of-hispania",
+      "era": "early-medieval"
+    },
+    {
+      "event": "battle-of-tours",
+      "era": "early-medieval"
+    },
+    {
+      "event": "conquest-of-sicily",
+      "era": "early-medieval"
+    },
+    {
+      "event": "al-hakim-destroys-holy-sepulchre",
+      "era": "early-medieval"
+    },
+    {
+      "event": "battle-of-manzikert",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "battle-of-ayn-jalut",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "fall-of-constantinople",
+      "era": "late-medieval"
+    },
+    {
+      "event": "fall-of-granada",
+      "era": "late-medieval"
+    },
+    {
+      "event": "suleiman-and-vienna",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "expulsion-of-the-moriscos",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "siege-of-vienna",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "a-common-word",
+      "era": "modern-church"
     }
   ],
   "people": [
