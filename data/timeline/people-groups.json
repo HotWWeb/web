@@ -213,5 +213,20 @@
     "id": "judaism-modern",
     "name": "Modern lives",
     "tradition": "judaism"
+  },
+  {
+    "id": "roman-legendary",
+    "name": "Heroes and kings of legend",
+    "tradition": "roman"
+  },
+  {
+    "id": "roman-rulers",
+    "name": "Generals and emperors",
+    "tradition": "roman"
+  },
+  {
+    "id": "roman-writers",
+    "name": "Poets and writers",
+    "tradition": "roman"
   }
 ]

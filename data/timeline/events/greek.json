@@ -936,7 +936,8 @@
       }
     ],
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "sources": [
       {
@@ -2475,7 +2476,8 @@
     ],
     "route": true,
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "sources": [
       {
@@ -2639,7 +2641,8 @@
     ],
     "route": true,
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "sources": [
       {
@@ -2702,7 +2705,8 @@
       }
     ],
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "sources": [
       {
@@ -2926,7 +2930,8 @@
       }
     ],
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "sources": [
       {
@@ -3125,7 +3130,8 @@
       }
     ],
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "sources": [
       {
@@ -3248,7 +3254,8 @@
       }
     ],
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "sources": [
       {
@@ -3286,7 +3293,8 @@
     ],
     "route": true,
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "sources": [
       {
@@ -3314,7 +3322,8 @@
     "region": "world",
     "place": "Roman Empire",
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "sources": [
       {
@@ -3352,7 +3361,8 @@
     ],
     "traditions": [
       "greek",
-      "catholicism"
+      "catholicism",
+      "roman"
     ],
     "sources": [
       {
@@ -3454,7 +3464,8 @@
     ],
     "traditions": [
       "greek",
-      "catholicism"
+      "catholicism",
+      "roman"
     ],
     "sources": [
       {
@@ -3488,7 +3499,8 @@
     "place": "Roman Empire",
     "traditions": [
       "greek",
-      "catholicism"
+      "catholicism",
+      "roman"
     ],
     "sources": [
       {
@@ -3638,7 +3650,8 @@
     "region": "world",
     "place": "Eastern Roman Empire",
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "sources": [
       {

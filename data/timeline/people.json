@@ -1785,7 +1785,8 @@
     "group": "greek-people",
     "sequence": 100,
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "summary": "The last pagan emperor of Rome, who tried to restore the old gods."
   },
@@ -2118,5 +2119,136 @@
       "judaism"
     ],
     "sequence": 5230
+  },
+  {
+    "id": "aeneas",
+    "name": "Aeneas",
+    "group": "roman-legendary",
+    "sequence": 6010,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The Trojan prince, son of Venus, who brought his gods to Italy."
+  },
+  {
+    "id": "tarquin-the-elder",
+    "name": "Tarquin the Elder",
+    "group": "roman-legendary",
+    "sequence": 6020,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The fifth king of Rome in tradition, an immigrant from Etruscan Tarquinia."
+  },
+  {
+    "id": "numa-pompilius",
+    "name": "Numa Pompilius",
+    "group": "roman-legendary",
+    "sequence": 6030,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The second king of Rome in tradition, who founded its priesthoods."
+  },
+  {
+    "id": "aemilius-paullus",
+    "name": "Aemilius Paullus",
+    "group": "roman-rulers",
+    "sequence": 6040,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The general who conquered Macedon and then toured the shrines of Greece."
+  },
+  {
+    "id": "ovid",
+    "name": "Ovid",
+    "group": "roman-writers",
+    "sequence": 6050,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The poet of Roman myths and festivals, banished to the Black Sea."
+  },
+  {
+    "id": "germanicus",
+    "name": "Germanicus",
+    "group": "roman-rulers",
+    "sequence": 6060,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The heir of Tiberius, who visited the holy places of the east and died there amid rumours of witchcraft."
+  },
+  {
+    "id": "vespasian",
+    "name": "Vespasian",
+    "group": "roman-rulers",
+    "sequence": 6070,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The general who became emperor with the help of omens from Mount Carmel and Alexandria."
+  },
+  {
+    "id": "hadrian",
+    "name": "Hadrian",
+    "group": "roman-rulers",
+    "sequence": 6080,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The emperor who travelled more than any other, and built temples wherever he went."
+  },
+  {
+    "id": "apuleius",
+    "name": "Apuleius",
+    "group": "roman-writers",
+    "sequence": 6090,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The African writer and initiate of many mysteries who wrote The Golden Ass."
+  },
+  {
+    "id": "septimius-severus",
+    "name": "Septimius Severus",
+    "group": "roman-rulers",
+    "sequence": 6100,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The first emperor from Africa, devoted to Serapis and to omens."
+  },
+  {
+    "id": "elagabalus-emperor",
+    "name": "Elagabalus",
+    "group": "roman-rulers",
+    "sequence": 6110,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "The teenage priest of the Syrian sun god who became emperor."
+  },
+  {
+    "id": "constantine",
+    "name": "Constantine",
+    "group": "roman-rulers",
+    "sequence": 6120,
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "summary": "The first emperor to follow Christ, who had honoured Apollo and the Sun before."
+  },
+  {
+    "id": "rutilius-namatianus",
+    "name": "Rutilius Namatianus",
+    "group": "roman-writers",
+    "sequence": 6130,
+    "traditions": [
+      "roman"
+    ],
+    "summary": "A pagan nobleman of Gaul whose poem describes one of the last pagan views of Rome."
   }
 ]

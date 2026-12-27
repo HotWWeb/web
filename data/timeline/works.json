@@ -3843,5 +3843,180 @@
     "id": "sefer-zerubbabel",
     "name": "Book of Zerubbabel (Sefer Zerubbabel)",
     "kind": "Jewish apocalypse"
+  },
+  {
+    "id": "aeneid",
+    "name": "Virgil, Aeneid",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "ovid-fasti",
+    "name": "Ovid, Fasti",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "ovid-tristia",
+    "name": "Ovid, Tristia",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "dionysius-halicarnassus",
+    "name": "Dionysius of Halicarnassus, Roman Antiquities",
+    "kind": "ancient history"
+  },
+  {
+    "id": "cicero-on-divination",
+    "name": "Cicero, On Divination",
+    "kind": "ancient text"
+  },
+  {
+    "id": "cicero-nature-of-the-gods",
+    "name": "Cicero, On the Nature of the Gods",
+    "kind": "ancient text"
+  },
+  {
+    "id": "cicero-on-the-laws",
+    "name": "Cicero, On the Laws",
+    "kind": "ancient text"
+  },
+  {
+    "id": "gellius",
+    "name": "Aulus Gellius, Attic Nights",
+    "kind": "ancient text"
+  },
+  {
+    "id": "macrobius",
+    "name": "Macrobius, Saturnalia",
+    "kind": "ancient text"
+  },
+  {
+    "id": "varro-latin-language",
+    "name": "Varro, On the Latin Language",
+    "kind": "ancient text"
+  },
+  {
+    "id": "lucretius",
+    "name": "Lucretius, On the Nature of Things",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "horace",
+    "name": "Horace, Odes and Secular Hymn",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "res-gestae",
+    "name": "Augustus, Res Gestae (Deeds of the Divine Augustus)",
+    "kind": "inscription"
+  },
+  {
+    "id": "statius-thebaid",
+    "name": "Statius, Thebaid",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "apuleius-golden-ass",
+    "name": "Apuleius, The Golden Ass (Metamorphoses)",
+    "kind": "ancient novel"
+  },
+  {
+    "id": "apuleius-apology",
+    "name": "Apuleius, Apology",
+    "kind": "ancient text"
+  },
+  {
+    "id": "apuleius-florida",
+    "name": "Apuleius, Florida",
+    "kind": "ancient text"
+  },
+  {
+    "id": "herodian",
+    "name": "Herodian, History of the Empire",
+    "kind": "ancient history"
+  },
+  {
+    "id": "eutropius",
+    "name": "Eutropius, Summary of Roman History",
+    "kind": "ancient history"
+  },
+  {
+    "id": "orosius",
+    "name": "Orosius, History against the Pagans",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "latin-panegyrics",
+    "name": "Latin Panegyrics",
+    "kind": "ancient text"
+  },
+  {
+    "id": "collatio",
+    "name": "Comparison of Mosaic and Roman Laws (Collatio)",
+    "kind": "Roman law"
+  },
+  {
+    "id": "chronography-of-354",
+    "name": "Chronography of 354",
+    "kind": "calendar"
+  },
+  {
+    "id": "symmachus-relationes",
+    "name": "Symmachus, Official Dispatches (Relationes)",
+    "kind": "ancient text"
+  },
+  {
+    "id": "rutilius-namatianus",
+    "name": "Rutilius Namatianus, On His Return",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "gelasius-lupercalia",
+    "name": "Gelasius I, Letter against the Lupercalia",
+    "kind": "Church document"
+  },
+  {
+    "id": "gregory-letters",
+    "name": "Gregory the Great, Letters",
+    "kind": "Church document"
+  },
+  {
+    "id": "latin-inscriptions",
+    "name": "Latin inscriptions",
+    "kind": "inscription"
+  },
+  {
+    "id": "etruscan-inscriptions",
+    "name": "Etruscan inscriptions",
+    "kind": "inscription"
+  },
+  {
+    "id": "iguvine-tablets",
+    "name": "Iguvine Tablets, Gubbio",
+    "kind": "inscription"
+  },
+  {
+    "id": "egyptian-papyri",
+    "name": "Papyri from Roman Egypt",
+    "kind": "manuscript"
+  },
+  {
+    "id": "platina-lives-of-the-popes",
+    "name": "Bartolomeo Platina, Lives of the Popes",
+    "kind": "Renaissance text"
+  },
+  {
+    "id": "galle-neptune",
+    "name": "Johann Galle, report of the discovery of Neptune",
+    "kind": "modern record"
+  },
+  {
+    "id": "cumont-mithras",
+    "name": "Franz Cumont, Texts and Monuments of the Mysteries of Mithras (1894–1899)",
+    "kind": "modern study"
+  },
+  {
+    "id": "nova-roma",
+    "name": "Nova Roma",
+    "kind": "modern record"
   }
 ]

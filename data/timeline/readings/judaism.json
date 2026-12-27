@@ -997,6 +997,11 @@
       "event": "kaifeng-synagogue",
       "era": "judaism-medieval",
       "sequence": 21631
+    },
+    {
+      "event": "caligula-demands-worship",
+      "era": "judaism-rome",
+      "sequence": 1905
     }
   ],
   "people": [
