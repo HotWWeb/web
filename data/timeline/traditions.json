@@ -53,5 +53,15 @@
     "id": "hinduism",
     "name": "Hinduism",
     "beginning": "hymn-of-creation"
+  },
+  {
+    "id": "egypt",
+    "name": "Ancient Egyptian religion",
+    "beginning": "atum-creates-the-world"
+  },
+  {
+    "id": "mesopotamia",
+    "name": "Ancient Mesopotamian religion",
+    "beginning": "heaven-and-earth-divided"
   }
 ]

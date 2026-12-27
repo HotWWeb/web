@@ -47,7 +47,7 @@ For events from AD 100 on, `sequence` is 10000 plus 10 times the start year, plu
 A person has an `id`, `name`, `group`, `summary`, `traditions` and a `sequence` that orders the list.
 
 - `people`: ids of everyone who made the journey. List a shared journey once.
-- `basis`: how the journey is known. `scripture` is told in the tradition's scripture, `early` is first recorded within about three centuries of it (for the apostles, up to Eusebius around AD 325), and `later` is first recorded after that. In Islam, `scripture` means the Qur'an, and hadith and the early lives of Muhammad count as `early` or `later`. In China, `scripture` means the classics or sutras of the person's own tradition, such as the Analects for Confucius, and the great histories count as `early` or `later`. In Buddhism, `scripture` means the early discourses and monastic rules, and the chronicles of Sri Lanka count as `later`. In Hinduism, `scripture` means the Vedas, epics and Puranas, whose dates here are those of tradition, and the lives of saints count as `early` or `later`. Greek and Norse religion had no scripture, so their journeys are only `early` or `later`. Those of legendary heroes, such as Odysseus, are `later` with a `traditional` date and a note that says they are legend. In Korea no journey counts as `scripture`. In Japan `scripture` means the Kojiki and Nihon shoki, for the legends they tell. In India `scripture` means the canon of the person's own tradition, such as the Kalpa Sutra for Mahavira, and the janamsakhis count as `later`. Keep these apart: never mix a stop from later tradition into a `scripture` journey.
+- `basis`: how the journey is known. `scripture` is told in the tradition's scripture, `early` is first recorded within about three centuries of it (for the apostles, up to Eusebius around AD 325), and `later` is first recorded after that. In Islam, `scripture` means the Qur'an, and hadith and the early lives of Muhammad count as `early` or `later`. In China, `scripture` means the classics or sutras of the person's own tradition, such as the Analects for Confucius, and the great histories count as `early` or `later`. In Buddhism, `scripture` means the early discourses and monastic rules, and the chronicles of Sri Lanka count as `later`. In Hinduism, `scripture` means the Vedas, epics and Puranas, whose dates here are those of tradition, and the lives of saints count as `early` or `later`. Greek and Norse religion had no scripture, so their journeys are only `early` or `later`. The same goes for Egypt and Mesopotamia, where royal inscriptions and temple records count as `early`. Those of legendary heroes, such as Odysseus, are `later` with a `traditional` date and a note that says they are legend. In Korea no journey counts as `scripture`. In Japan `scripture` means the Kojiki and Nihon shoki, for the legends they tell. In India `scripture` means the canon of the person's own tradition, such as the Kalpa Sutra for Mahavira, and the janamsakhis count as `later`. Keep these apart: never mix a stop from later tradition into a `scripture` journey.
 - `date`: as for events, but never `undated`. When the source gives no date it is the widest likely range, and the `note` says so.
 - `sequence`: order in the story, which puts one person's journeys in order.
 - `stops`: places in travel order. A journey with one stop records where someone stayed or died.
@@ -79,6 +79,10 @@ A link joins a tradition's closed band to its neighbour's line from the beginnin
 - `certainty`: `accepted` if historians broadly agree, `debated` if they do not.
 - `sources`: as for events.
 
+## Dates before 1000 BC
+
+Egypt follows the dates in *The Oxford History of Ancient Egypt*, edited by Ian Shaw. Mesopotamia follows the Middle Chronology, in which Hammurabi reigns from 1792 to 1750 BC. Use the same systems for any addition, so that events shared between traditions stay in step.
+
 ## Where map points come from
 
 Some points are taken from, and most of the biblical ones were compared with, the [OpenBible.info Bible Geocoding Data](https://github.com/openbibleinfo/Bible-Geocoding-Data), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Coordinates were rounded. The site must credit it.
@@ -104,6 +108,8 @@ Points for Japan were compared with Wikidata, rounded. `awaji`, `takachiho`, `ok
 Points for India were compared with Wikidata, rounded. `punjab`, `bengal`, `mithila`, `noakhali` and `jhelum` stand for wider areas.
 
 Most points added for Hinduism were compared with Wikidata or Wikipedia, and corrected where they differed. Sites of the epics are the places that later tradition chose. `muara-kaman`, `my-son`, `loj`, `kamyaka` and `champaranya` need a second check, and `lanka` stands for all of Sri Lanka.
+
+Most points for Egypt and Mesopotamia are taken from Wikidata, rounded. `el-bersha` and `sebennytos` come from Wikipedia. `philae`, `dendera`, `arbela`, `bahrain-island` and `akkad` have no reference behind them, and the site of Akkad is unknown. `kerma` stands for the land of Yam, `mount-lebanon` for the Cedar Forest and `bahrain-island` for Dilmun.
 
 These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp`, `sarai`, `hara`, `jambukola`, `chishan`, `hue`, `hudaybiyya` and `sifawa`.
 

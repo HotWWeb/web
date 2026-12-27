@@ -1,0 +1,814 @@
+[
+  {
+    "id": "harkhuf-to-yam",
+    "title": "Harkhuf brings a dancer from Yam",
+    "summary": "On his fourth journey Harkhuf brings back a small man who can dance “the dances of the god”. The boy king Pepy II writes in delight and tells him to hurry.",
+    "people": [
+      "harkhuf"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -2285,
+      "end": -2270
+    },
+    "sequence": 10,
+    "traditions": [
+      "egypt"
+    ],
+    "stops": [
+      {
+        "place": "elephantine",
+        "certainty": "known",
+        "summary": "He sets out from his home at Elephantine.",
+        "sources": [
+          {
+            "work": "harkhuf-inscription",
+            "ref": "tomb at Qubbet el-Hawa"
+          }
+        ]
+      },
+      {
+        "place": "kerma",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He reaches the land of Yam and trades for incense, ebony and leopard skins.",
+        "sources": [
+          {
+            "work": "harkhuf-inscription",
+            "ref": "tomb at Qubbet el-Hawa"
+          }
+        ]
+      },
+      {
+        "place": "memphis",
+        "certainty": "known",
+        "summary": "The king orders him to bring the dancer north to the palace, watched day and night.",
+        "sources": [
+          {
+            "work": "harkhuf-inscription",
+            "ref": "letter of Pepy II"
+          }
+        ]
+      }
+    ],
+    "note": "The site of Yam is not known. The point at Kerma is one suggestion."
+  },
+  {
+    "id": "sinuhe-exile",
+    "title": "The story of Sinuhe",
+    "summary": "Sinuhe hears of the murder of King Amenemhat I and flees in fear. After years as a chief in Syria he is forgiven and comes home to die in Egypt.",
+    "people": [
+      "sinuhe"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -1956,
+      "end": -1911
+    },
+    "sequence": 20,
+    "traditions": [
+      "egypt"
+    ],
+    "stops": [
+      {
+        "place": "lisht",
+        "certainty": "approximate",
+        "summary": "He flees from the army near the capital and crosses the Nile.",
+        "sources": [
+          {
+            "work": "sinuhe-text",
+            "ref": "B 1–20"
+          }
+        ]
+      },
+      {
+        "place": "byblos",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Passed from land to land, he comes to Byblos.",
+        "sources": [
+          {
+            "work": "sinuhe-text",
+            "ref": "B 24–30"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He settles in Upper Retenu, somewhere in Syria or Lebanon, marries a chief’s daughter and wins a famous duel.",
+        "sources": [
+          {
+            "work": "sinuhe-text",
+            "ref": "B 30–110"
+          }
+        ]
+      },
+      {
+        "place": "lisht",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "The king welcomes him home, and a pyramid tomb is built for him.",
+        "sources": [
+          {
+            "work": "sinuhe-text",
+            "ref": "B 241–310"
+          }
+        ]
+      }
+    ],
+    "note": "This is a work of fiction set in real times. The route is only roughly told."
+  },
+  {
+    "id": "thutmose-iii-to-megiddo",
+    "title": "Thutmose III marches to Megiddo",
+    "summary": "The king leads his army into Canaan, takes the narrow pass that his officers feared, and wins at Megiddo.",
+    "people": [
+      "thutmose-iii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -1457,
+      "end": -1457
+    },
+    "sequence": 30,
+    "traditions": [
+      "egypt"
+    ],
+    "event": "battle-of-megiddo-1457",
+    "stops": [
+      {
+        "place": "sile",
+        "certainty": "known",
+        "summary": "He crosses the border fortress of Tjaru.",
+        "sources": [
+          {
+            "work": "annals-of-thutmose-iii",
+            "ref": "year 22"
+          }
+        ]
+      },
+      {
+        "place": "gaza",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He reaches Gaza on the anniversary of his coronation.",
+        "sources": [
+          {
+            "work": "annals-of-thutmose-iii",
+            "ref": "year 23"
+          }
+        ]
+      },
+      {
+        "place": "megiddo",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He defeats the Canaanite kings and besieges the city for seven months.",
+        "event": "battle-of-megiddo-1457",
+        "sources": [
+          {
+            "work": "annals-of-thutmose-iii",
+            "ref": "year 23"
+          }
+        ]
+      },
+      {
+        "place": "karnak",
+        "certainty": "known",
+        "summary": "He gives Amun new festivals, land and prisoners.",
+        "sources": [
+          {
+            "work": "annals-of-thutmose-iii",
+            "ref": "year 23 and feasts"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "akhenaten-to-amarna",
+    "title": "Akhenaten moves to Amarna",
+    "summary": "The king leaves the city of Amun for a new one that belongs only to the Aten.",
+    "people": [
+      "akhenaten"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -1352,
+      "end": -1336
+    },
+    "sequence": 40,
+    "traditions": [
+      "egypt"
+    ],
+    "event": "akhenaten-and-the-aten",
+    "stops": [
+      {
+        "place": "karnak",
+        "certainty": "known",
+        "summary": "He builds temples to the Aten beside those of Amun.",
+        "sources": [
+          {
+            "work": "excavations",
+            "ref": "Temples of the Aten, East Karnak"
+          }
+        ]
+      },
+      {
+        "place": "amarna",
+        "certainty": "known",
+        "summary": "He marks out the new city and swears not to move its borders.",
+        "event": "amarna-founded",
+        "sources": [
+          {
+            "work": "amarna-boundary-stelae",
+            "ref": "earlier and later proclamations"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tutankhamun-returns",
+    "title": "Tutankhamun leaves Amarna",
+    "summary": "The court leaves the city of the Aten, and the king is buried at Thebes among his ancestors.",
+    "people": [
+      "tutankhamun"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -1336,
+      "end": -1327
+    },
+    "sequence": 50,
+    "traditions": [
+      "egypt"
+    ],
+    "event": "tutankhamun-restores-the-gods",
+    "stops": [
+      {
+        "place": "amarna",
+        "certainty": "known",
+        "summary": "He grows up at Amarna under the name Tutankhaten.",
+        "sources": [
+          {
+            "work": "excavations",
+            "ref": "Amarna"
+          }
+        ]
+      },
+      {
+        "place": "memphis",
+        "certainty": "known",
+        "summary": "He governs from Memphis and orders the temples to be restored.",
+        "sources": [
+          {
+            "work": "restoration-stela",
+            "ref": "lines 5–20"
+          }
+        ]
+      },
+      {
+        "place": "valley-of-the-kings",
+        "certainty": "known",
+        "summary": "He dies at about 19 and is buried in a small tomb in the valley.",
+        "sources": [
+          {
+            "work": "excavations",
+            "ref": "Tomb KV62"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ramesses-ii-to-kadesh",
+    "title": "Ramesses II marches to Kadesh",
+    "summary": "The king leads four divisions, named after Amun, Ra, Ptah and Seth, against the Hittites.",
+    "people": [
+      "ramesses-ii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -1274,
+      "end": -1274
+    },
+    "sequence": 60,
+    "traditions": [
+      "egypt"
+    ],
+    "event": "battle-of-kadesh",
+    "stops": [
+      {
+        "place": "pi-ramesses",
+        "certainty": "known",
+        "summary": "The army sets out from the Delta in the spring of his fifth year.",
+        "sources": [
+          {
+            "work": "kadesh-inscriptions",
+            "ref": "Poem"
+          }
+        ]
+      },
+      {
+        "place": "kadesh-syria",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He is ambushed, prays to Amun and fights his way out.",
+        "event": "battle-of-kadesh",
+        "sources": [
+          {
+            "work": "kadesh-inscriptions",
+            "ref": "Poem and Bulletin"
+          }
+        ]
+      },
+      {
+        "place": "pi-ramesses",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He returns home and has the story carved on five temples.",
+        "sources": [
+          {
+            "work": "kadesh-inscriptions",
+            "ref": "Poem"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wenamun-to-byblos",
+    "title": "The voyage of Wenamun",
+    "summary": "A priest of Karnak is robbed, snubbed and kept waiting as he tries to buy cedar for the sacred boat of Amun.",
+    "people": [
+      "wenamun"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -1075,
+      "end": -1069
+    },
+    "sequence": 70,
+    "traditions": [
+      "egypt"
+    ],
+    "stops": [
+      {
+        "place": "karnak",
+        "certainty": "known",
+        "summary": "He leaves Thebes with a statue of the god called Amun of the Road.",
+        "sources": [
+          {
+            "work": "wenamun-text",
+            "ref": "1.1–3"
+          }
+        ]
+      },
+      {
+        "place": "tanis",
+        "certainty": "known",
+        "summary": "Smendes and Tentamun, who rule the Delta, send him on by ship.",
+        "sources": [
+          {
+            "work": "wenamun-text",
+            "ref": "1.3–8"
+          }
+        ]
+      },
+      {
+        "place": "dor",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "One of his own crew steals his gold and silver in the harbour.",
+        "sources": [
+          {
+            "work": "wenamun-text",
+            "ref": "1.8–21"
+          }
+        ]
+      },
+      {
+        "place": "byblos",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "The prince of Byblos tells him to go away for 29 days, then sells him the timber.",
+        "sources": [
+          {
+            "work": "wenamun-text",
+            "ref": "1.29–2.70"
+          }
+        ]
+      },
+      {
+        "place": "cyprus",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "A storm drives him to Alashiya, probably Cyprus, where he begs the queen for her protection.",
+        "sources": [
+          {
+            "work": "wenamun-text",
+            "ref": "2.74–83"
+          }
+        ]
+      }
+    ],
+    "note": "It is written as a report but may be fiction. The end is lost."
+  },
+  {
+    "id": "piye-campaign",
+    "title": "Piye’s campaign down the Nile",
+    "summary": "The king of Kush sails north, takes city after city and stops to worship at each great temple.",
+    "people": [
+      "piye"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -728,
+      "end": -727
+    },
+    "sequence": 80,
+    "traditions": [
+      "egypt"
+    ],
+    "event": "piye-conquers-egypt",
+    "stops": [
+      {
+        "place": "jebel-barkal",
+        "certainty": "known",
+        "summary": "He sets out from Napata, where Amun is worshipped below the holy mountain.",
+        "sources": [
+          {
+            "work": "piye-stela",
+            "ref": "lines 1–29"
+          }
+        ]
+      },
+      {
+        "place": "thebes-egypt",
+        "certainty": "known",
+        "summary": "He celebrates the feast of Opet for Amun.",
+        "sources": [
+          {
+            "work": "piye-stela",
+            "ref": "lines 25–29"
+          }
+        ]
+      },
+      {
+        "place": "hermopolis",
+        "certainty": "known",
+        "summary": "He besieges the city, then offers to Thoth. He is angry to find the horses in its stables starving.",
+        "sources": [
+          {
+            "work": "piye-stela",
+            "ref": "lines 30–76"
+          }
+        ]
+      },
+      {
+        "place": "memphis",
+        "certainty": "known",
+        "summary": "He storms the city, purifies it and sacrifices to Ptah.",
+        "sources": [
+          {
+            "work": "piye-stela",
+            "ref": "lines 85–101"
+          }
+        ]
+      },
+      {
+        "place": "heliopolis",
+        "certainty": "known",
+        "summary": "He enters the shrine of the sun god alone.",
+        "sources": [
+          {
+            "work": "piye-stela",
+            "ref": "lines 101–106"
+          }
+        ]
+      },
+      {
+        "place": "jebel-barkal",
+        "certainty": "known",
+        "summary": "He sails home with his ships full of treasure.",
+        "sources": [
+          {
+            "work": "piye-stela",
+            "ref": "lines 154–159"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taharqa-and-assyria",
+    "title": "Taharqa loses Memphis",
+    "summary": "Taharqa builds for Amun from Kush to Karnak, then is driven south by two Assyrian kings.",
+    "people": [
+      "taharqa"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -690,
+      "end": -664
+    },
+    "sequence": 90,
+    "traditions": [
+      "egypt"
+    ],
+    "event": "assyria-invades-egypt",
+    "stops": [
+      {
+        "place": "jebel-barkal",
+        "certainty": "known",
+        "summary": "He builds temples at the foot of the holy mountain.",
+        "sources": [
+          {
+            "work": "excavations",
+            "ref": "Temple B 300, Jebel Barkal"
+          }
+        ]
+      },
+      {
+        "place": "karnak",
+        "certainty": "known",
+        "summary": "He raises a great colonnade in the first court of Amun’s temple.",
+        "sources": [
+          {
+            "work": "excavations",
+            "ref": "Kiosk of Taharqa, Karnak"
+          }
+        ]
+      },
+      {
+        "place": "memphis",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": -671,
+          "end": -671
+        },
+        "summary": "Esarhaddon wounds him and captures the city and his family.",
+        "event": "assyria-invades-egypt",
+        "sources": [
+          {
+            "work": "esarhaddon-inscriptions",
+            "ref": "Zinjirli Stela"
+          }
+        ]
+      },
+      {
+        "place": "nuri",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -664,
+          "end": -664
+        },
+        "summary": "He dies in Kush and is buried under a pyramid.",
+        "sources": [
+          {
+            "work": "excavations",
+            "ref": "Pyramid Nu. 1, Nuri"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "udjahorresnet-to-susa",
+    "title": "Udjahorresnet serves the Persians",
+    "summary": "The priest wins favours for his goddess from two Persian kings.",
+    "people": [
+      "udjahorresnet-person"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -525,
+      "end": -515
+    },
+    "sequence": 100,
+    "traditions": [
+      "egypt"
+    ],
+    "event": "cambyses-in-egypt",
+    "stops": [
+      {
+        "place": "sais",
+        "certainty": "known",
+        "summary": "He asks Cambyses to clear foreigners from the temple of Neith and restore its festivals.",
+        "sources": [
+          {
+            "work": "udjahorresnet",
+            "ref": "lines 11–30"
+          }
+        ]
+      },
+      {
+        "place": "susa",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He spends time in Elam at the court of Darius.",
+        "sources": [
+          {
+            "work": "udjahorresnet",
+            "ref": "lines 43–45"
+          }
+        ]
+      },
+      {
+        "place": "sais",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Darius sends him home to restore the House of Life, where priests and doctors are trained.",
+        "sources": [
+          {
+            "work": "udjahorresnet",
+            "ref": "lines 43–45"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cleopatra-and-rome",
+    "title": "Cleopatra, Rome and Actium",
+    "summary": "The queen ties Egypt’s future to Julius Caesar and then to Mark Antony.",
+    "people": [
+      "cleopatra"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -46,
+      "end": -30
+    },
+    "sequence": 110,
+    "traditions": [
+      "egypt"
+    ],
+    "event": "cleopatra-new-isis",
+    "stops": [
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "summary": "She holds the throne with Caesar’s help.",
+        "sources": [
+          {
+            "work": "plutarch-lives",
+            "ref": "Caesar 48–49"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": -46,
+          "end": -44
+        },
+        "summary": "She stays in Rome. Caesar puts a golden statue of her in the temple of Venus.",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "43.27"
+          }
+        ]
+      },
+      {
+        "place": "tarsus",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": -41,
+          "end": -41
+        },
+        "summary": "She meets Antony, sailing up the river dressed as Aphrodite.",
+        "sources": [
+          {
+            "work": "plutarch-lives",
+            "ref": "Antony 26"
+          }
+        ]
+      },
+      {
+        "place": "actium",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": -31,
+          "end": -31
+        },
+        "summary": "Octavian’s fleet defeats them, and she escapes.",
+        "sources": [
+          {
+            "work": "plutarch-lives",
+            "ref": "Antony 61–66"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": -30,
+          "end": -30
+        },
+        "summary": "She takes her own life, and is buried beside Antony.",
+        "event": "rome-takes-egypt",
+        "sources": [
+          {
+            "work": "plutarch-lives",
+            "ref": "Antony 84–86"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "champollion-in-egypt",
+    "title": "Champollion reads the temples",
+    "summary": "Six years after his discovery, Champollion travels up the Nile and reads inscriptions that nobody had understood for some 1,400 years.",
+    "people": [
+      "champollion"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1828,
+      "end": 1829
+    },
+    "sequence": 28280,
+    "traditions": [
+      "egypt"
+    ],
+    "event": "champollion-reads-hieroglyphs",
+    "stops": [
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He lands in Egypt with a French and Italian team.",
+        "sources": [
+          {
+            "work": "champollion-letters",
+            "ref": "1828"
+          }
+        ]
+      },
+      {
+        "place": "giza",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He visits the pyramids.",
+        "sources": [
+          {
+            "work": "champollion-letters",
+            "ref": "1828"
+          }
+        ]
+      },
+      {
+        "place": "abu-simbel",
+        "certainty": "known",
+        "summary": "He works in the great heat inside the temple of Ramesses II.",
+        "sources": [
+          {
+            "work": "champollion-letters",
+            "ref": "January 1829"
+          }
+        ]
+      },
+      {
+        "place": "karnak",
+        "certainty": "known",
+        "summary": "He finds the name of the Bible’s Shishak, and what he takes to be a reference to Judah, on the walls.",
+        "sources": [
+          {
+            "work": "champollion-letters",
+            "ref": "1829"
+          }
+        ]
+      }
+    ]
+  }
+]

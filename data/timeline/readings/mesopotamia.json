@@ -1,0 +1,224 @@
+{
+  "events": [
+    {
+      "event": "tower-of-babel",
+      "era": "mesopotamia-myths",
+      "title": "The Bible’s Tower of Babel",
+      "summary": "The Bible tells how people in the land of Shinar, or Babylonia, build a tower to the sky and lose their common language.",
+      "note": "Babylon’s own texts have no such story. The ziggurat Etemenanki is widely thought to be the tower behind it. The Bible links the city’s name with a Hebrew word for confusion, but Babylonians took it to mean “gate of the god”.",
+      "sequence": 110
+    },
+    {
+      "event": "call-of-abraham",
+      "era": "mesopotamia-old-babylonian",
+      "title": "The Bible places Abraham’s family at Ur and Harran",
+      "summary": "The Bible says that Abraham’s family came from Ur of the Chaldeans and lived at Harran. Both were cities of the moon god.",
+      "note": "No Mesopotamian text names Abraham. The Chaldeans arrived about a thousand years after the traditional date, so the phrase comes from later writers.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Genesis 11:27–12:5"
+        },
+        {
+          "work": "bible",
+          "ref": "Joshua 24:2"
+        }
+      ],
+      "sequence": 350
+    },
+    {
+      "event": "ishtar-visits-egypt",
+      "era": "mesopotamia-kassite",
+      "sequence": 470
+    },
+    {
+      "event": "fall-of-samaria",
+      "era": "mesopotamia-assyrian-empire",
+      "title": "Assyria conquers Israel",
+      "summary": "Shalmaneser V and Sargon II take Samaria. Sargon says that he deported 27,290 people and settled others in their place, and that he carried off the gods in whom they trusted.",
+      "note": "The Bible names only Shalmaneser. Sargon’s inscriptions claim the victory for himself.",
+      "sources": [
+        {
+          "work": "babylonian-chronicle",
+          "ref": "ABC 1"
+        },
+        {
+          "work": "assyrian-royal-inscriptions",
+          "ref": "Sargon II, Nimrud Prism"
+        },
+        {
+          "work": "bible",
+          "ref": "2 Kings 17"
+        }
+      ],
+      "sequence": 580
+    },
+    {
+      "event": "sennacheribs-siege",
+      "era": "mesopotamia-assyrian-empire",
+      "title": "Sennacherib invades Judah",
+      "summary": "Trusting in Ashur, Sennacherib takes 46 walled towns of Judah. He shuts up Hezekiah in Jerusalem “like a bird in a cage” and receives a heavy tribute. Carvings from Nineveh show the fall of Lachish.",
+      "note": "Both sides agree that Hezekiah paid tribute and that Jerusalem was not captured. The Bible says that an angel struck the Assyrian army. Sennacherib’s records give no reason for his leaving.",
+      "sources": [
+        {
+          "work": "sennacherib-annals",
+          "ref": "third campaign"
+        },
+        {
+          "work": "bible",
+          "ref": "2 Kings 18–19"
+        }
+      ],
+      "sequence": 600
+    },
+    {
+      "event": "assyria-invades-egypt",
+      "era": "mesopotamia-assyrian-empire",
+      "sequence": 640
+    },
+    {
+      "event": "sack-of-thebes",
+      "era": "mesopotamia-assyrian-empire",
+      "sequence": 670
+    },
+    {
+      "event": "necho-kills-josiah",
+      "era": "mesopotamia-babylonian-empire",
+      "title": "Egypt marches to save Assyria",
+      "summary": "Necho II of Egypt goes to help the last Assyrian king at Harran and kills Josiah of Judah on the way. The attempt fails, and Assyria is finished.",
+      "note": null,
+      "sequence": 710
+    },
+    {
+      "event": "fall-of-nineveh",
+      "era": "mesopotamia-assyrian-empire",
+      "title": "Nineveh falls and its gods are taken",
+      "summary": "Babylonians and Medes storm the Assyrian capital after three months. The Medes had already sacked Assur and its temple in 614 BC.",
+      "note": "A later Babylonian king said that this was Marduk’s revenge for Babylon.",
+      "sources": [
+        {
+          "work": "babylonian-chronicle",
+          "ref": "ABC 3"
+        },
+        {
+          "work": "bible",
+          "ref": "Nahum 1–3"
+        }
+      ],
+      "sequence": 680
+    },
+    {
+      "event": "first-deportation",
+      "era": "mesopotamia-babylonian-empire",
+      "title": "Nebuchadnezzar takes Jerusalem",
+      "summary": "The Babylonian Chronicle says that the king took “the city of Judah”, captured its king and put another on the throne.",
+      "note": "The chronicle dates the capture to 2 Adar, or 16 March 597 BC. It is one of the closest matches between the Bible and an outside record.",
+      "sources": [
+        {
+          "work": "babylonian-chronicle",
+          "ref": "ABC 5"
+        },
+        {
+          "work": "bible",
+          "ref": "2 Kings 24:10–17"
+        }
+      ],
+      "sequence": 740
+    },
+    {
+      "event": "fall-of-jerusalem",
+      "era": "mesopotamia-babylonian-empire",
+      "title": "Babylon destroys Jerusalem",
+      "summary": "Nebuchadnezzar’s army burns the city and the Temple of Solomon.",
+      "note": "No Babylonian account of this survives, because the chronicle breaks off in 594 BC. Burnt layers and arrowheads in Jerusalem, and letters from Lachish, show the destruction.",
+      "sequence": 780
+    },
+    {
+      "event": "babylonian-exile",
+      "era": "mesopotamia-babylonian-empire",
+      "title": "Exiles from Judah in Babylonia",
+      "summary": "People deported from Judah live in Babylon and in country towns, one of them named “town of Judah”. Exiles learn of the city’s gods, tower and stories at first hand.",
+      "note": "Tablets from Al-Yahudu name many Judeans who farmed, traded and married there. Some families stayed for good.",
+      "sources": [
+        {
+          "work": "al-yahudu-tablets",
+          "ref": "whole archive"
+        },
+        {
+          "work": "ration-tablets",
+          "ref": "Babylon 28178"
+        },
+        {
+          "work": "bible",
+          "ref": "2 Kings 25"
+        }
+      ],
+      "sequence": 770
+    },
+    {
+      "event": "belshazzars-feast",
+      "era": "mesopotamia-babylonian-empire",
+      "title": "Babylon falls to Cyrus of Persia",
+      "summary": "Persian troops enter Babylon without a battle in October 539 BC. Babylonian texts say that the rites of the temples were not interrupted.",
+      "note": "Belshazzar was the son of Nabonidus and governed in his absence. He was not a son of Nebuchadnezzar, as Daniel 5 calls him, and Babylonian texts do not call him king.",
+      "sources": [
+        {
+          "work": "babylonian-chronicle",
+          "ref": "Nabonidus Chronicle (ABC 7)"
+        },
+        {
+          "work": "bible",
+          "ref": "Daniel 5"
+        }
+      ],
+      "sequence": 810
+    },
+    {
+      "event": "edict-of-cyrus",
+      "era": "mesopotamia-persians-greeks",
+      "title": "Cyrus lets exiles go home",
+      "summary": "The Bible says that Cyrus let the people of Judah return and rebuild their Temple.",
+      "note": "The Cyrus Cylinder shows that he sent other peoples’ gods home, but it does not mention Judah.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Ezra 1:1–4"
+        },
+        {
+          "work": "cyrus-cylinder-text",
+          "ref": "lines 30–32"
+        }
+      ],
+      "sequence": 830
+    },
+    {
+      "event": "alexander-the-great",
+      "era": "mesopotamia-persians-greeks",
+      "title": "Alexander enters Babylon",
+      "summary": "Babylon opens its gates to Alexander in 331 BC. He sacrifices to Marduk, orders his ruined temple to be cleared, and dies in the city in 323 BC.",
+      "note": "A Babylonian diary records the day of his death with the words “the king died; clouds”.",
+      "sources": [
+        {
+          "work": "arrian",
+          "ref": "3.16.3–5"
+        },
+        {
+          "work": "arrian",
+          "ref": "7.17–28"
+        },
+        {
+          "work": "astronomical-diaries",
+          "ref": "323 BC"
+        }
+      ],
+      "sequence": 860
+    }
+  ],
+  "people": [
+    {
+      "person": "alexander",
+      "group": "mesopotamia-later",
+      "summary": "King of Macedon who sacrificed to Marduk, planned to rebuild his temple and died in Babylon."
+    }
+  ]
+}

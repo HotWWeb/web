@@ -1,0 +1,919 @@
+[
+  {
+    "id": "gilgamesh-quest",
+    "title": "The journeys of Gilgamesh",
+    "summary": "Gilgamesh goes to the Cedar Forest for fame. After his friend’s death he goes to the end of the world for eternal life, and comes home without it.",
+    "people": [
+      "gilgamesh-person"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -2700,
+      "end": -2600
+    },
+    "sequence": 10,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "gilgamesh-seeks-eternal-life",
+    "stops": [
+      {
+        "place": "uruk",
+        "certainty": "traditional",
+        "summary": "He rules Uruk harshly until the wild man Enkidu becomes his friend.",
+        "sources": [
+          {
+            "work": "gilgamesh",
+            "ref": "tablets I–III"
+          }
+        ]
+      },
+      {
+        "place": "mount-lebanon",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "The two kill Humbaba, guardian of the Cedar Forest, and cut down its trees.",
+        "sources": [
+          {
+            "work": "gilgamesh",
+            "ref": "tablets IV–V"
+          }
+        ]
+      },
+      {
+        "place": "uruk",
+        "certainty": "traditional",
+        "summary": "He turns down the goddess Ishtar. The gods punish the friends with Enkidu’s death.",
+        "sources": [
+          {
+            "work": "gilgamesh",
+            "ref": "tablets VI–VIII"
+          }
+        ]
+      },
+      {
+        "place": "bahrain-island",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He crosses the Waters of Death to Utnapishtim, who tells him of the Flood.",
+        "sources": [
+          {
+            "work": "gilgamesh",
+            "ref": "tablets IX–XI"
+          },
+          {
+            "work": "sumerian-flood-story",
+            "ref": "segment E"
+          }
+        ]
+      },
+      {
+        "place": "uruk",
+        "certainty": "traditional",
+        "summary": "A snake steals the plant that makes the old young. He returns to the walls of his city.",
+        "sources": [
+          {
+            "work": "gilgamesh",
+            "ref": "tablet XI"
+          }
+        ]
+      }
+    ],
+    "note": "This is legend. The date is the rough age of the real king who may lie behind it. The Mountains of Mashu and the home of Utnapishtim cannot be placed on a map."
+  },
+  {
+    "id": "sargon-conquests",
+    "title": "Sargon’s conquests",
+    "summary": "Sargon takes the cities of Sumer, then marches up the Euphrates to the Mediterranean, crediting the gods at each step.",
+    "people": [
+      "sargon-of-akkad"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -2334,
+      "end": -2279
+    },
+    "sequence": 20,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "sargon-rises",
+    "stops": [
+      {
+        "place": "kish",
+        "certainty": "known",
+        "summary": "He is said to have been cupbearer to the king of Kish.",
+        "sources": [
+          {
+            "work": "sargon-birth-legend",
+            "ref": "lines 1–15"
+          },
+          {
+            "work": "sumerian-king-list",
+            "ref": "lines 266–271"
+          }
+        ]
+      },
+      {
+        "place": "uruk",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He defeats Lugalzagesi and the city of Uruk.",
+        "sources": [
+          {
+            "work": "akkadian-inscriptions",
+            "ref": "Sargon"
+          }
+        ]
+      },
+      {
+        "place": "nippur",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He leads Lugalzagesi in a neck-stock to the gate of Enlil.",
+        "sources": [
+          {
+            "work": "akkadian-inscriptions",
+            "ref": "Sargon"
+          }
+        ]
+      },
+      {
+        "place": "tuttul",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He bows to the god Dagan, who gives him the Upper Land.",
+        "sources": [
+          {
+            "work": "akkadian-inscriptions",
+            "ref": "Sargon"
+          }
+        ]
+      },
+      {
+        "place": "ebla",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He claims Mari and Ebla, as far as the Cedar Forest.",
+        "sources": [
+          {
+            "work": "akkadian-inscriptions",
+            "ref": "Sargon"
+          }
+        ]
+      }
+    ],
+    "note": "His inscriptions are known from later copies made at Nippur. The order of events is not certain."
+  },
+  {
+    "id": "enheduanna-exile",
+    "title": "Enheduanna is driven out and returns",
+    "summary": "The high priestess is thrown out of her temple in a revolt, prays to Inanna and is restored.",
+    "people": [
+      "enheduanna"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -2285,
+      "end": -2250
+    },
+    "sequence": 30,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "enheduanna-hymns",
+    "stops": [
+      {
+        "place": "akkad",
+        "certainty": "approximate",
+        "summary": "Her father Sargon chooses her for the temple at Ur.",
+        "sources": [
+          {
+            "work": "excavations",
+            "ref": "Disk of Enheduanna"
+          }
+        ]
+      },
+      {
+        "place": "ur",
+        "certainty": "known",
+        "summary": "She serves the moon god Nanna as his high priestess.",
+        "sources": [
+          {
+            "work": "sumerian-temple-hymns",
+            "ref": "whole text"
+          },
+          {
+            "work": "excavations",
+            "ref": "Disk of Enheduanna"
+          }
+        ]
+      },
+      {
+        "place": "ur",
+        "certainty": "known",
+        "summary": "A rebel named Lugal-Ane drives her from the temple to wander in the wild.",
+        "sources": [
+          {
+            "work": "exaltation-of-inana",
+            "ref": "lines 66–108"
+          }
+        ]
+      },
+      {
+        "place": "ur",
+        "certainty": "known",
+        "summary": "She takes her case to Inanna, and the goddess accepts her prayer.",
+        "sources": [
+          {
+            "work": "exaltation-of-inana",
+            "ref": "lines 109–154"
+          }
+        ]
+      }
+    ],
+    "note": "It is told in a hymn under her name. The copies are several centuries later than her life."
+  },
+  {
+    "id": "hammurabi-conquests",
+    "title": "Hammurabi joins the land",
+    "summary": "In about ten years Hammurabi defeats every rival and claims to have restored the temples of each city.",
+    "people": [
+      "hammurabi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -1764,
+      "end": -1755
+    },
+    "sequence": 40,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "code-of-hammurabi",
+    "stops": [
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "summary": "He rules the city of Marduk.",
+        "sources": [
+          {
+            "work": "laws-of-hammurabi",
+            "ref": "prologue"
+          }
+        ]
+      },
+      {
+        "place": "eshnunna",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He defeats Elam and later takes Eshnunna.",
+        "sources": [
+          {
+            "work": "hammurabi-year-names",
+            "ref": "years 30–38"
+          }
+        ]
+      },
+      {
+        "place": "larsa",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -1763,
+          "end": -1763
+        },
+        "summary": "He conquers Larsa and the south.",
+        "sources": [
+          {
+            "work": "hammurabi-year-names",
+            "ref": "year 31"
+          }
+        ]
+      },
+      {
+        "place": "mari",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": -1761,
+          "end": -1759
+        },
+        "summary": "He takes Mari and later pulls down its walls.",
+        "sources": [
+          {
+            "work": "hammurabi-year-names",
+            "ref": "years 33 and 35"
+          }
+        ]
+      },
+      {
+        "place": "sippar",
+        "certainty": "known",
+        "summary": "His laws may have stood in the temple of Shamash here before they were carried off to Susa.",
+        "sources": [
+          {
+            "work": "laws-of-hammurabi",
+            "ref": "epilogue"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "marduk-to-assur",
+    "title": "Tukulti-Ninurta carries off Marduk",
+    "summary": "The king takes the god of Babylon as spoil, builds himself a new city and is murdered by his own sons.",
+    "people": [
+      "tukulti-ninurta"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -1225,
+      "end": -1207
+    },
+    "sequence": 50,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "tukulti-ninurta-takes-marduk",
+    "stops": [
+      {
+        "place": "assur",
+        "certainty": "known",
+        "summary": "He sets out in the name of Ashur.",
+        "sources": [
+          {
+            "work": "assyrian-royal-inscriptions",
+            "ref": "Tukulti-Ninurta I"
+          }
+        ]
+      },
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He pulls down the wall and takes the statue of Marduk.",
+        "sources": [
+          {
+            "work": "babylonian-chronicle",
+            "ref": "Chronicle P (ABC 22)"
+          }
+        ]
+      },
+      {
+        "place": "assur",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He brings the statue to Assyria.",
+        "sources": [
+          {
+            "work": "babylonian-chronicle",
+            "ref": "Chronicle P (ABC 22)"
+          }
+        ]
+      },
+      {
+        "place": "kar-tukulti-ninurta",
+        "certainty": "known",
+        "summary": "He builds a new city with a temple to Ashur across the river. There he is besieged in his palace and killed.",
+        "sources": [
+          {
+            "work": "assyrian-royal-inscriptions",
+            "ref": "Tukulti-Ninurta I"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shalmaneser-to-qarqar",
+    "title": "Shalmaneser III marches to Qarqar",
+    "summary": "The king crosses the Euphrates, sacrifices to the storm god of Aleppo and meets an alliance that includes Ahab of Israel.",
+    "people": [
+      "shalmaneser-iii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -853,
+      "end": -853
+    },
+    "sequence": 60,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "qarqar-and-ahab",
+    "stops": [
+      {
+        "place": "nineveh",
+        "certainty": "known",
+        "summary": "He leaves Nineveh in the spring.",
+        "sources": [
+          {
+            "work": "assyrian-royal-inscriptions",
+            "ref": "Kurkh Monolith"
+          }
+        ]
+      },
+      {
+        "place": "aleppo",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The city gives in, and he sacrifices to the storm god Hadad.",
+        "sources": [
+          {
+            "work": "assyrian-royal-inscriptions",
+            "ref": "Kurkh Monolith"
+          }
+        ]
+      },
+      {
+        "place": "qarqar",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He fights twelve kings and claims to have won.",
+        "event": "qarqar-and-ahab",
+        "sources": [
+          {
+            "work": "assyrian-royal-inscriptions",
+            "ref": "Kurkh Monolith"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sennacherib-to-judah",
+    "title": "Sennacherib’s campaign against Judah",
+    "summary": "The Assyrian army comes down the coast, defeats an army from Egypt and overruns Judah.",
+    "people": [
+      "sennacherib"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -701,
+      "end": -701
+    },
+    "sequence": 70,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "sennacheribs-siege",
+    "stops": [
+      {
+        "place": "nineveh",
+        "certainty": "known",
+        "summary": "He sets out from Nineveh.",
+        "sources": [
+          {
+            "work": "sennacherib-annals",
+            "ref": "third campaign"
+          }
+        ]
+      },
+      {
+        "place": "sidon",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The king of Sidon flees overseas.",
+        "sources": [
+          {
+            "work": "sennacherib-annals",
+            "ref": "third campaign"
+          }
+        ]
+      },
+      {
+        "place": "ascalon",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He deports the king of Ashkelon with the gods of his family.",
+        "sources": [
+          {
+            "work": "sennacherib-annals",
+            "ref": "third campaign"
+          }
+        ]
+      },
+      {
+        "place": "ekron",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Near here, at Eltekeh, he defeats an army from Egypt and Kush, and then punishes Ekron.",
+        "sources": [
+          {
+            "work": "sennacherib-annals",
+            "ref": "third campaign"
+          }
+        ]
+      },
+      {
+        "place": "lachish",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He storms the city. The siege is carved on the walls of his palace.",
+        "sources": [
+          {
+            "work": "lachish-reliefs",
+            "ref": "Southwest Palace, Nineveh"
+          },
+          {
+            "work": "bible",
+            "ref": "2 Kings 18:14"
+          }
+        ]
+      },
+      {
+        "place": "nineveh",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He goes home without taking Jerusalem. Twenty years later his own son kills him.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 19:36–37"
+          },
+          {
+            "work": "babylonian-chronicle",
+            "ref": "ABC 1"
+          }
+        ]
+      }
+    ],
+    "note": "The order follows his own records. The Bible tells the story from the side of Jerusalem."
+  },
+  {
+    "id": "esarhaddon-to-egypt",
+    "title": "Esarhaddon’s road to Egypt",
+    "summary": "After a good omen from the moon god, Esarhaddon crosses the desert and takes Memphis.",
+    "people": [
+      "esarhaddon"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -671,
+      "end": -671
+    },
+    "sequence": 80,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "assyria-invades-egypt",
+    "stops": [
+      {
+        "place": "haran",
+        "certainty": "known",
+        "summary": "In a temple of cedar near Harran he is crowned before the moon god and told that he will conquer Egypt.",
+        "sources": [
+          {
+            "work": "state-archives-of-assyria",
+            "ref": "SAA 10 174"
+          }
+        ]
+      },
+      {
+        "place": "raphia",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Camels of the Arab kings carry water for his army into Sinai.",
+        "sources": [
+          {
+            "work": "esarhaddon-inscriptions",
+            "ref": "Nahr el-Kalb and related texts"
+          }
+        ]
+      },
+      {
+        "place": "memphis",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He takes the city in half a day, or so he says.",
+        "event": "assyria-invades-egypt",
+        "sources": [
+          {
+            "work": "esarhaddon-inscriptions",
+            "ref": "Zinjirli Stela"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nebuchadnezzar-campaigns",
+    "title": "Nebuchadnezzar takes the west",
+    "summary": "As prince and then king, Nebuchadnezzar takes over Syria and Judah from Egypt.",
+    "people": [
+      "nebuchadnezzar-ii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -605,
+      "end": -587
+    },
+    "sequence": 90,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "first-deportation",
+    "stops": [
+      {
+        "place": "carchemish",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -605,
+          "end": -605
+        },
+        "summary": "He destroys the Egyptian army.",
+        "sources": [
+          {
+            "work": "babylonian-chronicle",
+            "ref": "ABC 5"
+          },
+          {
+            "work": "bible",
+            "ref": "Jeremiah 46:2"
+          }
+        ]
+      },
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -605,
+          "end": -605
+        },
+        "summary": "He hurries home on his father’s death to take the throne.",
+        "sources": [
+          {
+            "work": "babylonian-chronicle",
+            "ref": "ABC 5"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -597,
+          "end": -597
+        },
+        "summary": "He captures the city and its king.",
+        "event": "first-deportation",
+        "sources": [
+          {
+            "work": "babylonian-chronicle",
+            "ref": "ABC 5"
+          },
+          {
+            "work": "bible",
+            "ref": "2 Kings 24:10–17"
+          }
+        ]
+      },
+      {
+        "place": "riblah",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -587,
+          "end": -587
+        },
+        "summary": "From his camp in Syria he passes judgment on King Zedekiah, while his army destroys Jerusalem.",
+        "sources": [
+          {
+            "work": "bible",
+            "ref": "2 Kings 25:6–7"
+          },
+          {
+            "work": "bible",
+            "ref": "2 Kings 25:20–21"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nabonidus-to-tayma",
+    "title": "Nabonidus in Arabia",
+    "summary": "The king leaves Babylon to his son Belshazzar for ten years and lives at the oasis of Tayma.",
+    "people": [
+      "nabonidus"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -553,
+      "end": -539
+    },
+    "sequence": 100,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "nabonidus-and-sin",
+    "stops": [
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "summary": "He hands the army to his eldest son and leaves.",
+        "sources": [
+          {
+            "work": "verse-account",
+            "ref": "whole text"
+          },
+          {
+            "work": "babylonian-chronicle",
+            "ref": "Nabonidus Chronicle (ABC 7)"
+          }
+        ]
+      },
+      {
+        "place": "tayma",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He takes the oasis and builds a palace there.",
+        "sources": [
+          {
+            "work": "nabonidus-inscriptions",
+            "ref": "Harran Stele"
+          }
+        ]
+      },
+      {
+        "place": "medina",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He goes as far as Yathrib, later called Medina.",
+        "sources": [
+          {
+            "work": "nabonidus-inscriptions",
+            "ref": "Harran Stele"
+          }
+        ]
+      },
+      {
+        "place": "haran",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He finishes the temple of the moon god, as he says a dream had told him to.",
+        "sources": [
+          {
+            "work": "nabonidus-inscriptions",
+            "ref": "Harran Stele"
+          }
+        ]
+      },
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -539,
+          "end": -539
+        },
+        "summary": "He is captured in Babylon after the Persians enter.",
+        "event": "belshazzars-feast",
+        "sources": [
+          {
+            "work": "babylonian-chronicle",
+            "ref": "Nabonidus Chronicle (ABC 7)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "berossus-to-cos",
+    "title": "Berossus moves to Cos",
+    "summary": "A Babylonian priest is said to have opened a school of astrology on a Greek island.",
+    "people": [
+      "berossus-person"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": -290,
+      "end": -260
+    },
+    "sequence": 110,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "berossus-writes",
+    "stops": [
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "summary": "He serves the temple of Marduk.",
+        "sources": [
+          {
+            "work": "berossus",
+            "ref": "book 1"
+          }
+        ]
+      },
+      {
+        "place": "cos",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He settles on Cos and teaches the Babylonian science of the stars.",
+        "sources": [
+          {
+            "work": "vitruvius",
+            "ref": "9.6.2"
+          }
+        ]
+      }
+    ],
+    "note": "The move is first reported by the Roman writer Vitruvius, over 200 years later, and many scholars doubt it."
+  },
+  {
+    "id": "george-smith-expeditions",
+    "title": "George Smith looks for the rest of the Flood",
+    "summary": "A newspaper pays for Smith to search Nineveh for the missing lines of the flood tablet, and he finds a piece within days.",
+    "people": [
+      "george-smith"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1873,
+      "end": 1876
+    },
+    "sequence": 28730,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "event": "george-smith-flood-tablet",
+    "stops": [
+      {
+        "place": "london",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1873,
+          "end": 1873
+        },
+        "summary": "The Daily Telegraph offers 1,000 guineas for the trip.",
+        "sources": [
+          {
+            "work": "george-smith-discoveries",
+            "ref": "chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "nineveh",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1873,
+          "end": 1873
+        },
+        "summary": "He finds a fragment that seems to fill the gap. It later proves to belong to the story of Atrahasis.",
+        "sources": [
+          {
+            "work": "george-smith-discoveries",
+            "ref": "chapter 7"
+          }
+        ]
+      },
+      {
+        "place": "aleppo",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1876,
+          "end": 1876
+        },
+        "summary": "On his third expedition he falls ill and dies near Aleppo, aged 36.",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "George Smith (Assyriologist)"
+          }
+        ]
+      }
+    ]
+  }
+]
