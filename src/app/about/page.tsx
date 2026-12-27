@@ -121,6 +121,16 @@ const HISTORY_CREDITS: Credit[] = [
     url: "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/human-sacrifices/",
     use: "Used to check the Viking Age finds at Trelleborg. It is not quoted.",
   },
+  {
+    name: "Medievalists.net, on Hofstaðir in Iceland",
+    url: "https://www.medievalists.net/2010/03/bloody-slaughter-ritual-decapitation-and-display-at-the-viking-settlement-of-hofsta%C3%B0ir-iceland/",
+    use: "Used to check the cattle sacrifices at Hofstaðir. It is not quoted.",
+  },
+  {
+    name: "John Monfasani, “Pletho's date of death and the burning of his Laws”",
+    url: "https://doi.org/10.1515/BYZS.2005.459",
+    use: "Its abstract was used to check when Plethon died. It is not quoted.",
+  },
 ];
 
 const SITE_CREDITS: Credit[] = [

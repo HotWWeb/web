@@ -78,6 +78,82 @@
       "era": "modern-church"
     },
     {
+      "event": "julian-restores-the-gods",
+      "era": "christian-empire"
+    },
+    {
+      "event": "serapeum-destroyed",
+      "era": "christian-empire"
+    },
+    {
+      "event": "theodosius-bans-sacrifice",
+      "era": "christian-empire"
+    },
+    {
+      "event": "academy-closed",
+      "era": "early-medieval"
+    },
+    {
+      "event": "parthenon-becomes-church",
+      "era": "early-medieval"
+    },
+    {
+      "event": "syracuse-temple-becomes-cathedral",
+      "era": "early-medieval"
+    },
+    {
+      "event": "parthenon-catholic-cathedral",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "donars-oak",
+      "era": "early-medieval"
+    },
+    {
+      "event": "irminsul-destroyed",
+      "era": "early-medieval"
+    },
+    {
+      "event": "lindisfarne-raid",
+      "era": "early-medieval"
+    },
+    {
+      "event": "ansgar-at-birka",
+      "era": "early-medieval"
+    },
+    {
+      "event": "guthrum-baptised",
+      "era": "early-medieval"
+    },
+    {
+      "event": "rollo-baptised",
+      "era": "early-medieval"
+    },
+    {
+      "event": "harald-bluetooth-baptised",
+      "era": "early-medieval"
+    },
+    {
+      "event": "olaf-tryggvason-converts-norway",
+      "era": "early-medieval"
+    },
+    {
+      "event": "iceland-converts",
+      "era": "early-medieval"
+    },
+    {
+      "event": "olof-skotkonung-baptised",
+      "era": "early-medieval"
+    },
+    {
+      "event": "battle-of-stiklestad",
+      "era": "early-medieval"
+    },
+    {
+      "event": "uppsala-temple-ends",
+      "era": "age-of-crusades"
+    },
+    {
       "event": "rhineland-massacres",
       "era": "age-of-crusades"
     },

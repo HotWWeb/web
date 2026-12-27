@@ -1,0 +1,39 @@
+{
+  "events": [
+    {
+      "event": "augustine-of-canterbury",
+      "era": "norse-migration"
+    },
+    {
+      "event": "baptism-of-vladimir",
+      "era": "norse-conversion"
+    },
+    {
+      "event": "archdiocese-of-lund",
+      "era": "norse-conversion"
+    },
+    {
+      "event": "norwegian-crusade",
+      "era": "norse-conversion"
+    },
+    {
+      "event": "archdiocese-of-nidaros",
+      "era": "norse-afterlife"
+    }
+  ],
+  "people": [
+    {
+      "person": "ibn-fadlan-person",
+      "group": "norse-observers",
+      "summary": "Muslim envoy from Baghdad who left the best eyewitness account of a Norse funeral."
+    }
+  ],
+  "journeys": [
+    {
+      "journey": "ibn-fadlan-to-the-volga",
+      "title": "From Baghdad to the Volga",
+      "summary": "A caliph’s envoy travels through Central Asia to the Volga Bulgars. There he meets Norse traders and sees a chief burned in his ship.",
+      "note": "Told in his own account, but the part about his return is lost."
+    }
+  ]
+}

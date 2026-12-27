@@ -1,0 +1,1448 @@
+[
+  {
+    "id": "labours-of-heracles-route",
+    "title": "The labours of Heracles",
+    "summary": "Heracles is sent further and further from Tiryns, from nearby Nemea to the western edge of the world and the gate of the underworld.",
+    "people": [
+      "heracles"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -1350,
+      "end": -1200
+    },
+    "sequence": 10,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "tiryns",
+        "certainty": "traditional",
+        "summary": "He enters the service of King Eurystheus.",
+        "event": "labours-of-heracles",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.4.12"
+          }
+        ]
+      },
+      {
+        "place": "nemea",
+        "certainty": "traditional",
+        "summary": "He strangles the Nemean lion.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.1"
+          }
+        ]
+      },
+      {
+        "place": "lerna",
+        "certainty": "traditional",
+        "summary": "He kills the many-headed Hydra.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.2"
+          }
+        ]
+      },
+      {
+        "place": "erymanthos",
+        "certainty": "traditional",
+        "summary": "He captures the Erymanthian boar alive.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.4"
+          }
+        ]
+      },
+      {
+        "place": "elis",
+        "certainty": "traditional",
+        "summary": "He cleans the stables of King Augeas by turning two rivers through them.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.5"
+          }
+        ]
+      },
+      {
+        "place": "stymphalia",
+        "certainty": "traditional",
+        "summary": "He drives the man-eating birds from the lake.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.6"
+          }
+        ]
+      },
+      {
+        "place": "knossos",
+        "certainty": "traditional",
+        "summary": "He masters the Cretan bull.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.7"
+          }
+        ]
+      },
+      {
+        "place": "abdera",
+        "certainty": "traditional",
+        "summary": "He takes the man-eating horses of Diomedes. The city of Abdera is named after his friend.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.8"
+          }
+        ]
+      },
+      {
+        "place": "themiscyra",
+        "certainty": "traditional",
+        "summary": "He wins the belt of the Amazon queen Hippolyta.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.9"
+          }
+        ]
+      },
+      {
+        "place": "cadiz",
+        "certainty": "traditional",
+        "summary": "He takes the cattle of Geryon from an island in the far west.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.10"
+          },
+          {
+            "work": "strabo",
+            "ref": "3.5.4"
+          }
+        ]
+      },
+      {
+        "place": "tangier",
+        "certainty": "traditional",
+        "summary": "He brings back the golden apples of the Hesperides. Stories place their garden in several countries.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.11"
+          },
+          {
+            "work": "pliny-natural-history",
+            "ref": "5.2–3"
+          }
+        ]
+      },
+      {
+        "place": "taenarum",
+        "certainty": "traditional",
+        "summary": "He goes down to the underworld here and drags up the hound Cerberus.",
+        "sources": [
+          {
+            "work": "apollodorus",
+            "ref": "2.5.12"
+          }
+        ]
+      }
+    ],
+    "note": "A legend. The years only show roughly where ancient writers placed Heracles, before the Trojan War. The capture of the Ceryneian deer is left off the map because it ranged over a wide area."
+  },
+  {
+    "id": "argonauts-to-colchis",
+    "title": "The voyage of the Argo",
+    "summary": "Jason and a crew of heroes sail from Thessaly through the Bosporus to the far end of the Black Sea.",
+    "people": [
+      "jason"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -1290,
+      "end": -1225
+    },
+    "sequence": 20,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "iolcus",
+        "certainty": "traditional",
+        "summary": "King Pelias sends Jason to fetch the Golden Fleece.",
+        "event": "voyage-of-the-argonauts",
+        "sources": [
+          {
+            "work": "pindar",
+            "ref": "Pythian 4.70–168"
+          },
+          {
+            "work": "apollonius-argonautica",
+            "ref": "1.1–17"
+          }
+        ]
+      },
+      {
+        "place": "lemnos",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "The crew stay with the women of Lemnos.",
+        "sources": [
+          {
+            "work": "apollonius-argonautica",
+            "ref": "1.601–909"
+          }
+        ]
+      },
+      {
+        "place": "samothrace",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "They are initiated into the island’s secret rites.",
+        "sources": [
+          {
+            "work": "apollonius-argonautica",
+            "ref": "1.915–921"
+          }
+        ]
+      },
+      {
+        "place": "cyzicus",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "They kill their host, King Cyzicus, by mistake in the dark.",
+        "sources": [
+          {
+            "work": "apollonius-argonautica",
+            "ref": "1.936–1077"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "They pass the Clashing Rocks at the mouth of the Black Sea.",
+        "sources": [
+          {
+            "work": "apollonius-argonautica",
+            "ref": "2.549–606"
+          }
+        ]
+      },
+      {
+        "place": "sinope",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "They call at Sinope on the southern shore.",
+        "sources": [
+          {
+            "work": "apollonius-argonautica",
+            "ref": "2.946–961"
+          }
+        ]
+      },
+      {
+        "place": "colchis",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "Medea helps Jason to take the Fleece from the dragon that guards it.",
+        "sources": [
+          {
+            "work": "apollonius-argonautica",
+            "ref": "3.1–4.182"
+          }
+        ]
+      }
+    ],
+    "note": "A legend. Ancient writers placed it a generation before the Trojan War. Accounts of the return journey differ widely, so only the way out is shown."
+  },
+  {
+    "id": "odysseus-to-ithaca",
+    "title": "Odysseus sails home",
+    "summary": "After the fall of Troy the gods keep Odysseus from home for ten years.",
+    "people": [
+      "odysseus"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -1184,
+      "end": -1174
+    },
+    "sequence": 30,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "ilion",
+        "certainty": "traditional",
+        "summary": "He leaves the ruins of Troy.",
+        "event": "trojan-war",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "9.38–39"
+          }
+        ]
+      },
+      {
+        "place": "maroneia",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He raids the Cicones and is given strong wine by a priest of Apollo.",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "9.39–61"
+          },
+          {
+            "work": "odyssey",
+            "ref": "9.196–211"
+          }
+        ]
+      },
+      {
+        "place": "djerba",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "Some of his men eat the lotus and forget their home.",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "9.82–104"
+          },
+          {
+            "work": "strabo",
+            "ref": "17.3.17"
+          }
+        ]
+      },
+      {
+        "place": "etna",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He blinds the Cyclops Polyphemus, a son of Poseidon, and earns the god’s hatred.",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "9.105–566"
+          }
+        ]
+      },
+      {
+        "place": "lipari",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "Aeolus gives him a bag holding the winds, which his crew open.",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "10.1–79"
+          }
+        ]
+      },
+      {
+        "place": "circeo",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "The witch Circe turns his men into pigs. He stays with her for a year.",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "10.135–574"
+          }
+        ]
+      },
+      {
+        "place": "avernus",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He speaks with the dead.",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "11"
+          },
+          {
+            "work": "strabo",
+            "ref": "5.4.5"
+          }
+        ]
+      },
+      {
+        "place": "strait-of-messina",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He passes between Scylla and Charybdis.",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "12.201–259"
+          },
+          {
+            "work": "thucydides",
+            "ref": "4.24"
+          }
+        ]
+      },
+      {
+        "place": "gozo",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "The nymph Calypso keeps him on her island for seven years.",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "7.244–266"
+          },
+          {
+            "work": "odyssey",
+            "ref": "5.1–281"
+          }
+        ]
+      },
+      {
+        "place": "corfu",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "The Phaeacians welcome him and hear his story.",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "6–8"
+          },
+          {
+            "work": "thucydides",
+            "ref": "1.25"
+          }
+        ]
+      },
+      {
+        "place": "ithaca",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He comes home in disguise, kills the suitors and is reunited with Penelope.",
+        "sources": [
+          {
+            "work": "odyssey",
+            "ref": "13–23"
+          }
+        ]
+      }
+    ],
+    "note": "A legend. Homer’s places cannot be put on a map with any certainty. These are the sites that later Greek, Roman and local tradition chose."
+  },
+  {
+    "id": "pythagoras-to-italy",
+    "title": "From Samos to southern Italy",
+    "summary": "Pythagoras leaves the rule of Polycrates and founds his community in Italy.",
+    "people": [
+      "pythagoras"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -532,
+      "end": -490
+    },
+    "sequence": 40,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "samos",
+        "certainty": "known",
+        "summary": "He grows up on Samos and leaves because of its ruler, Polycrates.",
+        "sources": [
+          {
+            "work": "diogenes-laertius",
+            "ref": "8.1–3"
+          }
+        ]
+      },
+      {
+        "place": "croton",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He founds a community that follows his teaching on the soul and on purity.",
+        "event": "pythagoras-at-croton",
+        "sources": [
+          {
+            "work": "diogenes-laertius",
+            "ref": "8.3"
+          }
+        ]
+      },
+      {
+        "place": "metapontum",
+        "certainty": "known",
+        "summary": "He dies here after his followers are driven from Croton.",
+        "sources": [
+          {
+            "work": "diogenes-laertius",
+            "ref": "8.40"
+          }
+        ]
+      }
+    ],
+    "note": "The move to Italy is known from writers of the 4th century BC, quoted in later books. His earlier travels to Egypt and Babylon are left out because they are doubtful."
+  },
+  {
+    "id": "herodotus-travels",
+    "title": "Herodotus asks about the gods",
+    "summary": "Herodotus visits temples from Phoenicia to southern Egypt and reports what the priests told him.",
+    "people": [
+      "herodotus"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -460,
+      "end": -425
+    },
+    "sequence": 50,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "halicarnassus",
+        "certainty": "known",
+        "summary": "He is born here.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "1.1"
+          }
+        ]
+      },
+      {
+        "place": "heliopolis",
+        "certainty": "known",
+        "summary": "He compares what priests say here, at Memphis and at Thebes.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "2.3"
+          }
+        ]
+      },
+      {
+        "place": "memphis",
+        "certainty": "known",
+        "summary": "He talks with the priests of Hephaestus, the Greek name for Ptah.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "2.3"
+          },
+          {
+            "work": "herodotus",
+            "ref": "2.99"
+          }
+        ]
+      },
+      {
+        "place": "egyptian-thebes",
+        "certainty": "known",
+        "summary": "Priests show him statues of 345 generations of high priests.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "2.143"
+          }
+        ]
+      },
+      {
+        "place": "elephantine",
+        "certainty": "known",
+        "summary": "He travels this far up the Nile to see for himself.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "2.29"
+          }
+        ]
+      },
+      {
+        "place": "tyre",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He visits the temple of Heracles, the Phoenician Melqart, to learn how old the god is.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "2.44"
+          }
+        ]
+      },
+      {
+        "place": "thasos",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He finds another temple of Heracles founded by Phoenicians.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "2.44"
+          }
+        ]
+      },
+      {
+        "place": "dodona",
+        "certainty": "known",
+        "summary": "Three priestesses tell him how their oracle began.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "2.55"
+          }
+        ]
+      },
+      {
+        "place": "thurii",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He settles in this new Greek city in Italy.",
+        "sources": [
+          {
+            "work": "strabo",
+            "ref": "14.2.16"
+          }
+        ]
+      }
+    ],
+    "note": "He does not say in what order he made his journeys, or when. The order here is a guess, and some scholars doubt that he saw everything he describes."
+  },
+  {
+    "id": "alexander-and-the-gods",
+    "title": "Alexander honours the gods",
+    "summary": "From Macedon to Babylon, Alexander sacrifices at the great shrines on his route.",
+    "people": [
+      "alexander"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "exact",
+      "start": -335,
+      "end": -323
+    },
+    "sequence": 60,
+    "traditions": [
+      "greek"
+    ],
+    "event": "alexander-the-great",
+    "stops": [
+      {
+        "place": "dion",
+        "certainty": "known",
+        "summary": "He holds a festival for Olympian Zeus before the campaign.",
+        "sources": [
+          {
+            "work": "arrian",
+            "ref": "1.11.1"
+          },
+          {
+            "work": "diodorus",
+            "ref": "17.16"
+          }
+        ]
+      },
+      {
+        "place": "ilion",
+        "certainty": "known",
+        "summary": "He sacrifices to Athena at Troy and honours the tomb of Achilles.",
+        "sources": [
+          {
+            "work": "arrian",
+            "ref": "1.11.7–12.1"
+          },
+          {
+            "work": "plutarch-lives",
+            "ref": "Alexander 15"
+          }
+        ]
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He gives taxes to the temple of Artemis and offers to pay for its rebuilding.",
+        "sources": [
+          {
+            "work": "arrian",
+            "ref": "1.17.10"
+          },
+          {
+            "work": "strabo",
+            "ref": "14.1.22"
+          }
+        ]
+      },
+      {
+        "place": "gordion",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He undoes the knot that was said to promise the rule of Asia.",
+        "sources": [
+          {
+            "work": "arrian",
+            "ref": "2.3"
+          },
+          {
+            "work": "plutarch-lives",
+            "ref": "Alexander 18"
+          }
+        ]
+      },
+      {
+        "place": "tyre",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He besieges the city, then sacrifices to Heracles, the Phoenician Melqart.",
+        "sources": [
+          {
+            "work": "arrian",
+            "ref": "2.15–24"
+          }
+        ]
+      },
+      {
+        "place": "memphis",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He sacrifices to Apis and the other gods of Egypt.",
+        "sources": [
+          {
+            "work": "arrian",
+            "ref": "3.1.4"
+          }
+        ]
+      },
+      {
+        "place": "siwa",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -331,
+          "end": -331
+        },
+        "summary": "He consults the oracle of Ammon.",
+        "event": "alexander-at-siwa",
+        "sources": [
+          {
+            "work": "arrian",
+            "ref": "3.3–4"
+          }
+        ]
+      },
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He orders the temple of Bel to be rebuilt, and later dies in the city.",
+        "sources": [
+          {
+            "work": "arrian",
+            "ref": "3.16.4–5"
+          },
+          {
+            "work": "arrian",
+            "ref": "7.17"
+          },
+          {
+            "work": "arrian",
+            "ref": "7.25–26"
+          }
+        ]
+      }
+    ],
+    "note": "Only stops with a religious purpose are shown. The main surviving accounts were written over 300 years later, though they used the works of men who were there. His campaigns further east are left out."
+  },
+  {
+    "id": "apollonius-journeys",
+    "title": "The wanderings of Apollonius",
+    "summary": "Apollonius seeks wisdom in the East, then teaches and works wonders in the Greek world.",
+    "people": [
+      "apollonius-of-tyana"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 98
+    },
+    "sequence": 70,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "tyana",
+        "certainty": "known",
+        "summary": "He is born here to a wealthy family.",
+        "sources": [
+          {
+            "work": "philostratus-apollonius",
+            "ref": "1.4"
+          }
+        ]
+      },
+      {
+        "place": "aegae-cilicia",
+        "certainty": "known",
+        "summary": "He lives in the temple of Asclepius as a young man.",
+        "sources": [
+          {
+            "work": "philostratus-apollonius",
+            "ref": "1.7–8"
+          }
+        ]
+      },
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He meets the Magi.",
+        "sources": [
+          {
+            "work": "philostratus-apollonius",
+            "ref": "1.25–40"
+          }
+        ]
+      },
+      {
+        "place": "taxila",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He visits the king and goes on to learn from the wise men of India.",
+        "sources": [
+          {
+            "work": "philostratus-apollonius",
+            "ref": "2.20–42"
+          }
+        ]
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "summary": "He is said to end a plague here.",
+        "sources": [
+          {
+            "work": "philostratus-apollonius",
+            "ref": "4.1–10"
+          }
+        ]
+      },
+      {
+        "place": "athens",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He comes for the Mysteries, and is at first refused.",
+        "sources": [
+          {
+            "work": "philostratus-apollonius",
+            "ref": "4.17–18"
+          }
+        ]
+      },
+      {
+        "place": "olympia",
+        "certainty": "known",
+        "summary": "He speaks to the crowds at the games.",
+        "sources": [
+          {
+            "work": "philostratus-apollonius",
+            "ref": "4.27–31"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He arrives while Nero is persecuting philosophers.",
+        "sources": [
+          {
+            "work": "philostratus-apollonius",
+            "ref": "4.35–47"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He advises the future emperor Vespasian.",
+        "sources": [
+          {
+            "work": "philostratus-apollonius",
+            "ref": "5.24–38"
+          }
+        ]
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "summary": "He announces the murder of Domitian at the hour it happens in Rome.",
+        "sources": [
+          {
+            "work": "philostratus-apollonius",
+            "ref": "8.25–26"
+          }
+        ]
+      }
+    ],
+    "note": "Almost everything comes from the book by Philostratus, written more than a century later. Much of it is probably fiction, above all the journey to India."
+  },
+  {
+    "id": "aristides-and-asclepius",
+    "title": "Aristides looks for a cure",
+    "summary": "Illness ends the orator’s visit to Rome and leads him to the sanctuary of Asclepius.",
+    "people": [
+      "aelius-aristides"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 141,
+      "end": 147
+    },
+    "sequence": 80,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "smyrna",
+        "certainty": "known",
+        "summary": "He falls ill after a journey to Egypt and prays to Serapis.",
+        "sources": [
+          {
+            "work": "aristides-orations",
+            "ref": "45"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He arrives very ill and cannot make his name as a speaker.",
+        "sources": [
+          {
+            "work": "aristides-orations",
+            "ref": "48.60–63"
+          }
+        ]
+      },
+      {
+        "place": "smyrna",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He comes home, and Asclepius begins to speak to him in dreams.",
+        "sources": [
+          {
+            "work": "aristides-orations",
+            "ref": "48.5–7"
+          }
+        ]
+      },
+      {
+        "place": "pergamon",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He spends about two years in the sanctuary of Asclepius, following cures sent in dreams.",
+        "sources": [
+          {
+            "work": "aristides-orations",
+            "ref": "48.70"
+          }
+        ]
+      }
+    ],
+    "note": "Told in his own Sacred Tales. The exact years are debated."
+  },
+  {
+    "id": "pausanias-tour",
+    "title": "Pausanias tours Greece",
+    "summary": "The guidebook leads readers from Athens around the Peloponnese and north to Delphi.",
+    "people": [
+      "pausanias-the-traveller"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 150,
+      "end": 180
+    },
+    "sequence": 90,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "athens",
+        "certainty": "known",
+        "summary": "He describes the Acropolis and its temples.",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "1.1–30"
+          }
+        ]
+      },
+      {
+        "place": "eleusis",
+        "certainty": "known",
+        "summary": "A dream forbids him to describe what lies inside the sanctuary.",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "1.38.6–7"
+          }
+        ]
+      },
+      {
+        "place": "corinth",
+        "certainty": "known",
+        "summary": "He visits the city that the Romans had rebuilt.",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "2.1–5"
+          }
+        ]
+      },
+      {
+        "place": "mycenae",
+        "certainty": "known",
+        "summary": "He sees the Lion Gate and the graves said to belong to Agamemnon’s family.",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "2.16.5–7"
+          }
+        ]
+      },
+      {
+        "place": "epidaurus",
+        "certainty": "known",
+        "summary": "He describes the sanctuary of Asclepius and its record of cures.",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "2.26–28"
+          }
+        ]
+      },
+      {
+        "place": "sparta",
+        "certainty": "known",
+        "summary": "He records the shrines and customs of Sparta.",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "3.11–18"
+          }
+        ]
+      },
+      {
+        "place": "messene",
+        "certainty": "known",
+        "summary": "He tells the story of the Messenians and their gods.",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "4.31–33"
+          }
+        ]
+      },
+      {
+        "place": "olympia",
+        "certainty": "known",
+        "summary": "He gives two books to the sanctuary, its statues and the games.",
+        "event": "pausanias-describes-greece",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "5.7–6.21"
+          }
+        ]
+      },
+      {
+        "place": "lycosura",
+        "certainty": "known",
+        "summary": "He tells of the Mistress, a secret goddess of the Arcadians.",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "8.37"
+          }
+        ]
+      },
+      {
+        "place": "thebes-greece",
+        "certainty": "known",
+        "summary": "He visits the ruined city of Oedipus.",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "9.5–17"
+          }
+        ]
+      },
+      {
+        "place": "delphi",
+        "certainty": "known",
+        "summary": "He describes the temple of Apollo and its treasures.",
+        "sources": [
+          {
+            "work": "pausanias",
+            "ref": "10.5–32"
+          }
+        ]
+      }
+    ],
+    "note": "This is the order of his book. He gathered the material on several journeys over many years."
+  },
+  {
+    "id": "julian-to-the-gods",
+    "title": "Julian’s path to the old gods",
+    "summary": "A Christian prince is drawn to the philosophers, becomes emperor and marches east with the gods’ blessing, or so he hopes.",
+    "people": [
+      "julian-the-apostate"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 351,
+      "end": 363
+    },
+    "sequence": 100,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "pergamon",
+        "certainty": "known",
+        "summary": "He studies with the followers of the philosopher Iamblichus.",
+        "sources": [
+          {
+            "work": "eunapius-lives",
+            "ref": "474"
+          }
+        ]
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Maximus initiates him in secret rites, and he gives up Christianity in private.",
+        "sources": [
+          {
+            "work": "eunapius-lives",
+            "ref": "475"
+          },
+          {
+            "work": "julian-works",
+            "ref": "Letter 47"
+          }
+        ]
+      },
+      {
+        "place": "athens",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 355,
+          "end": 355
+        },
+        "summary": "He studies here briefly and is initiated at Eleusis.",
+        "sources": [
+          {
+            "work": "eunapius-lives",
+            "ref": "475–476"
+          }
+        ]
+      },
+      {
+        "place": "vienne",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He takes up command in Gaul as junior emperor.",
+        "sources": [
+          {
+            "work": "ammianus",
+            "ref": "15.8.21–22"
+          }
+        ]
+      },
+      {
+        "place": "paris",
+        "certainty": "known",
+        "by": "land",
+        "summary": "His troops proclaim him emperor.",
+        "sources": [
+          {
+            "work": "ammianus",
+            "ref": "20.4"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He enters Constantinople as sole ruler and orders the temples to be opened.",
+        "event": "julian-restores-the-gods",
+        "sources": [
+          {
+            "work": "ammianus",
+            "ref": "22.2"
+          },
+          {
+            "work": "ammianus",
+            "ref": "22.5"
+          }
+        ]
+      },
+      {
+        "place": "pessinus",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He honours the Mother of the Gods.",
+        "sources": [
+          {
+            "work": "ammianus",
+            "ref": "22.9.5–8"
+          },
+          {
+            "work": "julian-works",
+            "ref": "Oration 5"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The city laughs at his many sacrifices. The temple of Apollo at nearby Daphne burns down.",
+        "sources": [
+          {
+            "work": "ammianus",
+            "ref": "22.12–14"
+          },
+          {
+            "work": "julian-works",
+            "ref": "Misopogon"
+          }
+        ]
+      },
+      {
+        "place": "haran",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He sacrifices to the Moon on the way to Persia.",
+        "sources": [
+          {
+            "work": "ammianus",
+            "ref": "23.3.1–2"
+          }
+        ]
+      },
+      {
+        "place": "samarra",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He is wounded in battle near here and dies.",
+        "sources": [
+          {
+            "work": "ammianus",
+            "ref": "25.3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "damascius-to-persia",
+    "title": "Damascius goes into exile",
+    "summary": "The last head of the school at Athens leads his friends to the Persian court.",
+    "people": [
+      "damascius"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 529,
+      "end": 538
+    },
+    "sequence": 110,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "athens",
+        "certainty": "known",
+        "summary": "He leads the school when Justinian forbids pagans to teach.",
+        "event": "academy-closed",
+        "sources": [
+          {
+            "work": "malalas",
+            "ref": "18.47"
+          }
+        ]
+      },
+      {
+        "place": "ctesiphon",
+        "certainty": "known",
+        "by": "land",
+        "summary": "King Khosrow receives the philosophers, but they are disappointed.",
+        "event": "philosophers-in-persia",
+        "sources": [
+          {
+            "work": "agathias",
+            "ref": "2.30–31"
+          }
+        ]
+      },
+      {
+        "place": "homs",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He is probably back in Syria by 538, when he writes a verse for a tomb here.",
+        "sources": [
+          {
+            "work": "greek-inscriptions",
+            "ref": "Epitaph of Zosime, Emesa, AD 538"
+          }
+        ]
+      }
+    ],
+    "note": "Another theory is that some of the group settled at Harran."
+  },
+  {
+    "id": "plethon-to-florence",
+    "title": "Plethon in Mistra and Italy",
+    "summary": "Plethon teaches in Greece, dazzles Florence and is finally buried in an Italian church.",
+    "people": [
+      "plethon"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1407,
+      "end": 1466
+    },
+    "sequence": 120,
+    "traditions": [
+      "greek"
+    ],
+    "stops": [
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "summary": "He teaches in Constantinople until the emperor sends him away, perhaps for his ideas.",
+        "sources": [
+          {
+            "work": "scholarios",
+            "ref": "Letter to the Exarch Joseph"
+          }
+        ]
+      },
+      {
+        "place": "mystras",
+        "certainty": "known",
+        "summary": "He gathers pupils and writes in secret about the old gods.",
+        "sources": [
+          {
+            "work": "plethon-laws",
+            "ref": "surviving chapters"
+          }
+        ]
+      },
+      {
+        "place": "ferrara",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1438,
+          "end": 1439
+        },
+        "summary": "He attends the council on reuniting the Churches.",
+        "sources": [
+          {
+            "work": "syropoulos",
+            "ref": "Memoirs, book 5"
+          }
+        ]
+      },
+      {
+        "place": "florence",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1439,
+          "end": 1439
+        },
+        "summary": "The council moves here and he lectures on Plato.",
+        "event": "plethon-in-florence",
+        "sources": [
+          {
+            "work": "ficino-plotinus",
+            "ref": "Preface"
+          }
+        ]
+      },
+      {
+        "place": "mystras",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He returns to Mistra and dies there.",
+        "sources": [
+          {
+            "work": "scholarios",
+            "ref": "Letter to the Exarch Joseph"
+          }
+        ]
+      },
+      {
+        "place": "rimini",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1466,
+          "end": 1466
+        },
+        "summary": "Sigismondo Malatesta carries his remains to the Tempio Malatestiano.",
+        "sources": [
+          {
+            "work": "rimini-tomb",
+            "ref": "Tomb of Plethon, 1466"
+          }
+        ]
+      }
+    ],
+    "note": "He died in 1452 or 1454. The last stop is the journey of his remains."
+  }
+]

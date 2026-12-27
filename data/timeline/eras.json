@@ -250,6 +250,76 @@
     "name": "Islam in the modern world"
   },
   {
+    "id": "greek-myths",
+    "tradition": "greek",
+    "name": "Myths of gods and heroes"
+  },
+  {
+    "id": "greek-bronze-age",
+    "tradition": "greek",
+    "name": "Minoans and Mycenaeans"
+  },
+  {
+    "id": "greek-archaic-early",
+    "tradition": "greek",
+    "name": "Early sanctuaries, Homer and Hesiod"
+  },
+  {
+    "id": "greek-classical",
+    "tradition": "greek",
+    "name": "The classical city-states"
+  },
+  {
+    "id": "greek-hellenistic",
+    "tradition": "greek",
+    "name": "The Hellenistic kingdoms"
+  },
+  {
+    "id": "greek-roman",
+    "tradition": "greek",
+    "name": "Under Rome"
+  },
+  {
+    "id": "greek-decline",
+    "tradition": "greek",
+    "name": "Christian empire and closing temples"
+  },
+  {
+    "id": "greek-afterlife",
+    "tradition": "greek",
+    "name": "Afterlife and revival"
+  },
+  {
+    "id": "norse-myths",
+    "tradition": "norse",
+    "name": "Myths of gods and heroes"
+  },
+  {
+    "id": "norse-early",
+    "tradition": "norse",
+    "name": "Bronze and Iron Age beginnings"
+  },
+  {
+    "id": "norse-migration",
+    "tradition": "norse",
+    "name": "Migration and Vendel periods"
+  },
+  {
+    "id": "norse-viking",
+    "tradition": "norse",
+    "name": "The Viking Age"
+  },
+  {
+    "id": "norse-conversion",
+    "tradition": "norse",
+    "name": "Conversion to Christianity"
+  },
+  {
+    "id": "norse-afterlife",
+    "tradition": "norse",
+    "name": "Afterlife and revival"
+  },
+  {
     "id": "judaism-beginnings",
     "tradition": "judaism",
     "name": "Creation and the first generations"

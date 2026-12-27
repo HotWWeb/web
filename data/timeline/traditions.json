@@ -16,6 +16,14 @@
     "name": "Islam"
   },
   {
+    "id": "greek",
+    "name": "Greek religion and myth"
+  },
+  {
+    "id": "norse",
+    "name": "Norse religion and myth"
+  },
+  {
     "id": "judaism",
     "name": "Judaism"
   }
