@@ -3968,5 +3968,280 @@
     "id": "xin-tangshu",
     "name": "New Book of Tang",
     "kind": "dynastic history"
+  },
+  {
+    "id": "engishiki",
+    "name": "Procedures of the Engi Era (Engishiki)",
+    "kind": "state record"
+  },
+  {
+    "id": "manyoshu",
+    "name": "Man'yoshu",
+    "kind": "poetry"
+  },
+  {
+    "id": "nihon-ryoiki",
+    "name": "Miraculous Stories from Japan (Nihon ryoiki)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "nihon-koki",
+    "name": "Later Chronicles of Japan (Nihon koki)",
+    "kind": "state record"
+  },
+  {
+    "id": "yasaka-records",
+    "name": "Records of the Gion shrine (Gion-sha hon'engi)",
+    "kind": "temple or shrine record"
+  },
+  {
+    "id": "iwashimizu-records",
+    "name": "Founding record of Iwashimizu Hachimangu",
+    "kind": "temple or shrine record"
+  },
+  {
+    "id": "kitano-engi",
+    "name": "Kitano Tenjin engi",
+    "kind": "temple or shrine record"
+  },
+  {
+    "id": "kanke-koso",
+    "name": "Sugawara no Michizane, Kanke koso",
+    "kind": "poetry"
+  },
+  {
+    "id": "konjaku",
+    "name": "Tales of Times Now Past (Konjaku monogatarishu)",
+    "kind": "story collection"
+  },
+  {
+    "id": "kuyarui",
+    "name": "Minamoto no Tamenori, Eulogy for Kuya (Kuyarui)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "ojoyoshu",
+    "name": "Genshin, Essentials of Birth in the Pure Land (Ojoyoshu)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "genji",
+    "name": "Murasaki Shikibu, The Tale of Genji",
+    "kind": "literature"
+  },
+  {
+    "id": "murasaki-diary",
+    "name": "Murasaki Shikibu, Diary",
+    "kind": "literature"
+  },
+  {
+    "id": "fuso-ryakki",
+    "name": "Fuso ryakki",
+    "kind": "history"
+  },
+  {
+    "id": "chuyuki",
+    "name": "Fujiwara no Munetada, Diary (Chuyuki)",
+    "kind": "history"
+  },
+  {
+    "id": "chusonji-vow",
+    "name": "Dedication vow of Chuson-ji (1126)",
+    "kind": "temple or shrine record"
+  },
+  {
+    "id": "heike-nokyo",
+    "name": "Vow of Taira no Kiyomori with the Heike sutras (1164)",
+    "kind": "temple or shrine record"
+  },
+  {
+    "id": "gyokuyo",
+    "name": "Kujo Kanezane, Diary (Gyokuyo)",
+    "kind": "history"
+  },
+  {
+    "id": "heike",
+    "name": "The Tale of the Heike",
+    "kind": "literature"
+  },
+  {
+    "id": "honen-biography",
+    "name": "Illustrated Biography of Honen (Honen shonin gyojo ezu)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "hachiman-gudokun",
+    "name": "Hachiman gudokun",
+    "kind": "temple or shrine record"
+  },
+  {
+    "id": "ippen-hijiri-e",
+    "name": "Illustrated Life of the Holy Man Ippen (Ippen hijiri-e, 1299)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "shinto-gobusho",
+    "name": "Five Books of Shinto (Shinto gobusho)",
+    "kind": "Shinto text"
+  },
+  {
+    "id": "taiheiki",
+    "name": "Taiheiki",
+    "kind": "history"
+  },
+  {
+    "id": "jinno-shotoki",
+    "name": "Kitabatake Chikafusa, Chronicle of Gods and Sovereigns (Jinno shotoki)",
+    "kind": "history"
+  },
+  {
+    "id": "fushikaden",
+    "name": "Zeami, Teachings on Style and the Flower (Fushikaden)",
+    "kind": "treatise"
+  },
+  {
+    "id": "onin-ki",
+    "name": "Chronicle of Onin (Oninki)",
+    "kind": "history"
+  },
+  {
+    "id": "rennyo-letters",
+    "name": "Rennyo, Letters (Ofumi)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "kanetomo-works",
+    "name": "Yoshida Kanetomo, Yuiitsu shinto myobo yoshu",
+    "kind": "Shinto text"
+  },
+  {
+    "id": "de-sande",
+    "name": "Duarte de Sande, De missione legatorum Iaponensium (1590)",
+    "kind": "travel account"
+  },
+  {
+    "id": "bateren-edict",
+    "name": "Edict of Toyotomi Hideyoshi expelling the missionaries (1587)",
+    "kind": "state record"
+  },
+  {
+    "id": "yamanoue-soji-ki",
+    "name": "Yamanoue Soji ki",
+    "kind": "treatise"
+  },
+  {
+    "id": "tokugawa-jikki",
+    "name": "True Records of the Tokugawa (Tokugawa jikki)",
+    "kind": "state record"
+  },
+  {
+    "id": "suika-works",
+    "name": "Yamazaki Ansai, Collected Works (Suikaso)",
+    "kind": "Confucian text"
+  },
+  {
+    "id": "oku-no-hosomichi",
+    "name": "Matsuo Basho, The Narrow Road to the Deep North",
+    "kind": "travel account"
+  },
+  {
+    "id": "hagakure",
+    "name": "Yamamoto Tsunetomo, Hagakure",
+    "kind": "treatise"
+  },
+  {
+    "id": "bendo",
+    "name": "Ogyu Sorai, Distinguishing the Way (Bendo)",
+    "kind": "Confucian text"
+  },
+  {
+    "id": "tohi-mondo",
+    "name": "Ishida Baigan, City and Country Dialogues (Tohi mondo)",
+    "kind": "treatise"
+  },
+  {
+    "id": "kojikiden",
+    "name": "Motoori Norinaga, Commentary on the Kojiki (Kojikiden)",
+    "kind": "commentary"
+  },
+  {
+    "id": "tama-no-mihashira",
+    "name": "Hirata Atsutane, The True Pillar of the Soul (Tama no mihashira)",
+    "kind": "Shinto text"
+  },
+  {
+    "id": "kurozumi-letters",
+    "name": "Kurozumi Munetada, Letters and poems",
+    "kind": "new religious scripture"
+  },
+  {
+    "id": "tenrikyo-life",
+    "name": "Tenrikyo Church Headquarters, The Life of Oyasama",
+    "kind": "modern publication"
+  },
+  {
+    "id": "konko-scripture",
+    "name": "Teachings of Konko Daijin (Konkokyo kyoten)",
+    "kind": "new religious scripture"
+  },
+  {
+    "id": "perry-narrative",
+    "name": "Narrative of the Expedition of an American Squadron to the China Seas and Japan",
+    "kind": "travel account"
+  },
+  {
+    "id": "petitjean-letters",
+    "name": "Bernard Petitjean, Letters",
+    "kind": "letter"
+  },
+  {
+    "id": "meiji-decrees",
+    "name": "Decrees and laws of the Meiji government",
+    "kind": "state record"
+  },
+  {
+    "id": "constitution-1889",
+    "name": "Constitution of the Empire of Japan (1889)",
+    "kind": "state record"
+  },
+  {
+    "id": "rescript-education",
+    "name": "Imperial Rescript on Education (1890)",
+    "kind": "state record"
+  },
+  {
+    "id": "ofudesaki-omoto",
+    "name": "Deguchi Nao, Ofudesaki",
+    "kind": "new religious scripture"
+  },
+  {
+    "id": "japan-press",
+    "name": "Japanese newspapers and government gazettes",
+    "kind": "modern publication"
+  },
+  {
+    "id": "shinto-directive",
+    "name": "Shinto Directive (SCAPIN 448, 1945)",
+    "kind": "state record"
+  },
+  {
+    "id": "humanity-declaration",
+    "name": "Imperial Rescript of 1 January 1946",
+    "kind": "state record"
+  },
+  {
+    "id": "constitution-1947",
+    "name": "Constitution of Japan (1947)",
+    "kind": "state record"
+  },
+  {
+    "id": "hasekura-documents",
+    "name": "Documents of the Keicho embassy (Vatican and Sendai)",
+    "kind": "state record"
+  },
+  {
+    "id": "ukon-letters",
+    "name": "Jesuit letters and reports on Takayama Ukon",
+    "kind": "letter"
   }
 ]

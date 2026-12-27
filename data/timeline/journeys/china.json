@@ -779,7 +779,8 @@
     },
     "sequence": 110,
     "traditions": [
-      "china"
+      "china",
+      "japan"
     ],
     "stops": [
       {
@@ -3212,7 +3213,8 @@
     "sequence": 360,
     "traditions": [
       "china",
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "jianzhen-reaches-japan",
     "stops": [

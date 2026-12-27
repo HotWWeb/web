@@ -433,5 +433,45 @@
     "id": "korea-late-joseon",
     "tradition": "korea",
     "name": "Later Joseon and the Korean Empire"
+  },
+  {
+    "id": "japan-legendary",
+    "tradition": "japan",
+    "name": "The age of the gods and the first emperors"
+  },
+  {
+    "id": "japan-kofun-asuka",
+    "tradition": "japan",
+    "name": "The great tombs and Asuka"
+  },
+  {
+    "id": "japan-nara",
+    "tradition": "japan",
+    "name": "Nara"
+  },
+  {
+    "id": "japan-heian",
+    "tradition": "japan",
+    "name": "Heian"
+  },
+  {
+    "id": "japan-kamakura",
+    "tradition": "japan",
+    "name": "Kamakura"
+  },
+  {
+    "id": "japan-muromachi",
+    "tradition": "japan",
+    "name": "Muromachi and the warring states"
+  },
+  {
+    "id": "japan-edo",
+    "tradition": "japan",
+    "name": "Unification and Edo"
+  },
+  {
+    "id": "japan-empire",
+    "tradition": "japan",
+    "name": "The Empire of Japan"
   }
 ]

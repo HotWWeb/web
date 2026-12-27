@@ -31,5 +31,10 @@
     "id": "korea",
     "name": "Korea: kingdoms and beliefs",
     "beginning": "mireuk-makes-the-world"
+  },
+  {
+    "id": "japan",
+    "name": "Japan: ages and beliefs",
+    "beginning": "izanagi-and-izanami"
   }
 ]

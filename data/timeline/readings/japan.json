@@ -1,0 +1,154 @@
+{
+  "events": [
+    {
+      "event": "wang-in-to-japan",
+      "era": "japan-kofun-asuka"
+    },
+    {
+      "event": "buddhism-reaches-japan",
+      "era": "japan-kofun-asuka"
+    },
+    {
+      "event": "prince-shotoku",
+      "era": "japan-kofun-asuka"
+    },
+    {
+      "event": "nara-great-buddha",
+      "era": "japan-nara"
+    },
+    {
+      "event": "jianzhen-reaches-japan",
+      "era": "japan-nara"
+    },
+    {
+      "event": "tendai-saicho",
+      "era": "japan-heian"
+    },
+    {
+      "event": "shingon-kukai",
+      "era": "japan-heian"
+    },
+    {
+      "event": "honen-pure-land",
+      "era": "japan-heian"
+    },
+    {
+      "event": "eisai-zen",
+      "era": "japan-kamakura"
+    },
+    {
+      "event": "shinran",
+      "era": "japan-kamakura"
+    },
+    {
+      "event": "dogen-soto-zen",
+      "era": "japan-kamakura"
+    },
+    {
+      "event": "nichiren",
+      "era": "japan-kamakura"
+    },
+    {
+      "event": "xavier-in-japan",
+      "era": "japan-muromachi"
+    },
+    {
+      "event": "mount-hiei-burned",
+      "era": "japan-muromachi"
+    },
+    {
+      "event": "imjin-war",
+      "era": "japan-edo",
+      "title": "Hideyoshi invades Korea",
+      "summary": "Toyotomi Hideyoshi sends huge armies to Korea on the way to conquer China. They are driven back and leave after his death. Potters and scholars taken captive bring new skills and Confucian learning to Japan."
+    },
+    {
+      "event": "martyrs-of-nagasaki",
+      "era": "japan-edo"
+    },
+    {
+      "event": "christianity-banned-in-japan",
+      "era": "japan-edo"
+    },
+    {
+      "event": "temple-registration-japan",
+      "era": "japan-edo"
+    },
+    {
+      "event": "obaku-zen",
+      "era": "japan-edo"
+    },
+    {
+      "event": "hakuin",
+      "era": "japan-edo"
+    },
+    {
+      "event": "haibutsu-kishaku",
+      "era": "japan-empire"
+    },
+    {
+      "event": "annexation-of-korea",
+      "era": "japan-empire",
+      "title": "Japan annexes Korea",
+      "summary": "Japan makes Korea a colony and rules it until 1945. Shrines to the Japanese gods follow the flag."
+    },
+    {
+      "event": "soka-gakkai",
+      "era": "japan-empire"
+    }
+  ],
+  "people": [
+    {
+      "person": "wang-in",
+      "group": "japan-legends"
+    },
+    {
+      "person": "xu-fu",
+      "group": "japan-legends"
+    },
+    {
+      "person": "jianzhen",
+      "group": "japan-monks"
+    },
+    {
+      "person": "saicho",
+      "group": "japan-monks"
+    },
+    {
+      "person": "kukai",
+      "group": "japan-monks"
+    },
+    {
+      "person": "ennin",
+      "group": "japan-monks"
+    },
+    {
+      "person": "eisai",
+      "group": "japan-monks"
+    },
+    {
+      "person": "shinran",
+      "group": "japan-monks"
+    },
+    {
+      "person": "dogen",
+      "group": "japan-monks"
+    },
+    {
+      "person": "nichiren",
+      "group": "japan-monks"
+    },
+    {
+      "person": "ingen",
+      "group": "japan-monks"
+    },
+    {
+      "person": "francis-xavier",
+      "group": "japan-christians"
+    },
+    {
+      "person": "dt-suzuki",
+      "group": "japan-thinkers"
+    }
+  ]
+}
