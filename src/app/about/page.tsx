@@ -69,6 +69,29 @@ const TEXT_CREDITS: Credit[] = [
     licence: "MIT licence",
     use: "Used to check that the Bible references for the events exist.",
   },
+  {
+    name: "Open Scriptures Hebrew Bible",
+    url: "https://github.com/openscriptures/morphhb",
+    licence: CC_BY,
+    use: "Used to check that the Hebrew Bible references for Judaism exist in Jewish chapter and verse numbering. It is not quoted.",
+  },
+  {
+    name: "Sefaria",
+    url: "https://www.sefaria.org/",
+    use: "Its English Talmud was used to check the Talmud references for Judaism. It is not quoted.",
+  },
+  {
+    name: "Quran JSON 3.1.2, by Risan Bagja Pradana",
+    url: "https://www.npmjs.com/package/quran-json",
+    licence: CC_BY,
+    use: "Used to check the Qur'an references. It is not quoted.",
+  },
+  {
+    name: "Hadith API, by Fawaz Ahmed",
+    url: "https://github.com/fawazahmed0/hadith-api",
+    licence: "The Unlicense",
+    use: "Used to check the hadith references. It is not quoted.",
+  },
 ];
 
 const HISTORY_CREDITS: Credit[] = [
@@ -92,6 +115,11 @@ const HISTORY_CREDITS: Credit[] = [
     name: "Office of the Dalai Lama, statement of 2 July 2025",
     url: "https://www.dalailama.com/",
     use: "Used for the event about the Dalai Lama's succession. It is not quoted.",
+  },
+  {
+    name: "National Museum of Denmark",
+    url: "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/human-sacrifices/",
+    use: "Used to check the Viking Age finds at Trelleborg. It is not quoted.",
   },
 ];
 
@@ -146,10 +174,13 @@ export default function About() {
           <h2>Credits</h2>
           <h3>Places and journeys</h3>
           <Credits items={PLACE_CREDITS} />
-          <h3>Bible references</h3>
-          <p>References follow the numbering of the New American Bible, Revised Edition. Its text is not quoted.</p>
+          <h3>Scripture references</h3>
+          <p>
+            Bible references follow the numbering of the New American Bible, Revised Edition. Under Judaism they follow Jewish editions of the
+            Hebrew Bible. Neither text is quoted.
+          </p>
           <Credits items={TEXT_CREDITS} />
-          <h3>Chinese and Buddhist history</h3>
+          <h3>History</h3>
           <Credits items={HISTORY_CREDITS} />
           <h3>Map and typefaces</h3>
           <Credits items={SITE_CREDITS} />

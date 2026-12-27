@@ -8,13 +8,29 @@
   --on-tone: light-dark(#ffffff, #171214);
 }
 
-/* One colour per tradition, apart enough to tell with any colour vision when named. A tradition without one uses the neutral above. */
+/* One colour per tradition, chosen together to stay apart for colour-blind readers. Check all of them when changing one. A tradition without one uses the neutral above. */
 [data-tradition="china"] {
   --tone: light-dark(#6b3fa8, #b794f0);
 }
 
 [data-tradition="buddhism"] {
   --tone: light-dark(#9f5c0c, #e98f30);
+}
+
+[data-tradition="islam"] {
+  --tone: light-dark(#1e5301, #558b41);
+}
+
+[data-tradition="judaism"] {
+  --tone: light-dark(#2174de, #5289b6);
+}
+
+[data-tradition="greek"] {
+  --tone: light-dark(#167f75, #7cd7cc);
+}
+
+[data-tradition="norse"] {
+  --tone: light-dark(#670b5c, #ac6c8b);
 }
 
 [data-tradition="catholicism"] {
