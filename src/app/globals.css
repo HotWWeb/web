@@ -34,23 +34,35 @@
 }
 
 [data-tradition="korea"] {
-  --tone: light-dark(#16587f, #a2f07b);
+  --tone: light-dark(#2f4c7e, #a2f07b);
 }
 
 [data-tradition="japan"] {
-  --tone: light-dark(#242994, #f8c20d);
+  --tone: light-dark(#10008f, #f8c20d);
 }
 
 [data-tradition="india"] {
-  --tone: light-dark(#d83464, #e94937);
+  --tone: light-dark(#d03275, #e94937);
 }
 
 [data-tradition="hinduism"] {
-  --tone: light-dark(#ad4eac, #f2c5fd);
+  --tone: light-dark(#ba2dc8, #f2c5fd);
 }
 
 [data-tradition="roman"] {
-  --tone: light-dark(#521616, #6c76ff);
+  --tone: light-dark(#520304, #6c76ff);
+}
+
+[data-tradition="egypt"] {
+  --tone: light-dark(#391ccb, #5bba5c);
+}
+
+[data-tradition="mesopotamia"] {
+  --tone: light-dark(#9a639f, #fbb49b);
+}
+
+[data-tradition="zoroastrianism"] {
+  --tone: light-dark(#2b0e3f, #e946cc);
 }
 
 [data-tradition="catholicism"] {
