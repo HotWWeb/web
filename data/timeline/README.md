@@ -48,6 +48,14 @@ Each stop has a `summary` and `sources`, and:
 
 Lines between stops show their order. They are not the roads or sea lanes people took.
 
+## Where map points come from
+
+Some points are taken from, and most of the biblical ones were compared with, the [OpenBible.info Bible Geocoding Data](https://github.com/openbibleinfo/Bible-Geocoding-Data), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Coordinates were rounded. The site must credit it.
+
+[Theographic Bible Metadata](https://github.com/robertrouse/theographic-bible-metadata) was used only for comparison. It is licensed under CC BY-SA 4.0, so do not copy its data into these files: adapted data has to be shared on the same terms. If any is ever added, keep it in its own file with its licence.
+
+These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein` and `sainte-baume`.
+
 To add a religion, add it to `traditions.json`, add its eras, regions and works, and create its events file. Its people need a group in `people-groups.json` and a journeys file.
 
 Run `node scripts/timeline.mjs` after any change. It checks the data and rebuilds the readable lists in `docs/`.
