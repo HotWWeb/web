@@ -1,5 +1,28 @@
 [
   {
+    "id": "mireuk-makes-the-world",
+    "title": "Mireuk parts heaven and earth",
+    "summary": "Heaven and earth are stuck together until the giant god Mireuk pushes them apart and sets a copper pillar at each corner of the earth. He prays, and golden and silver insects fall from heaven and grow into the first men and women. Then the god Seokga wins the world from him by a trick, and evil comes in.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "korea-legendary",
+    "region": "korea",
+    "place": "Before all known time",
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "changsega",
+        "ref": "Whole song, as sung by Kim Ssang-dori in 1923"
+      }
+    ],
+    "note": "The shaman Kim Ssang-dori sang this Song of Creation (Changsega) near Hamhung in 1923, and Son Jin-tae wrote it down. It is the oldest recorded Korean creation story, but no one knows how old the song is. Mireuk and Seokga are the Korean names of the Buddhas Maitreya and Shakyamuni."
+  },
+  {
     "id": "dangun",
     "title": "Dangun founds the first kingdom",
     "summary": "Hwanung, son of the god of heaven, comes down to a holy mountain. A bear becomes a woman after living on garlic and mugwort in a cave, and bears him Dangun, who founds Joseon. Koreans still mark National Foundation Day on 3 October.",
@@ -9,7 +32,7 @@
       "start": -2333,
       "end": -2333
     },
-    "sequence": 10,
+    "sequence": 20,
     "era": "korea-legendary",
     "region": "korea",
     "place": "Mount Taebaek",
@@ -40,7 +63,7 @@
       "start": -1122,
       "end": -1046
     },
-    "sequence": 20,
+    "sequence": 30,
     "era": "korea-legendary",
     "region": "korea",
     "place": "Pyongyang",
@@ -75,7 +98,7 @@
       "start": -1000,
       "end": -300
     },
-    "sequence": 30,
+    "sequence": 40,
     "era": "korea-legendary",
     "region": "korea",
     "place": "Gochang, Hwasun and Ganghwa",
@@ -105,7 +128,7 @@
       "start": -400,
       "end": -108
     },
-    "sequence": 40,
+    "sequence": 50,
     "era": "korea-legendary",
     "region": "korea",
     "place": "North-western Korea",
@@ -140,7 +163,7 @@
       "start": -194,
       "end": -194
     },
-    "sequence": 50,
+    "sequence": 60,
     "era": "korea-legendary",
     "region": "korea",
     "place": "Pyongyang",
@@ -170,7 +193,7 @@
       "start": -109,
       "end": -108
     },
-    "sequence": 60,
+    "sequence": 70,
     "era": "korea-legendary",
     "region": "korea",
     "place": "Pyongyang",
@@ -204,7 +227,7 @@
       "start": -57,
       "end": 935
     },
-    "sequence": 70,
+    "sequence": 80,
     "era": "korea-three-kingdoms",
     "region": "korea",
     "place": "Gyeongju",
@@ -235,7 +258,7 @@
       "start": -57,
       "end": -57
     },
-    "sequence": 80,
+    "sequence": 90,
     "era": "korea-three-kingdoms",
     "region": "korea",
     "place": "Gyeongju",
@@ -269,7 +292,7 @@
       "start": -37,
       "end": 668
     },
-    "sequence": 90,
+    "sequence": 100,
     "era": "korea-three-kingdoms",
     "region": "korea",
     "place": "Ji'an, then Pyongyang",
@@ -304,7 +327,7 @@
       "start": -37,
       "end": -37
     },
-    "sequence": 100,
+    "sequence": 110,
     "era": "korea-three-kingdoms",
     "region": "mongolia-manchuria",
     "place": "Jolbon",
@@ -338,7 +361,7 @@
       "start": -18,
       "end": 660
     },
-    "sequence": 110,
+    "sequence": 120,
     "era": "korea-three-kingdoms",
     "region": "korea",
     "place": "Seoul, Gongju and Buyeo",
@@ -377,7 +400,7 @@
       "start": 42,
       "end": 562
     },
-    "sequence": 120,
+    "sequence": 130,
     "era": "korea-three-kingdoms",
     "region": "korea",
     "place": "Gimhae and the Nakdong River",
@@ -411,7 +434,7 @@
       "start": 42,
       "end": 42
     },
-    "sequence": 130,
+    "sequence": 140,
     "era": "korea-three-kingdoms",
     "region": "korea",
     "place": "Gimhae",
@@ -441,7 +464,7 @@
       "start": 48,
       "end": 48
     },
-    "sequence": 140,
+    "sequence": 150,
     "era": "korea-three-kingdoms",
     "region": "korea",
     "place": "Gimhae",
