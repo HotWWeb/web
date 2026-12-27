@@ -1,0 +1,47 @@
+[
+  {
+    "id": "bible",
+    "name": "Catholic Bible (73 books, NABRE chapter and verse numbering)",
+    "kind": "scripture"
+  },
+  {
+    "id": "letter-of-aristeas",
+    "name": "Letter of Aristeas",
+    "kind": "ancient text"
+  },
+  {
+    "id": "antiquities",
+    "name": "Josephus, Jewish Antiquities",
+    "kind": "ancient history"
+  },
+  {
+    "id": "jewish-war",
+    "name": "Josephus, The Jewish War",
+    "kind": "ancient history"
+  },
+  {
+    "id": "annals",
+    "name": "Tacitus, Annals",
+    "kind": "ancient history"
+  },
+  {
+    "id": "protoevangelium",
+    "name": "Protoevangelium of James",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "against-heresies",
+    "name": "Irenaeus, Against Heresies",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "church-history",
+    "name": "Eusebius, Church History",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "munificentissimus-deus",
+    "name": "Pius XII, Munificentissimus Deus (1950)",
+    "kind": "Church document"
+  }
+]
