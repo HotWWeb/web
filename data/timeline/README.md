@@ -72,7 +72,9 @@ Some points are taken from, and most of the biblical ones were compared with, th
 
 Most points in China and on the routes from it were compared with [Wikidata](https://www.wikidata.org/) (CC0), Wikipedia or GeoNames, and many archaeological and temple sites are taken from Wikidata, rounded. For towns, the reference is the modern place.
 
-These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java` and `hindu-kush-camp`.
+Points added for Catholicism after AD 100 come from Wikidata, rounded. `great-moravia` and `mincio` stand for wider areas.
+
+These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp` and `sarai`.
 
 To add a religion, add it to `traditions.json`, add its eras, regions and works, and create its events file. If it shares events with a religion already here, create its readings file too. Its people need a group in `people-groups.json` and a journeys file.
 
