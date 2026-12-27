@@ -49,6 +49,10 @@
   --tone: light-dark(#ad4eac, #f2c5fd);
 }
 
+[data-tradition="roman"] {
+  --tone: light-dark(#521616, #6c76ff);
+}
+
 [data-tradition="catholicism"] {
   --tone: light-dark(#a3153c, #f07f98);
 }
