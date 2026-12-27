@@ -1,0 +1,2803 @@
+[
+  {
+    "id": "ymir-and-the-void",
+    "title": "The giant Ymir and the great void",
+    "summary": "In the empty gap between fire and ice the giant Ymir takes shape. A cow licks the first of the gods out of salty ice.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "voluspa",
+        "ref": "3"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "4–6"
+      }
+    ],
+    "note": "Most Norse myths survive only in texts written down in Iceland in the 13th century, over 200 years after the conversion."
+  },
+  {
+    "id": "world-made-from-ymir",
+    "title": "The world is made from Ymir",
+    "summary": "Odin and his brothers kill Ymir. They make the earth from his flesh, the sea from his blood and the sky from his skull.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "grimnismal",
+        "ref": "40–41"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "7–8"
+      }
+    ]
+  },
+  {
+    "id": "ask-and-embla",
+    "title": "Ask and Embla, the first people",
+    "summary": "Three gods find two trees on the shore and give them breath, mind and life as the first man and woman.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "voluspa",
+        "ref": "17–18"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "9"
+      }
+    ]
+  },
+  {
+    "id": "yggdrasil",
+    "title": "The world tree Yggdrasil",
+    "summary": "A great ash tree holds the worlds together. The gods meet at its foot, and three Norns shape the fate of all.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "voluspa",
+        "ref": "19–20"
+      },
+      {
+        "work": "grimnismal",
+        "ref": "29–35"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "15–16"
+      }
+    ]
+  },
+  {
+    "id": "aesir-vanir-war",
+    "title": "The war of the Æsir and the Vanir",
+    "summary": "Two families of gods fight, then make peace and exchange hostages. Njord, Frey and Freyja come to live with Odin’s people.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "voluspa",
+        "ref": "21–24"
+      },
+      {
+        "work": "heimskringla",
+        "ref": "Ynglinga saga 4"
+      }
+    ]
+  },
+  {
+    "id": "wall-of-asgard",
+    "title": "The wall of Asgard and the birth of Sleipnir",
+    "summary": "A giant offers to wall the gods’ home in return for Freyja, the sun and the moon. Loki tricks him, and gives birth to Odin’s eight-legged horse.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "voluspa",
+        "ref": "25–26"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "42"
+      }
+    ]
+  },
+  {
+    "id": "odin-wins-the-runes",
+    "title": "Odin hangs on the tree and wins the runes",
+    "summary": "Odin hangs for nine nights on a windswept tree, wounded by a spear and given to himself, until he grasps the runes.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "havamal",
+        "ref": "138–141"
+      }
+    ],
+    "note": "Some see Christian influence in this scene and others an old rite of Odin."
+  },
+  {
+    "id": "mead-of-poetry",
+    "title": "Odin steals the mead of poetry",
+    "summary": "Odin tricks the giants out of the mead that makes anyone who drinks it a poet or a scholar.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "havamal",
+        "ref": "104–110"
+      },
+      {
+        "work": "skaldskaparmal",
+        "ref": "G57–58"
+      }
+    ]
+  },
+  {
+    "id": "making-of-mjolnir",
+    "title": "Thor is given his hammer",
+    "summary": "Dwarfs make treasures for the gods on a bet with Loki. The best is Mjölnir, Thor’s hammer, which always returns to his hand.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 90,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "skaldskaparmal",
+        "ref": "35"
+      }
+    ]
+  },
+  {
+    "id": "apples-of-idunn",
+    "title": "Idunn and the apples of youth",
+    "summary": "A giant carries off Idunn and the gods grow old, until Loki brings her and her apples back.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 100,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "skaldskaparmal",
+        "ref": "G56"
+      }
+    ]
+  },
+  {
+    "id": "binding-of-fenrir",
+    "title": "The wolf Fenrir is bound",
+    "summary": "The gods chain the wolf Fenrir with a ribbon made by dwarfs. Tyr loses his hand as the price.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 110,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "gylfaginning",
+        "ref": "34"
+      }
+    ]
+  },
+  {
+    "id": "frey-and-gerd",
+    "title": "Frey gives up his sword for love",
+    "summary": "Frey falls in love with the giant’s daughter Gerd. He gives away his sword to win her, and will lack it at the end of the world.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 120,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "skirnismal",
+        "ref": "1–42"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "37"
+      }
+    ]
+  },
+  {
+    "id": "thor-gets-back-his-hammer",
+    "title": "Thor dresses as a bride",
+    "summary": "A giant steals Thor’s hammer and demands Freyja. Thor goes to the wedding in her place and takes it back.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 130,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "thrymskvida",
+        "ref": "1–32"
+      }
+    ]
+  },
+  {
+    "id": "thor-fishes-for-the-serpent",
+    "title": "Thor fishes for the World Serpent",
+    "summary": "Thor hooks the serpent that circles the world, but his frightened companion cuts the line.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 140,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "hymiskvida",
+        "ref": "17–25"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "48"
+      }
+    ],
+    "note": "Viking Age carvings show the same scene, so this myth is older than the books."
+  },
+  {
+    "id": "death-of-baldr",
+    "title": "The death of Baldr",
+    "summary": "Everything has sworn not to hurt Baldr except the mistletoe. Loki has his blind brother Hod throw it, and Baldr dies.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 150,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "voluspa",
+        "ref": "31–33"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "49"
+      },
+      {
+        "work": "saxo",
+        "ref": "3.1–4"
+      }
+    ],
+    "note": "Saxo tells a very different version, in which Baldr and Hod are rivals in love."
+  },
+  {
+    "id": "loki-is-bound",
+    "title": "Loki is bound",
+    "summary": "The gods tie Loki under a dripping snake. When the poison touches him he shakes the earth.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 160,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "voluspa",
+        "ref": "35"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "50"
+      }
+    ]
+  },
+  {
+    "id": "sigurd-the-dragon-slayer",
+    "title": "Sigurd kills the dragon Fafnir",
+    "summary": "Sigurd kills Fafnir for a cursed treasure, wakes the valkyrie Brynhild, and is betrayed.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 170,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "volsunga-saga",
+        "ref": "14–32"
+      }
+    ],
+    "note": "The legend mixes in memories of real people of the 5th and 6th centuries, such as Attila."
+  },
+  {
+    "id": "ragnarok",
+    "title": "Ragnarök, the doom of the gods",
+    "summary": "A long winter comes, the wolf breaks free and gods and giants destroy each other. The earth sinks, then rises green again, and Baldr returns.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 180,
+    "era": "norse-myths",
+    "region": "world",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "voluspa",
+        "ref": "44–66"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "51–53"
+      }
+    ],
+    "note": "This is a prophecy of what is still to come, so it closes the myths and not the timeline. Some scholars see Christian influence in it."
+  },
+  {
+    "id": "nordic-bronze-age",
+    "title": "The Nordic Bronze Age",
+    "summary": "People in southern Scandinavia bury chiefs under mounds, carve ships and suns on rocks and leave bronze offerings in water.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1750,
+      "end": -500
+    },
+    "sequence": 1010,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Bronze Age sites of Denmark and southern Sweden"
+      }
+    ],
+    "note": "This is long before Norse religion as we know it. The links between the two are uncertain."
+  },
+  {
+    "id": "tanum-rock-carvings",
+    "title": "The rock carvings of Tanum",
+    "summary": "Thousands of carvings of ships, suns, people and animals are cut into the rocks of western Sweden, probably for ritual.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1700,
+      "end": -300
+    },
+    "sequence": 1020,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "tanum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Rock Carvings in Tanum"
+      }
+    ]
+  },
+  {
+    "id": "trundholm-sun-chariot",
+    "title": "The Trundholm sun chariot",
+    "summary": "A bronze horse pulling a gilded sun is left in a Danish bog. Later Norse myth also has horses that draw the sun.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1400,
+      "end": -1400
+    },
+    "sequence": 1030,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "trundholm",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Trundholm bog"
+      },
+      {
+        "work": "gylfaginning",
+        "ref": "11"
+      }
+    ]
+  },
+  {
+    "id": "tollund-man",
+    "title": "Tollund Man",
+    "summary": "A man is hanged and laid with care in a bog in Jutland. He was probably a sacrifice.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -405,
+      "end": -380
+    },
+    "sequence": 1040,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "tollund",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Tollund Man"
+      }
+    ]
+  },
+  {
+    "id": "hjortspring-boat",
+    "title": "The Hjortspring offering",
+    "summary": "A war boat and the weapons of a defeated force are sunk in a small Danish bog.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -400,
+      "end": -300
+    },
+    "sequence": 1050,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "hjortspring",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Hjortspring bog"
+      }
+    ]
+  },
+  {
+    "id": "cimbri-sacrifices",
+    "title": "Priestesses of the Cimbri",
+    "summary": "Greek writers tell of a people from Jutland whose grey-haired priestesses kill prisoners and read the future in their blood.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -113,
+      "end": -101
+    },
+    "sequence": 1060,
+    "era": "norse-early",
+    "region": "western-europe",
+    "place": "On the march through central Europe",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "strabo",
+        "ref": "7.2.3"
+      }
+    ]
+  },
+  {
+    "id": "caesar-on-the-germans",
+    "title": "Caesar describes Germanic worship",
+    "summary": "Caesar writes that the Germans honour only gods they can see: Sun, Fire and Moon.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -53,
+      "end": -51
+    },
+    "sequence": 1070,
+    "era": "norse-early",
+    "region": "western-europe",
+    "place": "East of the Rhine",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "caesar-gallic-war",
+        "ref": "6.21"
+      }
+    ],
+    "note": "Later evidence suggests that he was poorly informed."
+  },
+  {
+    "id": "teutoburg-altars",
+    "title": "Altars in the German forest",
+    "summary": "After Germanic tribes destroy three Roman legions, captured officers are killed at altars in the woods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 9,
+      "end": 9
+    },
+    "sequence": 1080,
+    "era": "norse-early",
+    "region": "western-europe",
+    "place": "Teutoburg Forest",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "annals",
+        "ref": "1.61"
+      }
+    ]
+  },
+  {
+    "id": "nerthus-in-germania",
+    "title": "Tacitus describes Nerthus and the Germanic gods",
+    "summary": "Tacitus tells of an earth goddess drawn in a wagon among tribes near the Baltic, and of gods he calls Mercury, Hercules and Mars.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 98,
+      "end": 98
+    },
+    "sequence": 1090,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "place": "Probably Denmark or northern Germany",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "germania",
+        "ref": "9"
+      },
+      {
+        "work": "germania",
+        "ref": "39–40"
+      }
+    ],
+    "note": "The three gods are usually taken to be Odin, Thor and Tyr."
+  },
+  {
+    "id": "oldest-runes",
+    "title": "The oldest known runes",
+    "summary": "Someone writes “harja” on a comb and leaves it in a Danish bog, among the oldest runic writing known.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 150,
+      "end": 160
+    },
+    "sequence": 11500,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "vimose",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "runes",
+        "ref": "Vimose comb"
+      }
+    ],
+    "note": "Myth says that the runes came from Odin."
+  },
+  {
+    "id": "illerup-weapon-offerings",
+    "title": "Weapons for the gods at Illerup",
+    "summary": "The gear of a beaten army, over 15,000 objects in all, is broken and thrown into a lake in Jutland over several centuries.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 500
+    },
+    "sequence": 12000,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "illerup",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Illerup Ådal"
+      }
+    ]
+  },
+  {
+    "id": "gods-in-the-weekdays",
+    "title": "The gods enter the week",
+    "summary": "Germanic peoples adopt the Roman week and swap in their own gods. Tuesday, Wednesday, Thursday and Friday still carry the names of Tyr, Odin, Thor and Frigg.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 600
+    },
+    "sequence": 12001,
+    "era": "norse-early",
+    "region": "western-europe",
+    "place": "Roman frontier in Germany",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "germania",
+        "ref": "9"
+      }
+    ],
+    "note": "The date is debated. The passage in Tacitus shows the same matching of gods, not the weekday names."
+  },
+  {
+    "id": "uppakra-temple",
+    "title": "The temple at Uppåkra",
+    "summary": "A tall wooden temple stands at Uppåkra in Scania, rebuilt again and again on the same spot for hundreds of years.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 250,
+      "end": 900
+    },
+    "sequence": 12500,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "uppakra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Uppåkra"
+      }
+    ]
+  },
+  {
+    "id": "gudme",
+    "title": "Gudme, home of the gods",
+    "summary": "A rich centre grows on Funen, with great halls and much gold. Its name means “home of the gods”.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 300,
+      "end": 550
+    },
+    "sequence": 13000,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "gudme",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Gudme"
+      }
+    ]
+  },
+  {
+    "id": "nydam-ship",
+    "title": "The Nydam ship offering",
+    "summary": "A great oak rowing ship is sunk in a bog with weapons as an offering.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 340,
+      "end": 350
+    },
+    "sequence": 13400,
+    "era": "norse-early",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "nydam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Nydam bog"
+      }
+    ],
+    "note": "The ship was built of timber felled between AD 310 and 320."
+  },
+  {
+    "id": "odin-on-the-vindelev-gold",
+    "title": "The first known mention of Odin",
+    "summary": "A gold disc buried at Vindelev in Jutland reads “He is Odin’s man”, the oldest known use of the god’s name.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 400,
+      "end": 450
+    },
+    "sequence": 14000,
+    "era": "norse-migration",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "vindelev",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "runes",
+        "ref": "Vindelev bracteate X13"
+      }
+    ]
+  },
+  {
+    "id": "gallehus-horns",
+    "title": "The golden horns of Gallehus",
+    "summary": "Two gold horns covered in strange figures, perhaps of gods and rites, are buried in southern Jutland.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 400,
+      "end": 450
+    },
+    "sequence": 14001,
+    "era": "norse-migration",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "gallehus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "runes",
+        "ref": "Gallehus horn"
+      }
+    ],
+    "note": "The originals were stolen and melted down in 1802."
+  },
+  {
+    "id": "gold-bracteates",
+    "title": "Gold bracteates",
+    "summary": "Scandinavians wear thin gold discs showing a head above a horse, often taken to be Odin healing Baldr’s horse.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 450,
+      "end": 550
+    },
+    "sequence": 14500,
+    "era": "norse-migration",
+    "region": "scandinavia",
+    "place": "Southern Scandinavia",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Migration Period bracteates"
+      },
+      {
+        "work": "merseburg-charms",
+        "ref": "Second charm"
+      }
+    ]
+  },
+  {
+    "id": "woden-in-england",
+    "title": "Woden comes to England",
+    "summary": "Angles, Saxons and Jutes settle in Britain and bring gods such as Woden and Thunor. Several royal families claim Woden as an ancestor.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 450,
+      "end": 600
+    },
+    "sequence": 14501,
+    "era": "norse-migration",
+    "region": "western-europe",
+    "place": "Eastern and southern England",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "bede",
+        "ref": "1.15"
+      }
+    ],
+    "note": "Their religion was a close relative of Norse religion, not the same."
+  },
+  {
+    "id": "royal-mounds-of-uppsala",
+    "title": "The royal mounds at Old Uppsala",
+    "summary": "Three huge burial mounds are raised at Old Uppsala. Later stories say that Frey and the first Swedish kings lie there.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 500,
+      "end": 625
+    },
+    "sequence": 15000,
+    "era": "norse-migration",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "old-uppsala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Old Uppsala"
+      },
+      {
+        "work": "heimskringla",
+        "ref": "Ynglinga saga 10"
+      }
+    ]
+  },
+  {
+    "id": "dust-veil-of-536",
+    "title": "The years without summer",
+    "summary": "Volcanoes darken the sky and harvests fail across the north. People bury gold, perhaps as offerings. Some link this to the long winter of Ragnarök.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 536,
+      "end": 541
+    },
+    "sequence": 15360,
+    "era": "norse-migration",
+    "region": "scandinavia",
+    "place": "Northern Europe",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "procopius-wars",
+        "ref": "4.14"
+      },
+      {
+        "work": "excavations",
+        "ref": "Scandinavian gold hoards"
+      }
+    ],
+    "note": "The link to Ragnarök is a theory."
+  },
+  {
+    "id": "procopius-on-thule",
+    "title": "Procopius describes the gods of Thule",
+    "summary": "A Byzantine historian writes that the people of the far north worship many gods and offer their first prisoner to the god of war.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 550,
+      "end": 553
+    },
+    "sequence": 15500,
+    "era": "norse-migration",
+    "region": "scandinavia",
+    "place": "“Thule”, probably Scandinavia",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "procopius-wars",
+        "ref": "6.15"
+      }
+    ]
+  },
+  {
+    "id": "nordendorf-brooch",
+    "title": "Odin and Thor on a brooch",
+    "summary": "A brooch buried with a woman in southern Germany names Wodan and Donar, the German forms of Odin and Thor.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 550,
+      "end": 600
+    },
+    "sequence": 15501,
+    "era": "norse-migration",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "nordendorf",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "runes",
+        "ref": "Nordendorf brooch I"
+      }
+    ],
+    "note": "It may call on the gods or reject them as sorcerers."
+  },
+  {
+    "id": "raedwald-two-altars",
+    "title": "A king with two altars",
+    "summary": "King Rædwald of East Anglia is baptised but keeps one altar for Christ and another for the old gods in the same temple.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 604,
+      "end": 624
+    },
+    "sequence": 16040,
+    "era": "norse-migration",
+    "region": "western-europe",
+    "place": "East Anglia",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "bede",
+        "ref": "2.15"
+      }
+    ]
+  },
+  {
+    "id": "sutton-hoo",
+    "title": "The ship burial at Sutton Hoo",
+    "summary": "A king, probably Rædwald, is buried in a ship with splendid armour much like that of Vendel in Sweden.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 610,
+      "end": 635
+    },
+    "sequence": 16100,
+    "era": "norse-migration",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "sutton-hoo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Sutton Hoo"
+      }
+    ]
+  },
+  {
+    "id": "coifi-destroys-his-temple",
+    "title": "A priest destroys his own temple",
+    "summary": "When King Edwin of Northumbria accepts Christianity, the pagan priest Coifi throws a spear into his own temple at Goodmanham and has it burned.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 627,
+      "end": 627
+    },
+    "sequence": 16270,
+    "era": "norse-migration",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "goodmanham",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "bede",
+        "ref": "2.13"
+      }
+    ]
+  },
+  {
+    "id": "gotland-picture-stones",
+    "title": "Picture stones of Gotland",
+    "summary": "Carved stones on Gotland show warriors welcomed with drinking horns, an eight-legged horse and what looks like a human sacrifice.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 700,
+      "end": 900
+    },
+    "sequence": 17000,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "stora-hammars",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Stora Hammars and Tjängvide stones"
+      }
+    ]
+  },
+  {
+    "id": "donars-oak",
+    "title": "Boniface fells Donar’s Oak",
+    "summary": "The missionary Boniface cuts down an oak sacred to Donar (Thor) in Hesse and builds a chapel from the wood.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 723,
+      "end": 724
+    },
+    "sequence": 17230,
+    "era": "norse-migration",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "fritzlar",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "life-of-boniface",
+        "ref": "6"
+      }
+    ]
+  },
+  {
+    "id": "ribe-skull-charm",
+    "title": "A charm to Odin at Ribe",
+    "summary": "Someone in the market town of Ribe cuts runes into a piece of human skull, calling on Odin for help against a sickness or dwarf.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 725,
+      "end": 725
+    },
+    "sequence": 17250,
+    "era": "norse-migration",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "ribe",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "runes",
+        "ref": "Ribe skull fragment"
+      }
+    ]
+  },
+  {
+    "id": "bede-on-eostre",
+    "title": "Bede explains the name of Easter",
+    "summary": "The monk Bede writes that Easter takes its English name from Eostre, a goddess once honoured in April.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 725,
+      "end": 725
+    },
+    "sequence": 17251,
+    "era": "norse-migration",
+    "region": "western-europe",
+    "place": "Jarrow",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "bede-time",
+        "ref": "15"
+      }
+    ],
+    "note": "Bede is the only early source for this goddess."
+  },
+  {
+    "id": "irminsul-destroyed",
+    "title": "Charlemagne destroys the Irminsul",
+    "summary": "At the start of his war on the pagan Saxons, Charlemagne destroys their holy pillar or tree.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 772,
+      "end": 772
+    },
+    "sequence": 17720,
+    "era": "norse-migration",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "eresburg",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "royal-frankish-annals",
+        "ref": "Year 772"
+      }
+    ]
+  },
+  {
+    "id": "saxons-renounce-the-gods",
+    "title": "Converts must reject Thor and Odin",
+    "summary": "Saxons being baptised must swear to give up “Thunaer, Woden and Saxnot”.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 775,
+      "end": 800
+    },
+    "sequence": 17750,
+    "era": "norse-migration",
+    "region": "western-europe",
+    "place": "Saxony",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "saxon-vow",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "lindisfarne-raid",
+    "title": "Vikings raid Lindisfarne",
+    "summary": "Norse raiders sack the monastery of Lindisfarne. The shock is felt across Christian Europe.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 793,
+      "end": 793
+    },
+    "sequence": 17930,
+    "era": "norse-viking",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "lindisfarne",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "anglo-saxon-chronicle",
+        "ref": "Year 793"
+      },
+      {
+        "work": "alcuin",
+        "ref": "Letter to King Æthelred of Northumbria"
+      }
+    ]
+  },
+  {
+    "id": "viking-age",
+    "title": "The Viking Age",
+    "summary": "Scandinavians raid, trade and settle from North America to the Caspian Sea and take their gods with them.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 793,
+      "end": 1066
+    },
+    "sequence": 17931,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "anglo-saxon-chronicle",
+        "ref": "Years 793 to 1066"
+      }
+    ]
+  },
+  {
+    "id": "rok-runestone",
+    "title": "The Rök runestone",
+    "summary": "A father covers a great stone with the longest known runic inscription, full of riddles about heroes and gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 830
+    },
+    "sequence": 18000,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "rok",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "runes",
+        "ref": "Ög 136"
+      }
+    ]
+  },
+  {
+    "id": "ansgar-at-birka",
+    "title": "Ansgar preaches at Birka",
+    "summary": "The monk Ansgar brings Christianity to the Swedish town of Birka. A few people are baptised, but the mission soon fades.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 829,
+      "end": 831
+    },
+    "sequence": 18290,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "birka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "life-of-ansgar",
+        "ref": "9–12"
+      }
+    ]
+  },
+  {
+    "id": "oseberg-burial",
+    "title": "The Oseberg ship burial",
+    "summary": "Two women are buried in a richly carved ship with a wagon, horses and tapestries. One may have been a priestess.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 834,
+      "end": 834
+    },
+    "sequence": 18340,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "oseberg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Oseberg"
+      }
+    ]
+  },
+  {
+    "id": "ansgar-returns-to-birka",
+    "title": "The Swedes cast lots over Christianity",
+    "summary": "Ansgar returns to Birka. The king asks the gods by lot, and then an assembly, before he lets priests preach.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 852,
+      "end": 854
+    },
+    "sequence": 18520,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "birka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "life-of-ansgar",
+        "ref": "26–28"
+      }
+    ]
+  },
+  {
+    "id": "settlers-carry-their-gods-to-iceland",
+    "title": "Settlers carry their gods to Iceland",
+    "summary": "Ingolf Arnarson throws the carved pillars of his high seat overboard and settles where the gods bring them ashore, at Reykjavík.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 874,
+      "end": 874
+    },
+    "sequence": 18740,
+    "era": "norse-viking",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "reykjavik",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "landnamabok",
+        "ref": "Ingolf Arnarson"
+      },
+      {
+        "work": "islendingabok",
+        "ref": "1"
+      }
+    ],
+    "note": "Digs suggest that people were there by about 870. The story of the pillars was written down in the 12th and 13th centuries."
+  },
+  {
+    "id": "guthrum-baptised",
+    "title": "The Viking king Guthrum is baptised",
+    "summary": "Beaten by Alfred of Wessex, the Danish leader Guthrum accepts baptism with thirty of his men.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 878,
+      "end": 878
+    },
+    "sequence": 18780,
+    "era": "norse-viking",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "aller",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "anglo-saxon-chronicle",
+        "ref": "Year 878"
+      }
+    ]
+  },
+  {
+    "id": "gosforth-cross",
+    "title": "Norse gods on a Christian cross",
+    "summary": "A stone cross in northern England shows Loki bound and Vidar tearing the wolf’s jaws alongside the Crucifixion.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 900,
+      "end": 950
+    },
+    "sequence": 19000,
+    "era": "norse-viking",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "gosforth",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Gosforth Cross"
+      }
+    ]
+  },
+  {
+    "id": "lejre-sacrifices",
+    "title": "The nine-yearly sacrifice at Lejre",
+    "summary": "A German bishop writes that Danes used to gather at Lejre every nine years to kill 99 people, with horses, dogs and cocks.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 900,
+      "end": 965
+    },
+    "sequence": 19001,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "lejre",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "thietmar",
+        "ref": "1.17"
+      },
+      {
+        "work": "excavations",
+        "ref": "Lejre halls"
+      }
+    ],
+    "note": "Thietmar wrote around 1015, after the custom had ended, and had not seen it."
+  },
+  {
+    "id": "trelleborg-wells",
+    "title": "Children sacrificed at Trelleborg",
+    "summary": "Five people, four of them small children, are placed in wells with animals and tools, on the spot where a royal fort is built soon after.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 900,
+      "end": 980
+    },
+    "sequence": 19002,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "trelleborg-slagelse",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Trelleborg"
+      }
+    ]
+  },
+  {
+    "id": "merseburg-charms-written",
+    "title": "The Merseburg Charms",
+    "summary": "A cleric copies out two spells naming Wodan, Frija and Balder, the only pagan spells to survive in Old High German.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 900,
+      "end": 1000
+    },
+    "sequence": 19003,
+    "era": "norse-viking",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "fulda",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "merseburg-charms",
+        "ref": "both charms"
+      }
+    ]
+  },
+  {
+    "id": "thor-hammer-and-cross",
+    "title": "Hammer and cross side by side",
+    "summary": "A smith in Jutland uses one stone mould to cast both Thor’s hammers and Christian crosses.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 900,
+      "end": 1000
+    },
+    "sequence": 19004,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "trendgarden",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Trendgården mould"
+      }
+    ]
+  },
+  {
+    "id": "rollo-baptised",
+    "title": "Rollo is baptised in Normandy",
+    "summary": "The Viking leader Rollo receives land around Rouen and becomes a Christian. His descendants join the Crusades.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 911,
+      "end": 912
+    },
+    "sequence": 19110,
+    "era": "norse-viking",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "rouen",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "dudo",
+        "ref": "2.28–31"
+      }
+    ]
+  },
+  {
+    "id": "ibn-fadlan-ship-funeral",
+    "title": "Ibn Fadlan sees a Viking funeral",
+    "summary": "A Muslim envoy from Baghdad watches Norse traders on the Volga burn a chief in his ship with a slave girl who is killed to go with him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 922,
+      "end": 922
+    },
+    "sequence": 19220,
+    "era": "norse-viking",
+    "region": "eastern-europe",
+    "locations": [
+      {
+        "place": "bolghar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "ibn-fadlan",
+        "ref": "The Rus"
+      }
+    ],
+    "note": "The fullest eyewitness account of a Norse funeral. The date is the year of his visit."
+  },
+  {
+    "id": "althing-founded",
+    "title": "The Althing begins",
+    "summary": "Icelanders set up a yearly assembly at Thingvellir. By later accounts its laws began by swearing on a ring to Frey, Njord and “the almighty god”.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 930,
+      "end": 930
+    },
+    "sequence": 19300,
+    "era": "norse-viking",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "thingvellir",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "islendingabok",
+        "ref": "3"
+      },
+      {
+        "work": "landnamabok",
+        "ref": "Ulfljot’s law"
+      }
+    ]
+  },
+  {
+    "id": "hofstadir-feasting-hall",
+    "title": "Sacrificial feasts at Hofstaðir",
+    "summary": "At a great hall in northern Iceland cattle are killed with a blow between the eyes and beheaded, and their skulls put on show.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 940,
+      "end": 1030
+    },
+    "sequence": 19400,
+    "era": "norse-viking",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "hofstadir",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Hofstaðir, Mývatn"
+      }
+    ],
+    "note": "The map point is the nearby lake, Mývatn."
+  },
+  {
+    "id": "hakon-the-good-and-the-feast",
+    "title": "A Christian king at a pagan feast",
+    "summary": "Hakon the Good, raised a Christian in England, tries to convert Norway. Farmers force him to join their feast of horse meat.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 950,
+      "end": 960
+    },
+    "sequence": 19500,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "lade",
+        "certainty": "known"
+      },
+      {
+        "place": "maere",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "heimskringla",
+        "ref": "Saga of Hakon the Good 13–18"
+      }
+    ],
+    "note": "Told in detail only by Snorri, nearly 300 years later."
+  },
+  {
+    "id": "voluspa-composed",
+    "title": "The Seeress’s Prophecy",
+    "summary": "An unknown poet composes Völuspá, which runs from the making of the world to its end, as Christianity closes in.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 950,
+      "end": 1050
+    },
+    "sequence": 19501,
+    "era": "norse-viking",
+    "region": "iceland-and-greenland",
+    "place": "Probably Iceland",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "voluspa",
+        "ref": "1–66"
+      }
+    ],
+    "note": "The date is an estimate. The poem was written down about 1270."
+  },
+  {
+    "id": "valhalla-poems",
+    "title": "Kings are welcomed into Valhalla",
+    "summary": "Court poets describe Odin receiving the dead kings Erik Bloodaxe and Hakon the Good in Valhalla, though both had been Christians.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 954,
+      "end": 965
+    },
+    "sequence": 19540,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "place": "Norway",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "eiriksmal",
+        "ref": "1–9"
+      },
+      {
+        "work": "hakonarmal",
+        "ref": "1–21"
+      }
+    ]
+  },
+  {
+    "id": "harald-bluetooth-baptised",
+    "title": "Harald Bluetooth makes the Danes Christian",
+    "summary": "King Harald is baptised after the priest Poppo is said to have carried hot iron unhurt. The great stone at Jelling records that he “made the Danes Christian”.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 960,
+      "end": 965
+    },
+    "sequence": 19600,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "jelling",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "runes",
+        "ref": "Jelling stone II"
+      },
+      {
+        "work": "widukind",
+        "ref": "3.65"
+      },
+      {
+        "work": "thietmar",
+        "ref": "2.14"
+      }
+    ]
+  },
+  {
+    "id": "hakon-jarl-restores-the-temples",
+    "title": "Hakon Jarl restores the temples",
+    "summary": "Hakon Jarl, ruler of Norway, throws out the priests forced on him and restores the old sacrifices.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 975,
+      "end": 995
+    },
+    "sequence": 19750,
+    "era": "norse-viking",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "lade",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "heimskringla",
+        "ref": "Saga of Olaf Tryggvason 16 and 27"
+      }
+    ]
+  },
+  {
+    "id": "settlement-of-greenland",
+    "title": "Erik the Red settles Greenland",
+    "summary": "Erik the Red leads settlers to Greenland. Sagas say that he kept to the old gods when his wife turned Christian.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 985,
+      "end": 986
+    },
+    "sequence": 19850,
+    "era": "norse-viking",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "brattahlid",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "islendingabok",
+        "ref": "6"
+      },
+      {
+        "work": "eiriks-saga",
+        "ref": "2 and 5"
+      }
+    ]
+  },
+  {
+    "id": "olaf-tryggvason-converts-norway",
+    "title": "Olaf Tryggvason forces Norway to convert",
+    "summary": "King Olaf destroys temples and gives his people a choice of baptism or battle.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 995,
+      "end": 1000
+    },
+    "sequence": 19950,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "moster",
+        "certainty": "known"
+      },
+      {
+        "place": "maere",
+        "certainty": "known"
+      },
+      {
+        "place": "nidaros",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "heimskringla",
+        "ref": "Saga of Olaf Tryggvason 47–69"
+      },
+      {
+        "work": "adam-of-bremen",
+        "ref": "2.40"
+      }
+    ],
+    "note": "The stories of force come from sagas written about 200 years later."
+  },
+  {
+    "id": "iceland-converts",
+    "title": "Iceland votes for Christianity",
+    "summary": "To avoid civil war the pagan lawspeaker Thorgeir decides that all Icelanders will be baptised. For a time people may still sacrifice in secret.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 999,
+      "end": 1000
+    },
+    "sequence": 19990,
+    "era": "norse-conversion",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "thingvellir",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "islendingabok",
+        "ref": "7"
+      }
+    ]
+  },
+  {
+    "id": "leif-erikson-and-greenland",
+    "title": "Christianity reaches Greenland and America",
+    "summary": "Leif Erikson is said to bring the faith from Norway to Greenland, and to land in North America about the same time.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1000,
+      "end": 1000
+    },
+    "sequence": 20000,
+    "era": "norse-conversion",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "brattahlid",
+        "certainty": "known"
+      },
+      {
+        "place": "lanse-aux-meadows",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "eiriks-saga",
+        "ref": "5"
+      },
+      {
+        "work": "heimskringla",
+        "ref": "Saga of Olaf Tryggvason 86 and 96"
+      },
+      {
+        "work": "excavations",
+        "ref": "L’Anse aux Meadows"
+      }
+    ],
+    "note": "Wood from the Norse camp in Newfoundland was cut in 1021. The older Greenland saga does not say that Leif was a missionary."
+  },
+  {
+    "id": "olof-skotkonung-baptised",
+    "title": "The Swedish king Olof is baptised",
+    "summary": "Olof Skötkonung becomes the first Swedish king to stay a Christian. The pagans keep their cult at Uppsala.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1000,
+      "end": 1008
+    },
+    "sequence": 20001,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "husaby",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "vastgota-law",
+        "ref": "Olof Skötkonung"
+      },
+      {
+        "work": "adam-of-bremen",
+        "ref": "2.58"
+      }
+    ]
+  },
+  {
+    "id": "elf-sacrifice",
+    "title": "A Christian poet meets the elf sacrifice",
+    "summary": "Travelling through Sweden, the poet Sigvat is turned away from farm after farm because the people are holding a sacrifice to the elves.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1019,
+      "end": 1019
+    },
+    "sequence": 20190,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "place": "Western Sweden",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "austrfararvisur",
+        "ref": "4–6"
+      }
+    ]
+  },
+  {
+    "id": "dale-gudbrand",
+    "title": "King Olaf breaks the idol of Thor",
+    "summary": "Olaf Haraldsson has an idol of Thor smashed before the farmers of Gudbrandsdal. Mice and snakes run out, and the people accept baptism.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1021,
+      "end": 1021
+    },
+    "sequence": 20210,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "place": "Gudbrandsdal, Norway",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "heimskringla",
+        "ref": "Saga of St Olaf 112–113"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-stiklestad",
+    "title": "King Olaf falls at Stiklestad",
+    "summary": "Olaf Haraldsson is killed trying to win back Norway. Within a year he is honoured as a saint, which seals the conversion of the country.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1030,
+      "end": 1030
+    },
+    "sequence": 20300,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "stiklestad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "heimskringla",
+        "ref": "Saga of St Olaf 205–229 and 244"
+      },
+      {
+        "work": "adam-of-bremen",
+        "ref": "2.61"
+      }
+    ]
+  },
+  {
+    "id": "froso-runestone",
+    "title": "A runestone records a province’s conversion",
+    "summary": "A stone on the island of Frösö, “Frey’s island”, says that Austmad made Jämtland Christian.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1030,
+      "end": 1050
+    },
+    "sequence": 20301,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "froson",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "runes",
+        "ref": "Frösö runestone, J RS1928;66"
+      }
+    ]
+  },
+  {
+    "id": "urnes-stave-church",
+    "title": "Old carvings on a new church",
+    "summary": "The church at Urnes keeps a doorway of twisting beasts, perhaps a memory of Ragnarök.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1070,
+      "end": 1132
+    },
+    "sequence": 20700,
+    "era": "norse-afterlife",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "urnes",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Urnes Stave Church"
+      }
+    ],
+    "note": "The doorway is from the late 11th century, and was reused in a church of about 1132."
+  },
+  {
+    "id": "adam-describes-uppsala",
+    "title": "Adam of Bremen describes the temple at Uppsala",
+    "summary": "Adam writes of a golden temple with statues of Thor, Odin and Frey. Every ninth year men and animals are hung in the grove beside it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1072,
+      "end": 1076
+    },
+    "sequence": 20720,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "old-uppsala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "adam-of-bremen",
+        "ref": "4.26–27"
+      }
+    ],
+    "note": "Adam had not been there, and digs have not proved that there was such a temple."
+  },
+  {
+    "id": "blot-sweyn",
+    "title": "Sweyn the Sacrificer",
+    "summary": "The Swedes drive out the Christian king Inge and choose Sweyn, who promises to sacrifice for them. Inge returns and kills him.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1080,
+      "end": 1087
+    },
+    "sequence": 20800,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "old-uppsala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "hervarar-saga",
+        "ref": "16"
+      }
+    ],
+    "note": "Known only from later sagas and saints’ lives. Some historians doubt that Sweyn existed."
+  },
+  {
+    "id": "uppsala-temple-ends",
+    "title": "The end of worship at Uppsala",
+    "summary": "The last great centre of public pagan worship in Scandinavia closes. A church, for a time the seat of the archbishop, rises on the site.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1080,
+      "end": 1100
+    },
+    "sequence": 20801,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "old-uppsala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "hervarar-saga",
+        "ref": "16"
+      },
+      {
+        "work": "excavations",
+        "ref": "Old Uppsala"
+      }
+    ],
+    "note": "No source from the time records the end. The First Crusade set out in 1096."
+  },
+  {
+    "id": "ari-writes-the-conversion",
+    "title": "Ari writes the history of Iceland",
+    "summary": "Ari the Learned writes the first history in Icelandic, with an account of the conversion that he had from people close to it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1122,
+      "end": 1133
+    },
+    "sequence": 21220,
+    "era": "norse-afterlife",
+    "region": "iceland-and-greenland",
+    "place": "Iceland",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "islendingabok",
+        "ref": "7"
+      }
+    ]
+  },
+  {
+    "id": "kalmar-expedition",
+    "title": "A crusade against pagans in Småland",
+    "summary": "Sigurd, the king who had fought in the Holy Land, raids south-east Sweden to make its people Christian.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1123,
+      "end": 1124
+    },
+    "sequence": 21230,
+    "era": "norse-conversion",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "kalmar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "heimskringla",
+        "ref": "Saga of the Sons of Magnus 24"
+      }
+    ],
+    "note": "Told by Snorri a century later. The people may already have been partly Christian."
+  },
+  {
+    "id": "hylestad-portal",
+    "title": "Sigurd the dragon slayer on a church door",
+    "summary": "Norwegian carvers put the story of Sigurd and Fafnir around the door of a church.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1175,
+      "end": 1225
+    },
+    "sequence": 21750,
+    "era": "norse-afterlife",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "hylestad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "hylestad",
+        "ref": "Sigurd panels"
+      }
+    ]
+  },
+  {
+    "id": "saxo-writes",
+    "title": "Saxo writes of the old gods as men",
+    "summary": "The Danish cleric Saxo retells the myths in Latin, with the gods as wizards who tricked people into worship.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1190,
+      "end": 1220
+    },
+    "sequence": 21900,
+    "era": "norse-afterlife",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "lund",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "saxo",
+        "ref": "1–9"
+      }
+    ]
+  },
+  {
+    "id": "prose-edda",
+    "title": "Snorri writes the Prose Edda",
+    "summary": "Snorri Sturluson, a Christian chieftain, sets down the myths so that poets will still understand them. It is our fullest source.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1220,
+      "end": 1225
+    },
+    "sequence": 22200,
+    "era": "norse-afterlife",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "reykholt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "gylfaginning",
+        "ref": "1–54"
+      },
+      {
+        "work": "skaldskaparmal",
+        "ref": "1–75"
+      }
+    ]
+  },
+  {
+    "id": "heimskringla-written",
+    "title": "Snorri writes the Heimskringla",
+    "summary": "A history of the kings of Norway opens with Odin as a warrior king from Asia, and tells how the north was converted.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1230,
+      "end": 1230
+    },
+    "sequence": 22300,
+    "era": "norse-afterlife",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "reykholt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "heimskringla",
+        "ref": "Prologue and Ynglinga saga 1–10"
+      }
+    ]
+  },
+  {
+    "id": "codex-regius-written",
+    "title": "The Codex Regius is written",
+    "summary": "An unknown Icelander copies out the poems of the gods and heroes, the main source of the Poetic Edda.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1270,
+      "end": 1280
+    },
+    "sequence": 22700,
+    "era": "norse-afterlife",
+    "region": "iceland-and-greenland",
+    "place": "Iceland",
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "codex-regius",
+        "ref": "whole manuscript"
+      }
+    ]
+  },
+  {
+    "id": "bergen-rune-charm",
+    "title": "Elves, trolls and a valkyrie in Bergen",
+    "summary": "Over 300 years after the conversion, someone in Bergen cuts a love charm in runes that calls on elves, trolls and a valkyrie.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1335,
+      "end": 1335
+    },
+    "sequence": 23350,
+    "era": "norse-afterlife",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "bergen",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "runes",
+        "ref": "Bryggen B257"
+      }
+    ]
+  },
+  {
+    "id": "ragvald-odenskarl",
+    "title": "A thief who served Odin",
+    "summary": "Ragvald, on trial in Stockholm for robbing churches, confesses that he has served Odin for seven years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1484,
+      "end": 1484
+    },
+    "sequence": 24840,
+    "era": "norse-afterlife",
+    "region": "scandinavia",
+    "locations": [
+      {
+        "place": "stockholm",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "stockholm-court",
+        "ref": "27 October 1484"
+      }
+    ]
+  },
+  {
+    "id": "codex-regius-goes-to-denmark",
+    "title": "The Codex Regius goes to the Danish king",
+    "summary": "Bishop Brynjólf of Skálholt sends the manuscript of the poems to the king of Denmark. Scholars begin to study the old gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1662,
+      "end": 1662
+    },
+    "sequence": 26620,
+    "era": "norse-afterlife",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "skalholt",
+        "certainty": "known"
+      },
+      {
+        "place": "copenhagen",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "codex-regius",
+        "ref": "history of the manuscript"
+      }
+    ]
+  },
+  {
+    "id": "wagners-ring",
+    "title": "Wagner’s Ring",
+    "summary": "Richard Wagner’s four operas put Wotan, Brünnhilde and Siegfried on the stage and make the myths famous worldwide.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1876,
+      "end": 1876
+    },
+    "sequence": 28760,
+    "era": "norse-afterlife",
+    "region": "western-europe",
+    "locations": [
+      {
+        "place": "bayreuth",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "wagner-ring",
+        "ref": "first complete performance"
+      }
+    ]
+  },
+  {
+    "id": "codex-regius-returns",
+    "title": "The Codex Regius comes home",
+    "summary": "Crowds in Reykjavík meet the Danish warship that brings the manuscript back to Iceland.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1971,
+      "end": 1971
+    },
+    "sequence": 29710,
+    "era": "norse-afterlife",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "copenhagen",
+        "certainty": "known"
+      },
+      {
+        "place": "reykjavik",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "codex-regius",
+        "ref": "history of the manuscript"
+      }
+    ]
+  },
+  {
+    "id": "asatru-recognised",
+    "title": "Iceland recognises Ásatrú",
+    "summary": "Iceland registers a new religious society that honours the old gods, and it holds its first public sacrifice.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1973,
+      "end": 1973
+    },
+    "sequence": 29730,
+    "era": "norse-afterlife",
+    "region": "iceland-and-greenland",
+    "locations": [
+      {
+        "place": "reykjavik",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "norse"
+    ],
+    "sources": [
+      {
+        "work": "asatruarfelagid",
+        "ref": "Registration, May 1973"
+      }
+    ],
+    "note": "This is a modern revival. It does not descend directly from Viking Age religion."
+  }
+]

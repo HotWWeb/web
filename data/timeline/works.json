@@ -2558,5 +2558,515 @@
     "id": "pew",
     "name": "Pew Research Center",
     "kind": "research report"
+  },
+  {
+    "id": "theogony",
+    "name": "Hesiod, Theogony",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "works-and-days",
+    "name": "Hesiod, Works and Days",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "iliad",
+    "name": "Homer, Iliad",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "odyssey",
+    "name": "Homer, Odyssey",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "homeric-hymns",
+    "name": "Homeric Hymns",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "pindar",
+    "name": "Pindar, Odes",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "herodotus",
+    "name": "Herodotus, Histories",
+    "kind": "ancient history"
+  },
+  {
+    "id": "thucydides",
+    "name": "Thucydides, History of the Peloponnesian War",
+    "kind": "ancient history"
+  },
+  {
+    "id": "apollodorus",
+    "name": "Apollodorus, Library",
+    "kind": "ancient mythography"
+  },
+  {
+    "id": "apollonius-argonautica",
+    "name": "Apollonius of Rhodes, Argonautica",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "oedipus-tyrannus",
+    "name": "Sophocles, Oedipus Tyrannus",
+    "kind": "ancient play"
+  },
+  {
+    "id": "oresteia",
+    "name": "Aeschylus, Oresteia",
+    "kind": "ancient play"
+  },
+  {
+    "id": "bacchae",
+    "name": "Euripides, Bacchae",
+    "kind": "ancient play"
+  },
+  {
+    "id": "plutarch-lives",
+    "name": "Plutarch, Parallel Lives",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "plutarch-moralia",
+    "name": "Plutarch, Moralia",
+    "kind": "ancient text"
+  },
+  {
+    "id": "pausanias",
+    "name": "Pausanias, Description of Greece",
+    "kind": "ancient travel account"
+  },
+  {
+    "id": "strabo",
+    "name": "Strabo, Geography",
+    "kind": "ancient geography"
+  },
+  {
+    "id": "diodorus",
+    "name": "Diodorus Siculus, Library of History",
+    "kind": "ancient history"
+  },
+  {
+    "id": "clement-stromata",
+    "name": "Clement of Alexandria, Stromata",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "plato",
+    "name": "Plato, Dialogues",
+    "kind": "ancient text"
+  },
+  {
+    "id": "xenophanes",
+    "name": "Xenophanes, Fragments",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "diogenes-laertius",
+    "name": "Diogenes Laertius, Lives of the Eminent Philosophers",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "arrian",
+    "name": "Arrian, Anabasis of Alexander",
+    "kind": "ancient history"
+  },
+  {
+    "id": "livy",
+    "name": "Livy, History of Rome",
+    "kind": "ancient history"
+  },
+  {
+    "id": "tacitus-histories",
+    "name": "Tacitus, Histories",
+    "kind": "ancient history"
+  },
+  {
+    "id": "pliny-natural-history",
+    "name": "Pliny the Elder, Natural History",
+    "kind": "ancient text"
+  },
+  {
+    "id": "suetonius",
+    "name": "Suetonius, Lives of the Caesars",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "cassius-dio",
+    "name": "Cassius Dio, Roman History",
+    "kind": "ancient history"
+  },
+  {
+    "id": "lucian",
+    "name": "Lucian of Samosata, Works",
+    "kind": "ancient text"
+  },
+  {
+    "id": "aristides-orations",
+    "name": "Aelius Aristides, Orations",
+    "kind": "ancient text"
+  },
+  {
+    "id": "philostratus-apollonius",
+    "name": "Philostratus, Life of Apollonius of Tyana",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "contra-celsum",
+    "name": "Origen, Against Celsus",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "life-of-plotinus",
+    "name": "Porphyry, Life of Plotinus",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "historia-augusta",
+    "name": "Historia Augusta",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "zosimus",
+    "name": "Zosimus, New History",
+    "kind": "ancient history"
+  },
+  {
+    "id": "justinian-code",
+    "name": "Code of Justinian",
+    "kind": "law code"
+  },
+  {
+    "id": "ammianus",
+    "name": "Ammianus Marcellinus, Roman History",
+    "kind": "ancient history"
+  },
+  {
+    "id": "julian-works",
+    "name": "Julian, Orations and Letters",
+    "kind": "ancient text"
+  },
+  {
+    "id": "libanius-orations",
+    "name": "Libanius, Orations",
+    "kind": "ancient text"
+  },
+  {
+    "id": "eunapius-lives",
+    "name": "Eunapius, Lives of the Philosophers and Sophists",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "life-of-porphyry",
+    "name": "Mark the Deacon, Life of Porphyry of Gaza",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "marinus-proclus",
+    "name": "Marinus, Life of Proclus",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "malalas",
+    "name": "John Malalas, Chronicle",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "agathias",
+    "name": "Agathias, Histories",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "john-of-ephesus",
+    "name": "John of Ephesus, Church History",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "cedrenus",
+    "name": "George Cedrenus, Compendium of Histories",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "de-administrando",
+    "name": "Constantine VII, On the Governance of the Empire",
+    "kind": "Byzantine text"
+  },
+  {
+    "id": "artemidorus-arabic",
+    "name": "Artemidorus, Book of Dreams, translated by Hunayn ibn Ishaq",
+    "kind": "Arabic text"
+  },
+  {
+    "id": "innocent-letters",
+    "name": "Letters of Pope Innocent III",
+    "kind": "Church document"
+  },
+  {
+    "id": "plethon-laws",
+    "name": "Gemistos Plethon, Book of Laws",
+    "kind": "Byzantine text"
+  },
+  {
+    "id": "scholarios",
+    "name": "Gennadios Scholarios, Letters",
+    "kind": "Byzantine text"
+  },
+  {
+    "id": "botticelli-venus",
+    "name": "Sandro Botticelli, The Birth of Venus, Uffizi, Florence",
+    "kind": "work of art"
+  },
+  {
+    "id": "linear-b",
+    "name": "Linear B tablets",
+    "kind": "inscription"
+  },
+  {
+    "id": "greek-inscriptions",
+    "name": "Ancient Greek inscriptions",
+    "kind": "inscription"
+  },
+  {
+    "id": "derveni-papyrus",
+    "name": "Derveni Papyrus, Archaeological Museum of Thessaloniki",
+    "kind": "manuscript"
+  },
+  {
+    "id": "olympic-report",
+    "name": "The Olympic Games in 1896, official report",
+    "kind": "modern record"
+  },
+  {
+    "id": "greek-law-4301",
+    "name": "Recognition of Hellenic religion under Greek Law 4301/2014",
+    "kind": "modern record"
+  },
+  {
+    "id": "evelyn-parthenon",
+    "name": "Venetian accounts of the siege of Athens, 1687",
+    "kind": "modern record"
+  },
+  {
+    "id": "ovid-metamorphoses",
+    "name": "Ovid, Metamorphoses",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "hieronymus-chronicle",
+    "name": "Jerome, Chronicle",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "syropoulos",
+    "name": "Sylvester Syropoulos, Memoirs on the Council of Florence",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "ficino-plotinus",
+    "name": "Marsilio Ficino, translation of Plotinus",
+    "kind": "Renaissance text"
+  },
+  {
+    "id": "rimini-tomb",
+    "name": "Tempio Malatestiano, Rimini",
+    "kind": "inscription"
+  },
+  {
+    "id": "voluspa",
+    "name": "Völuspá (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "havamal",
+    "name": "Hávamál (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "grimnismal",
+    "name": "Grímnismál (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "thrymskvida",
+    "name": "Þrymskviða (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "hymiskvida",
+    "name": "Hymiskviða (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "skirnismal",
+    "name": "Skírnismál (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "gylfaginning",
+    "name": "Snorri Sturluson, Prose Edda: Gylfaginning",
+    "kind": "Icelandic text"
+  },
+  {
+    "id": "skaldskaparmal",
+    "name": "Snorri Sturluson, Prose Edda: Skáldskaparmál",
+    "kind": "Icelandic text"
+  },
+  {
+    "id": "volsunga-saga",
+    "name": "Völsunga saga",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "hervarar-saga",
+    "name": "Hervarar saga",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "egils-saga",
+    "name": "Egils saga",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "eiriks-saga",
+    "name": "Eiríks saga rauða (Saga of Erik the Red)",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "graenlendinga-saga",
+    "name": "Grænlendinga saga (Saga of the Greenlanders)",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "sturlunga-saga",
+    "name": "Sturlunga saga",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "islendingabok",
+    "name": "Ari Thorgilsson, Íslendingabók (Book of the Icelanders)",
+    "kind": "Icelandic history"
+  },
+  {
+    "id": "landnamabok",
+    "name": "Landnámabók (Book of Settlements)",
+    "kind": "Icelandic history"
+  },
+  {
+    "id": "eiriksmal",
+    "name": "Eiríksmál",
+    "kind": "skaldic poem"
+  },
+  {
+    "id": "hakonarmal",
+    "name": "Eyvind Finnsson, Hákonarmál",
+    "kind": "skaldic poem"
+  },
+  {
+    "id": "austrfararvisur",
+    "name": "Sigvat Thordarson, Austrfararvísur",
+    "kind": "skaldic poem"
+  },
+  {
+    "id": "caesar-gallic-war",
+    "name": "Julius Caesar, The Gallic War",
+    "kind": "ancient history"
+  },
+  {
+    "id": "germania",
+    "name": "Tacitus, Germania",
+    "kind": "ancient text"
+  },
+  {
+    "id": "procopius-wars",
+    "name": "Procopius, History of the Wars",
+    "kind": "ancient history"
+  },
+  {
+    "id": "bede-time",
+    "name": "Bede, The Reckoning of Time",
+    "kind": "medieval text"
+  },
+  {
+    "id": "anglo-saxon-chronicle",
+    "name": "Anglo-Saxon Chronicle",
+    "kind": "medieval history"
+  },
+  {
+    "id": "alcuin",
+    "name": "Alcuin, Letters",
+    "kind": "medieval letter"
+  },
+  {
+    "id": "dudo",
+    "name": "Dudo of Saint-Quentin, History of the Normans",
+    "kind": "medieval history"
+  },
+  {
+    "id": "widukind",
+    "name": "Widukind of Corvey, Deeds of the Saxons",
+    "kind": "medieval history"
+  },
+  {
+    "id": "adam-of-bremen",
+    "name": "Adam of Bremen, Deeds of the Bishops of Hamburg",
+    "kind": "medieval history"
+  },
+  {
+    "id": "merseburg-charms",
+    "name": "Merseburg Charms",
+    "kind": "medieval text"
+  },
+  {
+    "id": "saxon-vow",
+    "name": "Old Saxon baptismal vow",
+    "kind": "medieval text"
+  },
+  {
+    "id": "runes",
+    "name": "Runic inscriptions",
+    "kind": "inscription"
+  },
+  {
+    "id": "codex-regius",
+    "name": "Codex Regius of the Poetic Edda, Reykjavík",
+    "kind": "manuscript"
+  },
+  {
+    "id": "stockholm-court",
+    "name": "Stockholm court records, 1484",
+    "kind": "court record"
+  },
+  {
+    "id": "hylestad",
+    "name": "Carved doorway of Hylestad stave church, Oslo",
+    "kind": "work of art"
+  },
+  {
+    "id": "wagner-ring",
+    "name": "Richard Wagner, The Ring of the Nibelung",
+    "kind": "opera"
+  },
+  {
+    "id": "asatruarfelagid",
+    "name": "Records of Ásatrúarfélagið, Iceland",
+    "kind": "modern record"
+  },
+  {
+    "id": "william-jumieges",
+    "name": "William of Jumièges, Deeds of the Norman Dukes",
+    "kind": "medieval history"
+  },
+  {
+    "id": "kekaumenos",
+    "name": "Kekaumenos, Strategikon",
+    "kind": "Byzantine text"
+  },
+  {
+    "id": "vastgota-law",
+    "name": "Västgöta Law, list of kings",
+    "kind": "medieval history"
   }
 ]
