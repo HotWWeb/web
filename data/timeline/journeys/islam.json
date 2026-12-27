@@ -1,0 +1,4368 @@
+[
+  {
+    "id": "hagar-and-ishmael-to-mecca",
+    "title": "Hagar and Ishmael at Mecca",
+    "summary": "Abraham settles Hagar and the infant Ishmael in a barren valley, where the spring of Zamzam appears.",
+    "people": [
+      "hagar"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 2010,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "hebron",
+        "certainty": "traditional",
+        "summary": "Tradition starts the journey from Abraham's home in Canaan.",
+        "assumed": true
+      },
+      {
+        "place": "mecca",
+        "certainty": "traditional",
+        "summary": "She runs seven times between two hills looking for water. The angel brings out the spring of Zamzam, and people settle there.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "3364"
+          },
+          {
+            "work": "quran",
+            "ref": "14:37"
+          }
+        ]
+      }
+    ],
+    "event": "kaaba-built-by-abraham",
+    "note": "The Qur'an (14:37) says that Abraham settled some of his family in a valley without crops by God's House. The full story comes from hadith. In Genesis, Hagar's wanderings are near Beersheba."
+  },
+  {
+    "id": "muhammad-with-abu-talib",
+    "title": "To Syria as a boy",
+    "summary": "His uncle Abu Talib takes him on a trading caravan.",
+    "people": [
+      "muhammad"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 580,
+      "end": 583
+    },
+    "sequence": 2020,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "summary": "He sets out with his uncle's caravan, aged about nine or twelve.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The story of Bahira"
+          }
+        ]
+      },
+      {
+        "place": "bostra",
+        "certainty": "known",
+        "summary": "A Christian monk named Bahira is said to recognise him as a future prophet.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The story of Bahira"
+          }
+        ]
+      }
+    ],
+    "note": "Told by Ibn Ishaq and others, who wrote more than a century later. Historians doubt the meeting with the monk."
+  },
+  {
+    "id": "muhammad-trades-for-khadija",
+    "title": "Trading for Khadija",
+    "summary": "He leads Khadija's goods to Syria and doubles her profit, by tradition shortly before they marry.",
+    "people": [
+      "muhammad"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 594,
+      "end": 595
+    },
+    "sequence": 2030,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "summary": "Khadija hires him because of his name for honesty.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The Messenger of God marries Khadija"
+          }
+        ]
+      },
+      {
+        "place": "bostra",
+        "certainty": "traditional",
+        "summary": "He sells her goods in Syria and buys others to bring home.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The Messenger of God marries Khadija"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "summary": "He returns, and Khadija proposes marriage.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The Messenger of God marries Khadija"
+          }
+        ],
+        "event": "marriage-to-khadija"
+      }
+    ],
+    "event": "marriage-to-khadija"
+  },
+  {
+    "id": "muhammad-to-taif",
+    "title": "Rejected at Ta'if",
+    "summary": "After Khadija and Abu Talib die he looks for protection outside Mecca.",
+    "people": [
+      "muhammad"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 619,
+      "end": 620
+    },
+    "sequence": 2040,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "summary": "He leaves the city, by most accounts with Zayd ibn Haritha.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The Messenger of God goes to Ta'if"
+          }
+        ]
+      },
+      {
+        "place": "taif",
+        "certainty": "known",
+        "summary": "The leaders mock him, and he is chased out. He refuses to ask for the town's destruction.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "3231"
+          },
+          {
+            "work": "ibn-ishaq",
+            "ref": "The Messenger of God goes to Ta'if"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "summary": "He enters again under the protection of al-Mut'im ibn Adi.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The Messenger of God goes to Ta'if"
+          }
+        ]
+      }
+    ],
+    "event": "year-of-sorrow"
+  },
+  {
+    "id": "night-journey-of-muhammad",
+    "title": "The Night Journey",
+    "summary": "The Qur'an tells of a journey by night from the Sacred Mosque to the furthest mosque.",
+    "people": [
+      "muhammad"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": 620,
+      "end": 621
+    },
+    "sequence": 2050,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "summary": "God takes his servant by night from the Sacred Mosque.",
+        "sources": [
+          {
+            "work": "quran",
+            "ref": "17:1"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "traditional",
+        "summary": "He reaches the furthest mosque, whose surroundings God has blessed.",
+        "sources": [
+          {
+            "work": "quran",
+            "ref": "17:1"
+          }
+        ]
+      }
+    ],
+    "event": "night-journey",
+    "note": "Muslim tradition places the furthest mosque in Jerusalem. The Qur'an does not name the city."
+  },
+  {
+    "id": "hijra-of-muhammad",
+    "title": "The Hijra",
+    "summary": "They leave Mecca in secret and reach Medina by little-used paths.",
+    "people": [
+      "muhammad",
+      "abu-bakr"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 622,
+      "end": 622
+    },
+    "sequence": 2060,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "summary": "They slip out of the city while Ali sleeps in Muhammad's bed.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The migration of the Messenger of God"
+          }
+        ]
+      },
+      {
+        "place": "cave-of-thawr",
+        "certainty": "known",
+        "summary": "They hide for three nights while the Quraysh search for them.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "3905"
+          },
+          {
+            "work": "quran",
+            "ref": "9:40"
+          }
+        ]
+      },
+      {
+        "place": "quba",
+        "certainty": "known",
+        "summary": "They rest outside Medina, and the first mosque is built.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "3906"
+          }
+        ]
+      },
+      {
+        "place": "medina",
+        "certainty": "known",
+        "summary": "People ask Muhammad to stay with them, and he lets his camel choose the place.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The migration of the Messenger of God"
+          }
+        ],
+        "event": "hijra"
+      }
+    ],
+    "event": "hijra",
+    "note": "The Qur'an (9:40) mentions the cave and a companion, whom tradition names as Abu Bakr."
+  },
+  {
+    "id": "muhammad-in-medina-campaigns",
+    "title": "From Badr to Mecca",
+    "summary": "The struggle between Medina and Mecca, ending with his return to his home city.",
+    "people": [
+      "muhammad"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 624,
+      "end": 630
+    },
+    "sequence": 2070,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "medina",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 624,
+          "end": 624
+        },
+        "summary": "He sets out against a Meccan caravan.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The great battle of Badr"
+          }
+        ]
+      },
+      {
+        "place": "badr",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 624,
+          "end": 624
+        },
+        "summary": "His small force defeats the Meccan army.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The great battle of Badr"
+          },
+          {
+            "work": "quran",
+            "ref": "3:123"
+          }
+        ],
+        "event": "battle-of-badr"
+      },
+      {
+        "place": "uhud",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 625,
+          "end": 625
+        },
+        "summary": "He is wounded when the Meccans break the Muslim line.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The battle of Uhud"
+          }
+        ],
+        "event": "battle-of-uhud"
+      },
+      {
+        "place": "hudaybiyya",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 628,
+          "end": 628
+        },
+        "summary": "Stopped on the way to pilgrimage, he agrees a truce.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "2731–2732"
+          }
+        ],
+        "event": "treaty-of-hudaybiyya"
+      },
+      {
+        "place": "khaybar",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 628,
+          "end": 628
+        },
+        "summary": "He takes the oasis and its forts.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The expedition to Khaybar"
+          }
+        ],
+        "event": "battle-of-khaybar"
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 630,
+          "end": 630
+        },
+        "summary": "He enters the city and forgives most of his enemies.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "4280"
+          }
+        ],
+        "event": "conquest-of-mecca"
+      }
+    ],
+    "note": "The stops are the main expeditions in order. He went back to Medina after each one."
+  },
+  {
+    "id": "muhammad-to-tabuk",
+    "title": "The march to Tabuk",
+    "summary": "His last and longest expedition, in the heat of late summer.",
+    "people": [
+      "muhammad"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 630,
+      "end": 630
+    },
+    "sequence": 2080,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "medina",
+        "certainty": "known",
+        "summary": "He gathers a large army, though some hold back.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "4418"
+          }
+        ]
+      },
+      {
+        "place": "hegra",
+        "certainty": "known",
+        "summary": "He tells his men not to drink from the wells of Thamud.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "3379"
+          }
+        ]
+      },
+      {
+        "place": "tabuk",
+        "certainty": "known",
+        "summary": "He stays some days, makes treaties and returns without a battle.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The expedition to Tabuk"
+          }
+        ],
+        "event": "expedition-to-tabuk"
+      }
+    ],
+    "event": "expedition-to-tabuk"
+  },
+  {
+    "id": "farewell-pilgrimage-of-muhammad",
+    "title": "The Farewell Pilgrimage",
+    "summary": "His only full hajj, which sets the pattern for all later pilgrims.",
+    "people": [
+      "muhammad"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 632,
+      "end": 632
+    },
+    "sequence": 2090,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "medina",
+        "certainty": "known",
+        "summary": "He leaves with a great crowd of Muslims.",
+        "sources": [
+          {
+            "work": "muslim",
+            "ref": "1218"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "summary": "He walks around the Kaaba and between Safa and Marwa.",
+        "sources": [
+          {
+            "work": "muslim",
+            "ref": "1218"
+          }
+        ]
+      },
+      {
+        "place": "arafat",
+        "certainty": "known",
+        "summary": "He gives his sermon to the pilgrims.",
+        "sources": [
+          {
+            "work": "muslim",
+            "ref": "1218"
+          }
+        ],
+        "event": "farewell-pilgrimage"
+      },
+      {
+        "place": "ghadir-khumm",
+        "certainty": "known",
+        "summary": "On the way home he speaks in praise of Ali.",
+        "sources": [
+          {
+            "work": "muslim",
+            "ref": "2408"
+          },
+          {
+            "work": "musnad-ahmad",
+            "ref": "Hadith of Ghadir Khumm"
+          }
+        ],
+        "event": "ghadir-khumm"
+      },
+      {
+        "place": "medina",
+        "certainty": "known",
+        "summary": "He falls ill and dies about three months later.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "4454"
+          }
+        ],
+        "event": "death-of-muhammad"
+      }
+    ],
+    "event": "farewell-pilgrimage"
+  },
+  {
+    "id": "jafar-to-abyssinia",
+    "title": "Refuge in Abyssinia",
+    "summary": "He leads refugees across the Red Sea and comes home years later.",
+    "people": [
+      "jafar-ibn-abi-talib"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 615,
+      "end": 629
+    },
+    "sequence": 2100,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "traditional",
+          "start": 615,
+          "end": 615
+        },
+        "summary": "He leaves with other Muslims to escape persecution.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The first migration to Abyssinia"
+          }
+        ]
+      },
+      {
+        "place": "ethiopia",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "traditional",
+          "start": 615,
+          "end": 628
+        },
+        "summary": "He recites verses about Mary to the king, who gives them shelter.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The Negus and the emigrants"
+          }
+        ],
+        "event": "migration-to-abyssinia"
+      },
+      {
+        "place": "khaybar",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 628,
+          "end": 628
+        },
+        "summary": "He rejoins Muhammad just after the victory.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "4230"
+          }
+        ]
+      },
+      {
+        "place": "mutah",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 629,
+          "end": 629
+        },
+        "summary": "He is killed carrying the standard against a Byzantine army.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "4261"
+          }
+        ]
+      }
+    ],
+    "event": "migration-to-abyssinia"
+  },
+  {
+    "id": "bilal-to-syria",
+    "title": "From Mecca to Damascus",
+    "summary": "Tortured for his faith and then freed, he follows Muhammad and ends his life in Syria.",
+    "people": [
+      "bilal"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 610,
+      "end": 641
+    },
+    "sequence": 2110,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "traditional",
+          "start": 610,
+          "end": 622
+        },
+        "summary": "His owner lays him under a heavy rock in the sun. Abu Bakr buys his freedom.",
+        "sources": [
+          {
+            "work": "ibn-ishaq",
+            "ref": "The persecution of the weak"
+          }
+        ]
+      },
+      {
+        "place": "medina",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 622,
+          "end": 632
+        },
+        "summary": "He becomes the first caller to prayer.",
+        "sources": [
+          {
+            "work": "bukhari",
+            "ref": "604"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "traditional",
+        "date": {
+          "precision": "approximate",
+          "start": 634,
+          "end": 641
+        },
+        "summary": "After Muhammad's death he goes to Syria and dies there.",
+        "sources": [
+          {
+            "work": "ibn-sad",
+            "ref": "Bilal ibn Rabah"
+          }
+        ]
+      }
+    ],
+    "note": "Accounts differ about his last years and place of burial."
+  },
+  {
+    "id": "umar-to-jerusalem",
+    "title": "Umar comes to Jerusalem",
+    "summary": "The caliph travels north to receive the surrender of the city.",
+    "people": [
+      "umar"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 636,
+      "end": 638
+    },
+    "sequence": 2120,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "medina",
+        "certainty": "known",
+        "summary": "He sets out for Syria.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 15 AH"
+          }
+        ]
+      },
+      {
+        "place": "al-jabiya",
+        "certainty": "known",
+        "summary": "He meets his commanders at their camp and gives terms.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 15 AH"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He enters the city and prays on the Temple Mount.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 15 AH"
+          }
+        ],
+        "event": "muslim-conquest-of-jerusalem"
+      }
+    ],
+    "event": "muslim-conquest-of-jerusalem",
+    "note": "Sources differ on the date and on how many times he went to Syria."
+  },
+  {
+    "id": "khalid-from-iraq-to-syria",
+    "title": "From Arabia to Iraq and Syria",
+    "summary": "He puts down revolt in Arabia, raids Iraq and crosses the desert to Syria.",
+    "people": [
+      "khalid-ibn-al-walid"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 632,
+      "end": 642
+    },
+    "sequence": 2130,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "yamama",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 632,
+          "end": 633
+        },
+        "summary": "He defeats the rival prophet Musaylima.",
+        "sources": [
+          {
+            "work": "baladhuri",
+            "ref": "The apostasy of the Arabs"
+          }
+        ],
+        "event": "ridda-wars"
+      },
+      {
+        "place": "al-hira",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 633,
+          "end": 633
+        },
+        "summary": "The Christian Arab city agrees to pay tribute.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 12 AH"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 634,
+          "end": 635
+        },
+        "summary": "He helps take the city after a siege.",
+        "sources": [
+          {
+            "work": "baladhuri",
+            "ref": "The conquest of Damascus"
+          }
+        ]
+      },
+      {
+        "place": "yarmouk",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 636,
+          "end": 636
+        },
+        "summary": "He helps destroy the Byzantine army.",
+        "sources": [
+          {
+            "work": "baladhuri",
+            "ref": "The battle of al-Yarmuk"
+          }
+        ],
+        "event": "battle-of-yarmouk"
+      },
+      {
+        "place": "homs",
+        "certainty": "traditional",
+        "date": {
+          "precision": "exact",
+          "start": 642,
+          "end": 642
+        },
+        "summary": "He is said to have died here in his bed, sorry not to have died in battle.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 21 AH"
+          }
+        ]
+      }
+    ],
+    "note": "The sources disagree about his route across the desert."
+  },
+  {
+    "id": "amr-to-egypt",
+    "title": "Into Egypt",
+    "summary": "He takes the richest province of the Byzantine Empire.",
+    "people": [
+      "amr-ibn-al-as"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 639,
+      "end": 642
+    },
+    "sequence": 2140,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "gaza",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 639,
+          "end": 639
+        },
+        "summary": "He marches from Palestine.",
+        "assumed": true
+      },
+      {
+        "place": "pelusium",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 639,
+          "end": 640
+        },
+        "summary": "He takes the gateway to Egypt.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-hakam",
+            "ref": "The conquest of Egypt"
+          }
+        ]
+      },
+      {
+        "place": "fustat",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 640,
+          "end": 641
+        },
+        "summary": "He captures the fortress of Babylon and founds a camp city beside it.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-hakam",
+            "ref": "The conquest of Egypt"
+          }
+        ],
+        "event": "conquest-of-egypt"
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 641,
+          "end": 642
+        },
+        "summary": "The capital surrenders by treaty.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-hakam",
+            "ref": "The conquest of Alexandria"
+          }
+        ]
+      }
+    ],
+    "event": "conquest-of-egypt"
+  },
+  {
+    "id": "aisha-to-basra",
+    "title": "Aisha marches to Basra",
+    "summary": "She calls for justice for the murdered caliph Uthman.",
+    "people": [
+      "aisha"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 656,
+      "end": 656
+    },
+    "sequence": 2150,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "summary": "She hears of Uthman's killing and speaks against it.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 36 AH"
+          }
+        ]
+      },
+      {
+        "place": "basra",
+        "certainty": "known",
+        "summary": "She directs the battle from a camel and is defeated.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 36 AH"
+          }
+        ],
+        "event": "battle-of-the-camel"
+      },
+      {
+        "place": "medina",
+        "certainty": "known",
+        "summary": "Ali sends her home with an escort. She teaches there until her death in 678.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 36 AH"
+          }
+        ]
+      }
+    ],
+    "event": "battle-of-the-camel"
+  },
+  {
+    "id": "ali-to-kufa",
+    "title": "From Medina to Kufa",
+    "summary": "As caliph he moves to Iraq and spends his reign in civil war.",
+    "people": [
+      "ali"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 656,
+      "end": 661
+    },
+    "sequence": 2160,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "medina",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 656,
+          "end": 656
+        },
+        "summary": "People pledge loyalty to him after Uthman's death.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 35 AH"
+          }
+        ],
+        "event": "killing-of-uthman"
+      },
+      {
+        "place": "basra",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 656,
+          "end": 656
+        },
+        "summary": "He defeats Aisha, Talha and al-Zubayr.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 36 AH"
+          }
+        ],
+        "event": "battle-of-the-camel"
+      },
+      {
+        "place": "kufa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 656,
+          "end": 657
+        },
+        "summary": "He makes the city his capital.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 36 AH"
+          }
+        ]
+      },
+      {
+        "place": "siffin",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 657,
+          "end": 657
+        },
+        "summary": "He fights Mu'awiya and accepts arbitration.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 37 AH"
+          }
+        ],
+        "event": "battle-of-siffin"
+      },
+      {
+        "place": "nahrawan",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 658,
+          "end": 658
+        },
+        "summary": "He defeats the Kharijites who had left his army.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 37 AH"
+          }
+        ]
+      },
+      {
+        "place": "kufa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 661,
+          "end": 661
+        },
+        "summary": "He is struck down in the mosque.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 40 AH"
+          }
+        ],
+        "event": "killing-of-ali"
+      }
+    ]
+  },
+  {
+    "id": "husayn-to-karbala",
+    "title": "The road to Karbala",
+    "summary": "He goes towards Kufa at the call of its people, who then abandon him.",
+    "people": [
+      "husayn"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 680,
+      "end": 680
+    },
+    "sequence": 2170,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "medina",
+        "certainty": "known",
+        "summary": "He leaves by night rather than pledge loyalty to Yazid.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 60 AH"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "summary": "He stays some months, and letters arrive from Kufa.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 60 AH"
+          }
+        ]
+      },
+      {
+        "place": "karbala",
+        "certainty": "known",
+        "summary": "Cut off from water, he and his companions are killed.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 61 AH"
+          }
+        ],
+        "event": "battle-of-karbala"
+      }
+    ],
+    "event": "battle-of-karbala"
+  },
+  {
+    "id": "zaynab-to-damascus",
+    "title": "The captives' road",
+    "summary": "After Karbala the women and children are taken to the caliph.",
+    "people": [
+      "zaynab"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 680,
+      "end": 681
+    },
+    "sequence": 2180,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "karbala",
+        "certainty": "known",
+        "summary": "She protects Husayn's sick son Ali, the fourth imam.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 61 AH"
+          }
+        ],
+        "event": "battle-of-karbala"
+      },
+      {
+        "place": "kufa",
+        "certainty": "known",
+        "summary": "She rebukes the people for deserting her brother.",
+        "sources": [
+          {
+            "work": "al-irshad",
+            "ref": "The life of Imam al-Husayn"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "summary": "She answers Yazid boldly at his court.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 61 AH"
+          }
+        ]
+      },
+      {
+        "place": "medina",
+        "certainty": "known",
+        "summary": "The family is allowed to go home.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 61 AH"
+          }
+        ]
+      }
+    ],
+    "event": "battle-of-karbala",
+    "note": "Where she died is disputed. Shrines near Damascus and in Cairo both claim her tomb."
+  },
+  {
+    "id": "abu-ayyub-to-constantinople",
+    "title": "To the walls of Constantinople",
+    "summary": "In old age he joins an expedition against the Byzantine capital.",
+    "people": [
+      "abu-ayyub"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 668,
+      "end": 674
+    },
+    "sequence": 2190,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "medina",
+        "certainty": "known",
+        "summary": "He leaves his home city.",
+        "assumed": true
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "summary": "He dies during the campaign and is buried near the walls.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 49 AH"
+          },
+          {
+            "work": "ibn-sad",
+            "ref": "Abu Ayyub"
+          }
+        ]
+      }
+    ],
+    "note": "His tomb was said to be found after the conquest of 1453. Ottoman sultans were girded with a sword there."
+  },
+  {
+    "id": "uqba-to-the-atlantic",
+    "title": "Across North Africa",
+    "summary": "He founds Kairouan and later rides west until the ocean stops him.",
+    "people": [
+      "uqba-ibn-nafi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 670,
+      "end": 683
+    },
+    "sequence": 2200,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "kairouan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 670,
+          "end": 675
+        },
+        "summary": "He founds a camp city.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-hakam",
+            "ref": "The conquest of North Africa"
+          }
+        ],
+        "event": "founding-of-kairouan"
+      },
+      {
+        "place": "souss",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": 682,
+          "end": 683
+        },
+        "summary": "He is said to ride into the sea and call God to witness that he can go no further.",
+        "sources": [
+          {
+            "work": "ibn-idhari",
+            "ref": "Uqba ibn Nafi"
+          }
+        ]
+      },
+      {
+        "place": "sidi-okba",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 683,
+          "end": 683
+        },
+        "summary": "Berbers under Kusayla kill him on the way back.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-hakam",
+            "ref": "The conquest of North Africa"
+          }
+        ]
+      }
+    ],
+    "event": "founding-of-kairouan",
+    "note": "The ride to the Atlantic may be legend."
+  },
+  {
+    "id": "tariq-into-spain",
+    "title": "Into Spain",
+    "summary": "He crosses the strait and takes the Visigothic capital.",
+    "people": [
+      "tariq-ibn-ziyad"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 711,
+      "end": 714
+    },
+    "sequence": 2210,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "tangier",
+        "certainty": "known",
+        "summary": "He governs the town for Musa ibn Nusayr.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-hakam",
+            "ref": "The conquest of al-Andalus"
+          }
+        ]
+      },
+      {
+        "place": "gibraltar",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He lands with several thousand men, most of them Berbers.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-hakam",
+            "ref": "The conquest of al-Andalus"
+          }
+        ],
+        "event": "conquest-of-hispania"
+      },
+      {
+        "place": "guadalete",
+        "certainty": "approximate",
+        "summary": "He defeats King Roderic.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-hakam",
+            "ref": "The conquest of al-Andalus"
+          }
+        ]
+      },
+      {
+        "place": "toledo",
+        "certainty": "known",
+        "summary": "He takes the capital.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-hakam",
+            "ref": "The conquest of al-Andalus"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "summary": "Musa and Tariq are called back to the caliph.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-hakam",
+            "ref": "The conquest of al-Andalus"
+          }
+        ]
+      }
+    ],
+    "event": "conquest-of-hispania",
+    "note": "A famous story that he burned his ships comes from much later writers."
+  },
+  {
+    "id": "flight-of-abd-al-rahman",
+    "title": "The flight to Spain",
+    "summary": "He escapes the massacre of his family and crosses North Africa.",
+    "people": [
+      "abd-al-rahman-i"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 750,
+      "end": 756
+    },
+    "sequence": 2220,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "rusafa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 750,
+          "end": 750
+        },
+        "summary": "He flees his home and swims the Euphrates while his brother is killed.",
+        "sources": [
+          {
+            "work": "akhbar-majmua",
+            "ref": "The escape of Abd al-Rahman"
+          }
+        ]
+      },
+      {
+        "place": "kairouan",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 750,
+          "end": 755
+        },
+        "summary": "The governor is hostile, and he moves on to his mother's Berber people.",
+        "sources": [
+          {
+            "work": "akhbar-majmua",
+            "ref": "The escape of Abd al-Rahman"
+          }
+        ]
+      },
+      {
+        "place": "almunecar",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 755,
+          "end": 755
+        },
+        "summary": "He lands in Spain.",
+        "sources": [
+          {
+            "work": "akhbar-majmua",
+            "ref": "The arrival of Abd al-Rahman"
+          }
+        ]
+      },
+      {
+        "place": "cordoba",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 756,
+          "end": 756
+        },
+        "summary": "He wins the city and rules for more than thirty years.",
+        "sources": [
+          {
+            "work": "akhbar-majmua",
+            "ref": "The arrival of Abd al-Rahman"
+          }
+        ],
+        "event": "umayyads-of-cordoba"
+      }
+    ],
+    "event": "umayyads-of-cordoba"
+  },
+  {
+    "id": "flight-of-idris",
+    "title": "From Mecca to Morocco",
+    "summary": "He survives the defeat of a revolt near Mecca and escapes west.",
+    "people": [
+      "idris-i"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 786,
+      "end": 791
+    },
+    "sequence": 2230,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "fakhkh",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 786,
+          "end": 786
+        },
+        "summary": "He escapes the battle in which many of his family die.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 169 AH"
+          }
+        ]
+      },
+      {
+        "place": "fustat",
+        "certainty": "traditional",
+        "date": {
+          "precision": "approximate",
+          "start": 786,
+          "end": 788
+        },
+        "summary": "The head of the postal service helps him pass through Egypt.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 169 AH"
+          }
+        ]
+      },
+      {
+        "place": "walila",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 788,
+          "end": 791
+        },
+        "summary": "Berbers accept him as leader. He is poisoned, by tradition on the caliph's orders.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 169 AH"
+          }
+        ],
+        "event": "idrisid-dynasty"
+      }
+    ],
+    "event": "idrisid-dynasty"
+  },
+  {
+    "id": "al-shafii-travels",
+    "title": "In search of knowledge",
+    "summary": "He studies and teaches in the main centres of Muslim law.",
+    "people": [
+      "al-shafii-person"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 767,
+      "end": 820
+    },
+    "sequence": 2240,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "gaza",
+        "certainty": "traditional",
+        "date": {
+          "precision": "traditional",
+          "start": 767,
+          "end": 767
+        },
+        "summary": "He is born in Palestine, most sources say at Gaza.",
+        "sources": [
+          {
+            "work": "ibn-khallikan",
+            "ref": "Entry on al-Shafi'i"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 769,
+          "end": 785
+        },
+        "summary": "He grows up here, poor and fatherless.",
+        "sources": [
+          {
+            "work": "ibn-khallikan",
+            "ref": "Entry on al-Shafi'i"
+          }
+        ]
+      },
+      {
+        "place": "medina",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 785,
+          "end": 795
+        },
+        "summary": "He studies under Malik ibn Anas.",
+        "sources": [
+          {
+            "work": "ibn-khallikan",
+            "ref": "Entry on al-Shafi'i"
+          }
+        ]
+      },
+      {
+        "place": "baghdad",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 800,
+          "end": 814
+        },
+        "summary": "He learns and debates the Hanafi way of law.",
+        "sources": [
+          {
+            "work": "ibn-khallikan",
+            "ref": "Entry on al-Shafi'i"
+          }
+        ]
+      },
+      {
+        "place": "fustat",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 814,
+          "end": 820
+        },
+        "summary": "He writes his mature works and dies here.",
+        "sources": [
+          {
+            "work": "ibn-khallikan",
+            "ref": "Entry on al-Shafi'i"
+          }
+        ],
+        "event": "al-shafii"
+      }
+    ],
+    "event": "al-shafii"
+  },
+  {
+    "id": "ali-al-rida-to-khurasan",
+    "title": "Summoned to Khurasan",
+    "summary": "The caliph al-Ma'mun names him as heir, hoping to win over the Shia.",
+    "people": [
+      "ali-al-rida"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 816,
+      "end": 818
+    },
+    "sequence": 2250,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "medina",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 816,
+          "end": 816
+        },
+        "summary": "He is brought from his home.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 200 AH"
+          },
+          {
+            "work": "al-irshad",
+            "ref": "The life of Imam al-Rida"
+          }
+        ]
+      },
+      {
+        "place": "merv",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 817,
+          "end": 817
+        },
+        "summary": "He is proclaimed heir, and black Abbasid robes give way to green.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 201 AH"
+          }
+        ]
+      },
+      {
+        "place": "mashhad",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 818,
+          "end": 818
+        },
+        "summary": "He dies on the way to Baghdad and is buried here. His shrine is now one of the most visited in the world.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 203 AH"
+          }
+        ]
+      }
+    ],
+    "note": "Shia hold that al-Ma'mun had him poisoned. Al-Tabari says that he died after eating too many grapes."
+  },
+  {
+    "id": "al-bukhari-travels",
+    "title": "Collecting hadith",
+    "summary": "He travels for some forty years to hear reports of the Prophet from those who had learned them.",
+    "people": [
+      "al-bukhari-person"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "exact",
+      "start": 825,
+      "end": 870
+    },
+    "sequence": 2260,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "bukhara",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 825,
+          "end": 825
+        },
+        "summary": "He leaves his birthplace on pilgrimage with his mother.",
+        "assumed": true
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 825,
+          "end": 827
+        },
+        "summary": "He stays on to study.",
+        "sources": [
+          {
+            "work": "tarikh-baghdad",
+            "ref": "Entry on Muhammad ibn Isma'il al-Bukhari"
+          }
+        ]
+      },
+      {
+        "place": "medina",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 827,
+          "end": 830
+        },
+        "summary": "He writes his first historical work here.",
+        "sources": [
+          {
+            "work": "tarikh-baghdad",
+            "ref": "Entry on Muhammad ibn Isma'il al-Bukhari"
+          }
+        ]
+      },
+      {
+        "place": "baghdad",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 830,
+          "end": 860
+        },
+        "summary": "Scholars test him with a hundred muddled hadith, and he puts each one right.",
+        "sources": [
+          {
+            "work": "tarikh-baghdad",
+            "ref": "Entry on Muhammad ibn Isma'il al-Bukhari"
+          }
+        ]
+      },
+      {
+        "place": "nishapur",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 864,
+          "end": 867
+        },
+        "summary": "A quarrel over doctrine drives him out.",
+        "sources": [
+          {
+            "work": "tarikh-baghdad",
+            "ref": "Entry on Muhammad ibn Isma'il al-Bukhari"
+          }
+        ]
+      },
+      {
+        "place": "samarkand",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 870,
+          "end": 870
+        },
+        "summary": "He dies at the village of Khartank nearby.",
+        "sources": [
+          {
+            "work": "tarikh-baghdad",
+            "ref": "Entry on Muhammad ibn Isma'il al-Bukhari"
+          }
+        ],
+        "event": "al-bukhari-dies"
+      }
+    ],
+    "event": "al-bukhari-dies",
+    "note": "His life is told in later biographies."
+  },
+  {
+    "id": "ibn-fadlan-to-the-volga",
+    "title": "Baghdad to the Volga",
+    "summary": "An embassy travels to teach the Volga Bulgars about Islam.",
+    "people": [
+      "ibn-fadlan-person"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 921,
+      "end": 922
+    },
+    "sequence": 2270,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "baghdad",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 921,
+          "end": 921
+        },
+        "summary": "The embassy sets out in June.",
+        "sources": [
+          {
+            "work": "ibn-fadlan",
+            "ref": "The departure from Baghdad"
+          }
+        ]
+      },
+      {
+        "place": "bukhara",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 921,
+          "end": 921
+        },
+        "summary": "The Samanid ruler receives them.",
+        "sources": [
+          {
+            "work": "ibn-fadlan",
+            "ref": "Bukhara"
+          }
+        ]
+      },
+      {
+        "place": "gurganj",
+        "certainty": "known",
+        "summary": "They wait out a winter so cold that beards freeze.",
+        "sources": [
+          {
+            "work": "ibn-fadlan",
+            "ref": "Khwarazm"
+          }
+        ]
+      },
+      {
+        "place": "bolghar",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 922,
+          "end": 922
+        },
+        "summary": "The king receives the caliph's letter. Ibn Fadlan meets Viking traders.",
+        "sources": [
+          {
+            "work": "ibn-fadlan",
+            "ref": "The Bulgars and the Rus"
+          }
+        ],
+        "event": "volga-bulgars-convert"
+      }
+    ],
+    "event": "volga-bulgars-convert",
+    "note": "From his own account."
+  },
+  {
+    "id": "nasir-khusraw-travels",
+    "title": "Seven years on the road",
+    "summary": "A dream turns an official into a pilgrim.",
+    "people": [
+      "nasir-khusraw"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1046,
+      "end": 1052
+    },
+    "sequence": 2280,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "merv",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1046,
+          "end": 1046
+        },
+        "summary": "He gives up his post.",
+        "sources": [
+          {
+            "work": "safarnama",
+            "ref": "The dream and departure"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1047,
+          "end": 1047
+        },
+        "summary": "He measures the Dome of the Rock and the al-Aqsa Mosque.",
+        "sources": [
+          {
+            "work": "safarnama",
+            "ref": "Jerusalem"
+          }
+        ]
+      },
+      {
+        "place": "cairo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1047,
+          "end": 1050
+        },
+        "summary": "He admires the Fatimid capital and returns as an Ismaili missionary.",
+        "sources": [
+          {
+            "work": "safarnama",
+            "ref": "Cairo"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1050,
+          "end": 1051
+        },
+        "summary": "He makes his last pilgrimage on this journey.",
+        "sources": [
+          {
+            "work": "safarnama",
+            "ref": "Mecca"
+          }
+        ]
+      },
+      {
+        "place": "bactra",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1052,
+          "end": 1052
+        },
+        "summary": "He comes home to his brother near Balkh.",
+        "sources": [
+          {
+            "work": "safarnama",
+            "ref": "The return"
+          }
+        ]
+      }
+    ],
+    "note": "From his own Book of Travels."
+  },
+  {
+    "id": "al-ghazali-crisis",
+    "title": "From Baghdad to solitude",
+    "summary": "At the height of his fame he loses the power to speak and gives up his post.",
+    "people": [
+      "al-ghazali"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1091,
+      "end": 1111
+    },
+    "sequence": 2290,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "baghdad",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1091,
+          "end": 1095
+        },
+        "summary": "He teaches at the Nizamiyya and writes against the philosophers and the Ismailis.",
+        "sources": [
+          {
+            "work": "ghazali-deliverer",
+            "ref": "On the way of the Sufis"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1095,
+          "end": 1096
+        },
+        "summary": "He lives in seclusion in the Great Mosque.",
+        "sources": [
+          {
+            "work": "ghazali-deliverer",
+            "ref": "On the way of the Sufis"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "He shuts himself in at the Dome of the Rock.",
+        "sources": [
+          {
+            "work": "ghazali-deliverer",
+            "ref": "On the way of the Sufis"
+          }
+        ]
+      },
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "He visits the tomb of Abraham.",
+        "sources": [
+          {
+            "work": "ghazali-deliverer",
+            "ref": "On the way of the Sufis"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "He makes the pilgrimage.",
+        "sources": [
+          {
+            "work": "ghazali-deliverer",
+            "ref": "On the way of the Sufis"
+          }
+        ]
+      },
+      {
+        "place": "nishapur",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1106,
+          "end": 1109
+        },
+        "summary": "He returns to teaching.",
+        "sources": [
+          {
+            "work": "ghazali-deliverer",
+            "ref": "On the return to teaching"
+          }
+        ]
+      },
+      {
+        "place": "tus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1109,
+          "end": 1111
+        },
+        "summary": "He runs a small Sufi house in his home town and dies there.",
+        "sources": [
+          {
+            "work": "ibn-khallikan",
+            "ref": "Entry on al-Ghazali"
+          }
+        ]
+      }
+    ],
+    "event": "al-ghazali-revival",
+    "note": "Based on his own account, The Deliverer from Error."
+  },
+  {
+    "id": "ibn-tumart-returns",
+    "title": "A reformer comes home",
+    "summary": "He studies in the east and preaches his way back across North Africa.",
+    "people": [
+      "ibn-tumart"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1106,
+      "end": 1130
+    },
+    "sequence": 2300,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "baghdad",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1106,
+          "end": 1116
+        },
+        "summary": "He studies theology.",
+        "sources": [
+          {
+            "work": "al-marrakushi",
+            "ref": "Ibn Tumart"
+          }
+        ]
+      },
+      {
+        "place": "bejaia",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1117,
+          "end": 1119
+        },
+        "summary": "He breaks wine jars and scolds the city for its manners.",
+        "sources": [
+          {
+            "work": "al-baydhaq",
+            "ref": "The journey"
+          }
+        ]
+      },
+      {
+        "place": "marrakesh",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1120,
+          "end": 1121
+        },
+        "summary": "He debates the scholars of the Almoravid court and is expelled.",
+        "sources": [
+          {
+            "work": "al-baydhaq",
+            "ref": "The journey"
+          }
+        ]
+      },
+      {
+        "place": "tinmel",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1121,
+          "end": 1130
+        },
+        "summary": "His followers accept him as the Mahdi, and he builds a community in the mountains.",
+        "sources": [
+          {
+            "work": "al-baydhaq",
+            "ref": "The journey"
+          }
+        ],
+        "event": "almohad-caliphate"
+      }
+    ],
+    "event": "almohad-caliphate",
+    "note": "Later followers said that he met al-Ghazali. The dates make this very unlikely."
+  },
+  {
+    "id": "nur-al-din-unites-syria",
+    "title": "Uniting Syria",
+    "summary": "He joins the cities of Muslim Syria and sends armies to Egypt.",
+    "people": [
+      "nur-al-din"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1146,
+      "end": 1174
+    },
+    "sequence": 2310,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "aleppo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1146,
+          "end": 1146
+        },
+        "summary": "He takes power here after his father Zengi is murdered.",
+        "sources": [
+          {
+            "work": "ibn-al-qalanisi",
+            "ref": "Year 541 AH"
+          }
+        ]
+      },
+      {
+        "place": "inab",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1149,
+          "end": 1149
+        },
+        "summary": "He defeats and kills Raymond, prince of Antioch.",
+        "sources": [
+          {
+            "work": "ibn-al-qalanisi",
+            "ref": "Year 544 AH"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1154,
+          "end": 1154
+        },
+        "summary": "The city opens to him.",
+        "sources": [
+          {
+            "work": "ibn-al-qalanisi",
+            "ref": "Year 549 AH"
+          }
+        ],
+        "event": "nur-al-din-takes-damascus"
+      },
+      {
+        "place": "harim",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1164,
+          "end": 1164
+        },
+        "summary": "He captures several crusader leaders in one battle.",
+        "sources": [
+          {
+            "work": "ibn-al-athir",
+            "ref": "Year 559 AH"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1174,
+          "end": 1174
+        },
+        "summary": "He dies while preparing to march on Egypt. A pulpit he had made for Jerusalem is later installed there by Saladin.",
+        "sources": [
+          {
+            "work": "ibn-al-athir",
+            "ref": "Year 569 AH"
+          }
+        ]
+      }
+    ],
+    "event": "nur-al-din-takes-damascus"
+  },
+  {
+    "id": "saladin-rises-in-egypt",
+    "title": "From Syria to Egypt",
+    "summary": "He goes to Egypt with his uncle Shirkuh and ends up ruling it.",
+    "people": [
+      "saladin"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1164,
+      "end": 1171
+    },
+    "sequence": 2320,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1164,
+          "end": 1164
+        },
+        "summary": "He joins the first expedition, unwillingly by his own account.",
+        "sources": [
+          {
+            "work": "baha-al-din",
+            "ref": "Part 2, on the expeditions to Egypt"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1167,
+          "end": 1167
+        },
+        "summary": "He holds the city through a siege.",
+        "sources": [
+          {
+            "work": "baha-al-din",
+            "ref": "Part 2, on the expeditions to Egypt"
+          }
+        ]
+      },
+      {
+        "place": "cairo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1169,
+          "end": 1171
+        },
+        "summary": "He becomes vizier and then ends the Fatimid caliphate.",
+        "sources": [
+          {
+            "work": "ibn-al-athir",
+            "ref": "Year 567 AH"
+          }
+        ],
+        "event": "ayyubid-dynasty"
+      }
+    ],
+    "event": "ayyubid-dynasty"
+  },
+  {
+    "id": "saladin-retakes-jerusalem",
+    "title": "The recovery of Jerusalem",
+    "summary": "He unites Egypt and Syria, then defeats the kingdom of Jerusalem.",
+    "people": [
+      "saladin"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1174,
+      "end": 1187
+    },
+    "sequence": 2330,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1174,
+          "end": 1174
+        },
+        "summary": "He takes the city soon after Nur al-Din's death.",
+        "sources": [
+          {
+            "work": "baha-al-din",
+            "ref": "Part 2, on the taking of Damascus"
+          }
+        ]
+      },
+      {
+        "place": "aleppo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1183,
+          "end": 1183
+        },
+        "summary": "The city surrenders after years of rivalry with other Muslims.",
+        "sources": [
+          {
+            "work": "baha-al-din",
+            "ref": "Part 2, on the taking of Aleppo"
+          }
+        ]
+      },
+      {
+        "place": "hattin",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1187,
+          "end": 1187
+        },
+        "summary": "He destroys the crusader army.",
+        "sources": [
+          {
+            "work": "imad-al-din",
+            "ref": "The battle of Hattin"
+          },
+          {
+            "work": "baha-al-din",
+            "ref": "Part 2, on the battle of Hattin"
+          }
+        ],
+        "event": "battle-of-hattin"
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1187,
+          "end": 1187
+        },
+        "summary": "Acre surrenders within days.",
+        "sources": [
+          {
+            "work": "ibn-al-athir",
+            "ref": "Year 583 AH"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1187,
+          "end": 1187
+        },
+        "summary": "The city surrenders on 2 October. There is no massacre. Most people may leave on paying a ransom, though thousands who cannot pay are enslaved.",
+        "sources": [
+          {
+            "work": "imad-al-din",
+            "ref": "The conquest of Jerusalem"
+          },
+          {
+            "work": "ibn-al-athir",
+            "ref": "Year 583 AH"
+          }
+        ],
+        "event": "saladin-takes-jerusalem"
+      }
+    ]
+  },
+  {
+    "id": "saladin-against-richard",
+    "title": "Facing the Third Crusade",
+    "summary": "He keeps Jerusalem but loses the coast.",
+    "people": [
+      "saladin"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1189,
+      "end": 1193
+    },
+    "sequence": 2340,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1189,
+          "end": 1191
+        },
+        "summary": "He cannot save Acre, and Richard has its garrison killed.",
+        "sources": [
+          {
+            "work": "baha-al-din",
+            "ref": "Part 2, on the siege of Acre"
+          }
+        ],
+        "event": "siege-of-acre-1191"
+      },
+      {
+        "place": "arsuf",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1191,
+          "end": 1191
+        },
+        "summary": "Richard defeats him on the coast road.",
+        "sources": [
+          {
+            "work": "baha-al-din",
+            "ref": "Part 2, on the battle of Arsuf"
+          }
+        ],
+        "event": "battle-of-arsuf"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1192,
+          "end": 1192
+        },
+        "summary": "He prepares the city for a siege that never comes.",
+        "sources": [
+          {
+            "work": "baha-al-din",
+            "ref": "Part 2, on Jerusalem in 588 AH"
+          }
+        ]
+      },
+      {
+        "place": "joppa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1192,
+          "end": 1192
+        },
+        "summary": "After fighting here the two sides make a truce. Christian pilgrims may visit Jerusalem.",
+        "sources": [
+          {
+            "work": "baha-al-din",
+            "ref": "Part 2, on the peace"
+          }
+        ],
+        "event": "treaty-of-jaffa-1192"
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1193,
+          "end": 1193
+        },
+        "summary": "He dies with almost no money, having given it away.",
+        "sources": [
+          {
+            "work": "baha-al-din",
+            "ref": "Part 2, on his death"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ibn-jubayr-pilgrimage",
+    "title": "A pilgrimage in the age of the Crusades",
+    "summary": "He travels on Genoese ships and passes through Saladin's lands and the crusader states.",
+    "people": [
+      "ibn-jubayr"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1183,
+      "end": 1185
+    },
+    "sequence": 2350,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "granada",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1183,
+          "end": 1183
+        },
+        "summary": "He sets out, by a later story to atone for having drunk wine.",
+        "sources": [
+          {
+            "work": "ibn-jubayr",
+            "ref": "The departure"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1183,
+          "end": 1183
+        },
+        "summary": "Customs officers search the pilgrims, and he praises Saladin's hospitals and schools.",
+        "sources": [
+          {
+            "work": "ibn-jubayr",
+            "ref": "Alexandria"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1183,
+          "end": 1184
+        },
+        "summary": "He spends more than eight months in the city.",
+        "sources": [
+          {
+            "work": "ibn-jubayr",
+            "ref": "Mecca"
+          }
+        ]
+      },
+      {
+        "place": "baghdad",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1184,
+          "end": 1184
+        },
+        "summary": "He finds the capital faded but still full of scholars.",
+        "sources": [
+          {
+            "work": "ibn-jubayr",
+            "ref": "Baghdad"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1184,
+          "end": 1184
+        },
+        "summary": "He calls it the paradise of the East.",
+        "sources": [
+          {
+            "work": "ibn-jubayr",
+            "ref": "Damascus"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1184,
+          "end": 1184
+        },
+        "summary": "In crusader Acre he sees Muslims and Christians trading while their armies fight.",
+        "sources": [
+          {
+            "work": "ibn-jubayr",
+            "ref": "Acre"
+          }
+        ]
+      },
+      {
+        "place": "messina",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1184,
+          "end": 1185
+        },
+        "summary": "He is shipwrecked, and finds a Christian king of Sicily who reads Arabic.",
+        "sources": [
+          {
+            "work": "ibn-jubayr",
+            "ref": "Sicily"
+          }
+        ]
+      },
+      {
+        "place": "granada",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1185,
+          "end": 1185
+        },
+        "summary": "He comes home.",
+        "sources": [
+          {
+            "work": "ibn-jubayr",
+            "ref": "The return"
+          }
+        ]
+      }
+    ],
+    "note": "From his own travel book."
+  },
+  {
+    "id": "ibn-arabi-travels",
+    "title": "From Spain to Syria",
+    "summary": "Visions lead him from al-Andalus to the east, where he writes his great works.",
+    "people": [
+      "ibn-arabi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1165,
+      "end": 1240
+    },
+    "sequence": 2360,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "murcia",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1165,
+          "end": 1165
+        },
+        "summary": "He is born here.",
+        "sources": [
+          {
+            "work": "futuhat",
+            "ref": "Autobiographical passages"
+          }
+        ]
+      },
+      {
+        "place": "seville",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1172,
+          "end": 1198
+        },
+        "summary": "He grows up here and turns to the Sufi path.",
+        "sources": [
+          {
+            "work": "futuhat",
+            "ref": "Autobiographical passages"
+          }
+        ]
+      },
+      {
+        "place": "cordoba",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1180,
+          "end": 1180
+        },
+        "summary": "As a youth he meets the philosopher Averroes.",
+        "sources": [
+          {
+            "work": "futuhat",
+            "ref": "The meeting with Ibn Rushd"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1202,
+          "end": 1202
+        },
+        "summary": "He begins his Meccan Revelations.",
+        "sources": [
+          {
+            "work": "futuhat",
+            "ref": "Preface"
+          }
+        ]
+      },
+      {
+        "place": "iconium",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1205,
+          "end": 1216
+        },
+        "summary": "He teaches in Anatolia, where Sadr al-Din al-Qunawi becomes his chief pupil.",
+        "sources": [
+          {
+            "work": "futuhat",
+            "ref": "Autobiographical passages"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1223,
+          "end": 1240
+        },
+        "summary": "He finishes his work and is buried on Mount Qasiyun.",
+        "sources": [
+          {
+            "work": "fusus",
+            "ref": "Preface"
+          }
+        ],
+        "event": "ibn-arabi-dies"
+      }
+    ],
+    "event": "ibn-arabi-dies",
+    "note": "Drawn largely from his own writings."
+  },
+  {
+    "id": "muin-al-din-to-ajmer",
+    "title": "To Ajmer",
+    "summary": "He travels east and settles in India.",
+    "people": [
+      "muin-al-din-chishti"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1141,
+      "end": 1236
+    },
+    "sequence": 2370,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "sistan",
+        "certainty": "approximate",
+        "date": {
+          "precision": "traditional",
+          "start": 1141,
+          "end": 1141
+        },
+        "summary": "He is born in Sistan.",
+        "sources": [
+          {
+            "work": "siyar-al-awliya",
+            "ref": "Mu'in al-Din Chishti"
+          }
+        ]
+      },
+      {
+        "place": "nishapur",
+        "certainty": "approximate",
+        "date": {
+          "precision": "traditional",
+          "start": 1155,
+          "end": 1190
+        },
+        "summary": "He becomes a pupil of Usman Harwani near the city.",
+        "sources": [
+          {
+            "work": "siyar-al-awliya",
+            "ref": "Mu'in al-Din Chishti"
+          }
+        ]
+      },
+      {
+        "place": "ajmer",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1192,
+          "end": 1236
+        },
+        "summary": "He opens his house to the poor of every faith.",
+        "sources": [
+          {
+            "work": "siyar-al-awliya",
+            "ref": "Mu'in al-Din Chishti"
+          }
+        ],
+        "event": "chishti-order"
+      }
+    ],
+    "event": "chishti-order",
+    "note": "The accounts of his life were written more than a century after his death."
+  },
+  {
+    "id": "rumi-to-konya",
+    "title": "A family moves west",
+    "summary": "His family leaves Central Asia before the Mongols come and settles in Anatolia.",
+    "people": [
+      "rumi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 1207,
+      "end": 1273
+    },
+    "sequence": 2380,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "bactra",
+        "certainty": "traditional",
+        "date": {
+          "precision": "traditional",
+          "start": 1207,
+          "end": 1207
+        },
+        "summary": "By tradition he is born at Balkh.",
+        "sources": [
+          {
+            "work": "aflaki",
+            "ref": "Baha al-Din Walad"
+          }
+        ]
+      },
+      {
+        "place": "nishapur",
+        "certainty": "known",
+        "date": {
+          "precision": "traditional",
+          "start": 1216,
+          "end": 1218
+        },
+        "summary": "The old poet Attar is said to see his gift.",
+        "sources": [
+          {
+            "work": "dawlatshah",
+            "ref": "Entry on Rumi"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "traditional",
+          "start": 1217,
+          "end": 1217
+        },
+        "summary": "The family makes the pilgrimage.",
+        "sources": [
+          {
+            "work": "aflaki",
+            "ref": "Baha al-Din Walad"
+          }
+        ]
+      },
+      {
+        "place": "karaman",
+        "certainty": "known",
+        "date": {
+          "precision": "traditional",
+          "start": 1222,
+          "end": 1228
+        },
+        "summary": "They live here for some years, and he marries.",
+        "sources": [
+          {
+            "work": "aflaki",
+            "ref": "Baha al-Din Walad"
+          }
+        ]
+      },
+      {
+        "place": "iconium",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1228,
+          "end": 1273
+        },
+        "summary": "He becomes a teacher. In 1244 he meets Shams of Tabriz, who changes his life.",
+        "sources": [
+          {
+            "work": "aflaki",
+            "ref": "Shams al-Din Tabrizi"
+          }
+        ],
+        "event": "rumi-dies"
+      }
+    ],
+    "event": "rumi-dies",
+    "note": "Aflaki, a later follower, tells the story with many legends. Rumi may have been born at Wakhsh, not Balkh."
+  },
+  {
+    "id": "baybars-campaigns",
+    "title": "Slave, soldier, sultan",
+    "summary": "He fights crusaders, Mongols and rivals to make the Mamluk state secure.",
+    "people": [
+      "baybars"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1250,
+      "end": 1277
+    },
+    "sequence": 2390,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "mansura",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1250,
+          "end": 1250
+        },
+        "summary": "He helps defeat the army of Louis IX of France.",
+        "sources": [
+          {
+            "work": "ibn-wasil",
+            "ref": "The battle of al-Mansura"
+          }
+        ],
+        "event": "seventh-crusade"
+      },
+      {
+        "place": "jezreel-valley",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1260,
+          "end": 1260
+        },
+        "summary": "He leads the vanguard against the Mongols.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-zahir",
+            "ref": "The battle of Ayn Jalut"
+          }
+        ],
+        "event": "battle-of-ayn-jalut"
+      },
+      {
+        "place": "cairo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1260,
+          "end": 1261
+        },
+        "summary": "He takes the throne after the murder of Qutuz and sets up an Abbasid as caliph.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-zahir",
+            "ref": "The accession"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1268,
+          "end": 1268
+        },
+        "summary": "He takes the city with great slaughter and writes a mocking letter to its absent prince.",
+        "sources": [
+          {
+            "work": "ibn-abd-al-zahir",
+            "ref": "The conquest of Antioch"
+          }
+        ],
+        "event": "baybars-takes-antioch"
+      },
+      {
+        "place": "krak-des-chevaliers",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1271,
+          "end": 1271
+        },
+        "summary": "The great castle of the Hospitallers surrenders.",
+        "sources": [
+          {
+            "work": "ibn-shaddad-izz",
+            "ref": "The conquest of Hisn al-Akrad"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1277,
+          "end": 1277
+        },
+        "summary": "He dies here.",
+        "sources": [
+          {
+            "work": "ibn-kathir",
+            "ref": "Year 676 AH"
+          }
+        ]
+      }
+    ],
+    "event": "mamluk-sultanate"
+  },
+  {
+    "id": "mansa-musa-to-mecca",
+    "title": "The golden pilgrimage",
+    "summary": "He crosses the Sahara with thousands of followers.",
+    "people": [
+      "mansa-musa"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1324,
+      "end": 1325
+    },
+    "sequence": 2400,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "niani",
+        "certainty": "traditional",
+        "date": {
+          "precision": "exact",
+          "start": 1324,
+          "end": 1324
+        },
+        "summary": "He leaves his capital, whose site is uncertain.",
+        "assumed": true
+      },
+      {
+        "place": "walata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1324,
+          "end": 1324
+        },
+        "summary": "The caravan crosses the desert.",
+        "sources": [
+          {
+            "work": "tarikh-al-sudan",
+            "ref": "The pilgrimage of Kankan Musa"
+          }
+        ]
+      },
+      {
+        "place": "cairo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1324,
+          "end": 1324
+        },
+        "summary": "He is slow to bow to the sultan, and his gifts of gold bring down its price.",
+        "sources": [
+          {
+            "work": "al-umari",
+            "ref": "The kingdom of Mali"
+          }
+        ],
+        "event": "mansa-musa-hajj"
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1324,
+          "end": 1324
+        },
+        "summary": "He makes the pilgrimage.",
+        "sources": [
+          {
+            "work": "al-umari",
+            "ref": "The kingdom of Mali"
+          }
+        ]
+      },
+      {
+        "place": "gao",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1325,
+          "end": 1325
+        },
+        "summary": "He returns by Songhai and orders a mosque built.",
+        "sources": [
+          {
+            "work": "tarikh-al-sudan",
+            "ref": "The pilgrimage of Kankan Musa"
+          }
+        ]
+      },
+      {
+        "place": "timbuktu",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1325,
+          "end": 1325
+        },
+        "summary": "The poet and builder al-Sahili puts up a mosque here.",
+        "sources": [
+          {
+            "work": "ibn-khaldun",
+            "ref": "The kings of Mali"
+          }
+        ],
+        "event": "djinguereber-mosque"
+      }
+    ],
+    "event": "mansa-musa-hajj"
+  },
+  {
+    "id": "ibn-battuta-first-pilgrimage",
+    "title": "To Mecca and the Swahili coast",
+    "summary": "He sets out alone for the pilgrimage at the age of twenty-one.",
+    "people": [
+      "ibn-battuta"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1325,
+      "end": 1332
+    },
+    "sequence": 2410,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "tangier",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1325,
+          "end": 1325
+        },
+        "summary": "He leaves home.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "The departure"
+          }
+        ]
+      },
+      {
+        "place": "cairo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1326,
+          "end": 1326
+        },
+        "summary": "He calls it the mother of cities.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Cairo"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1326,
+          "end": 1326
+        },
+        "summary": "He joins the pilgrim caravan.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Damascus"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1326,
+          "end": 1326
+        },
+        "summary": "He makes the first of several pilgrimages.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Mecca"
+          }
+        ]
+      },
+      {
+        "place": "baghdad",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1327,
+          "end": 1327
+        },
+        "summary": "He sees the city in ruins after the Mongols.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Baghdad"
+          }
+        ]
+      },
+      {
+        "place": "mogadishu",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1330,
+          "end": 1331
+        },
+        "summary": "He describes a rich Muslim port.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Mogadishu"
+          }
+        ]
+      },
+      {
+        "place": "kilwa",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1330,
+          "end": 1331
+        },
+        "summary": "He praises the generous sultan.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Kilwa"
+          }
+        ],
+        "event": "kilwa"
+      }
+    ],
+    "event": "ibn-battuta-travels",
+    "note": "He dictated his book from memory, and some of its dates do not agree. Only the main stops are shown."
+  },
+  {
+    "id": "ibn-battuta-to-china",
+    "title": "To India and China",
+    "summary": "He serves the sultan of Delhi for years and is sent as an envoy to China.",
+    "people": [
+      "ibn-battuta"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1332,
+      "end": 1349
+    },
+    "sequence": 2420,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "iconium",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1332,
+          "end": 1332
+        },
+        "summary": "Religious brotherhoods host him across Anatolia.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Konya"
+          }
+        ]
+      },
+      {
+        "place": "sarai",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1332,
+          "end": 1334
+        },
+        "summary": "He meets Uzbek Khan of the Golden Horde.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Sarai"
+          }
+        ]
+      },
+      {
+        "place": "delhi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1334,
+          "end": 1341
+        },
+        "summary": "Sultan Muhammad ibn Tughluq makes him a judge.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Delhi"
+          }
+        ]
+      },
+      {
+        "place": "male",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1343,
+          "end": 1344
+        },
+        "summary": "He is a judge in the Maldives and leaves after quarrels.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "The Maldives"
+          }
+        ]
+      },
+      {
+        "place": "pasai",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1345,
+          "end": 1346
+        },
+        "summary": "He meets the Muslim sultan of Sumatra.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Sumatra"
+          }
+        ]
+      },
+      {
+        "place": "quanzhou",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1345,
+          "end": 1346
+        },
+        "summary": "He lands at the great port he calls Zaytun.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "China"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1348,
+          "end": 1348
+        },
+        "summary": "He finds the Black Death killing thousands each day.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "The return"
+          }
+        ]
+      },
+      {
+        "place": "fez",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1349,
+          "end": 1349
+        },
+        "summary": "He comes home to Morocco.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "The return"
+          }
+        ]
+      }
+    ],
+    "event": "ibn-battuta-travels",
+    "note": "Historians doubt that he went far into China."
+  },
+  {
+    "id": "ibn-battuta-to-mali",
+    "title": "Across the Sahara",
+    "summary": "His last journey is to the empire of Mali.",
+    "people": [
+      "ibn-battuta"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1351,
+      "end": 1354
+    },
+    "sequence": 2430,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "sijilmasa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1351,
+          "end": 1352
+        },
+        "summary": "He joins a caravan.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "The desert crossing"
+          }
+        ]
+      },
+      {
+        "place": "taghaza",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1352,
+          "end": 1352
+        },
+        "summary": "He sees a village built of salt.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "The desert crossing"
+          }
+        ]
+      },
+      {
+        "place": "walata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1352,
+          "end": 1352
+        },
+        "summary": "He reaches the edge of Mali after two months.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Walata"
+          }
+        ]
+      },
+      {
+        "place": "niani",
+        "certainty": "traditional",
+        "date": {
+          "precision": "exact",
+          "start": 1352,
+          "end": 1353
+        },
+        "summary": "He admires the people's devotion and justice, though not every custom.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Mali"
+          }
+        ]
+      },
+      {
+        "place": "timbuktu",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1353,
+          "end": 1353
+        },
+        "summary": "He passes through on the way home.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "Timbuktu"
+          }
+        ]
+      },
+      {
+        "place": "fez",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1354,
+          "end": 1354
+        },
+        "summary": "The sultan has him dictate his travels.",
+        "sources": [
+          {
+            "work": "ibn-battuta",
+            "ref": "The return"
+          }
+        ]
+      }
+    ],
+    "event": "ibn-battuta-travels"
+  },
+  {
+    "id": "ibn-khaldun-life",
+    "title": "From Tunis to Cairo",
+    "summary": "He serves many rulers, writes in a desert castle and meets Timur.",
+    "people": [
+      "ibn-khaldun-person"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1332,
+      "end": 1406
+    },
+    "sequence": 2440,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "tunis",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1332,
+          "end": 1352
+        },
+        "summary": "He is born here and loses his parents to the Black Death.",
+        "sources": [
+          {
+            "work": "ibn-khaldun-autobiography",
+            "ref": "Early life"
+          }
+        ]
+      },
+      {
+        "place": "fez",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1354,
+          "end": 1362
+        },
+        "summary": "He serves the sultan and spends nearly two years in prison.",
+        "sources": [
+          {
+            "work": "ibn-khaldun-autobiography",
+            "ref": "Fez"
+          }
+        ]
+      },
+      {
+        "place": "granada",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1362,
+          "end": 1365
+        },
+        "summary": "He is sent as an envoy to Pedro of Castile.",
+        "sources": [
+          {
+            "work": "ibn-khaldun-autobiography",
+            "ref": "Granada"
+          }
+        ]
+      },
+      {
+        "place": "qalat-ibn-salama",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1375,
+          "end": 1379
+        },
+        "summary": "He writes the Muqaddimah.",
+        "sources": [
+          {
+            "work": "ibn-khaldun-autobiography",
+            "ref": "Qal'at Ibn Salama"
+          }
+        ],
+        "event": "muqaddimah"
+      },
+      {
+        "place": "cairo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1382,
+          "end": 1406
+        },
+        "summary": "He becomes chief Maliki judge several times.",
+        "sources": [
+          {
+            "work": "ibn-khaldun-autobiography",
+            "ref": "Egypt"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1401,
+          "end": 1401
+        },
+        "summary": "He is lowered from the walls by rope to meet Timur.",
+        "sources": [
+          {
+            "work": "ibn-khaldun-autobiography",
+            "ref": "The meeting with Timur"
+          }
+        ]
+      }
+    ],
+    "event": "muqaddimah",
+    "note": "From his autobiography."
+  },
+  {
+    "id": "babur-to-india",
+    "title": "From Fergana to Agra",
+    "summary": "He loses his first kingdom and finds another.",
+    "people": [
+      "babur"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1494,
+      "end": 1530
+    },
+    "sequence": 2450,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "andijan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1494,
+          "end": 1494
+        },
+        "summary": "He becomes ruler of Fergana aged eleven or twelve.",
+        "sources": [
+          {
+            "work": "baburnama",
+            "ref": "Fergana"
+          }
+        ]
+      },
+      {
+        "place": "samarkand",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1497,
+          "end": 1501
+        },
+        "summary": "He takes the city twice and loses it twice.",
+        "sources": [
+          {
+            "work": "baburnama",
+            "ref": "Fergana"
+          }
+        ]
+      },
+      {
+        "place": "kabul",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1504,
+          "end": 1504
+        },
+        "summary": "He wins a new base.",
+        "sources": [
+          {
+            "work": "baburnama",
+            "ref": "Kabul"
+          }
+        ]
+      },
+      {
+        "place": "panipat",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1526,
+          "end": 1526
+        },
+        "summary": "He defeats the sultan of Delhi with the help of guns.",
+        "sources": [
+          {
+            "work": "baburnama",
+            "ref": "The battle of Panipat"
+          }
+        ],
+        "event": "mughal-empire"
+      },
+      {
+        "place": "agra",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1526,
+          "end": 1530
+        },
+        "summary": "He lays out gardens and dies here. He is later buried at Kabul.",
+        "sources": [
+          {
+            "work": "baburnama",
+            "ref": "Hindustan"
+          }
+        ]
+      }
+    ],
+    "event": "mughal-empire",
+    "note": "From his own memoirs."
+  },
+  {
+    "id": "usman-dan-fodio-jihad",
+    "title": "From preacher to caliph",
+    "summary": "He preaches for thirty years before he takes up arms.",
+    "people": [
+      "usman-dan-fodio"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1774,
+      "end": 1817
+    },
+    "sequence": 2460,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "degel",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1774,
+          "end": 1804
+        },
+        "summary": "He teaches men and women and criticises the kings of Gobir.",
+        "sources": [
+          {
+            "work": "infaq-al-maysur",
+            "ref": "The life of the Shaykh"
+          }
+        ]
+      },
+      {
+        "place": "gudu",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1804,
+          "end": 1804
+        },
+        "summary": "He withdraws as Muhammad did from Mecca and is chosen commander of the faithful.",
+        "sources": [
+          {
+            "work": "infaq-al-maysur",
+            "ref": "The hijra"
+          }
+        ],
+        "event": "sokoto-caliphate"
+      },
+      {
+        "place": "sifawa",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": 1809,
+          "end": 1815
+        },
+        "summary": "He leaves government to his son and brother and writes.",
+        "sources": [
+          {
+            "work": "infaq-al-maysur",
+            "ref": "The life of the Shaykh"
+          }
+        ]
+      },
+      {
+        "place": "sokoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1815,
+          "end": 1817
+        },
+        "summary": "He spends his last years here.",
+        "sources": [
+          {
+            "work": "sokoto-tradition",
+            "ref": "Tomb of Usman dan Fodio"
+          }
+        ]
+      }
+    ],
+    "event": "sokoto-caliphate"
+  },
+  {
+    "id": "abd-al-qadir-exile",
+    "title": "Resistance and exile",
+    "summary": "He loses a war and becomes famous for saving his enemies' fellow believers.",
+    "people": [
+      "abd-al-qadir"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1832,
+      "end": 1883
+    },
+    "sequence": 2470,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "mascara",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1832,
+          "end": 1832
+        },
+        "summary": "Tribes choose him as leader at twenty-four.",
+        "sources": [
+          {
+            "work": "tuhfat-al-zair",
+            "ref": "The oath of allegiance"
+          }
+        ],
+        "event": "algeria-abdelkader"
+      },
+      {
+        "place": "amboise",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1848,
+          "end": 1852
+        },
+        "summary": "France breaks its promise and keeps him prisoner in a castle.",
+        "sources": [
+          {
+            "work": "tuhfat-al-zair",
+            "ref": "The captivity"
+          }
+        ]
+      },
+      {
+        "place": "bursa",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1853,
+          "end": 1855
+        },
+        "summary": "He is allowed to settle in Ottoman lands.",
+        "sources": [
+          {
+            "work": "tuhfat-al-zair",
+            "ref": "Bursa"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1855,
+          "end": 1883
+        },
+        "summary": "In 1860 he shelters thousands of Christians from rioters. He is buried beside Ibn Arabi.",
+        "sources": [
+          {
+            "work": "tuhfat-al-zair",
+            "ref": "The events of 1860"
+          }
+        ]
+      }
+    ],
+    "event": "algeria-abdelkader"
+  },
+  {
+    "id": "al-afghani-travels",
+    "title": "Calling Muslims to unite",
+    "summary": "He moves from court to court, admired and expelled by turns.",
+    "people": [
+      "al-afghani"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1866,
+      "end": 1897
+    },
+    "sequence": 2480,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "kabul",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1866,
+          "end": 1868
+        },
+        "summary": "He advises the emir.",
+        "sources": [
+          {
+            "work": "urwa",
+            "ref": "Life of al-Afghani by Muhammad Abduh"
+          }
+        ]
+      },
+      {
+        "place": "cairo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1871,
+          "end": 1879
+        },
+        "summary": "Muhammad Abduh becomes his student.",
+        "sources": [
+          {
+            "work": "urwa",
+            "ref": "Life of al-Afghani by Muhammad Abduh"
+          }
+        ]
+      },
+      {
+        "place": "paris",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1883,
+          "end": 1884
+        },
+        "summary": "With Abduh he publishes the paper The Firmest Bond.",
+        "sources": [
+          {
+            "work": "urwa",
+            "ref": "Issues of 1884"
+          }
+        ]
+      },
+      {
+        "place": "tehran",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1889,
+          "end": 1891
+        },
+        "summary": "The shah invites him and then throws him out.",
+        "sources": [
+          {
+            "work": "urwa",
+            "ref": "Later biography"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1892,
+          "end": 1897
+        },
+        "summary": "He dies in Istanbul under the sultan's watch.",
+        "sources": [
+          {
+            "work": "urwa",
+            "ref": "Later biography"
+          }
+        ]
+      }
+    ],
+    "note": "He called himself an Afghan and a Sunni. Most historians think he was an Iranian brought up as a Shia."
+  },
+  {
+    "id": "malcolm-x-hajj",
+    "title": "The hajj of Malcolm X",
+    "summary": "He leaves the Nation of Islam and makes the pilgrimage.",
+    "people": [
+      "malcolm-x-person"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1964,
+      "end": 1965
+    },
+    "sequence": 2490,
+    "traditions": [
+      "islam"
+    ],
+    "stops": [
+      {
+        "place": "new-york",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1964,
+          "end": 1964
+        },
+        "summary": "He breaks with the Nation of Islam.",
+        "sources": [
+          {
+            "work": "malcolm-x",
+            "ref": "Chapters 16–17"
+          }
+        ]
+      },
+      {
+        "place": "cairo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1964,
+          "end": 1964
+        },
+        "summary": "He stops here on the way.",
+        "sources": [
+          {
+            "work": "malcolm-x",
+            "ref": "Chapter 17"
+          }
+        ]
+      },
+      {
+        "place": "mecca",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1964,
+          "end": 1964
+        },
+        "summary": "Praying beside Muslims of every colour changes his mind about white people.",
+        "sources": [
+          {
+            "work": "malcolm-x",
+            "ref": "Chapter 17"
+          }
+        ]
+      },
+      {
+        "place": "new-york",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1965,
+          "end": 1965
+        },
+        "summary": "He is murdered while giving a speech.",
+        "sources": [
+          {
+            "work": "malcolm-x",
+            "ref": "Epilogue"
+          }
+        ]
+      }
+    ],
+    "event": "nation-of-islam"
+  }
+]
