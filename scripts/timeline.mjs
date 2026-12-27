@@ -147,6 +147,16 @@ const checks = { ID, lookup, errors, validateSources, validateTraditions, valida
 validatePeople(people, groups, checks);
 validateJourneys(journeys, checks);
 validateReadings(readings, { events, people, journeys }, checks);
+for (const link of load("links")) {
+  const fail = (message) => errors.push(`link ${link.tradition} with ${link.with}: ${message}`);
+  validateTraditions([link.tradition, link.with], fail);
+  const until = lookup.event.get(link.until);
+  if (until?.kind !== "point") fail(`until must be a point event, not "${link.until}"`);
+  else if (![link.tradition, link.with].every((id) => until.traditions.includes(id))) fail("until must be told by both");
+  if (!link.label || !link.note) fail("label and note are required");
+  if (!["accepted", "debated"].includes(link.certainty)) fail(`unknown certainty "${link.certainty}"`);
+  validateSources(link.sources, fail);
+}
 
 function publish(name, text) {
   const file = new URL(`docs/${name}`, root);

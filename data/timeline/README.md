@@ -3,7 +3,7 @@
 | File | Holds |
 | --- | --- |
 | `events/<tradition>.json` | Events, one file per tradition that introduces them |
-| `traditions.json` | Religions and beliefs |
+| `traditions.json` | Religions and beliefs, in the order of their bands |
 | `eras.json` | Eras, each belonging to one tradition |
 | `regions.json` | Broad regions for filtering |
 | `places.json` | Map points: WGS84 `lat` and `lng` in decimal degrees |
@@ -12,6 +12,7 @@
 | `people-groups.json` | Headings that people are listed under, each belonging to one tradition |
 | `journeys/<tradition>.json` | Journeys, one file per tradition that introduces them |
 | `readings/<tradition>.json` | How a tradition tells events, people and journeys that another tradition introduced |
+| `links.json` | Traditions whose closed bands run along one line for a time |
 
 ## Event fields
 
@@ -63,6 +64,16 @@ Each stop has a `summary` and `sources`, and:
 - `assumed` (optional): `true` when the source does not state the stop and it only gives the line somewhere to start. It has no sources.
 
 Lines between stops show their order. They are not the roads or sea lanes people took.
+
+## Links
+
+A link joins a tradition's closed band to its neighbour's line from the beginning until they part. It is for a story both tell, not for a meeting such as a war or a mission.
+
+- `tradition` and `with`: the tradition that branches off, and the one it runs along with. They must be next to each other in `traditions.json`, or the link is not drawn.
+- `until`: the last event of the shared stretch. It must be a `point` event told by both.
+- `label`: a few words shown in the empty part of the band. `note`: one or two sentences shown when it is pointed at.
+- `certainty`: `accepted` if historians broadly agree, `debated` if they do not.
+- `sources`: as for events.
 
 ## Where map points come from
 

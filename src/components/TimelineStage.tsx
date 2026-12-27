@@ -1,10 +1,12 @@
-import { useEffect, useRef, useState, type MouseEvent, type SyntheticEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type MouseEvent, type SyntheticEvent } from "react";
 import { formatYear, positionToYear } from "@/timeline/dates";
+import { mergeBands } from "@/timeline/merge";
 import { buildTicks, padRange, toPixel } from "@/timeline/layout";
 import type { Lane, Range } from "@/timeline/placement";
-import type { Journey, TimelineEvent } from "@/timeline/types";
+import type { Journey, Link, TimelineEvent } from "@/timeline/types";
+import { MergedLines } from "./MergedLines";
 import { PeopleTracks, tracksHeight, type Track } from "./PeopleTracks";
-import { bandHeight, TimelineBand } from "./TimelineBand";
+import { BAND_LINE, bandHeight, TimelineBand } from "./TimelineBand";
 import { TimelineLane, laneMinHeight } from "./TimelineLane";
 import { TimelineControls } from "./TimelineControls";
 import { useElementSize } from "./useElementSize";
@@ -20,6 +22,7 @@ interface Props {
   traditionNames: ReadonlyMap<string, string>;
   /** The traditions shown in full, latest last. The others are narrow bands. */
   openTraditions: string[];
+  links: Link[];
   /** Missing when there is only one tradition, which stays open. */
   onToggleTradition?: (id: string, alongside: boolean) => void;
   visible: ReadonlySet<TimelineEvent>;
@@ -47,17 +50,26 @@ interface Tip {
 }
 
 export function TimelineStage(props: Props) {
-  const { lanes, limits, view, jump, glide, traditionNames, openTraditions, onToggleTradition, visible, filtering, ranks, selectedId, onSelect, onSelectEra, tracks, selectedJourneyId, onSelectJourney } = props;
+  const { lanes, limits, view, jump, glide, traditionNames, openTraditions, links, onToggleTradition, visible, filtering, ranks, selectedId, onSelect, onSelectEra, tracks, selectedJourneyId, onSelectJourney } = props;
   const viewport = useRef<HTMLDivElement>(null);
   const { width, height } = useElementSize(viewport);
   const [tip, setTip] = useState<Tip | null>(null);
   usePanAndZoom(viewport, jump);
 
   const scale = { view, width };
-  const bands = lanes.filter(({ tradition }) => !openTraditions.includes(tradition));
+  const merged = useMemo(() => mergeBands(lanes, links, openTraditions, visible), [lanes, links, openTraditions, visible]);
+  const bands = merged.lanes.filter(({ tradition }) => !openTraditions.includes(tradition));
   const opened = lanes.length - bands.length;
   const headings = onToggleTradition ? HEADING * opened + BAND_HEADING * bands.length + GAP * (lanes.length - 1) : 0;
   const openSpace = height - tracksHeight(tracks) - headings - bands.reduce((sum, lane) => sum + bandHeight(lane, ranks), 0);
+  const openHeight = (lane: Lane) => Math.max(laneMinHeight(lane), openSpace / opened);
+  const isOpen = ({ tradition }: Lane) => openTraditions.includes(tradition);
+  /** The middle of a closed band's line, from the top of all the traditions. */
+  const lineOf = (tradition: string) => {
+    const above = merged.lanes.slice(0, merged.lanes.findIndex((lane) => lane.tradition === tradition));
+    const heights = above.map((lane) => (isOpen(lane) ? HEADING + openHeight(lane) : BAND_HEADING + bandHeight(lane, ranks)) + GAP);
+    return heights.reduce((sum, height) => sum + height, 0) + BAND_HEADING + BAND_LINE;
+  };
   const firstDated = Math.min(...lanes.map((lane) => lane.firstDated));
   const ticks = buildTicks(scale, 84).filter(({ position }) => position >= firstDated);
   // Names the left edge when no tick is near it, so a close view still says when it is.
@@ -106,7 +118,7 @@ export function TimelineStage(props: Props) {
         onBlur={() => setTip(null)}
       >
         <div className={styles.lanes}>
-          {lanes.map((lane) => {
+          {lanes.map((lane, i) => {
             const { tradition } = lane;
             const name = traditionNames.get(tradition) ?? tradition;
             const open = openTraditions.includes(tradition);
@@ -127,11 +139,12 @@ export function TimelineStage(props: Props) {
                   </button>
                 )}
                 {open
-                  ? <TimelineLane {...shared} height={Math.max(laneMinHeight(lane), openSpace / opened)} onSelectEra={onSelectEra} />
-                  : <TimelineBand {...shared} filtering={filtering} />}
+                  ? <TimelineLane {...shared} height={openHeight(lane)} onSelectEra={onSelectEra} />
+                  : <TimelineBand {...shared} lane={merged.lanes[i]} merged={merged} traditionNames={traditionNames} filtering={filtering} />}
               </section>
             );
           })}
+          <MergedLines merged={merged} scale={scale} lineOf={lineOf} />
           <PeopleTracks tracks={tracks} scale={scale} selectedId={selectedJourneyId} onSelect={onSelectJourney} />
         </div>
         {tip && (
