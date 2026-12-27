@@ -8,9 +8,13 @@
   --on-tone: light-dark(#ffffff, #171214);
 }
 
-/* One colour per tradition. A tradition without one uses the neutral above. */
+/* One colour per tradition, apart enough to tell with any colour vision when named. A tradition without one uses the neutral above. */
 [data-tradition="china"] {
   --tone: light-dark(#6b3fa8, #b794f0);
+}
+
+[data-tradition="buddhism"] {
+  --tone: light-dark(#9f5c0c, #e98f30);
 }
 
 [data-tradition="catholicism"] {

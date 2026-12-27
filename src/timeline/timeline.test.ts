@@ -5,7 +5,7 @@ import { NO_FILTERS, filterEvents } from "./filter.ts";
 import { BASES, followedJourneys, journeyLegs, MAX_FOLLOWED, toggleFollowed, visitedPlaces, type Followed } from "./journeys.ts";
 import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels, stackSpans, toggleOpen, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
-import { boundsOf, eventPlaces, groupByPlace } from "./map.ts";
+import { boundsOf, eventPlaces, groupByPlace, mapLine } from "./map.ts";
 import { buildLane } from "./placement.ts";
 import { buildTellings, tellOnce } from "./readings.ts";
 import type { EventDate, Journey, TimelineData, TimelineEvent } from "./types.ts";
@@ -184,6 +184,12 @@ test("events are grouped by place once, while a route keeps every stop", () => {
   assert.deepEqual(eventPlaces(journey, places).map(({ id }) => id), ["a", "b", "a"]);
   assert.deepEqual(boundsOf([[20, 1], [10, 5]]), [[10, 1], [20, 5]]);
   assert.equal(boundsOf([]), null);
+});
+
+test("a line over the date line leaves one edge of the map and returns at the other", () => {
+  assert.deepEqual(mapLine([[0, 0], [100, 5]]), [[[0, 0], [100, 5]]]);
+  assert.deepEqual(mapLine([[170, 0], [-170, 10]]), [[[170, 0], [180, 5]], [[-180, 5], [-170, 10]]]);
+  assert.deepEqual(mapLine([[-170, 10], [170, 0], [100, 0]]), [[[-170, 10], [-180, 5]], [[180, 5], [170, 0], [100, 0]]]);
 });
 
 test("people keep their colour as others come and go, up to the limit", () => {

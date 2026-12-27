@@ -1,6 +1,7 @@
 import type { Feature, FeatureCollection } from "geojson";
 import type { GeoJSONSource, Map as MapboxMap } from "mapbox-gl";
 import { BASES, journeyLegs, visitedPlaces, type FollowedJourney } from "@/timeline/journeys";
+import { mapLine } from "@/timeline/map";
 import type { Place } from "@/timeline/types";
 import { BASIS_DASHES } from "./BasisLine";
 
@@ -76,7 +77,7 @@ export function drawJourneys(
       legs.push({
         type: "Feature",
         properties: { ...shared, opacity: assumed ? strength * ASSUMED : strength },
-        geometry: { type: "LineString", coordinates: [[from.lng, from.lat], [to.lng, to.lat]] },
+        geometry: { type: "MultiLineString", coordinates: mapLine([[from.lng, from.lat], [to.lng, to.lat]]) },
       });
     }
     for (const { place, visits, assumed } of visitedPlaces(journey, places)) {
