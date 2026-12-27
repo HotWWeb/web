@@ -1,9 +1,10 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useCallback, useEffect, useMemo, useState } from "react";
+import { useCallback, useEffect, useEffectEvent, useMemo, useState } from "react";
 import { filterEvents, isFiltering, NO_FILTERS, type Filters } from "@/timeline/filter";
 import { coveringRange, followedJourneys, journeyRange, BASES, toggleFollowed } from "@/timeline/journeys";
+import { carryView, toggleOpen } from "@/timeline/layout";
 import { groupByPlace } from "@/timeline/map";
 import { formatYear, positionToYear } from "@/timeline/dates";
 import { buildLane, type Range } from "@/timeline/placement";
@@ -84,6 +85,16 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   const [journeyId, setJourneyId] = useState<string | null>(null);
   const [peopleOpen, setPeopleOpen] = useState(false);
   const [mode, setMode] = useState<Mode>("timeline");
+  const [openedIds, setOpenedIds] = useState<string[]>([]);
+  // A single tradition has nothing to share the timeline with, so it is always open.
+  const single = index.lanes.length === 1;
+  const openIds = single ? [index.lanes[0].tradition] : openedIds;
+  /** The years of everything open, or of the whole timeline. */
+  const yearsOf = (ids: string[]) => {
+    const range = coveringRange(index.lanes.filter(({ tradition }) => ids.includes(tradition)).map((lane) => lane.range));
+    return range && !single ? frameRange(range) : index.limits;
+  };
+  const home = yearsOf(openIds);
   const { followed, setFollowed, bases, toggleBasis, journeys, include } = useFollowedPeople(data.journeys);
   const following = followed.length > 0;
   const { view, jump, glide } = useTimelineView(index.limits);
@@ -123,32 +134,44 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   const placeGroup = mode === "map" ? groups.find(({ place }) => place.id === placeId) : undefined;
   const yearAt = (position: number) => (position < index.firstDated ? "undated beginnings" : formatYear(positionToYear(position)));
 
-  /** Moves the timeline only as far as it takes to bring an event into view. */
-  const reveal = useCallback((id: string) => {
+  const toggleTradition = (id: string, alongside: boolean) => {
+    const next = toggleOpen(openIds, id, alongside);
+    setOpenedIds(next);
+    glide((from) => carryView(from, home, yearsOf(next)));
+  };
+
+  /** Moves the timeline only as far as it takes to bring an event into view, after moving to `years` if given. */
+  const reveal = (id: string, years?: Range) => {
     const extent = index.extents.get(id);
     if (!extent) return;
-    glide((from) => {
+    glide((view) => {
+      const from = years ? carryView(view, home, years) : view;
       const size = from.end - from.start;
       const inView = extent.end > from.start + size * 0.08 && extent.start < from.end - size * 0.08;
       if (inView) return from;
       const middle = (extent.start + extent.end) / 2;
       return { start: middle - size / 2, end: middle + size / 2 };
     });
-  }, [index, glide]);
+  };
 
-  const select = useCallback((event: TimelineEvent) => {
+  /** Opens an event, and its tradition if every tradition it belongs to is closed. */
+  const select = (event: TimelineEvent) => {
     setSelectedId(event.id);
     window.history.replaceState(null, "", `#${event.id}`);
-    reveal(event.id);
-  }, [reveal]);
+    if (event.traditions.some((id) => openIds.includes(id))) return reveal(event.id);
+    const next = event.traditions.slice(0, 1);
+    setOpenedIds(next);
+    // The map shows the events of the years in view, so there the years stay as they are.
+    reveal(event.id, mode === "map" ? undefined : yearsOf(next));
+  };
 
-  const selectJourney = useCallback((next: Journey) => {
+  const selectJourney = (next: Journey) => {
     include(next);
     setSelectedId(null);
     setJourneyId(next.id);
     window.history.replaceState(null, "", `#${next.id}`);
     reveal(next.id);
-  }, [include, reveal]);
+  };
 
   // Closes what is in front and goes back to what it was opened from: event, journey, people, place.
   const close = useCallback(() => {
@@ -179,26 +202,27 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     const next = toggleFollowed(followed, id);
     setFollowed(next);
     const range = coveringRange(followedJourneys(data.journeys, next, bases));
-    glide(() => (range ? frameRange(range) : index.limits));
+    glide(() => (range ? frameRange(range) : home));
   };
 
   // A link such as /#pentecost or /#paul-to-rome opens that event or journey.
+  const openLinked = useEffectEvent(() => {
+    const id = window.location.hash.slice(1);
+    const event = index.eventById.get(id);
+    const linkedJourney = index.journeyById.get(id);
+    if (event) select(event);
+    else if (linkedJourney) {
+      selectJourney(linkedJourney);
+      const range = coveringRange(data.journeys.filter(({ people }) => people.includes(linkedJourney.people[0])).map(journeyRange));
+      if (range) glide(() => frameRange(range));
+    }
+  });
   useEffect(() => {
-    const openLinked = () => {
-      const id = window.location.hash.slice(1);
-      const event = index.eventById.get(id);
-      const linkedJourney = index.journeyById.get(id);
-      if (event) select(event);
-      else if (linkedJourney) {
-        selectJourney(linkedJourney);
-        const range = coveringRange(data.journeys.filter(({ people }) => people.includes(linkedJourney.people[0])).map(journeyRange));
-        if (range) glide(() => frameRange(range));
-      }
-    };
-    openLinked();
-    window.addEventListener("hashchange", openLinked);
-    return () => window.removeEventListener("hashchange", openLinked);
-  }, [data, index, select, selectJourney, glide]);
+    const onHashChange = () => openLinked();
+    onHashChange();
+    window.addEventListener("hashchange", onHashChange);
+    return () => window.removeEventListener("hashchange", onHashChange);
+  }, []);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => event.key === "Escape" && close();
@@ -210,7 +234,9 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     setFilters(next);
     if (next.era === filters.era) return;
     const range = index.eraRanges.get(next.era);
-    glide(() => (range ? frameRange(range) : index.limits));
+    const tradition = data.eras.find(({ id }) => id === next.era)?.tradition;
+    if (tradition && !openIds.includes(tradition)) setOpenedIds([tradition]);
+    glide(() => (range ? frameRange(range) : home));
   };
 
   const place = events.findIndex(({ id }) => id === selectedId);
@@ -279,7 +305,10 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 jump={jump}
                 glide={glide}
                 traditionNames={index.traditionNames}
+                openTraditions={openIds}
+                onToggleTradition={single ? undefined : toggleTradition}
                 visible={visible}
+                filtering={isFiltering(filters)}
                 ranks={index.ranks}
                 selectedId={selectedId}
                 onSelect={select}
@@ -296,6 +325,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 <li><i data-precision="traditional" />Traditional date</li>
                 <li><i data-precision="undated" />No agreed date</li>
                 <li>Events with the same date are spread out in story order.</li>
+                {openIds.length < index.lanes.length && <li>Bands show key events. Open one to see everything.</li>}
               </ul>
             </>
           )}

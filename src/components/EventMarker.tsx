@@ -1,0 +1,36 @@
+import { formatDate } from "@/timeline/dates";
+import type { Marker } from "@/timeline/layout";
+import type { Range } from "@/timeline/placement";
+import type { TimelineEvent } from "@/timeline/types";
+import { clusterRange, describeCluster } from "./laneGeometry";
+import styles from "./Timeline.module.css";
+
+interface Props {
+  marker: Marker;
+  /** The middle of the marker, from the top. */
+  y: number;
+  selectedId: string | null;
+  onSelect: (event: TimelineEvent) => void;
+  onZoomTo: (range: Range) => void;
+}
+
+/** One event, or a count of events too close to tell apart, which zooms in on them. */
+export function EventMarker({ marker, y, selectedId, onSelect, onZoomTo }: Props) {
+  const [{ event }] = marker.points;
+  const cluster = marker.points.length > 1;
+  const text = cluster ? describeCluster(marker.points) : `${event.title}, ${formatDate(event.date)}`;
+  return (
+    <button
+      type="button"
+      className={styles.marker}
+      data-precision={cluster ? "cluster" : event.date.precision}
+      data-selected={marker.points.some((point) => point.event.id === selectedId)}
+      data-tip={text}
+      aria-label={cluster ? `${text}. Zoom in` : text}
+      style={{ left: marker.x, top: y }}
+      onClick={() => (cluster ? onZoomTo(clusterRange(marker)) : onSelect(event))}
+    >
+      <span>{cluster && marker.points.length}</span>
+    </button>
+  );
+}

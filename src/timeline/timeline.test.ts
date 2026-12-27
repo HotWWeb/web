@@ -3,7 +3,7 @@ import { test } from "node:test";
 import { formatDate, positionToYear, yearToPosition } from "./dates.ts";
 import { NO_FILTERS, filterEvents } from "./filter.ts";
 import { BASES, followedJourneys, journeyLegs, MAX_FOLLOWED, toggleFollowed, visitedPlaces } from "./journeys.ts";
-import { buildTicks, clampView, clusterPoints, placeLabels, stackSpans, toPixel } from "./layout.ts";
+import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels, stackSpans, toggleOpen, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
 import { boundsOf, eventPlaces, groupByPlace } from "./map.ts";
 import { buildLane } from "./placement.ts";
@@ -60,6 +60,33 @@ for (const tradition of data.traditions) {
 test("every highlight is an event", () => {
   const ids = new Set(data.events.map(({ id }) => id));
   assert.deepEqual(data.highlights.filter((id) => !ids.has(id)), []);
+});
+
+test("every tradition has key events to mark on its band", () => {
+  const key = new Set(data.highlights);
+  for (const { id, name } of data.traditions) assert.ok(data.events.some((item) => key.has(item.id) && item.traditions.includes(id)), name);
+});
+
+test("opening a tradition closes the others, unless it opens alongside", () => {
+  assert.deepEqual(toggleOpen(["a"], "b", false), ["b"]);
+  assert.deepEqual(toggleOpen(["a"], "b", true), ["a", "b"]);
+  assert.deepEqual(toggleOpen(["a", "b"], "a", false), ["b"]);
+});
+
+test("opening and closing keeps a closer look, and otherwise shows all the years", () => {
+  const all = { start: 0, end: 1000 };
+  const one = { start: 0, end: 400 };
+  assert.deepEqual(carryView(all, all, one), one);
+  assert.deepEqual(carryView(one, one, all), all);
+  assert.deepEqual(carryView({ start: 100, end: 200 }, all, one), { start: 100, end: 200 });
+  assert.deepEqual(carryView({ start: 600, end: 700 }, all, one), one);
+});
+
+test("the most important spans get the rows of a band", () => {
+  const spans = [{ start: 0, end: 10 }, { start: 5, end: 15 }, { start: 10, end: 20 }];
+  const fitted = fitSpans(spans, ({ start }) => (start === 5 ? 0 : Infinity), 1);
+  assert.deepEqual(fitted.map(({ span }) => span.start), [5]);
+  assert.equal(fitSpans(spans, () => 0, 2).length, 3);
 });
 
 test("ticks never show a year 0", () => {
