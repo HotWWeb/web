@@ -1,0 +1,359 @@
+{
+  "events": [
+    {
+      "event": "adam-and-eve",
+      "era": "islam-prophets",
+      "title": "Adam, the first human and first prophet",
+      "summary": "God makes Adam from clay, teaches him the names of things and tells the angels to bow to him. Iblis refuses. Adam and his wife live in the Garden.",
+      "note": "The Qur'an does not name Adam's wife. Tradition calls her Hawwa.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "2:30–35"
+        },
+        {
+          "work": "quran",
+          "ref": "7:11–19"
+        }
+      ]
+    },
+    {
+      "event": "the-fall",
+      "era": "islam-prophets",
+      "title": "Adam and his wife leave the Garden",
+      "summary": "Satan tempts them both to eat from the tree. They ask forgiveness, God accepts it, and they are sent to live on earth.",
+      "note": "Islam has no teaching of original sin.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "7:20–25"
+        },
+        {
+          "work": "quran",
+          "ref": "2:36–38"
+        },
+        {
+          "work": "quran",
+          "ref": "20:121–122"
+        }
+      ]
+    },
+    {
+      "event": "cain-and-abel",
+      "era": "islam-prophets",
+      "title": "The two sons of Adam",
+      "summary": "One son kills his brother. God sends a raven to show him how to bury the body. Killing one person, the Qur'an says, is like killing all people.",
+      "note": "Tradition calls them Qabil and Habil.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "5:27–32"
+        }
+      ]
+    },
+    {
+      "event": "the-flood",
+      "era": "islam-prophets",
+      "title": "Noah and the ark",
+      "summary": "Noah preaches for 950 years and few believe. God tells him to build the ark, and the flood drowns the rest, including one of his own sons.",
+      "note": "The Qur'an says that the ark came to rest on al-Judi.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "11:25–48"
+        },
+        {
+          "work": "quran",
+          "ref": "29:14"
+        },
+        {
+          "work": "quran",
+          "ref": "71:1–28"
+        }
+      ]
+    },
+    {
+      "event": "job",
+      "era": "islam-prophets",
+      "title": "Job's patience",
+      "summary": "Job calls on God in his suffering. God heals him and gives his family back.",
+      "note": null,
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "21:83–84"
+        },
+        {
+          "work": "quran",
+          "ref": "38:41–44"
+        }
+      ]
+    },
+    {
+      "event": "call-of-abraham",
+      "era": "islam-prophets",
+      "title": "Abraham rejects idols",
+      "summary": "Abraham sees that the stars, moon and sun all set and turns to the one God. He breaks his people's idols, and God saves him from their fire.",
+      "note": "Muslims honour Abraham as the friend of God, neither Jew nor Christian but one who submitted to God (3:67).",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "6:74–83"
+        },
+        {
+          "work": "quran",
+          "ref": "21:51–71"
+        }
+      ]
+    },
+    {
+      "event": "sodom-and-gomorrah",
+      "era": "islam-prophets",
+      "title": "Lot and his people",
+      "summary": "Lot warns his people, and they reject him. God saves him and his family, except his wife, and destroys the town.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "11:77–83"
+        },
+        {
+          "work": "quran",
+          "ref": "26:160–175"
+        }
+      ]
+    },
+    {
+      "event": "sacrifice-of-isaac",
+      "era": "islam-prophets",
+      "title": "Abraham is told to sacrifice his son",
+      "summary": "Abraham dreams that he must sacrifice his son, who agrees. God stops him and ransoms the boy with a great sacrifice. Muslims remember this at Eid al-Adha.",
+      "note": "The Qur'an does not name the son. Early Muslim scholars were divided, but most Muslims now hold that he was Ishmael.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "37:100–113"
+        }
+      ]
+    },
+    {
+      "event": "joseph-sold",
+      "era": "islam-prophets",
+      "title": "Joseph and his brothers",
+      "summary": "Joseph's brothers throw him into a well. He is sold in Egypt, resists his master's wife, reads dreams and at last forgives his brothers. The Qur'an calls it the best of stories.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "12:1–101"
+        }
+      ]
+    },
+    {
+      "event": "birth-of-moses",
+      "era": "islam-prophets",
+      "title": "Moses is saved from Pharaoh",
+      "summary": "God inspires Moses' mother to put him in the river. Pharaoh's household takes him in, and his own mother nurses him.",
+      "note": "Moses is the person named most often in the Qur'an.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "28:3–13"
+        },
+        {
+          "work": "quran",
+          "ref": "20:38–40"
+        }
+      ]
+    },
+    {
+      "event": "burning-bush",
+      "era": "islam-prophets",
+      "title": "God speaks to Moses",
+      "summary": "Moses sees a fire and hears God's voice in the valley of Tuwa. He is sent to Pharaoh with his brother Aaron.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "20:9–48"
+        },
+        {
+          "work": "quran",
+          "ref": "28:29–35"
+        }
+      ]
+    },
+    {
+      "event": "exodus-and-red-sea",
+      "era": "islam-prophets",
+      "title": "Moses parts the sea",
+      "summary": "Moses strikes the sea with his staff and it divides. The Children of Israel cross, and Pharaoh and his army drown.",
+      "note": "Many Muslims fast on the day of Ashura in memory of this.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "26:52–68"
+        },
+        {
+          "work": "quran",
+          "ref": "10:90–92"
+        }
+      ]
+    },
+    {
+      "event": "ten-commandments",
+      "era": "islam-prophets",
+      "title": "Moses receives the Torah",
+      "summary": "God speaks to Moses on the mountain for forty nights and gives him the tablets. His people make a calf to worship while he is away.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "7:142–155"
+        }
+      ]
+    },
+    {
+      "event": "reign-of-david",
+      "era": "islam-prophets",
+      "title": "David, king and prophet",
+      "summary": "God gives David a kingdom, wisdom and the Psalms. Mountains and birds join in his praise.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "2:251"
+        },
+        {
+          "work": "quran",
+          "ref": "38:17–26"
+        },
+        {
+          "work": "quran",
+          "ref": "17:55"
+        }
+      ]
+    },
+    {
+      "event": "reign-of-solomon",
+      "era": "islam-prophets",
+      "title": "Solomon, king and prophet",
+      "summary": "God gives Solomon power over the wind and the jinn and teaches him the speech of birds.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "27:15–19"
+        },
+        {
+          "work": "quran",
+          "ref": "34:12–14"
+        },
+        {
+          "work": "quran",
+          "ref": "38:30–40"
+        }
+      ]
+    },
+    {
+      "event": "queen-of-sheba",
+      "era": "islam-prophets",
+      "title": "The Queen of Sheba",
+      "summary": "A hoopoe tells Solomon of a queen who worships the sun. She visits him and submits to the one God.",
+      "note": "Tradition calls her Bilqis.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "27:20–44"
+        }
+      ]
+    },
+    {
+      "event": "jonah",
+      "era": "islam-prophets",
+      "title": "Jonah and the great fish",
+      "summary": "Jonah leaves his people in anger and is swallowed by a fish. He calls on God from the darkness and is saved, and his people believe.",
+      "note": null,
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "37:139–148"
+        },
+        {
+          "work": "quran",
+          "ref": "21:87–88"
+        },
+        {
+          "work": "quran",
+          "ref": "10:98"
+        }
+      ]
+    },
+    {
+      "event": "annunciation",
+      "era": "islam-prophets",
+      "title": "Mary is told of Jesus",
+      "summary": "Angels tell Mary that God has chosen her and that she will bear a son without a father. She is the only woman the Qur'an names.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "3:42–47"
+        },
+        {
+          "work": "quran",
+          "ref": "19:16–21"
+        }
+      ]
+    },
+    {
+      "event": "birth-of-jesus",
+      "era": "islam-prophets",
+      "title": "Jesus, son of Mary, is born",
+      "summary": "Mary gives birth beneath a palm tree. The baby speaks from the cradle to defend her, saying that he is God's servant and prophet.",
+      "note": "Islam honours Jesus as Messiah and prophet but not as the son of God.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "19:22–34"
+        }
+      ]
+    },
+    {
+      "event": "crucifixion",
+      "era": "islam-prophets",
+      "title": "God raises Jesus to himself",
+      "summary": "The Qur'an says that Jesus was not killed or crucified, but that it was made to seem so, and that God raised him up. Most Muslims believe that he will come again.",
+      "note": "Christians and nearly all historians hold that Jesus was crucified.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "4:157–159"
+        },
+        {
+          "work": "quran",
+          "ref": "3:55"
+        }
+      ]
+    },
+    {
+      "event": "islam-reaches-china",
+      "era": "islam-first-caliphs",
+      "title": "Muslims reach China",
+      "summary": "Envoys of the caliph Uthman reach the Tang court. Chinese Muslims later take this year as the arrival of Islam in China."
+    },
+    {
+      "event": "guangzhou-massacre",
+      "era": "islam-abbasids"
+    },
+    {
+      "event": "quanzhou-mosque",
+      "era": "islam-abbasids"
+    },
+    {
+      "event": "zheng-he-in-ceylon",
+      "era": "islam-sultanates"
+    }
+  ],
+  "people": [
+    {
+      "person": "zheng-he",
+      "group": "islam-travellers",
+      "summary": "Muslim admiral of Ming China, son and grandson of men who had made the pilgrimage to Mecca."
+    }
+  ],
+  "journeys": []
+}

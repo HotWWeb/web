@@ -1,342 +1,2972 @@
 [
-  {"id": "jerusalem", "name": "Jerusalem", "lat": 31.778, "lng": 35.235},
-  {"id": "golgotha", "name": "Golgotha (Church of the Holy Sepulchre)", "lat": 31.7785, "lng": 35.2296},
-  {"id": "gethsemane", "name": "Gethsemane", "lat": 31.7794, "lng": 35.2397},
-  {"id": "mount-of-olives", "name": "Mount of Olives", "lat": 31.778, "lng": 35.245},
-  {"id": "bethany", "name": "Bethany", "lat": 31.7714, "lng": 35.2561},
-  {"id": "bethlehem", "name": "Bethlehem", "lat": 31.7043, "lng": 35.2076},
-  {"id": "ein-karem", "name": "Ein Karem", "lat": 31.768, "lng": 35.162},
-  {"id": "nazareth", "name": "Nazareth", "lat": 32.702, "lng": 35.298},
-  {"id": "cana", "name": "Cana (Kafr Kanna)", "lat": 32.747, "lng": 35.339},
-  {"id": "capernaum", "name": "Capernaum", "lat": 32.881, "lng": 35.575},
-  {"id": "sea-of-galilee", "name": "Sea of Galilee", "lat": 32.82, "lng": 35.59},
-  {"id": "galilee", "name": "Galilee", "lat": 32.85, "lng": 35.45},
-  {"id": "mount-of-beatitudes", "name": "Mount of Beatitudes", "lat": 32.881, "lng": 35.556},
-  {"id": "tabgha", "name": "Tabgha", "lat": 32.873, "lng": 35.549},
-  {"id": "caesarea-philippi", "name": "Caesarea Philippi", "lat": 33.248, "lng": 35.694},
-  {"id": "mount-tabor", "name": "Mount Tabor", "lat": 32.687, "lng": 35.391},
-  {"id": "jacobs-well", "name": "Jacob's Well, Sychar", "lat": 32.2096, "lng": 35.2853},
-  {"id": "jericho", "name": "Jericho", "lat": 31.871, "lng": 35.444},
-  {"id": "jericho-road", "name": "Road from Jerusalem to Jericho", "lat": 31.82, "lng": 35.36},
-  {"id": "bethany-beyond-the-jordan", "name": "Bethany beyond the Jordan", "lat": 31.837, "lng": 35.55},
-  {"id": "mount-of-temptation", "name": "Jebel Quruntul (Dok, Mount of Temptation)", "lat": 31.875, "lng": 35.431},
-  {"id": "emmaus", "name": "Emmaus (Nicopolis)", "lat": 31.839, "lng": 34.989},
-  {"id": "machaerus", "name": "Machaerus", "lat": 31.567, "lng": 35.624},
-  {"id": "gaza", "name": "Gaza", "lat": 31.504, "lng": 34.464},
-  {"id": "gaza-road", "name": "Road from Jerusalem to Gaza", "lat": 31.62, "lng": 34.85},
-  {"id": "caesarea", "name": "Caesarea", "lat": 32.5, "lng": 34.892},
-  {"id": "damascus", "name": "Damascus", "lat": 33.511, "lng": 36.306},
-  {"id": "antioch", "name": "Antioch", "lat": 36.2267, "lng": 36.1717},
-  {"id": "haran", "name": "Haran", "lat": 36.865, "lng": 39.031},
-  {"id": "babylon", "name": "Babylon", "lat": 32.543, "lng": 44.421},
-  {"id": "nineveh", "name": "Nineveh", "lat": 36.359, "lng": 43.153},
-  {"id": "chebar", "name": "River Chebar, near Nippur", "lat": 32.127, "lng": 45.231},
-  {"id": "susa", "name": "Susa", "lat": 32.189, "lng": 48.258},
-  {"id": "ararat", "name": "Mount Ararat", "lat": 39.702, "lng": 44.298},
-  {"id": "dead-sea-plain", "name": "South-eastern Dead Sea plain", "lat": 31.254, "lng": 35.534},
-  {"id": "hebron", "name": "Hebron", "lat": 31.5247, "lng": 35.1107},
-  {"id": "beersheba", "name": "Beersheba", "lat": 31.245, "lng": 34.841},
-  {"id": "bethel", "name": "Bethel", "lat": 31.93, "lng": 35.239},
-  {"id": "penuel", "name": "Penuel", "lat": 32.186, "lng": 35.687},
-  {"id": "goshen", "name": "Goshen, eastern Nile Delta", "lat": 30.8, "lng": 31.834},
-  {"id": "memphis", "name": "Memphis", "lat": 29.849, "lng": 31.255},
-  {"id": "red-sea-crossing", "name": "Gulf of Suez, northern end", "lat": 29.95, "lng": 32.56},
-  {"id": "mount-sinai", "name": "Mount Sinai (Jebel Musa)", "lat": 28.539, "lng": 33.975},
-  {"id": "desert-of-sin", "name": "Desert of Sin", "lat": 28.95, "lng": 33.2},
-  {"id": "kadesh", "name": "Kadesh-barnea", "lat": 30.648, "lng": 34.422},
-  {"id": "arabah", "name": "Arabah, near Punon", "lat": 30.627, "lng": 35.492},
-  {"id": "plains-of-moab", "name": "Plains of Moab", "lat": 31.84, "lng": 35.65},
-  {"id": "mount-nebo", "name": "Mount Nebo", "lat": 31.768, "lng": 35.725},
-  {"id": "jordan-crossing", "name": "River Jordan near Jericho", "lat": 31.84, "lng": 35.53},
-  {"id": "shechem", "name": "Shechem", "lat": 32.2137, "lng": 35.282},
-  {"id": "hazor", "name": "Hazor", "lat": 33.017, "lng": 35.568},
-  {"id": "jezreel-valley", "name": "Spring of Harod, Jezreel Valley", "lat": 32.55, "lng": 35.357},
-  {"id": "gilead", "name": "Gilead", "lat": 32.25, "lng": 35.8},
-  {"id": "shiloh", "name": "Shiloh", "lat": 32.0556, "lng": 35.2896},
-  {"id": "aphek", "name": "Aphek", "lat": 32.105, "lng": 34.93},
-  {"id": "gibeah", "name": "Gibeah", "lat": 31.823, "lng": 35.231},
-  {"id": "valley-of-elah", "name": "Valley of Elah", "lat": 31.69, "lng": 34.963},
-  {"id": "mount-gilboa", "name": "Mount Gilboa", "lat": 32.45, "lng": 35.42},
-  {"id": "dan", "name": "Dan", "lat": 33.249, "lng": 35.652},
-  {"id": "samaria", "name": "Samaria", "lat": 32.276, "lng": 35.19},
-  {"id": "mount-carmel", "name": "Mount Carmel", "lat": 32.673, "lng": 35.088},
-  {"id": "jezreel", "name": "Jezreel", "lat": 32.557, "lng": 35.328},
-  {"id": "anathoth", "name": "Anathoth", "lat": 31.81, "lng": 35.265},
-  {"id": "mizpah", "name": "Mizpah", "lat": 31.885, "lng": 35.216},
-  {"id": "dothan", "name": "Dothan", "lat": 32.413, "lng": 35.24},
-  {"id": "modein", "name": "Modein", "lat": 31.908, "lng": 35.008},
-  {"id": "adullam", "name": "Adullam", "lat": 31.65, "lng": 35.0},
-  {"id": "beth-zur", "name": "Beth-zur", "lat": 31.589, "lng": 35.099},
-  {"id": "alexandria", "name": "Alexandria", "lat": 31.2, "lng": 29.9},
-  {"id": "pella", "name": "Pella, Macedonia", "lat": 40.76, "lng": 22.52},
-  {"id": "issus", "name": "Issus", "lat": 36.854, "lng": 36.157},
-  {"id": "corinth", "name": "Corinth", "lat": 37.906, "lng": 22.879},
-  {"id": "athens", "name": "Athens", "lat": 37.972, "lng": 23.726},
-  {"id": "thessalonica", "name": "Thessalonica", "lat": 40.64, "lng": 22.944},
-  {"id": "philippi", "name": "Philippi", "lat": 41.012, "lng": 24.286},
-  {"id": "troas", "name": "Troas", "lat": 39.752, "lng": 26.159},
-  {"id": "patmos", "name": "Patmos", "lat": 37.309, "lng": 26.548},
-  {"id": "ephesus", "name": "Ephesus", "lat": 37.941, "lng": 27.342},
-  {"id": "miletus", "name": "Miletus", "lat": 37.53, "lng": 27.278},
-  {"id": "pisidian-antioch", "name": "Antioch in Pisidia", "lat": 38.306, "lng": 31.189},
-  {"id": "iconium", "name": "Iconium", "lat": 37.872, "lng": 32.493},
-  {"id": "lystra", "name": "Lystra", "lat": 37.602, "lng": 32.338},
-  {"id": "derbe", "name": "Derbe", "lat": 37.35, "lng": 33.36},
-  {"id": "perga", "name": "Perga", "lat": 36.961, "lng": 30.854},
-  {"id": "salamis", "name": "Salamis, Cyprus", "lat": 35.185, "lng": 33.903},
-  {"id": "paphos", "name": "Paphos, Cyprus", "lat": 34.757, "lng": 32.407},
-  {"id": "myra", "name": "Myra", "lat": 36.259, "lng": 29.985},
-  {"id": "fair-havens", "name": "Fair Havens, Crete", "lat": 34.93, "lng": 24.8},
-  {"id": "malta", "name": "Malta", "lat": 35.95, "lng": 14.4},
-  {"id": "rome", "name": "Rome", "lat": 41.892, "lng": 12.485},
-  {"id": "ur", "name": "Ur (Tell el-Muqayyar)", "lat": 30.9617, "lng": 46.1051},
-  {"id": "gerar", "name": "Gerar (Tel Haror)", "lat": 31.382, "lng": 34.607},
-  {"id": "mahanaim", "name": "Mahanaim (Tulul adh-Dhahab)", "lat": 32.186, "lng": 35.69},
-  {"id": "succoth", "name": "Succoth (Tell Deir Alla)", "lat": 32.196, "lng": 35.621},
-  {"id": "midian", "name": "Midian", "lat": 28.48, "lng": 35.02},
-  {"id": "marah", "name": "Marah (Ain Hawarah)", "lat": 29.35, "lng": 32.92},
-  {"id": "elim", "name": "Elim (Wadi Gharandel)", "lat": 29.2547, "lng": 32.9158},
-  {"id": "rephidim", "name": "Rephidim (Wadi Feiran)", "lat": 28.7125, "lng": 33.6119},
-  {"id": "mount-hor", "name": "Mount Hor (Jebel Harun)", "lat": 30.317, "lng": 35.407},
-  {"id": "gilgal", "name": "Gilgal, near Jericho", "lat": 31.882, "lng": 35.46},
-  {"id": "ai", "name": "Ai (et-Tell)", "lat": 31.917, "lng": 35.261},
-  {"id": "gibeon", "name": "Gibeon", "lat": 31.8475, "lng": 35.1864},
-  {"id": "lachish", "name": "Lachish", "lat": 31.565, "lng": 34.8489},
-  {"id": "timnath-serah", "name": "Timnath-serah (Khirbet Tibnah)", "lat": 32.0081, "lng": 35.1073},
-  {"id": "moab", "name": "Moab", "lat": 31.5, "lng": 35.78},
-  {"id": "ramah", "name": "Ramah (er-Ram)", "lat": 31.854, "lng": 35.232},
-  {"id": "nob", "name": "Nob (Mount Scopus)", "lat": 31.793, "lng": 35.244},
-  {"id": "gath", "name": "Gath", "lat": 31.7, "lng": 34.847},
-  {"id": "keilah", "name": "Keilah", "lat": 31.6161, "lng": 35.0031},
-  {"id": "ziph", "name": "Ziph", "lat": 31.477, "lng": 35.13},
-  {"id": "en-gedi", "name": "En-gedi", "lat": 31.461, "lng": 35.392},
-  {"id": "maon", "name": "Maon", "lat": 31.409, "lng": 35.134},
-  {"id": "ziklag", "name": "Ziklag (Tel Sera)", "lat": 31.391, "lng": 34.679},
-  {"id": "cherith", "name": "Wadi Cherith", "lat": 32.38, "lng": 35.6},
-  {"id": "zarephath", "name": "Zarephath", "lat": 33.4575, "lng": 35.2958},
-  {"id": "abel-meholah", "name": "Abel-meholah", "lat": 32.37, "lng": 35.55},
-  {"id": "shunem", "name": "Shunem", "lat": 32.606, "lng": 35.334},
-  {"id": "gath-hepher", "name": "Gath-hepher", "lat": 32.7417, "lng": 35.325},
-  {"id": "joppa", "name": "Joppa", "lat": 32.053, "lng": 34.751},
-  {"id": "tahpanhes", "name": "Tahpanhes", "lat": 30.8606, "lng": 32.1714},
-  {"id": "lydda", "name": "Lydda", "lat": 31.9519, "lng": 34.8881},
-  {"id": "azotus", "name": "Azotus (Ashdod)", "lat": 31.753, "lng": 34.661},
-  {"id": "antipatris", "name": "Antipatris", "lat": 32.105, "lng": 34.9304},
-  {"id": "ptolemais", "name": "Ptolemais (Acre)", "lat": 32.921, "lng": 35.069},
-  {"id": "tyre", "name": "Tyre", "lat": 33.271, "lng": 35.196},
-  {"id": "sidon", "name": "Sidon", "lat": 33.563, "lng": 35.369},
-  {"id": "beirut", "name": "Beirut (Berytus)", "lat": 33.897, "lng": 35.505},
-  {"id": "arabia", "name": "Arabia (Petra)", "lat": 30.329, "lng": 35.444},
-  {"id": "seleucia", "name": "Seleucia Pieria", "lat": 36.1239, "lng": 35.9219},
-  {"id": "tarsus", "name": "Tarsus", "lat": 36.917, "lng": 34.892},
-  {"id": "attalia", "name": "Attalia", "lat": 36.884, "lng": 30.704},
-  {"id": "patara", "name": "Patara", "lat": 36.26, "lng": 29.314},
-  {"id": "cnidus", "name": "Cnidus", "lat": 36.6858, "lng": 27.375},
-  {"id": "rhodes", "name": "Rhodes", "lat": 36.444, "lng": 28.227},
-  {"id": "cos", "name": "Cos", "lat": 36.893, "lng": 27.288},
-  {"id": "samos", "name": "Samos", "lat": 37.69, "lng": 26.943},
-  {"id": "chios", "name": "Chios", "lat": 38.368, "lng": 26.136},
-  {"id": "mitylene", "name": "Mitylene", "lat": 39.108, "lng": 26.555},
-  {"id": "assos", "name": "Assos", "lat": 39.4906, "lng": 26.3367},
-  {"id": "hierapolis", "name": "Hierapolis, Phrygia", "lat": 37.925, "lng": 29.1258},
-  {"id": "edessa", "name": "Edessa", "lat": 37.159, "lng": 38.796},
-  {"id": "sinope", "name": "Sinope", "lat": 42.026, "lng": 35.151},
-  {"id": "nicaea", "name": "Nicaea", "lat": 40.429, "lng": 29.721},
-  {"id": "nicomedia", "name": "Nicomedia", "lat": 40.765, "lng": 29.92},
-  {"id": "byzantium", "name": "Byzantium", "lat": 41.013, "lng": 28.984},
-  {"id": "perinthus", "name": "Perinthus", "lat": 40.9713, "lng": 27.9529},
-  {"id": "samothrace", "name": "Samothrace", "lat": 40.501, "lng": 25.53},
-  {"id": "neapolis", "name": "Neapolis (Kavala)", "lat": 40.935, "lng": 24.413},
-  {"id": "amphipolis", "name": "Amphipolis", "lat": 40.8183, "lng": 23.84},
-  {"id": "apollonia", "name": "Apollonia", "lat": 40.6237, "lng": 23.4697},
-  {"id": "beroea", "name": "Beroea", "lat": 40.523, "lng": 22.202},
-  {"id": "cenchreae", "name": "Cenchreae", "lat": 37.885, "lng": 22.988},
-  {"id": "patras", "name": "Patras", "lat": 38.246, "lng": 21.735},
-  {"id": "nicopolis", "name": "Nicopolis, Epirus", "lat": 39.0083, "lng": 20.7336},
-  {"id": "crete", "name": "Crete (Gortyn)", "lat": 35.0631, "lng": 24.9469},
-  {"id": "syracuse", "name": "Syracuse", "lat": 37.06, "lng": 15.293},
-  {"id": "rhegium", "name": "Rhegium", "lat": 38.111, "lng": 15.647},
-  {"id": "puteoli", "name": "Puteoli", "lat": 40.826, "lng": 14.122},
-  {"id": "forum-of-appius", "name": "Forum of Appius", "lat": 41.467, "lng": 12.99},
-  {"id": "three-taverns", "name": "Three Taverns", "lat": 41.565, "lng": 12.86},
-  {"id": "tarragona", "name": "Tarragona (Tarraco)", "lat": 41.115, "lng": 1.256},
-  {"id": "zaragoza", "name": "Zaragoza", "lat": 41.657, "lng": -0.878},
-  {"id": "iria-flavia", "name": "Iria Flavia (Padrón)", "lat": 42.747, "lng": -8.66},
-  {"id": "santiago-de-compostela", "name": "Santiago de Compostela", "lat": 42.8806, "lng": -8.5446},
-  {"id": "marseille", "name": "Marseille", "lat": 43.296, "lng": 5.37},
-  {"id": "sainte-baume", "name": "Sainte-Baume", "lat": 43.327, "lng": 5.765},
-  {"id": "britain", "name": "Britain (London)", "lat": 51.512, "lng": -0.09},
-  {"id": "mauretania", "name": "Mauretania (Caesarea, now Cherchell)", "lat": 36.608, "lng": 2.19},
-  {"id": "cyrene", "name": "Cyrene", "lat": 32.825, "lng": 21.8581},
-  {"id": "ostrakine", "name": "Ostrakine", "lat": 31.1216, "lng": 33.4244},
-  {"id": "ethiopia", "name": "Ethiopia (Aksum)", "lat": 14.13, "lng": 38.72},
-  {"id": "scythia", "name": "Scythia", "lat": 46.8, "lng": 33.4},
-  {"id": "chersonesus", "name": "Chersonesus, Crimea", "lat": 44.6117, "lng": 33.4933},
-  {"id": "kyiv", "name": "Kyiv", "lat": 50.45, "lng": 30.523},
-  {"id": "novgorod", "name": "Novgorod", "lat": 58.521, "lng": 31.275},
-  {"id": "gonio", "name": "Gonio, Georgia", "lat": 41.5731, "lng": 41.5736},
-  {"id": "albanopolis", "name": "Albanopolis (monastery of Saint Bartholomew)", "lat": 38.1499, "lng": 44.2129},
-  {"id": "monastery-of-saint-thaddeus", "name": "Monastery of Saint Thaddeus, Artaz", "lat": 39.0922, "lng": 44.5444},
-  {"id": "persia", "name": "Persia (Persepolis)", "lat": 29.935, "lng": 52.891},
-  {"id": "parthia", "name": "Parthia (Hecatompylos)", "lat": 35.9511, "lng": 54.1128},
-  {"id": "taxila", "name": "Taxila", "lat": 33.7458, "lng": 72.7875},
-  {"id": "western-india", "name": "Western India", "lat": 19.24, "lng": 73.13},
-  {"id": "muziris", "name": "Muziris (Pattanam)", "lat": 10.1565, "lng": 76.209},
-  {"id": "mylapore", "name": "Mylapore (Saint Thomas Mount)", "lat": 13.0078, "lng": 80.1925},
-  {"id": "yinxu", "name": "Yinxu (Anyang)", "lat": 36.126, "lng": 114.313},
-  {"id": "erlitou", "name": "Erlitou", "lat": 34.693, "lng": 112.69},
-  {"id": "zhengzhou", "name": "Zhengzhou Shang City", "lat": 34.745, "lng": 113.683},
-  {"id": "sanxingdui", "name": "Sanxingdui", "lat": 30.993, "lng": 104.2},
-  {"id": "youli", "name": "Youli (Tangyin)", "lat": 35.955, "lng": 114.349},
-  {"id": "muye", "name": "Muye (near Xinxiang)", "lat": 35.316, "lng": 113.896},
-  {"id": "fenghao", "name": "Feng and Hao (Fenghao)", "lat": 34.205, "lng": 108.714},
-  {"id": "zhouyuan", "name": "Zhouyuan (Qishan)", "lat": 34.49, "lng": 107.841},
-  {"id": "luoyang", "name": "Luoyang", "lat": 34.669, "lng": 112.442},
-  {"id": "han-luoyang", "name": "Luoyang (Han and Wei city)", "lat": 34.72, "lng": 112.618},
-  {"id": "white-horse-temple", "name": "White Horse Temple", "lat": 34.7243, "lng": 112.5993},
-  {"id": "hangu-pass", "name": "Hangu Pass", "lat": 34.64, "lng": 110.92},
-  {"id": "louguantai", "name": "Louguantai", "lat": 34.046, "lng": 108.265},
-  {"id": "qufu", "name": "Qufu", "lat": 35.596, "lng": 116.991},
-  {"id": "zoucheng", "name": "Zou (Zoucheng)", "lat": 35.4, "lng": 116.97},
-  {"id": "suizhou", "name": "Suizhou (tomb of Marquis Yi)", "lat": 31.731, "lng": 113.345},
-  {"id": "xianyang", "name": "Xianyang (Qin palaces)", "lat": 34.414, "lng": 108.858},
-  {"id": "qin-mausoleum", "name": "Tomb of the First Emperor", "lat": 34.3814, "lng": 109.2539},
-  {"id": "shangqiu", "name": "Shangqiu", "lat": 34.414, "lng": 115.656},
-  {"id": "kaifeng", "name": "Kaifeng", "lat": 34.795, "lng": 114.345},
-  {"id": "guodian", "name": "Guodian (Jishan tombs, Jingmen)", "lat": 30.518, "lng": 112.184},
-  {"id": "linzi", "name": "Linzi", "lat": 36.89, "lng": 118.338},
-  {"id": "mount-tai", "name": "Mount Tai", "lat": 36.256, "lng": 117.106},
-  {"id": "langya", "name": "Langya", "lat": 35.649, "lng": 119.902},
-  {"id": "han-changan", "name": "Chang'an (Han city)", "lat": 34.306, "lng": 108.857},
-  {"id": "changan", "name": "Chang'an (Xi'an)", "lat": 34.267, "lng": 108.95},
-  {"id": "changsha", "name": "Changsha", "lat": 28.209, "lng": 113.022},
-  {"id": "ganquan", "name": "Ganquan Palace", "lat": 34.97, "lng": 108.55},
-  {"id": "fenyin", "name": "Fenyin (Wanrong)", "lat": 35.41, "lng": 110.84},
-  {"id": "fergana", "name": "Fergana Valley", "lat": 40.9, "lng": 71.758},
-  {"id": "bactra", "name": "Bactra (Balkh)", "lat": 36.758, "lng": 66.898},
-  {"id": "pengcheng", "name": "Pengcheng (Xuzhou)", "lat": 34.265, "lng": 117.189},
-  {"id": "mount-heming", "name": "Mount Heming", "lat": 30.638, "lng": 103.403},
-  {"id": "luyi", "name": "Luyi (Laozi's birthplace)", "lat": 33.86, "lng": 115.48},
-  {"id": "julu", "name": "Julu", "lat": 37.22, "lng": 115.03},
-  {"id": "hanzhong", "name": "Hanzhong", "lat": 33.067, "lng": 107.023},
-  {"id": "chengdu", "name": "Chengdu", "lat": 30.66, "lng": 104.063},
-  {"id": "jiankang", "name": "Jiankang (Nanjing)", "lat": 32.058, "lng": 118.79},
-  {"id": "khotan", "name": "Khotan", "lat": 37.114, "lng": 79.922},
-  {"id": "xiangguo", "name": "Xiangguo (Xingtai)", "lat": 37.066, "lng": 114.494},
-  {"id": "mount-mao", "name": "Mount Mao", "lat": 31.79, "lng": 119.31},
-  {"id": "mogao-caves", "name": "Mogao Caves", "lat": 40.037, "lng": 94.804},
-  {"id": "dunhuang", "name": "Dunhuang", "lat": 40.142, "lng": 94.662},
-  {"id": "pataliputra", "name": "Pataliputra (Patna)", "lat": 25.611, "lng": 85.144},
-  {"id": "anuradhapura", "name": "Anuradhapura", "lat": 8.35, "lng": 80.396},
-  {"id": "mount-lao", "name": "Mount Lao", "lat": 36.192, "lng": 120.592},
-  {"id": "mount-lu", "name": "Mount Lu (Donglin Temple)", "lat": 29.601, "lng": 115.944},
-  {"id": "pingcheng", "name": "Pingcheng (Datong)", "lat": 40.09, "lng": 113.3},
-  {"id": "yungang", "name": "Yungang Caves", "lat": 40.11, "lng": 113.132},
-  {"id": "longmen", "name": "Longmen Caves", "lat": 34.555, "lng": 112.47},
-  {"id": "shaolin", "name": "Shaolin Temple", "lat": 34.508, "lng": 112.935},
-  {"id": "mount-song", "name": "Mount Song", "lat": 34.485, "lng": 112.96},
-  {"id": "mount-tiantai", "name": "Mount Tiantai (Guoqing Temple)", "lat": 29.17, "lng": 121.04},
-  {"id": "gaochang", "name": "Gaochang (Turfan)", "lat": 42.853, "lng": 89.529},
-  {"id": "nalanda", "name": "Nalanda", "lat": 25.136, "lng": 85.443},
-  {"id": "lhasa", "name": "Lhasa (Jokhang)", "lat": 29.653, "lng": 91.132},
-  {"id": "huangmei", "name": "Huangmei (Fifth Patriarch Temple)", "lat": 30.187, "lng": 115.937},
-  {"id": "caoxi", "name": "Caoxi (Nanhua Temple)", "lat": 24.65, "lng": 113.63},
-  {"id": "yangzhou", "name": "Yangzhou", "lat": 32.394, "lng": 119.413},
-  {"id": "nara", "name": "Nara (Toshodai-ji)", "lat": 34.6756, "lng": 135.7847},
-  {"id": "beijing", "name": "Beijing", "lat": 39.906, "lng": 116.391},
-  {"id": "mount-baizhang", "name": "Mount Baizhang", "lat": 28.71, "lng": 115.08},
-  {"id": "famen-temple", "name": "Famen Temple", "lat": 34.439, "lng": 107.905},
-  {"id": "guangzhou", "name": "Guangzhou", "lat": 23.13, "lng": 113.26},
-  {"id": "liao-shangjing", "name": "Shangjing (Liao capital)", "lat": 43.96, "lng": 119.39},
-  {"id": "quanzhou", "name": "Quanzhou (Qingjing Mosque)", "lat": 24.907, "lng": 118.594},
-  {"id": "jin-shangjing", "name": "Shangjing (Jin capital)", "lat": 45.48, "lng": 126.965},
-  {"id": "yinchuan", "name": "Yinchuan", "lat": 38.486, "lng": 106.232},
-  {"id": "meizhou", "name": "Meizhou Island", "lat": 25.08, "lng": 119.12},
-  {"id": "hangzhou", "name": "Hangzhou", "lat": 30.25, "lng": 120.167},
-  {"id": "ninghai", "name": "Ninghai (Muping)", "lat": 37.387, "lng": 121.6},
-  {"id": "goose-lake", "name": "Goose Lake Temple", "lat": 28.259, "lng": 117.814},
-  {"id": "dazu", "name": "Dazu Rock Carvings (Baodingshan)", "lat": 29.754, "lng": 105.794},
-  {"id": "zhangzhou", "name": "Zhangzhou", "lat": 24.51, "lng": 117.65},
-  {"id": "hindu-kush-camp", "name": "Genghis Khan's camp in the Hindu Kush", "lat": 35.1, "lng": 69.1},
-  {"id": "shangdu", "name": "Shangdu (Kaiping)", "lat": 42.36, "lng": 116.185},
-  {"id": "yingzhou", "name": "Yingzhou (Fuyang)", "lat": 32.89, "lng": 115.81},
-  {"id": "nanjing", "name": "Nanjing", "lat": 32.06, "lng": 118.8},
-  {"id": "galle", "name": "Galle", "lat": 6.033, "lng": 80.216},
-  {"id": "mount-wudang", "name": "Mount Wudang", "lat": 32.4, "lng": 111.0},
-  {"id": "temple-of-heaven", "name": "Temple of Heaven", "lat": 39.882, "lng": 116.4066},
-  {"id": "longchang", "name": "Longchang (Yangming Cave, Xiuwen)", "lat": 26.851, "lng": 106.607},
-  {"id": "qinghai-lake", "name": "Qinghai Lake", "lat": 37.0, "lng": 100.0},
-  {"id": "zhaoqing", "name": "Zhaoqing", "lat": 23.047, "lng": 112.465},
-  {"id": "yonghe-temple", "name": "Yonghe Temple", "lat": 39.947, "lng": 116.411},
-  {"id": "putuo-zongcheng", "name": "Putuo Zongcheng Temple", "lat": 41.01, "lng": 117.93},
-  {"id": "xiangyang", "name": "Xiangyang", "lat": 32.025, "lng": 112.142},
-  {"id": "jintian", "name": "Jintian", "lat": 23.59, "lng": 110.078},
-  {"id": "puyang", "name": "Diqiu, capital of Wei (Puyang)", "lat": 35.7, "lng": 115.02},
-  {"id": "kuang", "name": "Kuang (Changyuan)", "lat": 35.2, "lng": 114.67},
-  {"id": "chen", "name": "Chen (Huaiyang)", "lat": 33.73, "lng": 114.88},
-  {"id": "she", "name": "She (Ye County)", "lat": 33.62, "lng": 113.35},
-  {"id": "ying", "name": "Ying, capital of Chu", "lat": 30.406, "lng": 112.19},
-  {"id": "handan", "name": "Handan", "lat": 36.6, "lng": 114.49},
-  {"id": "lanling", "name": "Lanling", "lat": 34.74, "lng": 118.07},
-  {"id": "zhifu", "name": "Zhifu (Yantai)", "lat": 37.6, "lng": 121.39},
-  {"id": "kuaiji", "name": "Kuaiji (Shaoxing)", "lat": 29.967, "lng": 120.609},
-  {"id": "shaqiu", "name": "Shaqiu (Guangzong)", "lat": 37.07, "lng": 115.14},
-  {"id": "shingu", "name": "Shingu", "lat": 33.724, "lng": 135.992},
-  {"id": "samarkand", "name": "Samarkand", "lat": 39.655, "lng": 66.976},
-  {"id": "jieshi", "name": "Mount Jieshi", "lat": 39.71, "lng": 119.16},
-  {"id": "feng-county", "name": "Feng County", "lat": 34.69, "lng": 116.6},
-  {"id": "mount-qingcheng", "name": "Mount Qingcheng", "lat": 31.002, "lng": 103.605},
-  {"id": "ye", "name": "Ye", "lat": 36.275, "lng": 114.4},
-  {"id": "jingzhou", "name": "Jingzhou", "lat": 30.35, "lng": 112.21},
-  {"id": "kucha", "name": "Kucha", "lat": 41.721, "lng": 82.944},
-  {"id": "kashmir", "name": "Kashmir (Srinagar)", "lat": 34.09, "lng": 74.8},
-  {"id": "kashgar", "name": "Kashgar", "lat": 39.47, "lng": 75.99},
-  {"id": "wuwei", "name": "Liangzhou (Wuwei)", "lat": 37.928, "lng": 102.638},
-  {"id": "shanshan", "name": "Shanshan (Ruoqiang)", "lat": 39.02, "lng": 88.17},
-  {"id": "peshawar", "name": "Purushapura (Peshawar)", "lat": 34.014, "lng": 71.567},
-  {"id": "mathura", "name": "Mathura", "lat": 27.492, "lng": 77.673},
-  {"id": "kannauj", "name": "Kannauj", "lat": 27.031, "lng": 79.922},
-  {"id": "shravasti", "name": "Shravasti", "lat": 27.517, "lng": 82.05},
-  {"id": "kapilavastu", "name": "Kapilavastu (Tilaurakot)", "lat": 27.58, "lng": 83.08},
-  {"id": "lumbini", "name": "Lumbini", "lat": 27.469, "lng": 83.276},
-  {"id": "kushinagar", "name": "Kushinagar", "lat": 26.74, "lng": 83.889},
-  {"id": "vaishali", "name": "Vaishali", "lat": 25.99, "lng": 85.13},
-  {"id": "rajagriha", "name": "Rajagriha (Rajgir)", "lat": 25.03, "lng": 85.42},
-  {"id": "bodh-gaya", "name": "Bodh Gaya", "lat": 24.696, "lng": 84.991},
-  {"id": "sarnath", "name": "Sarnath", "lat": 25.376, "lng": 83.023},
-  {"id": "tamralipti", "name": "Tamralipti (Tamluk)", "lat": 22.3, "lng": 87.92},
-  {"id": "java", "name": "Java", "lat": -6.6, "lng": 107.0},
-  {"id": "kanchipuram", "name": "Kanchipuram", "lat": 12.835, "lng": 79.704},
-  {"id": "yuquan-temple", "name": "Yuquan Temple (Dangyang)", "lat": 30.79, "lng": 111.681},
-  {"id": "yumen-pass", "name": "Yumen Pass (Tang site)", "lat": 40.5, "lng": 95.8},
-  {"id": "hami", "name": "Yiwu (Hami)", "lat": 42.82, "lng": 93.51},
-  {"id": "suyab", "name": "Suyab", "lat": 42.8, "lng": 75.267},
-  {"id": "bamiyan", "name": "Bamiyan", "lat": 34.832, "lng": 67.827},
-  {"id": "prayagraj", "name": "Prayag (Prayagraj)", "lat": 25.43, "lng": 81.88},
-  {"id": "xinxing", "name": "Xinxing", "lat": 22.7, "lng": 112.23},
-  {"id": "dayu-ridge", "name": "Dayu Ridge (Meiling)", "lat": 25.33, "lng": 114.33},
-  {"id": "palembang", "name": "Srivijaya (Palembang)", "lat": -2.99, "lng": 104.76},
-  {"id": "sanya", "name": "Zhenzhou (Sanya)", "lat": 18.36, "lng": 109.17},
-  {"id": "guilin", "name": "Guilin", "lat": 25.28, "lng": 110.29},
-  {"id": "shaoguan", "name": "Shaozhou (Shaoguan)", "lat": 24.81, "lng": 113.6},
-  {"id": "okinawa", "name": "Okinawa", "lat": 26.483, "lng": 127.95},
-  {"id": "bonotsu", "name": "Akime (Bonotsu)", "lat": 31.309, "lng": 130.226},
-  {"id": "dazaifu", "name": "Dazaifu", "lat": 33.515, "lng": 130.515},
-  {"id": "sakya", "name": "Sakya Monastery", "lat": 28.905, "lng": 88.018},
-  {"id": "ctesiphon", "name": "Seleucia-Ctesiphon", "lat": 33.094, "lng": 44.581},
-  {"id": "chongyang-palace", "name": "Chongyang Palace (Liujiang)", "lat": 34.07, "lng": 108.4},
-  {"id": "laizhou", "name": "Laizhou", "lat": 37.177, "lng": 119.942},
-  {"id": "almaliq", "name": "Almaliq (Huocheng)", "lat": 44.24, "lng": 80.533},
-  {"id": "tongan", "name": "Tong'an", "lat": 24.73, "lng": 118.15},
-  {"id": "white-deer-grotto", "name": "White Deer Grotto Academy", "lat": 29.52, "lng": 116.037},
-  {"id": "mount-wuyi", "name": "Mount Wuyi", "lat": 27.629, "lng": 117.984},
-  {"id": "jianyang", "name": "Jianyang", "lat": 27.33, "lng": 118.12},
-  {"id": "nanchang", "name": "Nanchang", "lat": 28.683, "lng": 115.858},
-  {"id": "shaoxing", "name": "Shaoxing", "lat": 30.0, "lng": 120.58},
-  {"id": "nanning", "name": "Nanning", "lat": 22.817, "lng": 108.317},
-  {"id": "changle", "name": "Changle", "lat": 25.96, "lng": 119.52},
-  {"id": "malacca", "name": "Malacca", "lat": 2.194, "lng": 102.249},
-  {"id": "calicut", "name": "Calicut (Kozhikode)", "lat": 11.25, "lng": 75.77},
-  {"id": "hormuz", "name": "Hormuz", "lat": 27.06, "lng": 56.46},
-  {"id": "macau", "name": "Macau", "lat": 22.19, "lng": 113.54}
+  {
+    "id": "jerusalem",
+    "name": "Jerusalem",
+    "lat": 31.778,
+    "lng": 35.235
+  },
+  {
+    "id": "golgotha",
+    "name": "Golgotha (Church of the Holy Sepulchre)",
+    "lat": 31.7785,
+    "lng": 35.2296
+  },
+  {
+    "id": "gethsemane",
+    "name": "Gethsemane",
+    "lat": 31.7794,
+    "lng": 35.2397
+  },
+  {
+    "id": "mount-of-olives",
+    "name": "Mount of Olives",
+    "lat": 31.778,
+    "lng": 35.245
+  },
+  {
+    "id": "bethany",
+    "name": "Bethany",
+    "lat": 31.7714,
+    "lng": 35.2561
+  },
+  {
+    "id": "bethlehem",
+    "name": "Bethlehem",
+    "lat": 31.7043,
+    "lng": 35.2076
+  },
+  {
+    "id": "ein-karem",
+    "name": "Ein Karem",
+    "lat": 31.768,
+    "lng": 35.162
+  },
+  {
+    "id": "nazareth",
+    "name": "Nazareth",
+    "lat": 32.702,
+    "lng": 35.298
+  },
+  {
+    "id": "cana",
+    "name": "Cana (Kafr Kanna)",
+    "lat": 32.747,
+    "lng": 35.339
+  },
+  {
+    "id": "capernaum",
+    "name": "Capernaum",
+    "lat": 32.881,
+    "lng": 35.575
+  },
+  {
+    "id": "sea-of-galilee",
+    "name": "Sea of Galilee",
+    "lat": 32.82,
+    "lng": 35.59
+  },
+  {
+    "id": "galilee",
+    "name": "Galilee",
+    "lat": 32.85,
+    "lng": 35.45
+  },
+  {
+    "id": "mount-of-beatitudes",
+    "name": "Mount of Beatitudes",
+    "lat": 32.881,
+    "lng": 35.556
+  },
+  {
+    "id": "tabgha",
+    "name": "Tabgha",
+    "lat": 32.873,
+    "lng": 35.549
+  },
+  {
+    "id": "caesarea-philippi",
+    "name": "Caesarea Philippi",
+    "lat": 33.248,
+    "lng": 35.694
+  },
+  {
+    "id": "mount-tabor",
+    "name": "Mount Tabor",
+    "lat": 32.687,
+    "lng": 35.391
+  },
+  {
+    "id": "jacobs-well",
+    "name": "Jacob's Well, Sychar",
+    "lat": 32.2096,
+    "lng": 35.2853
+  },
+  {
+    "id": "jericho",
+    "name": "Jericho",
+    "lat": 31.871,
+    "lng": 35.444
+  },
+  {
+    "id": "jericho-road",
+    "name": "Road from Jerusalem to Jericho",
+    "lat": 31.82,
+    "lng": 35.36
+  },
+  {
+    "id": "bethany-beyond-the-jordan",
+    "name": "Bethany beyond the Jordan",
+    "lat": 31.837,
+    "lng": 35.55
+  },
+  {
+    "id": "mount-of-temptation",
+    "name": "Jebel Quruntul (Dok, Mount of Temptation)",
+    "lat": 31.875,
+    "lng": 35.431
+  },
+  {
+    "id": "emmaus",
+    "name": "Emmaus (Nicopolis)",
+    "lat": 31.839,
+    "lng": 34.989
+  },
+  {
+    "id": "machaerus",
+    "name": "Machaerus",
+    "lat": 31.567,
+    "lng": 35.624
+  },
+  {
+    "id": "gaza",
+    "name": "Gaza",
+    "lat": 31.504,
+    "lng": 34.464
+  },
+  {
+    "id": "gaza-road",
+    "name": "Road from Jerusalem to Gaza",
+    "lat": 31.62,
+    "lng": 34.85
+  },
+  {
+    "id": "caesarea",
+    "name": "Caesarea",
+    "lat": 32.5,
+    "lng": 34.892
+  },
+  {
+    "id": "damascus",
+    "name": "Damascus",
+    "lat": 33.511,
+    "lng": 36.306
+  },
+  {
+    "id": "antioch",
+    "name": "Antioch",
+    "lat": 36.2267,
+    "lng": 36.1717
+  },
+  {
+    "id": "haran",
+    "name": "Haran",
+    "lat": 36.865,
+    "lng": 39.031
+  },
+  {
+    "id": "babylon",
+    "name": "Babylon",
+    "lat": 32.543,
+    "lng": 44.421
+  },
+  {
+    "id": "nineveh",
+    "name": "Nineveh",
+    "lat": 36.359,
+    "lng": 43.153
+  },
+  {
+    "id": "chebar",
+    "name": "River Chebar, near Nippur",
+    "lat": 32.127,
+    "lng": 45.231
+  },
+  {
+    "id": "susa",
+    "name": "Susa",
+    "lat": 32.189,
+    "lng": 48.258
+  },
+  {
+    "id": "ararat",
+    "name": "Mount Ararat",
+    "lat": 39.702,
+    "lng": 44.298
+  },
+  {
+    "id": "dead-sea-plain",
+    "name": "South-eastern Dead Sea plain",
+    "lat": 31.254,
+    "lng": 35.534
+  },
+  {
+    "id": "hebron",
+    "name": "Hebron",
+    "lat": 31.5247,
+    "lng": 35.1107
+  },
+  {
+    "id": "beersheba",
+    "name": "Beersheba",
+    "lat": 31.245,
+    "lng": 34.841
+  },
+  {
+    "id": "bethel",
+    "name": "Bethel",
+    "lat": 31.93,
+    "lng": 35.239
+  },
+  {
+    "id": "penuel",
+    "name": "Penuel",
+    "lat": 32.186,
+    "lng": 35.687
+  },
+  {
+    "id": "goshen",
+    "name": "Goshen, eastern Nile Delta",
+    "lat": 30.8,
+    "lng": 31.834
+  },
+  {
+    "id": "memphis",
+    "name": "Memphis",
+    "lat": 29.849,
+    "lng": 31.255
+  },
+  {
+    "id": "red-sea-crossing",
+    "name": "Gulf of Suez, northern end",
+    "lat": 29.95,
+    "lng": 32.56
+  },
+  {
+    "id": "mount-sinai",
+    "name": "Mount Sinai (Jebel Musa)",
+    "lat": 28.539,
+    "lng": 33.975
+  },
+  {
+    "id": "desert-of-sin",
+    "name": "Desert of Sin",
+    "lat": 28.95,
+    "lng": 33.2
+  },
+  {
+    "id": "kadesh",
+    "name": "Kadesh-barnea",
+    "lat": 30.648,
+    "lng": 34.422
+  },
+  {
+    "id": "arabah",
+    "name": "Arabah, near Punon",
+    "lat": 30.627,
+    "lng": 35.492
+  },
+  {
+    "id": "plains-of-moab",
+    "name": "Plains of Moab",
+    "lat": 31.84,
+    "lng": 35.65
+  },
+  {
+    "id": "mount-nebo",
+    "name": "Mount Nebo",
+    "lat": 31.768,
+    "lng": 35.725
+  },
+  {
+    "id": "jordan-crossing",
+    "name": "River Jordan near Jericho",
+    "lat": 31.84,
+    "lng": 35.53
+  },
+  {
+    "id": "shechem",
+    "name": "Shechem",
+    "lat": 32.2137,
+    "lng": 35.282
+  },
+  {
+    "id": "hazor",
+    "name": "Hazor",
+    "lat": 33.017,
+    "lng": 35.568
+  },
+  {
+    "id": "jezreel-valley",
+    "name": "Spring of Harod, Jezreel Valley",
+    "lat": 32.55,
+    "lng": 35.357
+  },
+  {
+    "id": "gilead",
+    "name": "Gilead",
+    "lat": 32.25,
+    "lng": 35.8
+  },
+  {
+    "id": "shiloh",
+    "name": "Shiloh",
+    "lat": 32.0556,
+    "lng": 35.2896
+  },
+  {
+    "id": "aphek",
+    "name": "Aphek",
+    "lat": 32.105,
+    "lng": 34.93
+  },
+  {
+    "id": "gibeah",
+    "name": "Gibeah",
+    "lat": 31.823,
+    "lng": 35.231
+  },
+  {
+    "id": "valley-of-elah",
+    "name": "Valley of Elah",
+    "lat": 31.69,
+    "lng": 34.963
+  },
+  {
+    "id": "mount-gilboa",
+    "name": "Mount Gilboa",
+    "lat": 32.45,
+    "lng": 35.42
+  },
+  {
+    "id": "dan",
+    "name": "Dan",
+    "lat": 33.249,
+    "lng": 35.652
+  },
+  {
+    "id": "samaria",
+    "name": "Samaria",
+    "lat": 32.276,
+    "lng": 35.19
+  },
+  {
+    "id": "mount-carmel",
+    "name": "Mount Carmel",
+    "lat": 32.673,
+    "lng": 35.088
+  },
+  {
+    "id": "jezreel",
+    "name": "Jezreel",
+    "lat": 32.557,
+    "lng": 35.328
+  },
+  {
+    "id": "anathoth",
+    "name": "Anathoth",
+    "lat": 31.81,
+    "lng": 35.265
+  },
+  {
+    "id": "mizpah",
+    "name": "Mizpah",
+    "lat": 31.885,
+    "lng": 35.216
+  },
+  {
+    "id": "dothan",
+    "name": "Dothan",
+    "lat": 32.413,
+    "lng": 35.24
+  },
+  {
+    "id": "modein",
+    "name": "Modein",
+    "lat": 31.908,
+    "lng": 35.008
+  },
+  {
+    "id": "adullam",
+    "name": "Adullam",
+    "lat": 31.65,
+    "lng": 35.0
+  },
+  {
+    "id": "beth-zur",
+    "name": "Beth-zur",
+    "lat": 31.589,
+    "lng": 35.099
+  },
+  {
+    "id": "alexandria",
+    "name": "Alexandria",
+    "lat": 31.2,
+    "lng": 29.9
+  },
+  {
+    "id": "pella",
+    "name": "Pella, Macedonia",
+    "lat": 40.76,
+    "lng": 22.52
+  },
+  {
+    "id": "issus",
+    "name": "Issus",
+    "lat": 36.854,
+    "lng": 36.157
+  },
+  {
+    "id": "corinth",
+    "name": "Corinth",
+    "lat": 37.906,
+    "lng": 22.879
+  },
+  {
+    "id": "athens",
+    "name": "Athens",
+    "lat": 37.972,
+    "lng": 23.726
+  },
+  {
+    "id": "thessalonica",
+    "name": "Thessalonica",
+    "lat": 40.64,
+    "lng": 22.944
+  },
+  {
+    "id": "philippi",
+    "name": "Philippi",
+    "lat": 41.012,
+    "lng": 24.286
+  },
+  {
+    "id": "troas",
+    "name": "Troas",
+    "lat": 39.752,
+    "lng": 26.159
+  },
+  {
+    "id": "patmos",
+    "name": "Patmos",
+    "lat": 37.309,
+    "lng": 26.548
+  },
+  {
+    "id": "ephesus",
+    "name": "Ephesus",
+    "lat": 37.941,
+    "lng": 27.342
+  },
+  {
+    "id": "miletus",
+    "name": "Miletus",
+    "lat": 37.53,
+    "lng": 27.278
+  },
+  {
+    "id": "pisidian-antioch",
+    "name": "Antioch in Pisidia",
+    "lat": 38.306,
+    "lng": 31.189
+  },
+  {
+    "id": "iconium",
+    "name": "Iconium",
+    "lat": 37.872,
+    "lng": 32.493
+  },
+  {
+    "id": "lystra",
+    "name": "Lystra",
+    "lat": 37.602,
+    "lng": 32.338
+  },
+  {
+    "id": "derbe",
+    "name": "Derbe",
+    "lat": 37.35,
+    "lng": 33.36
+  },
+  {
+    "id": "perga",
+    "name": "Perga",
+    "lat": 36.961,
+    "lng": 30.854
+  },
+  {
+    "id": "salamis",
+    "name": "Salamis, Cyprus",
+    "lat": 35.185,
+    "lng": 33.903
+  },
+  {
+    "id": "paphos",
+    "name": "Paphos, Cyprus",
+    "lat": 34.757,
+    "lng": 32.407
+  },
+  {
+    "id": "myra",
+    "name": "Myra",
+    "lat": 36.259,
+    "lng": 29.985
+  },
+  {
+    "id": "fair-havens",
+    "name": "Fair Havens, Crete",
+    "lat": 34.93,
+    "lng": 24.8
+  },
+  {
+    "id": "malta",
+    "name": "Malta",
+    "lat": 35.95,
+    "lng": 14.4
+  },
+  {
+    "id": "rome",
+    "name": "Rome",
+    "lat": 41.892,
+    "lng": 12.485
+  },
+  {
+    "id": "ur",
+    "name": "Ur (Tell el-Muqayyar)",
+    "lat": 30.9617,
+    "lng": 46.1051
+  },
+  {
+    "id": "gerar",
+    "name": "Gerar (Tel Haror)",
+    "lat": 31.382,
+    "lng": 34.607
+  },
+  {
+    "id": "mahanaim",
+    "name": "Mahanaim (Tulul adh-Dhahab)",
+    "lat": 32.186,
+    "lng": 35.69
+  },
+  {
+    "id": "succoth",
+    "name": "Succoth (Tell Deir Alla)",
+    "lat": 32.196,
+    "lng": 35.621
+  },
+  {
+    "id": "midian",
+    "name": "Midian",
+    "lat": 28.48,
+    "lng": 35.02
+  },
+  {
+    "id": "marah",
+    "name": "Marah (Ain Hawarah)",
+    "lat": 29.35,
+    "lng": 32.92
+  },
+  {
+    "id": "elim",
+    "name": "Elim (Wadi Gharandel)",
+    "lat": 29.2547,
+    "lng": 32.9158
+  },
+  {
+    "id": "rephidim",
+    "name": "Rephidim (Wadi Feiran)",
+    "lat": 28.7125,
+    "lng": 33.6119
+  },
+  {
+    "id": "mount-hor",
+    "name": "Mount Hor (Jebel Harun)",
+    "lat": 30.317,
+    "lng": 35.407
+  },
+  {
+    "id": "gilgal",
+    "name": "Gilgal, near Jericho",
+    "lat": 31.882,
+    "lng": 35.46
+  },
+  {
+    "id": "ai",
+    "name": "Ai (et-Tell)",
+    "lat": 31.917,
+    "lng": 35.261
+  },
+  {
+    "id": "gibeon",
+    "name": "Gibeon",
+    "lat": 31.8475,
+    "lng": 35.1864
+  },
+  {
+    "id": "lachish",
+    "name": "Lachish",
+    "lat": 31.565,
+    "lng": 34.8489
+  },
+  {
+    "id": "timnath-serah",
+    "name": "Timnath-serah (Khirbet Tibnah)",
+    "lat": 32.0081,
+    "lng": 35.1073
+  },
+  {
+    "id": "moab",
+    "name": "Moab",
+    "lat": 31.5,
+    "lng": 35.78
+  },
+  {
+    "id": "ramah",
+    "name": "Ramah (er-Ram)",
+    "lat": 31.854,
+    "lng": 35.232
+  },
+  {
+    "id": "nob",
+    "name": "Nob (Mount Scopus)",
+    "lat": 31.793,
+    "lng": 35.244
+  },
+  {
+    "id": "gath",
+    "name": "Gath",
+    "lat": 31.7,
+    "lng": 34.847
+  },
+  {
+    "id": "keilah",
+    "name": "Keilah",
+    "lat": 31.6161,
+    "lng": 35.0031
+  },
+  {
+    "id": "ziph",
+    "name": "Ziph",
+    "lat": 31.477,
+    "lng": 35.13
+  },
+  {
+    "id": "en-gedi",
+    "name": "En-gedi",
+    "lat": 31.461,
+    "lng": 35.392
+  },
+  {
+    "id": "maon",
+    "name": "Maon",
+    "lat": 31.409,
+    "lng": 35.134
+  },
+  {
+    "id": "ziklag",
+    "name": "Ziklag (Tel Sera)",
+    "lat": 31.391,
+    "lng": 34.679
+  },
+  {
+    "id": "cherith",
+    "name": "Wadi Cherith",
+    "lat": 32.38,
+    "lng": 35.6
+  },
+  {
+    "id": "zarephath",
+    "name": "Zarephath",
+    "lat": 33.4575,
+    "lng": 35.2958
+  },
+  {
+    "id": "abel-meholah",
+    "name": "Abel-meholah",
+    "lat": 32.37,
+    "lng": 35.55
+  },
+  {
+    "id": "shunem",
+    "name": "Shunem",
+    "lat": 32.606,
+    "lng": 35.334
+  },
+  {
+    "id": "gath-hepher",
+    "name": "Gath-hepher",
+    "lat": 32.7417,
+    "lng": 35.325
+  },
+  {
+    "id": "joppa",
+    "name": "Joppa",
+    "lat": 32.053,
+    "lng": 34.751
+  },
+  {
+    "id": "tahpanhes",
+    "name": "Tahpanhes",
+    "lat": 30.8606,
+    "lng": 32.1714
+  },
+  {
+    "id": "lydda",
+    "name": "Lydda",
+    "lat": 31.9519,
+    "lng": 34.8881
+  },
+  {
+    "id": "azotus",
+    "name": "Azotus (Ashdod)",
+    "lat": 31.753,
+    "lng": 34.661
+  },
+  {
+    "id": "antipatris",
+    "name": "Antipatris",
+    "lat": 32.105,
+    "lng": 34.9304
+  },
+  {
+    "id": "ptolemais",
+    "name": "Ptolemais (Acre)",
+    "lat": 32.921,
+    "lng": 35.069
+  },
+  {
+    "id": "tyre",
+    "name": "Tyre",
+    "lat": 33.271,
+    "lng": 35.196
+  },
+  {
+    "id": "sidon",
+    "name": "Sidon",
+    "lat": 33.563,
+    "lng": 35.369
+  },
+  {
+    "id": "beirut",
+    "name": "Beirut (Berytus)",
+    "lat": 33.897,
+    "lng": 35.505
+  },
+  {
+    "id": "arabia",
+    "name": "Arabia (Petra)",
+    "lat": 30.329,
+    "lng": 35.444
+  },
+  {
+    "id": "seleucia",
+    "name": "Seleucia Pieria",
+    "lat": 36.1239,
+    "lng": 35.9219
+  },
+  {
+    "id": "tarsus",
+    "name": "Tarsus",
+    "lat": 36.917,
+    "lng": 34.892
+  },
+  {
+    "id": "attalia",
+    "name": "Attalia",
+    "lat": 36.884,
+    "lng": 30.704
+  },
+  {
+    "id": "patara",
+    "name": "Patara",
+    "lat": 36.26,
+    "lng": 29.314
+  },
+  {
+    "id": "cnidus",
+    "name": "Cnidus",
+    "lat": 36.6858,
+    "lng": 27.375
+  },
+  {
+    "id": "rhodes",
+    "name": "Rhodes",
+    "lat": 36.444,
+    "lng": 28.227
+  },
+  {
+    "id": "cos",
+    "name": "Cos",
+    "lat": 36.893,
+    "lng": 27.288
+  },
+  {
+    "id": "samos",
+    "name": "Samos",
+    "lat": 37.69,
+    "lng": 26.943
+  },
+  {
+    "id": "chios",
+    "name": "Chios",
+    "lat": 38.368,
+    "lng": 26.136
+  },
+  {
+    "id": "mitylene",
+    "name": "Mitylene",
+    "lat": 39.108,
+    "lng": 26.555
+  },
+  {
+    "id": "assos",
+    "name": "Assos",
+    "lat": 39.4906,
+    "lng": 26.3367
+  },
+  {
+    "id": "hierapolis",
+    "name": "Hierapolis, Phrygia",
+    "lat": 37.925,
+    "lng": 29.1258
+  },
+  {
+    "id": "edessa",
+    "name": "Edessa",
+    "lat": 37.159,
+    "lng": 38.796
+  },
+  {
+    "id": "sinope",
+    "name": "Sinope",
+    "lat": 42.026,
+    "lng": 35.151
+  },
+  {
+    "id": "nicaea",
+    "name": "Nicaea",
+    "lat": 40.429,
+    "lng": 29.721
+  },
+  {
+    "id": "nicomedia",
+    "name": "Nicomedia",
+    "lat": 40.765,
+    "lng": 29.92
+  },
+  {
+    "id": "byzantium",
+    "name": "Byzantium",
+    "lat": 41.013,
+    "lng": 28.984
+  },
+  {
+    "id": "perinthus",
+    "name": "Perinthus",
+    "lat": 40.9713,
+    "lng": 27.9529
+  },
+  {
+    "id": "samothrace",
+    "name": "Samothrace",
+    "lat": 40.501,
+    "lng": 25.53
+  },
+  {
+    "id": "neapolis",
+    "name": "Neapolis (Kavala)",
+    "lat": 40.935,
+    "lng": 24.413
+  },
+  {
+    "id": "amphipolis",
+    "name": "Amphipolis",
+    "lat": 40.8183,
+    "lng": 23.84
+  },
+  {
+    "id": "apollonia",
+    "name": "Apollonia",
+    "lat": 40.6237,
+    "lng": 23.4697
+  },
+  {
+    "id": "beroea",
+    "name": "Beroea",
+    "lat": 40.523,
+    "lng": 22.202
+  },
+  {
+    "id": "cenchreae",
+    "name": "Cenchreae",
+    "lat": 37.885,
+    "lng": 22.988
+  },
+  {
+    "id": "patras",
+    "name": "Patras",
+    "lat": 38.246,
+    "lng": 21.735
+  },
+  {
+    "id": "nicopolis",
+    "name": "Nicopolis, Epirus",
+    "lat": 39.0083,
+    "lng": 20.7336
+  },
+  {
+    "id": "crete",
+    "name": "Crete (Gortyn)",
+    "lat": 35.0631,
+    "lng": 24.9469
+  },
+  {
+    "id": "syracuse",
+    "name": "Syracuse",
+    "lat": 37.06,
+    "lng": 15.293
+  },
+  {
+    "id": "rhegium",
+    "name": "Rhegium",
+    "lat": 38.111,
+    "lng": 15.647
+  },
+  {
+    "id": "puteoli",
+    "name": "Puteoli",
+    "lat": 40.826,
+    "lng": 14.122
+  },
+  {
+    "id": "forum-of-appius",
+    "name": "Forum of Appius",
+    "lat": 41.467,
+    "lng": 12.99
+  },
+  {
+    "id": "three-taverns",
+    "name": "Three Taverns",
+    "lat": 41.565,
+    "lng": 12.86
+  },
+  {
+    "id": "tarragona",
+    "name": "Tarragona (Tarraco)",
+    "lat": 41.115,
+    "lng": 1.256
+  },
+  {
+    "id": "zaragoza",
+    "name": "Zaragoza",
+    "lat": 41.657,
+    "lng": -0.878
+  },
+  {
+    "id": "iria-flavia",
+    "name": "Iria Flavia (Padrón)",
+    "lat": 42.747,
+    "lng": -8.66
+  },
+  {
+    "id": "santiago-de-compostela",
+    "name": "Santiago de Compostela",
+    "lat": 42.8806,
+    "lng": -8.5446
+  },
+  {
+    "id": "marseille",
+    "name": "Marseille",
+    "lat": 43.296,
+    "lng": 5.37
+  },
+  {
+    "id": "sainte-baume",
+    "name": "Sainte-Baume",
+    "lat": 43.327,
+    "lng": 5.765
+  },
+  {
+    "id": "britain",
+    "name": "Britain (London)",
+    "lat": 51.512,
+    "lng": -0.09
+  },
+  {
+    "id": "mauretania",
+    "name": "Mauretania (Caesarea, now Cherchell)",
+    "lat": 36.608,
+    "lng": 2.19
+  },
+  {
+    "id": "cyrene",
+    "name": "Cyrene",
+    "lat": 32.825,
+    "lng": 21.8581
+  },
+  {
+    "id": "ostrakine",
+    "name": "Ostrakine",
+    "lat": 31.1216,
+    "lng": 33.4244
+  },
+  {
+    "id": "ethiopia",
+    "name": "Ethiopia (Aksum)",
+    "lat": 14.13,
+    "lng": 38.72
+  },
+  {
+    "id": "scythia",
+    "name": "Scythia",
+    "lat": 46.8,
+    "lng": 33.4
+  },
+  {
+    "id": "chersonesus",
+    "name": "Chersonesus, Crimea",
+    "lat": 44.6117,
+    "lng": 33.4933
+  },
+  {
+    "id": "kyiv",
+    "name": "Kyiv",
+    "lat": 50.45,
+    "lng": 30.523
+  },
+  {
+    "id": "novgorod",
+    "name": "Novgorod",
+    "lat": 58.521,
+    "lng": 31.275
+  },
+  {
+    "id": "gonio",
+    "name": "Gonio, Georgia",
+    "lat": 41.5731,
+    "lng": 41.5736
+  },
+  {
+    "id": "albanopolis",
+    "name": "Albanopolis (monastery of Saint Bartholomew)",
+    "lat": 38.1499,
+    "lng": 44.2129
+  },
+  {
+    "id": "monastery-of-saint-thaddeus",
+    "name": "Monastery of Saint Thaddeus, Artaz",
+    "lat": 39.0922,
+    "lng": 44.5444
+  },
+  {
+    "id": "persia",
+    "name": "Persia (Persepolis)",
+    "lat": 29.935,
+    "lng": 52.891
+  },
+  {
+    "id": "parthia",
+    "name": "Parthia (Hecatompylos)",
+    "lat": 35.9511,
+    "lng": 54.1128
+  },
+  {
+    "id": "taxila",
+    "name": "Taxila",
+    "lat": 33.7458,
+    "lng": 72.7875
+  },
+  {
+    "id": "western-india",
+    "name": "Western India",
+    "lat": 19.24,
+    "lng": 73.13
+  },
+  {
+    "id": "muziris",
+    "name": "Muziris (Pattanam)",
+    "lat": 10.1565,
+    "lng": 76.209
+  },
+  {
+    "id": "mylapore",
+    "name": "Mylapore (Saint Thomas Mount)",
+    "lat": 13.0078,
+    "lng": 80.1925
+  },
+  {
+    "id": "yinxu",
+    "name": "Yinxu (Anyang)",
+    "lat": 36.126,
+    "lng": 114.313
+  },
+  {
+    "id": "erlitou",
+    "name": "Erlitou",
+    "lat": 34.693,
+    "lng": 112.69
+  },
+  {
+    "id": "zhengzhou",
+    "name": "Zhengzhou Shang City",
+    "lat": 34.745,
+    "lng": 113.683
+  },
+  {
+    "id": "sanxingdui",
+    "name": "Sanxingdui",
+    "lat": 30.993,
+    "lng": 104.2
+  },
+  {
+    "id": "youli",
+    "name": "Youli (Tangyin)",
+    "lat": 35.955,
+    "lng": 114.349
+  },
+  {
+    "id": "muye",
+    "name": "Muye (near Xinxiang)",
+    "lat": 35.316,
+    "lng": 113.896
+  },
+  {
+    "id": "fenghao",
+    "name": "Feng and Hao (Fenghao)",
+    "lat": 34.205,
+    "lng": 108.714
+  },
+  {
+    "id": "zhouyuan",
+    "name": "Zhouyuan (Qishan)",
+    "lat": 34.49,
+    "lng": 107.841
+  },
+  {
+    "id": "luoyang",
+    "name": "Luoyang",
+    "lat": 34.669,
+    "lng": 112.442
+  },
+  {
+    "id": "han-luoyang",
+    "name": "Luoyang (Han and Wei city)",
+    "lat": 34.72,
+    "lng": 112.618
+  },
+  {
+    "id": "white-horse-temple",
+    "name": "White Horse Temple",
+    "lat": 34.7243,
+    "lng": 112.5993
+  },
+  {
+    "id": "hangu-pass",
+    "name": "Hangu Pass",
+    "lat": 34.64,
+    "lng": 110.92
+  },
+  {
+    "id": "louguantai",
+    "name": "Louguantai",
+    "lat": 34.046,
+    "lng": 108.265
+  },
+  {
+    "id": "qufu",
+    "name": "Qufu",
+    "lat": 35.596,
+    "lng": 116.991
+  },
+  {
+    "id": "zoucheng",
+    "name": "Zou (Zoucheng)",
+    "lat": 35.4,
+    "lng": 116.97
+  },
+  {
+    "id": "suizhou",
+    "name": "Suizhou (tomb of Marquis Yi)",
+    "lat": 31.731,
+    "lng": 113.345
+  },
+  {
+    "id": "xianyang",
+    "name": "Xianyang (Qin palaces)",
+    "lat": 34.414,
+    "lng": 108.858
+  },
+  {
+    "id": "qin-mausoleum",
+    "name": "Tomb of the First Emperor",
+    "lat": 34.3814,
+    "lng": 109.2539
+  },
+  {
+    "id": "shangqiu",
+    "name": "Shangqiu",
+    "lat": 34.414,
+    "lng": 115.656
+  },
+  {
+    "id": "kaifeng",
+    "name": "Kaifeng",
+    "lat": 34.795,
+    "lng": 114.345
+  },
+  {
+    "id": "guodian",
+    "name": "Guodian (Jishan tombs, Jingmen)",
+    "lat": 30.518,
+    "lng": 112.184
+  },
+  {
+    "id": "linzi",
+    "name": "Linzi",
+    "lat": 36.89,
+    "lng": 118.338
+  },
+  {
+    "id": "mount-tai",
+    "name": "Mount Tai",
+    "lat": 36.256,
+    "lng": 117.106
+  },
+  {
+    "id": "langya",
+    "name": "Langya",
+    "lat": 35.649,
+    "lng": 119.902
+  },
+  {
+    "id": "han-changan",
+    "name": "Chang'an (Han city)",
+    "lat": 34.306,
+    "lng": 108.857
+  },
+  {
+    "id": "changan",
+    "name": "Chang'an (Xi'an)",
+    "lat": 34.267,
+    "lng": 108.95
+  },
+  {
+    "id": "changsha",
+    "name": "Changsha",
+    "lat": 28.209,
+    "lng": 113.022
+  },
+  {
+    "id": "ganquan",
+    "name": "Ganquan Palace",
+    "lat": 34.97,
+    "lng": 108.55
+  },
+  {
+    "id": "fenyin",
+    "name": "Fenyin (Wanrong)",
+    "lat": 35.41,
+    "lng": 110.84
+  },
+  {
+    "id": "fergana",
+    "name": "Fergana Valley",
+    "lat": 40.9,
+    "lng": 71.758
+  },
+  {
+    "id": "bactra",
+    "name": "Bactra (Balkh)",
+    "lat": 36.758,
+    "lng": 66.898
+  },
+  {
+    "id": "pengcheng",
+    "name": "Pengcheng (Xuzhou)",
+    "lat": 34.265,
+    "lng": 117.189
+  },
+  {
+    "id": "mount-heming",
+    "name": "Mount Heming",
+    "lat": 30.638,
+    "lng": 103.403
+  },
+  {
+    "id": "luyi",
+    "name": "Luyi (Laozi's birthplace)",
+    "lat": 33.86,
+    "lng": 115.48
+  },
+  {
+    "id": "julu",
+    "name": "Julu",
+    "lat": 37.22,
+    "lng": 115.03
+  },
+  {
+    "id": "hanzhong",
+    "name": "Hanzhong",
+    "lat": 33.067,
+    "lng": 107.023
+  },
+  {
+    "id": "chengdu",
+    "name": "Chengdu",
+    "lat": 30.66,
+    "lng": 104.063
+  },
+  {
+    "id": "jiankang",
+    "name": "Jiankang (Nanjing)",
+    "lat": 32.058,
+    "lng": 118.79
+  },
+  {
+    "id": "khotan",
+    "name": "Khotan",
+    "lat": 37.114,
+    "lng": 79.922
+  },
+  {
+    "id": "xiangguo",
+    "name": "Xiangguo (Xingtai)",
+    "lat": 37.066,
+    "lng": 114.494
+  },
+  {
+    "id": "mount-mao",
+    "name": "Mount Mao",
+    "lat": 31.79,
+    "lng": 119.31
+  },
+  {
+    "id": "mogao-caves",
+    "name": "Mogao Caves",
+    "lat": 40.037,
+    "lng": 94.804
+  },
+  {
+    "id": "dunhuang",
+    "name": "Dunhuang",
+    "lat": 40.142,
+    "lng": 94.662
+  },
+  {
+    "id": "pataliputra",
+    "name": "Pataliputra (Patna)",
+    "lat": 25.611,
+    "lng": 85.144
+  },
+  {
+    "id": "anuradhapura",
+    "name": "Anuradhapura",
+    "lat": 8.35,
+    "lng": 80.396
+  },
+  {
+    "id": "mount-lao",
+    "name": "Mount Lao",
+    "lat": 36.192,
+    "lng": 120.592
+  },
+  {
+    "id": "mount-lu",
+    "name": "Mount Lu (Donglin Temple)",
+    "lat": 29.601,
+    "lng": 115.944
+  },
+  {
+    "id": "pingcheng",
+    "name": "Pingcheng (Datong)",
+    "lat": 40.09,
+    "lng": 113.3
+  },
+  {
+    "id": "yungang",
+    "name": "Yungang Caves",
+    "lat": 40.11,
+    "lng": 113.132
+  },
+  {
+    "id": "longmen",
+    "name": "Longmen Caves",
+    "lat": 34.555,
+    "lng": 112.47
+  },
+  {
+    "id": "shaolin",
+    "name": "Shaolin Temple",
+    "lat": 34.508,
+    "lng": 112.935
+  },
+  {
+    "id": "mount-song",
+    "name": "Mount Song",
+    "lat": 34.485,
+    "lng": 112.96
+  },
+  {
+    "id": "mount-tiantai",
+    "name": "Mount Tiantai (Guoqing Temple)",
+    "lat": 29.17,
+    "lng": 121.04
+  },
+  {
+    "id": "gaochang",
+    "name": "Gaochang (Turfan)",
+    "lat": 42.853,
+    "lng": 89.529
+  },
+  {
+    "id": "nalanda",
+    "name": "Nalanda",
+    "lat": 25.136,
+    "lng": 85.443
+  },
+  {
+    "id": "lhasa",
+    "name": "Lhasa (Jokhang)",
+    "lat": 29.653,
+    "lng": 91.132
+  },
+  {
+    "id": "huangmei",
+    "name": "Huangmei (Fifth Patriarch Temple)",
+    "lat": 30.187,
+    "lng": 115.937
+  },
+  {
+    "id": "caoxi",
+    "name": "Caoxi (Nanhua Temple)",
+    "lat": 24.65,
+    "lng": 113.63
+  },
+  {
+    "id": "yangzhou",
+    "name": "Yangzhou",
+    "lat": 32.394,
+    "lng": 119.413
+  },
+  {
+    "id": "nara",
+    "name": "Nara (Toshodai-ji)",
+    "lat": 34.6756,
+    "lng": 135.7847
+  },
+  {
+    "id": "beijing",
+    "name": "Beijing",
+    "lat": 39.906,
+    "lng": 116.391
+  },
+  {
+    "id": "mount-baizhang",
+    "name": "Mount Baizhang",
+    "lat": 28.71,
+    "lng": 115.08
+  },
+  {
+    "id": "famen-temple",
+    "name": "Famen Temple",
+    "lat": 34.439,
+    "lng": 107.905
+  },
+  {
+    "id": "guangzhou",
+    "name": "Guangzhou",
+    "lat": 23.13,
+    "lng": 113.26
+  },
+  {
+    "id": "liao-shangjing",
+    "name": "Shangjing (Liao capital)",
+    "lat": 43.96,
+    "lng": 119.39
+  },
+  {
+    "id": "quanzhou",
+    "name": "Quanzhou (Qingjing Mosque)",
+    "lat": 24.907,
+    "lng": 118.594
+  },
+  {
+    "id": "jin-shangjing",
+    "name": "Shangjing (Jin capital)",
+    "lat": 45.48,
+    "lng": 126.965
+  },
+  {
+    "id": "yinchuan",
+    "name": "Yinchuan",
+    "lat": 38.486,
+    "lng": 106.232
+  },
+  {
+    "id": "meizhou",
+    "name": "Meizhou Island",
+    "lat": 25.08,
+    "lng": 119.12
+  },
+  {
+    "id": "hangzhou",
+    "name": "Hangzhou",
+    "lat": 30.25,
+    "lng": 120.167
+  },
+  {
+    "id": "ninghai",
+    "name": "Ninghai (Muping)",
+    "lat": 37.387,
+    "lng": 121.6
+  },
+  {
+    "id": "goose-lake",
+    "name": "Goose Lake Temple",
+    "lat": 28.259,
+    "lng": 117.814
+  },
+  {
+    "id": "dazu",
+    "name": "Dazu Rock Carvings (Baodingshan)",
+    "lat": 29.754,
+    "lng": 105.794
+  },
+  {
+    "id": "zhangzhou",
+    "name": "Zhangzhou",
+    "lat": 24.51,
+    "lng": 117.65
+  },
+  {
+    "id": "hindu-kush-camp",
+    "name": "Genghis Khan's camp in the Hindu Kush",
+    "lat": 35.1,
+    "lng": 69.1
+  },
+  {
+    "id": "shangdu",
+    "name": "Shangdu (Kaiping)",
+    "lat": 42.36,
+    "lng": 116.185
+  },
+  {
+    "id": "yingzhou",
+    "name": "Yingzhou (Fuyang)",
+    "lat": 32.89,
+    "lng": 115.81
+  },
+  {
+    "id": "nanjing",
+    "name": "Nanjing",
+    "lat": 32.06,
+    "lng": 118.8
+  },
+  {
+    "id": "galle",
+    "name": "Galle",
+    "lat": 6.033,
+    "lng": 80.216
+  },
+  {
+    "id": "mount-wudang",
+    "name": "Mount Wudang",
+    "lat": 32.4,
+    "lng": 111.0
+  },
+  {
+    "id": "temple-of-heaven",
+    "name": "Temple of Heaven",
+    "lat": 39.882,
+    "lng": 116.4066
+  },
+  {
+    "id": "longchang",
+    "name": "Longchang (Yangming Cave, Xiuwen)",
+    "lat": 26.851,
+    "lng": 106.607
+  },
+  {
+    "id": "qinghai-lake",
+    "name": "Qinghai Lake",
+    "lat": 37.0,
+    "lng": 100.0
+  },
+  {
+    "id": "zhaoqing",
+    "name": "Zhaoqing",
+    "lat": 23.047,
+    "lng": 112.465
+  },
+  {
+    "id": "yonghe-temple",
+    "name": "Yonghe Temple",
+    "lat": 39.947,
+    "lng": 116.411
+  },
+  {
+    "id": "putuo-zongcheng",
+    "name": "Putuo Zongcheng Temple",
+    "lat": 41.01,
+    "lng": 117.93
+  },
+  {
+    "id": "xiangyang",
+    "name": "Xiangyang",
+    "lat": 32.025,
+    "lng": 112.142
+  },
+  {
+    "id": "jintian",
+    "name": "Jintian",
+    "lat": 23.59,
+    "lng": 110.078
+  },
+  {
+    "id": "puyang",
+    "name": "Diqiu, capital of Wei (Puyang)",
+    "lat": 35.7,
+    "lng": 115.02
+  },
+  {
+    "id": "kuang",
+    "name": "Kuang (Changyuan)",
+    "lat": 35.2,
+    "lng": 114.67
+  },
+  {
+    "id": "chen",
+    "name": "Chen (Huaiyang)",
+    "lat": 33.73,
+    "lng": 114.88
+  },
+  {
+    "id": "she",
+    "name": "She (Ye County)",
+    "lat": 33.62,
+    "lng": 113.35
+  },
+  {
+    "id": "ying",
+    "name": "Ying, capital of Chu",
+    "lat": 30.406,
+    "lng": 112.19
+  },
+  {
+    "id": "handan",
+    "name": "Handan",
+    "lat": 36.6,
+    "lng": 114.49
+  },
+  {
+    "id": "lanling",
+    "name": "Lanling",
+    "lat": 34.74,
+    "lng": 118.07
+  },
+  {
+    "id": "zhifu",
+    "name": "Zhifu (Yantai)",
+    "lat": 37.6,
+    "lng": 121.39
+  },
+  {
+    "id": "kuaiji",
+    "name": "Kuaiji (Shaoxing)",
+    "lat": 29.967,
+    "lng": 120.609
+  },
+  {
+    "id": "shaqiu",
+    "name": "Shaqiu (Guangzong)",
+    "lat": 37.07,
+    "lng": 115.14
+  },
+  {
+    "id": "shingu",
+    "name": "Shingu",
+    "lat": 33.724,
+    "lng": 135.992
+  },
+  {
+    "id": "samarkand",
+    "name": "Samarkand",
+    "lat": 39.655,
+    "lng": 66.976
+  },
+  {
+    "id": "jieshi",
+    "name": "Mount Jieshi",
+    "lat": 39.71,
+    "lng": 119.16
+  },
+  {
+    "id": "feng-county",
+    "name": "Feng County",
+    "lat": 34.69,
+    "lng": 116.6
+  },
+  {
+    "id": "mount-qingcheng",
+    "name": "Mount Qingcheng",
+    "lat": 31.002,
+    "lng": 103.605
+  },
+  {
+    "id": "ye",
+    "name": "Ye",
+    "lat": 36.275,
+    "lng": 114.4
+  },
+  {
+    "id": "jingzhou",
+    "name": "Jingzhou",
+    "lat": 30.35,
+    "lng": 112.21
+  },
+  {
+    "id": "kucha",
+    "name": "Kucha",
+    "lat": 41.721,
+    "lng": 82.944
+  },
+  {
+    "id": "kashmir",
+    "name": "Kashmir (Srinagar)",
+    "lat": 34.09,
+    "lng": 74.8
+  },
+  {
+    "id": "kashgar",
+    "name": "Kashgar",
+    "lat": 39.47,
+    "lng": 75.99
+  },
+  {
+    "id": "wuwei",
+    "name": "Liangzhou (Wuwei)",
+    "lat": 37.928,
+    "lng": 102.638
+  },
+  {
+    "id": "shanshan",
+    "name": "Shanshan (Ruoqiang)",
+    "lat": 39.02,
+    "lng": 88.17
+  },
+  {
+    "id": "peshawar",
+    "name": "Purushapura (Peshawar)",
+    "lat": 34.014,
+    "lng": 71.567
+  },
+  {
+    "id": "mathura",
+    "name": "Mathura",
+    "lat": 27.492,
+    "lng": 77.673
+  },
+  {
+    "id": "kannauj",
+    "name": "Kannauj",
+    "lat": 27.031,
+    "lng": 79.922
+  },
+  {
+    "id": "shravasti",
+    "name": "Shravasti",
+    "lat": 27.517,
+    "lng": 82.05
+  },
+  {
+    "id": "kapilavastu",
+    "name": "Kapilavastu (Tilaurakot)",
+    "lat": 27.58,
+    "lng": 83.08
+  },
+  {
+    "id": "lumbini",
+    "name": "Lumbini",
+    "lat": 27.469,
+    "lng": 83.276
+  },
+  {
+    "id": "kushinagar",
+    "name": "Kushinagar",
+    "lat": 26.74,
+    "lng": 83.889
+  },
+  {
+    "id": "vaishali",
+    "name": "Vaishali",
+    "lat": 25.99,
+    "lng": 85.13
+  },
+  {
+    "id": "rajagriha",
+    "name": "Rajagriha (Rajgir)",
+    "lat": 25.03,
+    "lng": 85.42
+  },
+  {
+    "id": "bodh-gaya",
+    "name": "Bodh Gaya",
+    "lat": 24.696,
+    "lng": 84.991
+  },
+  {
+    "id": "sarnath",
+    "name": "Sarnath",
+    "lat": 25.376,
+    "lng": 83.023
+  },
+  {
+    "id": "tamralipti",
+    "name": "Tamralipti (Tamluk)",
+    "lat": 22.3,
+    "lng": 87.92
+  },
+  {
+    "id": "java",
+    "name": "Java",
+    "lat": -6.6,
+    "lng": 107.0
+  },
+  {
+    "id": "kanchipuram",
+    "name": "Kanchipuram",
+    "lat": 12.835,
+    "lng": 79.704
+  },
+  {
+    "id": "yuquan-temple",
+    "name": "Yuquan Temple (Dangyang)",
+    "lat": 30.79,
+    "lng": 111.681
+  },
+  {
+    "id": "yumen-pass",
+    "name": "Yumen Pass (Tang site)",
+    "lat": 40.5,
+    "lng": 95.8
+  },
+  {
+    "id": "hami",
+    "name": "Yiwu (Hami)",
+    "lat": 42.82,
+    "lng": 93.51
+  },
+  {
+    "id": "suyab",
+    "name": "Suyab",
+    "lat": 42.8,
+    "lng": 75.267
+  },
+  {
+    "id": "bamiyan",
+    "name": "Bamiyan",
+    "lat": 34.832,
+    "lng": 67.827
+  },
+  {
+    "id": "prayagraj",
+    "name": "Prayag (Prayagraj)",
+    "lat": 25.43,
+    "lng": 81.88
+  },
+  {
+    "id": "xinxing",
+    "name": "Xinxing",
+    "lat": 22.7,
+    "lng": 112.23
+  },
+  {
+    "id": "dayu-ridge",
+    "name": "Dayu Ridge (Meiling)",
+    "lat": 25.33,
+    "lng": 114.33
+  },
+  {
+    "id": "palembang",
+    "name": "Srivijaya (Palembang)",
+    "lat": -2.99,
+    "lng": 104.76
+  },
+  {
+    "id": "sanya",
+    "name": "Zhenzhou (Sanya)",
+    "lat": 18.36,
+    "lng": 109.17
+  },
+  {
+    "id": "guilin",
+    "name": "Guilin",
+    "lat": 25.28,
+    "lng": 110.29
+  },
+  {
+    "id": "shaoguan",
+    "name": "Shaozhou (Shaoguan)",
+    "lat": 24.81,
+    "lng": 113.6
+  },
+  {
+    "id": "okinawa",
+    "name": "Okinawa",
+    "lat": 26.483,
+    "lng": 127.95
+  },
+  {
+    "id": "bonotsu",
+    "name": "Akime (Bonotsu)",
+    "lat": 31.309,
+    "lng": 130.226
+  },
+  {
+    "id": "dazaifu",
+    "name": "Dazaifu",
+    "lat": 33.515,
+    "lng": 130.515
+  },
+  {
+    "id": "sakya",
+    "name": "Sakya Monastery",
+    "lat": 28.905,
+    "lng": 88.018
+  },
+  {
+    "id": "ctesiphon",
+    "name": "Seleucia-Ctesiphon",
+    "lat": 33.094,
+    "lng": 44.581
+  },
+  {
+    "id": "chongyang-palace",
+    "name": "Chongyang Palace (Liujiang)",
+    "lat": 34.07,
+    "lng": 108.4
+  },
+  {
+    "id": "laizhou",
+    "name": "Laizhou",
+    "lat": 37.177,
+    "lng": 119.942
+  },
+  {
+    "id": "almaliq",
+    "name": "Almaliq (Huocheng)",
+    "lat": 44.24,
+    "lng": 80.533
+  },
+  {
+    "id": "tongan",
+    "name": "Tong'an",
+    "lat": 24.73,
+    "lng": 118.15
+  },
+  {
+    "id": "white-deer-grotto",
+    "name": "White Deer Grotto Academy",
+    "lat": 29.52,
+    "lng": 116.037
+  },
+  {
+    "id": "mount-wuyi",
+    "name": "Mount Wuyi",
+    "lat": 27.629,
+    "lng": 117.984
+  },
+  {
+    "id": "jianyang",
+    "name": "Jianyang",
+    "lat": 27.33,
+    "lng": 118.12
+  },
+  {
+    "id": "nanchang",
+    "name": "Nanchang",
+    "lat": 28.683,
+    "lng": 115.858
+  },
+  {
+    "id": "shaoxing",
+    "name": "Shaoxing",
+    "lat": 30.0,
+    "lng": 120.58
+  },
+  {
+    "id": "nanning",
+    "name": "Nanning",
+    "lat": 22.817,
+    "lng": 108.317
+  },
+  {
+    "id": "changle",
+    "name": "Changle",
+    "lat": 25.96,
+    "lng": 119.52
+  },
+  {
+    "id": "malacca",
+    "name": "Malacca",
+    "lat": 2.194,
+    "lng": 102.249
+  },
+  {
+    "id": "calicut",
+    "name": "Calicut (Kozhikode)",
+    "lat": 11.25,
+    "lng": 75.77
+  },
+  {
+    "id": "hormuz",
+    "name": "Hormuz",
+    "lat": 27.06,
+    "lng": 56.46
+  },
+  {
+    "id": "macau",
+    "name": "Macau",
+    "lat": 22.19,
+    "lng": 113.54
+  },
+  {
+    "id": "mecca",
+    "name": "Mecca",
+    "lat": 21.422,
+    "lng": 39.826
+  },
+  {
+    "id": "medina",
+    "name": "Medina",
+    "lat": 24.468,
+    "lng": 39.611
+  },
+  {
+    "id": "hira",
+    "name": "Cave of Hira",
+    "lat": 21.458,
+    "lng": 39.861
+  },
+  {
+    "id": "cave-of-thawr",
+    "name": "Cave of Thawr",
+    "lat": 21.383,
+    "lng": 39.85
+  },
+  {
+    "id": "quba",
+    "name": "Quba, Medina",
+    "lat": 24.439,
+    "lng": 39.617
+  },
+  {
+    "id": "badr",
+    "name": "Badr",
+    "lat": 23.78,
+    "lng": 38.791
+  },
+  {
+    "id": "uhud",
+    "name": "Mount Uhud",
+    "lat": 24.51,
+    "lng": 39.614
+  },
+  {
+    "id": "hudaybiyya",
+    "name": "Hudaybiyya",
+    "lat": 21.44,
+    "lng": 39.62
+  },
+  {
+    "id": "khaybar",
+    "name": "Khaybar",
+    "lat": 25.699,
+    "lng": 39.292
+  },
+  {
+    "id": "taif",
+    "name": "Ta'if",
+    "lat": 21.267,
+    "lng": 40.417
+  },
+  {
+    "id": "tabuk",
+    "name": "Tabuk",
+    "lat": 28.397,
+    "lng": 36.579
+  },
+  {
+    "id": "arafat",
+    "name": "Mount Arafat",
+    "lat": 21.355,
+    "lng": 39.984
+  },
+  {
+    "id": "ghadir-khumm",
+    "name": "Ghadir Khumm",
+    "lat": 22.825,
+    "lng": 39.075
+  },
+  {
+    "id": "hegra",
+    "name": "Hegra (al-Hijr)",
+    "lat": 26.792,
+    "lng": 37.953
+  },
+  {
+    "id": "yamama",
+    "name": "Al-Yamama",
+    "lat": 24.148,
+    "lng": 47.305
+  },
+  {
+    "id": "bostra",
+    "name": "Bostra (Bosra)",
+    "lat": 32.517,
+    "lng": 36.483
+  },
+  {
+    "id": "mutah",
+    "name": "Mu'tah",
+    "lat": 31.033,
+    "lng": 35.683
+  },
+  {
+    "id": "fakhkh",
+    "name": "Fakhkh, Mecca",
+    "lat": 21.453,
+    "lng": 39.807
+  },
+  {
+    "id": "yarmouk",
+    "name": "Yarmouk battlefield",
+    "lat": 32.814,
+    "lng": 35.955
+  },
+  {
+    "id": "qadisiyya",
+    "name": "Al-Qadisiyya",
+    "lat": 31.583,
+    "lng": 44.5
+  },
+  {
+    "id": "nahavand",
+    "name": "Nahavand",
+    "lat": 34.188,
+    "lng": 48.377
+  },
+  {
+    "id": "al-jabiya",
+    "name": "Al-Jabiya",
+    "lat": 32.917,
+    "lng": 36.0
+  },
+  {
+    "id": "al-hira",
+    "name": "Al-Hira",
+    "lat": 31.98,
+    "lng": 44.39
+  },
+  {
+    "id": "homs",
+    "name": "Homs",
+    "lat": 34.733,
+    "lng": 36.717
+  },
+  {
+    "id": "pelusium",
+    "name": "Pelusium",
+    "lat": 31.05,
+    "lng": 32.6
+  },
+  {
+    "id": "fustat",
+    "name": "Fustat",
+    "lat": 30.005,
+    "lng": 31.238
+  },
+  {
+    "id": "cairo",
+    "name": "Cairo",
+    "lat": 30.046,
+    "lng": 31.263
+  },
+  {
+    "id": "basra",
+    "name": "Basra (old city)",
+    "lat": 30.4,
+    "lng": 47.734
+  },
+  {
+    "id": "kufa",
+    "name": "Kufa",
+    "lat": 32.029,
+    "lng": 44.401
+  },
+  {
+    "id": "najaf",
+    "name": "Najaf",
+    "lat": 31.996,
+    "lng": 44.314
+  },
+  {
+    "id": "karbala",
+    "name": "Karbala",
+    "lat": 32.616,
+    "lng": 44.032
+  },
+  {
+    "id": "siffin",
+    "name": "Siffin",
+    "lat": 35.95,
+    "lng": 39.017
+  },
+  {
+    "id": "nahrawan",
+    "name": "Nahrawan",
+    "lat": 33.333,
+    "lng": 44.383
+  },
+  {
+    "id": "kairouan",
+    "name": "Kairouan",
+    "lat": 35.681,
+    "lng": 10.104
+  },
+  {
+    "id": "sidi-okba",
+    "name": "Sidi Okba",
+    "lat": 34.75,
+    "lng": 5.9
+  },
+  {
+    "id": "souss",
+    "name": "Souss plain, Morocco",
+    "lat": 30.3,
+    "lng": -9.333
+  },
+  {
+    "id": "tangier",
+    "name": "Tangier",
+    "lat": 35.769,
+    "lng": -5.804
+  },
+  {
+    "id": "gibraltar",
+    "name": "Gibraltar",
+    "lat": 36.14,
+    "lng": -5.35
+  },
+  {
+    "id": "guadalete",
+    "name": "River Guadalete",
+    "lat": 36.579,
+    "lng": -6.242
+  },
+  {
+    "id": "cordoba",
+    "name": "Córdoba",
+    "lat": 37.879,
+    "lng": -4.78
+  },
+  {
+    "id": "toledo",
+    "name": "Toledo",
+    "lat": 39.867,
+    "lng": -4.033
+  },
+  {
+    "id": "almunecar",
+    "name": "Almuñécar",
+    "lat": 36.734,
+    "lng": -3.691
+  },
+  {
+    "id": "rusafa",
+    "name": "Al-Rusafa, Syria",
+    "lat": 35.628,
+    "lng": 38.756
+  },
+  {
+    "id": "debal",
+    "name": "Debal (Banbhore)",
+    "lat": 24.752,
+    "lng": 67.522
+  },
+  {
+    "id": "moussais",
+    "name": "Moussais-la-Bataille",
+    "lat": 46.717,
+    "lng": 0.54
+  },
+  {
+    "id": "merv",
+    "name": "Merv",
+    "lat": 37.663,
+    "lng": 62.193
+  },
+  {
+    "id": "baghdad",
+    "name": "Baghdad",
+    "lat": 33.315,
+    "lng": 44.366
+  },
+  {
+    "id": "samarra",
+    "name": "Samarra",
+    "lat": 34.199,
+    "lng": 43.874
+  },
+  {
+    "id": "talas",
+    "name": "River Talas",
+    "lat": 42.517,
+    "lng": 72.233
+  },
+  {
+    "id": "walila",
+    "name": "Volubilis (Walila)",
+    "lat": 34.04,
+    "lng": -5.563
+  },
+  {
+    "id": "fez",
+    "name": "Fez",
+    "lat": 34.064,
+    "lng": -4.973
+  },
+  {
+    "id": "bukhara",
+    "name": "Bukhara",
+    "lat": 39.775,
+    "lng": 64.429
+  },
+  {
+    "id": "mazara",
+    "name": "Mazara del Vallo",
+    "lat": 37.652,
+    "lng": 12.588
+  },
+  {
+    "id": "palermo",
+    "name": "Palermo",
+    "lat": 38.116,
+    "lng": 13.361
+  },
+  {
+    "id": "saada",
+    "name": "Sa'dah",
+    "lat": 16.94,
+    "lng": 43.759
+  },
+  {
+    "id": "mahdia",
+    "name": "Mahdia",
+    "lat": 35.505,
+    "lng": 11.062
+  },
+  {
+    "id": "bolghar",
+    "name": "Bolghar",
+    "lat": 54.977,
+    "lng": 49.054
+  },
+  {
+    "id": "bahrain",
+    "name": "Eastern Arabia (al-Ahsa)",
+    "lat": 25.429,
+    "lng": 49.622
+  },
+  {
+    "id": "ghazni",
+    "name": "Ghazni",
+    "lat": 33.549,
+    "lng": 68.423
+  },
+  {
+    "id": "hamadan",
+    "name": "Hamadan",
+    "lat": 34.8,
+    "lng": 48.517
+  },
+  {
+    "id": "isfahan",
+    "name": "Isfahan",
+    "lat": 32.658,
+    "lng": 51.677
+  },
+  {
+    "id": "somnath",
+    "name": "Somnath",
+    "lat": 20.888,
+    "lng": 70.401
+  },
+  {
+    "id": "nishapur",
+    "name": "Nishapur",
+    "lat": 36.213,
+    "lng": 58.796
+  },
+  {
+    "id": "marrakesh",
+    "name": "Marrakesh",
+    "lat": 31.624,
+    "lng": -7.994
+  },
+  {
+    "id": "aghmat",
+    "name": "Aghmat",
+    "lat": 31.422,
+    "lng": -7.801
+  },
+  {
+    "id": "takrur",
+    "name": "Takrur, Senegal River",
+    "lat": 16.649,
+    "lng": -14.961
+  },
+  {
+    "id": "koumbi-saleh",
+    "name": "Koumbi Saleh",
+    "lat": 15.756,
+    "lng": -7.971
+  },
+  {
+    "id": "gao",
+    "name": "Gao",
+    "lat": 16.267,
+    "lng": -0.05
+  },
+  {
+    "id": "manzikert",
+    "name": "Manzikert (Malazgirt)",
+    "lat": 39.148,
+    "lng": 42.545
+  },
+  {
+    "id": "alamut",
+    "name": "Alamut",
+    "lat": 36.445,
+    "lng": 50.586
+  },
+  {
+    "id": "tus",
+    "name": "Tus",
+    "lat": 36.486,
+    "lng": 59.518
+  },
+  {
+    "id": "sarmada",
+    "name": "Sarmada",
+    "lat": 36.183,
+    "lng": 36.717
+  },
+  {
+    "id": "tinmel",
+    "name": "Tinmel",
+    "lat": 30.985,
+    "lng": -8.229
+  },
+  {
+    "id": "seville",
+    "name": "Seville",
+    "lat": 37.386,
+    "lng": -5.992
+  },
+  {
+    "id": "mosul",
+    "name": "Mosul",
+    "lat": 36.341,
+    "lng": 43.127
+  },
+  {
+    "id": "aleppo",
+    "name": "Aleppo",
+    "lat": 36.199,
+    "lng": 37.163
+  },
+  {
+    "id": "ajmer",
+    "name": "Ajmer",
+    "lat": 26.45,
+    "lng": 74.64
+  },
+  {
+    "id": "delhi",
+    "name": "Delhi",
+    "lat": 28.524,
+    "lng": 77.185
+  },
+  {
+    "id": "granada",
+    "name": "Granada",
+    "lat": 37.176,
+    "lng": -3.588
+  },
+  {
+    "id": "niani",
+    "name": "Niani",
+    "lat": 11.38,
+    "lng": -8.384
+  },
+  {
+    "id": "timbuktu",
+    "name": "Timbuktu",
+    "lat": 16.771,
+    "lng": -3.01
+  },
+  {
+    "id": "tehran",
+    "name": "Tehran",
+    "lat": 35.689,
+    "lng": 51.39
+  },
+  {
+    "id": "pasai",
+    "name": "Samudera Pasai",
+    "lat": 5.18,
+    "lng": 97.151
+  },
+  {
+    "id": "sogut",
+    "name": "Söğüt",
+    "lat": 40.019,
+    "lng": 30.181
+  },
+  {
+    "id": "bursa",
+    "name": "Bursa",
+    "lat": 40.191,
+    "lng": 29.081
+  },
+  {
+    "id": "sarai",
+    "name": "Sarai, on the lower Volga",
+    "lat": 47.181,
+    "lng": 47.435
+  },
+  {
+    "id": "kilwa",
+    "name": "Kilwa Kisiwani",
+    "lat": -8.982,
+    "lng": 39.517
+  },
+  {
+    "id": "herat",
+    "name": "Herat",
+    "lat": 34.342,
+    "lng": 62.203
+  },
+  {
+    "id": "qalat-ibn-salama",
+    "name": "Qal'at Ibn Salama",
+    "lat": 35.067,
+    "lng": 1.05
+  },
+  {
+    "id": "kosovo-field",
+    "name": "Kosovo Field",
+    "lat": 42.691,
+    "lng": 21.124
+  },
+  {
+    "id": "nikopol",
+    "name": "Nicopolis (Nikopol)",
+    "lat": 43.699,
+    "lng": 24.892
+  },
+  {
+    "id": "demak",
+    "name": "Demak",
+    "lat": -6.895,
+    "lng": 110.637
+  },
+  {
+    "id": "tabriz",
+    "name": "Tabriz",
+    "lat": 38.074,
+    "lng": 46.296
+  },
+  {
+    "id": "ardabil",
+    "name": "Ardabil",
+    "lat": 38.249,
+    "lng": 48.291
+  },
+  {
+    "id": "chaldiran",
+    "name": "Chaldiran",
+    "lat": 39.073,
+    "lng": 44.387
+  },
+  {
+    "id": "agra",
+    "name": "Agra",
+    "lat": 27.175,
+    "lng": 78.042
+  },
+  {
+    "id": "lahore",
+    "name": "Lahore",
+    "lat": 31.55,
+    "lng": 74.344
+  },
+  {
+    "id": "vienna",
+    "name": "Vienna",
+    "lat": 48.208,
+    "lng": 16.372
+  },
+  {
+    "id": "harar",
+    "name": "Harar",
+    "lat": 9.311,
+    "lng": 42.128
+  },
+  {
+    "id": "kazan",
+    "name": "Kazan",
+    "lat": 55.797,
+    "lng": 49.107
+  },
+  {
+    "id": "fatehpur-sikri",
+    "name": "Fatehpur Sikri",
+    "lat": 27.091,
+    "lng": 77.661
+  },
+  {
+    "id": "valencia",
+    "name": "Valencia",
+    "lat": 39.47,
+    "lng": -0.376
+  },
+  {
+    "id": "sirhind",
+    "name": "Sirhind",
+    "lat": 30.625,
+    "lng": 76.386
+  },
+  {
+    "id": "diriyah",
+    "name": "Diriyah",
+    "lat": 24.733,
+    "lng": 46.576
+  },
+  {
+    "id": "annapolis",
+    "name": "Annapolis, Maryland",
+    "lat": 38.979,
+    "lng": -76.492
+  },
+  {
+    "id": "salvador",
+    "name": "Salvador, Bahia",
+    "lat": -12.983,
+    "lng": -38.493
+  },
+  {
+    "id": "gudu",
+    "name": "Gudu",
+    "lat": 13.467,
+    "lng": 4.433
+  },
+  {
+    "id": "sokoto",
+    "name": "Sokoto",
+    "lat": 13.062,
+    "lng": 5.234
+  },
+  {
+    "id": "mascara",
+    "name": "Mascara",
+    "lat": 35.4,
+    "lng": 0.133
+  },
+  {
+    "id": "yogyakarta",
+    "name": "Yogyakarta",
+    "lat": -7.8,
+    "lng": 110.391
+  },
+  {
+    "id": "gunib",
+    "name": "Gunib",
+    "lat": 42.387,
+    "lng": 46.962
+  },
+  {
+    "id": "shiraz",
+    "name": "Shiraz",
+    "lat": 29.61,
+    "lng": 52.531
+  },
+  {
+    "id": "deoband",
+    "name": "Deoband",
+    "lat": 29.7,
+    "lng": 77.68
+  },
+  {
+    "id": "aligarh",
+    "name": "Aligarh",
+    "lat": 27.913,
+    "lng": 78.078
+  },
+  {
+    "id": "omdurman",
+    "name": "Omdurman",
+    "lat": 15.684,
+    "lng": 32.463
+  },
+  {
+    "id": "touba",
+    "name": "Touba",
+    "lat": 14.863,
+    "lng": -15.875
+  },
+  {
+    "id": "qadian",
+    "name": "Qadian",
+    "lat": 31.819,
+    "lng": 75.376
+  },
+  {
+    "id": "woking",
+    "name": "Woking",
+    "lat": 51.322,
+    "lng": -0.547
+  },
+  {
+    "id": "surabaya",
+    "name": "Surabaya",
+    "lat": -7.246,
+    "lng": 112.738
+  },
+  {
+    "id": "ankara",
+    "name": "Ankara",
+    "lat": 39.936,
+    "lng": 32.839
+  },
+  {
+    "id": "ismailia",
+    "name": "Ismailia",
+    "lat": 30.583,
+    "lng": 32.267
+  },
+  {
+    "id": "detroit",
+    "name": "Detroit",
+    "lat": 42.332,
+    "lng": -83.047
+  },
+  {
+    "id": "karachi",
+    "name": "Karachi",
+    "lat": 24.86,
+    "lng": 67.01
+  },
+  {
+    "id": "rabat",
+    "name": "Rabat",
+    "lat": 34.021,
+    "lng": -6.841
+  },
+  {
+    "id": "qom",
+    "name": "Qom",
+    "lat": 34.642,
+    "lng": 50.879
+  },
+  {
+    "id": "srebrenica",
+    "name": "Srebrenica",
+    "lat": 44.1,
+    "lng": 19.3
+  },
+  {
+    "id": "new-york",
+    "name": "New York",
+    "lat": 40.713,
+    "lng": -74.006
+  },
+  {
+    "id": "washington",
+    "name": "Washington, D.C.",
+    "lat": 38.895,
+    "lng": -77.037
+  },
+  {
+    "id": "amman",
+    "name": "Amman",
+    "lat": 31.931,
+    "lng": 35.926
+  },
+  {
+    "id": "mashhad",
+    "name": "Mashhad",
+    "lat": 36.288,
+    "lng": 59.616
+  },
+  {
+    "id": "gurganj",
+    "name": "Gurganj (Konye-Urgench)",
+    "lat": 42.326,
+    "lng": 59.153
+  },
+  {
+    "id": "bejaia",
+    "name": "Béjaïa",
+    "lat": 36.751,
+    "lng": 5.064
+  },
+  {
+    "id": "inab",
+    "name": "Inab",
+    "lat": 36.518,
+    "lng": 36.954
+  },
+  {
+    "id": "harim",
+    "name": "Harim",
+    "lat": 36.208,
+    "lng": 36.519
+  },
+  {
+    "id": "hattin",
+    "name": "Horns of Hattin",
+    "lat": 32.8,
+    "lng": 35.46
+  },
+  {
+    "id": "arsuf",
+    "name": "Arsuf",
+    "lat": 32.195,
+    "lng": 34.807
+  },
+  {
+    "id": "messina",
+    "name": "Messina",
+    "lat": 38.194,
+    "lng": 15.554
+  },
+  {
+    "id": "murcia",
+    "name": "Murcia",
+    "lat": 37.983,
+    "lng": -1.13
+  },
+  {
+    "id": "sistan",
+    "name": "Sistan",
+    "lat": 30.96,
+    "lng": 61.86
+  },
+  {
+    "id": "karaman",
+    "name": "Karaman",
+    "lat": 37.183,
+    "lng": 33.217
+  },
+  {
+    "id": "mansura",
+    "name": "Al-Mansura",
+    "lat": 31.05,
+    "lng": 31.383
+  },
+  {
+    "id": "krak-des-chevaliers",
+    "name": "Krak des Chevaliers",
+    "lat": 34.757,
+    "lng": 36.295
+  },
+  {
+    "id": "walata",
+    "name": "Walata",
+    "lat": 17.298,
+    "lng": -7.024
+  },
+  {
+    "id": "mogadishu",
+    "name": "Mogadishu",
+    "lat": 2.039,
+    "lng": 45.342
+  },
+  {
+    "id": "male",
+    "name": "Malé, Maldives",
+    "lat": 4.175,
+    "lng": 73.508
+  },
+  {
+    "id": "sijilmasa",
+    "name": "Sijilmasa",
+    "lat": 31.28,
+    "lng": -4.28
+  },
+  {
+    "id": "taghaza",
+    "name": "Taghaza",
+    "lat": 23.0,
+    "lng": -4.2
+  },
+  {
+    "id": "tunis",
+    "name": "Tunis",
+    "lat": 36.797,
+    "lng": 10.171
+  },
+  {
+    "id": "andijan",
+    "name": "Andijan",
+    "lat": 40.783,
+    "lng": 72.351
+  },
+  {
+    "id": "kabul",
+    "name": "Kabul",
+    "lat": 34.533,
+    "lng": 69.166
+  },
+  {
+    "id": "panipat",
+    "name": "Panipat",
+    "lat": 29.387,
+    "lng": 76.97
+  },
+  {
+    "id": "degel",
+    "name": "Degel",
+    "lat": 12.863,
+    "lng": 5.048
+  },
+  {
+    "id": "sifawa",
+    "name": "Sifawa",
+    "lat": 12.8,
+    "lng": 5.2
+  },
+  {
+    "id": "amboise",
+    "name": "Amboise",
+    "lat": 47.414,
+    "lng": 0.986
+  },
+  {
+    "id": "paris",
+    "name": "Paris",
+    "lat": 48.857,
+    "lng": 2.352
+  }
 ]

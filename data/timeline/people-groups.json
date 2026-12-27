@@ -53,5 +53,40 @@
     "id": "china-other-faiths",
     "name": "Christians in China",
     "tradition": "china"
+  },
+  {
+    "id": "islam-prophets",
+    "name": "Before Muhammad",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-companions",
+    "name": "Muhammad and his companions",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-family",
+    "name": "The Prophet's family and the Shia imams",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-rulers",
+    "name": "Rulers and commanders",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-scholars",
+    "name": "Scholars and mystics",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-travellers",
+    "name": "Travellers",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-modern-figures",
+    "name": "Modern figures",
+    "tradition": "islam"
   }
 ]

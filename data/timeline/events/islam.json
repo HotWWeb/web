@@ -1,0 +1,6224 @@
+[
+  {
+    "id": "hud-and-salih",
+    "title": "Hud and Salih warn the Arabs",
+    "summary": "Two Arabian prophets call the peoples of Ad and Thamud to worship one God. They are rejected, and their peoples are destroyed.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 85,
+    "era": "islam-prophets",
+    "region": "arabia",
+    "place": "Southern Arabia and al-Hijr",
+    "locations": [
+      {
+        "place": "hegra",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "7:65–79"
+      },
+      {
+        "work": "quran",
+        "ref": "11:50–68"
+      }
+    ],
+    "note": "Not told in the Bible. Muslim tradition links Thamud with the rock-cut tombs of al-Hijr, but those standing today were cut by the Nabataeans much later."
+  },
+  {
+    "id": "kaaba-built-by-abraham",
+    "title": "Abraham and Ishmael raise the Kaaba",
+    "summary": "Abraham and his son Ishmael raise the foundations of the House at Mecca and pray for a messenger to come from their descendants. God tells Abraham to call people to the pilgrimage.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 155,
+    "era": "islam-prophets",
+    "region": "arabia",
+    "place": "Mecca",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "2:125–129"
+      },
+      {
+        "work": "quran",
+        "ref": "22:26–29"
+      },
+      {
+        "work": "bukhari",
+        "ref": "3364"
+      }
+    ],
+    "note": "Told in the Qur'an and hadith. It has no evidence outside Muslim tradition, and the date here follows the traditional dating of Abraham."
+  },
+  {
+    "id": "year-of-the-elephant",
+    "title": "The Year of the Elephant",
+    "summary": "Abraha, the Christian ruler of Yemen, marches on the Kaaba with an elephant. His army is destroyed, in the Qur'an by birds dropping stones.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 570,
+      "end": 570
+    },
+    "sequence": 15701,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Mecca",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "105:1–5"
+      },
+      {
+        "work": "ibn-ishaq",
+        "ref": "The affair of the elephant"
+      }
+    ],
+    "note": "Tradition puts this in the year Muhammad was born. An inscription of Abraha records a campaign in Arabia in 552, so many historians place his wars earlier."
+  },
+  {
+    "id": "birth-of-muhammad",
+    "title": "Birth of Muhammad",
+    "summary": "Muhammad is born in Mecca into the Hashim clan of the Quraysh. His father has already died, and his mother Amina dies when he is six.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 570,
+      "end": 570
+    },
+    "sequence": 15702,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Mecca",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-ishaq",
+        "ref": "The birth of the Messenger of God"
+      }
+    ],
+    "note": "The year is traditional. Most Sunnis mark his birthday on 12 Rabi al-Awwal and most Shia on 17 Rabi al-Awwal."
+  },
+  {
+    "id": "marriage-to-khadija",
+    "title": "Muhammad marries Khadija",
+    "summary": "Khadija, a respected merchant, employs Muhammad on a trading journey and then marries him. She becomes the first person to believe his message.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 595,
+      "end": 595
+    },
+    "sequence": 15951,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Mecca",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-ishaq",
+        "ref": "The Messenger of God marries Khadija"
+      }
+    ]
+  },
+  {
+    "id": "kaaba-rebuilt",
+    "title": "Quraysh rebuild the Kaaba",
+    "summary": "The clans quarrel over who will set the Black Stone back in its place. Muhammad has them lift it together on a cloak.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 605,
+      "end": 605
+    },
+    "sequence": 16051,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Mecca",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-ishaq",
+        "ref": "The rebuilding of the Kaaba"
+      }
+    ]
+  },
+  {
+    "id": "first-revelation",
+    "title": "The first revelation",
+    "summary": "In the month of Ramadan the angel Gabriel comes to Muhammad in the cave of Hira and commands him to recite. Muslims see this as the start of the Qur'an, revealed over about 23 years.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 610,
+      "end": 610
+    },
+    "sequence": 16101,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Cave of Hira, near Mecca",
+    "locations": [
+      {
+        "place": "hira",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "96:1–5"
+      },
+      {
+        "work": "quran",
+        "ref": "97:1–5"
+      },
+      {
+        "work": "bukhari",
+        "ref": "3"
+      }
+    ]
+  },
+  {
+    "id": "public-preaching",
+    "title": "Muhammad preaches openly",
+    "summary": "After about three years of private teaching, Muhammad calls Mecca to worship one God, care for the poor and prepare for judgement. Leading Quraysh oppose him.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 613,
+      "end": 613
+    },
+    "sequence": 16131,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Mecca",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "26:214"
+      },
+      {
+        "work": "quran",
+        "ref": "15:94"
+      },
+      {
+        "work": "bukhari",
+        "ref": "4770"
+      }
+    ]
+  },
+  {
+    "id": "migration-to-abyssinia",
+    "title": "Muslims take refuge in Abyssinia",
+    "summary": "Persecuted Muslims cross the Red Sea to the Christian king of Aksum. Ja'far ibn Abi Talib recites verses about Mary to him, and he refuses to send them back.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 615,
+      "end": 615
+    },
+    "sequence": 16151,
+    "era": "islam-muhammad",
+    "region": "east-africa",
+    "place": "Kingdom of Aksum",
+    "locations": [
+      {
+        "place": "ethiopia",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-ishaq",
+        "ref": "The first migration to Abyssinia"
+      },
+      {
+        "work": "bukhari",
+        "ref": "3876"
+      }
+    ],
+    "note": "Arabic sources call the king the Negus. Historians often identify him with a king of Aksum, but not with certainty."
+  },
+  {
+    "id": "boycott-of-the-hashim",
+    "title": "The boycott of Muhammad's clan",
+    "summary": "The Quraysh refuse to trade or marry with the clan of Hashim while it protects Muhammad.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 616,
+      "end": 619
+    },
+    "sequence": 16161,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Mecca",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-ishaq",
+        "ref": "The boycott"
+      }
+    ]
+  },
+  {
+    "id": "year-of-sorrow",
+    "title": "The Year of Sorrow",
+    "summary": "Khadija dies, and so does Muhammad's uncle and protector Abu Talib. Muhammad looks for support in Ta'if and is driven out with stones.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 619,
+      "end": 619
+    },
+    "sequence": 16191,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Mecca and Ta'if",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      },
+      {
+        "place": "taif",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-ishaq",
+        "ref": "The death of Abu Talib and Khadija"
+      },
+      {
+        "work": "bukhari",
+        "ref": "3231"
+      }
+    ],
+    "note": "Sunnis generally hold that Abu Talib died without accepting Islam. Shia hold that he was a believer."
+  },
+  {
+    "id": "night-journey",
+    "title": "The Night Journey and Ascension",
+    "summary": "Muhammad is carried by night from Mecca to \"the furthest mosque\" and then up through the heavens, where the five daily prayers are given.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 620,
+      "end": 621
+    },
+    "sequence": 16201,
+    "era": "islam-muhammad",
+    "region": "holy-land",
+    "place": "From Mecca to Jerusalem",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "traditional"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "17:1"
+      },
+      {
+        "work": "quran",
+        "ref": "53:1–18"
+      },
+      {
+        "work": "bukhari",
+        "ref": "3887"
+      },
+      {
+        "work": "muslim",
+        "ref": "162"
+      }
+    ],
+    "note": "The Qur'an does not name Jerusalem. Early Muslim tradition identifies the place with the Temple Mount. Muslims have differed over whether the journey was made in body or in spirit."
+  },
+  {
+    "id": "hijra",
+    "title": "The Hijra: Muhammad moves to Medina",
+    "summary": "Warned of a plot to kill him, Muhammad leaves Mecca with Abu Bakr, hides in a cave and reaches the oasis of Yathrib. The Muslim calendar counts its years from this one.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 622,
+      "end": 622
+    },
+    "sequence": 16221,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "From Mecca to Yathrib, now Medina",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      },
+      {
+        "place": "cave-of-thawr",
+        "certainty": "known"
+      },
+      {
+        "place": "quba",
+        "certainty": "known"
+      },
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "9:40"
+      },
+      {
+        "work": "bukhari",
+        "ref": "3905–3906"
+      },
+      {
+        "work": "ibn-ishaq",
+        "ref": "The migration of the Messenger of God"
+      }
+    ]
+  },
+  {
+    "id": "constitution-of-medina",
+    "title": "The Constitution of Medina",
+    "summary": "An agreement makes the Muslims of Mecca and Medina one community and sets out duties shared with the Jewish clans, who keep their own religion.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 622,
+      "end": 624
+    },
+    "sequence": 16222,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-ishaq",
+        "ref": "The covenant between the Muslims and the Jews"
+      }
+    ],
+    "note": "The text survives in later works, but most historians accept it as genuine. Some think it joins several agreements from different years."
+  },
+  {
+    "id": "change-of-qibla",
+    "title": "Prayer turns towards Mecca",
+    "summary": "The direction of prayer changes from Jerusalem to the Kaaba in Mecca. The Ramadan fast is laid down in the same period.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 624,
+      "end": 624
+    },
+    "sequence": 16241,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "2:142–150"
+      },
+      {
+        "work": "bukhari",
+        "ref": "40"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-badr",
+    "title": "Battle of Badr",
+    "summary": "About 300 Muslims defeat a Meccan army around three times as large. The Qur'an speaks of angels sent to help them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 624,
+      "end": 624
+    },
+    "sequence": 16242,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Badr",
+    "locations": [
+      {
+        "place": "badr",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "3:123–125"
+      },
+      {
+        "work": "quran",
+        "ref": "8:5–19"
+      },
+      {
+        "work": "muslim",
+        "ref": "1763"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-uhud",
+    "title": "Battle of Uhud",
+    "summary": "The Meccans return and win when Muslim archers leave their post. Muhammad is wounded and his uncle Hamza is killed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 625,
+      "end": 625
+    },
+    "sequence": 16251,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Mount Uhud, Medina",
+    "locations": [
+      {
+        "place": "uhud",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "3:121–175"
+      },
+      {
+        "work": "bukhari",
+        "ref": "4043"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-the-trench",
+    "title": "The siege of Medina",
+    "summary": "A large alliance besieges Medina but cannot cross a trench dug around it, by tradition on the advice of Salman the Persian. Afterwards the Jewish clan of Qurayza is accused of helping the enemy. Its men are killed, and its women and children enslaved.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 627,
+      "end": 627
+    },
+    "sequence": 16271,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "33:9–27"
+      },
+      {
+        "work": "bukhari",
+        "ref": "4101"
+      }
+    ],
+    "note": "Ibn Ishaq gives 600 to 900 men killed. Some modern scholars question the numbers or the account."
+  },
+  {
+    "id": "treaty-of-hudaybiyya",
+    "title": "Treaty of Hudaybiyya",
+    "summary": "Muhammad and the Quraysh agree a truce of ten years. Muslims may come to Mecca as pilgrims the next year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 628,
+      "end": 628
+    },
+    "sequence": 16281,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Hudaybiyya, near Mecca",
+    "locations": [
+      {
+        "place": "hudaybiyya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "48:1–29"
+      },
+      {
+        "work": "bukhari",
+        "ref": "2731–2732"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-khaybar",
+    "title": "Khaybar surrenders",
+    "summary": "Muhammad takes the fortified oasis of Khaybar from its Jewish clans. They stay on their land in return for half the harvest, an arrangement later jurists took as a model.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 628,
+      "end": 628
+    },
+    "sequence": 16282,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Khaybar",
+    "locations": [
+      {
+        "place": "khaybar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "bukhari",
+        "ref": "4210"
+      },
+      {
+        "work": "bukhari",
+        "ref": "4248"
+      },
+      {
+        "work": "ibn-ishaq",
+        "ref": "The expedition to Khaybar"
+      }
+    ]
+  },
+  {
+    "id": "letters-to-the-kings",
+    "title": "Letters to the kings",
+    "summary": "Muhammad sends letters inviting rulers to Islam, among them the Byzantine and Persian emperors and the governor of Egypt.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 628,
+      "end": 628
+    },
+    "sequence": 16283,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-ishaq",
+        "ref": "The sending of messengers to the kings"
+      },
+      {
+        "work": "bukhari",
+        "ref": "7"
+      }
+    ],
+    "note": "Historians disagree about whether the surviving letters and the whole account are genuine."
+  },
+  {
+    "id": "conquest-of-mecca",
+    "title": "Muhammad enters Mecca",
+    "summary": "The truce breaks down and Mecca surrenders with little fighting. Muhammad pardons most of his enemies and clears the Kaaba of its idols.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 630,
+      "end": 630
+    },
+    "sequence": 16301,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Mecca",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "110:1–3"
+      },
+      {
+        "work": "quran",
+        "ref": "17:81"
+      },
+      {
+        "work": "bukhari",
+        "ref": "4280"
+      },
+      {
+        "work": "bukhari",
+        "ref": "4287"
+      }
+    ]
+  },
+  {
+    "id": "expedition-to-tabuk",
+    "title": "The expedition to Tabuk",
+    "summary": "After victory at Hunayn, Muhammad leads a large army north to the edge of Byzantine land. There is no battle, and tribes across Arabia make agreements with him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 630,
+      "end": 630
+    },
+    "sequence": 16302,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Tabuk",
+    "locations": [
+      {
+        "place": "tabuk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "9:38–106"
+      },
+      {
+        "work": "bukhari",
+        "ref": "4418"
+      }
+    ]
+  },
+  {
+    "id": "farewell-pilgrimage",
+    "title": "The Farewell Pilgrimage",
+    "summary": "Muhammad leads the pilgrimage and sets the pattern for the hajj. In his sermon at Arafat he declares life and property sacred and ends blood feuds.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 632,
+      "end": 632
+    },
+    "sequence": 16321,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Mecca and Mount Arafat",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      },
+      {
+        "place": "arafat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "quran",
+        "ref": "5:3"
+      },
+      {
+        "work": "muslim",
+        "ref": "1218"
+      }
+    ]
+  },
+  {
+    "id": "ghadir-khumm",
+    "title": "The address at Ghadir Khumm",
+    "summary": "On the way home Muhammad takes Ali's hand and says, \"Whoever has me as his master, Ali is his master.\"",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 632,
+      "end": 632
+    },
+    "sequence": 16322,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Ghadir Khumm, between Mecca and Medina",
+    "locations": [
+      {
+        "place": "ghadir-khumm",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "musnad-ahmad",
+        "ref": "Hadith of Ghadir Khumm"
+      },
+      {
+        "work": "al-kafi",
+        "ref": "Book of Proof, on the designation of Ali"
+      },
+      {
+        "work": "muslim",
+        "ref": "2408"
+      }
+    ],
+    "note": "Shia see this as naming Ali his successor. Sunnis accept the saying but take it as praise and a call for loyalty, not an appointment."
+  },
+  {
+    "id": "death-of-muhammad",
+    "title": "Death of Muhammad",
+    "summary": "Muhammad dies in Medina and is buried where he died. Abu Bakr tells the people, \"Whoever worshipped Muhammad, Muhammad is dead. Whoever worships God, God is alive and does not die.\"",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 632,
+      "end": 632
+    },
+    "sequence": 16323,
+    "era": "islam-muhammad",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "bukhari",
+        "ref": "4454"
+      },
+      {
+        "work": "quran",
+        "ref": "3:144"
+      },
+      {
+        "work": "ibn-ishaq",
+        "ref": "The illness and death of the Messenger of God"
+      }
+    ]
+  },
+  {
+    "id": "rashidun-caliphate",
+    "title": "The first four caliphs",
+    "summary": "Abu Bakr, Umar, Uthman and Ali lead the Muslims in turn. Their rule grows from Arabia to an empire stretching from Libya to Iran.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 632,
+      "end": 661
+    },
+    "sequence": 16324,
+    "era": "islam-first-caliphs",
+    "region": "arabia",
+    "place": "Medina, then Kufa",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      },
+      {
+        "place": "kufa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Years 11–40 AH"
+      },
+      {
+        "work": "baladhuri",
+        "ref": "Throughout"
+      }
+    ],
+    "note": "Sunnis call them the Rightly Guided Caliphs. Shia hold that Ali should have come first."
+  },
+  {
+    "id": "abu-bakr-chosen",
+    "title": "Abu Bakr becomes the first caliph",
+    "summary": "Leading Muslims meet in the hall of the Sa'ida clan and pledge loyalty to Abu Bakr while Ali prepares Muhammad's burial. The later division of Sunni and Shia goes back to this question of who should lead.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 632,
+      "end": 632
+    },
+    "sequence": 16325,
+    "era": "islam-first-caliphs",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "bukhari",
+        "ref": "6830"
+      },
+      {
+        "work": "tabari",
+        "ref": "Year 11 AH"
+      }
+    ]
+  },
+  {
+    "id": "ridda-wars",
+    "title": "The Ridda wars",
+    "summary": "Tribes withdraw their loyalty or their taxes, and some follow rival prophets. Abu Bakr's armies bring Arabia back under Medina.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 632,
+      "end": 633
+    },
+    "sequence": 16326,
+    "era": "islam-first-caliphs",
+    "region": "arabia",
+    "place": "Arabia",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      },
+      {
+        "place": "yamama",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "baladhuri",
+        "ref": "The apostasy of the Arabs"
+      },
+      {
+        "work": "tabari",
+        "ref": "Year 11 AH"
+      }
+    ]
+  },
+  {
+    "id": "quran-first-collected",
+    "title": "The Qur'an is gathered",
+    "summary": "After many who knew it by heart are killed at Yamama, Abu Bakr has Zayd ibn Thabit collect the Qur'an from written pieces and memory.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 633,
+      "end": 634
+    },
+    "sequence": 16331,
+    "era": "islam-first-caliphs",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "bukhari",
+        "ref": "4986"
+      }
+    ],
+    "note": "Told in Sunni hadith. Many Shia hold that Ali made the first collection."
+  },
+  {
+    "id": "battle-of-yarmouk",
+    "title": "Battle of the Yarmouk",
+    "summary": "An Arab army under Abu Ubayda and Khalid ibn al-Walid destroys a Byzantine army. Syria is lost to the Christian empire.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 636,
+      "end": 636
+    },
+    "sequence": 16361,
+    "era": "islam-first-caliphs",
+    "region": "transjordan",
+    "place": "River Yarmouk",
+    "locations": [
+      {
+        "place": "yarmouk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "baladhuri",
+        "ref": "The battle of al-Yarmuk"
+      },
+      {
+        "work": "tabari",
+        "ref": "Year 13 AH"
+      }
+    ],
+    "note": "Al-Tabari files the battle under an earlier year. Most historians accept August 636."
+  },
+  {
+    "id": "battle-of-qadisiyya",
+    "title": "Battle of al-Qadisiyya",
+    "summary": "Sa'd ibn Abi Waqqas defeats the Persian army, and the Muslims go on to take the capital Ctesiphon.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 636,
+      "end": 637
+    },
+    "sequence": 16362,
+    "era": "islam-first-caliphs",
+    "region": "mesopotamia",
+    "place": "Al-Qadisiyya, near Kufa",
+    "locations": [
+      {
+        "place": "qadisiyya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 14 AH"
+      },
+      {
+        "work": "baladhuri",
+        "ref": "The battle of al-Qadisiyya"
+      }
+    ]
+  },
+  {
+    "id": "muslim-conquest-of-jerusalem",
+    "title": "Jerusalem surrenders to Umar",
+    "summary": "After a siege the patriarch Sophronius hands over the city. In Muslim accounts the caliph Umar comes in person and promises safety to its Christians and their churches.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 636,
+      "end": 638
+    },
+    "sequence": 16363,
+    "era": "islam-first-caliphs",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 15 AH"
+      },
+      {
+        "work": "baladhuri",
+        "ref": "The conquest of Palestine"
+      },
+      {
+        "work": "theophanes",
+        "ref": "Year of the world 6127"
+      }
+    ],
+    "note": "Umar's written assurance survives only in later versions, which differ. A tradition that he declined to pray in the Church of the Holy Sepulchre comes from the Christian writer Eutychius, three centuries later."
+  },
+  {
+    "id": "hijri-calendar",
+    "title": "The Muslim calendar is fixed",
+    "summary": "Umar has the years counted from the Hijra. The calendar follows the moon, so its months move through the seasons.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 638,
+      "end": 639
+    },
+    "sequence": 16381,
+    "era": "islam-first-caliphs",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 16 AH"
+      },
+      {
+        "work": "bukhari",
+        "ref": "3934"
+      }
+    ]
+  },
+  {
+    "id": "conquest-of-egypt",
+    "title": "Egypt comes under Muslim rule",
+    "summary": "Amr ibn al-As takes Egypt from the Byzantines and founds Fustat. Most Egyptians stay Christian for several centuries.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 639,
+      "end": 642
+    },
+    "sequence": 16391,
+    "era": "islam-first-caliphs",
+    "region": "egypt",
+    "place": "Fustat, now in Cairo",
+    "locations": [
+      {
+        "place": "fustat",
+        "certainty": "known"
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "baladhuri",
+        "ref": "The conquest of Egypt and al-Maghrib"
+      },
+      {
+        "work": "ibn-abd-al-hakam",
+        "ref": "The conquest of Egypt"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-nahavand",
+    "title": "Battle of Nahavand",
+    "summary": "The last large Persian army is defeated, opening Iran. Its people turn to Islam slowly, over some three centuries.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 642,
+      "end": 642
+    },
+    "sequence": 16421,
+    "era": "islam-first-caliphs",
+    "region": "persia",
+    "place": "Nahavand",
+    "locations": [
+      {
+        "place": "nahavand",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 21 AH"
+      },
+      {
+        "work": "baladhuri",
+        "ref": "The battle of Nihawand"
+      }
+    ]
+  },
+  {
+    "id": "uthmanic-codex",
+    "title": "Uthman issues a standard Qur'an",
+    "summary": "The caliph Uthman has one written text of the Qur'an copied and sent to the main cities, and orders other copies destroyed.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 644,
+      "end": 656
+    },
+    "sequence": 16441,
+    "era": "islam-first-caliphs",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "bukhari",
+        "ref": "4987"
+      }
+    ],
+    "note": "Often dated around 650. Early manuscripts, such as the Birmingham and Sana'a leaves, fit a text written down in the seventh century."
+  },
+  {
+    "id": "killing-of-uthman",
+    "title": "Uthman is killed",
+    "summary": "Rebels from Egypt and Iraq kill the third caliph in his house. Ali is chosen after him, and the first Muslim civil war begins.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 656,
+      "end": 656
+    },
+    "sequence": 16561,
+    "era": "islam-first-caliphs",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 35 AH"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-the-camel",
+    "title": "Battle of the Camel",
+    "summary": "Aisha, Talha and al-Zubayr demand justice for Uthman and face Ali near Basra. Ali wins and sends Aisha home to Medina with honour.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 656,
+      "end": 656
+    },
+    "sequence": 16562,
+    "era": "islam-first-caliphs",
+    "region": "mesopotamia",
+    "place": "Basra",
+    "locations": [
+      {
+        "place": "basra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 36 AH"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-siffin",
+    "title": "Battle of Siffin",
+    "summary": "Ali fights Mu'awiya, governor of Syria. When they agree to arbitration, some of Ali's men leave him. They become known as the Kharijites, and the Ibadis of Oman later grow out of their movement.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 657,
+      "end": 657
+    },
+    "sequence": 16571,
+    "era": "islam-first-caliphs",
+    "region": "syria",
+    "place": "Siffin, on the Euphrates",
+    "locations": [
+      {
+        "place": "siffin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 37 AH"
+      }
+    ]
+  },
+  {
+    "id": "killing-of-ali",
+    "title": "Ali is killed at Kufa",
+    "summary": "A Kharijite strikes Ali down in the mosque at Kufa. His son Hasan gives up his claim to Mu'awiya some months later.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 661,
+      "end": 661
+    },
+    "sequence": 16611,
+    "era": "islam-first-caliphs",
+    "region": "mesopotamia",
+    "place": "Kufa and Najaf",
+    "locations": [
+      {
+        "place": "kufa",
+        "certainty": "known"
+      },
+      {
+        "place": "najaf",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 40 AH"
+      },
+      {
+        "work": "al-irshad",
+        "ref": "The life of the Commander of the Faithful"
+      }
+    ],
+    "note": "Shia honour Ali as the first imam. His shrine at Najaf became one of the great centres of Shia learning."
+  },
+  {
+    "id": "umayyad-caliphate",
+    "title": "Umayyad caliphate",
+    "summary": "Mu'awiya makes Damascus the capital, and the caliphate passes down within his family. It comes to stretch from Spain to the Indus.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 661,
+      "end": 750
+    },
+    "sequence": 16612,
+    "era": "islam-umayyads",
+    "region": "syria",
+    "place": "Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Years 41–132 AH"
+      },
+      {
+        "work": "baladhuri",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "founding-of-kairouan",
+    "title": "Kairouan is founded",
+    "summary": "Uqba ibn Nafi sets up a camp city in North Africa. Its Great Mosque becomes a centre for the spread of Islam in the west.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 670,
+      "end": 670
+    },
+    "sequence": 16701,
+    "era": "islam-umayyads",
+    "region": "north-africa",
+    "place": "Kairouan, Tunisia",
+    "locations": [
+      {
+        "place": "kairouan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-abd-al-hakam",
+        "ref": "The conquest of North Africa"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 499"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-karbala",
+    "title": "Husayn is killed at Karbala",
+    "summary": "Muhammad's grandson Husayn refuses to accept Yazid as caliph. He is killed with his small band of family and followers. Shia mourn him each year at Ashura.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 680,
+      "end": 680
+    },
+    "sequence": 16801,
+    "era": "islam-umayyads",
+    "region": "mesopotamia",
+    "place": "Karbala",
+    "locations": [
+      {
+        "place": "karbala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 61 AH"
+      },
+      {
+        "work": "al-irshad",
+        "ref": "The life of Imam al-Husayn"
+      }
+    ],
+    "note": "Karbala became the central story of Shia faith. Sunnis also honour Husayn and regret his death."
+  },
+  {
+    "id": "dome-of-the-rock",
+    "title": "The Dome of the Rock is built",
+    "summary": "The caliph Abd al-Malik builds a domed shrine where the Jewish Temple had stood. Its inscription, among the earliest dated writings from the Qur'an, praises Jesus as a prophet and rejects the Trinity.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 691,
+      "end": 692
+    },
+    "sequence": 16911,
+    "era": "islam-umayyads",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "dome-inscription",
+        "ref": "Mosaic inscription dated 72 AH"
+      },
+      {
+        "work": "yaqubi",
+        "ref": "The reign of Abd al-Malik"
+      }
+    ],
+    "note": "The connection with Muhammad's ascension appears in later sources. Historians debate why it was built."
+  },
+  {
+    "id": "arabic-coinage",
+    "title": "Coins with words instead of pictures",
+    "summary": "Abd al-Malik issues gold coins that carry the declaration of faith in Arabic, and Arabic becomes the language of government.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 696,
+      "end": 697
+    },
+    "sequence": 16961,
+    "era": "islam-umayyads",
+    "region": "syria",
+    "place": "Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "baladhuri",
+        "ref": "On the coinage"
+      }
+    ]
+  },
+  {
+    "id": "great-mosque-of-damascus",
+    "title": "The Great Mosque of Damascus",
+    "summary": "Al-Walid I builds a great mosque where the church of Saint John the Baptist had stood, and before it a Roman temple.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 706,
+      "end": 715
+    },
+    "sequence": 17061,
+    "era": "islam-umayyads",
+    "region": "syria",
+    "place": "Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "baladhuri",
+        "ref": "The conquest of Damascus"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 20"
+      }
+    ],
+    "note": "A shrine inside is honoured by Muslims and Christians as the resting place of the head of John the Baptist."
+  },
+  {
+    "id": "conquest-of-hispania",
+    "title": "Muslim armies cross into Spain",
+    "summary": "Tariq ibn Ziyad crosses from Africa and defeats Roderic, king of the Visigoths. Within a few years most of the peninsula is under Muslim rule, as al-Andalus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 711,
+      "end": 711
+    },
+    "sequence": 17111,
+    "era": "islam-umayyads",
+    "region": "iberia",
+    "place": "Gibraltar and southern Spain",
+    "locations": [
+      {
+        "place": "gibraltar",
+        "certainty": "known"
+      },
+      {
+        "place": "cordoba",
+        "certainty": "known"
+      },
+      {
+        "place": "toledo",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-abd-al-hakam",
+        "ref": "The conquest of al-Andalus"
+      },
+      {
+        "work": "chronicle-of-754",
+        "ref": "Entry for the invasion"
+      }
+    ]
+  },
+  {
+    "id": "conquest-of-sindh",
+    "title": "Sindh comes under Muslim rule",
+    "summary": "Muhammad ibn al-Qasim takes the lower Indus for the Umayyads. Hindus and Buddhists there are given the protected status of Jews and Christians.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 711,
+      "end": 712
+    },
+    "sequence": 17112,
+    "era": "islam-umayyads",
+    "region": "india",
+    "place": "Debal, near Karachi",
+    "locations": [
+      {
+        "place": "debal",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "baladhuri",
+        "ref": "The conquest of as-Sind"
+      }
+    ]
+  },
+  {
+    "id": "second-siege-of-constantinople",
+    "title": "Constantinople holds out",
+    "summary": "A great Umayyad army and fleet besiege the Byzantine capital for a year and fail.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 717,
+      "end": 718
+    },
+    "sequence": 17171,
+    "era": "islam-umayyads",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 98 AH"
+      },
+      {
+        "work": "theophanes",
+        "ref": "Year of the world 6209"
+      }
+    ]
+  },
+  {
+    "id": "death-of-hasan-al-basri",
+    "title": "Hasan al-Basri dies",
+    "summary": "The preacher of Basra is remembered for his piety and warnings against worldly wealth. Later Sufis count him among their first teachers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 728,
+      "end": 728
+    },
+    "sequence": 17281,
+    "era": "islam-umayyads",
+    "region": "mesopotamia",
+    "place": "Basra",
+    "locations": [
+      {
+        "place": "basra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-khallikan",
+        "ref": "Entry on al-Hasan al-Basri"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-tours",
+    "title": "Battle of Tours",
+    "summary": "Charles Martel's Franks defeat an army from al-Andalus, and its commander Abd al-Rahman al-Ghafiqi is killed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 732,
+      "end": 732
+    },
+    "sequence": 17321,
+    "era": "islam-umayyads",
+    "region": "western-europe",
+    "place": "Between Tours and Poitiers",
+    "locations": [
+      {
+        "place": "moussais",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "chronicle-of-754",
+        "ref": "Entry for the battle"
+      },
+      {
+        "work": "ibn-abd-al-hakam",
+        "ref": "The governors of al-Andalus"
+      }
+    ],
+    "note": "Muslim sources mention it briefly, as the loss of a governor. Historians differ over whether it stopped a conquest or a raid."
+  },
+  {
+    "id": "revolt-of-zayd",
+    "title": "Zayd ibn Ali's revolt",
+    "summary": "A grandson of Husayn rises against the Umayyads at Kufa and is killed. The Zaydi branch of Shia Islam, found today in Yemen, takes its name from him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 740,
+      "end": 740
+    },
+    "sequence": 17401,
+    "era": "islam-umayyads",
+    "region": "mesopotamia",
+    "place": "Kufa",
+    "locations": [
+      {
+        "place": "kufa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Years 121–122 AH"
+      }
+    ]
+  },
+  {
+    "id": "abbasid-revolution",
+    "title": "The Abbasid revolution",
+    "summary": "A revolt that begins in Khurasan brings to power descendants of Muhammad's uncle al-Abbas. It draws on Persian converts and on Shia who hoped for a ruler from the Prophet's family.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 747,
+      "end": 750
+    },
+    "sequence": 17471,
+    "era": "islam-umayyads",
+    "region": "persia",
+    "place": "From Merv to Kufa",
+    "locations": [
+      {
+        "place": "merv",
+        "certainty": "known"
+      },
+      {
+        "place": "kufa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Years 129–132 AH"
+      }
+    ]
+  },
+  {
+    "id": "abbasid-caliphate",
+    "title": "Abbasid caliphate",
+    "summary": "The caliphs move the centre of the Muslim world to Iraq. From the 900s other powers do most of the ruling, but the caliph remains a symbol of unity for Sunnis.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 750,
+      "end": 1258
+    },
+    "sequence": 17501,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "From year 132 AH"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Years 132–628 AH"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-talas",
+    "title": "Battle of Talas",
+    "summary": "An Abbasid army defeats a Tang Chinese army in Central Asia.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 751,
+      "end": 751
+    },
+    "sequence": 17511,
+    "era": "islam-abbasids",
+    "region": "western-regions",
+    "place": "River Talas",
+    "locations": [
+      {
+        "place": "talas",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 133 AH"
+      },
+      {
+        "work": "jiu-tangshu",
+        "ref": "Biography of Li Siye"
+      }
+    ],
+    "note": "A later writer says that Chinese prisoners brought papermaking to Samarkand. Historians think paper was already known there."
+  },
+  {
+    "id": "umayyads-of-cordoba",
+    "title": "The Umayyads of Córdoba",
+    "summary": "Abd al-Rahman I, who escaped the killing of his family, founds a new state in Spain. His descendants take the title of caliph in 929.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 756,
+      "end": 1031
+    },
+    "sequence": 17561,
+    "era": "islam-abbasids",
+    "region": "iberia",
+    "place": "Córdoba",
+    "locations": [
+      {
+        "place": "cordoba",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-idhari",
+        "ref": "The Umayyads of al-Andalus"
+      }
+    ]
+  },
+  {
+    "id": "baghdad-founded",
+    "title": "Baghdad is founded",
+    "summary": "The caliph al-Mansur builds a round city on the Tigris. It grows into one of the largest cities in the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 762,
+      "end": 762
+    },
+    "sequence": 17621,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 145 AH"
+      }
+    ]
+  },
+  {
+    "id": "jafar-al-sadiq",
+    "title": "Ja'far al-Sadiq dies",
+    "summary": "The sixth Shia imam teaches many scholars, and Twelver Shia law is called Ja'fari after him. After his death some follow the line of his son Isma'il and become the Ismailis. Others follow his son Musa.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 765,
+      "end": 765
+    },
+    "sequence": 17651,
+    "era": "islam-abbasids",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "al-irshad",
+        "ref": "The life of Imam Ja'far al-Sadiq"
+      }
+    ]
+  },
+  {
+    "id": "abu-hanifa",
+    "title": "Abu Hanifa and the Hanafi school",
+    "summary": "Abu Hanifa of Kufa dies at Baghdad. The school of law named after him gives weight to reasoned opinion and becomes the most widely followed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 767,
+      "end": 767
+    },
+    "sequence": 17671,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-khallikan",
+        "ref": "Entry on Abu Hanifa"
+      }
+    ]
+  },
+  {
+    "id": "cordoba-mosque",
+    "title": "The Great Mosque of Córdoba",
+    "summary": "Abd al-Rahman I begins the mosque with its rows of double arches. It has been a cathedral since 1236.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 784,
+      "end": 786
+    },
+    "sequence": 17841,
+    "era": "islam-abbasids",
+    "region": "iberia",
+    "place": "Córdoba",
+    "locations": [
+      {
+        "place": "cordoba",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-idhari",
+        "ref": "The reign of Abd al-Rahman I"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 313"
+      }
+    ]
+  },
+  {
+    "id": "idrisid-dynasty",
+    "title": "Idrisid dynasty",
+    "summary": "Idris, a descendant of Ali, escapes to Morocco and founds a state there. Fez becomes its capital.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 788,
+      "end": 974
+    },
+    "sequence": 17881,
+    "era": "islam-abbasids",
+    "region": "north-africa",
+    "place": "Volubilis and Fez, Morocco",
+    "locations": [
+      {
+        "place": "walila",
+        "certainty": "known"
+      },
+      {
+        "place": "fez",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-khaldun",
+        "ref": "History of the Idrisids"
+      }
+    ]
+  },
+  {
+    "id": "malik-ibn-anas",
+    "title": "Malik ibn Anas and the Maliki school",
+    "summary": "Malik dies in Medina. His Muwatta, one of the first books of Muslim law, rests on the practice of that city. His school spreads across North and West Africa.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 795,
+      "end": 795
+    },
+    "sequence": 17951,
+    "era": "islam-abbasids",
+    "region": "arabia",
+    "place": "Medina",
+    "locations": [
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "muwatta",
+        "ref": "Throughout"
+      },
+      {
+        "work": "ibn-khallikan",
+        "ref": "Entry on Malik ibn Anas"
+      }
+    ]
+  },
+  {
+    "id": "aghlabid-dynasty",
+    "title": "Aghlabid dynasty",
+    "summary": "Ruling Tunisia in the caliph's name, the Aghlabids rebuild the mosque of Kairouan and begin the conquest of Sicily.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 800,
+      "end": 909
+    },
+    "sequence": 18001,
+    "era": "islam-abbasids",
+    "region": "north-africa",
+    "place": "Kairouan",
+    "locations": [
+      {
+        "place": "kairouan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 184 AH"
+      }
+    ]
+  },
+  {
+    "id": "rabia-of-basra",
+    "title": "Rabi'a of Basra",
+    "summary": "The poet and ascetic Rabi'a teaches love of God for God's own sake, not for hope of paradise or fear of hell.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 801,
+      "end": 801
+    },
+    "sequence": 18011,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Basra",
+    "locations": [
+      {
+        "place": "basra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "attar",
+        "ref": "Rabi'a al-Adawiyya"
+      }
+    ],
+    "note": "Most stories about her were written centuries later."
+  },
+  {
+    "id": "house-of-wisdom",
+    "title": "The House of Wisdom",
+    "summary": "Under the caliph al-Ma'mun, scholars in Baghdad translate Greek, Persian and Indian works into Arabic. Al-Khwarizmi writes the book on algebra that gives the subject its name.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 813,
+      "end": 833
+    },
+    "sequence": 18131,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-nadim",
+        "ref": "On the translations of the ancient sciences"
+      }
+    ],
+    "note": "Many translators were Christians. Historians now think much of the work was done outside the House of Wisdom itself."
+  },
+  {
+    "id": "tahirid-samanid",
+    "title": "Samanid dynasty",
+    "summary": "Persian rulers of Central Asia support Sunni scholarship, and Persian returns as a written language in Arabic letters.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 819,
+      "end": 999
+    },
+    "sequence": 18191,
+    "era": "islam-abbasids",
+    "region": "western-regions",
+    "place": "Bukhara and Samarkand",
+    "locations": [
+      {
+        "place": "bukhara",
+        "certainty": "known"
+      },
+      {
+        "place": "samarkand",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "narshakhi",
+        "ref": "The Samanids"
+      }
+    ]
+  },
+  {
+    "id": "al-shafii",
+    "title": "Al-Shafi'i sets out the roots of the law",
+    "summary": "Al-Shafi'i dies in Egypt. His Risala bases law on the Qur'an, the example of the Prophet, consensus and analogy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 820,
+      "end": 820
+    },
+    "sequence": 18201,
+    "era": "islam-abbasids",
+    "region": "egypt",
+    "place": "Fustat, now in Cairo",
+    "locations": [
+      {
+        "place": "fustat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "risala",
+        "ref": "Throughout"
+      },
+      {
+        "work": "ibn-khallikan",
+        "ref": "Entry on al-Shafi'i"
+      }
+    ]
+  },
+  {
+    "id": "conquest-of-sicily",
+    "title": "The conquest of Sicily",
+    "summary": "Armies from Tunisia take the island from the Byzantines over 75 years. Palermo becomes a rich Arab capital until the Normans take it in 1072.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 827,
+      "end": 902
+    },
+    "sequence": 18271,
+    "era": "islam-abbasids",
+    "region": "italy",
+    "place": "Sicily",
+    "locations": [
+      {
+        "place": "mazara",
+        "certainty": "known"
+      },
+      {
+        "place": "palermo",
+        "certainty": "known"
+      },
+      {
+        "place": "syracuse",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 212 AH"
+      }
+    ]
+  },
+  {
+    "id": "the-mihna",
+    "title": "The caliph tests the scholars",
+    "summary": "Caliphs punish scholars who will not say that the Qur'an was created. Ahmad ibn Hanbal refuses under flogging, and the policy fails. After this, scholars more than caliphs define Sunni belief.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 833,
+      "end": 851
+    },
+    "sequence": 18331,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Baghdad and Samarra",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      },
+      {
+        "place": "samarra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 218 AH"
+      }
+    ]
+  },
+  {
+    "id": "sack-of-st-peters",
+    "title": "Raiders sack Saint Peter's in Rome",
+    "summary": "Arab raiders from the sea plunder the basilicas of Peter and Paul outside the walls. Pope Leo IV then builds a wall around the Vatican.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 846,
+      "end": 846
+    },
+    "sequence": 18461,
+    "era": "islam-abbasids",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "liber-pontificalis",
+        "ref": "Life of Sergius II"
+      }
+    ]
+  },
+  {
+    "id": "ibn-hanbal",
+    "title": "Ahmad ibn Hanbal and the Hanbali school",
+    "summary": "Ibn Hanbal dies at Baghdad. The school that follows him, the fourth of the Sunni schools of law, holds closely to the Qur'an and hadith.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 855,
+      "end": 855
+    },
+    "sequence": 18551,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "musnad-ahmad",
+        "ref": "Throughout"
+      },
+      {
+        "work": "ibn-khallikan",
+        "ref": "Entry on Ahmad ibn Hanbal"
+      }
+    ]
+  },
+  {
+    "id": "al-bukhari-dies",
+    "title": "Al-Bukhari and the great hadith collections",
+    "summary": "Al-Bukhari dies after sifting reports of what Muhammad said and did. Sunnis rank his collection and that of his pupil Muslim highest after the Qur'an.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 870,
+      "end": 870
+    },
+    "sequence": 18701,
+    "era": "islam-abbasids",
+    "region": "western-regions",
+    "place": "Near Samarkand",
+    "locations": [
+      {
+        "place": "samarkand",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "bukhari",
+        "ref": "1"
+      },
+      {
+        "work": "muslim",
+        "ref": "8"
+      }
+    ]
+  },
+  {
+    "id": "occultation",
+    "title": "The Twelfth Imam is hidden",
+    "summary": "Twelver Shia believe that the last imam, Muhammad al-Mahdi, was hidden by God as a child in 874. After 941 no deputy speaks for him, and he will return to bring justice.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 874,
+      "end": 941
+    },
+    "sequence": 18741,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Samarra",
+    "locations": [
+      {
+        "place": "samarra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "al-kafi",
+        "ref": "Book of Proof, on the occultation"
+      },
+      {
+        "work": "al-irshad",
+        "ref": "The Twelfth Imam"
+      }
+    ],
+    "note": "Sunnis do not hold this belief. Many expect a Mahdi who is yet to be born."
+  },
+  {
+    "id": "zaydi-imamate",
+    "title": "Zaydi imams in Yemen",
+    "summary": "Yahya al-Hadi founds a Zaydi Shia state in the mountains of northern Yemen. Zaydi imams rule parts of the country, with breaks, until 1962.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 897,
+      "end": 897
+    },
+    "sequence": 18971,
+    "era": "islam-abbasids",
+    "region": "arabia",
+    "place": "Sa'dah, Yemen",
+    "locations": [
+      {
+        "place": "saada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Year 288 AH"
+      }
+    ]
+  },
+  {
+    "id": "fatimid-caliphate",
+    "title": "Fatimid caliphate",
+    "summary": "An Ismaili Shia family claims the caliphate against Baghdad. It rules from Tunisia and then Egypt, along with Mecca and Medina for much of the time.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 909,
+      "end": 1171
+    },
+    "sequence": 19091,
+    "era": "islam-abbasids",
+    "region": "egypt",
+    "place": "Mahdia, then Cairo",
+    "locations": [
+      {
+        "place": "mahdia",
+        "certainty": "known"
+      },
+      {
+        "place": "cairo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "maqrizi",
+        "ref": "The Fatimid caliphs"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Years 296–567 AH"
+      }
+    ]
+  },
+  {
+    "id": "volga-bulgars-convert",
+    "title": "An embassy to the Volga Bulgars",
+    "summary": "The caliph sends envoys to the king of the Volga Bulgars, who has asked for teachers and a mosque. Ibn Fadlan's report also describes a Viking ship burial.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 921,
+      "end": 922
+    },
+    "sequence": 19211,
+    "era": "islam-abbasids",
+    "region": "russia-caucasus",
+    "place": "Bolghar, on the Volga",
+    "locations": [
+      {
+        "place": "bolghar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-fadlan",
+        "ref": "Throughout"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 981"
+      }
+    ]
+  },
+  {
+    "id": "execution-of-al-hallaj",
+    "title": "Al-Hallaj is executed",
+    "summary": "The Sufi preacher al-Hallaj, famous for saying \"I am the Truth\", is put to death after a long trial. Some see him as a heretic and others as a martyr of love.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 922,
+      "end": 922
+    },
+    "sequence": 19221,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 309 AH"
+      },
+      {
+        "work": "attar",
+        "ref": "Husayn ibn Mansur al-Hallaj"
+      }
+    ]
+  },
+  {
+    "id": "tabari-dies",
+    "title": "Al-Tabari, historian and commentator",
+    "summary": "Al-Tabari dies in Baghdad. His history of the world and his commentary on the Qur'an preserve earlier accounts, often giving several versions side by side.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 923,
+      "end": 923
+    },
+    "sequence": 19231,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabari",
+        "ref": "Throughout"
+      },
+      {
+        "work": "ibn-khallikan",
+        "ref": "Entry on al-Tabari"
+      }
+    ]
+  },
+  {
+    "id": "black-stone-taken",
+    "title": "The Black Stone is carried off",
+    "summary": "The Qarmatians, a radical Ismaili group, attack Mecca during the pilgrimage and take the Black Stone. It is returned in 951.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 930,
+      "end": 930
+    },
+    "sequence": 19301,
+    "era": "islam-abbasids",
+    "region": "arabia",
+    "place": "Mecca and eastern Arabia",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      },
+      {
+        "place": "bahrain",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 317 AH"
+      }
+    ]
+  },
+  {
+    "id": "karakhanids-convert",
+    "title": "The Karakhanid Turks become Muslim",
+    "summary": "The ruler Satuq Bughra Khan accepts Islam, and by tradition large numbers of Turks follow. Turkic peoples soon become a leading power in the Muslim world.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 934,
+      "end": 960
+    },
+    "sequence": 19341,
+    "era": "islam-abbasids",
+    "region": "western-regions",
+    "place": "Kashgar",
+    "locations": [
+      {
+        "place": "kashgar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 349 AH"
+      }
+    ],
+    "note": "The conversion story is legendary in part. The dates come from later writers."
+  },
+  {
+    "id": "buyid-dynasty",
+    "title": "The Buyids in Baghdad",
+    "summary": "Shia commanders from northern Iran take power but leave the Sunni caliph in place. Shia scholars such as al-Mufid flourish, and Ashura and Ghadir are marked in public.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 945,
+      "end": 1055
+    },
+    "sequence": 19451,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 334 AH"
+      }
+    ]
+  },
+  {
+    "id": "cairo-and-al-azhar",
+    "title": "Cairo and al-Azhar are founded",
+    "summary": "The Fatimids take Egypt, build Cairo and open the mosque of al-Azhar. First a place of Ismaili teaching, it later becomes the best-known centre of Sunni learning.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 969,
+      "end": 972
+    },
+    "sequence": 19691,
+    "era": "islam-abbasids",
+    "region": "egypt",
+    "place": "Cairo",
+    "locations": [
+      {
+        "place": "cairo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "maqrizi",
+        "ref": "The foundation of Cairo"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 89"
+      }
+    ]
+  },
+  {
+    "id": "ghaznavid-dynasty",
+    "title": "Ghaznavid dynasty",
+    "summary": "Turkic rulers of Ghazni raid northern India and patronise Persian letters. Firdawsi completes his Shahnama in this period.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 977,
+      "end": 1186
+    },
+    "sequence": 19771,
+    "era": "islam-abbasids",
+    "region": "western-regions",
+    "place": "Ghazni, Afghanistan",
+    "locations": [
+      {
+        "place": "ghazni",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "utbi",
+        "ref": "Throughout"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "From year 366 AH"
+      }
+    ]
+  },
+  {
+    "id": "al-hakim-destroys-holy-sepulchre",
+    "title": "Al-Hakim destroys the Holy Sepulchre",
+    "summary": "The Fatimid caliph al-Hakim orders the church in Jerusalem torn down. Its rebuilding is later allowed under his successors and finished with Byzantine money by 1048.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1009,
+      "end": 1009
+    },
+    "sequence": 20091,
+    "era": "islam-abbasids",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "golgotha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "yahya-of-antioch",
+        "ref": "The reign of al-Hakim"
+      },
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "Year 398 AH"
+      }
+    ],
+    "note": "This broke with the usual Muslim protection of churches. News of it reached western Europe and was remembered in the age of the Crusades."
+  },
+  {
+    "id": "druze-begin",
+    "title": "The Druze faith begins",
+    "summary": "Preachers in Cairo teach that God was revealed in the caliph al-Hakim. Their followers, the Druze of Lebanon, Syria and Israel, grow into a separate faith.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1017,
+      "end": 1017
+    },
+    "sequence": 20171,
+    "era": "islam-abbasids",
+    "region": "egypt",
+    "place": "Cairo",
+    "locations": [
+      {
+        "place": "cairo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "epistles-of-wisdom",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "avicenna-canon",
+    "title": "Avicenna's Canon of Medicine",
+    "summary": "Ibn Sina, known in Europe as Avicenna, completes a medical encyclopaedia used for centuries in both Muslim and Christian schools. His philosophy also shapes Muslim and Catholic theology.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1025,
+      "end": 1025
+    },
+    "sequence": 20251,
+    "era": "islam-abbasids",
+    "region": "persia",
+    "place": "Hamadan and Isfahan",
+    "locations": [
+      {
+        "place": "hamadan",
+        "certainty": "known"
+      },
+      {
+        "place": "isfahan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "canon-of-medicine",
+        "ref": "Throughout"
+      },
+      {
+        "work": "ibn-khallikan",
+        "ref": "Entry on Ibn Sina"
+      }
+    ]
+  },
+  {
+    "id": "somnath-raid",
+    "title": "Mahmud raids Somnath",
+    "summary": "Mahmud of Ghazni plunders the Hindu temple of Shiva at Somnath. The scholar al-Biruni, attached to his court, writes a careful study of Indian religion.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1025,
+      "end": 1026
+    },
+    "sequence": 20252,
+    "era": "islam-abbasids",
+    "region": "india",
+    "place": "Somnath, Gujarat",
+    "locations": [
+      {
+        "place": "somnath",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 416 AH"
+      },
+      {
+        "work": "al-biruni",
+        "ref": "On the idol of Somnath"
+      }
+    ]
+  },
+  {
+    "id": "takrur-and-ghana",
+    "title": "Islam in the kingdoms of West Africa",
+    "summary": "Traders bring Islam across the Sahara. War Jabi, king of Takrur on the Senegal River, becomes Muslim, and the capital of Ghana has a Muslim town with twelve mosques.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1030,
+      "end": 1076
+    },
+    "sequence": 20301,
+    "era": "islam-abbasids",
+    "region": "west-africa",
+    "place": "Takrur, Ghana and Gao",
+    "locations": [
+      {
+        "place": "takrur",
+        "certainty": "approximate"
+      },
+      {
+        "place": "koumbi-saleh",
+        "certainty": "known"
+      },
+      {
+        "place": "gao",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "al-bakri",
+        "ref": "The land of the Blacks"
+      }
+    ],
+    "note": "Older books say the Almoravids conquered Ghana in 1076. Many historians now doubt it."
+  },
+  {
+    "id": "seljuk-empire",
+    "title": "Seljuk Empire",
+    "summary": "Turkic rulers unite lands from Central Asia to Syria. They restore Sunni power in Baghdad in 1055 and found colleges for Sunni learning.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1037,
+      "end": 1194
+    },
+    "sequence": 20371,
+    "era": "islam-abbasids",
+    "region": "persia",
+    "place": "Nishapur, Isfahan and Baghdad",
+    "locations": [
+      {
+        "place": "nishapur",
+        "certainty": "known"
+      },
+      {
+        "place": "isfahan",
+        "certainty": "known"
+      },
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Years 429–590 AH"
+      }
+    ]
+  },
+  {
+    "id": "almoravid-dynasty",
+    "title": "Almoravid dynasty",
+    "summary": "A reform movement among Saharan Berbers builds an empire from the Senegal River to Spain and spreads Maliki law.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1050,
+      "end": 1147
+    },
+    "sequence": 20501,
+    "era": "islam-abbasids",
+    "region": "north-africa",
+    "place": "Marrakesh",
+    "locations": [
+      {
+        "place": "marrakesh",
+        "certainty": "known"
+      },
+      {
+        "place": "aghmat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "al-bakri",
+        "ref": "On the Almoravids"
+      },
+      {
+        "work": "ibn-idhari",
+        "ref": "The Almoravids"
+      }
+    ]
+  },
+  {
+    "id": "nizamiyya-of-baghdad",
+    "title": "The Nizamiyya colleges",
+    "summary": "The Seljuk minister Nizam al-Mulk opens a college of Shafi'i law in Baghdad, one of a chain. The madrasa becomes the usual home of Sunni learning.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1065,
+      "end": 1067
+    },
+    "sequence": 20651,
+    "era": "islam-abbasids",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 459 AH"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-manzikert",
+    "title": "Battle of Manzikert",
+    "summary": "The Seljuk sultan Alp Arslan defeats and captures the Byzantine emperor Romanos IV. Turks settle across Asia Minor, and the emperors' calls for help lead towards the First Crusade.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1071,
+      "end": 1071
+    },
+    "sequence": 20711,
+    "era": "islam-abbasids",
+    "region": "asia-minor",
+    "place": "Manzikert, near Lake Van",
+    "locations": [
+      {
+        "place": "manzikert",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 463 AH"
+      },
+      {
+        "work": "psellus",
+        "ref": "Book 7"
+      }
+    ]
+  },
+  {
+    "id": "nizari-ismailis",
+    "title": "The Nizari Ismailis at Alamut",
+    "summary": "Hasan-i Sabbah seizes the fortress of Alamut. When the Fatimid line is disputed in 1094, his followers back Nizar. Their mountain state lasts until the Mongols come. The Aga Khans trace their line to them.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1090,
+      "end": 1256
+    },
+    "sequence": 20901,
+    "era": "islam-abbasids",
+    "region": "persia",
+    "place": "Alamut",
+    "locations": [
+      {
+        "place": "alamut",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "juvayni",
+        "ref": "The Ismailis of Alamut"
+      }
+    ],
+    "note": "Their enemies called them Assassins. Many of the stories told about them are legend."
+  },
+  {
+    "id": "al-ghazali-revival",
+    "title": "Al-Ghazali's Revival of the Religious Sciences",
+    "summary": "Al-Ghazali leaves his chair in Baghdad in 1095 after a spiritual crisis. His great book joins law, theology and Sufi devotion, and he is often called the Renewer of his century.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1096,
+      "end": 1106
+    },
+    "sequence": 20961,
+    "era": "islam-crusades",
+    "region": "persia",
+    "place": "Damascus, Jerusalem and Tus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "tus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ghazali-deliverer",
+        "ref": "On the way of the Sufis"
+      },
+      {
+        "work": "ihya",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "al-sulami-calls-for-jihad",
+    "title": "Al-Sulami calls for an answer to the crusaders",
+    "summary": "The Damascus scholar al-Sulami preaches that the Franks succeed because Muslims are divided and have neglected their faith. Few rulers act on it at the time.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1105,
+      "end": 1105
+    },
+    "sequence": 21051,
+    "era": "islam-crusades",
+    "region": "syria",
+    "place": "Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "al-sulami",
+        "ref": "Book of Jihad, parts 2, 8, 9 and 12"
+      }
+    ]
+  },
+  {
+    "id": "field-of-blood",
+    "title": "The Field of Blood",
+    "summary": "Ilghazi of Mardin destroys the army of crusader Antioch. Its regent Roger of Salerno is killed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1119,
+      "end": 1119
+    },
+    "sequence": 21191,
+    "era": "islam-crusades",
+    "region": "syria",
+    "place": "Near Aleppo",
+    "locations": [
+      {
+        "place": "sarmada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "Year 513 AH"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 513 AH"
+      },
+      {
+        "work": "usama",
+        "ref": "On the battles of Ilghazi"
+      }
+    ]
+  },
+  {
+    "id": "almohad-caliphate",
+    "title": "Almohad caliphate",
+    "summary": "Ibn Tumart preaches strict belief in God's unity in the Atlas mountains. His followers replace the Almoravids in Morocco and Spain.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1121,
+      "end": 1269
+    },
+    "sequence": 21211,
+    "era": "islam-crusades",
+    "region": "north-africa",
+    "place": "Tinmel and Marrakesh",
+    "locations": [
+      {
+        "place": "tinmel",
+        "certainty": "known"
+      },
+      {
+        "place": "marrakesh",
+        "certainty": "known"
+      },
+      {
+        "place": "seville",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "al-marrakushi",
+        "ref": "The Almohads"
+      }
+    ],
+    "note": "Early Almohad rulers pressed Jews and Christians to convert or leave. The family of Maimonides was among those who left."
+  },
+  {
+    "id": "zengid-dynasty",
+    "title": "Zengid dynasty",
+    "summary": "Zengi unites Mosul and Aleppo and takes Edessa from the crusaders in 1144. His son Nur al-Din brings Damascus in and prepares the recovery of Jerusalem.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1127,
+      "end": 1250
+    },
+    "sequence": 21271,
+    "era": "islam-crusades",
+    "region": "syria",
+    "place": "Mosul and Aleppo",
+    "locations": [
+      {
+        "place": "mosul",
+        "certainty": "known"
+      },
+      {
+        "place": "aleppo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "From year 521 AH"
+      },
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "From year 521 AH"
+      }
+    ]
+  },
+  {
+    "id": "nur-al-din-takes-damascus",
+    "title": "Nur al-Din unites Muslim Syria",
+    "summary": "Nur al-Din enters Damascus with little resistance. He founds colleges, a hospital and a house of hadith, and presents the war against the crusaders as a religious duty.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1154,
+      "end": 1154
+    },
+    "sequence": 21541,
+    "era": "islam-crusades",
+    "region": "syria",
+    "place": "Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-qalanisi",
+        "ref": "Year 549 AH"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 549 AH"
+      }
+    ]
+  },
+  {
+    "id": "abd-al-qadir-al-jilani",
+    "title": "Abd al-Qadir al-Jilani and the Qadiriyya",
+    "summary": "The preacher Abd al-Qadir dies in Baghdad. The Qadiriyya, one of the first great Sufi orders, takes his name and spreads from West Africa to Indonesia.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1166,
+      "end": 1166
+    },
+    "sequence": 21661,
+    "era": "islam-crusades",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 561 AH"
+      }
+    ]
+  },
+  {
+    "id": "ayyubid-dynasty",
+    "title": "Ayyubid dynasty",
+    "summary": "Saladin, of a Kurdish family, ends the Fatimid caliphate and returns Egypt to Sunni rule. His family governs Egypt until 1250 and most of Syria until the Mongols come in 1260.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1171,
+      "end": 1260
+    },
+    "sequence": 21711,
+    "era": "islam-crusades",
+    "region": "egypt",
+    "place": "Cairo and Damascus",
+    "locations": [
+      {
+        "place": "cairo",
+        "certainty": "known"
+      },
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-athir",
+        "ref": "From year 567 AH"
+      },
+      {
+        "work": "ibn-wasil",
+        "ref": "Throughout"
+      },
+      {
+        "work": "baha-al-din",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "chishti-order",
+    "title": "Mu'in al-Din Chishti at Ajmer",
+    "summary": "A Sufi teacher from Sistan settles at Ajmer. The Chishti order becomes the most loved in India, and people of many faiths visit his shrine.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1192,
+      "end": 1236
+    },
+    "sequence": 21921,
+    "era": "islam-crusades",
+    "region": "india",
+    "place": "Ajmer",
+    "locations": [
+      {
+        "place": "ajmer",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "siyar-al-awliya",
+        "ref": "Mu'in al-Din Chishti"
+      }
+    ]
+  },
+  {
+    "id": "averroes-dies",
+    "title": "Averroes, philosopher of Córdoba",
+    "summary": "Ibn Rushd dies in Marrakesh. He argued that philosophy and revelation cannot disagree. His commentaries on Aristotle were studied by Thomas Aquinas and other Christian and Jewish thinkers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1198,
+      "end": 1198
+    },
+    "sequence": 21981,
+    "era": "islam-crusades",
+    "region": "north-africa",
+    "place": "Marrakesh",
+    "locations": [
+      {
+        "place": "marrakesh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "decisive-treatise",
+        "ref": "Throughout"
+      },
+      {
+        "work": "al-marrakushi",
+        "ref": "Ibn Rushd at the Almohad court"
+      }
+    ]
+  },
+  {
+    "id": "delhi-sultanate",
+    "title": "Delhi Sultanate",
+    "summary": "Turkic and Afghan sultans rule much of northern India from Delhi. Persian culture and Sufi orders take root beside Hindu traditions.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1206,
+      "end": 1526
+    },
+    "sequence": 22061,
+    "era": "islam-crusades",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "juzjani",
+        "ref": "The Shamsi sultans"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 233"
+      }
+    ]
+  },
+  {
+    "id": "mongols-destroy-khwarazm",
+    "title": "The Mongols overrun Central Asia and Iran",
+    "summary": "Genghis Khan's armies destroy great cities of Islam. The historian Ibn al-Athir writes that he could hardly bear to record it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1219,
+      "end": 1221
+    },
+    "sequence": 22191,
+    "era": "islam-crusades",
+    "region": "western-regions",
+    "place": "Bukhara, Samarkand and Merv",
+    "locations": [
+      {
+        "place": "bukhara",
+        "certainty": "known"
+      },
+      {
+        "place": "samarkand",
+        "certainty": "known"
+      },
+      {
+        "place": "merv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "juvayni",
+        "ref": "The conquest of Bukhara and Samarkand"
+      },
+      {
+        "work": "ibn-al-athir",
+        "ref": "Year 617 AH"
+      }
+    ]
+  },
+  {
+    "id": "nasrid-granada",
+    "title": "Nasrid kingdom of Granada",
+    "summary": "The last Muslim state in Spain survives for more than 250 years, often paying tribute to Castile. Its rulers build the Alhambra.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1232,
+      "end": 1492
+    },
+    "sequence": 22321,
+    "era": "islam-crusades",
+    "region": "iberia",
+    "place": "Granada",
+    "locations": [
+      {
+        "place": "granada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-khatib",
+        "ref": "Throughout"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 314"
+      }
+    ]
+  },
+  {
+    "id": "mali-empire",
+    "title": "Mali Empire",
+    "summary": "Founded by Sundiata Keita, Mali grows rich on gold, and its Muslim kings make Timbuktu a city of scholars.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1235,
+      "end": 1670
+    },
+    "sequence": 22351,
+    "era": "islam-crusades",
+    "region": "west-africa",
+    "place": "Niani and Timbuktu",
+    "locations": [
+      {
+        "place": "niani",
+        "certainty": "traditional"
+      },
+      {
+        "place": "timbuktu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-khaldun",
+        "ref": "The kings of Mali"
+      },
+      {
+        "work": "al-umari",
+        "ref": "The kingdom of Mali"
+      }
+    ]
+  },
+  {
+    "id": "ibn-arabi-dies",
+    "title": "Ibn Arabi, the Greatest Master",
+    "summary": "The Sufi thinker from Murcia dies in Damascus. His writings on the unity of being influence Muslim thought from Turkey to Indonesia, and draw strong criticism too.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1240,
+      "end": 1240
+    },
+    "sequence": 22401,
+    "era": "islam-crusades",
+    "region": "syria",
+    "place": "Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "fusus",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "mamluk-sultanate",
+    "title": "Mamluk Sultanate",
+    "summary": "Soldiers bought as slaves take power in Egypt. Shajar al-Durr briefly rules as sultana. The Mamluks stop the Mongols and end the crusader states.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1250,
+      "end": 1517
+    },
+    "sequence": 22501,
+    "era": "islam-crusades",
+    "region": "egypt",
+    "place": "Cairo",
+    "locations": [
+      {
+        "place": "cairo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "maqrizi",
+        "ref": "The Mamluk sultans"
+      },
+      {
+        "work": "ibn-wasil",
+        "ref": "The end of the Ayyubids"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-baghdad",
+    "title": "The Mongols take Baghdad",
+    "summary": "Hülegü's army sacks the city and kills the caliph al-Musta'sim, ending the Abbasid caliphate in Iraq. Estimates of the dead vary widely.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1258,
+      "end": 1258
+    },
+    "sequence": 22581,
+    "era": "islam-crusades",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "juvayni",
+        "ref": "Appendix by Nasir al-Din al-Tusi"
+      },
+      {
+        "work": "ibn-kathir",
+        "ref": "Year 656 AH"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-ayn-jalut",
+    "title": "Battle of Ayn Jalut",
+    "summary": "The Mamluks under Qutuz and Baybars defeat a Mongol army in Galilee. The crusaders at Acre let them pass through their land.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1260,
+      "end": 1260
+    },
+    "sequence": 22601,
+    "era": "islam-crusades",
+    "region": "holy-land",
+    "place": "Spring of Harod, Jezreel Valley",
+    "locations": [
+      {
+        "place": "jezreel-valley",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-kathir",
+        "ref": "Year 658 AH"
+      },
+      {
+        "work": "ibn-abd-al-zahir",
+        "ref": "The battle of Ayn Jalut"
+      }
+    ]
+  },
+  {
+    "id": "samudera-pasai",
+    "title": "Islam reaches Sumatra",
+    "summary": "The port of Samudera Pasai has a Muslim ruler, al-Malik al-Salih, whose gravestone is dated 1297. Trade and Sufi teachers carry Islam through the islands.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1267,
+      "end": 1297
+    },
+    "sequence": 22671,
+    "era": "islam-crusades",
+    "region": "southeast-asia",
+    "place": "Samudera Pasai, northern Sumatra",
+    "locations": [
+      {
+        "place": "pasai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "pasai-gravestone",
+        "ref": "Gravestone dated 696 AH"
+      },
+      {
+        "work": "ibn-battuta",
+        "ref": "Sumatra"
+      }
+    ]
+  },
+  {
+    "id": "rumi-dies",
+    "title": "Rumi, poet of divine love",
+    "summary": "Jalal al-Din Rumi dies at Konya. His Persian Masnavi is read across the Muslim world, and his followers become the Mevlevi order, known for its whirling prayer.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1273,
+      "end": 1273
+    },
+    "sequence": 22731,
+    "era": "islam-crusades",
+    "region": "asia-minor",
+    "place": "Konya",
+    "locations": [
+      {
+        "place": "iconium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "masnavi",
+        "ref": "Throughout"
+      },
+      {
+        "work": "aflaki",
+        "ref": "Life of Jalal al-Din Rumi"
+      }
+    ]
+  },
+  {
+    "id": "ghazan-becomes-muslim",
+    "title": "The Mongols of Iran become Muslim",
+    "summary": "Ghazan, Hülegü's great-grandson, accepts Islam on taking the throne. Within forty years of the fall of Baghdad its conquerors rule as Muslims.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1295,
+      "end": 1295
+    },
+    "sequence": 22951,
+    "era": "islam-sultanates",
+    "region": "persia",
+    "place": "Near Tehran",
+    "locations": [
+      {
+        "place": "tehran",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "rashid-al-din",
+        "ref": "The reign of Ghazan Khan"
+      }
+    ]
+  },
+  {
+    "id": "ottoman-empire",
+    "title": "Ottoman Empire",
+    "summary": "A small Turkish state grows to rule south-eastern Europe, the Middle East and North Africa. From 1517 its sultans guard Mecca and Medina, and later they claim the caliphate.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1299,
+      "end": 1922
+    },
+    "sequence": 22991,
+    "era": "islam-sultanates",
+    "region": "asia-minor",
+    "place": "Söğüt, Bursa and Istanbul",
+    "locations": [
+      {
+        "place": "sogut",
+        "certainty": "known"
+      },
+      {
+        "place": "bursa",
+        "certainty": "known"
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ottoman-chronicles",
+        "ref": "The reign of Osman"
+      }
+    ]
+  },
+  {
+    "id": "kilwa",
+    "title": "Kilwa and the Swahili coast",
+    "summary": "Muslim trading cities line the East African coast. Ibn Battuta visits Kilwa in 1331 and praises its people's devotion. Muslims had been building mosques on this coast since at least the 700s.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1300,
+      "end": 1331
+    },
+    "sequence": 23001,
+    "era": "islam-sultanates",
+    "region": "east-africa",
+    "place": "Kilwa Kisiwani, Tanzania",
+    "locations": [
+      {
+        "place": "kilwa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-battuta",
+        "ref": "The Swahili coast"
+      },
+      {
+        "work": "kilwa-chronicle",
+        "ref": "Throughout"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 144"
+      }
+    ]
+  },
+  {
+    "id": "golden-horde-converts",
+    "title": "The Golden Horde adopts Islam",
+    "summary": "Uzbek Khan makes Islam the religion of the Mongol state on the Volga. The Tatars of Russia are Muslim to this day.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1313,
+      "end": 1313
+    },
+    "sequence": 23131,
+    "era": "islam-sultanates",
+    "region": "russia-caucasus",
+    "place": "Sarai, on the Volga",
+    "locations": [
+      {
+        "place": "sarai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-battuta",
+        "ref": "The land of Sultan Uzbek"
+      }
+    ],
+    "note": "An earlier khan, Berke, had already become Muslim in the 1250s."
+  },
+  {
+    "id": "mansa-musa-hajj",
+    "title": "Mansa Musa's pilgrimage",
+    "summary": "The king of Mali crosses the Sahara with a huge caravan. He spends so much gold in Cairo that its price falls. He brings back scholars and builds mosques.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1324,
+      "end": 1324
+    },
+    "sequence": 23241,
+    "era": "islam-sultanates",
+    "region": "egypt",
+    "place": "From Mali to Cairo and Mecca",
+    "locations": [
+      {
+        "place": "niani",
+        "certainty": "traditional"
+      },
+      {
+        "place": "cairo",
+        "certainty": "known"
+      },
+      {
+        "place": "mecca",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "al-umari",
+        "ref": "The kingdom of Mali"
+      },
+      {
+        "work": "ibn-khaldun",
+        "ref": "The kings of Mali"
+      }
+    ]
+  },
+  {
+    "id": "djinguereber-mosque",
+    "title": "The Djinguereber Mosque in Timbuktu",
+    "summary": "Mansa Musa has a great mosque of earth built in Timbuktu. The city becomes famous for its scholars and libraries.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1325,
+      "end": 1327
+    },
+    "sequence": 23251,
+    "era": "islam-sultanates",
+    "region": "west-africa",
+    "place": "Timbuktu",
+    "locations": [
+      {
+        "place": "timbuktu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tarikh-al-sudan",
+        "ref": "On Timbuktu and its mosques"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 119"
+      }
+    ]
+  },
+  {
+    "id": "ibn-battuta-travels",
+    "title": "The travels of Ibn Battuta",
+    "summary": "A young lawyer from Tangier sets out for Mecca and travels for nearly thirty years. His book shows how far one shared faith reached.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1325,
+      "end": 1354
+    },
+    "sequence": 23252,
+    "era": "islam-sultanates",
+    "region": "north-africa",
+    "place": "From Tangier to China and Mali",
+    "locations": [
+      {
+        "place": "tangier",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-battuta",
+        "ref": "Throughout"
+      }
+    ],
+    "note": "Some parts, such as China and Bolghar, may rest on other people's reports."
+  },
+  {
+    "id": "ibn-taymiyya-dies",
+    "title": "Ibn Taymiyya dies in prison",
+    "summary": "The Hanbali scholar criticised the cult of saints, Greek logic and rulers who set aside Muslim law. Later reformers, among them the Wahhabis, look back to him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1328,
+      "end": 1328
+    },
+    "sequence": 23281,
+    "era": "islam-sultanates",
+    "region": "syria",
+    "place": "Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-kathir",
+        "ref": "Year 728 AH"
+      }
+    ]
+  },
+  {
+    "id": "timurid-empire",
+    "title": "Timurid Empire",
+    "summary": "Timur conquers from Delhi to Damascus with great destruction, mostly of Muslim cities. His descendants make Samarkand and Herat centres of art and science.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1370,
+      "end": 1507
+    },
+    "sequence": 23701,
+    "era": "islam-sultanates",
+    "region": "western-regions",
+    "place": "Samarkand and Herat",
+    "locations": [
+      {
+        "place": "samarkand",
+        "certainty": "known"
+      },
+      {
+        "place": "herat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "yazdi",
+        "ref": "The Zafarnama"
+      },
+      {
+        "work": "ibn-arabshah",
+        "ref": "The life of Timur"
+      }
+    ]
+  },
+  {
+    "id": "muqaddimah",
+    "title": "Ibn Khaldun writes the Muqaddimah",
+    "summary": "Ibn Khaldun explains the rise and fall of dynasties by the strength of group feeling. His introduction to history is often called a first work of social science.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1377,
+      "end": 1377
+    },
+    "sequence": 23771,
+    "era": "islam-sultanates",
+    "region": "north-africa",
+    "place": "Qal'at Ibn Salama, Algeria",
+    "locations": [
+      {
+        "place": "qalat-ibn-salama",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "muqaddimah-work",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-kosovo",
+    "title": "Battle of Kosovo",
+    "summary": "The Ottoman sultan Murad I and the Serbian prince Lazar both die in the battle. Serbia soon comes under Ottoman power.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1389,
+      "end": 1389
+    },
+    "sequence": 23891,
+    "era": "islam-sultanates",
+    "region": "balkans",
+    "place": "Kosovo Field",
+    "locations": [
+      {
+        "place": "kosovo-field",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ottoman-chronicles",
+        "ref": "The reign of Murad I"
+      }
+    ]
+  },
+  {
+    "id": "naqshbandi-order",
+    "title": "Baha al-Din Naqshband",
+    "summary": "The founder of the Naqshbandi order dies near Bukhara. Known for silent remembrance of God, the order spreads through Central Asia, India and the Ottoman lands.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1389,
+      "end": 1389
+    },
+    "sequence": 23892,
+    "era": "islam-sultanates",
+    "region": "western-regions",
+    "place": "Near Bukhara",
+    "locations": [
+      {
+        "place": "bukhara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "rashahat",
+        "ref": "Baha al-Din Naqshband"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-nicopolis",
+    "title": "Battle of Nicopolis",
+    "summary": "Sultan Bayezid I defeats a crusade led by the king of Hungary with knights from France and Burgundy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1396,
+      "end": 1396
+    },
+    "sequence": 23961,
+    "era": "islam-sultanates",
+    "region": "balkans",
+    "place": "Nikopol, Bulgaria",
+    "locations": [
+      {
+        "place": "nikopol",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ottoman-chronicles",
+        "ref": "The reign of Bayezid I"
+      },
+      {
+        "work": "froissart",
+        "ref": "Book 4"
+      }
+    ]
+  },
+  {
+    "id": "malacca-sultanate",
+    "title": "Malacca becomes a Muslim port",
+    "summary": "The rulers of Malacca accept Islam in the early 1400s. Its trade helps make Malay a language of Islam until the Portuguese take the city in 1511.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1400,
+      "end": 1511
+    },
+    "sequence": 24001,
+    "era": "islam-sultanates",
+    "region": "southeast-asia",
+    "place": "Malacca",
+    "locations": [
+      {
+        "place": "malacca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "sejarah-melayu",
+        "ref": "Throughout"
+      }
+    ],
+    "note": "The year of the first conversion and the name of the first Muslim ruler are disputed."
+  },
+  {
+    "id": "fall-of-constantinople",
+    "title": "The Ottomans take Constantinople",
+    "summary": "Mehmed II, aged 21, ends the Byzantine Empire. The church of Hagia Sophia becomes a mosque, and the city becomes the Ottoman capital.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1453,
+      "end": 1453
+    },
+    "sequence": 24531,
+    "era": "islam-sultanates",
+    "region": "asia-minor",
+    "place": "Constantinople, now Istanbul",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "kritovoulos",
+        "ref": "Book 1"
+      },
+      {
+        "work": "ottoman-chronicles",
+        "ref": "The reign of Mehmed II"
+      }
+    ],
+    "note": "Muslims later linked the conquest to a hadith praising the army that would take the city. The Orthodox patriarchate continued under the sultan."
+  },
+  {
+    "id": "songhai-empire",
+    "title": "Songhai Empire",
+    "summary": "Songhai replaces Mali as the great power on the Niger. Askia Muhammad makes the pilgrimage and supports the scholars of Timbuktu. Morocco defeats the empire in 1591.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1464,
+      "end": 1591
+    },
+    "sequence": 24641,
+    "era": "islam-sultanates",
+    "region": "west-africa",
+    "place": "Gao and Timbuktu",
+    "locations": [
+      {
+        "place": "gao",
+        "certainty": "known"
+      },
+      {
+        "place": "timbuktu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tarikh-al-sudan",
+        "ref": "The Songhai kings"
+      }
+    ]
+  },
+  {
+    "id": "demak-sultanate",
+    "title": "The Demak Sultanate and the nine saints of Java",
+    "summary": "Demak becomes the first great Muslim state in Java. Tradition credits nine saints, the Walisongo, with spreading Islam through teaching, music and shadow plays.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1478,
+      "end": 1554
+    },
+    "sequence": 24781,
+    "era": "islam-sultanates",
+    "region": "southeast-asia",
+    "place": "Demak, Java",
+    "locations": [
+      {
+        "place": "demak",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "babad-tanah-jawi",
+        "ref": "The Walisongo and Demak"
+      }
+    ],
+    "note": "Much of the story of the nine saints is legend."
+  },
+  {
+    "id": "fall-of-granada",
+    "title": "The fall of Granada",
+    "summary": "Muhammad XII, called Boabdil, surrenders the last Muslim state in Spain to Ferdinand and Isabella. The treaty promises freedom of worship, but within ten years Muslims in Castile must convert or leave.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1492,
+      "end": 1492
+    },
+    "sequence": 24921,
+    "era": "islam-sultanates",
+    "region": "iberia",
+    "place": "Granada",
+    "locations": [
+      {
+        "place": "granada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "nubdhat-al-asr",
+        "ref": "The surrender of Granada"
+      },
+      {
+        "work": "granada-treaty",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "safavid-empire",
+    "title": "Safavid Empire",
+    "summary": "Shah Isma'il I makes Twelver Shia Islam the religion of Iran, which had been mostly Sunni. Scholars are invited from Lebanon and Iraq to teach it.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1501,
+      "end": 1736
+    },
+    "sequence": 25011,
+    "era": "islam-empires",
+    "region": "persia",
+    "place": "Tabriz and Isfahan",
+    "locations": [
+      {
+        "place": "tabriz",
+        "certainty": "known"
+      },
+      {
+        "place": "ardabil",
+        "certainty": "known"
+      },
+      {
+        "place": "isfahan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "iskandar-munshi",
+        "ref": "The reign of Shah Isma'il"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-chaldiran",
+    "title": "Battle of Chaldiran",
+    "summary": "The Ottoman sultan Selim I defeats Shah Isma'il. The border between Sunni Ottomans and Shia Safavids begins to settle near where Turkey and Iran meet today.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1514,
+      "end": 1514
+    },
+    "sequence": 25141,
+    "era": "islam-empires",
+    "region": "persia",
+    "place": "Chaldiran",
+    "locations": [
+      {
+        "place": "chaldiran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "iskandar-munshi",
+        "ref": "The reign of Shah Isma'il"
+      },
+      {
+        "work": "ottoman-chronicles",
+        "ref": "The reign of Selim I"
+      }
+    ]
+  },
+  {
+    "id": "ottomans-take-cairo",
+    "title": "The Ottomans take Cairo, Mecca and Medina",
+    "summary": "Selim I ends the Mamluk Sultanate and becomes Servant of the Two Holy Sanctuaries.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1516,
+      "end": 1517
+    },
+    "sequence": 25161,
+    "era": "islam-empires",
+    "region": "egypt",
+    "place": "Cairo",
+    "locations": [
+      {
+        "place": "cairo",
+        "certainty": "known"
+      },
+      {
+        "place": "mecca",
+        "certainty": "known"
+      },
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-iyas",
+        "ref": "Year 922–923 AH"
+      }
+    ],
+    "note": "A story that the last Abbasid in Cairo formally handed him the caliphate was first told in the 1700s."
+  },
+  {
+    "id": "mughal-empire",
+    "title": "Mughal Empire",
+    "summary": "Babur, a descendant of Timur, defeats the sultan of Delhi. His family rules most of India at its height, a Muslim dynasty over a mainly Hindu population.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1526,
+      "end": 1857
+    },
+    "sequence": 25261,
+    "era": "islam-empires",
+    "region": "india",
+    "place": "Agra, Delhi and Lahore",
+    "locations": [
+      {
+        "place": "agra",
+        "certainty": "known"
+      },
+      {
+        "place": "delhi",
+        "certainty": "known"
+      },
+      {
+        "place": "lahore",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "baburnama",
+        "ref": "The battle of Panipat"
+      },
+      {
+        "work": "akbarnama",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "suleiman-and-vienna",
+    "title": "The first siege of Vienna",
+    "summary": "Suleiman the Magnificent, having defeated Hungary at Mohács, besieges Vienna without success.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1529,
+      "end": 1529
+    },
+    "sequence": 25291,
+    "era": "islam-empires",
+    "region": "western-europe",
+    "place": "Vienna",
+    "locations": [
+      {
+        "place": "vienna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ottoman-chronicles",
+        "ref": "The campaign diary of Suleiman"
+      }
+    ]
+  },
+  {
+    "id": "adal-war",
+    "title": "War between Adal and Ethiopia",
+    "summary": "Imam Ahmad ibn Ibrahim conquers much of Christian Ethiopia with Ottoman support. He is killed in 1543 by an Ethiopian army helped by the Portuguese.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1529,
+      "end": 1543
+    },
+    "sequence": 25292,
+    "era": "islam-empires",
+    "region": "east-africa",
+    "place": "Harar and the Ethiopian highlands",
+    "locations": [
+      {
+        "place": "harar",
+        "certainty": "known"
+      },
+      {
+        "place": "ethiopia",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "futuh-al-habasha",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "suleymaniye-mosque",
+    "title": "The Süleymaniye Mosque",
+    "summary": "Sinan, the greatest Ottoman architect, builds a mosque for Suleiman with colleges, a hospital and a soup kitchen around it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1550,
+      "end": 1557
+    },
+    "sequence": 25501,
+    "era": "islam-empires",
+    "region": "asia-minor",
+    "place": "Istanbul",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "No. 356"
+      }
+    ]
+  },
+  {
+    "id": "kazan-falls",
+    "title": "Russia takes Kazan",
+    "summary": "Ivan the Terrible conquers the khanate of Kazan, bringing a large Muslim people under Russian rule.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1552,
+      "end": 1552
+    },
+    "sequence": 25521,
+    "era": "islam-empires",
+    "region": "russia-caucasus",
+    "place": "Kazan",
+    "locations": [
+      {
+        "place": "kazan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "kazan-chronicle",
+        "ref": "The capture of Kazan"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 980"
+      }
+    ]
+  },
+  {
+    "id": "akbar-house-of-worship",
+    "title": "Akbar's House of Worship",
+    "summary": "The Mughal emperor Akbar opens a hall for religious debate. First for Sunni scholars, it later hears Shia, Hindus, Jains, Zoroastrians and Jesuits.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1575,
+      "end": 1575
+    },
+    "sequence": 25751,
+    "era": "islam-empires",
+    "region": "india",
+    "place": "Fatehpur Sikri",
+    "locations": [
+      {
+        "place": "fatehpur-sikri",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "badauni",
+        "ref": "The Ibadat Khana"
+      },
+      {
+        "work": "akbarnama",
+        "ref": "The Ibadat Khana"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 255"
+      }
+    ]
+  },
+  {
+    "id": "isfahan-capital",
+    "title": "Isfahan becomes the Safavid capital",
+    "summary": "Shah Abbas I moves his court to Isfahan and builds a royal square with two of the finest mosques in Iran.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1598,
+      "end": 1598
+    },
+    "sequence": 25981,
+    "era": "islam-empires",
+    "region": "persia",
+    "place": "Isfahan",
+    "locations": [
+      {
+        "place": "isfahan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "iskandar-munshi",
+        "ref": "The reign of Shah Abbas I"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 115"
+      }
+    ]
+  },
+  {
+    "id": "expulsion-of-the-moriscos",
+    "title": "Spain expels the Moriscos",
+    "summary": "Philip III drives out about 300,000 descendants of Muslims who had been made to become Christians. Many settle in North Africa.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1609,
+      "end": 1614
+    },
+    "sequence": 26091,
+    "era": "islam-empires",
+    "region": "iberia",
+    "place": "Valencia and the rest of Spain",
+    "locations": [
+      {
+        "place": "valencia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "morisco-decree",
+        "ref": "Decree of 1609"
+      }
+    ]
+  },
+  {
+    "id": "sirhindi",
+    "title": "Ahmad Sirhindi",
+    "summary": "The Naqshbandi teacher called the Renewer of the Second Millennium dies. He pressed for strict loyalty to Muslim law in Mughal India.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1624,
+      "end": 1624
+    },
+    "sequence": 26241,
+    "era": "islam-empires",
+    "region": "india",
+    "place": "Sirhind",
+    "locations": [
+      {
+        "place": "sirhind",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "maktubat",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "taj-mahal",
+    "title": "The Taj Mahal",
+    "summary": "Shah Jahan builds a white marble tomb for his wife Mumtaz Mahal. Passages of the Qur'an on judgement and paradise run around its doors.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1632,
+      "end": 1653
+    },
+    "sequence": 26321,
+    "era": "islam-empires",
+    "region": "india",
+    "place": "Agra",
+    "locations": [
+      {
+        "place": "agra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "No. 252"
+      }
+    ]
+  },
+  {
+    "id": "aurangzeb-law",
+    "title": "Aurangzeb and the Fatawa Alamgiri",
+    "summary": "The Mughal emperor Aurangzeb has scholars compile a great digest of Hanafi law. He brings back the tax on non-Muslims in 1679. Historians still argue over his reign.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1667,
+      "end": 1675
+    },
+    "sequence": 26671,
+    "era": "islam-empires",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "fatawa-alamgiri",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "siege-of-vienna",
+    "title": "The second siege of Vienna",
+    "summary": "An Ottoman army under Kara Mustafa Pasha is broken by a relief force led by John III Sobieski of Poland. Over the next sixteen years the Ottomans lose Hungary.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1683,
+      "end": 1683
+    },
+    "sequence": 26831,
+    "era": "islam-empires",
+    "region": "western-europe",
+    "place": "Vienna",
+    "locations": [
+      {
+        "place": "vienna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ottoman-chronicles",
+        "ref": "The siege of Vienna"
+      }
+    ]
+  },
+  {
+    "id": "enslaved-muslims-in-the-americas",
+    "title": "Enslaved African Muslims in the Americas",
+    "summary": "Many West Africans taken to the Americas are Muslims. Ayuba Suleiman Diallo writes out the Qur'an from memory, and Muslims lead a slave revolt in Bahia, Brazil, in 1835.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1730,
+      "end": 1835
+    },
+    "sequence": 27301,
+    "era": "islam-empires",
+    "region": "americas",
+    "place": "Maryland and Bahia",
+    "locations": [
+      {
+        "place": "annapolis",
+        "certainty": "known"
+      },
+      {
+        "place": "salvador",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "bluett",
+        "ref": "Throughout"
+      },
+      {
+        "work": "bahia-trial",
+        "ref": "Trial records of 1835"
+      }
+    ]
+  },
+  {
+    "id": "wahhabi-saudi-pact",
+    "title": "Ibn Abd al-Wahhab and Ibn Saud make a pact",
+    "summary": "The preacher Muhammad ibn Abd al-Wahhab calls for a return to strict worship of God alone. He joins forces with Muhammad ibn Saud, and the first Saudi state follows.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1744,
+      "end": 1744
+    },
+    "sequence": 27441,
+    "era": "islam-empires",
+    "region": "arabia",
+    "place": "Diriyah, near Riyadh",
+    "locations": [
+      {
+        "place": "diriyah",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-ghannam",
+        "ref": "The alliance at Diriyah"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 1329"
+      }
+    ]
+  },
+  {
+    "id": "shah-waliullah",
+    "title": "Shah Waliullah of Delhi",
+    "summary": "The scholar who translated the Qur'an into Persian so that more people could understand it dies in Delhi. Several later Indian movements claim him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1762,
+      "end": 1762
+    },
+    "sequence": 27621,
+    "era": "islam-empires",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "hujjat-allah",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "napoleon-in-egypt",
+    "title": "Napoleon invades Egypt",
+    "summary": "A French army takes Cairo. The scholar al-Jabarti records the shock. Many histories use this as the start of the modern age in the Middle East.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1798,
+      "end": 1798
+    },
+    "sequence": 27981,
+    "era": "islam-colonial",
+    "region": "egypt",
+    "place": "Alexandria and Cairo",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      },
+      {
+        "place": "cairo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "jabarti",
+        "ref": "Year 1213 AH"
+      }
+    ]
+  },
+  {
+    "id": "wahhabis-sack-karbala",
+    "title": "Karbala is sacked",
+    "summary": "Forces of the first Saudi state attack the shrine of Husayn and kill thousands. An Egyptian army ends that state in 1818.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1802,
+      "end": 1802
+    },
+    "sequence": 28021,
+    "era": "islam-colonial",
+    "region": "mesopotamia",
+    "place": "Karbala",
+    "locations": [
+      {
+        "place": "karbala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "ibn-bishr",
+        "ref": "Year 1216 AH"
+      }
+    ],
+    "note": "Some sources date the attack to 1801."
+  },
+  {
+    "id": "sokoto-caliphate",
+    "title": "Sokoto Caliphate",
+    "summary": "The Fulani scholar Usman dan Fodio leads a reform movement and jihad in Hausaland. His daughter Nana Asma'u trains women as teachers. The British conquer the state in 1903.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1804,
+      "end": 1903
+    },
+    "sequence": 28041,
+    "era": "islam-colonial",
+    "region": "west-africa",
+    "place": "Gudu and Sokoto, Nigeria",
+    "locations": [
+      {
+        "place": "gudu",
+        "certainty": "approximate"
+      },
+      {
+        "place": "sokoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "infaq-al-maysur",
+        "ref": "The jihad"
+      },
+      {
+        "work": "bayan-wujub",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "java-war",
+    "title": "The Java War",
+    "summary": "Prince Diponegoro leads a revolt against Dutch rule and sees himself as a just Muslim king. Around 200,000 Javanese die.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1825,
+      "end": 1830
+    },
+    "sequence": 28251,
+    "era": "islam-colonial",
+    "region": "southeast-asia",
+    "place": "Yogyakarta, Java",
+    "locations": [
+      {
+        "place": "yogyakarta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "babad-diponegoro",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "algeria-abdelkader",
+    "title": "Abd al-Qadir resists the French in Algeria",
+    "summary": "France invades Algeria in 1830. The Sufi emir Abd al-Qadir builds a state and fights for fifteen years. In exile in Damascus he saves thousands of Christians from a massacre in 1860.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1832,
+      "end": 1847
+    },
+    "sequence": 28321,
+    "era": "islam-colonial",
+    "region": "north-africa",
+    "place": "Mascara, Algeria",
+    "locations": [
+      {
+        "place": "mascara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tuhfat-al-zair",
+        "ref": "The emir's wars"
+      }
+    ]
+  },
+  {
+    "id": "shamil-surrenders",
+    "title": "Imam Shamil in the Caucasus",
+    "summary": "The Naqshbandi imam Shamil holds out against Russia in the mountains for twenty-five years. He surrenders at Gunib.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1834,
+      "end": 1859
+    },
+    "sequence": 28341,
+    "era": "islam-colonial",
+    "region": "russia-caucasus",
+    "place": "Dagestan and Chechnya",
+    "locations": [
+      {
+        "place": "gunib",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "qarakhi",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "the-bab",
+    "title": "The Bab declares his mission",
+    "summary": "A merchant of Shiraz claims to open a new age. Shia leaders reject him, and he is executed in 1850. The Baha'i faith, a separate religion, grows out of his movement.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1844,
+      "end": 1844
+    },
+    "sequence": 28441,
+    "era": "islam-colonial",
+    "region": "persia",
+    "place": "Shiraz",
+    "locations": [
+      {
+        "place": "shiraz",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "dawn-breakers",
+        "ref": "The declaration of the Bab"
+      }
+    ]
+  },
+  {
+    "id": "indian-rebellion-1857",
+    "title": "The end of the Mughals",
+    "summary": "Hindu and Muslim soldiers rise against the East India Company. Britain crushes the revolt and sends the last Mughal emperor, Bahadur Shah Zafar, into exile.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1857,
+      "end": 1858
+    },
+    "sequence": 28571,
+    "era": "islam-colonial",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "dastanbu",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "deoband",
+    "title": "The seminary at Deoband",
+    "summary": "Scholars open a school to preserve Hanafi learning under British rule. Its model spreads across South Asia and to Africa and Britain.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1866,
+      "end": 1866
+    },
+    "sequence": 28661,
+    "era": "islam-colonial",
+    "region": "india",
+    "place": "Deoband",
+    "locations": [
+      {
+        "place": "deoband",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "deoband-history",
+        "ref": "The foundation of the seminary"
+      }
+    ]
+  },
+  {
+    "id": "aligarh",
+    "title": "Sayyid Ahmad Khan's college at Aligarh",
+    "summary": "Sayyid Ahmad Khan founds a school teaching modern science alongside Islam. It becomes Aligarh Muslim University in 1920.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1875,
+      "end": 1875
+    },
+    "sequence": 28751,
+    "era": "islam-colonial",
+    "region": "india",
+    "place": "Aligarh",
+    "locations": [
+      {
+        "place": "aligarh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "asbab",
+        "ref": "Collected essays on education"
+      }
+    ]
+  },
+  {
+    "id": "mahdist-state",
+    "title": "The Mahdist state in Sudan",
+    "summary": "Muhammad Ahmad declares himself the Mahdi and takes Khartoum in 1885. British and Egyptian armies destroy his state.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1881,
+      "end": 1899
+    },
+    "sequence": 28811,
+    "era": "islam-colonial",
+    "region": "east-africa",
+    "place": "Omdurman, Sudan",
+    "locations": [
+      {
+        "place": "omdurman",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "mahdi-proclamations",
+        "ref": "Letters of 1881–1885"
+      }
+    ]
+  },
+  {
+    "id": "mouride-brotherhood",
+    "title": "Touba and the Mourides",
+    "summary": "Amadou Bamba founds the city of Touba. He teaches peaceful devotion and hard work and is exiled by the French. His pilgrimage city draws millions each year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1887,
+      "end": 1887
+    },
+    "sequence": 28871,
+    "era": "islam-colonial",
+    "region": "west-africa",
+    "place": "Touba, Senegal",
+    "locations": [
+      {
+        "place": "touba",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "masalik",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "ahmadiyya",
+    "title": "The Ahmadiyya movement",
+    "summary": "Mirza Ghulam Ahmad founds a movement that spreads worldwide and claims to be the promised Messiah.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1889,
+      "end": 1889
+    },
+    "sequence": 28891,
+    "era": "islam-colonial",
+    "region": "india",
+    "place": "Qadian, Punjab",
+    "locations": [
+      {
+        "place": "qadian",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "barahin",
+        "ref": "Writings of Mirza Ghulam Ahmad"
+      }
+    ],
+    "note": "Ahmadis regard themselves as Muslims. Most other Muslims do not accept them, because of his claim to be a prophet, and in some countries they are persecuted."
+  },
+  {
+    "id": "woking-mosque",
+    "title": "A mosque at Woking",
+    "summary": "The Shah Jahan Mosque, paid for in part by the Begum of Bhopal, is the first purpose-built mosque in Britain.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1889,
+      "end": 1889
+    },
+    "sequence": 28892,
+    "era": "islam-colonial",
+    "region": "western-europe",
+    "place": "Woking, England",
+    "locations": [
+      {
+        "place": "woking",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "woking-listing",
+        "ref": "List entry for the Shah Jahan Mosque"
+      }
+    ]
+  },
+  {
+    "id": "muhammad-abduh",
+    "title": "Muhammad Abduh, mufti of Egypt",
+    "summary": "As grand mufti, Abduh argues that Islam and reason agree and that law should meet the needs of modern life. Reformers from Morocco to Indonesia read him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1899,
+      "end": 1905
+    },
+    "sequence": 28991,
+    "era": "islam-colonial",
+    "region": "egypt",
+    "place": "Cairo",
+    "locations": [
+      {
+        "place": "cairo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "risalat-al-tawhid",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "hejaz-railway",
+    "title": "The Hejaz railway reaches Medina",
+    "summary": "Built with gifts from Muslims around the world, the line cuts a journey of about forty days to five.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1908,
+      "end": 1908
+    },
+    "sequence": 29081,
+    "era": "islam-colonial",
+    "region": "arabia",
+    "place": "From Damascus to Medina",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      },
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "hejaz-railway-reports",
+        "ref": "Reports of the railway commission"
+      }
+    ]
+  },
+  {
+    "id": "muhammadiyah",
+    "title": "Mass Muslim movements in Indonesia",
+    "summary": "Ahmad Dahlan founds the reformist Muhammadiyah in 1912. Hasyim Asy'ari and other scholars found Nahdlatul Ulama in 1926. They become two of the largest Muslim organisations in the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1912,
+      "end": 1926
+    },
+    "sequence": 29121,
+    "era": "islam-colonial",
+    "region": "southeast-asia",
+    "place": "Yogyakarta and Surabaya",
+    "locations": [
+      {
+        "place": "yogyakarta",
+        "certainty": "known"
+      },
+      {
+        "place": "surabaya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "statutes-indonesia",
+        "ref": "Founding statutes of 1912 and 1926"
+      }
+    ]
+  },
+  {
+    "id": "end-of-the-caliphate",
+    "title": "Turkey abolishes the caliphate",
+    "summary": "The new Turkish Republic sends the last Ottoman caliph, Abdülmecid II, into exile. For the first time in centuries no widely recognised caliph remains.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1924,
+      "end": 1924
+    },
+    "sequence": 29241,
+    "era": "islam-modern",
+    "region": "asia-minor",
+    "place": "Ankara and Istanbul",
+    "locations": [
+      {
+        "place": "ankara",
+        "certainty": "known"
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "turkish-law-431",
+        "ref": "Law of 3 March 1924"
+      }
+    ]
+  },
+  {
+    "id": "saudis-take-mecca",
+    "title": "Ibn Saud takes Mecca and Medina",
+    "summary": "Abdulaziz Ibn Saud conquers the Hejaz. Tombs of the Prophet's family at al-Baqi are levelled, which Shia mourn to this day. The Kingdom of Saudi Arabia is proclaimed in 1932.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1924,
+      "end": 1925
+    },
+    "sequence": 29242,
+    "era": "islam-modern",
+    "region": "arabia",
+    "place": "Mecca and Medina",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      },
+      {
+        "place": "medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "treaty-of-jeddah",
+        "ref": "Preamble"
+      }
+    ]
+  },
+  {
+    "id": "muslim-brotherhood",
+    "title": "The Muslim Brotherhood",
+    "summary": "Hasan al-Banna, a schoolteacher, founds a movement for a society shaped by Islam. It becomes a model for Islamist movements, and governments treat it in very different ways.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1928,
+      "end": 1928
+    },
+    "sequence": 29281,
+    "era": "islam-modern",
+    "region": "egypt",
+    "place": "Ismailia, Egypt",
+    "locations": [
+      {
+        "place": "ismailia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "al-banna",
+        "ref": "Memoirs, on Ismailia"
+      }
+    ]
+  },
+  {
+    "id": "nation-of-islam",
+    "title": "The Nation of Islam in Detroit",
+    "summary": "A movement among Black Americans mixes parts of Islam with its own teachings. In 1975 Warith Deen Mohammed leads most of its members into Sunni Islam.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1930,
+      "end": 1930
+    },
+    "sequence": 29301,
+    "era": "islam-modern",
+    "region": "americas",
+    "place": "Detroit",
+    "locations": [
+      {
+        "place": "detroit",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "malcolm-x",
+        "ref": "Chapters 10–12"
+      }
+    ],
+    "note": "Its original teachings differ greatly from those of other Muslims."
+  },
+  {
+    "id": "pakistan-created",
+    "title": "Pakistan is created",
+    "summary": "British India is divided, and Pakistan is founded as a homeland for Muslims. Up to 15 million people move, and hundreds of thousands are killed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1947,
+      "end": 1947
+    },
+    "sequence": 29471,
+    "era": "islam-modern",
+    "region": "india",
+    "place": "Karachi",
+    "locations": [
+      {
+        "place": "karachi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "independence-act",
+        "ref": "Indian Independence Act 1947"
+      }
+    ]
+  },
+  {
+    "id": "al-azhar-shia-fatwa",
+    "title": "Al-Azhar recognises Shia law",
+    "summary": "Mahmud Shaltut, head of al-Azhar, rules that Muslims may follow the Ja'fari school of Twelver Shia Islam as they do the Sunni schools.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1959,
+      "end": 1959
+    },
+    "sequence": 29591,
+    "era": "islam-modern",
+    "region": "egypt",
+    "place": "Cairo",
+    "locations": [
+      {
+        "place": "cairo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "shaltut-fatwa",
+        "ref": "Fatwa of 1959"
+      }
+    ]
+  },
+  {
+    "id": "oic-founded",
+    "title": "Muslim states form a common body",
+    "summary": "After an arsonist, an Australian Christian, sets fire to the al-Aqsa Mosque, leaders of Muslim countries meet at Rabat. The Organisation of Islamic Cooperation now has 57 members.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1969,
+      "end": 1969
+    },
+    "sequence": 29691,
+    "era": "islam-modern",
+    "region": "north-africa",
+    "place": "Jerusalem and Rabat",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "rabat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "oic-charter",
+        "ref": "Preamble"
+      }
+    ]
+  },
+  {
+    "id": "iranian-revolution",
+    "title": "The Iranian Revolution",
+    "summary": "Mass protests overthrow the shah, and Ayatollah Khomeini founds an Islamic Republic led by a senior Shia jurist.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1979,
+      "end": 1979
+    },
+    "sequence": 29791,
+    "era": "islam-modern",
+    "region": "persia",
+    "place": "Tehran",
+    "locations": [
+      {
+        "place": "tehran",
+        "certainty": "known"
+      },
+      {
+        "place": "qom",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "iran-constitution",
+        "ref": "Articles 1, 5 and 107"
+      },
+      {
+        "work": "khomeini",
+        "ref": "Lectures of 1970"
+      }
+    ],
+    "note": "Khomeini's teaching that a jurist should govern was new, and some senior Shia scholars disagreed with it."
+  },
+  {
+    "id": "grand-mosque-seizure",
+    "title": "Gunmen seize the Grand Mosque",
+    "summary": "Militants who claim that the Mahdi has come hold the Grand Mosque in Mecca for two weeks. Hundreds die before Saudi forces retake it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1979,
+      "end": 1979
+    },
+    "sequence": 29792,
+    "era": "islam-modern",
+    "region": "arabia",
+    "place": "Mecca",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "saudi-ulama-fatwa",
+        "ref": "Fatwa of November 1979"
+      }
+    ]
+  },
+  {
+    "id": "srebrenica",
+    "title": "Genocide at Srebrenica",
+    "summary": "Bosnian Serb forces kill about 8,000 Muslim men and boys. International courts have ruled it genocide.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1995,
+      "end": 1995
+    },
+    "sequence": 29951,
+    "era": "islam-modern",
+    "region": "balkans",
+    "place": "Srebrenica, Bosnia",
+    "locations": [
+      {
+        "place": "srebrenica",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "icty-krstic",
+        "ref": "Judgment of 2 August 2001"
+      }
+    ]
+  },
+  {
+    "id": "september-11",
+    "title": "The attacks of September 11",
+    "summary": "Al-Qaeda kills nearly 3,000 people in the United States. Muslim leaders and scholars around the world condemn the attacks. Wars in Afghanistan and Iraq follow.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2001,
+      "end": 2001
+    },
+    "sequence": 30011,
+    "era": "islam-modern",
+    "region": "americas",
+    "place": "New York and Washington",
+    "locations": [
+      {
+        "place": "new-york",
+        "certainty": "known"
+      },
+      {
+        "place": "washington",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "nine-eleven-report",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "amman-message",
+    "title": "The Amman Message",
+    "summary": "King Abdullah II of Jordan gathers scholars who recognise eight schools of law, Sunni, Shia and Ibadi, and forbid declaring other Muslims unbelievers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2004,
+      "end": 2005
+    },
+    "sequence": 30041,
+    "era": "islam-modern",
+    "region": "transjordan",
+    "place": "Amman, Jordan",
+    "locations": [
+      {
+        "place": "amman",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "amman-message-text",
+        "ref": "The three points"
+      }
+    ]
+  },
+  {
+    "id": "a-common-word",
+    "title": "A Common Word",
+    "summary": "In an open letter to Pope Benedict XVI and other Christian leaders, 138 Muslim scholars say that love of God and love of neighbour are common ground.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2007,
+      "end": 2007
+    },
+    "sequence": 30071,
+    "era": "islam-modern",
+    "region": "transjordan",
+    "place": "Amman, Jordan",
+    "locations": [
+      {
+        "place": "amman",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "common-word-text",
+        "ref": "Throughout"
+      },
+      {
+        "work": "quran",
+        "ref": "3:64"
+      }
+    ],
+    "note": "It followed a speech by the pope at Regensburg in 2006 that had offended many Muslims."
+  },
+  {
+    "id": "isis-caliphate-rejected",
+    "title": "Scholars reject the Islamic State",
+    "summary": "An armed group in Iraq and Syria declares a caliphate and attacks Shia, Yazidis, Christians and Sunnis who oppose it. More than 120 Muslim scholars publish a letter rejecting its claims. It loses its last territory in 2019.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2014,
+      "end": 2014
+    },
+    "sequence": 30141,
+    "era": "islam-modern",
+    "region": "mesopotamia",
+    "place": "Mosul",
+    "locations": [
+      {
+        "place": "mosul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "letter-to-baghdadi",
+        "ref": "Throughout"
+      }
+    ]
+  },
+  {
+    "id": "hajj-in-the-pandemic",
+    "title": "A hajj of a few",
+    "summary": "Because of COVID-19 only a very small number of pilgrims, all already in Saudi Arabia, make the hajj. In 2019 about 2.5 million had come.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2020,
+      "end": 2020
+    },
+    "sequence": 30201,
+    "era": "islam-modern",
+    "region": "arabia",
+    "place": "Mecca",
+    "locations": [
+      {
+        "place": "mecca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "saudi-hajj-statement",
+        "ref": "Statement of June 2020"
+      }
+    ]
+  },
+  {
+    "id": "hagia-sophia-2020",
+    "title": "Hagia Sophia is a mosque again",
+    "summary": "Turkey opens Hagia Sophia for Muslim prayer. It had been a museum since 1935.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2020,
+      "end": 2020
+    },
+    "sequence": 30202,
+    "era": "islam-modern",
+    "region": "asia-minor",
+    "place": "Istanbul",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "hagia-sophia-decree",
+        "ref": "Decree of 10 July 2020"
+      },
+      {
+        "work": "unesco",
+        "ref": "No. 356"
+      }
+    ]
+  },
+  {
+    "id": "two-billion-muslims",
+    "title": "About two billion Muslims",
+    "summary": "About a quarter of the world's people are Muslim. Most live in Asia, and Indonesia and Pakistan have the largest Muslim populations. About 85 to 90 percent are Sunni.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 2020,
+      "end": 2020
+    },
+    "sequence": 30203,
+    "era": "islam-modern",
+    "region": "world",
+    "place": "Worldwide",
+    "traditions": [
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "pew",
+        "ref": "How the Global Religious Landscape Changed From 2010 to 2020"
+      }
+    ]
+  }
+]

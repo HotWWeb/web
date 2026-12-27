@@ -435,7 +435,8 @@
     "group": "china-rulers",
     "sequence": 1100,
     "traditions": [
-      "china"
+      "china",
+      "islam"
     ],
     "summary": "Muslim-born admiral of the Ming treasure fleets, who honoured several faiths on his voyages."
   },
@@ -628,5 +629,395 @@
       "china"
     ],
     "summary": "Italian Jesuit who learned Chinese, dressed as a scholar and won a place at the Ming capital."
+  },
+  {
+    "id": "hagar",
+    "name": "Hagar",
+    "group": "islam-prophets",
+    "sequence": 2010,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Mother of Ishmael. Her search for water is re-enacted by every pilgrim who walks between Safa and Marwa in Mecca."
+  },
+  {
+    "id": "muhammad",
+    "name": "Muhammad",
+    "group": "islam-companions",
+    "sequence": 2020,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The Prophet of Islam, whom Muslims believe received the Qur'an and completed the message of earlier prophets."
+  },
+  {
+    "id": "abu-bakr",
+    "name": "Abu Bakr",
+    "group": "islam-companions",
+    "sequence": 2030,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Muhammad's close friend, father of Aisha and the first caliph."
+  },
+  {
+    "id": "jafar-ibn-abi-talib",
+    "name": "Ja'far ibn Abi Talib",
+    "group": "islam-companions",
+    "sequence": 2040,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Ali's brother, who spoke for the Muslims before the king of Aksum."
+  },
+  {
+    "id": "bilal",
+    "name": "Bilal",
+    "group": "islam-companions",
+    "sequence": 2050,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "A freed Abyssinian slave with a famous voice, the first to call Muslims to prayer."
+  },
+  {
+    "id": "umar",
+    "name": "Umar ibn al-Khattab",
+    "group": "islam-companions",
+    "sequence": 2060,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Second caliph, under whom Muslim rule spread over Syria, Egypt and Iraq."
+  },
+  {
+    "id": "khalid-ibn-al-walid",
+    "name": "Khalid ibn al-Walid",
+    "group": "islam-rulers",
+    "sequence": 2070,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The general called the Sword of God, who first fought against Muhammad and then for him."
+  },
+  {
+    "id": "amr-ibn-al-as",
+    "name": "Amr ibn al-As",
+    "group": "islam-rulers",
+    "sequence": 2080,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Conqueror and governor of Egypt."
+  },
+  {
+    "id": "aisha",
+    "name": "Aisha",
+    "group": "islam-companions",
+    "sequence": 2090,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Muhammad's wife, daughter of Abu Bakr and a leading source of hadith."
+  },
+  {
+    "id": "ali",
+    "name": "Ali ibn Abi Talib",
+    "group": "islam-family",
+    "sequence": 2100,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Muhammad's cousin and son-in-law, the fourth caliph and, for Shia, the first imam."
+  },
+  {
+    "id": "husayn",
+    "name": "Husayn ibn Ali",
+    "group": "islam-family",
+    "sequence": 2110,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Muhammad's grandson and the third Shia imam, killed at Karbala."
+  },
+  {
+    "id": "zaynab",
+    "name": "Zaynab bint Ali",
+    "group": "islam-family",
+    "sequence": 2120,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Husayn's sister, who led the survivors of Karbala and spoke out before Yazid."
+  },
+  {
+    "id": "abu-ayyub",
+    "name": "Abu Ayyub al-Ansari",
+    "group": "islam-companions",
+    "sequence": 2130,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The man of Medina in whose house Muhammad stayed after the Hijra."
+  },
+  {
+    "id": "uqba-ibn-nafi",
+    "name": "Uqba ibn Nafi",
+    "group": "islam-rulers",
+    "sequence": 2140,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Founder of Kairouan and leader of raids across North Africa."
+  },
+  {
+    "id": "tariq-ibn-ziyad",
+    "name": "Tariq ibn Ziyad",
+    "group": "islam-rulers",
+    "sequence": 2150,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The commander, probably a Berber, whose name lives on in Gibraltar, \"Tariq's mountain\"."
+  },
+  {
+    "id": "abd-al-rahman-i",
+    "name": "Abd al-Rahman I",
+    "group": "islam-rulers",
+    "sequence": 2160,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The Umayyad prince who fled Syria and founded a new state in Spain."
+  },
+  {
+    "id": "idris-i",
+    "name": "Idris I",
+    "group": "islam-rulers",
+    "sequence": 2170,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "A descendant of Ali and founder of the first Muslim dynasty of Morocco."
+  },
+  {
+    "id": "al-shafii-person",
+    "name": "Al-Shafi'i",
+    "group": "islam-scholars",
+    "sequence": 2180,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The jurist who set out the sources of Islamic law."
+  },
+  {
+    "id": "ali-al-rida",
+    "name": "Ali al-Rida",
+    "group": "islam-family",
+    "sequence": 2190,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The eighth Twelver Shia imam. His tomb gave the city of Mashhad its name."
+  },
+  {
+    "id": "al-bukhari-person",
+    "name": "Al-Bukhari",
+    "group": "islam-scholars",
+    "sequence": 2200,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Collector of the hadith book that Sunnis trust most."
+  },
+  {
+    "id": "ibn-fadlan-person",
+    "name": "Ibn Fadlan",
+    "group": "islam-travellers",
+    "sequence": 2210,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The caliph's envoy to the Volga, whose report is a rare view of early Russia."
+  },
+  {
+    "id": "nasir-khusraw",
+    "name": "Nasir Khusraw",
+    "group": "islam-travellers",
+    "sequence": 2220,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Persian poet and Ismaili teacher who described Jerusalem before the Crusades."
+  },
+  {
+    "id": "al-ghazali",
+    "name": "Al-Ghazali",
+    "group": "islam-scholars",
+    "sequence": 2230,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Theologian and Sufi, among the most influential of all Muslim thinkers."
+  },
+  {
+    "id": "ibn-tumart",
+    "name": "Ibn Tumart",
+    "group": "islam-rulers",
+    "sequence": 2240,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Berber reformer whose followers founded the Almohad empire."
+  },
+  {
+    "id": "nur-al-din",
+    "name": "Nur al-Din",
+    "group": "islam-rulers",
+    "sequence": 2250,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Zengid ruler who united Muslim Syria and first planned the recovery of Jerusalem."
+  },
+  {
+    "id": "saladin",
+    "name": "Saladin (Salah al-Din)",
+    "group": "islam-rulers",
+    "sequence": 2260,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Kurdish founder of the Ayyubid dynasty, who retook Jerusalem in 1187. Muslims and Christians both praised his generosity."
+  },
+  {
+    "id": "ibn-jubayr",
+    "name": "Ibn Jubayr",
+    "group": "islam-travellers",
+    "sequence": 2270,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "A secretary from Granada whose diary describes the Holy Land under the crusaders."
+  },
+  {
+    "id": "ibn-arabi",
+    "name": "Ibn Arabi",
+    "group": "islam-scholars",
+    "sequence": 2280,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Sufi thinker from Spain, called the Greatest Master."
+  },
+  {
+    "id": "muin-al-din-chishti",
+    "name": "Mu'in al-Din Chishti",
+    "group": "islam-scholars",
+    "sequence": 2290,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The saint of Ajmer, known as the Helper of the Poor."
+  },
+  {
+    "id": "rumi",
+    "name": "Rumi",
+    "group": "islam-scholars",
+    "sequence": 2300,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Persian poet and founder figure of the Mevlevi dervishes."
+  },
+  {
+    "id": "baybars",
+    "name": "Baybars",
+    "group": "islam-rulers",
+    "sequence": 2310,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "A Kipchak Turk sold as a slave, who became sultan and broke the power of the crusader states."
+  },
+  {
+    "id": "mansa-musa",
+    "name": "Mansa Musa",
+    "group": "islam-rulers",
+    "sequence": 2320,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "King of Mali, remembered for his wealth in gold and his pilgrimage."
+  },
+  {
+    "id": "ibn-battuta",
+    "name": "Ibn Battuta",
+    "group": "islam-travellers",
+    "sequence": 2330,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Moroccan lawyer who saw more of the Muslim world than anyone else known in his time."
+  },
+  {
+    "id": "ibn-khaldun-person",
+    "name": "Ibn Khaldun",
+    "group": "islam-scholars",
+    "sequence": 2340,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Historian and judge from Tunis, author of the Muqaddimah."
+  },
+  {
+    "id": "babur",
+    "name": "Babur",
+    "group": "islam-rulers",
+    "sequence": 2350,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Descendant of Timur and Genghis Khan, poet, and founder of the Mughal Empire."
+  },
+  {
+    "id": "usman-dan-fodio",
+    "name": "Usman dan Fodio",
+    "group": "islam-modern-figures",
+    "sequence": 2360,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Fulani scholar and reformer, founder of the Sokoto Caliphate."
+  },
+  {
+    "id": "abd-al-qadir",
+    "name": "Emir Abd al-Qadir",
+    "group": "islam-modern-figures",
+    "sequence": 2370,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Sufi and leader of Algerian resistance to France."
+  },
+  {
+    "id": "al-afghani",
+    "name": "Jamal al-Din al-Afghani",
+    "group": "islam-modern-figures",
+    "sequence": 2380,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Restless campaigner for Muslim unity against European empires."
+  },
+  {
+    "id": "malcolm-x-person",
+    "name": "Malcolm X (el-Hajj Malik el-Shabazz)",
+    "group": "islam-modern-figures",
+    "sequence": 2390,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "African American leader whose pilgrimage led him to Sunni Islam and away from judging people by race."
   }
 ]

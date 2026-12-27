@@ -74,5 +74,45 @@
   {
     "id": "japan",
     "name": "Japan"
+  },
+  {
+    "id": "arabia",
+    "name": "Arabia"
+  },
+  {
+    "id": "north-africa",
+    "name": "North Africa"
+  },
+  {
+    "id": "west-africa",
+    "name": "West Africa"
+  },
+  {
+    "id": "east-africa",
+    "name": "East Africa"
+  },
+  {
+    "id": "iberia",
+    "name": "Spain and Portugal"
+  },
+  {
+    "id": "western-europe",
+    "name": "Western Europe"
+  },
+  {
+    "id": "balkans",
+    "name": "The Balkans"
+  },
+  {
+    "id": "russia-caucasus",
+    "name": "Russia and the Caucasus"
+  },
+  {
+    "id": "southeast-asia",
+    "name": "Southeast Asia"
+  },
+  {
+    "id": "americas",
+    "name": "The Americas"
   }
 ]
