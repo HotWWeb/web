@@ -1,0 +1,4162 @@
+[
+  {
+    "id": "dipankara-prophecy",
+    "title": "The prophecy of Dipankara",
+    "summary": "Ages ago a young man spreads his hair over the mud for the Buddha Dipankara to walk on, and is told that he will be a Buddha himself. Buddhists hold that many Buddhas came before the one of our age.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Gandhara, in later tradition",
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "buddhavamsa",
+        "ref": "Chapter 2"
+      }
+    ],
+    "note": "Later tradition in Gandhara placed the scene near today's Jalalabad."
+  },
+  {
+    "id": "buddha-dates-theravada",
+    "title": "The Buddha's life: the traditional Theravada dates",
+    "summary": "The calendar of Sri Lanka and Southeast Asia counts from the Buddha's death in 544 BC, at the age of 80. Buddhist years are still numbered this way.",
+    "kind": "span",
+    "date": {
+      "precision": "traditional",
+      "start": -624,
+      "end": -544
+    },
+    "sequence": 20,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "North India and Nepal",
+    "locations": [
+      {
+        "place": "lumbini",
+        "certainty": "known"
+      },
+      {
+        "place": "kushinagar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mahavamsa",
+        "ref": "Chapters 2–5"
+      }
+    ],
+    "note": "This is one of three datings shown here. East Asian tradition often gave a much earlier date, around 1000 BC."
+  },
+  {
+    "id": "buddha-dates-long",
+    "title": "The Buddha's life: the older scholarly dates",
+    "summary": "Many books of the last century date the Buddha by counting 218 years back from the crowning of Ashoka, whose dates are known from Greek kings named in his edicts.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -563,
+      "end": -483
+    },
+    "sequence": 30,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "North India and Nepal",
+    "locations": [
+      {
+        "place": "lumbini",
+        "certainty": "known"
+      },
+      {
+        "place": "kushinagar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mahavamsa",
+        "ref": "Chapter 5"
+      },
+      {
+        "work": "dipavamsa",
+        "ref": "Chapter 6"
+      }
+    ],
+    "note": "This is one of three datings shown here."
+  },
+  {
+    "id": "buddha-dates-short",
+    "title": "The Buddha's life: the dates most scholars now prefer",
+    "summary": "Many scholars today place the Buddha's death within a few decades of 400 BC, about 80 years later than was once thought.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -480,
+      "end": -400
+    },
+    "sequence": 40,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "North India and Nepal",
+    "locations": [
+      {
+        "place": "lumbini",
+        "certainty": "known"
+      },
+      {
+        "place": "kushinagar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "buswell-lopez",
+        "ref": "Entry on the Buddha's dates"
+      }
+    ],
+    "note": "This is one of three datings shown here. Some scholars put his death as late as about 368 BC. The events of his life below are given the whole range."
+  },
+  {
+    "id": "birth-of-the-buddha",
+    "title": "Birth of the Buddha",
+    "summary": "Siddhartha Gautama is born in a garden at Lumbini to Queen Maya and Suddhodana, a leader of the Shakya people. She dies seven days later.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -624,
+      "end": -480
+    },
+    "sequence": 50,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Lumbini, Nepal",
+    "locations": [
+      {
+        "place": "lumbini",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "jataka-nidana",
+        "ref": "The Distant and Not So Distant Epochs"
+      },
+      {
+        "work": "majjhima-nikaya",
+        "ref": "MN 123"
+      }
+    ],
+    "note": "Three datings of the Buddha's life are shown as bars. The range here covers all three."
+  },
+  {
+    "id": "four-sights",
+    "title": "The four sights",
+    "summary": "Raised in comfort, Siddhartha rides out and meets an old man, a sick man, a corpse and a wandering holy man. He sees that no one escapes suffering.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -600,
+      "end": -451
+    },
+    "sequence": 60,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Kapilavastu",
+    "locations": [
+      {
+        "place": "kapilavastu",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "jataka-nidana",
+        "ref": "The Not So Distant Epoch"
+      },
+      {
+        "work": "digha-nikaya",
+        "ref": "DN 14"
+      }
+    ],
+    "note": "The early texts tell this story of an earlier Buddha. Later lives tell it of Siddhartha. Two sites, in Nepal and in India, claim to be Kapilavastu."
+  },
+  {
+    "id": "great-renunciation",
+    "title": "The Great Renunciation",
+    "summary": "At 29, Siddhartha leaves his home, his wife Yashodhara and his newborn son Rahula by night to seek an end to suffering.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -595,
+      "end": -451
+    },
+    "sequence": 70,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Kapilavastu",
+    "locations": [
+      {
+        "place": "kapilavastu",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "majjhima-nikaya",
+        "ref": "MN 26"
+      },
+      {
+        "work": "jataka-nidana",
+        "ref": "The Not So Distant Epoch"
+      }
+    ]
+  },
+  {
+    "id": "years-of-search",
+    "title": "Years of search and fasting",
+    "summary": "He masters the meditation taught by two teachers, then starves himself for years with five companions. Finding that neither brings freedom, he takes food again and turns to a middle way.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -595,
+      "end": -445
+    },
+    "sequence": 80,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Near Bodh Gaya",
+    "locations": [
+      {
+        "place": "rajagriha",
+        "certainty": "known"
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "majjhima-nikaya",
+        "ref": "MN 26 and MN 36"
+      }
+    ]
+  },
+  {
+    "id": "awakening-of-the-buddha",
+    "title": "The Buddha's awakening",
+    "summary": "Sitting under a fig tree, later called the Bodhi tree, Siddhartha overcomes the tempter Mara and wakes to the truth about suffering and its end. From now on he is the Buddha, \"the awakened one\".",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -589,
+      "end": -445
+    },
+    "sequence": 90,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Bodh Gaya",
+    "locations": [
+      {
+        "place": "bodh-gaya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "majjhima-nikaya",
+        "ref": "MN 36"
+      },
+      {
+        "work": "vinaya-pali",
+        "ref": "Mahavagga 1"
+      }
+    ]
+  },
+  {
+    "id": "first-sermon",
+    "title": "The first sermon",
+    "summary": "In a deer park the Buddha teaches his five old companions the Middle Way, the Four Noble Truths and the Eightfold Path. They become the first monks.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -589,
+      "end": -445
+    },
+    "sequence": 100,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Sarnath, near Varanasi",
+    "locations": [
+      {
+        "place": "sarnath",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "samyutta-nikaya",
+        "ref": "SN 56.11"
+      },
+      {
+        "work": "vinaya-pali",
+        "ref": "Mahavagga 1"
+      }
+    ]
+  },
+  {
+    "id": "bamboo-grove",
+    "title": "A king gives the first monastery",
+    "summary": "King Bimbisara of Magadha becomes a follower and gives the Bamboo Grove to the Buddha and his monks. Shariputra and Maudgalyayana, his two chief disciples, join him at Rajagriha.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -588,
+      "end": -443
+    },
+    "sequence": 110,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Rajagriha (Rajgir)",
+    "locations": [
+      {
+        "place": "rajagriha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "vinaya-pali",
+        "ref": "Mahavagga 1"
+      }
+    ]
+  },
+  {
+    "id": "buddha-returns-home",
+    "title": "The Buddha returns home",
+    "summary": "The Buddha visits his father's city as a beggar. His son Rahula and, in the usual telling, his cousin Ananda join the order.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -588,
+      "end": -443
+    },
+    "sequence": 120,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Kapilavastu",
+    "locations": [
+      {
+        "place": "kapilavastu",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "vinaya-pali",
+        "ref": "Mahavagga 1"
+      }
+    ]
+  },
+  {
+    "id": "jetavana-monastery",
+    "title": "The gift of Jetavana",
+    "summary": "The merchant Anathapindika buys Prince Jeta's park, covering the ground with gold coins to pay for it. The Buddha spends most of his later rainy seasons at Shravasti and gives many of his talks there.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -587,
+      "end": -425
+    },
+    "sequence": 130,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Shravasti",
+    "locations": [
+      {
+        "place": "shravasti",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "vinaya-pali",
+        "ref": "Cullavagga 6"
+      }
+    ]
+  },
+  {
+    "id": "order-of-nuns",
+    "title": "The first Buddhist nuns",
+    "summary": "Mahapajapati, the aunt who raised the Buddha, walks to Vaishali with other Shakya women to ask for ordination. Ananda pleads for them, and the Buddha founds an order of nuns.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -585,
+      "end": -420
+    },
+    "sequence": 140,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Vaishali",
+    "locations": [
+      {
+        "place": "vaishali",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "vinaya-pali",
+        "ref": "Cullavagga 10"
+      },
+      {
+        "work": "anguttara-nikaya",
+        "ref": "AN 8.51"
+      }
+    ],
+    "note": "Many scholars think that parts of the story, such as the eight strict rules for nuns, were added later."
+  },
+  {
+    "id": "angulimala",
+    "title": "The bandit Angulimala becomes a monk",
+    "summary": "A murderer who wears a string of his victims' fingers chases the Buddha and cannot catch him. He gives up violence, becomes a monk and bears the people's anger with patience.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -580,
+      "end": -410
+    },
+    "sequence": 150,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Shravasti",
+    "locations": [
+      {
+        "place": "shravasti",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "majjhima-nikaya",
+        "ref": "MN 86"
+      }
+    ]
+  },
+  {
+    "id": "devadatta-schism",
+    "title": "Devadatta splits the order",
+    "summary": "The Buddha's cousin Devadatta asks to lead the monks. Refused, he is said to try to kill the Buddha and to lead away 500 monks, who are soon won back.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -560,
+      "end": -408
+    },
+    "sequence": 160,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Rajagriha (Rajgir)",
+    "locations": [
+      {
+        "place": "rajagriha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "vinaya-pali",
+        "ref": "Cullavagga 7"
+      }
+    ]
+  },
+  {
+    "id": "death-of-the-buddha",
+    "title": "Death of the Buddha",
+    "summary": "At about 80 the Buddha lies down between two sal trees and enters final nirvana. His last words tell his followers that all things pass away and that they should strive with care.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -544,
+      "end": -400
+    },
+    "sequence": 170,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Kushinagar",
+    "locations": [
+      {
+        "place": "kushinagar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "digha-nikaya",
+        "ref": "DN 16"
+      }
+    ],
+    "note": "Three datings of the Buddha's life are shown as bars. The range here covers all three."
+  },
+  {
+    "id": "division-of-the-relics",
+    "title": "The Buddha's relics are shared out",
+    "summary": "After the cremation, rival peoples almost fight over the remains. The Brahmin Drona divides them into eight parts, and stupas are built over them. Pilgrims still honour relics in this way.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -544,
+      "end": -400
+    },
+    "sequence": 180,
+    "era": "buddhism-buddha",
+    "region": "india",
+    "place": "Kushinagar",
+    "locations": [
+      {
+        "place": "kushinagar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "digha-nikaya",
+        "ref": "DN 16"
+      }
+    ]
+  },
+  {
+    "id": "first-council",
+    "title": "The first council",
+    "summary": "Within months, 500 senior monks are said to meet under Mahakashyapa. Ananda recites the Buddha's talks and Upali the monastic rules, and the monks learn them by heart.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -544,
+      "end": -400
+    },
+    "sequence": 190,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Rajagriha (Rajgir)",
+    "locations": [
+      {
+        "place": "rajagriha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "vinaya-pali",
+        "ref": "Cullavagga 11"
+      }
+    ],
+    "note": "Scholars doubt that so full a collection was fixed this early."
+  },
+  {
+    "id": "second-council",
+    "title": "The second council",
+    "summary": "About a century after the Buddha's death, monks meet at Vaishali because some have relaxed the rules, for example by taking money. The meeting rules against them.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -444,
+      "end": -300
+    },
+    "sequence": 200,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Vaishali",
+    "locations": [
+      {
+        "place": "vaishali",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "vinaya-pali",
+        "ref": "Cullavagga 12"
+      }
+    ]
+  },
+  {
+    "id": "first-schism",
+    "title": "The order divides",
+    "summary": "The monks split into the Sthaviras, or Elders, and the Mahasanghikas, the Great Community. Eighteen or more early schools later grow from the two.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -444,
+      "end": -250
+    },
+    "sequence": 210,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Pataliputra (Patna)",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "samayabhedoparacanacakra",
+        "ref": "Opening section"
+      },
+      {
+        "work": "dipavamsa",
+        "ref": "Chapter 5"
+      }
+    ],
+    "note": "Sources disagree about the date and whether the quarrel was over rules or teaching."
+  },
+  {
+    "id": "ashoka-reign",
+    "title": "Reign of Ashoka",
+    "summary": "Ashoka, who rules most of South Asia, becomes the first great royal patron of Buddhism. He is remembered as the model of a Buddhist king.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -268,
+      "end": -232
+    },
+    "sequence": 220,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Pataliputra (Patna)",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "ashoka-edicts",
+        "ref": "Major Rock Edicts"
+      },
+      {
+        "work": "ashokavadana",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "kalinga-war",
+    "title": "Ashoka regrets the Kalinga war",
+    "summary": "Ashoka conquers Kalinga. In his own inscription he says that 100,000 were killed and many more died, that he feels deep remorse, and that he now seeks conquest by dharma.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -262,
+      "end": -260
+    },
+    "sequence": 230,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Dhauli, Odisha",
+    "locations": [
+      {
+        "place": "dhauli",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "ashoka-edicts",
+        "ref": "Major Rock Edict 13"
+      }
+    ],
+    "note": "The edict was left out at Dhauli in Kalinga itself, where other edicts took its place."
+  },
+  {
+    "id": "ashoka-edicts",
+    "title": "Ashoka's edicts",
+    "summary": "Ashoka has messages on kindness, honesty and respect for all faiths cut on rocks and pillars, from Afghanistan to south India. They are the oldest firmly dated Indian writings and the first to name the Buddha.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -260,
+      "end": -238
+    },
+    "sequence": 240,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Across South Asia",
+    "locations": [
+      {
+        "place": "dhauli",
+        "certainty": "known"
+      },
+      {
+        "place": "girnar",
+        "certainty": "known"
+      },
+      {
+        "place": "kandahar",
+        "certainty": "known"
+      },
+      {
+        "place": "sarnath",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "ashoka-edicts",
+        "ref": "Rock and Pillar Edicts"
+      }
+    ],
+    "note": "Some short inscriptions in south India and Sri Lanka may be older."
+  },
+  {
+    "id": "ashoka-at-lumbini",
+    "title": "Ashoka's pillar at Lumbini",
+    "summary": "Ashoka visits the Buddha's birthplace, sets up a stone pillar and lowers the village's tax. The inscription can still be read.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -250,
+      "end": -248
+    },
+    "sequence": 250,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Lumbini, Nepal",
+    "locations": [
+      {
+        "place": "lumbini",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "ashoka-edicts",
+        "ref": "Rummindei Pillar"
+      }
+    ]
+  },
+  {
+    "id": "third-council",
+    "title": "The third council",
+    "summary": "In the Theravada account, Ashoka has false monks expelled, and the elder Moggaliputta Tissa leads a council that sets out the true teaching.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -250,
+      "end": -247
+    },
+    "sequence": 260,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Pataliputra (Patna)",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mahavamsa",
+        "ref": "Chapter 5"
+      },
+      {
+        "work": "dipavamsa",
+        "ref": "Chapter 7"
+      }
+    ],
+    "note": "Only Theravada sources tell of this council."
+  },
+  {
+    "id": "ashoka-missions",
+    "title": "Missions go out from India",
+    "summary": "The chronicles say that monks were sent to nine regions, among them Kashmir, Gandhara, the Himalayas and Sri Lanka. Ashoka's own edicts say that he sent envoys of dharma as far as the Greek kings of Syria, Egypt and Macedonia.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -256,
+      "end": -240
+    },
+    "sequence": 270,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "From Pataliputra to many lands",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      },
+      {
+        "place": "kashmir",
+        "certainty": "known"
+      },
+      {
+        "place": "peshawar",
+        "certainty": "known"
+      },
+      {
+        "place": "anuradhapura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mahavamsa",
+        "ref": "Chapter 12"
+      },
+      {
+        "work": "ashoka-edicts",
+        "ref": "Major Rock Edict 13"
+      }
+    ]
+  },
+  {
+    "id": "mahinda-in-sri-lanka",
+    "title": "Buddhism reaches Sri Lanka",
+    "summary": "The monk Mahinda, said to be Ashoka's son, meets King Devanampiya Tissa out hunting on Mihintale hill. The king accepts the teaching and founds the Great Monastery at Anuradhapura.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -250,
+      "end": -247
+    },
+    "sequence": 280,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Mihintale, Sri Lanka",
+    "locations": [
+      {
+        "place": "mihintale",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mahavamsa",
+        "ref": "Chapters 13–14"
+      }
+    ]
+  },
+  {
+    "id": "bodhi-tree-in-sri-lanka",
+    "title": "A branch of the Bodhi tree crosses the sea",
+    "summary": "The nun Sanghamitta, Ashoka's daughter, brings a cutting of the Bodhi tree to Anuradhapura and founds an order of nuns. The tree there is honoured as the oldest in the world planted by a known person.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -249,
+      "end": -236
+    },
+    "sequence": 290,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Anuradhapura, Sri Lanka",
+    "locations": [
+      {
+        "place": "bodh-gaya",
+        "certainty": "known"
+      },
+      {
+        "place": "anuradhapura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mahavamsa",
+        "ref": "Chapters 18–19"
+      }
+    ],
+    "route": true
+  },
+  {
+    "id": "sanchi-stupa",
+    "title": "The great stupa at Sanchi",
+    "summary": "A brick stupa from Ashoka's time is enlarged in stone and given carved gateways. The carvings show the Buddha only by signs such as a tree, a wheel or footprints.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -250,
+      "end": -50
+    },
+    "sequence": 300,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Sanchi",
+    "locations": [
+      {
+        "place": "sanchi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Sanchi"
+      },
+      {
+        "work": "ashoka-edicts",
+        "ref": "Schism Edict, Sanchi"
+      }
+    ],
+    "note": "The gateways may date from the 1st century AD."
+  },
+  {
+    "id": "shunga-persecution",
+    "title": "Pushyamitra and the monasteries",
+    "summary": "The Mauryan empire falls to the general Pushyamitra. Buddhist texts say that he destroyed monasteries and paid for the heads of monks.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -185,
+      "end": -149
+    },
+    "sequence": 310,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "North India",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "ashokavadana",
+        "ref": "Closing chapter"
+      }
+    ],
+    "note": "Historians are divided. Buddhist building went on in central India under his dynasty."
+  },
+  {
+    "id": "dutugamunu-stupa",
+    "title": "Sri Lanka's great stupa",
+    "summary": "King Dutugamunu wins the whole island and begins the Great Stupa, Ruwanwelisaya. He dies just before it is finished. The chronicle joins the kingdom and the religion closely together.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -161,
+      "end": -137
+    },
+    "sequence": 320,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Anuradhapura, Sri Lanka",
+    "locations": [
+      {
+        "place": "anuradhapura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mahavamsa",
+        "ref": "Chapters 25–32"
+      }
+    ]
+  },
+  {
+    "id": "menander-and-nagasena",
+    "title": "A Greek king questions a monk",
+    "summary": "Menander, a Greek who rules in the Punjab, asks the monk Nagasena what a person really is. Their talk, kept in The Questions of King Milinda, compares a person to a chariot made of parts.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -155,
+      "end": -130
+    },
+    "sequence": 330,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Sagala (Sialkot, Pakistan)",
+    "locations": [
+      {
+        "place": "sagala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "milindapanha",
+        "ref": "Books 1–3"
+      }
+    ],
+    "note": "The book was written down later. Menander's coins prove that he was a real king."
+  },
+  {
+    "id": "ajanta-caves",
+    "title": "The Ajanta caves",
+    "summary": "Monks and patrons cut some 30 halls and monasteries into a cliff, in two main periods. The later caves hold the finest surviving wall paintings of ancient India.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -150,
+      "end": 480
+    },
+    "sequence": 340,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Ajanta, western India",
+    "locations": [
+      {
+        "place": "ajanta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Ajanta"
+      },
+      {
+        "work": "datang-xiyuji",
+        "ref": "Book 11"
+      }
+    ],
+    "note": "Most of the later work was done in the 5th century, around 460 to 480."
+  },
+  {
+    "id": "pali-canon-written",
+    "title": "The Pali Canon is written down",
+    "summary": "In a time of famine and war, monks in Sri Lanka write down the teachings that until then had been passed on by memory. These are the scriptures of Theravada Buddhism.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -29,
+      "end": -17
+    },
+    "sequence": 350,
+    "era": "buddhism-early-india",
+    "region": "india",
+    "place": "Aluvihare, Sri Lanka",
+    "locations": [
+      {
+        "place": "aluvihare",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mahavamsa",
+        "ref": "Chapter 33"
+      },
+      {
+        "work": "dipavamsa",
+        "ref": "Chapter 20"
+      }
+    ],
+    "note": "The chronicle does not name the place. Later tradition says Aluvihare."
+  },
+  {
+    "id": "gandhara-manuscripts",
+    "title": "The oldest Buddhist manuscripts",
+    "summary": "Monks in Gandhara write on scrolls of birch bark, some of them buried in clay pots. They are the oldest Buddhist books known, and the oldest Indian ones.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -100,
+      "end": 200
+    },
+    "sequence": 600,
+    "era": "buddhism-silk-roads",
+    "region": "western-regions",
+    "place": "Gandhara (Afghanistan and Pakistan)",
+    "locations": [
+      {
+        "place": "hadda",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "gandharan-scrolls",
+        "ref": "British Library and other collections"
+      }
+    ],
+    "note": "Many were sold without a record of where they were found."
+  },
+  {
+    "id": "rise-of-the-mahayana",
+    "title": "Rise of the Mahayana",
+    "summary": "New scriptures appear, such as those on the Perfection of Wisdom and the Lotus Sutra. They call people to follow the bodhisattva, who seeks awakening for the sake of all beings. This \"Great Vehicle\" later prevails in East Asia and Tibet.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -100,
+      "end": 100
+    },
+    "sequence": 610,
+    "era": "buddhism-silk-roads",
+    "region": "india",
+    "place": "India",
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "ashtasahasrika",
+        "ref": "Chapter 1"
+      },
+      {
+        "work": "lotus-sutra",
+        "ref": "Chapter 2"
+      }
+    ],
+    "note": "It grew inside the older schools over a long time, not at one moment or place."
+  },
+  {
+    "id": "first-buddha-images",
+    "title": "The Buddha in human form",
+    "summary": "Artists begin to show the Buddha as a man. In Gandhara he wears robes like those of Greek and Roman statues, and the Greek hero Heracles becomes his guardian Vajrapani. In Mathura the style is Indian.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 50,
+      "end": 150
+    },
+    "sequence": 640,
+    "era": "buddhism-silk-roads",
+    "region": "india",
+    "place": "Gandhara and Mathura",
+    "locations": [
+      {
+        "place": "peshawar",
+        "certainty": "known"
+      },
+      {
+        "place": "mathura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Gandhara and Mathura sculpture"
+      }
+    ],
+    "note": "Some would date the first images a little earlier."
+  },
+  {
+    "id": "kanishka-reign",
+    "title": "Reign of Kanishka",
+    "summary": "The Kushan king Kanishka, who rules from Central Asia to north India, puts the Buddha on his coins and builds a huge stupa at Peshawar. Buddhism travels the Silk Roads under his empire.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 127,
+      "end": 150
+    },
+    "sequence": 11270,
+    "era": "buddhism-silk-roads",
+    "region": "india",
+    "place": "Purushapura (Peshawar)",
+    "locations": [
+      {
+        "place": "peshawar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Shah-ji-ki-Dheri stupa and relic casket"
+      },
+      {
+        "work": "foguoji",
+        "ref": "Chapter 12"
+      }
+    ],
+    "note": "His dates were long disputed. Many scholars now start his reign in AD 127."
+  },
+  {
+    "id": "kashmir-council",
+    "title": "The council in Kashmir",
+    "summary": "Kanishka is said to call 500 monks of the Sarvastivada school to write great commentaries on the scriptures.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 127,
+      "end": 150
+    },
+    "sequence": 11271,
+    "era": "buddhism-silk-roads",
+    "region": "india",
+    "place": "Kashmir",
+    "locations": [
+      {
+        "place": "kashmir",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "datang-xiyuji",
+        "ref": "Book 3"
+      }
+    ],
+    "note": "It is first described centuries later. Theravada Buddhists instead count as fourth the meeting that wrote down the Pali Canon."
+  },
+  {
+    "id": "nagarjuna-emptiness",
+    "title": "Nagarjuna teaches emptiness",
+    "summary": "Nagarjuna argues that nothing exists by itself, since everything depends on other things. His Middle Way (Madhyamaka) school shapes Buddhist thought in Tibet and East Asia.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 150,
+      "end": 250
+    },
+    "sequence": 11500,
+    "era": "buddhism-silk-roads",
+    "region": "india",
+    "place": "South India",
+    "locations": [
+      {
+        "place": "nagarjunakonda",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mulamadhyamakakarika",
+        "ref": "Chapter 24"
+      }
+    ],
+    "note": "Little is certain about his life."
+  },
+  {
+    "id": "buddhism-in-vietnam",
+    "title": "Buddhism takes root in Vietnam",
+    "summary": "Traders and monks from India and Central Asia make Luy Lau, then under Chinese rule, an early centre of Buddhism. The monk Kang Senghui grows up in the region before going to Nanjing.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 150,
+      "end": 250
+    },
+    "sequence": 11501,
+    "era": "buddhism-silk-roads",
+    "region": "southeast-asia",
+    "place": "Luy Lau, near Hanoi",
+    "locations": [
+      {
+        "place": "luy-lau",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "gaoseng-zhuan",
+        "ref": "Book 1"
+      },
+      {
+        "work": "hongming-ji",
+        "ref": "Mouzi, On Settling Doubts"
+      }
+    ]
+  },
+  {
+    "id": "tooth-relic-in-sri-lanka",
+    "title": "The Buddha's tooth comes to Sri Lanka",
+    "summary": "A princess of Kalinga hides a tooth of the Buddha in her hair and brings it to Sri Lanka. Whoever keeps it later claims the right to rule the island.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 301,
+      "end": 328
+    },
+    "sequence": 13010,
+    "era": "buddhism-silk-roads",
+    "region": "india",
+    "place": "Anuradhapura, Sri Lanka",
+    "locations": [
+      {
+        "place": "anuradhapura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "culavamsa",
+        "ref": "Chapter 37"
+      },
+      {
+        "work": "dathavamsa",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "asanga-and-vasubandhu",
+    "title": "Asanga and Vasubandhu",
+    "summary": "Two brothers from Peshawar found the Yogachara school, which studies how the mind shapes all that we experience. Vasubandhu's works are still studied across the Mahayana world.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 320,
+      "end": 450
+    },
+    "sequence": 13200,
+    "era": "buddhism-silk-roads",
+    "region": "india",
+    "place": "Gandhara and Ayodhya",
+    "locations": [
+      {
+        "place": "peshawar",
+        "certainty": "known"
+      },
+      {
+        "place": "ayodhya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "vasubandhu-life",
+        "ref": "Whole work"
+      },
+      {
+        "work": "abhidharmakosha",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Their dates are uncertain, in the 4th or 5th century."
+  },
+  {
+    "id": "buddhism-reaches-korea",
+    "title": "Buddhism reaches Korea",
+    "summary": "A Chinese ruler sends the monk Sundo with images and scriptures to King Sosurim of Goguryeo, who welcomes them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 372,
+      "end": 372
+    },
+    "sequence": 13720,
+    "era": "buddhism-across-asia",
+    "region": "korea",
+    "place": "Goguryeo, now Ji'an in China",
+    "locations": [
+      {
+        "place": "gungnae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 18"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 3"
+      }
+    ]
+  },
+  {
+    "id": "baekje-buddhism",
+    "title": "A monk comes to Baekje",
+    "summary": "The monk Marananta arrives by way of China, and the king of Baekje receives him in the palace. Ten monks are ordained the next year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 384,
+      "end": 384
+    },
+    "sequence": 13840,
+    "era": "buddhism-across-asia",
+    "region": "korea",
+    "place": "Hanseong (Seoul)",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 24"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 3"
+      }
+    ]
+  },
+  {
+    "id": "buddhaghosa",
+    "title": "Buddhaghosa writes the Path of Purification",
+    "summary": "A scholar from India gathers the old Sinhala commentaries at the Great Monastery and puts them into Pali. His Path of Purification becomes the standard guide to Theravada teaching and meditation.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 412,
+      "end": 450
+    },
+    "sequence": 14120,
+    "era": "buddhism-across-asia",
+    "region": "india",
+    "place": "Anuradhapura, Sri Lanka",
+    "locations": [
+      {
+        "place": "anuradhapura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "visuddhimagga",
+        "ref": "Whole work"
+      },
+      {
+        "work": "culavamsa",
+        "ref": "Chapter 37"
+      }
+    ]
+  },
+  {
+    "id": "nalanda-founded",
+    "title": "Nalanda is founded",
+    "summary": "A Gupta king founds the monastery of Nalanda. For more than 700 years it draws thousands of students from across Asia, and it is often called one of the world's first universities.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 427,
+      "end": 455
+    },
+    "sequence": 14270,
+    "era": "buddhism-across-asia",
+    "region": "india",
+    "place": "Nalanda",
+    "locations": [
+      {
+        "place": "nalanda",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "datang-xiyuji",
+        "ref": "Book 9"
+      }
+    ]
+  },
+  {
+    "id": "pyu-buddhism",
+    "title": "Buddhism in early Burma and Thailand",
+    "summary": "Gold plates with Pali texts are placed in a relic chamber at the Pyu city of Sri Ksetra. The Mon people of Dvaravati, in today's Thailand, carve stone wheels of the law.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 450,
+      "end": 650
+    },
+    "sequence": 14500,
+    "era": "buddhism-across-asia",
+    "region": "southeast-asia",
+    "place": "Sri Ksetra and Nakhon Pathom",
+    "locations": [
+      {
+        "place": "sri-ksetra",
+        "certainty": "known"
+      },
+      {
+        "place": "nakhon-pathom",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Pali inscriptions from Sri Ksetra and Dvaravati"
+      }
+    ]
+  },
+  {
+    "id": "mihirakula",
+    "title": "A Hun king attacks the monasteries",
+    "summary": "The Hun ruler Mihirakula is remembered for destroying monasteries in the north-west. Buddhism in Gandhara never fully recovers.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 515,
+      "end": 532
+    },
+    "sequence": 15150,
+    "era": "buddhism-across-asia",
+    "region": "india",
+    "place": "Gandhara and Taxila",
+    "locations": [
+      {
+        "place": "peshawar",
+        "certainty": "known"
+      },
+      {
+        "place": "taxila",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "datang-xiyuji",
+        "ref": "Book 4"
+      },
+      {
+        "work": "song-yun",
+        "ref": "In Record of the Monasteries of Luoyang, Book 5"
+      }
+    ],
+    "note": "Archaeology suggests that the decline was slower than the stories say."
+  },
+  {
+    "id": "silla-accepts-buddhism",
+    "title": "Ichadon dies and Silla accepts Buddhism",
+    "summary": "The official Ichadon gives his life so that the nobles of Silla will accept Buddhism. White blood is said to flow from his neck, and King Beopheung makes the faith official.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 527,
+      "end": 528
+    },
+    "sequence": 15271,
+    "era": "buddhism-across-asia",
+    "region": "korea",
+    "place": "Gyeongju",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 4"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 3"
+      }
+    ]
+  },
+  {
+    "id": "buddhism-reaches-japan",
+    "title": "Buddhism reaches Japan",
+    "summary": "The king of Baekje in Korea sends a gilt image of the Buddha and scriptures to the Japanese court. Powerful clans quarrel over whether to worship the foreign god.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 538,
+      "end": 552
+    },
+    "sequence": 15380,
+    "era": "buddhism-across-asia",
+    "region": "japan",
+    "place": "Asuka",
+    "locations": [
+      {
+        "place": "asuka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 19"
+      },
+      {
+        "work": "gangoji-engi",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "One source gives 538 and another 552."
+  },
+  {
+    "id": "bamiyan-buddhas",
+    "title": "The giant Buddhas of Bamiyan",
+    "summary": "Two Buddhas, about 38 and 55 metres high, are carved in a cliff on the Silk Road. Xuanzang sees them shining with gold and jewels.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 544,
+      "end": 644
+    },
+    "sequence": 15440,
+    "era": "buddhism-across-asia",
+    "region": "western-regions",
+    "place": "Bamiyan, Afghanistan",
+    "locations": [
+      {
+        "place": "bamiyan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "datang-xiyuji",
+        "ref": "Book 1"
+      },
+      {
+        "work": "excavations",
+        "ref": "Radiocarbon dating of the Bamiyan statues"
+      }
+    ]
+  },
+  {
+    "id": "prince-shotoku",
+    "title": "Prince Shotoku supports Buddhism",
+    "summary": "The regent Shotoku is credited with a set of rules that tells officials to honour the Buddha, his teaching and the order, and with founding the temples of Shitenno-ji and Horyu-ji. Horyu-ji has the oldest wooden buildings in the world.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 593,
+      "end": 607
+    },
+    "sequence": 15930,
+    "era": "buddhism-across-asia",
+    "region": "japan",
+    "place": "Naniwa (Osaka) and Ikaruga",
+    "locations": [
+      {
+        "place": "shitennoji",
+        "certainty": "known"
+      },
+      {
+        "place": "horyuji",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 22"
+      }
+    ],
+    "note": "Historians question how much of this he did himself. The buildings at Horyu-ji were rebuilt after a fire in 670."
+  },
+  {
+    "id": "wonhyo",
+    "title": "Wonhyo finds truth in a skull",
+    "summary": "On the way to China, the Korean monk Wonhyo drinks sweet water in the dark and learns by day that it lay in a skull. Seeing that the mind makes all things, he turns back and takes Buddhism to ordinary people.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 661,
+      "end": 661
+    },
+    "sequence": 16611,
+    "era": "buddhism-across-asia",
+    "region": "korea",
+    "place": "Silla",
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "song-gaoseng-zhuan",
+        "ref": "Book 4"
+      }
+    ],
+    "note": "The skull appears in later versions of the story."
+  },
+  {
+    "id": "srivijaya",
+    "title": "Srivijaya, a centre of learning",
+    "summary": "The Chinese monk Yijing finds more than 1,000 monks in the island kingdom of Srivijaya. He advises pilgrims to study there before they go on to India.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 671,
+      "end": 695
+    },
+    "sequence": 16710,
+    "era": "buddhism-across-asia",
+    "region": "southeast-asia",
+    "place": "Palembang, Sumatra",
+    "locations": [
+      {
+        "place": "palembang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "nanhai-jigui",
+        "ref": "Chapter 34 and introduction"
+      }
+    ]
+  },
+  {
+    "id": "seokguram",
+    "title": "The Seokguram grotto",
+    "summary": "The Silla minister Kim Dae-seong begins the temple of Bulguksa and a stone grotto above it. A calm granite Buddha there looks out towards the sea.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 751,
+      "end": 774
+    },
+    "sequence": 17510,
+    "era": "buddhism-across-asia",
+    "region": "korea",
+    "place": "Gyeongju",
+    "locations": [
+      {
+        "place": "seokguram",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 5"
+      }
+    ]
+  },
+  {
+    "id": "nara-great-buddha",
+    "title": "The Great Buddha of Nara",
+    "summary": "An Indian monk paints in the eyes of a giant bronze Buddha, about 15 metres high. Emperor Shomu had it made to protect Japan after plague and revolt, with temples in every province.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 752,
+      "end": 752
+    },
+    "sequence": 17520,
+    "era": "buddhism-across-asia",
+    "region": "japan",
+    "place": "Todai-ji, Nara",
+    "locations": [
+      {
+        "place": "todaiji",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "shoku-nihongi",
+        "ref": "Book 18"
+      }
+    ]
+  },
+  {
+    "id": "samye-monastery",
+    "title": "Samye, Tibet's first monastery",
+    "summary": "King Trisong Detsen invites the Indian scholar Shantarakshita and the master Padmasambhava. Padmasambhava is said to tame the hostile spirits of Tibet, and the first seven Tibetan monks are ordained.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 763,
+      "end": 779
+    },
+    "sequence": 17630,
+    "era": "buddhism-tantra",
+    "region": "tibet",
+    "place": "Samye, Tibet",
+    "locations": [
+      {
+        "place": "samye",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "testament-of-ba",
+        "ref": "Account of the founding of Samye"
+      }
+    ]
+  },
+  {
+    "id": "borobudur",
+    "title": "Borobudur",
+    "summary": "The Shailendra kings of Java build the largest Buddhist monument in the world. Pilgrims climb past about 2,670 carved panels to open terraces with 72 bell-shaped stupas.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 780,
+      "end": 833
+    },
+    "sequence": 17801,
+    "era": "buddhism-tantra",
+    "region": "southeast-asia",
+    "place": "Central Java",
+    "locations": [
+      {
+        "place": "borobudur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Borobudur"
+      }
+    ]
+  },
+  {
+    "id": "pala-monasteries",
+    "title": "The great monasteries of the Palas",
+    "summary": "The Pala kings of Bengal found Vikramashila and Somapura. Tantric Buddhism, with its mantras, mandalas and secret teaching, is studied there beside philosophy.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 783,
+      "end": 850
+    },
+    "sequence": 17830,
+    "era": "buddhism-tantra",
+    "region": "india",
+    "place": "Bihar and Bengal",
+    "locations": [
+      {
+        "place": "vikramashila",
+        "certainty": "known"
+      },
+      {
+        "place": "somapura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "taranatha",
+        "ref": "Chapters on the Pala kings"
+      }
+    ]
+  },
+  {
+    "id": "samye-debate",
+    "title": "India or China? The Samye debate",
+    "summary": "The Indian monk Kamalashila, who teaches a gradual path, debates the Chinese master Moheyan, who teaches sudden awakening. Tibetan accounts say that the Indian side won.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 792,
+      "end": 794
+    },
+    "sequence": 17920,
+    "era": "buddhism-tantra",
+    "region": "tibet",
+    "place": "Samye, Tibet",
+    "locations": [
+      {
+        "place": "samye",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "testament-of-ba",
+        "ref": "Account of the debate"
+      },
+      {
+        "work": "buton-history",
+        "ref": "Part 2"
+      }
+    ],
+    "note": "Chinese records from Dunhuang tell it differently."
+  },
+  {
+    "id": "barlaam-and-josaphat",
+    "title": "The Buddha becomes a Christian saint",
+    "summary": "The story of the Buddha's youth passes through Manichaean, Arabic and Georgian versions into Greek and Latin. Its hero, Josaphat, whose name comes from \"bodhisattva\", is honoured by Christians as a saint.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 1048
+    },
+    "sequence": 18000,
+    "era": "buddhism-tantra",
+    "region": "world",
+    "place": "From Central Asia to Georgia and Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "barlaam-and-josaphat",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "No one noticed the source for certain until the 19th century."
+  },
+  {
+    "id": "tendai-saicho",
+    "title": "Saicho founds Tendai",
+    "summary": "Saicho returns from China with the teaching of Mount Tiantai. His monastery on Mount Hiei trains most of the later founders of Japanese Buddhism.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 805,
+      "end": 806
+    },
+    "sequence": 18050,
+    "era": "buddhism-tantra",
+    "region": "japan",
+    "place": "Mount Hiei",
+    "locations": [
+      {
+        "place": "mount-hiei",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "eizan-daishiden",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "shingon-kukai",
+    "title": "Kukai founds Shingon",
+    "summary": "Kukai brings esoteric Buddhism from Chang'an to Japan. In 816 the emperor grants him Mount Koya, where his followers believe that he still sits in meditation.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 806,
+      "end": 816
+    },
+    "sequence": 18060,
+    "era": "buddhism-tantra",
+    "region": "japan",
+    "place": "Mount Koya",
+    "locations": [
+      {
+        "place": "mount-koya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "goshorai-mokuroku",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "langdarma",
+    "title": "The Tibetan empire falls and monasteries close",
+    "summary": "King Langdarma is said to close the monasteries until the monk Lhalung Pelgyi Dorje kills him with an arrow. The empire breaks up, and organised Buddhism fades in central Tibet for over a century.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 838,
+      "end": 842
+    },
+    "sequence": 18380,
+    "era": "buddhism-tantra",
+    "region": "tibet",
+    "place": "Lhasa",
+    "locations": [
+      {
+        "place": "lhasa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "buton-history",
+        "ref": "Part 2"
+      }
+    ],
+    "note": "Some historians doubt that he persecuted Buddhists."
+  },
+  {
+    "id": "later-diffusion-tibet",
+    "title": "Buddhism revives in Tibet",
+    "summary": "Monks return to central Tibet, and the kings of Guge in the west support a revival. The translator Rinchen Zangpo works for decades on Indian texts, and Toling monastery is founded around 996.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 978,
+      "end": 1042
+    },
+    "sequence": 19780,
+    "era": "buddhism-tantra",
+    "region": "tibet",
+    "place": "Toling, western Tibet",
+    "locations": [
+      {
+        "place": "toling",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "buton-history",
+        "ref": "Part 2"
+      },
+      {
+        "work": "blue-annals",
+        "ref": "Books 2 and 5"
+      }
+    ]
+  },
+  {
+    "id": "atisha-in-tibet",
+    "title": "Atisha comes to Tibet",
+    "summary": "Atisha, a leading scholar of Vikramashila, accepts an invitation to Tibet. His Lamp for the Path sets out the stages of practice, and his pupil Dromton founds the Kadam school.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1042,
+      "end": 1054
+    },
+    "sequence": 20420,
+    "era": "buddhism-tantra",
+    "region": "tibet",
+    "place": "Toling and Nyethang, Tibet",
+    "locations": [
+      {
+        "place": "toling",
+        "certainty": "known"
+      },
+      {
+        "place": "nyethang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "bodhipathapradipa",
+        "ref": "Whole work"
+      },
+      {
+        "work": "blue-annals",
+        "ref": "Book 5"
+      }
+    ]
+  },
+  {
+    "id": "anawrahta-bagan",
+    "title": "Theravada in the kingdom of Bagan",
+    "summary": "King Anawrahta is converted by the monk Shin Arahan. The chronicles say that he took Thaton in 1057 to win its Pali scriptures. Over the next two centuries thousands of temples rise at Bagan.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1056,
+      "end": 1057
+    },
+    "sequence": 20560,
+    "era": "buddhism-tantra",
+    "region": "southeast-asia",
+    "place": "Bagan, Burma",
+    "locations": [
+      {
+        "place": "bagan",
+        "certainty": "known"
+      },
+      {
+        "place": "thaton",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "glass-palace-chronicle",
+        "ref": "Part 4"
+      }
+    ],
+    "note": "Historians doubt the conquest of Thaton as it is told."
+  },
+  {
+    "id": "sri-lanka-ordination-restored",
+    "title": "Burma helps Sri Lanka restore its monks",
+    "summary": "After decades of Chola rule from south India, too few monks are left for an ordination. King Vijayabahu I brings monks from Burma to begin again. The order of nuns is not restored.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1070,
+      "end": 1073
+    },
+    "sequence": 20700,
+    "era": "buddhism-tantra",
+    "region": "india",
+    "place": "Polonnaruwa, Sri Lanka",
+    "locations": [
+      {
+        "place": "polonnaruwa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "culavamsa",
+        "ref": "Chapter 60"
+      }
+    ]
+  },
+  {
+    "id": "tibetan-schools",
+    "title": "Sakya and Kagyu, new Tibetan schools",
+    "summary": "Khon Konchog Gyalpo founds Sakya monastery in 1073. The translator Marpa brings teachings from India to his pupil, the poet and hermit Milarepa, whose follower Gampopa builds the Kagyu school. The older tradition becomes known as the Nyingma, \"the ancient ones\".",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1073,
+      "end": 1121
+    },
+    "sequence": 20730,
+    "era": "buddhism-tantra",
+    "region": "tibet",
+    "place": "Sakya, Tibet",
+    "locations": [
+      {
+        "place": "sakya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "blue-annals",
+        "ref": "Books 4 and 8"
+      }
+    ]
+  },
+  {
+    "id": "honen-pure-land",
+    "title": "Honen opens Pure Land practice to everyone",
+    "summary": "The Tendai monk Honen teaches that anyone can be saved by calling on the name of Amida Buddha. The movement wins ordinary people, and in 1207 he and his pupil Shinran are banished.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1175,
+      "end": 1175
+    },
+    "sequence": 21751,
+    "era": "buddhism-new-schools",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "senchakushu",
+        "ref": "Chapter 1"
+      }
+    ]
+  },
+  {
+    "id": "angkor-thom-bayon",
+    "title": "A Buddhist king at Angkor",
+    "summary": "Jayavarman VII, a Mahayana Buddhist, rebuilds the Khmer capital with the Bayon temple and its great stone faces, and sets up 102 hospitals. Theravada Buddhism spreads through Cambodia in the next century.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1181,
+      "end": 1218
+    },
+    "sequence": 21810,
+    "era": "buddhism-new-schools",
+    "region": "southeast-asia",
+    "place": "Angkor, Cambodia",
+    "locations": [
+      {
+        "place": "angkor-thom",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Preah Khan and Ta Prohm inscriptions"
+      }
+    ]
+  },
+  {
+    "id": "jinul-korea",
+    "title": "Jinul unites Korean Buddhism",
+    "summary": "Troubled by quarrels among monks, Jinul founds a community that joins Seon (Zen) meditation with the study of scripture. His approach still shapes the Jogye Order.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1190,
+      "end": 1205
+    },
+    "sequence": 21901,
+    "era": "buddhism-new-schools",
+    "region": "korea",
+    "place": "Songgwangsa Temple",
+    "locations": [
+      {
+        "place": "songgwangsa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "jinul-works",
+        "ref": "Encouragement to Practice"
+      }
+    ]
+  },
+  {
+    "id": "eisai-zen",
+    "title": "Eisai brings Rinzai Zen to Japan",
+    "summary": "Eisai returns from China with the Rinzai line of Zen, and with tea. He opens a temple in Hakata, and in 1202 Kennin-ji in Kyoto. Zen wins the support of the samurai rulers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1191,
+      "end": 1202
+    },
+    "sequence": 21910,
+    "era": "buddhism-new-schools",
+    "region": "japan",
+    "place": "Hakata and Kyoto",
+    "locations": [
+      {
+        "place": "hakata",
+        "certainty": "known"
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "kozen-gokokuron",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "nalanda-destroyed",
+    "title": "The great monasteries of India are destroyed",
+    "summary": "Turkic armies under Bakhtiyar Khalji conquer Bihar and sack its monasteries. Monks flee to Tibet and Nepal, and Buddhism, long losing ground to Hinduism, almost disappears from the land where it began.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1193,
+      "end": 1203
+    },
+    "sequence": 21930,
+    "era": "buddhism-new-schools",
+    "region": "india",
+    "place": "Nalanda and Vikramashila",
+    "locations": [
+      {
+        "place": "nalanda",
+        "certainty": "known"
+      },
+      {
+        "place": "vikramashila",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "tabaqat-i-nasiri",
+        "ref": "Section 20"
+      },
+      {
+        "work": "dharmasvamin",
+        "ref": "Chapter 10"
+      }
+    ],
+    "note": "The Persian account describes one fortified monastery, usually taken to be Odantapuri. A Tibetan pilgrim still found a few teachers at Nalanda around 1235."
+  },
+  {
+    "id": "karmapa-reincarnation",
+    "title": "A lama is recognised as reborn",
+    "summary": "Karma Pakshi is recognised as the rebirth of the first Karmapa, and the third Karmapa as his. This begins the Tibetan custom of finding a dead teacher in a child, which later gives Tibet its Dalai Lamas.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1206,
+      "end": 1288
+    },
+    "sequence": 22060,
+    "era": "buddhism-new-schools",
+    "region": "tibet",
+    "place": "Tsurphu, Tibet",
+    "locations": [
+      {
+        "place": "tsurphu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "blue-annals",
+        "ref": "Book 8"
+      }
+    ],
+    "note": "The dates cover the lives of the second Karmapa and the childhood of the third, and are uncertain."
+  },
+  {
+    "id": "shinran",
+    "title": "Shinran and the True Pure Land",
+    "summary": "Banished from Kyoto, Shinran marries and lives \"neither monk nor layman\". He teaches that trust in Amida Buddha is itself a gift. Jodo Shinshu becomes one of Japan's largest Buddhist schools.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1207,
+      "end": 1224
+    },
+    "sequence": 22070,
+    "era": "buddhism-new-schools",
+    "region": "japan",
+    "place": "Echigo and the Kanto",
+    "locations": [
+      {
+        "place": "joetsu",
+        "certainty": "known"
+      },
+      {
+        "place": "inada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "kyogyoshinsho",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "1224 is the traditional year for his main work."
+  },
+  {
+    "id": "dogen-soto-zen",
+    "title": "Dogen teaches Soto Zen",
+    "summary": "Dogen returns from China teaching that to sit in meditation is itself awakening. In 1244 he founds the mountain monastery now called Eihei-ji.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1227,
+      "end": 1244
+    },
+    "sequence": 22270,
+    "era": "buddhism-new-schools",
+    "region": "japan",
+    "place": "Kyoto and Eihei-ji",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      },
+      {
+        "place": "eiheiji",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "shobogenzo",
+        "ref": "Bendowa and Genjokoan"
+      }
+    ]
+  },
+  {
+    "id": "goryeo-canon",
+    "title": "Korea carves the whole canon in wood",
+    "summary": "While the Mongols invade, Goryeo carves the Buddhist scriptures on more than 80,000 wood blocks to ask for the Buddha's help. An earlier set had been burned in 1232. The blocks survive at Haeinsa.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1236,
+      "end": 1251
+    },
+    "sequence": 22360,
+    "era": "buddhism-new-schools",
+    "region": "korea",
+    "place": "Haeinsa Temple",
+    "locations": [
+      {
+        "place": "haeinsa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Annals of King Gojong"
+      }
+    ]
+  },
+  {
+    "id": "nichiren",
+    "title": "Nichiren and the Lotus Sutra",
+    "summary": "Nichiren calls on all Japan to trust only the Lotus Sutra and to chant its title. In 1260 he warns the rulers of disaster if they do not listen, and is later attacked and exiled.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1253,
+      "end": 1260
+    },
+    "sequence": 22530,
+    "era": "buddhism-new-schools",
+    "region": "japan",
+    "place": "Mount Kiyosumi and Kamakura",
+    "locations": [
+      {
+        "place": "kiyosumi",
+        "certainty": "known"
+      },
+      {
+        "place": "kamakura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "rissho-ankokuron",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "sukhothai",
+    "title": "Sukhothai, a Theravada kingdom",
+    "summary": "King Ramkhamhaeng honours monks trained in the Sri Lankan line. His inscription tells of a people who keep the rains retreat and give alms. Theravada becomes the faith of the Thai.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1279,
+      "end": 1298
+    },
+    "sequence": 22790,
+    "era": "buddhism-new-schools",
+    "region": "southeast-asia",
+    "place": "Sukhothai, Thailand",
+    "locations": [
+      {
+        "place": "sukhothai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "ramkhamhaeng-inscription",
+        "ref": "Side 2"
+      }
+    ],
+    "note": "Some scholars have questioned whether the inscription, dated 1292, is genuine."
+  },
+  {
+    "id": "truc-lam-vietnam",
+    "title": "A Vietnamese emperor founds a Zen school",
+    "summary": "Tran Nhan Tong, who had led his country against the Mongols, gives up the throne and becomes a monk on Mount Yen Tu. He founds Truc Lam, the \"Bamboo Forest\" school.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1299,
+      "end": 1299
+    },
+    "sequence": 22990,
+    "era": "buddhism-new-schools",
+    "region": "southeast-asia",
+    "place": "Mount Yen Tu",
+    "locations": [
+      {
+        "place": "yen-tu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "tran-buddhist-texts",
+        "ref": "Tam to thuc luc"
+      }
+    ]
+  },
+  {
+    "id": "tibetan-canon",
+    "title": "The Tibetan canon is gathered",
+    "summary": "Scholars at Narthang collect the translations made from Sanskrit, and Buton of Zhalu puts them in order. They form two parts: the Buddha's words (Kangyur) and the commentaries (Tengyur).",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1310,
+      "end": 1364
+    },
+    "sequence": 23100,
+    "era": "buddhism-new-schools",
+    "region": "tibet",
+    "place": "Narthang and Zhalu, Tibet",
+    "locations": [
+      {
+        "place": "narthang",
+        "certainty": "known"
+      },
+      {
+        "place": "zhalu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "buton-history",
+        "ref": "Catalogue"
+      }
+    ]
+  },
+  {
+    "id": "lan-xang",
+    "title": "Buddhism in the kingdom of Laos",
+    "summary": "Fa Ngum founds the kingdom of Lan Xang. Tradition says that his Khmer wife's family sent monks and the golden Buddha image, the Phra Bang, that gives Luang Prabang its name.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1353,
+      "end": 1359
+    },
+    "sequence": 23530,
+    "era": "buddhism-new-schools",
+    "region": "southeast-asia",
+    "place": "Luang Prabang",
+    "locations": [
+      {
+        "place": "luang-prabang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "lao-chronicles",
+        "ref": "Chronicle of Khun Borom"
+      }
+    ]
+  },
+  {
+    "id": "joseon-restricts-buddhism",
+    "title": "Confucian Korea turns against Buddhism",
+    "summary": "The new Joseon dynasty takes Confucianism as its guide. King Taejong seizes temple lands, and in 1424 Sejong cuts the schools to two and the main monasteries to 36. Many monks withdraw to the mountains.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1392,
+      "end": 1424
+    },
+    "sequence": 23920,
+    "era": "buddhism-new-schools",
+    "region": "korea",
+    "place": "Hanyang (Seoul)",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Annals of Taejong and Sejong"
+      }
+    ]
+  },
+  {
+    "id": "ganden-tsongkhapa",
+    "title": "Tsongkhapa founds Ganden",
+    "summary": "Tsongkhapa starts the Great Prayer Festival in Lhasa and founds Ganden monastery. His followers, known for strict rules and study, become the Gelug, the school of the Dalai Lamas.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1409,
+      "end": 1409
+    },
+    "sequence": 24091,
+    "era": "buddhism-new-schools",
+    "region": "tibet",
+    "place": "Ganden, Tibet",
+    "locations": [
+      {
+        "place": "ganden",
+        "certainty": "known"
+      },
+      {
+        "place": "lhasa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "tsongkhapa-works",
+        "ref": "Great Treatise on the Stages of the Path"
+      },
+      {
+        "work": "blue-annals",
+        "ref": "Book 15"
+      }
+    ]
+  },
+  {
+    "id": "kalyani-ordination",
+    "title": "A Burmese king reforms the monks",
+    "summary": "King Dhammazedi, once a monk, sends 44 senior monks and their pupils to Sri Lanka to be ordained again. Thousands more in his kingdom then take the same ordination.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1475,
+      "end": 1479
+    },
+    "sequence": 24750,
+    "era": "buddhism-new-schools",
+    "region": "southeast-asia",
+    "place": "Pegu (Bago), Burma",
+    "locations": [
+      {
+        "place": "bago",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "kalyani-inscriptions",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "mount-hiei-burned",
+    "title": "Nobunaga burns Mount Hiei",
+    "summary": "The warlord Oda Nobunaga destroys the monastery of Enryaku-ji and kills thousands to break the power of its armed monks. In 1580 he also overcomes the Pure Land leagues at Osaka.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1571,
+      "end": 1571
+    },
+    "sequence": 25710,
+    "era": "buddhism-new-schools",
+    "region": "japan",
+    "place": "Mount Hiei",
+    "locations": [
+      {
+        "place": "mount-hiei",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "shincho-koki",
+        "ref": "Book 4"
+      }
+    ]
+  },
+  {
+    "id": "mongolia-erdene-zuu",
+    "title": "Mongolia's first great monastery",
+    "summary": "Abtai Khan builds Erdene Zuu on the ruins of the old Mongol capital. In 1639 the child Zanabazar is chosen as the head of Mongolian Buddhism, and he becomes its greatest sculptor.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1585,
+      "end": 1586
+    },
+    "sequence": 25850,
+    "era": "buddhism-states-and-empires",
+    "region": "mongolia-manchuria",
+    "place": "Karakorum",
+    "locations": [
+      {
+        "place": "erdene-zuu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mongol-chronicles",
+        "ref": "Erdeni-yin tobchi"
+      }
+    ]
+  },
+  {
+    "id": "tooth-relic-in-kandy",
+    "title": "The tooth relic goes to Kandy",
+    "summary": "While the Portuguese control the coast and spread Catholicism, King Vimaladharmasuriya I builds a shrine for the Buddha's tooth in the hill city of Kandy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1592,
+      "end": 1603
+    },
+    "sequence": 25921,
+    "era": "buddhism-states-and-empires",
+    "region": "india",
+    "place": "Kandy, Sri Lanka",
+    "locations": [
+      {
+        "place": "kandy",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "culavamsa",
+        "ref": "Chapter 94"
+      }
+    ]
+  },
+  {
+    "id": "bhutan-founded",
+    "title": "A lama unites Bhutan",
+    "summary": "Ngawang Namgyal, the Zhabdrung, leaves Tibet in 1616 after a dispute over his recognition. He unites Bhutan as a state of the Drukpa Kagyu school and builds Punakha Dzong.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1616,
+      "end": 1637
+    },
+    "sequence": 26160,
+    "era": "buddhism-states-and-empires",
+    "region": "himalayas",
+    "place": "Punakha, Bhutan",
+    "locations": [
+      {
+        "place": "punakha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "bhutan-chronicles",
+        "ref": "Life of the Zhabdrung"
+      }
+    ]
+  },
+  {
+    "id": "temple-registration-japan",
+    "title": "Every Japanese family joins a temple",
+    "summary": "To root out Christianity, the shogunate makes every household register with a Buddhist temple. Temples gain a steady place in society, above all through funerals.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1635,
+      "end": 1671
+    },
+    "sequence": 26350,
+    "era": "buddhism-states-and-empires",
+    "region": "japan",
+    "place": "Edo (Tokyo)",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "tokugawa-edicts",
+        "ref": "Temple registration"
+      }
+    ]
+  },
+  {
+    "id": "fifth-dalai-lama-rules",
+    "title": "The Dalai Lama rules Tibet",
+    "summary": "The Mongol prince Gushi Khan defeats the king of Tsang and gives authority over Tibet to the Fifth Dalai Lama. Work on the Potala Palace begins in 1645.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1642,
+      "end": 1642
+    },
+    "sequence": 26420,
+    "era": "buddhism-states-and-empires",
+    "region": "tibet",
+    "place": "Shigatse and Lhasa",
+    "locations": [
+      {
+        "place": "shigatse",
+        "certainty": "known"
+      },
+      {
+        "place": "lhasa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "fifth-dalai-lama-works",
+        "ref": "Autobiography"
+      }
+    ]
+  },
+  {
+    "id": "obaku-zen",
+    "title": "Ingen brings Obaku Zen to Japan",
+    "summary": "The Chinese master Yinyuan, known in Japan as Ingen, comes to Nagasaki and founds Manpuku-ji at Uji. This third Zen school joins meditation with chanting the name of Amida.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1654,
+      "end": 1661
+    },
+    "sequence": 26540,
+    "era": "buddhism-states-and-empires",
+    "region": "japan",
+    "place": "Nagasaki and Uji",
+    "locations": [
+      {
+        "place": "nagasaki",
+        "certainty": "known"
+      },
+      {
+        "place": "uji",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "obaku-shingi",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "hakuin",
+    "title": "Hakuin revives Rinzai Zen",
+    "summary": "From a small country temple, Hakuin renews training with koans, such as the sound of one hand. Almost all Rinzai teachers today trace their line to him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1718,
+      "end": 1768
+    },
+    "sequence": 27180,
+    "era": "buddhism-states-and-empires",
+    "region": "japan",
+    "place": "Hara, Suruga",
+    "locations": [
+      {
+        "place": "hara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "hakuin-works",
+        "ref": "Orategama"
+      }
+    ]
+  },
+  {
+    "id": "siyam-nikaya",
+    "title": "Siam restores ordination in Sri Lanka",
+    "summary": "With no fully ordained monks left in Sri Lanka, King Kirti Sri Rajasinha asks Siam for help. The monk Upali comes from Ayutthaya and ordains the novice Saranankara and others at Kandy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1753,
+      "end": 1753
+    },
+    "sequence": 27530,
+    "era": "buddhism-states-and-empires",
+    "region": "india",
+    "place": "Kandy, Sri Lanka",
+    "locations": [
+      {
+        "place": "ayutthaya",
+        "certainty": "known"
+      },
+      {
+        "place": "kandy",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "culavamsa",
+        "ref": "Chapter 100"
+      }
+    ]
+  },
+  {
+    "id": "bangkok-council",
+    "title": "Siam revises the scriptures",
+    "summary": "After the Burmese destroy Ayutthaya, Rama I founds the Chakri dynasty at Bangkok, brings the Emerald Buddha there and calls a council of monks to restore the Pali scriptures.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1788,
+      "end": 1788
+    },
+    "sequence": 27880,
+    "era": "buddhism-states-and-empires",
+    "region": "southeast-asia",
+    "place": "Bangkok",
+    "locations": [
+      {
+        "place": "bangkok",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "royal-chronicles-bangkok",
+        "ref": "First Reign"
+      }
+    ]
+  },
+  {
+    "id": "mongkut-reform",
+    "title": "Mongkut founds a reform order",
+    "summary": "Prince Mongkut, a monk for 27 years before he becomes king of Siam, starts the Dhammayuttika order for stricter practice based on the Pali texts.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1833,
+      "end": 1836
+    },
+    "sequence": 28330,
+    "era": "buddhism-states-and-empires",
+    "region": "southeast-asia",
+    "place": "Bangkok",
+    "locations": [
+      {
+        "place": "bangkok",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "royal-chronicles-bangkok",
+        "ref": "Third and Fourth Reigns"
+      }
+    ]
+  },
+  {
+    "id": "ashoka-deciphered",
+    "title": "Ashoka is found again",
+    "summary": "James Prinsep reads the lost Brahmi script. The king of the pillars and rocks is identified as Ashoka from the chronicles of Sri Lanka, and the history of early Buddhism begins to be recovered.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1837,
+      "end": 1838
+    },
+    "sequence": 28370,
+    "era": "buddhism-modern",
+    "region": "india",
+    "place": "Calcutta (Kolkata)",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "asiatic-society-journal",
+        "ref": "Volumes 6 and 7 (1837–1838)"
+      }
+    ]
+  },
+  {
+    "id": "fifth-council-mandalay",
+    "title": "The canon is carved in stone",
+    "summary": "King Mindon has the whole Pali Canon cut on 729 marble slabs, often called the world's largest book, and holds what Theravada Buddhists count as the fifth council.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1860,
+      "end": 1871
+    },
+    "sequence": 28600,
+    "era": "buddhism-modern",
+    "region": "southeast-asia",
+    "place": "Mandalay, Burma",
+    "locations": [
+      {
+        "place": "kuthodaw",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "kuthodaw-inscriptions",
+        "ref": "Whole set"
+      }
+    ]
+  },
+  {
+    "id": "haibutsu-kishaku",
+    "title": "Japan turns on its temples",
+    "summary": "The Meiji government separates Shinto from Buddhism. Mobs and officials destroy tens of thousands of temples and images. In 1872 the state allows monks to marry and eat meat.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1868,
+      "end": 1873
+    },
+    "sequence": 28680,
+    "era": "buddhism-modern",
+    "region": "japan",
+    "place": "Across Japan",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "approximate"
+      },
+      {
+        "place": "nara",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "meiji-edicts",
+        "ref": "Order separating Shinto and Buddhism (1868)"
+      }
+    ]
+  },
+  {
+    "id": "panadura-debate",
+    "title": "Buddhists answer missionaries at Panadura",
+    "summary": "The monk Migettuwatte Gunananda debates Christian ministers for two days before thousands. Reports of it stir a Buddhist revival and draw the interest of readers in America.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1873,
+      "end": 1873
+    },
+    "sequence": 28730,
+    "era": "buddhism-modern",
+    "region": "india",
+    "place": "Panadura, Sri Lanka",
+    "locations": [
+      {
+        "place": "panadura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "panadura-report",
+        "ref": "Whole report"
+      }
+    ]
+  },
+  {
+    "id": "light-of-asia",
+    "title": "The Light of Asia",
+    "summary": "Edwin Arnold's poem on the life of the Buddha sells hundreds of thousands of copies and makes his story widely known in Europe and America.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1879,
+      "end": 1879
+    },
+    "sequence": 28790,
+    "era": "buddhism-modern",
+    "region": "europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "britain",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "light-of-asia-book",
+        "ref": "Whole poem"
+      }
+    ]
+  },
+  {
+    "id": "olcott-in-ceylon",
+    "title": "Two Theosophists become Buddhists",
+    "summary": "The American Henry Steel Olcott and Helena Blavatsky publicly take the Buddhist precepts at Galle. Olcott helps to found Buddhist schools and writes a Buddhist Catechism.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1880,
+      "end": 1880
+    },
+    "sequence": 28800,
+    "era": "buddhism-modern",
+    "region": "india",
+    "place": "Galle, Sri Lanka",
+    "locations": [
+      {
+        "place": "galle",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "olcott-diary",
+        "ref": "Second Series"
+      }
+    ]
+  },
+  {
+    "id": "pali-text-society",
+    "title": "The Pali Text Society",
+    "summary": "Thomas William Rhys Davids founds the society to publish and translate the Theravada scriptures. Western scholars can now read the early texts for themselves.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1881,
+      "end": 1881
+    },
+    "sequence": 28810,
+    "era": "buddhism-modern",
+    "region": "europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "britain",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "pali-text-society-journal",
+        "ref": "Prospectus (1882)"
+      }
+    ]
+  },
+  {
+    "id": "maha-bodhi-society",
+    "title": "The struggle for Bodh Gaya",
+    "summary": "Anagarika Dharmapala finds the place of the awakening neglected and in Hindu hands. He founds the Maha Bodhi Society to win it back for Buddhists. Since 1949 a committee of both faiths has managed the temple.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1891,
+      "end": 1891
+    },
+    "sequence": 28910,
+    "era": "buddhism-modern",
+    "region": "india",
+    "place": "Colombo and Bodh Gaya",
+    "locations": [
+      {
+        "place": "colombo",
+        "certainty": "known"
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "maha-bodhi-journal",
+        "ref": "Volume 1 (1892)"
+      }
+    ]
+  },
+  {
+    "id": "parliament-of-religions",
+    "title": "Buddhists speak in Chicago",
+    "summary": "Anagarika Dharmapala and the Zen master Soyen Shaku address the World's Parliament of Religions. Soyen's pupil D. T. Suzuki later makes Zen known in the West.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1893,
+      "end": 1893
+    },
+    "sequence": 28930,
+    "era": "buddhism-modern",
+    "region": "americas",
+    "place": "Chicago",
+    "locations": [
+      {
+        "place": "chicago",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "parliament-1893",
+        "ref": "Proceedings"
+      }
+    ]
+  },
+  {
+    "id": "lumbini-rediscovered",
+    "title": "The Buddha's birthplace is found",
+    "summary": "Diggers uncover the inscription on Ashoka's pillar in the Nepal lowlands. It names the spot as the place where the Buddha was born.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1896,
+      "end": 1896
+    },
+    "sequence": 28960,
+    "era": "buddhism-modern",
+    "region": "india",
+    "place": "Lumbini, Nepal",
+    "locations": [
+      {
+        "place": "lumbini",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Rummindei pillar, 1896"
+      }
+    ]
+  },
+  {
+    "id": "soka-gakkai",
+    "title": "Lay movements grow in Japan",
+    "summary": "Tsunesaburo Makiguchi and Josei Toda found the society later called Soka Gakkai, based on Nichiren's teaching. After the Second World War it grows to millions of members and spreads abroad.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1930,
+      "end": 1930
+    },
+    "sequence": 29300,
+    "era": "buddhism-modern",
+    "region": "japan",
+    "place": "Tokyo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "soka-kyoikugaku",
+        "ref": "Volume 1 (1930)"
+      }
+    ]
+  },
+  {
+    "id": "mongolian-purge",
+    "title": "Mongolia's monasteries are destroyed",
+    "summary": "Under Soviet pressure the communist government destroys almost all of the country's monasteries, more than 700, and kills some 18,000 monks.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1937,
+      "end": 1939
+    },
+    "sequence": 29370,
+    "era": "buddhism-modern",
+    "region": "mongolia-manchuria",
+    "place": "Ulaanbaatar",
+    "locations": [
+      {
+        "place": "ulaanbaatar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mongolian-records",
+        "ref": "Rehabilitation records"
+      }
+    ]
+  },
+  {
+    "id": "mahasi-insight-meditation",
+    "title": "Meditation for everyone",
+    "summary": "The Burmese monk Mahasi Sayadaw is invited to Rangoon to teach insight (vipassana) meditation at a new centre. Lay people come in great numbers, and the method spreads around the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1947,
+      "end": 1949
+    },
+    "sequence": 29470,
+    "era": "buddhism-modern",
+    "region": "southeast-asia",
+    "place": "Rangoon (Yangon)",
+    "locations": [
+      {
+        "place": "yangon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "mahasi-works",
+        "ref": "Practical Insight Meditation"
+      }
+    ]
+  },
+  {
+    "id": "sixth-council",
+    "title": "The sixth council",
+    "summary": "Some 2,500 Theravada monks from eight countries recite and check the whole Pali Canon. The council ends on the full moon of May 1956, kept as 2,500 years since the Buddha's death.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1954,
+      "end": 1956
+    },
+    "sequence": 29540,
+    "era": "buddhism-modern",
+    "region": "southeast-asia",
+    "place": "Rangoon (Yangon)",
+    "locations": [
+      {
+        "place": "kaba-aye",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "sixth-council-edition",
+        "ref": "Pali Canon"
+      }
+    ]
+  },
+  {
+    "id": "ambedkar-conversion",
+    "title": "Ambedkar leads a mass conversion",
+    "summary": "B. R. Ambedkar, who led the writing of India's constitution, becomes a Buddhist on 14 October with several hundred thousand fellow Dalits, rejecting caste. Buddhism returns to India as a mass movement.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1956,
+      "end": 1956
+    },
+    "sequence": 29560,
+    "era": "buddhism-modern",
+    "region": "india",
+    "place": "Nagpur",
+    "locations": [
+      {
+        "place": "deekshabhoomi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "ambedkar-works",
+        "ref": "The Buddha and His Dhamma"
+      }
+    ]
+  },
+  {
+    "id": "tibet-uprising",
+    "title": "The Dalai Lama flees Tibet",
+    "summary": "After an uprising in Lhasa against Chinese rule, which began in 1950, the 14th Dalai Lama escapes to India. Tens of thousands of Tibetans follow, and rebuild their monasteries in exile.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1959,
+      "end": 1959
+    },
+    "sequence": 29590,
+    "era": "buddhism-modern",
+    "region": "tibet",
+    "place": "Lhasa",
+    "locations": [
+      {
+        "place": "lhasa",
+        "certainty": "known"
+      },
+      {
+        "place": "tawang",
+        "certainty": "known"
+      },
+      {
+        "place": "dharamshala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "dalai-lama-autobiography",
+        "ref": "Freedom in Exile, Chapters 7–8"
+      }
+    ],
+    "route": true
+  },
+  {
+    "id": "zen-in-america",
+    "title": "A Zen monastery in California",
+    "summary": "Shunryu Suzuki's students set up the San Francisco Zen Center. In 1967 it opens Tassajara, the first Zen training monastery outside Asia.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1962,
+      "end": 1967
+    },
+    "sequence": 29620,
+    "era": "buddhism-modern",
+    "region": "americas",
+    "place": "San Francisco and Tassajara",
+    "locations": [
+      {
+        "place": "san-francisco",
+        "certainty": "known"
+      },
+      {
+        "place": "tassajara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "zen-mind",
+        "ref": "Whole book"
+      }
+    ]
+  },
+  {
+    "id": "thich-quang-duc",
+    "title": "Thich Quang Duc's protest",
+    "summary": "The monk Thich Quang Duc burns himself to death at a Saigon crossroads on 11 June to protest against the treatment of Buddhists by President Diem's government. The photograph shocks the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1963,
+      "end": 1963
+    },
+    "sequence": 29630,
+    "era": "buddhism-modern",
+    "region": "southeast-asia",
+    "place": "Saigon (Ho Chi Minh City)",
+    "locations": [
+      {
+        "place": "saigon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "press-1963",
+        "ref": "Associated Press, June 1963"
+      }
+    ]
+  },
+  {
+    "id": "taiwan-humanistic-buddhism",
+    "title": "Humanistic Buddhism in Taiwan",
+    "summary": "The nun Cheng Yen founds Tzu Chi, which grows into a worldwide relief charity, and Hsing Yun founds Fo Guang Shan. Both follow the reformer Taixu in turning Buddhism towards life in this world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1966,
+      "end": 1967
+    },
+    "sequence": 29660,
+    "era": "buddhism-modern",
+    "region": "south-china",
+    "place": "Hualien and Kaohsiung, Taiwan",
+    "locations": [
+      {
+        "place": "hualien",
+        "certainty": "known"
+      },
+      {
+        "place": "fo-guang-shan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Humanistic Buddhism"
+      }
+    ]
+  },
+  {
+    "id": "cultural-revolution-buddhism",
+    "title": "The Cultural Revolution closes the temples",
+    "summary": "Red Guards wreck temples across China and Tibet, among them the monastery of Ganden, and monks and nuns are forced into lay life. Worship is allowed again from the late 1970s.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1966,
+      "end": 1976
+    },
+    "sequence": 29661,
+    "era": "buddhism-modern",
+    "region": "tibet",
+    "place": "China and Tibet",
+    "locations": [
+      {
+        "place": "ganden",
+        "certainty": "known"
+      },
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "panchen-petition",
+        "ref": "Background: 70,000 Character Petition (1962)"
+      }
+    ],
+    "note": "Many Tibetan monasteries had already been destroyed before 1966."
+  },
+  {
+    "id": "khmer-rouge-buddhism",
+    "title": "The Khmer Rouge destroy the monkhood",
+    "summary": "The Khmer Rouge ban Buddhism. Monks are forced out of their robes or killed, and temples become stores and prisons. Only a small number of monks survive in the country.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1975,
+      "end": 1979
+    },
+    "sequence": 29750,
+    "era": "buddhism-modern",
+    "region": "southeast-asia",
+    "place": "Cambodia",
+    "locations": [
+      {
+        "place": "phnom-penh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "khmer-rouge-tribunal",
+        "ref": "Case 002/02 judgment"
+      }
+    ]
+  },
+  {
+    "id": "mindfulness-clinic",
+    "title": "Mindfulness enters medicine",
+    "summary": "Jon Kabat-Zinn starts a course for hospital patients that draws on Buddhist meditation without religious teaching. Mindfulness spreads into health care, schools and work.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1979,
+      "end": 1979
+    },
+    "sequence": 29790,
+    "era": "buddhism-modern",
+    "region": "americas",
+    "place": "Worcester, Massachusetts",
+    "locations": [
+      {
+        "place": "worcester",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Mindfulness-based stress reduction"
+      }
+    ]
+  },
+  {
+    "id": "plum-village",
+    "title": "Thich Nhat Hanh founds Plum Village",
+    "summary": "The Vietnamese monk Thich Nhat Hanh, in exile since he called for peace in 1966, founds a community in France. His \"engaged Buddhism\" joins meditation with work for peace.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1982,
+      "end": 1982
+    },
+    "sequence": 29820,
+    "era": "buddhism-modern",
+    "region": "europe",
+    "place": "Thenac, France",
+    "locations": [
+      {
+        "place": "plum-village",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "thich-nhat-hanh-works",
+        "ref": "Being Peace"
+      }
+    ]
+  },
+  {
+    "id": "dalai-lama-nobel",
+    "title": "The Dalai Lama wins the Nobel Peace Prize",
+    "summary": "The prize honours the Dalai Lama's refusal of violence in the struggle for Tibet.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1989,
+      "end": 1989
+    },
+    "sequence": 29890,
+    "era": "buddhism-modern",
+    "region": "europe",
+    "place": "Oslo",
+    "locations": [
+      {
+        "place": "oslo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "nobel-prize",
+        "ref": "Peace Prize 1989"
+      }
+    ]
+  },
+  {
+    "id": "nuns-ordination-revived",
+    "title": "Theravada nuns are ordained again",
+    "summary": "Women from Sri Lanka and elsewhere take full ordination with the help of East Asian nuns, whose line never ended. Some Theravada authorities still do not accept it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1996,
+      "end": 1998
+    },
+    "sequence": 29960,
+    "era": "buddhism-modern",
+    "region": "india",
+    "place": "Sarnath and Bodh Gaya",
+    "locations": [
+      {
+        "place": "sarnath",
+        "certainty": "known"
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Bhikkhunī"
+      }
+    ]
+  },
+  {
+    "id": "bamiyan-destroyed",
+    "title": "The Taliban destroy the Bamiyan Buddhas",
+    "summary": "The Taliban blow up the two giant Buddhas in March, in spite of appeals from around the world, including from Muslim leaders.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2001,
+      "end": 2001
+    },
+    "sequence": 30010,
+    "era": "buddhism-modern",
+    "region": "western-regions",
+    "place": "Bamiyan, Afghanistan",
+    "locations": [
+      {
+        "place": "bamiyan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Cultural Landscape of the Bamiyan Valley"
+      }
+    ]
+  },
+  {
+    "id": "saffron-revolution",
+    "title": "Monks march in Burma",
+    "summary": "Thousands of monks lead protests against Burma's military rulers, refusing alms from soldiers and chanting words of kindness. The army puts the marches down.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2007,
+      "end": 2007
+    },
+    "sequence": 30070,
+    "era": "buddhism-modern",
+    "region": "southeast-asia",
+    "place": "Yangon",
+    "locations": [
+      {
+        "place": "yangon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Saffron Revolution"
+      }
+    ]
+  },
+  {
+    "id": "rohingya-expulsion",
+    "title": "Buddhist nationalism and the Rohingya",
+    "summary": "Myanmar's army drives more than 700,000 Muslim Rohingya into Bangladesh, after years in which some nationalist monks had preached against Muslims. UN investigators call for generals to be tried for genocide.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2017,
+      "end": 2017
+    },
+    "sequence": 30170,
+    "era": "buddhism-modern",
+    "region": "southeast-asia",
+    "place": "Rakhine State, Myanmar",
+    "locations": [
+      {
+        "place": "rakhine",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "buddhism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "un-myanmar-report",
+        "ref": "Report of the Fact-Finding Mission (2018)"
+      }
+    ]
+  },
+  {
+    "id": "buddhists-today",
+    "title": "How many Buddhists there are",
+    "summary": "About 324 million people, or 4 in every 100, are counted as Buddhists, down from 343 million in 2010. About 98 in every 100 live in Asia and the Pacific, and Thailand has the most.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2020,
+      "end": 2020
+    },
+    "sequence": 30200,
+    "era": "buddhism-modern",
+    "region": "world",
+    "place": "Worldwide",
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "pew-buddhists",
+        "ref": "Main findings"
+      }
+    ],
+    "note": "Many more people, above all in East Asia, follow Buddhist customs without calling themselves Buddhists."
+  },
+  {
+    "id": "dalai-lama-succession",
+    "title": "The Dalai Lama says his line will go on",
+    "summary": "Days before his 90th birthday, the Dalai Lama says that his office will continue after him and that only his own trust can recognise his rebirth. China insists that it must approve the choice.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2025,
+      "end": 2025
+    },
+    "sequence": 30250,
+    "era": "buddhism-modern",
+    "region": "india",
+    "place": "Dharamshala",
+    "locations": [
+      {
+        "place": "dharamshala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "dalai-lama-office",
+        "ref": "Statement of 2 July 2025"
+      }
+    ]
+  }
+]

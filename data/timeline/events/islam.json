@@ -1434,7 +1434,7 @@
       "start": 661,
       "end": 661
     },
-    "sequence": 16611,
+    "sequence": 16612,
     "era": "islam-first-caliphs",
     "region": "mesopotamia",
     "place": "Kufa and Najaf",
@@ -1473,7 +1473,7 @@
       "start": 661,
       "end": 750
     },
-    "sequence": 16612,
+    "sequence": 16613,
     "era": "islam-umayyads",
     "region": "syria",
     "place": "Damascus",
@@ -3557,7 +3557,7 @@
     ],
     "sources": [
       {
-        "work": "juzjani",
+        "work": "tabaqat-i-nasiri",
         "ref": "The Shamsi sultans"
       },
       {

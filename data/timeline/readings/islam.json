@@ -765,6 +765,30 @@
       "era": "islam-modern",
       "title": "Ayatollah al-Sistani receives the pope",
       "summary": "Grand Ayatollah Ali al-Sistani, the most senior Shia scholar in Iraq, meets Pope Francis at his home in Najaf and says that Christians should live in peace and security."
+    },
+    {
+      "event": "nalanda-destroyed",
+      "era": "islam-crusades",
+      "title": "Bakhtiyar Khalji conquers Bihar",
+      "summary": "The commander Bakhtiyar Khalji wins Bihar and then Bengal for the Ghurids and sacks a walled monastery on the way. Muslim rule and Sufi teachers follow in Bengal, which later becomes one of the largest Muslim regions of the world.",
+      "sources": [
+        {
+          "work": "tabaqat-i-nasiri",
+          "ref": "Section 20"
+        }
+      ],
+      "note": "The Persian historian Juzjani says that the soldiers took the monastery for a fortress and learned only afterwards that it was a place of study. How far the raids alone ended Buddhism in India is debated."
+    },
+    {
+      "event": "bamiyan-destroyed",
+      "era": "islam-modern",
+      "summary": "The Taliban blow up the two giant Buddhas, which had stood through more than a thousand years of Muslim rule. Muslim governments, including Pakistan and Saudi Arabia, joined the protests against it."
+    },
+    {
+      "event": "rohingya-expulsion",
+      "era": "islam-modern",
+      "title": "The Rohingya are driven from Myanmar",
+      "summary": "Myanmar's army drives more than 700,000 Rohingya, a Muslim people of Rakhine State, into Bangladesh. The Gambia, backed by the Organisation of Islamic Cooperation, brings a case of genocide to the International Court of Justice in 2019."
     }
   ],
   "people": [
