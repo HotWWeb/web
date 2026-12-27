@@ -1,8 +1,9 @@
 import { useEffect, useRef, useState, type MouseEvent, type SyntheticEvent } from "react";
-import { formatYear, positionToYear } from "@/timeline/dates";
+import { formatYear, positionToYear, SQUEEZED_BEFORE, yearToPosition } from "@/timeline/dates";
 import { buildTicks, padRange, toPixel } from "@/timeline/layout";
 import type { Lane, Range } from "@/timeline/placement";
 import type { Journey, TimelineEvent } from "@/timeline/types";
+import { rangeBox } from "./laneGeometry";
 import { PeopleTracks, tracksHeight, type Track } from "./PeopleTracks";
 import { bandHeight, TimelineBand } from "./TimelineBand";
 import { TimelineLane, laneMinHeight } from "./TimelineLane";
@@ -60,6 +61,8 @@ export function TimelineStage(props: Props) {
   const openSpace = height - tracksHeight(tracks) - headings - bands.reduce((sum, lane) => sum + bandHeight(lane, ranks), 0);
   const firstDated = Math.min(...lanes.map((lane) => lane.firstDated));
   const ticks = buildTicks(scale, 84).filter(({ position }) => position >= firstDated);
+  const squeezed = { start: firstDated, end: yearToPosition(SQUEEZED_BEFORE) };
+  const squeezedBox = rangeBox(scale, squeezed);
   // Names the left edge when no tick is near it, so a close view still says when it is.
   const needsStart = !ticks.some(({ position }) => toPixel(scale, position) >= 0 && toPixel(scale, position) < 84);
   const startLabel = view.start < firstDated ? "Undated" : formatYear(positionToYear(view.start));
@@ -142,6 +145,7 @@ export function TimelineStage(props: Props) {
       </div>
 
       <div className={styles.axis} aria-hidden="true">
+        {squeezedBox.to > squeezedBox.from && <i style={{ left: squeezedBox.from, width: squeezedBox.to - squeezedBox.from }} />}
         {needsStart && <em>{startLabel}</em>}
         {ticks.filter(({ position }) => !needsStart || toPixel(scale, position) >= 0).map(({ position, label }) => (
           <span key={position} style={{ left: toPixel(scale, position) }}>{label}</span>

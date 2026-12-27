@@ -6,7 +6,7 @@ import { filterEvents, isFiltering, NO_FILTERS, type Filters } from "@/timeline/
 import { coveringRange, journeyRange, BASES, toggleFollowed } from "@/timeline/journeys";
 import { carryView, toggleOpen } from "@/timeline/layout";
 import { groupByPlace } from "@/timeline/map";
-import { formatYear, positionToYear } from "@/timeline/dates";
+import { formatYear, positionToYear, SQUEEZED_BEFORE, yearToPosition } from "@/timeline/dates";
 import { buildTellings, tellOnce } from "@/timeline/readings";
 import { buildLane, sharedPrologue, type Range } from "@/timeline/placement";
 import type { Journey, Named, TimelineData, TimelineEvent } from "@/timeline/types";
@@ -339,6 +339,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 <li><i data-precision="traditional" />Traditional date</li>
                 <li><i data-precision="undated" />No agreed date</li>
                 <li>Events with the same date are spread out in story order.</li>
+                {index.firstDated < yearToPosition(SQUEEZED_BEFORE) && <li>Years before {formatYear(SQUEEZED_BEFORE)} are squeezed together.</li>}
                 {openIds.length < lanes.length && <li>Closed bands show key events. Point at or tap a mark for its name.</li>}
               </ul>
             </>

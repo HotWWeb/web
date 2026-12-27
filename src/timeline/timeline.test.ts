@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { formatDate, positionToYear, yearToPosition } from "./dates.ts";
+import { formatDate, positionToYear, yearEndToPosition, yearToPosition } from "./dates.ts";
 import { NO_FILTERS, filterEvents } from "./filter.ts";
 import { BASES, followedJourneys, journeyLegs, MAX_FOLLOWED, toggleFollowed, visitedPlaces, type Followed } from "./journeys.ts";
 import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels, stackSpans, toggleOpen, toPixel } from "./layout.ts";
@@ -24,7 +24,7 @@ const eras = [{ id: "e", name: "Era", tradition: "t" }];
 
 test("1 BC is followed directly by AD 1", () => {
   assert.equal(yearToPosition(1) - yearToPosition(-1), 1);
-  for (const year of [-2000, -1, 1, 30]) assert.equal(positionToYear(yearToPosition(year)), year);
+  for (const year of [-9001, -5400, -3501, -3500, -3499, -2000, -1, 1, 30]) assert.equal(positionToYear(yearToPosition(year)), year);
 });
 
 test("dates read naturally", () => {
@@ -63,7 +63,7 @@ for (const tradition of data.traditions) {
     assert.deepEqual(lane.events.filter(({ era }) => !own.has(era)).map(({ id }) => id), [], "every event is in one of its eras");
     for (const { event: { id, date }, position } of lane.points) {
       if (date.precision === "undated") continue;
-      assert.ok(position >= yearToPosition(date.start) && position <= yearToPosition(date.end) + 1, id);
+      assert.ok(position >= yearToPosition(date.start) && position <= yearEndToPosition(date.end), id);
     }
     const positions = lane.points.map(({ position }) => position);
     assert.equal(new Set(positions).size, positions.length, "no two points share a position");
@@ -137,6 +137,14 @@ test("ticks never show a year 0", () => {
     assert.ok(labels.includes("AD 1"));
     assert.ok(!labels.some((label) => /\b0\b/.test(label)));
   }
+});
+
+test("the earliest years are squeezed, in order and without crowding the ticks", () => {
+  assert.ok(yearToPosition(-3500) - yearToPosition(-5400) < 200);
+  assert.equal(yearEndToPosition(-3501), yearToPosition(-3500));
+  const scale = { view: { start: yearToPosition(-9000), end: 2000 }, width: 1200 };
+  const at = buildTicks(scale, 84).map(({ position }) => toPixel(scale, position));
+  assert.ok(at.every((x, i) => i === 0 || x - at[i - 1] >= 80), at.join());
 });
 
 test("a view stays inside the limits", () => {
