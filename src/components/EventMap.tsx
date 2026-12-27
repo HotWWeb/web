@@ -152,7 +152,12 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
     const element = container.current;
     const dark = window.matchMedia("(prefers-color-scheme: dark)");
     const styleNow = () => (dark.matches ? STYLES.dark : STYLES.light);
-    const map = new mapboxgl.Map({ container: element, accessToken: TOKEN, style: styleNow(), center: [35.2, 32], zoom: 4, projection: "mercator" });
+    // The furthest zoom-out: one world, 512 pixels wide at zoom 0, filling the map area. Mapbox keeps its edges out of view.
+    const worldZoom = () => Math.log2(Math.max(element.clientWidth, element.clientHeight) / 512);
+    const map = new mapboxgl.Map({
+      container: element, accessToken: TOKEN, style: styleNow(), center: [35.2, 32], zoom: 4, minZoom: worldZoom(),
+      projection: "mercator", renderWorldCopies: false,
+    });
     mapRef.current = map;
     map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), "top-right");
     map.dragRotate.disable();
@@ -192,7 +197,10 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
 
     const changeStyle = () => map.setStyle(styleNow());
     dark.addEventListener("change", changeStyle);
-    const observer = new ResizeObserver(() => map.resize());
+    const observer = new ResizeObserver(() => {
+      map.resize();
+      map.setMinZoom(worldZoom());
+    });
     observer.observe(element);
     return () => {
       dark.removeEventListener("change", changeStyle);
