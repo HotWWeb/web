@@ -5,7 +5,7 @@ import { NO_FILTERS, filterEvents } from "./filter.ts";
 import { BASES, followedJourneys, journeyLegs, MAX_FOLLOWED, toggleFollowed, visitedPlaces } from "./journeys.ts";
 import { buildTicks, clampView, clusterPoints, placeLabels, stackSpans, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
-import { boundsOf, eventPlaces, groupByPlace, keepWorldInView, wholeWorldZoom } from "./map.ts";
+import { boundsOf, eventPlaces, groupByPlace } from "./map.ts";
 import { buildLane } from "./placement.ts";
 import type { EventDate, Journey, TimelineEvent } from "./types.ts";
 
@@ -156,17 +156,4 @@ test("everyone has a journey to follow, and links to events and journeys cannot 
   for (const { id } of data.people) assert.ok(data.journeys.some(({ people }) => people.includes(id)), id);
   const events = new Set(data.events.map(({ id }) => id));
   assert.deepEqual(data.journeys.filter(({ id }) => events.has(id)), []);
-});
-
-test("zooming out stops at one whole world, which stays in view", () => {
-  for (const size of [{ width: 1280, height: 524 }, { width: 375, height: 327 }, { width: 2560, height: 900 }]) {
-    const zoom = wholeWorldZoom(size);
-    const across = 512 * 2 ** zoom;
-    assert.ok(across <= size.width + 1e-6 && across * (170.102258 / 360) <= size.height + 1e-6);
-    const [lng, lat] = keepWorldInView([120, -60], zoom, size);
-    assert.ok(Math.abs(lng) < 1e-6 && Math.abs(lat) < 1e-6, "the whole world is centred");
-  }
-  assert.deepEqual(keepWorldInView([35, 32], 5, { width: 1280, height: 524 }), [35, 32]);
-  const [edge] = keepWorldInView([179, 0], 5, { width: 1280, height: 524 });
-  assert.ok(edge < 179 && edge > 160);
 });

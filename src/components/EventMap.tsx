@@ -5,7 +5,7 @@ import mapboxgl, { type GeoJSONSource, type Map as MapboxMap } from "mapbox-gl";
 import "mapbox-gl/dist/mapbox-gl.css";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { FollowedJourney } from "@/timeline/journeys";
-import { boundsOf, eventPlaces, keepWorldInView, wholeWorldZoom, type PlaceEvents, type Point } from "@/timeline/map";
+import { boundsOf, eventPlaces, type PlaceEvents, type Point } from "@/timeline/map";
 import type { Place, TimelineEvent } from "@/timeline/types";
 import { addJourneyLayers, drawJourneys, JOURNEY_TARGETS } from "./journeyLayers";
 import styles from "./EventMap.module.css";
@@ -152,11 +152,11 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
     const element = container.current;
     const dark = window.matchMedia("(prefers-color-scheme: dark)");
     const styleNow = () => (dark.matches ? STYLES.dark : STYLES.light);
-    const size = () => ({ width: element.clientWidth, height: element.clientHeight });
+    // The furthest zoom-out: one world, 512 pixels wide at zoom 0, filling the map area. Mapbox keeps its edges out of view.
+    const worldZoom = () => Math.log2(Math.max(element.clientWidth, element.clientHeight) / 512);
     const map = new mapboxgl.Map({
-      container: element, accessToken: TOKEN, style: styleNow(), center: [35.2, 32], zoom: 4, minZoom: wholeWorldZoom(size()),
-      // Shaped like a wide screen, so the whole world fits once. Up close it matches Mapbox's usual projection.
-      projection: "equirectangular", renderWorldCopies: false,
+      container: element, accessToken: TOKEN, style: styleNow(), center: [35.2, 32], zoom: 4, minZoom: worldZoom(),
+      projection: "mercator", renderWorldCopies: false,
     });
     mapRef.current = map;
     map.addControl(new mapboxgl.NavigationControl({ showCompass: false }), "top-right");
@@ -167,9 +167,6 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
     map.on("style.load", () => {
       styled = true;
       setProblem(null);
-      // Continues the sea past the edges of the world.
-      const sea = map.getPaintProperty("water", "fill-color");
-      if (typeof sea === "string") element.style.backgroundColor = sea;
       addLayers(map, readColours(element));
       setStyleLoads((count) => count + 1);
     });
@@ -177,11 +174,6 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
       const status = "status" in error ? error.status : undefined;
       if (status === 401 || status === 403) setProblem("Mapbox refused the access token. Check that it is correct and allows this site's address.");
       else if (!styled) setProblem("The map could not load. Check the connection and reload the page.");
-    });
-    map.on("moveend", () => {
-      const { lng, lat } = map.getCenter();
-      const [toLng, toLat] = keepWorldInView([lng, lat], map.getZoom(), size());
-      if (Math.abs(toLng - lng) > 0.01 || Math.abs(toLat - lat) > 0.01) map.easeTo({ center: [toLng, toLat], duration: 250 });
     });
     map.on("click", "places", ({ features }) => {
       const id = features?.[0]?.properties?.id;
@@ -207,7 +199,7 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
     dark.addEventListener("change", changeStyle);
     const observer = new ResizeObserver(() => {
       map.resize();
-      map.setMinZoom(wholeWorldZoom(size()));
+      map.setMinZoom(worldZoom());
     });
     observer.observe(element);
     return () => {
