@@ -20,6 +20,14 @@ export function describeCluster(points: PlacedPoint[]) {
   return `${points.length} events, ${when}`;
 }
 
+const MAX_NAMES = 6;
+
+/** The names of the events merged into one marker, one to a line. */
+export function nameCluster(points: PlacedPoint[]) {
+  const names = points.map(({ event }) => event.title);
+  return (names.length > MAX_NAMES ? [...names.slice(0, MAX_NAMES - 1), `and ${names.length - MAX_NAMES + 1} more`] : names).join("\n");
+}
+
 /** The years that separate the events merged into one marker. */
 export function clusterRange({ points }: Marker): Range {
   const start = points[0].position;

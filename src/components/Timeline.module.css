@@ -73,6 +73,19 @@
   inset: 0;
 }
 
+.heading strong {
+  font-size: 17px;
+}
+
+.heading[aria-expanded="false"] {
+  font-size: 14px;
+  line-height: 1;
+}
+
+.heading[aria-expanded="false"] strong {
+  font-size: 15px;
+}
+
 .heading:hover strong {
   text-decoration: underline;
   text-decoration-thickness: 2px;
@@ -83,9 +96,6 @@
   outline-offset: -4px;
 }
 
-.heading strong {
-  font-size: 17px;
-}
 
 .heading span {
   color: var(--ink-soft);
@@ -93,9 +103,9 @@
 
 .alongside {
   position: absolute;
-  top: 3px;
+  top: 1px;
   right: 12px;
-  height: 28px;
+  height: 24px;
   padding: 0 10px;
   border: 1px solid var(--tone);
   border-radius: 6px;
@@ -126,13 +136,13 @@
   pointer-events: auto;
 }
 
-.band .label {
-  height: 22px;
+.band .marker {
+  height: 26px;
 }
 
-.band .label strong {
-  font-size: 15px;
-  line-height: 22px;
+.band .marker[data-precision="cluster"] span {
+  width: 22px;
+  height: 22px;
 }
 
 .era {
@@ -291,6 +301,12 @@
   text-overflow: ellipsis;
 }
 
+.span[data-slim="true"] {
+  height: 9px;
+  padding: 0;
+  border-radius: 2px;
+}
+
 .span[data-traditional="true"] {
   background: var(--bg);
 }
@@ -305,15 +321,20 @@
   position: absolute;
   z-index: 1;
   width: max-content;
-  max-width: 220px;
+  max-width: 300px;
   padding: 6px 10px;
   border-radius: 5px;
   background: var(--ink);
   color: var(--bg);
   font-size: 15px;
   line-height: 1.25;
+  white-space: pre-line;
   transform: translate(-50%, calc(-100% - 6px));
   pointer-events: none;
+}
+
+.tip[data-below="true"] {
+  transform: translate(-50%, 6px);
 }
 
 .axis {

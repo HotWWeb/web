@@ -1,10 +1,10 @@
-import { useEffect, useRef, useState, type SyntheticEvent } from "react";
+import { useEffect, useRef, useState, type MouseEvent, type SyntheticEvent } from "react";
 import { formatYear, positionToYear } from "@/timeline/dates";
 import { buildTicks, padRange, toPixel } from "@/timeline/layout";
 import type { Lane, Range } from "@/timeline/placement";
 import type { Journey, TimelineEvent } from "@/timeline/types";
 import { PeopleTracks, tracksHeight, type Track } from "./PeopleTracks";
-import { BAND_GROWTH, bandMinHeight, TimelineBand } from "./TimelineBand";
+import { bandHeight, TimelineBand } from "./TimelineBand";
 import { TimelineLane, laneMinHeight } from "./TimelineLane";
 import { TimelineControls } from "./TimelineControls";
 import { useElementSize } from "./useElementSize";
@@ -34,6 +34,7 @@ interface Props {
 }
 
 const HEADING = 34;
+const BAND_HEADING = 24;
 /** The border between traditions. */
 const GAP = 4;
 const LABELS = { less: "−", lessHint: "Zoom out", more: "+", moreHint: "Zoom in", all: "Show all" };
@@ -42,6 +43,7 @@ interface Tip {
   text: string;
   x: number;
   y: number;
+  below: boolean;
 }
 
 export function TimelineStage(props: Props) {
@@ -52,13 +54,11 @@ export function TimelineStage(props: Props) {
   usePanAndZoom(viewport, jump);
 
   const scale = { view, width };
-  const laneSpace = height - tracksHeight(tracks) - (onToggleTradition ? HEADING * lanes.length + GAP * (lanes.length - 1) : 0);
   const bands = lanes.filter(({ tradition }) => !openTraditions.includes(tradition));
-  const bandSpace = bands.reduce((sum, lane) => sum + bandMinHeight(lane, ranks), 0);
-  // Bands take up spare room for more names, but only while nothing is open to use it.
   const opened = lanes.length - bands.length;
-  const growth = opened ? 0 : Math.min(BAND_GROWTH, Math.max(0, (laneSpace - bandSpace) / lanes.length));
-  const firstDated = Math.min(...lanes.map((lane) => lane.prologue?.end ?? lane.range.start));
+  const headings = onToggleTradition ? HEADING * opened + BAND_HEADING * bands.length + GAP * (lanes.length - 1) : 0;
+  const openSpace = height - tracksHeight(tracks) - headings - bands.reduce((sum, lane) => sum + bandHeight(lane, ranks), 0);
+  const firstDated = Math.min(...lanes.map((lane) => lane.firstDated));
   const ticks = buildTicks(scale, 84).filter(({ position }) => position >= firstDated);
   // Names the left edge when no tick is near it, so a close view still says when it is.
   const needsStart = !ticks.some(({ position }) => toPixel(scale, position) >= 0 && toPixel(scale, position) < 84);
@@ -70,13 +70,28 @@ export function TimelineStage(props: Props) {
     if (latest) viewport.current?.querySelector(`[data-tradition="${latest}"]`)?.scrollIntoView({ block: "nearest" });
   }, [latest]);
 
+  const markOf = (event: SyntheticEvent) => (event.target as Element).closest<HTMLElement>("[data-tip]");
   const showTip = (event: SyntheticEvent) => {
-    const mark = (event.target as Element).closest<HTMLElement>("[data-tip]");
+    const mark = markOf(event);
     if (!mark || !viewport.current) return setTip(null);
     const area = viewport.current.getBoundingClientRect();
     const box = mark.getBoundingClientRect();
     const middle = (Math.max(box.left, area.left) + Math.min(box.right, area.right)) / 2 - area.left;
-    setTip({ text: mark.dataset.tip!, x: Math.min(Math.max(middle, 110), area.width - 110), y: box.top - area.top });
+    const below = box.top - area.top < area.height / 2;
+    const y = (below ? box.bottom : box.top) - area.top + viewport.current.scrollTop;
+    setTip({ text: mark.dataset.tip!, x: Math.min(Math.max(middle, 150), area.width - 150), y, below });
+  };
+
+  // A finger cannot hover, so its first tap on a count names the events, and the next zooms in.
+  const touched = useRef<string | undefined>(undefined);
+  const nameFirst = (event: MouseEvent<HTMLDivElement>) => {
+    const mark = markOf(event);
+    const text = mark?.dataset.precision === "cluster" ? mark.dataset.tip : undefined;
+    const first = (event.nativeEvent as PointerEvent).pointerType === "touch" && text !== undefined && touched.current !== text;
+    touched.current = first ? text : undefined;
+    if (!first) return setTip(null);
+    event.stopPropagation();
+    showTip(event);
   };
 
   return (
@@ -85,7 +100,8 @@ export function TimelineStage(props: Props) {
         ref={viewport}
         className={styles.viewport}
         onPointerOver={showTip}
-        onPointerLeave={() => setTip(null)}
+        onPointerLeave={({ pointerType }) => pointerType !== "touch" && setTip(null)}
+        onClickCapture={nameFirst}
         onFocus={showTip}
         onBlur={() => setTip(null)}
       >
@@ -100,7 +116,7 @@ export function TimelineStage(props: Props) {
             return (
               <section key={tradition} className={styles.tradition} data-tradition={tradition} aria-label={`${name} timeline`}>
                 {onToggleTradition && (
-                  <button type="button" className={styles.heading} style={{ height: HEADING }} aria-expanded={open} onClick={({ metaKey, ctrlKey }) => onToggleTradition(tradition, metaKey || ctrlKey)}>
+                  <button type="button" className={styles.heading} style={{ height: open ? HEADING : BAND_HEADING }} aria-expanded={open} onClick={({ metaKey, ctrlKey }) => onToggleTradition(tradition, metaKey || ctrlKey)}>
                     <strong>{name}</strong>
                     <span>{filtering ? `${matches} of ${events.length} events` : `${events.length} events`}</span>
                   </button>
@@ -111,15 +127,15 @@ export function TimelineStage(props: Props) {
                   </button>
                 )}
                 {open
-                  ? <TimelineLane {...shared} height={Math.max(laneMinHeight(lane), (laneSpace - bandSpace) / opened)} onSelectEra={onSelectEra} />
-                  : <TimelineBand {...shared} height={bandMinHeight(lane, ranks) + growth} filtering={filtering} />}
+                  ? <TimelineLane {...shared} height={Math.max(laneMinHeight(lane), openSpace / opened)} onSelectEra={onSelectEra} />
+                  : <TimelineBand {...shared} filtering={filtering} />}
               </section>
             );
           })}
           <PeopleTracks tracks={tracks} scale={scale} selectedId={selectedJourneyId} onSelect={onSelectJourney} />
         </div>
         {tip && (
-          <div className={styles.tip} style={{ left: tip.x, top: tip.y }} aria-hidden="true">
+          <div className={styles.tip} data-below={tip.below} style={{ left: tip.x, top: tip.y }} aria-hidden="true">
             {tip.text}
           </div>
         )}

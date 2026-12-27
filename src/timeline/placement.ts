@@ -28,11 +28,15 @@ export interface Lane {
   spans: PlacedSpan[];
   eras: PlacedEra[];
   range: Range;
-  /** The stretch before the first dated event, where undated openings sit in story order. */
+  /** The stretch that holds its undated openings, in story order. Closed bands all share one. */
   prologue: Range | null;
+  /** Where its dated events begin. The gap after the prologue stands for no length of time. */
+  firstDated: number;
 }
 
-const PROLOGUE_YEARS = 400;
+const PROLOGUE_YEARS = 600;
+/** Openings all start here, so that stories of the beginning line up. */
+const PROLOGUE_MARGIN = 80;
 const EPILOGUE_YEARS = 10;
 
 const byStoryOrder = (a: TimelineEvent, b: TimelineEvent) => a.sequence - b.sequence;
@@ -42,15 +46,21 @@ function datedRange(event: TimelineEvent): Range | null {
   return { start: yearToPosition(event.date.start), end: yearToPosition(event.date.end) + 1 };
 }
 
+/** The stretch for undated openings, just before the earliest date in any tradition. */
+export function sharedPrologue(events: TimelineEvent[]): Range {
+  const end = Math.min(...events.flatMap((event) => datedRange(event)?.start ?? []));
+  return { start: end - PROLOGUE_YEARS, end };
+}
+
 /**
  * Gives every point a position inside its own date range, in story order where the dates allow it.
  * Events that share a range are spread evenly, so they separate when zoomed in.
  * An event whose dates contradict the story order keeps its dates and does not move the others.
  */
-function placePoints(events: TimelineEvent[], firstDated: number, lastDated: number): PlacedPoint[] {
+function placePoints(events: TimelineEvent[], prologue: Range, lastDated: number): PlacedPoint[] {
   const windows = events.map((event) => ({ event, dated: datedRange(event), start: 0, end: 0, inOrder: true }));
 
-  let earliest = firstDated - PROLOGUE_YEARS;
+  let earliest = prologue.start;
   for (const window of windows) {
     if (window.dated && window.dated.end <= earliest) {
       Object.assign(window, window.dated, { inOrder: false });
@@ -64,7 +74,7 @@ function placePoints(events: TimelineEvent[], firstDated: number, lastDated: num
   const firstDatedIndex = ordered.findIndex((window) => window.dated);
   let latest = lastDated + EPILOGUE_YEARS;
   for (let i = ordered.length - 1; i >= 0; i--) {
-    if (i < firstDatedIndex) latest = Math.min(latest, firstDated);
+    if (i < firstDatedIndex) latest = Math.min(latest, prologue.end);
     latest = Math.min(ordered[i].dated?.end ?? latest, latest);
     ordered[i].end = latest;
   }
@@ -73,8 +83,13 @@ function placePoints(events: TimelineEvent[], firstDated: number, lastDated: num
   for (const { end } of ordered) waitingAtEnd.set(end, (waitingAtEnd.get(end) ?? 0) + 1);
 
   let previous = -Infinity;
-  return windows.map(({ event, start, end, inOrder }) => {
+  return windows.map(({ event, start, end, inOrder }, i) => {
     if (!inOrder) return { event, position: (start + end) / 2 };
+    if (i === 0 && firstDatedIndex !== 0) {
+      waitingAtEnd.set(end, waitingAtEnd.get(end)! - 1);
+      previous = start + PROLOGUE_MARGIN;
+      return { event, position: previous };
+    }
     const waiting = waitingAtEnd.get(end)!;
     waitingAtEnd.set(end, waiting - 1);
     const from = Math.max(previous, start);
@@ -83,38 +98,43 @@ function placePoints(events: TimelineEvent[], firstDated: number, lastDated: num
   });
 }
 
-/** Eras follow one another: each runs from its first event to the start of the next. */
-function placeEras(eras: Era[], points: PlacedPoint[], spans: PlacedSpan[], range: Range): PlacedEra[] {
+/** Eras follow one another: each runs from its first event to the start of the next, or to the end of the prologue if nothing in it is dated. */
+function placeEras(eras: Era[], points: PlacedPoint[], spans: PlacedSpan[], range: Range, prologue: Range): PlacedEra[] {
   const starts = new Map<string, number>();
   const include = (era: string, position: number) => starts.set(era, Math.min(starts.get(era) ?? Infinity, position));
   for (const { event, position } of points) include(event.era, position);
   for (const { event, start } of spans) include(event.era, start);
 
   const present = eras.filter((era) => starts.has(era.id)).sort((a, b) => starts.get(a.id)! - starts.get(b.id)!);
-  return present.map((era, i) => ({
-    era,
-    start: i === 0 ? range.start : starts.get(era.id)!,
-    end: i === present.length - 1 ? range.end : starts.get(present[i + 1].id)!,
-  }));
+  const reachesDates = new Set([...points.filter(({ position }) => position > prologue.end), ...spans].map(({ event }) => event.era));
+  return present.map((era, i) => {
+    const next = i === present.length - 1 ? range.end : starts.get(present[i + 1].id)!;
+    return {
+      era,
+      start: i === 0 ? range.start : starts.get(era.id)!,
+      end: reachesDates.has(era.id) ? next : Math.min(next, prologue.end),
+    };
+  });
 }
 
-/** Expects events as the tradition tells them. */
-export function buildLane(tradition: string, allEvents: TimelineEvent[], allEras: Era[]): Lane | null {
+/** Expects events as the tradition tells them, and the prologue it shares with others, if it does. */
+export function buildLane(tradition: string, allEvents: TimelineEvent[], allEras: Era[], shared?: Range): Lane | null {
   const events = allEvents.filter((event) => event.traditions.includes(tradition)).sort(byStoryOrder);
   const dated = events.map(datedRange).filter((range) => range !== null);
   if (!dated.length) return null;
 
   const firstDated = Math.min(...dated.map((range) => range.start));
+  const prologue = shared ?? sharedPrologue(events);
   const lastDated = Math.max(...dated.map((range) => range.end));
-  const points = placePoints(events.filter((event) => event.kind === "point"), firstDated, lastDated);
+  const points = placePoints(events.filter((event) => event.kind === "point"), prologue, lastDated);
   const spans = events.flatMap((event) => {
     const range = event.kind === "span" ? datedRange(event) : null;
     return range ? [{ event, ...range }] : [];
   });
 
-  const hasPrologue = points.some(({ position }) => position < firstDated);
+  const hasPrologue = points.some(({ position }) => position < prologue.end);
   const range = {
-    start: hasPrologue ? firstDated - PROLOGUE_YEARS : firstDated,
+    start: hasPrologue ? prologue.start : firstDated,
     end: Math.max(lastDated, ...points.map(({ position }) => position)),
   };
   return {
@@ -122,8 +142,9 @@ export function buildLane(tradition: string, allEvents: TimelineEvent[], allEras
     events,
     points: points.sort((a, b) => a.position - b.position),
     spans: spans.sort((a, b) => a.start - b.start),
-    eras: placeEras(allEras.filter((era) => era.tradition === tradition), points, spans, range),
+    eras: placeEras(allEras.filter((era) => era.tradition === tradition), points, spans, range, prologue),
     range,
-    prologue: hasPrologue ? { start: range.start, end: firstDated } : null,
+    prologue: hasPrologue ? prologue : null,
+    firstDated,
   };
 }

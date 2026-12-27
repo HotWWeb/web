@@ -33,7 +33,8 @@ export function buildTellings(data: TimelineData): Tellings {
   const homeOf = (item: TimelineEvent | Person | Journey) =>
     ("era" in item ? traditionOf.get(item.era) : "group" in item ? traditionOf.get(item.group) : undefined) ?? item.traditions[0];
   const tellers = new Map<object, string>();
-  const own = new Map<string, TimelineEvent | Person | Journey>();
+  /** Those told by the tradition that introduced them. */
+  const own = new Set<object>();
 
   const tell = <T extends TimelineEvent | Person | Journey>(
     items: T[], tradition: string, works: Readings["works"], readingOf: (id: string) => object | undefined,
@@ -41,7 +42,7 @@ export function buildTellings(data: TimelineData): Tellings {
     items.filter(({ traditions }) => traditions.includes(tradition)).map((item) => {
       const told = applyReading(item, readingOf(item.id), works ?? {});
       tellers.set(told, tradition);
-      if (homeOf(item) === tradition) own.set(item.id, told);
+      if (homeOf(item) === tradition) own.add(told);
       return told;
     });
 
@@ -55,19 +56,23 @@ export function buildTellings(data: TimelineData): Tellings {
     };
   });
 
+  // One kind at a time, since an event and a person can share an id.
   const index = <T extends { id: string }>(all: T[], items: T[]) =>
-    new Map([...all.map(({ id }) => [id, own.get(id) as unknown as T] as const), ...items.map((item) => [item.id, item] as const)]);
+    new Map([...all.filter((item) => own.has(item)), ...items].map((item) => [item.id, item]));
+  const allEvents = told.flatMap(({ events }) => events);
+  const allPeople = told.flatMap(({ people }) => people);
+  const allJourneys = told.flatMap(({ journeys }) => journeys);
   const byTradition = new Map(told.map(({ id, events, people, journeys }) => [id, {
-    events: index(data.events, events),
-    people: index(data.people, people),
-    journeys: index(data.journeys, journeys),
+    events: index(allEvents, events),
+    people: index(allPeople, people),
+    journeys: index(allJourneys, journeys),
   }]));
 
   const tellerOf = (item: object) => tellers.get(item)!;
   return {
     byTradition,
     tellerOf,
-    linkTo: (item) => (own.get(item.id) === item ? item.id : `${tellerOf(item)}/${item.id}`),
+    linkTo: (item) => (own.has(item) ? item.id : `${tellerOf(item)}/${item.id}`),
     find: (link) => {
       const [id, tradition] = link.split("/").reverse();
       const telling = byTradition.get(tradition ?? data.traditions[0].id);
