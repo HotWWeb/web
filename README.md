@@ -37,8 +37,8 @@ The map needs a Mapbox public token. Copy `.env.example` to `.env.local` and add
 
 ## Add a religion
 
-1. Add its data as described in the [data README](data/timeline/README.md). It gets its own lane on the shared scale, and its dynasties or reigns are drawn as bars.
-2. Add the ids of its main events to `data/timeline/highlights.json`, most important first. These are named first when space is short.
+1. Add its data as described in the [data README](data/timeline/README.md). It gets its own band on the shared timeline, which opens into its full timeline. Its dynasties or reigns are drawn as bars.
+2. Add the ids of its key events, and of its main dynasties or reigns, to `data/timeline/highlights.json`, most important first. A closed band shows only these, in at most two rows of bars, and they are named first when space is short.
 3. Give it a colour in `src/app/globals.css`, next to `catholicism`. Without one it is grey.
 4. Run `npm run data` and `npm test`.
 

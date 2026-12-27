@@ -34,6 +34,8 @@ interface Props {
 }
 
 const HEADING = 34;
+/** The border between traditions. */
+const GAP = 4;
 const LABELS = { less: "−", lessHint: "Zoom out", more: "+", moreHint: "Zoom in", all: "Show all" };
 
 interface Tip {
@@ -50,7 +52,7 @@ export function TimelineStage(props: Props) {
   usePanAndZoom(viewport, jump);
 
   const scale = { view, width };
-  const laneSpace = height - tracksHeight(tracks) - (onToggleTradition ? HEADING * lanes.length : 0);
+  const laneSpace = height - tracksHeight(tracks) - (onToggleTradition ? HEADING * lanes.length + GAP * (lanes.length - 1) : 0);
   const bands = lanes.filter(({ tradition }) => !openTraditions.includes(tradition));
   const bandSpace = bands.reduce((sum, lane) => sum + bandMinHeight(lane, ranks), 0);
   // Bands take up spare room for more names, but only while nothing is open to use it.

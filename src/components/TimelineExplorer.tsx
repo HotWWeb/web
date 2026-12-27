@@ -31,6 +31,9 @@ const MAP_LABELS = {
   less: "More years", lessHint: "Show more years", more: "Fewer years", moreHint: "Show fewer years", all: "All years",
 };
 
+/** An event nearer the edge than this share of the view is brought in. Less than the room frameRange leaves. */
+const EDGE = 0.05;
+
 const MODES = [
   { id: "timeline", name: "Timeline" },
   { id: "map", name: "Map" },
@@ -147,7 +150,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     glide((view) => {
       const from = years ? carryView(view, home, years) : view;
       const size = from.end - from.start;
-      const inView = extent.end > from.start + size * 0.08 && extent.start < from.end - size * 0.08;
+      const inView = extent.end > from.start + size * EDGE && extent.start < from.end - size * EDGE;
       if (inView) return from;
       const middle = (extent.start + extent.end) / 2;
       return { start: middle - size / 2, end: middle + size / 2 };
