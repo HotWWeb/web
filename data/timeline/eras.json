@@ -160,6 +160,46 @@
     "name": "The Church in the modern world"
   },
   {
+    "id": "buddhism-buddha",
+    "tradition": "buddhism",
+    "name": "The life of the Buddha"
+  },
+  {
+    "id": "buddhism-early-india",
+    "tradition": "buddhism",
+    "name": "Early India and Sri Lanka"
+  },
+  {
+    "id": "buddhism-silk-roads",
+    "tradition": "buddhism",
+    "name": "The Mahayana and the Silk Roads"
+  },
+  {
+    "id": "buddhism-across-asia",
+    "tradition": "buddhism",
+    "name": "Across Asia"
+  },
+  {
+    "id": "buddhism-tantra",
+    "tradition": "buddhism",
+    "name": "Tantra and the great monasteries"
+  },
+  {
+    "id": "buddhism-new-schools",
+    "tradition": "buddhism",
+    "name": "Loss in India and new schools"
+  },
+  {
+    "id": "buddhism-states-and-empires",
+    "tradition": "buddhism",
+    "name": "Lamas, kings and empires"
+  },
+  {
+    "id": "buddhism-modern",
+    "tradition": "buddhism",
+    "name": "Revival, loss and the wider world"
+  },
+  {
     "id": "islam-prophets",
     "tradition": "islam",
     "name": "Prophets before Muhammad"

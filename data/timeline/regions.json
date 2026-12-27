@@ -122,5 +122,17 @@
   {
     "id": "east-asia",
     "name": "Korea"
+  },
+  {
+    "id": "korea",
+    "name": "Korea"
+  },
+  {
+    "id": "himalayas",
+    "name": "Bhutan and the Himalayas"
+  },
+  {
+    "id": "europe",
+    "name": "Western and northern Europe"
   }
 ]
