@@ -39,6 +39,12 @@
   },
   {
     "id": "india",
-    "name": "India: dynasties and beliefs"
+    "name": "India: dynasties and beliefs",
+    "beginning": "hymn-of-creation"
+  },
+  {
+    "id": "hinduism",
+    "name": "Hinduism",
+    "beginning": "hymn-of-creation"
   }
 ]

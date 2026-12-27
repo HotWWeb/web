@@ -1,0 +1,4036 @@
+[
+  {
+    "id": "hymn-of-creation",
+    "title": "The hymn of creation",
+    "summary": "\"There was neither non-existence nor existence then.\" One hymn of the Rigveda asks how the world came to be, and ends by wondering if even the highest god knows. Another tells of a golden egg from which the lord of all was born.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "hinduism-beginnings",
+    "region": "world",
+    "traditions": [
+      "hinduism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "rigveda",
+        "ref": "10.129"
+      },
+      {
+        "work": "rigveda",
+        "ref": "10.121"
+      }
+    ],
+    "note": "This hymn stands here for many Hindu accounts, and no single one is held by all. In many of them time has no first beginning: worlds are made, dissolved and made again in endless cycles. The hymns themselves were composed around 1500–1000 BC."
+  },
+  {
+    "id": "purusha-sacrifice",
+    "title": "The world is made from the first being",
+    "summary": "The gods sacrifice Purusha, a being with a thousand heads. The sky, the earth, the sun and moon come from his body, and so do the four classes of people: priests, warriors, farmers and traders, and servants.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "hinduism-beginnings",
+    "region": "world",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "rigveda",
+        "ref": "10.90"
+      }
+    ],
+    "note": "This hymn is the first text to name the four classes, later used to explain caste."
+  },
+  {
+    "id": "vishnu-and-brahma",
+    "title": "Vishnu dreams the world into being",
+    "summary": "Vishnu sleeps on a serpent in an endless ocean. A lotus grows from his navel, and on it sits Brahma, who makes the world. In time all is dissolved, and it begins again.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "hinduism-beginnings",
+    "region": "world",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "vishnu-purana",
+        "ref": "Book 1, Chapters 2–4"
+      },
+      {
+        "work": "bhagavata-purana",
+        "ref": "Book 3, Chapters 8–10"
+      }
+    ],
+    "note": "Followers of Shiva and of the Goddess tell of the beginning with their own deity as its source."
+  },
+  {
+    "id": "four-ages",
+    "title": "The four ages of the world",
+    "summary": "Time runs in circles. Four ages follow one another, each shorter and worse than the last, for 4,320,000 years. A thousand such rounds make one day of Brahma.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "hinduism-beginnings",
+    "region": "world",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "vishnu-purana",
+        "ref": "Book 1, Chapter 3 and Book 6, Chapters 1–3"
+      },
+      {
+        "work": "manusmriti",
+        "ref": "1.64–86"
+      }
+    ]
+  },
+  {
+    "id": "ten-avatars",
+    "title": "The descents of Vishnu",
+    "summary": "Whenever good fades, Vishnu comes down to the world: as a fish, a tortoise, a boar, a man-lion, a dwarf, Rama with the axe, Rama, Krishna, the Buddha, and Kalki, who is still to come.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "hinduism-beginnings",
+    "region": "world",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "bhagavad-gita",
+        "ref": "4.7–8"
+      },
+      {
+        "work": "garuda-purana",
+        "ref": "Book 1, Chapter 86"
+      }
+    ],
+    "note": "Lists differ. Some have Balarama, the brother of Krishna, in place of the Buddha."
+  },
+  {
+    "id": "manu-and-the-flood",
+    "title": "Manu and the great flood",
+    "summary": "A small fish asks Manu to protect it. When it has grown huge, it warns him of a flood and pulls his ship to a mountain in the north. The human race descends from him.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "shatapatha-brahmana",
+        "ref": "1.8.1"
+      },
+      {
+        "work": "mahabharata",
+        "ref": "Book 3, Chapter 185"
+      }
+    ],
+    "note": "Often compared with the floods of Mesopotamia and the Bible. Scholars disagree about whether the stories are linked."
+  },
+  {
+    "id": "churning-of-the-ocean",
+    "title": "The churning of the ocean of milk",
+    "summary": "Gods and demons wind a serpent around a mountain and churn the ocean for the drink of immortality. Shiva swallows the poison that rises first, and the goddess Lakshmi steps out of the waves.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "hinduism-beginnings",
+    "region": "world",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "mahabharata",
+        "ref": "Book 1, Chapters 15–17"
+      },
+      {
+        "work": "bhagavata-purana",
+        "ref": "Book 8, Chapters 5–12"
+      }
+    ],
+    "note": "Pilgrims link the Kumbh Mela to drops of the drink that fell at four places."
+  },
+  {
+    "id": "sati-and-shakti-pithas",
+    "title": "The death of Sati",
+    "summary": "Sati's father insults her husband, Shiva, and she gives up her life in the sacrificial fire. Later tradition says that her body fell to earth in pieces, and that each place became a shrine of the Goddess.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "bhagavata-purana",
+        "ref": "Book 4, Chapters 2–7"
+      },
+      {
+        "work": "shiva-purana",
+        "ref": "Rudra Samhita, Sati Khanda"
+      }
+    ]
+  },
+  {
+    "id": "shiva-and-parvati",
+    "title": "Shiva marries Parvati",
+    "summary": "Sati is born again as Parvati, daughter of the Himalaya. She wins Shiva by long prayer and fasting, and their son Skanda, also called Murugan, leads the army of the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 90,
+    "era": "hinduism-beginnings",
+    "region": "himalayas",
+    "place": "Mount Kailash and the Himalayas",
+    "locations": [
+      {
+        "place": "kailash",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "shiva-purana",
+        "ref": "Rudra Samhita, Parvati Khanda"
+      },
+      {
+        "work": "kalidasa-works",
+        "ref": "The Birth of Kumara"
+      }
+    ]
+  },
+  {
+    "id": "ganesha",
+    "title": "Ganesha gets his elephant head",
+    "summary": "Parvati makes a boy to guard her door. Shiva, kept out by him, cuts off his head, then gives him that of an elephant and places him first among the gods. Hindus call on him at the start of any new work.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 100,
+    "era": "hinduism-beginnings",
+    "region": "himalayas",
+    "place": "Mount Kailash",
+    "locations": [
+      {
+        "place": "kailash",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "shiva-purana",
+        "ref": "Rudra Samhita, Kumara Khanda"
+      }
+    ]
+  },
+  {
+    "id": "descent-of-the-ganges",
+    "title": "The Ganges comes down from heaven",
+    "summary": "King Bhagiratha prays for a thousand years to bring the river down and free the souls of his ancestors. Shiva catches it in his hair so that it does not shatter the earth.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 110,
+    "era": "hinduism-beginnings",
+    "region": "himalayas",
+    "place": "Gangotri",
+    "locations": [
+      {
+        "place": "gangotri",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "ramayana",
+        "ref": "Book 1, Chapters 38–44"
+      }
+    ]
+  },
+  {
+    "id": "durga-slays-the-buffalo-demon",
+    "title": "Durga slays the buffalo demon",
+    "summary": "No god can beat the demon Mahisha. From their joined power comes the Goddess, riding a lion, and she kills him. Millions celebrate her victory each autumn.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 120,
+    "era": "hinduism-beginnings",
+    "region": "world",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "devi-mahatmya",
+        "ref": "Chapters 2–4"
+      }
+    ]
+  },
+  {
+    "id": "rama-exiled",
+    "title": "Rama is sent into exile",
+    "summary": "Prince Rama, heir to the throne of Ayodhya, goes to the forest for 14 years to keep his father's word. His wife Sita and brother Lakshmana go with him.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 130,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "place": "Ayodhya",
+    "locations": [
+      {
+        "place": "ayodhya",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "ramayana",
+        "ref": "Book 2"
+      }
+    ],
+    "note": "Hindu tradition sets Rama's life in the Treta age, hundreds of thousands of years ago. Some modern writers work out dates such as 5114 BC from star positions in the poem, which historians do not accept."
+  },
+  {
+    "id": "sita-carried-off",
+    "title": "Ravana carries off Sita",
+    "summary": "The demon king Ravana tricks the brothers and takes Sita to his island, Lanka. Rama searches for her and finds friends in the monkey people and their hero, Hanuman.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 140,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "place": "Panchavati, by tradition Nashik",
+    "locations": [
+      {
+        "place": "nashik",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "ramayana",
+        "ref": "Book 3"
+      }
+    ]
+  },
+  {
+    "id": "rama-defeats-ravana",
+    "title": "Rama defeats Ravana",
+    "summary": "Hanuman leaps over the sea and finds Sita. An army of monkeys and bears builds a bridge to Lanka, and Rama kills Ravana. The festival of Dussehra recalls the victory.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 150,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "place": "Rameswaram and Lanka",
+    "locations": [
+      {
+        "place": "rameswaram",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "ramayana",
+        "ref": "Books 5–6"
+      }
+    ],
+    "note": "Lanka is usually taken to be Sri Lanka, but the poem does not make this certain."
+  },
+  {
+    "id": "rama-returns-to-ayodhya",
+    "title": "Rama comes home",
+    "summary": "Rama is crowned and rules in perfect justice. In much of India, the lamps of Diwali welcome him home. The last book tells how he sends Sita away because his people doubt her, and how the earth takes her back.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 160,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "place": "Ayodhya",
+    "locations": [
+      {
+        "place": "ayodhya",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "ramayana",
+        "ref": "Book 6, Chapters 121–128 and Book 7"
+      }
+    ],
+    "note": "Many scholars see the last book as a later addition."
+  },
+  {
+    "id": "birth-of-krishna",
+    "title": "Birth of Krishna",
+    "summary": "Krishna is born in a prison cell in Mathura, and his father carries him over the river to safety. He grows up among cowherds, plays the flute and is loved by all.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -3228,
+      "end": -3228
+    },
+    "sequence": 170,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "place": "Mathura",
+    "locations": [
+      {
+        "place": "mathura",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "bhagavata-purana",
+        "ref": "Book 10, Chapters 1–3"
+      },
+      {
+        "work": "harivamsha",
+        "ref": "Vishnu Parva"
+      }
+    ],
+    "note": "The date comes from tradition, counting back from the start of the Kali age. Some historians think a real chief may stand behind the story, and would place him around 1000 BC or later."
+  },
+  {
+    "id": "krishna-lifts-govardhan",
+    "title": "Krishna lifts Mount Govardhan",
+    "summary": "Krishna tells the cowherds to honour their hill, not the rain god Indra. Indra sends a storm, and the boy holds up the hill for seven days as a shelter.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -3221,
+      "end": -3218
+    },
+    "sequence": 180,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "place": "Govardhan, near Mathura",
+    "locations": [
+      {
+        "place": "govardhan",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "bhagavata-purana",
+        "ref": "Book 10, Chapters 24–27"
+      }
+    ],
+    "note": "The date is worked out from the traditional year of his birth."
+  },
+  {
+    "id": "krishna-at-dvaraka",
+    "title": "Krishna builds Dvaraka",
+    "summary": "Krishna kills the tyrant Kamsa, leads his people west to a city by the sea and marries Rukmini. After his death the sea covers the city.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -3200,
+      "end": -3102
+    },
+    "sequence": 190,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "place": "Dwarka, Gujarat",
+    "locations": [
+      {
+        "place": "dwarka",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "bhagavata-purana",
+        "ref": "Book 10, Chapters 50–54"
+      },
+      {
+        "work": "harivamsha",
+        "ref": "Vishnu Parva"
+      }
+    ],
+    "note": "Divers have found stone structures off Dwarka. Their age is disputed, and nothing links them to Krishna."
+  },
+  {
+    "id": "kurukshetra-war",
+    "title": "The war of the Mahabharata",
+    "summary": "Two sets of cousins, the five Pandavas and the hundred Kauravas, fight for 18 days over a kingdom. Almost all the warriors of India die, and the Pandavas win a sad victory.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -3138,
+      "end": -3102
+    },
+    "sequence": 200,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "place": "Kurukshetra",
+    "locations": [
+      {
+        "place": "kurukshetra",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "mahabharata",
+        "ref": "Books 6–10"
+      }
+    ],
+    "note": "An inscription of AD 634 counts the years from the war, and puts it in 3102 BC. The astronomer Varahamihira gives about 2449 BC. Historians who think that a smaller war lies behind the story place it around 1000–800 BC."
+  },
+  {
+    "id": "krishna-teaches-arjuna",
+    "title": "Krishna teaches Arjuna",
+    "summary": "Before the battle, the archer Arjuna will not fight his own family. His driver, Krishna, tells him to do his duty without wanting a reward, to love God and to see that the soul never dies. Then he shows himself as the Lord of all.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -3138,
+      "end": -3102
+    },
+    "sequence": 210,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "place": "Jyotisar, Kurukshetra",
+    "locations": [
+      {
+        "place": "jyotisar",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "bhagavad-gita",
+        "ref": "Chapters 1–18"
+      }
+    ],
+    "note": "The date is that of the war in tradition. The poem was written much later."
+  },
+  {
+    "id": "kali-yuga-begins",
+    "title": "The Kali age begins",
+    "summary": "By tradition the last and darkest of the four ages begins when Krishna leaves the world. It is to last for 432,000 years.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -3102,
+      "end": -3102
+    },
+    "sequence": 220,
+    "era": "hinduism-beginnings",
+    "region": "india",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "surya-siddhanta",
+        "ref": "Chapter 1"
+      },
+      {
+        "work": "vishnu-purana",
+        "ref": "Book 4, Chapter 24"
+      }
+    ],
+    "note": "The year 3102 BC was fixed by astronomers around AD 500, by working back to a time when the planets stood together. Hindu calendars still count from it."
+  },
+  {
+    "id": "indo-aryan-languages",
+    "title": "Where did Sanskrit come from?",
+    "summary": "Most scholars think that herders from the steppes of Central Asia brought an early form of Sanskrit to India as the Indus cities faded, and mixed with the people there. Studies of language and ancient DNA support this.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2000,
+      "end": -1500
+    },
+    "sequence": 260,
+    "era": "hinduism-vedic",
+    "region": "india",
+    "place": "Punjab",
+    "locations": [
+      {
+        "place": "punjab",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "narasimhan-2019",
+        "ref": "Whole article"
+      },
+      {
+        "work": "rigveda",
+        "ref": "Whole collection"
+      }
+    ],
+    "note": "Many Hindus, and some scholars in India, hold that the Vedic people were always at home there and link them with the Indus cities. The older idea of an \"Aryan invasion\" that destroyed the cities has been given up."
+  },
+  {
+    "id": "mitanni-gods",
+    "title": "Indian gods in a treaty from Syria",
+    "summary": "A king of Mitanni, in northern Syria, swears by Mitra, Varuna, Indra and the Nasatya twins, all of them gods of the Rigveda. It is the oldest dated mention of them anywhere.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1380,
+      "end": -1340
+    },
+    "sequence": 290,
+    "era": "hinduism-vedic",
+    "region": "asia-minor",
+    "place": "Hattusa, Turkey",
+    "locations": [
+      {
+        "place": "hattusa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "mitanni-treaty",
+        "ref": "List of divine witnesses"
+      }
+    ]
+  },
+  {
+    "id": "later-vedas",
+    "title": "The four Vedas are complete",
+    "summary": "Priests add books of chants, of sacrifice, and of spells and healing to the Rigveda. Hindus hold that the Vedas have no author, and were heard by wise men of old.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -800
+    },
+    "sequence": 300,
+    "era": "hinduism-vedic",
+    "region": "india",
+    "place": "Kuru and Panchala lands",
+    "locations": [
+      {
+        "place": "kurukshetra",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "later-vedas",
+        "ref": "Whole collections"
+      }
+    ]
+  },
+  {
+    "id": "brahmanas",
+    "title": "The Brahmanas explain the sacrifice",
+    "summary": "Long prose works explain what each act and word of the sacrifice means, and hold that the rites keep the world itself in being.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -900,
+      "end": -600
+    },
+    "sequence": 320,
+    "era": "hinduism-vedic",
+    "region": "india",
+    "place": "The upper Ganges plain",
+    "locations": [
+      {
+        "place": "kurukshetra",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "shatapatha-brahmana",
+        "ref": "Books 1–14"
+      }
+    ]
+  },
+  {
+    "id": "early-upanishads",
+    "title": "The early Upanishads",
+    "summary": "Teachers look within. The self, atman, is one with brahman, the ground of all things: \"You are that.\" Souls are born again according to their deeds, and knowledge sets them free.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -700,
+      "end": -400
+    },
+    "sequence": 340,
+    "era": "hinduism-vedic",
+    "region": "india",
+    "place": "The Ganges plain",
+    "locations": [
+      {
+        "place": "mithila",
+        "certainty": "traditional"
+      },
+      {
+        "place": "kosambi",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "chandogya",
+        "ref": "6.8–16"
+      },
+      {
+        "work": "brihadaranyaka",
+        "ref": "3.2, 4.4 and 6.2"
+      }
+    ],
+    "note": "Most scholars place the oldest in the 7th and 6th centuries BC. Traditional dates are far earlier."
+  },
+  {
+    "id": "ramayana-composed",
+    "title": "The Ramayana takes shape",
+    "summary": "The tale of Rama and Sita becomes a poem of some 24,000 verses. Tradition honours its author, Valmiki, as the first poet. It is later told anew in almost every language of South and Southeast Asia.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -500,
+      "end": 300
+    },
+    "sequence": 360,
+    "era": "hinduism-epics",
+    "region": "india",
+    "place": "Kosala, around Ayodhya",
+    "locations": [
+      {
+        "place": "ayodhya",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "ramayana",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Scholars differ on the dates by several centuries."
+  },
+  {
+    "id": "panini",
+    "title": "Panini describes Sanskrit",
+    "summary": "In some 4,000 short rules, Panini sets out the whole grammar of Sanskrit. His work fixes the language of Hindu learning up to our time.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -500,
+      "end": -350
+    },
+    "sequence": 370,
+    "era": "hinduism-epics",
+    "region": "india",
+    "place": "Shalatura, Gandhara",
+    "locations": [
+      {
+        "place": "shalatura",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "panini-grammar",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "katha-upanishad",
+    "title": "A boy questions Death",
+    "summary": "The boy Nachiketa waits three days at the house of Death and asks what lies beyond. Death offers him riches, then teaches him of the undying self, and of yoga as control of the senses.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -500,
+      "end": -100
+    },
+    "sequence": 380,
+    "era": "hinduism-epics",
+    "region": "india",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "katha-upanishad",
+        "ref": "Chapters 1–2"
+      }
+    ]
+  },
+  {
+    "id": "mahabharata-composed",
+    "title": "The Mahabharata takes shape",
+    "summary": "The story of the great war grows into the longest poem in the world, some 100,000 verses. It holds myths, laws and teaching for every part of life. Tradition says that the sage Vyasa composed it and Ganesha wrote it down.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -400,
+      "end": 400
+    },
+    "sequence": 390,
+    "era": "hinduism-epics",
+    "region": "india",
+    "place": "North India",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "mahabharata",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "dharmasutras",
+    "title": "The first books of dharma",
+    "summary": "Short guides teach the duties of each class and each stage of life: student, householder, hermit and wandering monk.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -300,
+      "end": -100
+    },
+    "sequence": 400,
+    "era": "hinduism-epics",
+    "region": "india",
+    "place": "North India",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "dharmasutras",
+        "ref": "Whole collection"
+      }
+    ],
+    "note": "Some scholars place the oldest of them as early as 600 BC."
+  },
+  {
+    "id": "gudimallam-linga",
+    "title": "The linga of Gudimallam",
+    "summary": "One of the oldest known images of Shiva is a tall stone linga with the god carved on the front. It is still worshipped today.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -300,
+      "end": -1
+    },
+    "sequence": 410,
+    "era": "hinduism-epics",
+    "region": "india",
+    "place": "Gudimallam, Andhra Pradesh",
+    "locations": [
+      {
+        "place": "gudimallam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Parasurameswara temple, Gudimallam"
+      }
+    ],
+    "note": "Most give a date in the 3rd to 1st century BC, and some a later one."
+  },
+  {
+    "id": "bhagavad-gita",
+    "title": "The Bhagavad Gita is written",
+    "summary": "A poem of 700 verses joins three ways to God: action, knowledge and loving devotion. It becomes the best known of all Hindu scriptures.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -200,
+      "end": 200
+    },
+    "sequence": 430,
+    "era": "hinduism-epics",
+    "region": "india",
+    "place": "North India",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "bhagavad-gita",
+        "ref": "Chapters 1–18"
+      }
+    ],
+    "note": "Most scholars place it between the 2nd century BC and the 2nd century AD, and some earlier."
+  },
+  {
+    "id": "natya-shastra",
+    "title": "Drama and dance as a gift of the gods",
+    "summary": "Brahma makes a \"fifth Veda\", open to all classes, out of the other four. This handbook of theatre, music and dance still guides the dances of Indian temples and stages.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -200,
+      "end": 300
+    },
+    "sequence": 440,
+    "era": "hinduism-epics",
+    "region": "india",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "natya-shastra",
+        "ref": "Chapters 1–6"
+      }
+    ]
+  },
+  {
+    "id": "vasudeva-coins",
+    "title": "Krishna on a Greek king's coins",
+    "summary": "The Greek king Agathocles puts two Indian gods on his coins: Vasudeva with a wheel, and Samkarshana with a plough. They are the earliest clear images of Krishna and his brother Balarama.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -190,
+      "end": -180
+    },
+    "sequence": 450,
+    "era": "hinduism-epics",
+    "region": "western-regions",
+    "place": "Ai-Khanoum, Afghanistan",
+    "locations": [
+      {
+        "place": "ai-khanoum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "bactrian-coins",
+        "ref": "Coins of Agathocles"
+      }
+    ]
+  },
+  {
+    "id": "kaundinya-in-funan",
+    "title": "A Brahman marries the queen of Funan",
+    "summary": "Chinese histories tell that a man from India named Kaundinya sails to the Mekong, defeats a local queen and marries her. Khmer kings later claim descent from such a pair.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1,
+      "end": 100
+    },
+    "sequence": 480,
+    "era": "hinduism-epics",
+    "region": "southeast-asia",
+    "place": "Funan, Mekong delta",
+    "locations": [
+      {
+        "place": "oc-eo",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "liangshu",
+        "ref": "Chapter 54"
+      }
+    ],
+    "note": "A legend. Finds at Oc Eo show trade with India in the first centuries AD, and there is no sign of conquest from India."
+  },
+  {
+    "id": "laws-of-manu",
+    "title": "The Laws of Manu",
+    "summary": "The best known book of dharma sets out the duties of kings, husbands, wives and the four classes. It is harsh to women and to servants, and has been fought over ever since, above all in modern times.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 100,
+      "end": 300
+    },
+    "sequence": 490,
+    "era": "hinduism-epics",
+    "region": "india",
+    "place": "North India",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "manusmriti",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Older books often give a wider range, from 200 BC."
+  },
+  {
+    "id": "lakulisha-pashupatas",
+    "title": "Lakulisha and the Pashupatas",
+    "summary": "The oldest known order of Shiva's monks honours Lakulisha, a teacher from Gujarat, as Shiva himself. A pillar of 380 at Mathura names a teacher tenth in line from one of his pupils.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 100,
+      "end": 380
+    },
+    "sequence": 500,
+    "era": "hinduism-epics",
+    "region": "india",
+    "place": "Kayavarohan, Gujarat, and Mathura",
+    "locations": [
+      {
+        "place": "kayavarohan",
+        "certainty": "traditional"
+      },
+      {
+        "place": "mathura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "mathura-pillar",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "wima-kadphises-shiva",
+    "title": "Shiva on Kushan gold",
+    "summary": "The Kushan king Wima Kadphises calls himself a devotee of Shiva, and his gold coins show the god with his trident and bull.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 113,
+      "end": 127
+    },
+    "sequence": 11130,
+    "era": "hinduism-epics",
+    "region": "india",
+    "place": "Peshawar and Mathura",
+    "locations": [
+      {
+        "place": "peshawar",
+        "certainty": "known"
+      },
+      {
+        "place": "mathura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "kushan-coins",
+        "ref": "Coins of Wima Kadphises"
+      }
+    ],
+    "note": "His dates follow the start of his son Kanishka's reign, which is debated."
+  },
+  {
+    "id": "six-schools",
+    "title": "Six ways of seeing",
+    "summary": "Thinkers debate logic, matter, soul, sacrifice and the self. Later lists name six schools that accept the Vedas: Nyaya, Vaisheshika, Samkhya, Yoga, Mimamsa and Vedanta.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 450
+    },
+    "sequence": 12000,
+    "era": "hinduism-epics",
+    "region": "india",
+    "place": "North India",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "samkhya-karika",
+        "ref": "Whole work"
+      },
+      {
+        "work": "yoga-sutras",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "The list of six was settled only in the Middle Ages."
+  },
+  {
+    "id": "puranas-compiled",
+    "title": "The Puranas",
+    "summary": "Great collections of stories about Vishnu, Shiva and the Goddess are gathered, and priests recite them to everyone, women and servants too. Temples, images and pilgrimage slowly take the place of the old Vedic sacrifice.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 300,
+      "end": 1000
+    },
+    "sequence": 13000,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "North and South India",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "vishnu-purana",
+        "ref": "Whole work"
+      },
+      {
+        "work": "shiva-purana",
+        "ref": "Whole work"
+      },
+      {
+        "work": "garuda-purana",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Tradition names Vyasa as author of all 18. Additions went on long after 1000."
+  },
+  {
+    "id": "yoga-sutras",
+    "title": "Patanjali's Yoga Sutras",
+    "summary": "In 195 short lines, Patanjali teaches yoga as the stilling of the mind, by moral rules, posture, breath and deep meditation.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 325,
+      "end": 425
+    },
+    "sequence": 13250,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "North India",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "yoga-sutras",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "This date is that of recent research. Others place the work anywhere from 400 BC."
+  },
+  {
+    "id": "mulavarman-yupas",
+    "title": "Sacrifices in Borneo",
+    "summary": "King Mulavarman gives cattle and land to Brahmans, who set up stone posts carved in Sanskrit. They are the oldest writing found in Indonesia.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 375,
+      "end": 425
+    },
+    "sequence": 13750,
+    "era": "hinduism-classical",
+    "region": "southeast-asia",
+    "place": "Kutai, East Kalimantan",
+    "locations": [
+      {
+        "place": "muara-kaman",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "yupa-inscriptions",
+        "ref": "Inscriptions on the seven posts"
+      }
+    ]
+  },
+  {
+    "id": "my-son",
+    "title": "My Son, temples of Champa",
+    "summary": "King Bhadravarman founds a shrine to Shiva in a mountain valley. For some 800 years the Cham kings of central Vietnam add brick towers there.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 380,
+      "end": 1200
+    },
+    "sequence": 13800,
+    "era": "hinduism-classical",
+    "region": "southeast-asia",
+    "place": "My Son, Vietnam",
+    "locations": [
+      {
+        "place": "my-son",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "champa-inscriptions",
+        "ref": "Inscriptions of Bhadravarman I"
+      },
+      {
+        "work": "unesco",
+        "ref": "My Son Sanctuary (site 949)"
+      }
+    ]
+  },
+  {
+    "id": "kalidasa",
+    "title": "Kalidasa, poet of Shiva and love",
+    "summary": "The greatest poet of Sanskrit tells of the marriage of Shiva and Parvati, of the line of Rama, and of Shakuntala, a girl of the forest whom a king forgets.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 380,
+      "end": 460
+    },
+    "sequence": 13801,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "Ujjain",
+    "locations": [
+      {
+        "place": "ujjain",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "kalidasa-works",
+        "ref": "Whole works"
+      }
+    ],
+    "note": "His life is almost unknown, and his date is debated."
+  },
+  {
+    "id": "devi-mahatmya",
+    "title": "The Glory of the Goddess",
+    "summary": "A poem in 13 chapters is the first in Sanskrit to praise the Goddess as the highest power of all. It is still recited at Durga Puja.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 400,
+      "end": 600
+    },
+    "sequence": 14000,
+    "era": "hinduism-classical",
+    "region": "india",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "devi-mahatmya",
+        "ref": "Chapters 1–13"
+      }
+    ]
+  },
+  {
+    "id": "rise-of-tantra",
+    "title": "Tantra",
+    "summary": "New scriptures, said to be spoken by Shiva or the Goddess, offer a faster way to freedom and power through mantras, diagrams and secret rites. They shape temple worship, yoga and Buddhism too.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 450,
+      "end": 1000
+    },
+    "sequence": 14500,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "Kashmir, Bengal and across India",
+    "locations": [
+      {
+        "place": "kashmir",
+        "certainty": "approximate"
+      },
+      {
+        "place": "bengal",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "tantras",
+        "ref": "Whole collection"
+      }
+    ]
+  },
+  {
+    "id": "dashavatara-deogarh",
+    "title": "A stone temple for Vishnu",
+    "summary": "One of the oldest Hindu temples built of stone, with a tower, shows Vishnu asleep on his serpent as Brahma rises from the lotus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 500,
+      "end": 550
+    },
+    "sequence": 15000,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "Deogarh",
+    "locations": [
+      {
+        "place": "deogarh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Dashavatara temple, Deogarh"
+      }
+    ]
+  },
+  {
+    "id": "elephanta",
+    "title": "The cave of Shiva at Elephanta",
+    "summary": "In a great cave on an island near today's Mumbai, artists carve a bust of Shiva with three faces, more than five metres high.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 525,
+      "end": 600
+    },
+    "sequence": 15250,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "Elephanta Island, Mumbai",
+    "locations": [
+      {
+        "place": "elephanta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Elephanta Caves (site 244)"
+      }
+    ]
+  },
+  {
+    "id": "shaiva-poet-saints",
+    "title": "The poet saints of Shiva",
+    "summary": "Sixty-three devotees of Shiva, the Nayanars, among them the woman Karaikkal Ammaiyar and people of low caste, travel from temple to temple. Appar, Sambandar and Sundarar sing in Tamil of love for God, and turn kings away from the Jains.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 550,
+      "end": 850
+    },
+    "sequence": 15500,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "Tamil Nadu",
+    "locations": [
+      {
+        "place": "chidambaram",
+        "certainty": "known"
+      },
+      {
+        "place": "madurai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "tevaram",
+        "ref": "Books 1–7"
+      },
+      {
+        "work": "periya-puranam",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Some date Karaikkal Ammaiyar a little earlier."
+  },
+  {
+    "id": "badami-caves",
+    "title": "Vishnu in the cliffs of Badami",
+    "summary": "A Chalukya prince dedicates a cave temple to Vishnu. It is among the first Hindu cave temples with a certain date, and a Jain cave is cut beside it later.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 578,
+      "end": 578
+    },
+    "sequence": 15780,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "Badami",
+    "locations": [
+      {
+        "place": "badami",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "badami-inscription",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "vaishnava-poet-saints",
+    "title": "The poet saints of Vishnu",
+    "summary": "Twelve poets, the Alvars, are \"drowned\" in love for Vishnu. Nammalvar's songs are honoured as a Tamil Veda, and Andal, the only woman among them, dreams of marrying the god.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 600,
+      "end": 900
+    },
+    "sequence": 16000,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "Tamil Nadu",
+    "locations": [
+      {
+        "place": "srirangam",
+        "certainty": "known"
+      },
+      {
+        "place": "srivilliputhur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "divya-prabandham",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Tradition gives them dates thousands of years earlier."
+  },
+  {
+    "id": "sambor-prei-kuk",
+    "title": "Ishanapura, a city of temples",
+    "summary": "King Ishanavarman builds brick temples to Shiva in the forests of Cambodia, and some to Harihara, who is Shiva and Vishnu in one.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 616,
+      "end": 637
+    },
+    "sequence": 16160,
+    "era": "hinduism-classical",
+    "region": "southeast-asia",
+    "place": "Sambor Prei Kuk, Cambodia",
+    "locations": [
+      {
+        "place": "sambor-prei-kuk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "khmer-inscriptions",
+        "ref": "Inscriptions of Ishanavarman I"
+      },
+      {
+        "work": "unesco",
+        "ref": "Temple Zone of Sambor Prei Kuk (site 1532)"
+      }
+    ]
+  },
+  {
+    "id": "kumarila-mimamsa",
+    "title": "Kumarila defends the Vedas",
+    "summary": "Kumarila Bhatta argues against Buddhist thinkers that the Vedas are eternal, and that duty comes from them alone. Later stories credit him with much of Buddhism's decline in India.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 650,
+      "end": 700
+    },
+    "sequence": 16500,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "North India",
+    "locations": [
+      {
+        "place": "prayagraj",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "kumarila-works",
+        "ref": "Whole works"
+      }
+    ]
+  },
+  {
+    "id": "dieng-temples",
+    "title": "The first temples of Java",
+    "summary": "Small stone temples to Shiva rise on a misty volcano. Today they carry the names of heroes from the Mahabharata.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 650,
+      "end": 800
+    },
+    "sequence": 16501,
+    "era": "hinduism-classical",
+    "region": "southeast-asia",
+    "place": "Dieng Plateau, Java",
+    "locations": [
+      {
+        "place": "dieng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "java-inscriptions",
+        "ref": "Inscriptions of the Dieng Plateau"
+      }
+    ]
+  },
+  {
+    "id": "shankara-advaita",
+    "title": "Shankara teaches that all is one",
+    "summary": "Shankara, a young monk from Kerala, holds that only brahman is real, and that seeing the world as many things is a mistake. Tradition says that he debated across India, set up monasteries in its four corners and died at 32.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 700,
+      "end": 820
+    },
+    "sequence": 17000,
+    "era": "hinduism-classical",
+    "region": "india",
+    "place": "Kaladi, Sringeri and Kedarnath",
+    "locations": [
+      {
+        "place": "kaladi",
+        "certainty": "traditional"
+      },
+      {
+        "place": "sringeri",
+        "certainty": "traditional"
+      },
+      {
+        "place": "kedarnath",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "shankara-works",
+        "ref": "Whole work"
+      },
+      {
+        "work": "shankara-lives",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "The common dates are 788–820. Many scholars now place him in the first half of the 8th century, and some monasteries claim 509–477 BC. The four monasteries are first linked to him in much later texts."
+  },
+  {
+    "id": "bhagavata-purana",
+    "title": "The Bhagavata Purana",
+    "summary": "The most loved of the Puranas tells of Krishna's childhood and of the cowherd women's love for him, as a picture of the soul's love for God.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 1000
+    },
+    "sequence": 18000,
+    "era": "hinduism-kingdoms",
+    "region": "india",
+    "place": "South India",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "bhagavata-purana",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Tradition gives it a far earlier date."
+  },
+  {
+    "id": "jayavarman-ii",
+    "title": "A god-king on the mountain",
+    "summary": "A Brahman performs a rite that makes Jayavarman II a king above all others, linked to a royal image of Shiva. The Khmer Empire counts its beginning from this day.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 802,
+      "end": 802
+    },
+    "sequence": 18020,
+    "era": "hinduism-kingdoms",
+    "region": "southeast-asia",
+    "place": "Phnom Kulen, Cambodia",
+    "locations": [
+      {
+        "place": "phnom-kulen",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "khmer-inscriptions",
+        "ref": "Sdok Kok Thom inscription (1053)"
+      }
+    ],
+    "note": "Told in an inscription made 250 years later."
+  },
+  {
+    "id": "prambanan",
+    "title": "Prambanan",
+    "summary": "A king of Java builds three tall temples for Shiva, Vishnu and Brahma, not far from the Buddhist Borobudur. The story of Rama runs around their walls.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 850,
+      "end": 856
+    },
+    "sequence": 18500,
+    "era": "hinduism-kingdoms",
+    "region": "southeast-asia",
+    "place": "Prambanan, Java",
+    "locations": [
+      {
+        "place": "prambanan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "java-inscriptions",
+        "ref": "Shivagrha inscription (856)"
+      },
+      {
+        "work": "unesco",
+        "ref": "Prambanan Temple Compounds (site 642)"
+      }
+    ]
+  },
+  {
+    "id": "nataraja-bronzes",
+    "title": "Shiva, lord of the dance",
+    "summary": "Chola artists cast Shiva in bronze, dancing the end and the beginning of the world in a ring of fire. The images are carried through the streets at festivals.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 950,
+      "end": 1100
+    },
+    "sequence": 19501,
+    "era": "hinduism-kingdoms",
+    "region": "india",
+    "place": "Chidambaram and the Chola lands",
+    "locations": [
+      {
+        "place": "chidambaram",
+        "certainty": "known"
+      },
+      {
+        "place": "thanjavur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "chola-inscriptions",
+        "ref": "Gifts of images to the temples"
+      }
+    ]
+  },
+  {
+    "id": "abhinavagupta",
+    "title": "Abhinavagupta and Kashmir Shaivism",
+    "summary": "In Kashmir, Abhinavagupta gathers the Tantras into one philosophy: everything is the play of Shiva's own awareness. He writes on poetry and theatre as well.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 975,
+      "end": 1025
+    },
+    "sequence": 19750,
+    "era": "hinduism-kingdoms",
+    "region": "india",
+    "place": "Kashmir",
+    "locations": [
+      {
+        "place": "kashmir",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "abhinavagupta-works",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "epics-in-java",
+    "title": "The Mahabharata in Javanese",
+    "summary": "Poets at the courts of Java retell the Indian epics in their own language. Heroes such as Arjuna and Bima still live in the shadow plays of Java and Bali.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 996,
+      "end": 1157
+    },
+    "sequence": 19960,
+    "era": "hinduism-kingdoms",
+    "region": "southeast-asia",
+    "place": "Kediri, Java",
+    "locations": [
+      {
+        "place": "kediri",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "kakawins",
+        "ref": "Whole works"
+      }
+    ]
+  },
+  {
+    "id": "nath-yogis",
+    "title": "Gorakhnath and the Nath yogis",
+    "summary": "Wandering yogis who follow Gorakhnath work on the body itself as a way to freedom. Their hatha yoga, with its breathing and postures, lies behind much of the yoga practised today.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1000,
+      "end": 1200
+    },
+    "sequence": 20000,
+    "era": "hinduism-kingdoms",
+    "region": "india",
+    "place": "Gorakhpur",
+    "locations": [
+      {
+        "place": "gorakhpur",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "gorakhnath-works",
+        "ref": "Whole works"
+      }
+    ],
+    "note": "His life is known only from legend."
+  },
+  {
+    "id": "ramanuja",
+    "title": "Ramanuja teaches the way of love",
+    "summary": "Ramanuja answers Shankara: the world and souls are real, as the body of God, and love and surrender lead to Vishnu. It is told that he shouted a secret mantra from a temple tower so that all could be saved.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1077,
+      "end": 1137
+    },
+    "sequence": 20770,
+    "era": "hinduism-kingdoms",
+    "region": "india",
+    "place": "Srirangam and Melukote",
+    "locations": [
+      {
+        "place": "srirangam",
+        "certainty": "known"
+      },
+      {
+        "place": "melukote",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "ramanuja-works",
+        "ref": "Whole work"
+      },
+      {
+        "work": "sri-vaishnava-lives",
+        "ref": "Life of Ramanuja"
+      }
+    ],
+    "note": "The traditional dates of 1017–1137 give him 120 years. Many scholars place his birth later."
+  },
+  {
+    "id": "angkor-wat",
+    "title": "Angkor Wat",
+    "summary": "King Suryavarman II builds the largest religious monument in the world, for Vishnu. A long wall shows gods and demons churning the ocean. Buddhists later make it their own.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1113,
+      "end": 1150
+    },
+    "sequence": 21130,
+    "era": "hinduism-kingdoms",
+    "region": "southeast-asia",
+    "place": "Angkor, Cambodia",
+    "locations": [
+      {
+        "place": "angkor-wat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "khmer-inscriptions",
+        "ref": "Inscriptions of Suryavarman II"
+      },
+      {
+        "work": "unesco",
+        "ref": "Angkor (site 668)"
+      }
+    ]
+  },
+  {
+    "id": "gita-govinda",
+    "title": "The Song of Radha and Krishna",
+    "summary": "Jayadeva sings of Krishna and the cowherd girl Radha, of their longing, quarrel and reunion. His verses are still sung in the temple at Puri, and Radha becomes a goddess in her own right.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1170,
+      "end": 1200
+    },
+    "sequence": 21700,
+    "era": "hinduism-kingdoms",
+    "region": "india",
+    "place": "Bengal and Odisha",
+    "locations": [
+      {
+        "place": "puri",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "gita-govinda",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Bengal and Odisha both claim him."
+  },
+  {
+    "id": "madhva",
+    "title": "Madhva: God and the soul are two",
+    "summary": "Against Shankara, Madhva teaches that God, souls and things are for ever distinct. He founds the Krishna temple at Udupi, which eight monasteries still serve in turn.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1255,
+      "end": 1317
+    },
+    "sequence": 22550,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Udupi",
+    "locations": [
+      {
+        "place": "udupi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "madhva-works",
+        "ref": "Whole work"
+      },
+      {
+        "work": "madhva-vijaya",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "His dates are given as 1238–1317 or 1199–1278."
+  },
+  {
+    "id": "jnaneshwar",
+    "title": "Jnaneshwar and the pilgrims of Pandharpur",
+    "summary": "At about 15, Jnaneshwar explains the Bhagavad Gita in Marathi, so that people without Sanskrit can hear it. With the tailor Namdev he sings to Vitthal of Pandharpur, where huge crowds still walk every year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1290,
+      "end": 1296
+    },
+    "sequence": 22900,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Nevasa, Alandi and Pandharpur",
+    "locations": [
+      {
+        "place": "alandi",
+        "certainty": "known"
+      },
+      {
+        "place": "pandharpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "jnaneshwari",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Some date his birth to 1271, and others to 1275."
+  },
+  {
+    "id": "majapahit",
+    "title": "Majapahit Empire",
+    "summary": "The last great Hindu and Buddhist empire of Java holds much of today's Indonesia. As Muslim states rise on the coast, many of its nobles and priests are said to move to Bali.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1293,
+      "end": 1527
+    },
+    "sequence": 22930,
+    "era": "hinduism-sultanates",
+    "region": "southeast-asia",
+    "place": "Trowulan, Java",
+    "locations": [
+      {
+        "place": "trowulan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "nagarakretagama",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "lal-ded",
+    "title": "Lal Ded, wise woman of Kashmir",
+    "summary": "Lalla leaves an unhappy marriage to wander and sing of Shiva within. Hindus and Muslims in Kashmir both love her sayings.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1320,
+      "end": 1392
+    },
+    "sequence": 23200,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Kashmir",
+    "locations": [
+      {
+        "place": "kashmir",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "lalla-verses",
+        "ref": "Whole collection"
+      }
+    ]
+  },
+  {
+    "id": "srirangam-image-hidden",
+    "title": "The god of Srirangam goes into hiding",
+    "summary": "When an army from Delhi attacks Srirangam, devotees carry the image of Vishnu away. It is kept safe for decades, for a time at Tirumala, until a general of Vijayanagara brings it home.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1323,
+      "end": 1371
+    },
+    "sequence": 23230,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Srirangam and Tirumala",
+    "locations": [
+      {
+        "place": "srirangam",
+        "certainty": "known"
+      },
+      {
+        "place": "tirumala",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "koil-olugu",
+        "ref": "Muslim raids and the return of the image"
+      }
+    ],
+    "note": "From the temple's own chronicle, written later."
+  },
+  {
+    "id": "sayana",
+    "title": "Sayana explains the Vedas",
+    "summary": "Under the first kings of Vijayanagara, Sayana and his helpers write commentaries on the Vedas. Modern scholars still use them to read the old hymns.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1350,
+      "end": 1387
+    },
+    "sequence": 23500,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Vijayanagara, now Hampi",
+    "locations": [
+      {
+        "place": "hampi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "sayana-commentary",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "ramananda",
+    "title": "Ramananda opens the door",
+    "summary": "In Varanasi, Ramananda teaches love of Rama in the language of the people. He is said to have taken a weaver, a leather worker, a barber and women as pupils.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1400,
+      "end": 1475
+    },
+    "sequence": 24000,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Varanasi",
+    "locations": [
+      {
+        "place": "varanasi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "bhaktamal",
+        "ref": "Verses on Ramananda and his pupils"
+      }
+    ],
+    "note": "His dates are disputed, and some place him a century earlier. Many doubt that all the pupils listed ever met him."
+  },
+  {
+    "id": "ravidas",
+    "title": "Ravidas, the leather worker",
+    "summary": "A man of an \"untouchable\" caste sings of Begampura, a city without sorrow, taxes or rank. His hymns are in the Sikh scripture, and many Dalits honour him as their Guru.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1450,
+      "end": 1520
+    },
+    "sequence": 24500,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Varanasi",
+    "locations": [
+      {
+        "place": "varanasi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "ravidas-songs",
+        "ref": "Whole collection"
+      },
+      {
+        "work": "adi-granth",
+        "ref": "Hymns of Ravidas"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-vijaya",
+    "title": "Champa falls",
+    "summary": "Dai Viet takes Vijaya, capital of the Hindu kingdom of Champa, and tens of thousands are killed or taken away. Some Cham in the south of Vietnam still follow a Hindu faith of their own.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1471,
+      "end": 1471
+    },
+    "sequence": 24710,
+    "era": "hinduism-sultanates",
+    "region": "southeast-asia",
+    "place": "Vijaya, Binh Dinh",
+    "locations": [
+      {
+        "place": "vijaya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "dai-viet-chronicle",
+        "ref": "Year 1471"
+      }
+    ]
+  },
+  {
+    "id": "shankardev",
+    "title": "Shankardev in Assam",
+    "summary": "Shankardev calls Assam to worship Krishna alone, by singing his names. He writes plays, songs and dances, and his prayer halls are open to people of every caste and tribe.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1481,
+      "end": 1568
+    },
+    "sequence": 24810,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Batadrava and Barpeta, Assam",
+    "locations": [
+      {
+        "place": "batadrava",
+        "certainty": "known"
+      },
+      {
+        "place": "barpeta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "sankardev-works",
+        "ref": "Whole works"
+      }
+    ]
+  },
+  {
+    "id": "nirartha",
+    "title": "Nirartha shapes the religion of Bali",
+    "summary": "A priest of Shiva from Java, Nirartha, crosses to Bali on a leaf or gourd, as the story goes. He founds temples by the sea, and Balinese high priests claim him as their ancestor.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1489,
+      "end": 1550
+    },
+    "sequence": 24890,
+    "era": "hinduism-sultanates",
+    "region": "southeast-asia",
+    "place": "Bali",
+    "locations": [
+      {
+        "place": "uluwatu",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "dwijendra-tattwa",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "vallabha",
+    "title": "Vallabha and the way of grace",
+    "summary": "Vallabha teaches that Krishna's grace saves, and that families can serve him at home, without giving up the world. The blind singer Surdas is counted among his followers.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1494,
+      "end": 1531
+    },
+    "sequence": 24940,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Govardhan and Varanasi",
+    "locations": [
+      {
+        "place": "govardhan",
+        "certainty": "known"
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "vallabha-lives",
+        "ref": "Whole works"
+      }
+    ]
+  },
+  {
+    "id": "chaitanya",
+    "title": "Chaitanya dances for Krishna",
+    "summary": "Chaitanya becomes a monk and fills the streets with dancing and the names of Krishna. His followers see in him Krishna and Radha in one body. The Hare Krishna movement comes from this line.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1510,
+      "end": 1534
+    },
+    "sequence": 25100,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Nabadwip and Puri",
+    "locations": [
+      {
+        "place": "nabadwip",
+        "certainty": "known"
+      },
+      {
+        "place": "puri",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "chaitanya-charitamrita",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "tirumala",
+    "title": "Gifts for the Lord of Tirumala",
+    "summary": "Krishnadevaraya of Vijayanagara visits the hill temple of Venkateshwara seven times and covers it with gold and jewels. It is now one of the most visited holy places in the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1513,
+      "end": 1524
+    },
+    "sequence": 25130,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Tirumala",
+    "locations": [
+      {
+        "place": "tirumala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "tirumala-inscriptions",
+        "ref": "Inscriptions of Krishnadevaraya"
+      }
+    ]
+  },
+  {
+    "id": "vrindavan-temples",
+    "title": "Krishna's childhood land is found again",
+    "summary": "Chaitanya's pupils, the Goswamis, settle near Mathura, name the places of Krishna's life and build temples. The greatest is paid for by Man Singh, a Hindu general of the emperor Akbar.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1515,
+      "end": 1590
+    },
+    "sequence": 25150,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Vrindavan",
+    "locations": [
+      {
+        "place": "vrindavan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "vrindavan-records",
+        "ref": "Govind Dev temple inscription (1590)"
+      },
+      {
+        "work": "chaitanya-charitamrita",
+        "ref": "Accounts of the six Goswamis"
+      }
+    ]
+  },
+  {
+    "id": "mirabai",
+    "title": "Mirabai, the princess who loved Krishna",
+    "summary": "A Rajput princess treats Krishna as her true husband, sings among beggars and is said to have lived through attempts to poison her.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1516,
+      "end": 1547
+    },
+    "sequence": 25160,
+    "era": "hinduism-sultanates",
+    "region": "india",
+    "place": "Merta, Chittor and Dwarka",
+    "locations": [
+      {
+        "place": "merta",
+        "certainty": "known"
+      },
+      {
+        "place": "chittorgarh",
+        "certainty": "known"
+      },
+      {
+        "place": "dwarka",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "mirabai-songs",
+        "ref": "Whole collection"
+      },
+      {
+        "work": "bhaktamal",
+        "ref": "Verses on Mirabai"
+      }
+    ],
+    "note": "Few of the hundreds of songs in her name can be shown to be hers."
+  },
+  {
+    "id": "goa-temples-destroyed",
+    "title": "The temples of Goa are pulled down",
+    "summary": "The Portuguese destroy hundreds of temples in Goa and forbid Hindu rites in public. Families carry their gods across the river into lands not yet under Portugal.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1540,
+      "end": 1567
+    },
+    "sequence": 25400,
+    "era": "hinduism-mughal",
+    "region": "india",
+    "place": "Goa",
+    "locations": [
+      {
+        "place": "goa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "goa-laws",
+        "ref": "Orders of 1540–1567"
+      }
+    ]
+  },
+  {
+    "id": "ramcharitmanas",
+    "title": "Tulsidas tells of Rama in the people's language",
+    "summary": "Tulsidas begins his poem at Ayodhya on the birthday of Rama in 1574. Across north India it is loved more than any other book, and is acted out each year in the Ramlila plays.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1574,
+      "end": 1577
+    },
+    "sequence": 25740,
+    "era": "hinduism-mughal",
+    "region": "india",
+    "place": "Ayodhya and Varanasi",
+    "locations": [
+      {
+        "place": "ayodhya",
+        "certainty": "known"
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "ramcharitmanas",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "The year of completion is not certain."
+  },
+  {
+    "id": "razmnama",
+    "title": "The Mahabharata in Persian",
+    "summary": "Akbar has Hindu and Muslim scholars translate the Mahabharata, and later the Ramayana, so that his people may understand one another. Painters fill the copies with scenes.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1582,
+      "end": 1586
+    },
+    "sequence": 25820,
+    "era": "hinduism-mughal",
+    "region": "india",
+    "place": "Fatehpur Sikri",
+    "locations": [
+      {
+        "place": "fatehpur-sikri",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "razmnama",
+        "ref": "Preface by Abu'l-Fazl"
+      }
+    ]
+  },
+  {
+    "id": "tukaram",
+    "title": "Tukaram sings by the river",
+    "summary": "A failed shopkeeper of low rank becomes the best loved poet of Marathi. It is told that Brahmans had his poems thrown into the river, and that they floated up again unharmed.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1630,
+      "end": 1650
+    },
+    "sequence": 26300,
+    "era": "hinduism-mughal",
+    "region": "india",
+    "place": "Dehu and Pandharpur",
+    "locations": [
+      {
+        "place": "dehu",
+        "certainty": "known"
+      },
+      {
+        "place": "pandharpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "tukaram-abhangas",
+        "ref": "Whole collection"
+      },
+      {
+        "work": "varkari-lives",
+        "ref": "Life of Tukaram"
+      }
+    ],
+    "note": "His birth is given as 1598 or 1608."
+  },
+  {
+    "id": "temples-destroyed-1669",
+    "title": "Aurangzeb pulls down great temples",
+    "summary": "On the emperor's order the temple of Shiva Vishvanath at Varanasi and that of Krishna's birth at Mathura are destroyed, and mosques built there. Both sites are still argued over in court.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1669,
+      "end": 1670
+    },
+    "sequence": 26690,
+    "era": "hinduism-mughal",
+    "region": "india",
+    "place": "Varanasi and Mathura",
+    "locations": [
+      {
+        "place": "varanasi",
+        "certainty": "known"
+      },
+      {
+        "place": "mathura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "maasir-i-alamgiri",
+        "ref": "Years 12–13 of the reign"
+      }
+    ],
+    "note": "He also gave land to some temples. Historians disagree on how far faith, and how far the punishing of rebels, drove him."
+  },
+  {
+    "id": "durga-puja-bengal",
+    "title": "Songs and festivals for the Goddess",
+    "summary": "Ramprasad Sen sings to Kali as a child to his mother. Rich families in Bengal make Durga Puja a great festival, and later whole streets join to hold their own.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1740,
+      "end": 1790
+    },
+    "sequence": 27400,
+    "era": "hinduism-mughal",
+    "region": "india",
+    "place": "Bengal",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "ramprasad-songs",
+        "ref": "Whole collection"
+      }
+    ]
+  },
+  {
+    "id": "nepal-unified",
+    "title": "A Hindu kingdom in Nepal",
+    "summary": "Prithvi Narayan Shah of Gorkha takes the Kathmandu valley and calls his land a true home of the Hindus. Its kings are honoured as forms of Vishnu until 2008.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1768,
+      "end": 1769
+    },
+    "sequence": 27680,
+    "era": "hinduism-colonial",
+    "region": "himalayas",
+    "place": "Kathmandu",
+    "locations": [
+      {
+        "place": "kathmandu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "gorkha-chronicles",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "ahilyabai-rebuilds-temples",
+    "title": "A queen rebuilds the temples",
+    "summary": "Ahilyabai Holkar, who rules her Maratha state for almost 30 years, pays for a new Vishvanath temple in Varanasi, and for shrines, steps and rest houses all over India.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1780,
+      "end": 1780
+    },
+    "sequence": 27800,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Varanasi and Maheshwar",
+    "locations": [
+      {
+        "place": "varanasi",
+        "certainty": "known"
+      },
+      {
+        "place": "maheshwar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "holkar-records",
+        "ref": "Gifts of Ahilyabai"
+      }
+    ]
+  },
+  {
+    "id": "gita-in-english",
+    "title": "The Gita reaches Europe",
+    "summary": "Charles Wilkins makes the first English translation of the Bhagavad Gita, at Varanasi and Kolkata. German poets and thinkers, and Emerson and Thoreau in America, will read Hindu scripture with wonder.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1785,
+      "end": 1785
+    },
+    "sequence": 27850,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Kolkata and London",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      },
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "wilkins-gita",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "tyagaraja",
+    "title": "Tyagaraja sings to Rama",
+    "summary": "Tyagaraja refuses to sing for kings and lives by gifts of rice. His songs to Rama in Telugu are the heart of the classical music of south India.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1787,
+      "end": 1847
+    },
+    "sequence": 27870,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Thiruvaiyaru",
+    "locations": [
+      {
+        "place": "thiruvaiyaru",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "tyagaraja-songs",
+        "ref": "Whole collection"
+      }
+    ]
+  },
+  {
+    "id": "swaminarayan",
+    "title": "Swaminarayan in Gujarat",
+    "summary": "Sahajanand Swami leads a movement for clean living, without meat, alcohol or the killing of baby girls. Followers worship him as God. Its branches now build large temples around the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1801,
+      "end": 1830
+    },
+    "sequence": 28010,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Ahmedabad and Gadhada",
+    "locations": [
+      {
+        "place": "ahmedabad",
+        "certainty": "known"
+      },
+      {
+        "place": "gadhada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "vachanamrut",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "indentured-labour",
+    "title": "Indian workers cross the oceans",
+    "summary": "After slavery ends, more than a million Indians sign on to work on sugar estates overseas. They take the Ramcharitmanas with them, and Hindus become a large part of the people of Mauritius, Trinidad, Guyana, Suriname and Fiji.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1834,
+      "end": 1920
+    },
+    "sequence": 28340,
+    "era": "hinduism-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Mauritius, the Caribbean, South Africa and Fiji",
+    "locations": [
+      {
+        "place": "aapravasi-ghat",
+        "certainty": "known"
+      },
+      {
+        "place": "georgetown",
+        "certainty": "known"
+      },
+      {
+        "place": "port-of-spain",
+        "certainty": "known"
+      },
+      {
+        "place": "durban",
+        "certainty": "known"
+      },
+      {
+        "place": "suva",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "colonial-labour-records",
+        "ref": "Voyages of 1834–1920"
+      },
+      {
+        "work": "unesco",
+        "ref": "Aapravasi Ghat (site 1227)"
+      }
+    ]
+  },
+  {
+    "id": "max-muller",
+    "title": "The Rigveda is printed",
+    "summary": "Max Müller, a German scholar at Oxford who never saw India, publishes the whole Rigveda with Sayana's commentary. The East India Company pays for it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1849,
+      "end": 1874
+    },
+    "sequence": 28490,
+    "era": "hinduism-colonial",
+    "region": "western-europe",
+    "place": "Oxford",
+    "locations": [
+      {
+        "place": "oxford",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "muller-rigveda",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "ramakrishna",
+    "title": "Ramakrishna, the priest of Kali",
+    "summary": "A village priest with little schooling sees the Goddess in long trances. He tries the ways of Islam and Christianity as well, and says that they all lead to the same God.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1855,
+      "end": 1886
+    },
+    "sequence": 28550,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Dakshineswar, Kolkata",
+    "locations": [
+      {
+        "place": "dakshineswar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "ramakrishna-gospel",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "widow-remarriage-act",
+    "title": "Hindu widows may marry again",
+    "summary": "The scholar Ishwar Chandra Vidyasagar shows from the old law books that widows may remarry, and a law allows it. Many Hindus sign petitions against it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1856,
+      "end": 1856
+    },
+    "sequence": 28560,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Kolkata",
+    "locations": [
+      {
+        "place": "kolkata",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "raj-documents",
+        "ref": "Hindu Widows' Remarriage Act, 1856"
+      }
+    ]
+  },
+  {
+    "id": "satyashodhak-samaj",
+    "title": "Phule and the seekers of truth",
+    "summary": "Jyotirao Phule, who with his wife Savitribai opened schools for girls and \"untouchables\", founds a society against the power of Brahmans and the caste system.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1873,
+      "end": 1873
+    },
+    "sequence": 28730,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Pune",
+    "locations": [
+      {
+        "place": "pune",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "phule-works",
+        "ref": "Gulamgiri (Slavery)"
+      }
+    ]
+  },
+  {
+    "id": "cow-protection",
+    "title": "The movement to protect cows",
+    "summary": "Societies spread to save cows, holy to Hindus, from slaughter. In 1893 quarrels over it with Muslims lead to riots in which about a hundred people die. The issue stays alive in Indian politics.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1882,
+      "end": 1893
+    },
+    "sequence": 28820,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "North India",
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "raj-documents",
+        "ref": "Reports on the riots of 1893"
+      }
+    ]
+  },
+  {
+    "id": "narayana-guru",
+    "title": "A Shiva for everyone",
+    "summary": "Narayana Guru, born in a caste barred from temples, sets up an image of Shiva himself. When Brahmans object, he says that it is only \"our Shiva\". He teaches \"one caste, one religion, one God for man\".",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1888,
+      "end": 1888
+    },
+    "sequence": 28880,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Aruvippuram, Kerala",
+    "locations": [
+      {
+        "place": "aruvippuram",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "narayana-guru-works",
+        "ref": "Aruvippuram inscription"
+      }
+    ]
+  },
+  {
+    "id": "ganesh-festival",
+    "title": "Ganesha comes out into the street",
+    "summary": "The nationalist Bal Gangadhar Tilak helps to turn a family feast of Ganesha into a public festival, which brings crowds together under the eyes of the British.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1893,
+      "end": 1893
+    },
+    "sequence": 28932,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Pune",
+    "locations": [
+      {
+        "place": "pune",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "tilak-works",
+        "ref": "Articles in Kesari, 1893–1896"
+      }
+    ]
+  },
+  {
+    "id": "ramana-maharshi",
+    "title": "Ramana and the question \"Who am I?\"",
+    "summary": "At 16, after a sudden sense of his own death, Ramana goes to the holy hill Arunachala and never leaves. Visitors from all over the world come to sit with him, often in silence.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1896,
+      "end": 1950
+    },
+    "sequence": 28960,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Arunachala, Tiruvannamalai",
+    "locations": [
+      {
+        "place": "tiruvannamalai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "ramana-talks",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "ramakrishna-mission",
+    "title": "The Ramakrishna Mission",
+    "summary": "Vivekananda founds an order of monks who serve God in the poor, with hospitals, schools and relief work. It opens centres in Europe and America too.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1897,
+      "end": 1897
+    },
+    "sequence": 28970,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Belur Math, Kolkata",
+    "locations": [
+      {
+        "place": "belur-math",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "vivekananda-works",
+        "ref": "Letters and addresses of 1897"
+      }
+    ]
+  },
+  {
+    "id": "aurobindo",
+    "title": "Aurobindo leaves politics for yoga",
+    "summary": "Aurobindo, once jailed as a rebel against the British, retires to a French town and teaches that human beings can grow into a higher consciousness. With the French-born Mirra Alfassa, \"the Mother\", he founds an ashram.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1910,
+      "end": 1926
+    },
+    "sequence": 29100,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Puducherry",
+    "locations": [
+      {
+        "place": "puducherry",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "aurobindo-works",
+        "ref": "The Life Divine"
+      }
+    ]
+  },
+  {
+    "id": "shirdi-sai-baba",
+    "title": "Sai Baba of Shirdi",
+    "summary": "A holy man who lived in an old mosque and would not say if he was Hindu or Muslim dies at Shirdi. His shrine draws many thousands every day.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1918,
+      "end": 1918
+    },
+    "sequence": 29180,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Shirdi",
+    "locations": [
+      {
+        "place": "shirdi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "shirdi-lives",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "yogananda",
+    "title": "Yogananda brings yoga to America",
+    "summary": "Yogananda sails to a congress in Boston, stays on and opens a centre in Los Angeles. His Autobiography of a Yogi (1946) wins readers all over the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1920,
+      "end": 1925
+    },
+    "sequence": 29200,
+    "era": "hinduism-colonial",
+    "region": "americas",
+    "place": "Boston and Los Angeles",
+    "locations": [
+      {
+        "place": "boston",
+        "certainty": "known"
+      },
+      {
+        "place": "los-angeles",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "yogananda-autobiography",
+        "ref": "Chapter 37"
+      }
+    ]
+  },
+  {
+    "id": "hindutva",
+    "title": "Hindu nationalism takes form",
+    "summary": "V. D. Savarkar writes that to be Hindu is to belong to one nation, land and culture, not only a religion. In 1925 K. B. Hedgewar founds the RSS, a disciplined volunteer body, in Nagpur.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1923,
+      "end": 1925
+    },
+    "sequence": 29230,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Nagpur",
+    "locations": [
+      {
+        "place": "nagpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "savarkar-hindutva",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Supporters see this as uniting Hindus. Critics, Hindus among them, say that it makes other faiths second-class."
+  },
+  {
+    "id": "mahad-satyagraha",
+    "title": "Ambedkar and the water of Mahad",
+    "summary": "B. R. Ambedkar leads thousands of \"untouchables\" to drink from a public tank that is closed to them. In December he and his followers burn a copy of the Laws of Manu.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1927,
+      "end": 1927
+    },
+    "sequence": 29270,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Mahad",
+    "locations": [
+      {
+        "place": "mahad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "ambedkar-works",
+        "ref": "Volume 17, Mahad"
+      }
+    ]
+  },
+  {
+    "id": "modern-yoga",
+    "title": "Yoga finds its modern form",
+    "summary": "Krishnamacharya teaches a flowing yoga of postures in the palace of the maharaja of Mysore. His pupils, among them B. K. S. Iyengar, Pattabhi Jois and Indra Devi, take it to the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1933,
+      "end": 1950
+    },
+    "sequence": 29330,
+    "era": "hinduism-colonial",
+    "region": "india",
+    "place": "Mysore Palace",
+    "locations": [
+      {
+        "place": "mysore",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "krishnamacharya-works",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "somnath-rebuilt",
+    "title": "Somnath rises again",
+    "summary": "A new temple stands where Mahmud's army had plundered. President Rajendra Prasad opens it, though the prime minister, Nehru, advises him to stay away from a religious event.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1951,
+      "end": 1951
+    },
+    "sequence": 29510,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Somnath",
+    "locations": [
+      {
+        "place": "somnath",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of 11 May 1951"
+      }
+    ]
+  },
+  {
+    "id": "hindu-code-bills",
+    "title": "New family laws for Hindus",
+    "summary": "India's parliament forbids men to have more than one wife, allows divorce and lets daughters inherit. Ambedkar, who drafted the first bill, had resigned in 1951 when it stalled.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1955,
+      "end": 1956
+    },
+    "sequence": 29550,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "india-acts",
+        "ref": "Hindu Marriage Act, 1955, and Hindu Succession Act, 1956"
+      }
+    ]
+  },
+  {
+    "id": "bali-hindu-recognised",
+    "title": "Balinese religion wins its place",
+    "summary": "Indonesia's government asks each faith to have one God, a book and a prophet. Balinese leaders win recognition as Hindus, with the one God called Sang Hyang Widhi.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1958,
+      "end": 1962
+    },
+    "sequence": 29580,
+    "era": "hinduism-modern",
+    "region": "southeast-asia",
+    "place": "Bali",
+    "locations": [
+      {
+        "place": "besakih",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "indonesia-records",
+        "ref": "Decisions on Hindu Bali"
+      }
+    ],
+    "note": "Sources differ on the exact year."
+  },
+  {
+    "id": "hare-krishna",
+    "title": "The Hare Krishna movement",
+    "summary": "At 69, Bhaktivedanta Swami Prabhupada sails to America with almost no money. In a small shop in New York he founds a society for Krishna, which grows to hundreds of temples in 11 years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1966,
+      "end": 1966
+    },
+    "sequence": 29660,
+    "era": "hinduism-modern",
+    "region": "americas",
+    "place": "New York",
+    "locations": [
+      {
+        "place": "new-york-lower-east-side",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "prabhupada-works",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "beatles-in-rishikesh",
+    "title": "Ashrams and the Beatles",
+    "summary": "The Beatles go to the Ganges to learn meditation from Maharishi Mahesh Yogi. Gurus, mantras and yoga become part of Western youth culture.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1968,
+      "end": 1968
+    },
+    "sequence": 29680,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Rishikesh",
+    "locations": [
+      {
+        "place": "rishikesh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "maharishi-works",
+        "ref": "Whole work"
+      },
+      {
+        "work": "world-press",
+        "ref": "Reports of February and March 1968"
+      }
+    ]
+  },
+  {
+    "id": "bangladesh-1971",
+    "title": "Hindus flee East Pakistan",
+    "summary": "As the Pakistani army tries to crush Bengal's bid for freedom, it singles out Hindus. Hundreds of thousands or more Bengalis of all faiths are killed. Most of the eight to ten million who flee to India are Hindus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1971,
+      "end": 1971
+    },
+    "sequence": 29710,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Dhaka",
+    "locations": [
+      {
+        "place": "dhaka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "world-press",
+        "ref": "Reports of 1971"
+      }
+    ],
+    "note": "Estimates of the dead run from 300,000 to three million."
+  },
+  {
+    "id": "uganda-expulsion",
+    "title": "Asians are driven out of Uganda",
+    "summary": "Idi Amin gives Asians 90 days to leave. Tens of thousands go, Hindus, Muslims, Sikhs and others, and many settle in Britain, where they build temples and shops.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1972,
+      "end": 1972
+    },
+    "sequence": 29720,
+    "era": "hinduism-modern",
+    "region": "sub-saharan-africa",
+    "place": "Kampala",
+    "locations": [
+      {
+        "place": "kampala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "world-press",
+        "ref": "Reports of August to November 1972"
+      }
+    ]
+  },
+  {
+    "id": "american-temples",
+    "title": "Temples rise in America",
+    "summary": "After the United States opens its doors to Asians in 1965, Hindus build the first large temples in the old style, to Venkateshwara near Pittsburgh and to Ganesha in New York. They open within weeks of each other.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1977,
+      "end": 1977
+    },
+    "sequence": 29770,
+    "era": "hinduism-modern",
+    "region": "americas",
+    "place": "Pittsburgh and New York",
+    "locations": [
+      {
+        "place": "penn-hills",
+        "certainty": "known"
+      },
+      {
+        "place": "flushing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "world-press",
+        "ref": "Reports of the openings"
+      }
+    ]
+  },
+  {
+    "id": "ramayan-on-television",
+    "title": "India stops to watch the Ramayana",
+    "summary": "Every Sunday, streets empty as tens of millions of people watch the story of Rama. Some put garlands on the television set. Rama also becomes a stronger symbol in politics.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1987,
+      "end": 1988
+    },
+    "sequence": 29870,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Across India",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of 1987–1988"
+      }
+    ]
+  },
+  {
+    "id": "kashmiri-pandits-leave",
+    "title": "The Pandits leave Kashmir",
+    "summary": "As an armed revolt starts, Hindus in the valley are threatened and some are killed. Most of the community, about 100,000 people or more, flee. Few have been able to go home.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1990,
+      "end": 1990
+    },
+    "sequence": 29900,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Kashmir valley",
+    "locations": [
+      {
+        "place": "kashmir",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of 1990"
+      }
+    ]
+  },
+  {
+    "id": "babri-mosque-destroyed",
+    "title": "A mosque is torn down at Ayodhya",
+    "summary": "A crowd of Hindu activists destroys the 16th-century Babri Mosque, which they believe stands on the birthplace of Rama. About 2,000 people, most of them Muslims, die in the riots that follow.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1992,
+      "end": 1992
+    },
+    "sequence": 29920,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Ayodhya",
+    "locations": [
+      {
+        "place": "ayodhya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of December 1992"
+      }
+    ]
+  },
+  {
+    "id": "neasden-temple",
+    "title": "A marble temple in London",
+    "summary": "Swaminarayan Hindus open a temple of carved marble and limestone in north London, the first large one built in the old way in Europe. More than 26,000 pieces are cut in India and put together like a puzzle.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1995,
+      "end": 1995
+    },
+    "sequence": 29950,
+    "era": "hinduism-modern",
+    "region": "western-europe",
+    "place": "Neasden, London",
+    "locations": [
+      {
+        "place": "neasden",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "world-press",
+        "ref": "Reports of August 1995"
+      }
+    ]
+  },
+  {
+    "id": "gujarat-2002",
+    "title": "Violence in Gujarat",
+    "summary": "59 people, many of them Hindu activists returning from Ayodhya, die when a train burns at Godhra. In the attacks that follow, more than 1,000 people are killed, most of them Muslims.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2002,
+      "end": 2002
+    },
+    "sequence": 30020,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Godhra and Ahmedabad",
+    "locations": [
+      {
+        "place": "godhra",
+        "certainty": "known"
+      },
+      {
+        "place": "ahmedabad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of February to May 2002"
+      },
+      {
+        "work": "india-courts",
+        "ref": "Cases on the Gujarat riots"
+      }
+    ],
+    "note": "Official figures are 790 Muslims and 254 Hindus killed, and others give more."
+  },
+  {
+    "id": "nepal-becomes-secular",
+    "title": "The last Hindu kingdom ends",
+    "summary": "After a civil war and mass protests, Nepal's parliament declares the state secular in 2006, and two years later the king has to go. Four in five Nepalis are still Hindus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2006,
+      "end": 2008
+    },
+    "sequence": 30060,
+    "era": "hinduism-modern",
+    "region": "himalayas",
+    "place": "Kathmandu",
+    "locations": [
+      {
+        "place": "kathmandu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "nepal-parliament",
+        "ref": "Proclamations of 2006 and 2008"
+      }
+    ]
+  },
+  {
+    "id": "yoga-day",
+    "title": "The world does yoga",
+    "summary": "On 21 June people in most countries of the world join the first International Day of Yoga, proposed by India's prime minister, Narendra Modi. Many now practise yoga without any religious meaning.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2015,
+      "end": 2015
+    },
+    "sequence": 30150,
+    "era": "hinduism-modern",
+    "region": "world",
+    "place": "New Delhi and New York",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      },
+      {
+        "place": "united-nations",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "un-documents",
+        "ref": "Resolution 69/131"
+      }
+    ]
+  },
+  {
+    "id": "sabarimala",
+    "title": "Women and the temple of Sabarimala",
+    "summary": "India's Supreme Court rules that women of all ages may enter the hill temple of Ayyappan, which had barred those from 10 to 50. Two women go in, and there are large protests. The question goes to a bigger bench.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2018,
+      "end": 2019
+    },
+    "sequence": 30180,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Sabarimala, Kerala",
+    "locations": [
+      {
+        "place": "sabarimala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "india-courts",
+        "ref": "Indian Young Lawyers Association v State of Kerala (2018)"
+      }
+    ]
+  },
+  {
+    "id": "hindus-today",
+    "title": "1.2 billion Hindus",
+    "summary": "About 15 in every 100 people on earth are Hindus. Some 95 in 100 of them live in India. Nepal and Mauritius also have Hindu majorities, and there are large communities in Bangladesh, Indonesia, the Gulf, Britain and North America.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2020,
+      "end": 2020
+    },
+    "sequence": 30200,
+    "era": "hinduism-modern",
+    "region": "world",
+    "place": "Worldwide",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "pew-2025",
+        "ref": "Chapter on Hindus"
+      }
+    ]
+  },
+  {
+    "id": "ayodhya-ram-temple",
+    "title": "A temple to Rama opens at Ayodhya",
+    "summary": "After the Supreme Court gives the site to Hindus in 2019, and other land for a mosque, Prime Minister Modi takes part in the rites that open the temple. Many Hindus weep with joy, and many Muslims see a wrong rewarded.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2024,
+      "end": 2024
+    },
+    "sequence": 30240,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Ayodhya",
+    "locations": [
+      {
+        "place": "ayodhya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "india-courts",
+        "ref": "M Siddiq v Mahant Suresh Das (2019)"
+      },
+      {
+        "work": "india-press",
+        "ref": "Reports of 22 January 2024"
+      }
+    ],
+    "note": "The court also said that destroying the mosque had been against the law."
+  },
+  {
+    "id": "abu-dhabi-temple",
+    "title": "A Hindu temple in Abu Dhabi",
+    "summary": "The first Hindu temple built of stone in the old style in the Arab Gulf states opens on land given by the ruler of Abu Dhabi, a Muslim.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2024,
+      "end": 2024
+    },
+    "sequence": 30241,
+    "era": "hinduism-modern",
+    "region": "arabia",
+    "place": "Abu Mureikha, Abu Dhabi",
+    "locations": [
+      {
+        "place": "abu-mureikha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "world-press",
+        "ref": "Reports of 14 February 2024"
+      }
+    ]
+  },
+  {
+    "id": "kumbh-mela-2025",
+    "title": "The Kumbh Mela of 2025",
+    "summary": "Over 45 days, pilgrims bathe where the Ganges and Yamuna meet. The state says that there were more than 600 million visits, which would make it the largest gathering ever. At least 30 people die in a crush on 29 January.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2025,
+      "end": 2025
+    },
+    "sequence": 30250,
+    "era": "hinduism-modern",
+    "region": "india",
+    "place": "Prayagraj",
+    "locations": [
+      {
+        "place": "prayagraj",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of January and February 2025"
+      }
+    ]
+  }
+]

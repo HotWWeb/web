@@ -518,5 +518,50 @@
     "id": "india-british",
     "tradition": "india",
     "name": "British rule and independence"
+  },
+  {
+    "id": "hinduism-beginnings",
+    "tradition": "hinduism",
+    "name": "Creation, the ages and the epics"
+  },
+  {
+    "id": "hinduism-vedic",
+    "tradition": "hinduism",
+    "name": "The Indus cities and the Vedas"
+  },
+  {
+    "id": "hinduism-epics",
+    "tradition": "hinduism",
+    "name": "New paths, sutras and epics"
+  },
+  {
+    "id": "hinduism-classical",
+    "tradition": "hinduism",
+    "name": "Puranas, temples and poet saints"
+  },
+  {
+    "id": "hinduism-kingdoms",
+    "tradition": "hinduism",
+    "name": "Philosophers and great temples"
+  },
+  {
+    "id": "hinduism-sultanates",
+    "tradition": "hinduism",
+    "name": "Bhakti in the age of sultans"
+  },
+  {
+    "id": "hinduism-mughal",
+    "tradition": "hinduism",
+    "name": "Mughals, Marathas and new devotion"
+  },
+  {
+    "id": "hinduism-colonial",
+    "tradition": "hinduism",
+    "name": "British rule and reform"
+  },
+  {
+    "id": "hinduism-modern",
+    "tradition": "hinduism",
+    "name": "Independence and the wider world"
   }
 ]

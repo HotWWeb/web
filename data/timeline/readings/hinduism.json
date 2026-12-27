@@ -1,0 +1,295 @@
+{
+  "events": [
+    {
+      "event": "indus-valley-civilisation",
+      "era": "hinduism-vedic",
+      "title": "The cities of the Indus",
+      "summary": "Planned cities with drains, wells and standard weights spread over a huge area. Some see the roots of Hinduism here, in bathing pools, figures of women and signs that recall later gods. As the writing has not been read, no one can be sure.",
+      "sequence": 230
+    },
+    {
+      "event": "horned-figure-seal",
+      "era": "hinduism-vedic",
+      "sequence": 250
+    },
+    {
+      "event": "vedic-period",
+      "era": "hinduism-vedic",
+      "sequence": 270
+    },
+    {
+      "event": "rigveda",
+      "era": "hinduism-vedic",
+      "title": "The Rigveda",
+      "summary": "Priests compose 1,028 hymns to Agni, Indra, Varuna, the dawn and other gods, and pass them on by heart, word for word. The Rigveda is the oldest Hindu scripture, and verses from it are still said every day and at weddings.",
+      "note": "Most scholars give these dates. Many Hindus hold that the Vedas are without beginning, and writers such as B. G. Tilak argued for 4000 BC or earlier.",
+      "sequence": 280
+    },
+    {
+      "event": "kuru-kingdom",
+      "era": "hinduism-vedic",
+      "sequence": 310
+    },
+    {
+      "event": "janaka-and-yajnavalkya",
+      "era": "hinduism-vedic",
+      "sequence": 330
+    },
+    {
+      "event": "heliodorus-pillar",
+      "era": "hinduism-epics",
+      "sequence": 470
+    },
+    {
+      "event": "gupta-empire",
+      "era": "hinduism-classical"
+    },
+    {
+      "event": "udayagiri-varaha",
+      "era": "hinduism-classical"
+    },
+    {
+      "event": "mamallapuram",
+      "era": "hinduism-classical"
+    },
+    {
+      "event": "kailasa-at-ellora",
+      "era": "hinduism-classical"
+    },
+    {
+      "event": "khajuraho",
+      "era": "hinduism-kingdoms"
+    },
+    {
+      "event": "great-temple-of-thanjavur",
+      "era": "hinduism-kingdoms"
+    },
+    {
+      "event": "jagannath-puri",
+      "era": "hinduism-kingdoms"
+    },
+    {
+      "event": "hoysaleswara",
+      "era": "hinduism-kingdoms"
+    },
+    {
+      "event": "basava",
+      "era": "hinduism-kingdoms"
+    },
+    {
+      "event": "konark",
+      "era": "hinduism-sultanates"
+    },
+    {
+      "event": "vijayanagara-empire",
+      "era": "hinduism-sultanates"
+    },
+    {
+      "event": "kabir",
+      "era": "hinduism-sultanates"
+    },
+    {
+      "event": "goa-inquisition",
+      "era": "hinduism-mughal"
+    },
+    {
+      "event": "dara-shukoh-upanishads",
+      "era": "hinduism-mughal"
+    },
+    {
+      "event": "shivaji-crowned",
+      "era": "hinduism-mughal"
+    },
+    {
+      "event": "asiatic-society",
+      "era": "hinduism-colonial"
+    },
+    {
+      "event": "brahmo-samaj",
+      "era": "hinduism-colonial"
+    },
+    {
+      "event": "sati-banned",
+      "era": "hinduism-colonial"
+    },
+    {
+      "event": "arya-samaj",
+      "era": "hinduism-colonial"
+    },
+    {
+      "event": "vivekananda-in-chicago",
+      "era": "hinduism-colonial"
+    },
+    {
+      "event": "poona-pact",
+      "era": "hinduism-colonial"
+    },
+    {
+      "event": "gandhi-killed",
+      "era": "hinduism-modern"
+    },
+    {
+      "event": "great-bath",
+      "era": "hinduism-vedic",
+      "sequence": 240
+    },
+    {
+      "event": "battle-of-talikota",
+      "era": "hinduism-mughal"
+    },
+    {
+      "event": "jizya-restored",
+      "era": "hinduism-mughal"
+    },
+    {
+      "event": "salt-march",
+      "era": "hinduism-colonial",
+      "title": "Gandhi walks to the sea",
+      "summary": "Gandhi walks some 390 kilometres to make salt against the law. He calls his way satyagraha, holding to the truth, and finds it in the Bhagavad Gita and in the Jain and Hindu rule of not harming."
+    },
+    {
+      "event": "indus-cities-found",
+      "era": "hinduism-colonial"
+    },
+    {
+      "event": "republic-of-india",
+      "era": "hinduism-modern"
+    },
+    {
+      "event": "awakening-of-the-buddha",
+      "era": "hinduism-epics",
+      "title": "The Buddha and the wandering teachers",
+      "summary": "In the age of the Upanishads, many teachers leave home and question the sacrifices. One of them, the Buddha, does not accept the Vedas or a lasting self. Centuries later, many Hindus count him among the descents of Vishnu.",
+      "note": null,
+      "sources": [
+        {
+          "work": "garuda-purana",
+          "ref": "Book 1, Chapter 86"
+        },
+        {
+          "work": "bhagavata-purana",
+          "ref": "Book 1, Chapter 3"
+        }
+      ],
+      "sequence": 350
+    },
+    {
+      "event": "ashoka-edicts",
+      "era": "hinduism-epics",
+      "title": "Ashoka forbids the killing of animals for sacrifice",
+      "summary": "The emperor Ashoka, a Buddhist, bans animal sacrifice, but asks his people to honour Brahmans and wandering teachers alike. Not harming living beings becomes a high value for many Hindus too.",
+      "sequence": 420
+    },
+    {
+      "event": "shunga-persecution",
+      "era": "hinduism-epics",
+      "title": "The horse sacrifice returns",
+      "summary": "The general Pushyamitra, said to be a Brahman, takes the throne of the Mauryas and performs the old horse sacrifice twice. Buddhist texts call him an enemy of their monks.",
+      "note": null,
+      "sources": [
+        {
+          "work": "ayodhya-inscription",
+          "ref": "Whole inscription"
+        },
+        {
+          "work": "taranatha",
+          "ref": "Chapter 16"
+        }
+      ],
+      "sequence": 460
+    },
+    {
+      "event": "conquest-of-sindh",
+      "era": "hinduism-classical",
+      "title": "Hindus come under Muslim rule in Sindh",
+      "summary": "Muhammad ibn al-Qasim takes the lower Indus for the Umayyads. Hindus there may keep their temples in return for a tax, as Jews and Christians do elsewhere."
+    },
+    {
+      "event": "somnath-raid",
+      "era": "hinduism-kingdoms",
+      "title": "Mahmud plunders Somnath",
+      "summary": "Mahmud of Ghazni breaks the linga of Shiva at Somnath and carries off its treasure. Al-Biruni, a scholar attached to his court, learns Sanskrit and writes one of the fairest early accounts of Hindu belief by an outsider."
+    },
+    {
+      "event": "angkor-thom-bayon",
+      "era": "hinduism-kingdoms",
+      "title": "Angkor turns to the Buddha",
+      "summary": "After four centuries of kings devoted to Shiva and Vishnu, Jayavarman VII makes Mahayana Buddhism the faith of his court. A later king has many Buddha images cut away, but Cambodia soon becomes Theravada."
+    },
+    {
+      "event": "delhi-sultanate",
+      "era": "hinduism-sultanates",
+      "title": "Hindus under the sultans of Delhi",
+      "summary": "Turkic and Afghan sultans rule much of north India. Some temples are plundered or destroyed, above all in war, and non-Muslims pay a tax. Most Hindus keep their faith, and songs of devotion spread in the languages of the people.",
+      "note": "How many temples were destroyed, and why, is hotly debated. The historian Richard Eaton counted about 80 well-attested cases from 1192 to 1760, and others think the number is far higher."
+    },
+    {
+      "event": "demak-sultanate",
+      "era": "hinduism-sultanates",
+      "title": "Java turns to Islam",
+      "summary": "Muslim Demak takes the place of Hindu and Buddhist Majapahit. Bali, and a few people in the mountains of Java, keep the older faith."
+    },
+    {
+      "event": "mughal-empire",
+      "era": "hinduism-mughal",
+      "title": "Hindus in the Mughal Empire",
+      "summary": "A Muslim family rules a land where most people are Hindus. Rajput princes serve as its generals and marry into it. Akbar drops the taxes on pilgrims and non-Muslims, and Aurangzeb brings the second one back."
+    },
+    {
+      "event": "akbar-house-of-worship",
+      "era": "hinduism-mughal",
+      "title": "Brahmans debate at Akbar's court",
+      "summary": "The emperor Akbar hears Hindus, Jains, Zoroastrians, Jesuits and Muslims argue about truth. He keeps some Hindu customs himself, and eats little meat."
+    },
+    {
+      "event": "indian-rebellion-1857",
+      "era": "hinduism-colonial",
+      "title": "The rebellion of 1857",
+      "summary": "Hindu and Muslim soldiers rise against the East India Company, partly because they fear for their religion: new cartridges are said to be greased with cow and pig fat. Britain wins, and the Queen promises not to interfere with anyone's faith."
+    },
+    {
+      "event": "parliament-of-religions",
+      "era": "hinduism-colonial",
+      "title": "Hindus at the Parliament of Religions",
+      "summary": "Vivekananda is one of several Hindus who speak in Chicago, beside Buddhists, Jains, Muslims, Jews and Christians. It is a first of its kind.",
+      "note": null,
+      "sources": [
+        {
+          "work": "parliament-1893",
+          "ref": "Addresses of September 1893"
+        }
+      ],
+      "sequence": 28931
+    },
+    {
+      "event": "pakistan-created",
+      "era": "hinduism-modern",
+      "title": "India is divided",
+      "summary": "British India becomes two countries, India and Pakistan. Millions of Hindus and Sikhs flee east and millions of Muslims flee west, up to 15 million in all. Hundreds of thousands are killed by people of every side."
+    },
+    {
+      "event": "ambedkar-conversion",
+      "era": "hinduism-modern",
+      "title": "Ambedkar leaves Hinduism",
+      "summary": "\"I was born a Hindu, but I will not die a Hindu,\" Ambedkar had said in 1935. On 14 October 1956 he becomes a Buddhist with several hundred thousand fellow Dalits, in protest against caste."
+    }
+  ],
+  "people": [
+    {
+      "person": "basava",
+      "group": "hinduism-poets"
+    },
+    {
+      "person": "ram-mohan-roy",
+      "group": "hinduism-modern"
+    },
+    {
+      "person": "vivekananda",
+      "group": "hinduism-modern"
+    },
+    {
+      "person": "gandhi",
+      "group": "hinduism-modern"
+    }
+  ]
+}

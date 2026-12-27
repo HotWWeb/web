@@ -298,7 +298,8 @@
     },
     "sequence": 21500,
     "traditions": [
-      "india"
+      "india",
+      "hinduism"
     ],
     "event": "basava",
     "stops": [
@@ -824,7 +825,8 @@
     },
     "sequence": 28300,
     "traditions": [
-      "india"
+      "india",
+      "hinduism"
     ],
     "event": "sati-banned",
     "stops": [
@@ -910,7 +912,8 @@
     },
     "sequence": 28880,
     "traditions": [
-      "india"
+      "india",
+      "hinduism"
     ],
     "event": "vivekananda-in-chicago",
     "stops": [
@@ -1047,7 +1050,8 @@
     },
     "sequence": 29300,
     "traditions": [
-      "india"
+      "india",
+      "hinduism"
     ],
     "event": "salt-march",
     "stops": [
@@ -1091,7 +1095,8 @@
     },
     "sequence": 29460,
     "traditions": [
-      "india"
+      "india",
+      "hinduism"
     ],
     "event": "gandhi-killed",
     "stops": [
