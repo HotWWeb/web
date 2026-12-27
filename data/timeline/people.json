@@ -338,5 +338,295 @@
       "catholicism"
     ],
     "summary": "One of the Seven chosen to serve, who took the Gospel to Samaria."
+  },
+  {
+    "id": "laozi",
+    "name": "Laozi",
+    "group": "china-philosophers",
+    "sequence": 1010,
+    "traditions": [
+      "china"
+    ],
+    "summary": "The sage to whom the Daodejing is credited, later worshipped as a Daoist god. Whether he lived is debated."
+  },
+  {
+    "id": "confucius",
+    "name": "Confucius",
+    "group": "china-philosophers",
+    "sequence": 1020,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Teacher from the state of Lu whose ideas on virtue, family and ritual shaped China for more than 2,000 years."
+  },
+  {
+    "id": "mozi",
+    "name": "Mozi",
+    "group": "china-philosophers",
+    "sequence": 1030,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Rival of the early Confucians who taught equal care for everyone and opposed wars of attack."
+  },
+  {
+    "id": "mencius",
+    "name": "Mencius",
+    "group": "china-philosophers",
+    "sequence": 1040,
+    "traditions": [
+      "china"
+    ],
+    "summary": "The Confucian \"Second Sage\", who taught that human nature is good."
+  },
+  {
+    "id": "xunzi",
+    "name": "Xunzi",
+    "group": "china-philosophers",
+    "sequence": 1050,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Confucian thinker who held that people need ritual and learning to become good."
+  },
+  {
+    "id": "first-emperor",
+    "name": "The First Emperor (Qin Shi Huang)",
+    "group": "china-rulers",
+    "sequence": 1060,
+    "traditions": [
+      "china"
+    ],
+    "summary": "King of Qin who united China in 221 BC and searched for a way to live for ever."
+  },
+  {
+    "id": "xu-fu",
+    "name": "Xu Fu",
+    "group": "china-rulers",
+    "sequence": 1070,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Court magician sent to sea by the First Emperor to find the islands of the immortals."
+  },
+  {
+    "id": "zhang-qian",
+    "name": "Zhang Qian",
+    "group": "china-rulers",
+    "sequence": 1080,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Han envoy whose reports of Central Asia opened the way for the Silk Roads."
+  },
+  {
+    "id": "emperor-wu-of-han",
+    "name": "Emperor Wu of Han",
+    "group": "china-rulers",
+    "sequence": 1090,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Han ruler who made the Confucian classics official and also sought immortality."
+  },
+  {
+    "id": "zheng-he",
+    "name": "Zheng He",
+    "group": "china-rulers",
+    "sequence": 1100,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Muslim-born admiral of the Ming treasure fleets, who honoured several faiths on his voyages."
+  },
+  {
+    "id": "zhang-daoling",
+    "name": "Zhang Daoling",
+    "group": "china-daoists",
+    "sequence": 1110,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Founder of the Way of the Celestial Masters, the first lasting Daoist church."
+  },
+  {
+    "id": "wang-chongyang",
+    "name": "Wang Chongyang",
+    "group": "china-daoists",
+    "sequence": 1120,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Founder of the Quanzhen, or Complete Perfection, school of Daoism."
+  },
+  {
+    "id": "qiu-chuji",
+    "name": "Qiu Chuji",
+    "group": "china-daoists",
+    "sequence": 1130,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Quanzhen master, also called Changchun, who crossed Asia in his seventies to meet Genghis Khan."
+  },
+  {
+    "id": "an-shigao",
+    "name": "An Shigao",
+    "group": "china-buddhists",
+    "sequence": 1140,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Monk from Parthia who made the first Chinese translations of Buddhist texts known to survive."
+  },
+  {
+    "id": "dao-an",
+    "name": "Dao'an",
+    "group": "china-buddhists",
+    "sequence": 1150,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Monk who gave the early Chinese Buddhist community its rules, its first full catalogue of scriptures and the shared surname Shi."
+  },
+  {
+    "id": "huiyuan",
+    "name": "Huiyuan",
+    "group": "china-buddhists",
+    "sequence": 1160,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Pupil of Dao'an, honoured as the founder of Pure Land Buddhism in China."
+  },
+  {
+    "id": "kumarajiva",
+    "name": "Kumarajiva",
+    "group": "china-buddhists",
+    "sequence": 1170,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Monk from Kucha whose Chinese translations are still the most widely read."
+  },
+  {
+    "id": "faxian",
+    "name": "Faxian",
+    "group": "china-buddhists",
+    "sequence": 1180,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Monk who walked to India around the age of 60 and wrote the earliest surviving Chinese account of such a journey."
+  },
+  {
+    "id": "bodhidharma",
+    "name": "Bodhidharma",
+    "group": "china-buddhists",
+    "sequence": 1190,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Monk from the west or from India honoured as the founder of Chan (Zen) in China."
+  },
+  {
+    "id": "zhiyi",
+    "name": "Zhiyi",
+    "group": "china-buddhists",
+    "sequence": 1200,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Founder of the Tiantai school, based on the Lotus Sutra."
+  },
+  {
+    "id": "xuanzang",
+    "name": "Xuanzang",
+    "group": "china-buddhists",
+    "sequence": 1210,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Tang monk who spent 16 years travelling to India and back, the model for the novel Journey to the West."
+  },
+  {
+    "id": "huineng",
+    "name": "Huineng",
+    "group": "china-buddhists",
+    "sequence": 1220,
+    "traditions": [
+      "china"
+    ],
+    "summary": "The Sixth Patriarch of Chan, the teacher in the Platform Sutra."
+  },
+  {
+    "id": "yijing",
+    "name": "Yijing",
+    "group": "china-buddhists",
+    "sequence": 1230,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Monk who sailed to India and recorded Buddhist life there and in Southeast Asia."
+  },
+  {
+    "id": "jianzhen",
+    "name": "Jianzhen (Ganjin)",
+    "group": "china-buddhists",
+    "sequence": 1240,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Monk from Yangzhou who tried six times to reach Japan and brought monastic ordination there."
+  },
+  {
+    "id": "phagpa",
+    "name": "Phagpa",
+    "group": "china-buddhists",
+    "sequence": 1250,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Tibetan lama who became Kublai Khan's religious teacher."
+  },
+  {
+    "id": "zhu-xi",
+    "name": "Zhu Xi",
+    "group": "china-later-confucians",
+    "sequence": 1260,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Song scholar whose reading of the Four Books became the standard for all China."
+  },
+  {
+    "id": "wang-yangming",
+    "name": "Wang Yangming",
+    "group": "china-later-confucians",
+    "sequence": 1270,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Ming scholar and general who taught that the good is known within one's own mind."
+  },
+  {
+    "id": "alopen",
+    "name": "Alopen",
+    "group": "china-other-faiths",
+    "sequence": 1280,
+    "traditions": [
+      "china"
+    ],
+    "summary": "First Christian missionary to China known by name, from the Church of the East."
+  },
+  {
+    "id": "matteo-ricci",
+    "name": "Matteo Ricci",
+    "group": "china-other-faiths",
+    "sequence": 1290,
+    "traditions": [
+      "china"
+    ],
+    "summary": "Italian Jesuit who learned Chinese, dressed as a scholar and won a place at the Ming capital."
   }
 ]

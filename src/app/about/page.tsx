@@ -34,7 +34,13 @@ const PLACE_CREDITS: Credit[] = [
     name: "Wikipedia",
     url: "https://en.wikipedia.org/",
     licence: CC_BY_SA,
-    use: "Some map points come from its articles, rounded. It was also used to research later traditions about the journeys. None of its text is copied.",
+    use: "Some map points come from its articles, rounded. It was also used to research later traditions about the journeys, and to check key dates in the history of China. None of its text is copied.",
+  },
+  {
+    name: "Wikidata",
+    url: "https://www.wikidata.org/",
+    licence: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>,
+    use: "Many map points in China come from this data, rounded, and most others there were compared with it.",
   },
   {
     name: "GeoNames",
@@ -62,6 +68,20 @@ const TEXT_CREDITS: Credit[] = [
     url: "https://github.com/openbibleinfo/Bible-Passage-Reference-Parser",
     licence: "MIT licence",
     use: "Used to check that the Bible references for the events exist.",
+  },
+];
+
+const HISTORY_CREDITS: Credit[] = [
+  {
+    name: "Stanford Encyclopedia of Philosophy",
+    url: "https://plato.stanford.edu/",
+    use: "Used to check facts about Chinese thinkers. It is not quoted.",
+  },
+  {
+    name: "A Record of Buddhistic Kingdoms, by Faxian, translated by James Legge",
+    url: "https://www.gutenberg.org/ebooks/2124",
+    licence: "Public domain in the United States",
+    use: "Used to check part of Faxian's journey. It is not quoted.",
   },
 ];
 
@@ -119,6 +139,8 @@ export default function About() {
           <h3>Bible references</h3>
           <p>References follow the numbering of the New American Bible, Revised Edition. Its text is not quoted.</p>
           <Credits items={TEXT_CREDITS} />
+          <h3>Chinese history</h3>
+          <Credits items={HISTORY_CREDITS} />
           <h3>Map and typefaces</h3>
           <Credits items={SITE_CREDITS} />
           <h3>How the content was made</h3>
