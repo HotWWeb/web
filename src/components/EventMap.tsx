@@ -11,10 +11,10 @@ import styles from "./EventMap.module.css";
 const TOKEN = process.env.NEXT_PUBLIC_MAPBOX_ACCESS_TOKEN;
 const STYLES = { light: "mapbox://styles/mapbox/light-v11", dark: "mapbox://styles/mapbox/dark-v11" };
 const FONT = ["DIN Pro Medium", "Arial Unicode MS Regular"];
-/** Today's roads, borders and towns would mislead on a map of the ancient world. Seas and rivers stay. */
+/** Today's roads, borders, towns and parks would mislead on a map of the ancient world. Seas and rivers stay. */
 const MODERN_LAYERS = new Set([
   "admin", "road", "motorway_junction", "structure", "building", "aeroway", "transit_stop_label",
-  "airport_label", "place_label", "poi_label", "housenum_label", "landuse",
+  "airport_label", "place_label", "poi_label", "housenum_label", "landuse", "landuse_overlay",
 ]);
 
 interface Props {
@@ -72,6 +72,11 @@ function addLayers(map: MapboxMap, { ink, background }: ReturnType<typeof readCo
     layout: { "line-cap": "round", "line-join": "round" },
     paint: { "line-color": ink, "line-width": 2.5, "line-dasharray": [1, 2] },
   });
+  // Below the circles, so a ring never hides an event count.
+  map.addLayer({
+    id: "selection", type: "circle", source: "selection",
+    paint: { "circle-color": "transparent", "circle-radius": 19, "circle-stroke-width": 3, "circle-stroke-color": ink },
+  });
   map.addLayer({
     id: "clusters", type: "circle", source: "places", filter: ["has", "point_count"],
     paint: { "circle-color": ink, "circle-radius": 16, "circle-stroke-width": 2, "circle-stroke-color": background },
@@ -90,14 +95,10 @@ function addLayers(map: MapboxMap, { ink, background }: ReturnType<typeof readCo
     layout: { "text-field": ["get", "name"], "text-size": 14, "text-font": FONT, "text-anchor": "left", "text-offset": [1.2, 0], "text-justify": "left", "text-optional": true },
     paint: { "text-color": ink, "text-halo-color": background, "text-halo-width": 1.5 },
   });
-  map.addLayer({
-    id: "selection", type: "circle", source: "selection",
-    paint: { "circle-color": "transparent", "circle-radius": 19, "circle-stroke-width": 3, "circle-stroke-color": ink },
-  });
-  // Names every chosen place, including those merged into a cluster.
+  // Names every chosen place, including those merged into a cluster. Neighbours move aside to make room.
   map.addLayer({
     id: "selection-names", type: "symbol", source: "selection",
-    layout: { "text-field": ["get", "name"], "text-size": 15, "text-font": FONT, "text-anchor": "left", "text-offset": [1.5, 0], "text-justify": "left" },
+    layout: { "text-field": ["get", "name"], "text-size": 15, "text-font": FONT, "text-variable-anchor": ["left", "right", "top", "bottom"], "text-radial-offset": 1.5, "text-justify": "auto" },
     paint: { "text-color": ink, "text-halo-color": background, "text-halo-width": 2 },
   });
 }
@@ -209,7 +210,8 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !styleLoads) return;
-    setData(map, "selection", placeCollection(selectedPlaces));
+    // A route can visit a place twice, but its name is shown once.
+    setData(map, "selection", placeCollection([...new Set(selectedPlaces)]));
     setData(map, "route", selectedEvent?.route
       ? { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: selectedPlaces.map(toPoint) } }] }
       : emptyCollection());
