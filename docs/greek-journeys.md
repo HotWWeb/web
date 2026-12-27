@@ -233,7 +233,7 @@ Last head of the philosophers’ school at Athens.
 | --- | --- | --- | --- |
 | Athens |  | He leads the school when Justinian forbids pagans to teach. | John Malalas, Chronicle, 18.47 |
 | Seleucia-Ctesiphon, by land |  | King Khosrow receives the philosophers, but they are disappointed. | Agathias, Histories, 2.30–31 |
-| Emesa (Homs), by land |  | He is probably back in Syria by 538, when he writes a verse for a tomb here. | Ancient Greek inscriptions, Epitaph of Zosime, Emesa, AD 538 |
+| Homs, by land |  | He is probably back in Syria by 538, when he writes a verse for a tomb here. | Ancient Greek inscriptions, Epitaph of Zosime, Emesa, AD 538 |
 
 _Another theory is that some of the group settled at Harran._
 

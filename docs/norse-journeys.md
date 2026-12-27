@@ -152,19 +152,19 @@ Icelandic chieftain and historian who preserved the Norse myths.
 
 ## Outside observers
 
-### Ahmad ibn Fadlan
+### Ibn Fadlan
 
 Muslim envoy from Baghdad who left the best eyewitness account of a Norse funeral.
 
 #### From Baghdad to the Volga
 
-**AD 921–922. Early tradition.** A caliph’s envoy travels through Central Asia to the Volga Bulgars and meets Norse traders there.
+**AD 921–922. Early tradition.** A caliph’s envoy travels through Central Asia to the Volga Bulgars. There he meets Norse traders and sees a chief burned in his ship.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Baghdad | AD 921 | He leaves with the caliph’s embassy in June 921. | Ahmad ibn Fadlan, Account of the embassy to the Volga Bulgars, Departure from Baghdad |
-| Bukhara, by land | AD 921 | He is received by the Samanid ruler. | Ahmad ibn Fadlan, Account of the embassy to the Volga Bulgars, Bukhara |
-| Gurganj (Konye-Urgench) | AD 921–922 | He waits out a bitter winter in Khwarazm. | Ahmad ibn Fadlan, Account of the embassy to the Volga Bulgars, Khwarazm |
-| Bolghar, by land | AD 922 | He reaches the king of the Bulgars in May 922, and later sees the funeral of a Rus chief on the river. | Ahmad ibn Fadlan, Account of the embassy to the Volga Bulgars, The Volga Bulgars; Ahmad ibn Fadlan, Account of the embassy to the Volga Bulgars, The Rus |
+| Baghdad | AD 921 | The embassy sets out in June. | Ibn Fadlan, Report, The departure from Baghdad |
+| Bukhara | AD 921 | The Samanid ruler receives them. | Ibn Fadlan, Report, Bukhara |
+| Gurganj (Konye-Urgench) |  | They wait out a winter so cold that beards freeze. | Ibn Fadlan, Report, Khwarazm |
+| Bolghar (approximate) | AD 922 | The king receives the caliph's letter. Ibn Fadlan meets Viking traders. | Ibn Fadlan, Report, The Bulgars and the Rus |
 
 _Told in his own account, but the part about his return is lost._
