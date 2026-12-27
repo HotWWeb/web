@@ -17,7 +17,9 @@
 - `kind`: `point` for something that happened at one time, `span` for something that lasted, such as a reign or dynasty.
 - `date.precision`: `exact`, `approximate`, `traditional` (rests on scripture or religious tradition, without firm outside evidence) or `undated`.
 - `date.start` and `date.end`: years, negative for BC. There is no year 0. For a `span` they are its beginning and end. For a `point` they are the earliest and latest likely year, and are equal when there is only one. Undated events have neither.
-- `sequence`: order in the story within one tradition, which places undated events and settles ties. It is not comparable between traditions. Steps of 10 leave room for additions.
+- `sequence`: order in the story within one tradition, which places undated events and settles ties. Steps of 10 leave room for additions. After AD 100 it is the year times 100, plus 0 to 99, so that events shared between traditions fall in the right order in each.
+- `era`: the era it belongs to in the tradition that introduces it.
+- `sharedEras` (optional): for a shared event, its era in each other tradition it belongs to, at most one each. Without it the event is missing from that tradition's readable list.
 - `traditions`: every tradition the event belongs to. List a shared event once and add the other tradition's id.
 - `sources`: a `work` from `works.json` and a `ref` within it.
 - `locations` (optional): map points in order, each a `place` id from `places.json` and a `certainty`. `known` means the sources name the place and its site is established, `traditional` means the site rests on tradition or is disputed, and `approximate` means the point stands for a wider area. Leave `locations` out when there is no real basis for a point.
