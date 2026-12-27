@@ -1,6 +1,6 @@
-import { readFileSync, readdirSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import path from "node:path";
-import type { Journey, Person, TimelineData, TimelineEvent } from "./types.ts";
+import type { Journey, Person, Readings, TimelineData, TimelineEvent } from "./types.ts";
 
 const DATA = path.join(process.cwd(), "data", "timeline");
 
@@ -12,6 +12,12 @@ const readFolder = <T>(folder: string): T[] =>
     .filter((file) => file.endsWith(".json"))
     .sort()
     .flatMap((file) => readJson<T[]>(folder, file));
+
+const readReadings = (): Record<string, Readings> => {
+  if (!existsSync(path.join(DATA, "readings"))) return {};
+  const files = readdirSync(path.join(DATA, "readings")).filter((file) => file.endsWith(".json"));
+  return Object.fromEntries(files.map((file) => [path.basename(file, ".json"), readJson<Readings>("readings", file)]));
+};
 
 /** Reads the data files. Their contents are checked by scripts/timeline.mjs. */
 export function loadTimeline(): TimelineData {
@@ -26,5 +32,6 @@ export function loadTimeline(): TimelineData {
     people: readJson<Person[]>("people.json").sort((a, b) => a.sequence - b.sequence),
     peopleGroups: readJson("people-groups.json"),
     journeys: readFolder<Journey>("journeys"),
+    readings: readReadings(),
   };
 }

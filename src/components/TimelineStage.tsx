@@ -22,7 +22,7 @@ interface Props {
   openTraditions: string[];
   /** Missing when there is only one tradition, which stays open. */
   onToggleTradition?: (id: string, alongside: boolean) => void;
-  visible: ReadonlySet<string>;
+  visible: ReadonlySet<TimelineEvent>;
   filtering: boolean;
   ranks: ReadonlyMap<string, number>;
   selectedId: string | null;
@@ -96,7 +96,7 @@ export function TimelineStage(props: Props) {
             const open = openTraditions.includes(tradition);
             const shared = { lane, scale, visible, ranks, selectedId, onSelect, onZoomTo: (range: Range) => glide(() => range) };
             const events = [...lane.points, ...lane.spans];
-            const matches = events.filter(({ event }) => visible.has(event.id)).length;
+            const matches = events.filter(({ event }) => visible.has(event)).length;
             return (
               <section key={tradition} className={styles.tradition} data-tradition={tradition} aria-label={`${name} timeline`}>
                 {onToggleTradition && (
