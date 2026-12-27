@@ -1,0 +1,68 @@
+{
+  "events": [
+    {
+      "event": "alexander-the-great",
+      "era": "greek-classical",
+      "sequence": 1525,
+      "title": "Alexander carries Greek gods across Asia",
+      "summary": "Alexander conquers the Persian Empire. Greek temples, festivals and gods spread as far as Central Asia.",
+      "sources": [
+        {
+          "work": "arrian",
+          "ref": "1–7"
+        },
+        {
+          "work": "plutarch-lives",
+          "ref": "Alexander"
+        }
+      ]
+    },
+    {
+      "event": "temple-desecrated",
+      "era": "greek-hellenistic",
+      "sequence": 1645,
+      "title": "Zeus is worshipped in the Temple at Jerusalem",
+      "summary": "Antiochus IV dedicates the Jewish Temple to Olympian Zeus and bans Jewish practice, which sets off the Maccabean revolt.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "2 Maccabees 6:1–7"
+        }
+      ]
+    },
+    {
+      "event": "pauls-second-journey",
+      "era": "greek-roman",
+      "sequence": 1695,
+      "title": "Paul speaks among the temples of Athens",
+      "summary": "On his second journey the apostle Paul finds an altar “to an unknown god” and tells Athenians that this is the God he preaches.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Acts 17:16–34"
+        }
+      ]
+    },
+    {
+      "event": "pauls-third-journey",
+      "era": "greek-roman",
+      "sequence": 1695,
+      "title": "Artemis and Paul at Ephesus",
+      "summary": "Silversmiths who make shrines of Artemis fear for their trade. A crowd shouts “Great is Artemis of the Ephesians” against Paul.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Acts 19:23–41"
+        }
+      ]
+    },
+    {
+      "event": "edict-of-milan",
+      "era": "greek-decline"
+    },
+    {
+      "event": "edict-of-thessalonica",
+      "era": "greek-decline"
+    }
+  ]
+}

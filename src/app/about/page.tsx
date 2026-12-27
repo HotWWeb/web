@@ -34,13 +34,13 @@ const PLACE_CREDITS: Credit[] = [
     name: "Wikipedia",
     url: "https://en.wikipedia.org/",
     licence: CC_BY_SA,
-    use: "Some map points come from its articles, rounded. It was also used to research later traditions about the journeys, and to check key dates in the history of China. None of its text is copied.",
+    use: "Some map points come from its articles, rounded. It was also used to research later traditions about the journeys, and to check key dates in the history of China, Greece and Scandinavia. None of its text is copied.",
   },
   {
     name: "Wikidata",
     url: "https://www.wikidata.org/",
     licence: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>,
-    use: "Many map points in China come from this data, rounded, and most others there were compared with it.",
+    use: "Many map points in China, and most of those for Greek and Norse religion, come from this data, rounded. Most others in China were compared with it.",
   },
   {
     name: "GeoNames",
@@ -82,6 +82,14 @@ const HISTORY_CREDITS: Credit[] = [
     url: "https://www.gutenberg.org/ebooks/2124",
     licence: "Public domain in the United States",
     use: "Used to check part of Faxian's journey. It is not quoted.",
+  },
+];
+
+const NORSE_CREDITS: Credit[] = [
+  {
+    name: "National Museum of Denmark",
+    url: "https://en.natmus.dk/historical-knowledge/denmark/prehistoric-period-until-1050-ad/the-viking-age/religion-magic-death-and-rituals/human-sacrifices/",
+    use: "Used to check the finds at Trelleborg. It is not quoted.",
   },
 ];
 
@@ -141,6 +149,8 @@ export default function About() {
           <Credits items={TEXT_CREDITS} />
           <h3>Chinese history</h3>
           <Credits items={HISTORY_CREDITS} />
+          <h3>Norse history</h3>
+          <Credits items={NORSE_CREDITS} />
           <h3>Map and typefaces</h3>
           <Credits items={SITE_CREDITS} />
           <h3>How the content was made</h3>

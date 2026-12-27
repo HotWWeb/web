@@ -1009,5 +1009,215 @@
       "catholicism"
     ],
     "summary": "Polish pope who visited well over a hundred countries."
+  },
+  {
+    "id": "heracles",
+    "name": "Heracles",
+    "group": "greek-heroes",
+    "sequence": 10,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "The strongest of the heroes, son of Zeus and a mortal mother, worshipped across Greece as both hero and god."
+  },
+  {
+    "id": "jason",
+    "name": "Jason",
+    "group": "greek-heroes",
+    "sequence": 20,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Leader of the Argonauts, who sailed to Colchis for the Golden Fleece."
+  },
+  {
+    "id": "odysseus",
+    "name": "Odysseus",
+    "group": "greek-heroes",
+    "sequence": 30,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "King of Ithaca, whose ten-year voyage home from Troy is told in the Odyssey."
+  },
+  {
+    "id": "pythagoras",
+    "name": "Pythagoras",
+    "group": "greek-people",
+    "sequence": 40,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Philosopher of Samos who founded a religious community in southern Italy."
+  },
+  {
+    "id": "herodotus",
+    "name": "Herodotus",
+    "group": "greek-people",
+    "sequence": 50,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Historian who questioned priests in Greece, Egypt and Phoenicia about their gods."
+  },
+  {
+    "id": "alexander",
+    "name": "Alexander the Great",
+    "group": "greek-people",
+    "sequence": 60,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "King of Macedon who honoured Greek and foreign gods on his way across Asia, and was worshipped as a god himself."
+  },
+  {
+    "id": "apollonius-of-tyana",
+    "name": "Apollonius of Tyana",
+    "group": "greek-people",
+    "sequence": 70,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Wandering philosopher and reputed miracle worker of the first century AD."
+  },
+  {
+    "id": "aelius-aristides",
+    "name": "Aelius Aristides",
+    "group": "greek-people",
+    "sequence": 80,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Orator who recorded the dreams in which Asclepius treated his long illness."
+  },
+  {
+    "id": "pausanias-the-traveller",
+    "name": "Pausanias",
+    "group": "greek-people",
+    "sequence": 90,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Author of the only surviving guide to the sanctuaries of ancient Greece."
+  },
+  {
+    "id": "julian-the-apostate",
+    "name": "Julian",
+    "group": "greek-people",
+    "sequence": 100,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "The last pagan emperor of Rome, who tried to restore the old gods."
+  },
+  {
+    "id": "damascius",
+    "name": "Damascius",
+    "group": "greek-people",
+    "sequence": 110,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Last head of the philosophers’ school at Athens."
+  },
+  {
+    "id": "plethon",
+    "name": "Gemistos Plethon",
+    "group": "greek-people",
+    "sequence": 120,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Byzantine philosopher who secretly hoped to bring back the gods of Greece."
+  },
+  {
+    "id": "ibn-fadlan",
+    "name": "Ahmad ibn Fadlan",
+    "group": "norse-observers",
+    "sequence": 10,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Muslim envoy from Baghdad who left the best eyewitness account of a Norse funeral."
+  },
+  {
+    "id": "olaf-tryggvason",
+    "name": "Olaf Tryggvason",
+    "group": "norse-kings",
+    "sequence": 20,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Viking leader baptised abroad, who as king of Norway forced his people to convert."
+  },
+  {
+    "id": "olaf-haraldsson",
+    "name": "Olaf Haraldsson (St Olaf)",
+    "group": "norse-kings",
+    "sequence": 30,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "King of Norway who finished its conversion and became its patron saint."
+  },
+  {
+    "id": "harald-hardrada",
+    "name": "Harald Hardrada",
+    "group": "norse-kings",
+    "sequence": 40,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Half-brother of St Olaf who served the emperor in Constantinople and visited Jerusalem before he ruled Norway."
+  },
+  {
+    "id": "egil-skallagrimsson",
+    "name": "Egil Skallagrimsson",
+    "group": "norse-icelanders",
+    "sequence": 50,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Icelandic warrior, poet and follower of Odin."
+  },
+  {
+    "id": "erik-the-red",
+    "name": "Erik the Red",
+    "group": "norse-icelanders",
+    "sequence": 60,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Outlaw who led the settlement of Greenland and kept to the old gods."
+  },
+  {
+    "id": "leif-erikson",
+    "name": "Leif Erikson",
+    "group": "norse-icelanders",
+    "sequence": 70,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Son of Erik the Red, said to have brought Christianity to Greenland, and an early visitor to North America."
+  },
+  {
+    "id": "gudrid-thorbjarnardottir",
+    "name": "Gudrid Thorbjarnardottir",
+    "group": "norse-icelanders",
+    "sequence": 80,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Traveller to Greenland, North America and Rome, whose life spans the change from pagan to Christian."
+  },
+  {
+    "id": "snorri-sturluson",
+    "name": "Snorri Sturluson",
+    "group": "norse-icelanders",
+    "sequence": 90,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Icelandic chieftain and historian who preserved the Norse myths."
   }
 ]

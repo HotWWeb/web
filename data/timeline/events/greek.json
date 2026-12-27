@@ -1,0 +1,4242 @@
+[
+  {
+    "id": "chaos-and-gaia",
+    "title": "Chaos, Earth and the first gods",
+    "summary": "From Chaos come Earth, the underworld and Desire. Earth bears the Sky, the mountains and the sea, and with Sky the Titans.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "greek-myths",
+    "region": "world",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theogony",
+        "ref": "116–153"
+      }
+    ]
+  },
+  {
+    "id": "cronus-overthrows-uranus",
+    "title": "Cronus overthrows the Sky",
+    "summary": "The Titan Cronus castrates his father Uranus and takes his place as ruler.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "greek-myths",
+    "region": "world",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theogony",
+        "ref": "154–210"
+      }
+    ]
+  },
+  {
+    "id": "birth-of-aphrodite",
+    "title": "Aphrodite is born from the sea",
+    "summary": "Aphrodite rises from the foam around the severed flesh of Uranus and comes ashore on Cyprus.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "greek-myths",
+    "region": "mediterranean",
+    "locations": [
+      {
+        "place": "paphos",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theogony",
+        "ref": "188–206"
+      }
+    ],
+    "note": "Homer gives a different account, in which she is the daughter of Zeus and Dione (Iliad 5.370)."
+  },
+  {
+    "id": "birth-of-zeus",
+    "title": "Zeus is hidden on Crete",
+    "summary": "Cronus swallows his children as they are born. Rhea hides the youngest, Zeus, in a cave on Crete and gives Cronus a stone instead.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "greek-myths",
+    "region": "greece",
+    "place": "Crete",
+    "locations": [
+      {
+        "place": "idaean-cave",
+        "certainty": "traditional"
+      },
+      {
+        "place": "psychro-cave",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theogony",
+        "ref": "453–506"
+      }
+    ],
+    "note": "Two Cretan caves claimed to be the birthplace or nursery of Zeus. Both were places of worship."
+  },
+  {
+    "id": "war-with-the-titans",
+    "title": "Zeus defeats the Titans",
+    "summary": "After ten years of war the gods of Olympus defeat the Titans and shut them in Tartarus.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "mount-olympus",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theogony",
+        "ref": "617–735"
+      }
+    ]
+  },
+  {
+    "id": "gods-divide-the-world",
+    "title": "The gods divide the world",
+    "summary": "Three brothers draw lots. Zeus receives the sky, Poseidon the sea and Hades the underworld.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "greek-myths",
+    "region": "world",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "iliad",
+        "ref": "15.187–193"
+      }
+    ]
+  },
+  {
+    "id": "prometheus-steals-fire",
+    "title": "Prometheus steals fire for mankind",
+    "summary": "The Titan Prometheus tricks Zeus over sacrifice and steals fire for human beings. Zeus chains him and sends an eagle to eat his liver.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "greek-myths",
+    "region": "world",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theogony",
+        "ref": "521–616"
+      },
+      {
+        "work": "works-and-days",
+        "ref": "42–58"
+      }
+    ]
+  },
+  {
+    "id": "pandora",
+    "title": "Pandora opens the jar",
+    "summary": "Zeus has the first woman made as a punishment. She opens a jar that lets out every evil, and only Hope stays inside.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "greek-myths",
+    "region": "world",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "works-and-days",
+        "ref": "60–105"
+      }
+    ]
+  },
+  {
+    "id": "flood-of-deucalion",
+    "title": "The flood of Deucalion",
+    "summary": "Zeus floods the world. Deucalion and Pyrrha survive in a chest that lands on Parnassus, and make new people from stones.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 90,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "mount-parnassus",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "apollodorus",
+        "ref": "1.7.2"
+      },
+      {
+        "work": "pindar",
+        "ref": "Olympian 9.41–53"
+      }
+    ],
+    "note": "Often compared with the flood stories of Mesopotamia and the Bible."
+  },
+  {
+    "id": "birth-of-athena",
+    "title": "Athena springs from the head of Zeus",
+    "summary": "Zeus swallows the goddess Metis, and Athena is born fully armed from his head.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 100,
+    "era": "greek-myths",
+    "region": "world",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theogony",
+        "ref": "886–900"
+      },
+      {
+        "work": "theogony",
+        "ref": "924–926"
+      }
+    ]
+  },
+  {
+    "id": "contest-for-athens",
+    "title": "Athena and Poseidon compete for Athens",
+    "summary": "Poseidon offers a salt spring and Athena an olive tree. Athena wins and gives the city her name.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 110,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "8.55"
+      },
+      {
+        "work": "apollodorus",
+        "ref": "3.14.1"
+      }
+    ]
+  },
+  {
+    "id": "birth-of-apollo-and-artemis",
+    "title": "Apollo and Artemis are born on Delos",
+    "summary": "Pursued by the anger of Hera, Leto gives birth to the twins on the small island of Delos.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 120,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delos",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "homeric-hymns",
+        "ref": "3.1–139"
+      }
+    ],
+    "note": "The hymn tells of Apollo’s birth. Other writers place the birth of Artemis there too."
+  },
+  {
+    "id": "apollo-slays-python",
+    "title": "Apollo founds his oracle at Delphi",
+    "summary": "Apollo kills a great serpent at Delphi and sets up his temple there.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 130,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "homeric-hymns",
+        "ref": "3.214–387"
+      }
+    ]
+  },
+  {
+    "id": "demeter-and-persephone",
+    "title": "Demeter searches for Persephone",
+    "summary": "Hades carries off Persephone. Her mother Demeter lets nothing grow until she is returned for part of each year, and teaches her rites at Eleusis.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 140,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "eleusis",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "homeric-hymns",
+        "ref": "2"
+      }
+    ],
+    "note": "The story behind the Eleusinian Mysteries."
+  },
+  {
+    "id": "dionysus-at-thebes",
+    "title": "Dionysus brings his rites to Thebes",
+    "summary": "Dionysus, son of Zeus and the mortal Semele, returns to his mother’s city and destroys King Pentheus, who refuses to honour him.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 150,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "thebes-greece",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "bacchae",
+        "ref": "1–63"
+      },
+      {
+        "work": "bacchae",
+        "ref": "1043–1152"
+      }
+    ]
+  },
+  {
+    "id": "orpheus-and-eurydice",
+    "title": "Orpheus goes down to the underworld",
+    "summary": "The singer Orpheus wins back his dead wife Eurydice, but looks back too soon and loses her.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 160,
+    "era": "greek-myths",
+    "region": "world",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "ovid-metamorphoses",
+        "ref": "10.1–85"
+      },
+      {
+        "work": "apollodorus",
+        "ref": "1.3.2"
+      }
+    ]
+  },
+  {
+    "id": "europa-and-the-bull",
+    "title": "Europa is carried to Crete",
+    "summary": "Zeus takes the form of a bull and carries the Phoenician princess Europa over the sea to Crete, where she bears Minos.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 170,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "tyre",
+        "certainty": "traditional"
+      },
+      {
+        "place": "crete",
+        "certainty": "traditional"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "apollodorus",
+        "ref": "3.1.1"
+      }
+    ]
+  },
+  {
+    "id": "perseus-and-medusa",
+    "title": "Perseus kills Medusa",
+    "summary": "With gifts from the gods Perseus beheads the Gorgon Medusa and rescues Andromeda. Later writers make him the founder of Mycenae.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 180,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "mycenae",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "apollodorus",
+        "ref": "2.4.1–5"
+      },
+      {
+        "work": "pausanias",
+        "ref": "2.16.3"
+      }
+    ]
+  },
+  {
+    "id": "labours-of-heracles",
+    "title": "The twelve labours of Heracles",
+    "summary": "Heracles carries out twelve impossible tasks for King Eurystheus, and is taken up among the gods after his death.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 190,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "tiryns",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "apollodorus",
+        "ref": "2.5.1–12"
+      },
+      {
+        "work": "apollodorus",
+        "ref": "2.7.7"
+      }
+    ]
+  },
+  {
+    "id": "theseus-and-the-minotaur",
+    "title": "Theseus kills the Minotaur",
+    "summary": "Theseus of Athens kills the bull-headed Minotaur in the Labyrinth of Crete with the help of Ariadne.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 200,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "knossos",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "plutarch-lives",
+        "ref": "Theseus 15–19"
+      },
+      {
+        "work": "apollodorus",
+        "ref": "Epitome 1.7–9"
+      }
+    ]
+  },
+  {
+    "id": "voyage-of-the-argonauts",
+    "title": "Jason and the Argonauts seek the Golden Fleece",
+    "summary": "Jason sails in the Argo to Colchis at the far end of the Black Sea and brings back the Golden Fleece with Medea’s help.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 210,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "iolcus",
+        "certainty": "traditional"
+      },
+      {
+        "place": "colchis",
+        "certainty": "traditional"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pindar",
+        "ref": "Pythian 4"
+      },
+      {
+        "work": "apollonius-argonautica",
+        "ref": "1–4"
+      }
+    ]
+  },
+  {
+    "id": "oedipus",
+    "title": "Oedipus and the curse of Thebes",
+    "summary": "Oedipus solves the riddle of the Sphinx, then learns that he has killed his father and married his mother, as an oracle foretold.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 220,
+    "era": "greek-myths",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "thebes-greece",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "oedipus-tyrannus",
+        "ref": "1–1530"
+      },
+      {
+        "work": "apollodorus",
+        "ref": "3.5.7–9"
+      }
+    ]
+  },
+  {
+    "id": "minoan-civilisation",
+    "title": "Minoan civilisation",
+    "summary": "A Bronze Age culture on Crete builds great palaces and worships on mountain peaks and in caves. A goddess, bulls and the double axe are common in its art.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -3100,
+      "end": -1100
+    },
+    "sequence": 1010,
+    "era": "greek-bronze-age",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "knossos",
+        "certainty": "known"
+      },
+      {
+        "place": "phaistos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Knossos, Phaistos and Malia"
+      }
+    ],
+    "note": "Minoan writing has not been deciphered, so its gods are known only from images and objects."
+  },
+  {
+    "id": "minoan-peak-sanctuaries",
+    "title": "Worship on the mountain peaks of Crete",
+    "summary": "People climb to shrines such as Petsofas and Mount Juktas and leave clay figures of worshippers, animals and body parts.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2100,
+      "end": -1700
+    },
+    "sequence": 1020,
+    "era": "greek-bronze-age",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "petsofas",
+        "certainty": "known"
+      },
+      {
+        "place": "mount-juktas",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Petsofas and Mount Juktas"
+      }
+    ]
+  },
+  {
+    "id": "mycenaean-civilisation",
+    "title": "Mycenaean civilisation",
+    "summary": "Greek-speaking kingdoms ruled from fortified palaces. Their records contain the oldest written names of Greek gods.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1750,
+      "end": -1050
+    },
+    "sequence": 1030,
+    "era": "greek-bronze-age",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "mycenae",
+        "certainty": "known"
+      },
+      {
+        "place": "pylos-palace",
+        "certainty": "known"
+      },
+      {
+        "place": "tiryns",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Mycenae, Pylos and Tiryns"
+      }
+    ]
+  },
+  {
+    "id": "snake-goddess-of-knossos",
+    "title": "The snake goddess of Knossos",
+    "summary": "Glazed figures of women holding snakes are buried in the palace at Knossos. They may show a goddess or her priestess.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1650,
+      "end": -1550
+    },
+    "sequence": 1040,
+    "era": "greek-bronze-age",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "knossos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temple Repositories, Knossos"
+      }
+    ]
+  },
+  {
+    "id": "eruption-of-thera",
+    "title": "Thera erupts",
+    "summary": "A huge volcanic eruption destroys the town of Akrotiri on Thera and showers ash over the Aegean.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1620,
+      "end": -1530
+    },
+    "sequence": 1050,
+    "era": "greek-bronze-age",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "akrotiri-thera",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Akrotiri"
+      }
+    ],
+    "note": "The date is disputed. Radiocarbon points to about 1600 BC and some archaeologists prefer the later 1500s BC. Links to the story of Atlantis are guesswork."
+  },
+  {
+    "id": "lykaion-ash-altar",
+    "title": "Sacrifices on Mount Lykaion",
+    "summary": "Animals are burned on an ash altar on this Arcadian summit, later famous as a sanctuary and birthplace of Zeus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1600,
+      "end": -1200
+    },
+    "sequence": 1060,
+    "era": "greek-bronze-age",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "mount-lykaion",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Mount Lykaion ash altar"
+      },
+      {
+        "work": "pausanias",
+        "ref": "8.38.2–7"
+      }
+    ],
+    "note": "Pottery on the summit is older still, from about 3000 BC. It is not known when the god worshipped here was first called Zeus."
+  },
+  {
+    "id": "hagia-triada-sarcophagus",
+    "title": "The Hagia Triada sarcophagus",
+    "summary": "A painted stone coffin on Crete shows a bull sacrifice, drink offerings and music for the dead.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1400,
+      "end": -1320
+    },
+    "sequence": 1070,
+    "era": "greek-bronze-age",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "hagia-triada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Hagia Triada"
+      }
+    ]
+  },
+  {
+    "id": "gods-in-linear-b",
+    "title": "The first written names of Greek gods",
+    "summary": "Palace clerks at Knossos and Pylos list offerings to Zeus, Hera, Poseidon, Hermes and Dionysus on clay tablets.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1400,
+      "end": -1200
+    },
+    "sequence": 1080,
+    "era": "greek-bronze-age",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "knossos",
+        "certainty": "known"
+      },
+      {
+        "place": "pylos-palace",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "linear-b",
+        "ref": "Pylos tablets Tn 316 and Ea 102"
+      },
+      {
+        "work": "linear-b",
+        "ref": "Knossos tablets"
+      }
+    ],
+    "note": "This shows that these gods were worshipped centuries before Homer."
+  },
+  {
+    "id": "fall-of-the-palaces",
+    "title": "The Mycenaean palaces fall",
+    "summary": "The palaces burn or are abandoned and writing is lost in Greece. Worship of some of the gods carries on.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -1180
+    },
+    "sequence": 1090,
+    "era": "greek-bronze-age",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "mycenae",
+        "certainty": "known"
+      },
+      {
+        "place": "pylos-palace",
+        "certainty": "known"
+      },
+      {
+        "place": "tiryns",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Mycenae, Pylos and Tiryns"
+      }
+    ]
+  },
+  {
+    "id": "trojan-war",
+    "title": "The Trojan War (legend)",
+    "summary": "A Greek army sails to Troy to win back Helen and takes the city after ten years. The gods fight on both sides.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1194,
+      "end": -1184
+    },
+    "sequence": 1100,
+    "era": "greek-bronze-age",
+    "region": "asia-minor",
+    "locations": [
+      {
+        "place": "ilion",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "iliad",
+        "ref": "1–24"
+      },
+      {
+        "work": "clement-stromata",
+        "ref": "1.21"
+      },
+      {
+        "work": "herodotus",
+        "ref": "2.145"
+      }
+    ],
+    "note": "These are the years worked out by the ancient scholar Eratosthenes. Troy was a real city and was destroyed more than once, but no evidence proves that the war took place as told."
+  },
+  {
+    "id": "first-offerings-at-olympia",
+    "title": "Offerings begin at Olympia",
+    "summary": "Worshippers leave bronze and clay animals at the sanctuary of Zeus at Olympia, long before it has a temple.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1050,
+      "end": -900
+    },
+    "sequence": 1110,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "olympia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Olympia"
+      }
+    ]
+  },
+  {
+    "id": "oracle-of-dodona",
+    "title": "The oracle of Zeus at Dodona",
+    "summary": "Priests and priestesses in north-west Greece hear the will of Zeus in the leaves of a sacred oak. Greeks call it their oldest oracle.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -800,
+      "end": -700
+    },
+    "sequence": 1120,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "dodona",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "iliad",
+        "ref": "16.233–235"
+      },
+      {
+        "work": "odyssey",
+        "ref": "14.327–330"
+      },
+      {
+        "work": "herodotus",
+        "ref": "2.52–57"
+      }
+    ],
+    "note": "The date is when written evidence begins. Offerings at the site go back to the Bronze Age."
+  },
+  {
+    "id": "first-temple-of-hera-samos",
+    "title": "A great temple for Hera on Samos",
+    "summary": "Samos builds one of the first hundred-foot temples in Greece, at the place where Hera was said to have been born.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -800,
+      "end": -700
+    },
+    "sequence": 1130,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "heraion-of-samos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Heraion of Samos"
+      },
+      {
+        "work": "pausanias",
+        "ref": "7.4.4"
+      }
+    ]
+  },
+  {
+    "id": "oracle-of-delphi",
+    "title": "Apollo’s oracle at Delphi",
+    "summary": "At Delphi a priestess, the Pythia, speaks for Apollo. Cities ask her about war, laws and new colonies for over a thousand years.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -800,
+      "end": -700
+    },
+    "sequence": 1140,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "odyssey",
+        "ref": "8.79–82"
+      },
+      {
+        "work": "homeric-hymns",
+        "ref": "3.214–544"
+      },
+      {
+        "work": "excavations",
+        "ref": "Delphi"
+      }
+    ],
+    "note": "The date is when offerings to Apollo become common. An earlier start has been suggested."
+  },
+  {
+    "id": "first-olympic-games",
+    "title": "The first Olympic Games",
+    "summary": "Greeks from many cities gather at Olympia for games in honour of Zeus, which were held every four years.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -776,
+      "end": -776
+    },
+    "sequence": 1150,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "olympia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "5.8.5–6"
+      },
+      {
+        "work": "diodorus",
+        "ref": "5.64"
+      },
+      {
+        "work": "hieronymus-chronicle",
+        "ref": "first Olympiad"
+      }
+    ],
+    "note": "The date comes from a list of winners drawn up centuries later. Digs suggest that large festivals began nearer 700 BC."
+  },
+  {
+    "id": "homeric-poems",
+    "title": "The Iliad and the Odyssey",
+    "summary": "The two great epics fix the characters of the gods for later Greeks, who credit them to a poet called Homer.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -750,
+      "end": -650
+    },
+    "sequence": 1160,
+    "era": "greek-archaic-early",
+    "region": "asia-minor",
+    "place": "Probably Ionia",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "iliad",
+        "ref": "1–24"
+      },
+      {
+        "work": "odyssey",
+        "ref": "1–24"
+      },
+      {
+        "work": "herodotus",
+        "ref": "2.53"
+      }
+    ],
+    "note": "Whether one person composed both poems is still debated."
+  },
+  {
+    "id": "apollo-archegetes-naxos",
+    "title": "Settlers raise an altar to Apollo in Sicily",
+    "summary": "The first Greek settlers in Sicily found Naxos and build an altar to Apollo the Founder, where envoys sacrifice before sailing for Greece.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -734,
+      "end": -734
+    },
+    "sequence": 1170,
+    "era": "greek-archaic-early",
+    "region": "mediterranean",
+    "locations": [
+      {
+        "place": "sicilian-naxos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "thucydides",
+        "ref": "6.3.1"
+      }
+    ]
+  },
+  {
+    "id": "hesiod-theogony",
+    "title": "Hesiod’s Theogony",
+    "summary": "The poet Hesiod sets out the family tree of the gods, from Chaos to the rule of Zeus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -730,
+      "end": -700
+    },
+    "sequence": 1180,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "place": "Ascra, Boeotia",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theogony",
+        "ref": "1–1022"
+      },
+      {
+        "work": "herodotus",
+        "ref": "2.53"
+      }
+    ]
+  },
+  {
+    "id": "homeric-hymns-composed",
+    "title": "The Homeric Hymns",
+    "summary": "Poets compose hymns to the gods in the style of Homer, including those to Demeter, Apollo, Hermes and Aphrodite.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -650,
+      "end": -500
+    },
+    "sequence": 1190,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "homeric-hymns",
+        "ref": "1–33"
+      }
+    ]
+  },
+  {
+    "id": "cyrene-founded",
+    "title": "Delphi sends settlers to Cyrene",
+    "summary": "People from Thera found Cyrene in Africa because the oracle at Delphi told them to.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -631,
+      "end": -631
+    },
+    "sequence": 1200,
+    "era": "greek-archaic-early",
+    "region": "north-africa",
+    "locations": [
+      {
+        "place": "cyrene",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "4.150–158"
+      },
+      {
+        "work": "greek-inscriptions",
+        "ref": "Founders’ stele of Cyrene"
+      }
+    ]
+  },
+  {
+    "id": "temple-of-hera-olympia",
+    "title": "The Temple of Hera at Olympia",
+    "summary": "One of the oldest great Doric temples in Greece is built at Olympia.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -600,
+      "end": -580
+    },
+    "sequence": 1210,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "olympia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "5.16.1"
+      },
+      {
+        "work": "excavations",
+        "ref": "Olympia"
+      }
+    ]
+  },
+  {
+    "id": "first-sacred-war",
+    "title": "The First Sacred War",
+    "summary": "A league of Greek states destroys Kirrha, near Delphi, for wronging pilgrims, and takes charge of the sanctuary.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -595,
+      "end": -585
+    },
+    "sequence": 1220,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "kirrha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "plutarch-lives",
+        "ref": "Solon 11"
+      },
+      {
+        "work": "pausanias",
+        "ref": "10.37.4–8"
+      }
+    ],
+    "note": "The details were written down much later and some scholars doubt them."
+  },
+  {
+    "id": "pythian-games",
+    "title": "The Pythian Games at Delphi",
+    "summary": "Games of music and athletics for Apollo are reorganised at Delphi. With Olympia, Isthmia and Nemea they form the four great festivals.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -586,
+      "end": -582
+    },
+    "sequence": 1230,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "10.7.2–5"
+      }
+    ]
+  },
+  {
+    "id": "isthmian-and-nemean-games",
+    "title": "The Isthmian and Nemean Games",
+    "summary": "Two more festivals open to all Greeks begin, for Poseidon near Corinth and for Zeus at Nemea.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -582,
+      "end": -573
+    },
+    "sequence": 1240,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "isthmia",
+        "certainty": "known"
+      },
+      {
+        "place": "nemea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "2.1.3"
+      },
+      {
+        "work": "pausanias",
+        "ref": "2.15.2–3"
+      },
+      {
+        "work": "hieronymus-chronicle",
+        "ref": "Olympiads 49 to 51"
+      }
+    ]
+  },
+  {
+    "id": "great-panathenaia",
+    "title": "The Great Panathenaia",
+    "summary": "Athens enlarges its festival for Athena, with games, a procession and a new robe for her statue.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -566,
+      "end": -566
+    },
+    "sequence": 1250,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "hieronymus-chronicle",
+        "ref": "Olympiad 53"
+      },
+      {
+        "work": "excavations",
+        "ref": "Panathenaic prize vases"
+      }
+    ]
+  },
+  {
+    "id": "croesus-temple-of-artemis",
+    "title": "The temple of Artemis at Ephesus",
+    "summary": "King Croesus of Lydia helps to pay for a huge marble temple to Artemis, later counted among the Seven Wonders.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -560,
+      "end": -540
+    },
+    "sequence": 1260,
+    "era": "greek-archaic-early",
+    "region": "asia-minor",
+    "locations": [
+      {
+        "place": "ephesus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "1.92"
+      },
+      {
+        "work": "pliny-natural-history",
+        "ref": "36.95–97"
+      }
+    ]
+  },
+  {
+    "id": "delphi-temple-burns",
+    "title": "The temple at Delphi burns down",
+    "summary": "The temple of Apollo is destroyed by fire. Gifts from across the Greek world and beyond pay for a new one.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -548,
+      "end": -548
+    },
+    "sequence": 1270,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "2.180"
+      },
+      {
+        "work": "herodotus",
+        "ref": "5.62"
+      },
+      {
+        "work": "pausanias",
+        "ref": "10.5.13"
+      }
+    ]
+  },
+  {
+    "id": "city-dionysia",
+    "title": "Tragedy is born at the City Dionysia",
+    "summary": "Athens honours Dionysus with a spring festival. Thespis is said to win the first contest in tragedy.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -534,
+      "end": -534
+    },
+    "sequence": 1280,
+    "era": "greek-archaic-early",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "theatre-of-dionysus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "greek-inscriptions",
+        "ref": "Parian Marble"
+      }
+    ],
+    "note": "The date is traditional. Some scholars place the contests about 30 years later."
+  },
+  {
+    "id": "pythagoras-at-croton",
+    "title": "Pythagoras teaches in southern Italy",
+    "summary": "Pythagoras of Samos gathers followers at Croton. They believe that souls are reborn and live by strict rules.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -530,
+      "end": -530
+    },
+    "sequence": 1290,
+    "era": "greek-archaic-early",
+    "region": "italy",
+    "locations": [
+      {
+        "place": "croton",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "diogenes-laertius",
+        "ref": "8.1–3"
+      },
+      {
+        "work": "herodotus",
+        "ref": "4.95"
+      }
+    ]
+  },
+  {
+    "id": "xenophanes-criticises-the-gods",
+    "title": "Xenophanes questions the gods of Homer",
+    "summary": "The poet Xenophanes says that people make gods in their own image, and speaks of one god unlike mortals in body or mind.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -530,
+      "end": -478
+    },
+    "sequence": 1300,
+    "era": "greek-archaic-early",
+    "region": "mediterranean",
+    "place": "Greek cities of Italy and Sicily",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "xenophanes",
+        "ref": "B11, B14–16 and B23"
+      }
+    ]
+  },
+  {
+    "id": "pan-at-marathon",
+    "title": "Pan helps Athens at Marathon",
+    "summary": "The runner Philippides says that Pan met him on his way to Sparta. After beating the Persians, Athens gives Pan a cave shrine below the Acropolis.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -490,
+      "end": -490
+    },
+    "sequence": 1310,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "marathon",
+        "certainty": "known"
+      },
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "6.105"
+      }
+    ]
+  },
+  {
+    "id": "persians-burn-the-acropolis",
+    "title": "The Persians burn the Acropolis",
+    "summary": "Xerxes takes Athens and burns its temples. Delphi had told the Athenians to trust in a “wooden wall”, which they took to mean their ships.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -480,
+      "end": -480
+    },
+    "sequence": 1320,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "7.140–143"
+      },
+      {
+        "work": "herodotus",
+        "ref": "8.51–55"
+      }
+    ]
+  },
+  {
+    "id": "temple-of-athena-syracuse",
+    "title": "The temple of Athena at Syracuse",
+    "summary": "Syracuse builds a great temple to Athena. Its columns still stand inside the city’s Catholic cathedral.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -480,
+      "end": -470
+    },
+    "sequence": 1330,
+    "era": "greek-classical",
+    "region": "mediterranean",
+    "locations": [
+      {
+        "place": "syracuse",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Syracuse and the Rocky Necropolis of Pantalica"
+      },
+      {
+        "work": "diodorus",
+        "ref": "11.26"
+      }
+    ]
+  },
+  {
+    "id": "serpent-column",
+    "title": "The Serpent Column is set up at Delphi",
+    "summary": "After the victory at Plataea the Greeks give Apollo a gold tripod on a bronze column of three snakes. The column still stands in Istanbul.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -479,
+      "end": -478
+    },
+    "sequence": 1340,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "9.81"
+      },
+      {
+        "work": "thucydides",
+        "ref": "1.132"
+      }
+    ]
+  },
+  {
+    "id": "temple-of-zeus-olympia",
+    "title": "The Temple of Zeus at Olympia",
+    "summary": "The largest temple in the Peloponnese is finished at Olympia.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -472,
+      "end": -456
+    },
+    "sequence": 1350,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "olympia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "5.10.2–10"
+      }
+    ]
+  },
+  {
+    "id": "oresteia-performed",
+    "title": "Aeschylus’ Oresteia",
+    "summary": "A cycle of three plays shows Athena replacing blood revenge with a court of law, and giving the Furies a home in Athens.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -458,
+      "end": -458
+    },
+    "sequence": 1360,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "theatre-of-dionysus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "oresteia",
+        "ref": "Eumenides"
+      }
+    ]
+  },
+  {
+    "id": "parthenon-built",
+    "title": "The Parthenon is built",
+    "summary": "Athens builds a marble temple to Athena on the Acropolis. It later serves as a church, a Catholic cathedral and a mosque.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -447,
+      "end": -432
+    },
+    "sequence": 1370,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "plutarch-lives",
+        "ref": "Pericles 12–13"
+      },
+      {
+        "work": "greek-inscriptions",
+        "ref": "Parthenon building accounts"
+      }
+    ]
+  },
+  {
+    "id": "temple-of-concordia-agrigento",
+    "title": "The Temple of Concordia at Agrigento",
+    "summary": "Akragas in Sicily builds one of the best preserved Greek temples. It survived because it became a church.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -440,
+      "end": -430
+    },
+    "sequence": 1380,
+    "era": "greek-classical",
+    "region": "mediterranean",
+    "locations": [
+      {
+        "place": "agrigento",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Archaeological Area of Agrigento"
+      }
+    ],
+    "note": "Its real dedication is unknown. The name comes from an unrelated Latin inscription. It is traditionally said to have become a church in the late 6th century AD."
+  },
+  {
+    "id": "statue-of-zeus-olympia",
+    "title": "The statue of Zeus at Olympia",
+    "summary": "Phidias makes a seated Zeus of gold and ivory about 12 metres tall, one of the Seven Wonders.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -438,
+      "end": -430
+    },
+    "sequence": 1390,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "olympia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "5.11.1–9"
+      },
+      {
+        "work": "strabo",
+        "ref": "8.3.30"
+      }
+    ]
+  },
+  {
+    "id": "plague-of-athens",
+    "title": "Plague shakes faith in Athens",
+    "summary": "A plague kills perhaps a quarter of the city. Thucydides writes that prayers and oracles did no good, and that people stopped fearing the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -430,
+      "end": -426
+    },
+    "sequence": 1400,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "thucydides",
+        "ref": "2.47–54"
+      }
+    ]
+  },
+  {
+    "id": "temple-at-bassae",
+    "title": "The Temple of Apollo at Bassae",
+    "summary": "The people of Phigalia build a remote mountain temple to Apollo the Helper, said to be in thanks for relief from plague.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -429,
+      "end": -400
+    },
+    "sequence": 1410,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "bassae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "8.41.7–9"
+      },
+      {
+        "work": "unesco",
+        "ref": "Temple of Apollo Epicurius at Bassae"
+      }
+    ]
+  },
+  {
+    "id": "erechtheion-built",
+    "title": "The Erechtheion",
+    "summary": "A new temple on the Acropolis houses Athens’ oldest statue of Athena and marks where she and Poseidon competed.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -421,
+      "end": -406
+    },
+    "sequence": 1420,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "1.26.5–27.2"
+      },
+      {
+        "work": "greek-inscriptions",
+        "ref": "Erechtheion building accounts"
+      }
+    ]
+  },
+  {
+    "id": "asclepius-comes-to-athens",
+    "title": "Asclepius comes to Athens",
+    "summary": "The healing god arrives from Epidaurus and is given a sanctuary beside the Acropolis. The sick sleep there hoping for a cure in dreams.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -420,
+      "end": -419
+    },
+    "sequence": 1430,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "epidaurus",
+        "certainty": "known"
+      },
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "greek-inscriptions",
+        "ref": "Telemachos Monument"
+      }
+    ]
+  },
+  {
+    "id": "mutilation-of-the-herms",
+    "title": "The herms are smashed",
+    "summary": "On the eve of a great expedition the statues of Hermes in Athens are damaged. Alcibiades is accused of mocking the Mysteries of Eleusis.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -415,
+      "end": -415
+    },
+    "sequence": 1440,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "thucydides",
+        "ref": "6.27–29"
+      },
+      {
+        "work": "plutarch-lives",
+        "ref": "Alcibiades 18–22"
+      }
+    ]
+  },
+  {
+    "id": "bacchae-performed",
+    "title": "Euripides’ Bacchae",
+    "summary": "A last play by Euripides shows the joy and terror of the worship of Dionysus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -405,
+      "end": -405
+    },
+    "sequence": 1450,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "theatre-of-dionysus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "bacchae",
+        "ref": "1–1392"
+      }
+    ]
+  },
+  {
+    "id": "trial-of-socrates",
+    "title": "Socrates is put to death",
+    "summary": "An Athenian jury condemns the philosopher Socrates for not honouring the city’s gods and for corrupting the young.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -399,
+      "end": -399
+    },
+    "sequence": 1460,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "plato",
+        "ref": "Apology"
+      },
+      {
+        "work": "plato",
+        "ref": "Phaedo"
+      }
+    ]
+  },
+  {
+    "id": "platos-academy",
+    "title": "Plato founds the Academy",
+    "summary": "Plato teaches near a grove sacred to the hero Akademos. His ideas about God and the soul later shape Christian and Islamic thought.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -387,
+      "end": -383
+    },
+    "sequence": 1470,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "diogenes-laertius",
+        "ref": "3.7"
+      },
+      {
+        "work": "plato",
+        "ref": "Timaeus"
+      }
+    ]
+  },
+  {
+    "id": "sanctuary-of-epidaurus",
+    "title": "The healing sanctuary at Epidaurus",
+    "summary": "Epidaurus builds a temple, theatre and halls for Asclepius. Inscriptions there list the cures of those who slept in the sanctuary.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -380,
+      "end": -300
+    },
+    "sequence": 1480,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "epidaurus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "2.27"
+      },
+      {
+        "work": "greek-inscriptions",
+        "ref": "Epidaurus cure inscriptions"
+      }
+    ]
+  },
+  {
+    "id": "artemision-burns",
+    "title": "The temple of Artemis is burned",
+    "summary": "Herostratus sets fire to the temple at Ephesus to make his name famous. It is rebuilt even larger.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -356,
+      "end": -356
+    },
+    "sequence": 1490,
+    "era": "greek-classical",
+    "region": "asia-minor",
+    "locations": [
+      {
+        "place": "ephesus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "strabo",
+        "ref": "14.1.22"
+      },
+      {
+        "work": "plutarch-lives",
+        "ref": "Alexander 3"
+      }
+    ]
+  },
+  {
+    "id": "third-sacred-war",
+    "title": "The Third Sacred War",
+    "summary": "The Phocians seize Delphi and melt down its treasures to pay soldiers. Philip of Macedon defeats them and gains a voice in Greek affairs.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -356,
+      "end": -346
+    },
+    "sequence": 1500,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "diodorus",
+        "ref": "16.23–60"
+      }
+    ]
+  },
+  {
+    "id": "derveni-papyrus-written",
+    "title": "The Derveni Papyrus",
+    "summary": "A scroll explaining a poem attributed to Orpheus is burned on a funeral pyre in Macedonia. Its charred remains are Europe’s oldest surviving book.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -340,
+      "end": -320
+    },
+    "sequence": 1510,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "derveni",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "derveni-papyrus",
+        "ref": "columns 1–26"
+      }
+    ]
+  },
+  {
+    "id": "mysteries-of-samothrace",
+    "title": "The Great Gods of Samothrace",
+    "summary": "Kings and queens of Macedon and Egypt pay for grand buildings at Samothrace, where secret rites promise safety at sea.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -340,
+      "end": -260
+    },
+    "sequence": 1520,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "samothrace",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "2.51"
+      },
+      {
+        "work": "excavations",
+        "ref": "Sanctuary of the Great Gods, Samothrace"
+      }
+    ]
+  },
+  {
+    "id": "alexander-at-siwa",
+    "title": "Alexander visits the oracle at Siwa",
+    "summary": "Alexander crosses the desert to the oracle of Ammon, whom Greeks identify with Zeus, and is greeted as the god’s son.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -331,
+      "end": -331
+    },
+    "sequence": 1530,
+    "era": "greek-classical",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "siwa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "arrian",
+        "ref": "3.3–4"
+      },
+      {
+        "work": "plutarch-lives",
+        "ref": "Alexander 26–27"
+      }
+    ]
+  },
+  {
+    "id": "divine-honours-for-alexander",
+    "title": "Greek cities debate Alexander’s divinity",
+    "summary": "Greek cities discuss giving Alexander the honours of a god while he is still alive. Later kings and emperors follow.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -324,
+      "end": -323
+    },
+    "sequence": 1540,
+    "era": "greek-classical",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "arrian",
+        "ref": "7.23.2"
+      },
+      {
+        "work": "plutarch-moralia",
+        "ref": "Sayings of Spartans 219e"
+      }
+    ]
+  },
+  {
+    "id": "hellenistic-kingdoms",
+    "title": "The Hellenistic kingdoms",
+    "summary": "Alexander’s generals and their heirs rule from Greece to Central Asia. Greek gods spread and are matched with local ones.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -323,
+      "end": -30
+    },
+    "sequence": 1550,
+    "era": "greek-hellenistic",
+    "region": "world",
+    "place": "Greece, Egypt and western Asia",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "diodorus",
+        "ref": "18.1–6"
+      }
+    ]
+  },
+  {
+    "id": "cult-of-serapis",
+    "title": "Ptolemy promotes the god Serapis",
+    "summary": "Ptolemy I of Egypt promotes Serapis, who joins Egyptian Osiris and Apis with Greek gods. The god’s worship spreads around the Mediterranean.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -300,
+      "end": -280
+    },
+    "sequence": 1560,
+    "era": "greek-hellenistic",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "tacitus-histories",
+        "ref": "4.83–84"
+      },
+      {
+        "work": "plutarch-moralia",
+        "ref": "Isis and Osiris 28"
+      }
+    ]
+  },
+  {
+    "id": "euhemerus",
+    "title": "Euhemerus says the gods were once men",
+    "summary": "Euhemerus writes that the gods were ancient kings honoured after death. Christian writers later use the idea against pagan belief.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -300,
+      "end": -280
+    },
+    "sequence": 1570,
+    "era": "greek-hellenistic",
+    "region": "greece",
+    "place": "Macedonian court",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "diodorus",
+        "ref": "6.1"
+      }
+    ]
+  },
+  {
+    "id": "asclepius-brought-to-rome",
+    "title": "Asclepius is brought to Rome",
+    "summary": "During a plague Rome sends for the god of Epidaurus. A sacred snake is said to swim ashore on Tiber Island, where his temple is built.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -293,
+      "end": -291
+    },
+    "sequence": 1580,
+    "era": "greek-hellenistic",
+    "region": "italy",
+    "locations": [
+      {
+        "place": "epidaurus",
+        "certainty": "known"
+      },
+      {
+        "place": "rome-tiber-island",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "10.47"
+      },
+      {
+        "work": "ovid-metamorphoses",
+        "ref": "15.622–744"
+      }
+    ]
+  },
+  {
+    "id": "colossus-of-rhodes",
+    "title": "The Colossus of Rhodes",
+    "summary": "Rhodes sets up a giant bronze statue of the sun god Helios in thanks for surviving a siege. An earthquake fells it about 54 years later.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -292,
+      "end": -280
+    },
+    "sequence": 1590,
+    "era": "greek-hellenistic",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "rhodes",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pliny-natural-history",
+        "ref": "34.41"
+      },
+      {
+        "work": "strabo",
+        "ref": "14.2.5"
+      }
+    ],
+    "note": "Where in the city it stood is not known."
+  },
+  {
+    "id": "demetrius-hailed-as-god",
+    "title": "Athens hails a king as a god",
+    "summary": "Athens greets King Demetrius with a hymn saying that other gods are far away or do not listen, but he is present.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -291,
+      "end": -290
+    },
+    "sequence": 1600,
+    "era": "greek-hellenistic",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "plutarch-lives",
+        "ref": "Demetrius 10–13"
+      }
+    ],
+    "note": "The hymn itself is quoted by Athenaeus (6.253)."
+  },
+  {
+    "id": "gauls-attack-delphi",
+    "title": "Gauls attack Delphi",
+    "summary": "An army of Gauls reaches Delphi and is driven back. Greeks say that Apollo sent storms and rockfalls, and found a festival in thanks.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -279,
+      "end": -279
+    },
+    "sequence": 1610,
+    "era": "greek-hellenistic",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "10.22–23"
+      },
+      {
+        "work": "greek-inscriptions",
+        "ref": "Decree of Kos, 278 BC"
+      }
+    ]
+  },
+  {
+    "id": "argonautica-written",
+    "title": "Apollonius writes the Argonautica",
+    "summary": "A scholar at Alexandria retells the voyage of Jason and the Argonauts.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -270,
+      "end": -235
+    },
+    "sequence": 1620,
+    "era": "greek-hellenistic",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "apollonius-argonautica",
+        "ref": "1–4"
+      }
+    ]
+  },
+  {
+    "id": "cybele-brought-to-rome",
+    "title": "The Great Mother is brought to Rome",
+    "summary": "On the advice of the Sibylline Books, Rome brings the sacred stone of the goddess Cybele from Asia Minor.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -205,
+      "end": -204
+    },
+    "sequence": 1630,
+    "era": "greek-hellenistic",
+    "region": "italy",
+    "locations": [
+      {
+        "place": "pessinus",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "29.10–14"
+      }
+    ],
+    "note": "Livy says that the stone came from Pessinus. Other writers name Pergamon."
+  },
+  {
+    "id": "pergamon-altar",
+    "title": "The Great Altar of Pergamon",
+    "summary": "King Eumenes II builds an altar carved with the gods fighting the Giants. Some connect it with “Satan’s throne” in the Book of Revelation.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -180,
+      "end": -160
+    },
+    "sequence": 1640,
+    "era": "greek-hellenistic",
+    "region": "asia-minor",
+    "locations": [
+      {
+        "place": "pergamon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Great Altar of Pergamon"
+      },
+      {
+        "work": "bible",
+        "ref": "Revelation 2:12–13"
+      }
+    ]
+  },
+  {
+    "id": "roman-rule-of-greece",
+    "title": "Greece under Rome",
+    "summary": "Rome rules Greece and adopts its gods under Latin names. Festivals and mysteries carry on under Roman protection.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -146,
+      "end": 330
+    },
+    "sequence": 1650,
+    "era": "greek-roman",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "corinth",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "7.16"
+      },
+      {
+        "work": "strabo",
+        "ref": "8.6.23"
+      }
+    ],
+    "note": "This runs from the destruction of Corinth to the founding of Constantinople."
+  },
+  {
+    "id": "mysteries-of-andania",
+    "title": "Rules for the Mysteries of Andania",
+    "summary": "A long inscription in Messenia sets out the oaths, clothing, procession and sacrifices for a mystery festival.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -92,
+      "end": -91
+    },
+    "sequence": 1660,
+    "era": "greek-roman",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "andania",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "greek-inscriptions",
+        "ref": "Rule of the Andanian Mysteries"
+      },
+      {
+        "work": "pausanias",
+        "ref": "4.33.4–6"
+      }
+    ],
+    "note": "Some scholars date the inscription to AD 24."
+  },
+  {
+    "id": "sulla-plunders-sanctuaries",
+    "title": "Sulla plunders the sanctuaries",
+    "summary": "The Roman general Sulla takes treasure from Olympia, Epidaurus and Delphi to pay his army, then sacks Athens.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -87,
+      "end": -86
+    },
+    "sequence": 1670,
+    "era": "greek-roman",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "olympia",
+        "certainty": "known"
+      },
+      {
+        "place": "epidaurus",
+        "certainty": "known"
+      },
+      {
+        "place": "delphi",
+        "certainty": "known"
+      },
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "plutarch-lives",
+        "ref": "Sulla 12–14"
+      }
+    ]
+  },
+  {
+    "id": "nero-at-the-games",
+    "title": "Nero competes at the Greek games",
+    "summary": "Nero tours Greece, has the festivals moved to suit him and wins every prize. He declares Greece free of tax.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -66,
+      "end": 67
+    },
+    "sequence": 1680,
+    "era": "greek-roman",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "olympia",
+        "certainty": "known"
+      },
+      {
+        "place": "isthmia",
+        "certainty": "known"
+      },
+      {
+        "place": "delphi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "suetonius",
+        "ref": "Nero 22–24"
+      },
+      {
+        "work": "pausanias",
+        "ref": "10.7.1"
+      }
+    ]
+  },
+  {
+    "id": "augustus-at-eleusis",
+    "title": "Augustus is initiated at Eleusis",
+    "summary": "The first Roman emperor joins the Mysteries of Demeter. Several later emperors do the same.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -31,
+      "end": -19
+    },
+    "sequence": 1690,
+    "era": "greek-roman",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "eleusis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "51.4"
+      },
+      {
+        "work": "cassius-dio",
+        "ref": "54.9"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Augustus 93"
+      }
+    ]
+  },
+  {
+    "id": "plutarch-priest-at-delphi",
+    "title": "Plutarch serves as priest at Delphi",
+    "summary": "The writer Plutarch is a priest of Apollo for many years. He asks why the oracles are falling silent.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 95,
+      "end": 120
+    },
+    "sequence": 1700,
+    "era": "greek-roman",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "known"
+      },
+      {
+        "place": "chaeronea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "plutarch-moralia",
+        "ref": "On the Decline of Oracles"
+      },
+      {
+        "work": "plutarch-moralia",
+        "ref": "Whether an Old Man Should Engage in Public Affairs 792f"
+      }
+    ]
+  },
+  {
+    "id": "antinous-made-a-god",
+    "title": "Antinous is made a god",
+    "summary": "Hadrian’s companion Antinous drowns in the Nile. The emperor founds a city there, and his worship spreads among the Greeks.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 130,
+      "end": 130
+    },
+    "sequence": 11300,
+    "era": "greek-roman",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "antinoopolis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "8.9.7–8"
+      },
+      {
+        "work": "cassius-dio",
+        "ref": "69.11"
+      }
+    ]
+  },
+  {
+    "id": "hadrian-olympian-zeus",
+    "title": "Hadrian completes the temple of Olympian Zeus",
+    "summary": "The emperor Hadrian finishes a temple in Athens that had been begun over 600 years earlier, and founds a league of Greek cities around it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 131,
+      "end": 132
+    },
+    "sequence": 11310,
+    "era": "greek-roman",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "1.18.6–9"
+      },
+      {
+        "work": "cassius-dio",
+        "ref": "69.16"
+      }
+    ]
+  },
+  {
+    "id": "glycon-the-snake-god",
+    "title": "Glycon, a new god",
+    "summary": "Alexander of Abonoteichos presents a talking snake as Asclepius reborn. Lucian calls him a fraud, but the cult lasts for a century.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 150,
+      "end": 170
+    },
+    "sequence": 11500,
+    "era": "greek-roman",
+    "region": "asia-minor",
+    "locations": [
+      {
+        "place": "abonoteichos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "lucian",
+        "ref": "Alexander the False Prophet"
+      }
+    ]
+  },
+  {
+    "id": "pausanias-describes-greece",
+    "title": "Pausanias describes the shrines of Greece",
+    "summary": "A traveller records the temples, statues, rites and local myths of Greece. His book is our best guide to its sacred places.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 150,
+      "end": 180
+    },
+    "sequence": 11501,
+    "era": "greek-roman",
+    "region": "greece",
+    "place": "Mainland Greece",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "pausanias",
+        "ref": "1–10"
+      }
+    ]
+  },
+  {
+    "id": "eleusis-sacked-and-rebuilt",
+    "title": "Eleusis is sacked and rebuilt",
+    "summary": "Raiders from the north burn the sanctuary at Eleusis. Marcus Aurelius restores it and is initiated.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 170,
+      "end": 176
+    },
+    "sequence": 11700,
+    "era": "greek-roman",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "eleusis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "aristides-orations",
+        "ref": "22"
+      },
+      {
+        "work": "historia-augusta",
+        "ref": "Marcus 27"
+      }
+    ]
+  },
+  {
+    "id": "celsus-against-christians",
+    "title": "Celsus attacks Christianity",
+    "summary": "The philosopher Celsus defends the old gods in the first full book against the Christians known to us.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 170,
+      "end": 180
+    },
+    "sequence": 11701,
+    "era": "greek-roman",
+    "region": "world",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "contra-celsum",
+        "ref": "1–8"
+      }
+    ],
+    "note": "It survives only in the long reply written by Origen about 70 years later."
+  },
+  {
+    "id": "life-of-apollonius-written",
+    "title": "The Life of Apollonius of Tyana",
+    "summary": "Philostratus writes of a wandering wise man and miracle worker. Pagans later set him up as a rival to Jesus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 217,
+      "end": 238
+    },
+    "sequence": 12170,
+    "era": "greek-roman",
+    "region": "greece",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "philostratus-apollonius",
+        "ref": "1–8"
+      }
+    ]
+  },
+  {
+    "id": "plotinus-in-rome",
+    "title": "Plotinus teaches in Rome",
+    "summary": "Plotinus teaches that everything flows from the One. His Neoplatonism becomes the last great philosophy of pagan Greece and influences Christians and Muslims.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 244,
+      "end": 270
+    },
+    "sequence": 12440,
+    "era": "greek-roman",
+    "region": "italy",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "life-of-plotinus",
+        "ref": "3–9"
+      }
+    ]
+  },
+  {
+    "id": "goths-burn-the-artemision",
+    "title": "Goths plunder the temple of Artemis",
+    "summary": "Gothic raiders damage the great temple at Ephesus. It never regains its old glory.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 262,
+      "end": 268
+    },
+    "sequence": 12620,
+    "era": "greek-roman",
+    "region": "asia-minor",
+    "locations": [
+      {
+        "place": "ephesus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "historia-augusta",
+        "ref": "Gallienus 6"
+      }
+    ]
+  },
+  {
+    "id": "heruli-sack-athens",
+    "title": "The Heruli sack Athens",
+    "summary": "Raiders from the north burn much of Athens.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 267,
+      "end": 267
+    },
+    "sequence": 12670,
+    "era": "greek-roman",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Athenian Agora"
+      },
+      {
+        "work": "zosimus",
+        "ref": "1.39"
+      }
+    ]
+  },
+  {
+    "id": "porphyry-against-the-christians",
+    "title": "Porphyry writes Against the Christians",
+    "summary": "Porphyry, a pupil of Plotinus, uses close study of the Bible to argue against it. Christian emperors later order the book to be burned.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 270,
+      "end": 305
+    },
+    "sequence": 12700,
+    "era": "greek-roman",
+    "region": "mediterranean",
+    "place": "Possibly Sicily",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "church-history",
+        "ref": "6.19"
+      },
+      {
+        "work": "socrates-church-history",
+        "ref": "1.9"
+      }
+    ]
+  },
+  {
+    "id": "didyma-and-the-great-persecution",
+    "title": "Apollo’s oracle and the Great Persecution",
+    "summary": "Diocletian consults Apollo at Didyma before he turns on the Christians. The answer is hostile to them, and the persecution begins.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 302,
+      "end": 303
+    },
+    "sequence": 13020,
+    "era": "greek-roman",
+    "region": "asia-minor",
+    "locations": [
+      {
+        "place": "didyma",
+        "certainty": "known"
+      },
+      {
+        "place": "nicomedia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "on-the-deaths-of-the-persecutors",
+        "ref": "10–12"
+      },
+      {
+        "work": "life-of-constantine",
+        "ref": "2.50–51"
+      }
+    ]
+  },
+  {
+    "id": "constantinople-takes-the-statues",
+    "title": "Statues of the gods adorn Constantinople",
+    "summary": "Constantine strips temples of treasure and fills his new capital with famous statues, including the Serpent Column from Delphi.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 324,
+      "end": 330
+    },
+    "sequence": 13240,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "known"
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "life-of-constantine",
+        "ref": "3.54"
+      },
+      {
+        "work": "zosimus",
+        "ref": "2.31"
+      }
+    ]
+  },
+  {
+    "id": "constantius-bans-sacrifice",
+    "title": "Sacrifice is banned",
+    "summary": "Constantius II orders that sacrifices stop and temples close, on pain of death. The laws are not widely enforced.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 341,
+      "end": 356
+    },
+    "sequence": 13410,
+    "era": "greek-decline",
+    "region": "world",
+    "place": "Roman Empire",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theodosian-code",
+        "ref": "16.10.2–6"
+      }
+    ]
+  },
+  {
+    "id": "julian-restores-the-gods",
+    "title": "Julian restores the old gods",
+    "summary": "The emperor Julian, raised a Christian, reopens the temples, takes part in sacrifices and tries to organise a pagan priesthood.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 361,
+      "end": 363
+    },
+    "sequence": 13610,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      },
+      {
+        "place": "pessinus",
+        "certainty": "known"
+      },
+      {
+        "place": "antioch",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "ammianus",
+        "ref": "22.5"
+      },
+      {
+        "work": "ammianus",
+        "ref": "22.12"
+      },
+      {
+        "work": "julian-works",
+        "ref": "Letters to Arsacius and Theodorus"
+      }
+    ],
+    "note": "Christians called him the Apostate."
+  },
+  {
+    "id": "last-oracle-of-delphi",
+    "title": "The last oracle of Delphi",
+    "summary": "A later story says that Julian sent to restore Delphi and was told that Apollo’s hall had fallen and the speaking water was silent.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 362,
+      "end": 362
+    },
+    "sequence": 13620,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "cedrenus",
+        "ref": "532"
+      },
+      {
+        "work": "excavations",
+        "ref": "Delphi"
+      }
+    ],
+    "note": "The reply appears only in Christian writers and is probably legend."
+  },
+  {
+    "id": "libanius-for-the-temples",
+    "title": "Libanius pleads for the temples",
+    "summary": "The orator Libanius asks Theodosius to stop monks from wrecking country temples, which he calls the soul of the countryside.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 386,
+      "end": 390
+    },
+    "sequence": 13860,
+    "era": "greek-decline",
+    "region": "syria",
+    "locations": [
+      {
+        "place": "antioch",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "libanius-orations",
+        "ref": "30"
+      }
+    ]
+  },
+  {
+    "id": "serapeum-destroyed",
+    "title": "The Serapeum of Alexandria is destroyed",
+    "summary": "After street fighting between pagans and Christians, soldiers and monks break up the statue of Serapis and wreck his temple.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 391,
+      "end": 392
+    },
+    "sequence": 13910,
+    "era": "greek-decline",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "rufinus-church-history",
+        "ref": "11.22–30"
+      },
+      {
+        "work": "socrates-church-history",
+        "ref": "5.16"
+      },
+      {
+        "work": "eunapius-lives",
+        "ref": "472"
+      }
+    ],
+    "note": "Ancient writers disagree over whether this was in 391 or 392."
+  },
+  {
+    "id": "theodosius-bans-sacrifice",
+    "title": "Theodosius bans pagan worship",
+    "summary": "Theodosius I forbids sacrifice, closes the temples and finally outlaws even offerings to household gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 391,
+      "end": 392
+    },
+    "sequence": 13911,
+    "era": "greek-decline",
+    "region": "world",
+    "place": "Roman Empire",
+    "traditions": [
+      "greek",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "theodosian-code",
+        "ref": "16.10.10–12"
+      }
+    ]
+  },
+  {
+    "id": "last-olympic-games",
+    "title": "The last recorded Olympic Games",
+    "summary": "The games held for Zeus for about a thousand years come to an end under the Christian emperors.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 393,
+      "end": 393
+    },
+    "sequence": 13930,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "olympia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "cedrenus",
+        "ref": "573"
+      },
+      {
+        "work": "theodosian-code",
+        "ref": "16.10.12"
+      }
+    ],
+    "note": "393 is the traditional date. Digs suggest that games went on into the reign of Theodosius II (408 to 450)."
+  },
+  {
+    "id": "alaric-at-eleusis",
+    "title": "Eleusis is destroyed",
+    "summary": "Alaric’s Goths invade Greece and wreck the sanctuary of Demeter. The Mysteries, kept for perhaps a thousand years, are over.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 395,
+      "end": 396
+    },
+    "sequence": 13950,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "eleusis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "eunapius-lives",
+        "ref": "475–476"
+      },
+      {
+        "work": "zosimus",
+        "ref": "5.5–6"
+      }
+    ]
+  },
+  {
+    "id": "marneion-of-gaza",
+    "title": "The temple of Zeus Marnas at Gaza is burned",
+    "summary": "Bishop Porphyry gets imperial soldiers to burn Gaza’s chief temple. A church is built on the site.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 402,
+      "end": 402
+    },
+    "sequence": 14020,
+    "era": "greek-decline",
+    "region": "holy-land",
+    "locations": [
+      {
+        "place": "gaza",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "life-of-porphyry",
+        "ref": "63–78"
+      }
+    ],
+    "note": "Known from a Life of the bishop whose reliability is disputed."
+  },
+  {
+    "id": "murder-of-hypatia",
+    "title": "Hypatia is murdered",
+    "summary": "A Christian mob in Alexandria kills Hypatia, a respected philosopher and mathematician, during a quarrel between the governor and the bishop.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 415,
+      "end": 415
+    },
+    "sequence": 14150,
+    "era": "greek-decline",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "socrates-church-history",
+        "ref": "7.15"
+      }
+    ]
+  },
+  {
+    "id": "temples-ordered-destroyed",
+    "title": "Remaining temples are ordered destroyed",
+    "summary": "Theodosius II orders any shrines still standing to be pulled down and marked with the sign of the cross.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 435,
+      "end": 435
+    },
+    "sequence": 14350,
+    "era": "greek-decline",
+    "region": "world",
+    "place": "Eastern Roman Empire",
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theodosian-code",
+        "ref": "16.10.25"
+      }
+    ]
+  },
+  {
+    "id": "proclus-and-athena",
+    "title": "Proclus and the last worship of Athena",
+    "summary": "Proclus leads the Athenian school and prays to the old gods in private. When Athena’s statue is taken from the Parthenon he dreams that she asks to live with him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 437,
+      "end": 485
+    },
+    "sequence": 14370,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "marinus-proclus",
+        "ref": "15"
+      },
+      {
+        "work": "marinus-proclus",
+        "ref": "29–30"
+      }
+    ]
+  },
+  {
+    "id": "statue-of-zeus-lost",
+    "title": "The statue of Zeus is lost",
+    "summary": "The great statue from Olympia is said to have been taken to Constantinople, where it burned with the palace that held it.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 475,
+      "end": 475
+    },
+    "sequence": 14750,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "cedrenus",
+        "ref": "564"
+      },
+      {
+        "work": "cedrenus",
+        "ref": "616"
+      }
+    ],
+    "note": "Another view is that it was destroyed at Olympia."
+  },
+  {
+    "id": "parthenon-becomes-church",
+    "title": "The Parthenon becomes a church",
+    "summary": "Athena’s temple is turned into a church, later dedicated to the Virgin Mary.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 480,
+      "end": 600
+    },
+    "sequence": 14800,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Parthenon"
+      }
+    ],
+    "note": "The exact date is unknown. Estimates run from the late 5th to the late 6th century."
+  },
+  {
+    "id": "academy-closed",
+    "title": "Justinian ends pagan teaching at Athens",
+    "summary": "Justinian forbids pagans to teach, and the philosophers’ school at Athens closes.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 529,
+      "end": 529
+    },
+    "sequence": 15290,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "malalas",
+        "ref": "18.47"
+      },
+      {
+        "work": "justinian-code",
+        "ref": "1.11.10"
+      }
+    ],
+    "note": "This school was the heir to Plato’s Academy in name, not an unbroken continuation of it."
+  },
+  {
+    "id": "philosophers-in-persia",
+    "title": "Seven philosophers go to Persia",
+    "summary": "Damascius and six other pagan thinkers seek shelter with King Khosrow. A peace treaty lets them come home and keep their beliefs.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 531,
+      "end": 532
+    },
+    "sequence": 15310,
+    "era": "greek-decline",
+    "region": "persia",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      },
+      {
+        "place": "ctesiphon",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "agathias",
+        "ref": "2.30–31"
+      }
+    ],
+    "note": "Agathias is the only source, and some scholars doubt parts of the story."
+  },
+  {
+    "id": "john-of-ephesus-mission",
+    "title": "A mission to the last pagans of Asia Minor",
+    "summary": "Justinian sends the monk John to the hills of Asia Minor. He claims to baptise 70,000 people and to build churches over temples.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 542,
+      "end": 542
+    },
+    "sequence": 15420,
+    "era": "greek-decline",
+    "region": "asia-minor",
+    "locations": [
+      {
+        "place": "ephesus",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "john-of-ephesus",
+        "ref": "2.44"
+      },
+      {
+        "work": "john-of-ephesus",
+        "ref": "3.36–37"
+      }
+    ]
+  },
+  {
+    "id": "syracuse-temple-becomes-cathedral",
+    "title": "Athena’s temple becomes Syracuse Cathedral",
+    "summary": "Bishop Zosimus makes the temple of Athena at Syracuse his cathedral. It is still a Catholic cathedral today.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 640,
+      "end": 660
+    },
+    "sequence": 16400,
+    "era": "greek-decline",
+    "region": "mediterranean",
+    "locations": [
+      {
+        "place": "syracuse",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Syracuse and the Rocky Necropolis of Pantalica"
+      }
+    ]
+  },
+  {
+    "id": "colossus-sold",
+    "title": "The ruins of the Colossus are sold",
+    "summary": "When an Arab fleet takes Rhodes, the fallen statue of Helios is said to be sold for scrap and carried away on hundreds of camels.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 653,
+      "end": 653
+    },
+    "sequence": 16530,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "rhodes",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "theophanes",
+        "ref": "Year of the World 6145"
+      }
+    ],
+    "note": "The story is first told by a Christian writer over 150 years later, and many historians doubt it."
+  },
+  {
+    "id": "hunayn-translates-the-greeks",
+    "title": "Greek learning in Baghdad",
+    "summary": "Hunayn ibn Ishaq, a Christian, leads the translation of Greek science and philosophy into Arabic. His version of a pagan book of dreams is reworded for believers in one God.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 830,
+      "end": 877
+    },
+    "sequence": 18300,
+    "era": "greek-afterlife",
+    "region": "mesopotamia",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "artemidorus-arabic",
+        "ref": "Books 1–3"
+      }
+    ],
+    "note": "The date of the dream book is given as 877, but Hunayn is usually said to have died in 873. Scholars disagree over whether he was its translator."
+  },
+  {
+    "id": "mani-converted",
+    "title": "The last pagans of the Mani are baptised",
+    "summary": "People of the Mani, in the far south of Greece, who were said still to worship the old gods, become Christians under Basil I.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 867,
+      "end": 886
+    },
+    "sequence": 18670,
+    "era": "greek-decline",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "taygetus",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "de-administrando",
+        "ref": "50"
+      }
+    ]
+  },
+  {
+    "id": "crusaders-melt-the-statues",
+    "title": "Crusaders melt down the statues of the gods",
+    "summary": "After the Fourth Crusade takes Constantinople, soldiers melt ancient bronzes for coins, among them a huge Hera and the Heracles of Lysippus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1204,
+      "end": 1204
+    },
+    "sequence": 22040,
+    "era": "greek-afterlife",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "choniates",
+        "ref": "On the Statues"
+      }
+    ]
+  },
+  {
+    "id": "parthenon-catholic-cathedral",
+    "title": "The Parthenon becomes a Catholic cathedral",
+    "summary": "Crusaders take Athens, and the Greek archbishop leaves. A French priest, Berard, becomes Catholic archbishop in the old temple of Athena.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1205,
+      "end": 1206
+    },
+    "sequence": 22050,
+    "era": "greek-afterlife",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "innocent-letters",
+        "ref": "Letter to Berard of Athens, 1209"
+      }
+    ]
+  },
+  {
+    "id": "plethon-in-florence",
+    "title": "Plethon brings Plato to Florence",
+    "summary": "The Greek philosopher Plethon attends the council to reunite the Catholic and Orthodox Churches. His talks on Plato excite Italian scholars.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1439,
+      "end": 1439
+    },
+    "sequence": 24390,
+    "era": "greek-afterlife",
+    "region": "italy",
+    "locations": [
+      {
+        "place": "florence",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "ficino-plotinus",
+        "ref": "Preface"
+      },
+      {
+        "work": "syropoulos",
+        "ref": "Memoirs"
+      }
+    ]
+  },
+  {
+    "id": "parthenon-becomes-mosque",
+    "title": "The Parthenon becomes a mosque",
+    "summary": "After the Ottoman conquest of Athens the old temple and church is turned into a mosque, with a minaret.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1458,
+      "end": 1500
+    },
+    "sequence": 24580,
+    "era": "greek-afterlife",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Parthenon"
+      }
+    ],
+    "note": "It happened some time before the end of the 15th century."
+  },
+  {
+    "id": "plethons-laws-burned",
+    "title": "Plethon’s book of the gods is burned",
+    "summary": "After Plethon’s death the patriarch Gennadios finds that his secret Book of Laws calls for a return to Zeus and the old gods, and burns it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1460,
+      "end": 1460
+    },
+    "sequence": 24600,
+    "era": "greek-afterlife",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "scholarios",
+        "ref": "Letter to the Exarch Joseph"
+      },
+      {
+        "work": "plethon-laws",
+        "ref": "surviving chapters"
+      }
+    ]
+  },
+  {
+    "id": "birth-of-venus-painted",
+    "title": "Botticelli paints The Birth of Venus",
+    "summary": "The old gods return as art. Botticelli paints Venus, the Roman Aphrodite, coming ashore from the sea.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1484,
+      "end": 1486
+    },
+    "sequence": 24840,
+    "era": "greek-afterlife",
+    "region": "italy",
+    "locations": [
+      {
+        "place": "florence",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "botticelli-venus",
+        "ref": "Room of Botticelli"
+      }
+    ]
+  },
+  {
+    "id": "parthenon-explodes",
+    "title": "The Parthenon is blown up",
+    "summary": "A Venetian shell hits the gunpowder that the Ottomans had stored in the Parthenon, and the building is torn open.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1687,
+      "end": 1687
+    },
+    "sequence": 26870,
+    "era": "greek-afterlife",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "evelyn-parthenon",
+        "ref": "26 September 1687"
+      }
+    ]
+  },
+  {
+    "id": "modern-olympic-games",
+    "title": "The Olympic Games are revived",
+    "summary": "Athens hosts the first modern Olympics, about 1,500 years after the ancient festival of Zeus ended.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1896,
+      "end": 1896
+    },
+    "sequence": 28960,
+    "era": "greek-afterlife",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "olympic-report",
+        "ref": "Opening ceremony, 6 April 1896"
+      }
+    ]
+  },
+  {
+    "id": "hellenic-religion-recognised",
+    "title": "Greece recognises the worship of the old gods",
+    "summary": "Greece accepts modern followers of the ancient gods as a “known religion”, which lets them open places of worship and hold weddings.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2017,
+      "end": 2017
+    },
+    "sequence": 30170,
+    "era": "greek-afterlife",
+    "region": "greece",
+    "locations": [
+      {
+        "place": "athens",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "greek"
+    ],
+    "sources": [
+      {
+        "work": "greek-law-4301",
+        "ref": "2017"
+      }
+    ],
+    "note": "This is a modern revival. It does not descend directly from the ancient cults."
+  }
+]

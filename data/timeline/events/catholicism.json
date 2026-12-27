@@ -3699,7 +3699,8 @@
     ],
     "route": true,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "greek"
     ],
     "sources": [
       {
@@ -3884,7 +3885,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "greek"
     ],
     "sources": [
       {
@@ -6278,7 +6280,8 @@
     ],
     "route": true,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "greek"
     ],
     "sources": [
       {
@@ -6406,7 +6409,8 @@
     ],
     "route": true,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "greek"
     ],
     "sources": [
       {
@@ -7590,7 +7594,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "greek"
     ],
     "sources": [
       {
@@ -7894,7 +7899,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "greek"
     ],
     "sources": [
       {
@@ -8605,7 +8611,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "norse"
     ],
     "sources": [
       {
@@ -9163,7 +9170,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "norse"
     ],
     "sources": [
       {
@@ -9890,7 +9898,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "norse"
     ],
     "sources": [
       {
@@ -9933,7 +9942,8 @@
     ],
     "route": true,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "norse"
     ],
     "sources": [
       {
@@ -10359,7 +10369,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "norse"
     ],
     "sources": [
       {

@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "event": "augustine-of-canterbury",
+      "era": "norse-migration"
+    },
+    {
+      "event": "baptism-of-vladimir",
+      "era": "norse-conversion"
+    },
+    {
+      "event": "archdiocese-of-lund",
+      "era": "norse-conversion"
+    },
+    {
+      "event": "norwegian-crusade",
+      "era": "norse-conversion"
+    },
+    {
+      "event": "archdiocese-of-nidaros",
+      "era": "norse-afterlife"
+    }
+  ]
+}

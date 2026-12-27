@@ -17,6 +17,14 @@
   --tone: light-dark(#a3153c, #f07f98);
 }
 
+[data-tradition="greek"] {
+  --tone: light-dark(#7a5a00, #d9b24a);
+}
+
+[data-tradition="norse"] {
+  --tone: light-dark(#0f6673, #5cc0cf);
+}
+
 /* One colour per followed person. They stay apart for colour-blind readers, on land and sea. */
 [data-person="0"] {
   --tone: light-dark(#1f5fd0, #338ced);
