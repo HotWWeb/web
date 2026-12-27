@@ -147,6 +147,44 @@
     {
       "event": "ambedkar-conversion",
       "era": "india-british"
+    },
+    {
+      "event": "hymn-of-creation",
+      "era": "india-first-cities",
+      "sequence": 1
+    },
+    {
+      "event": "shankara-advaita",
+      "era": "india-gupta"
+    },
+    {
+      "event": "ramanuja",
+      "era": "india-regional"
+    },
+    {
+      "event": "chaitanya",
+      "era": "india-sultans",
+      "sequence": 25101
+    },
+    {
+      "event": "ramcharitmanas",
+      "era": "india-mughal"
+    },
+    {
+      "event": "temples-destroyed-1669",
+      "era": "india-mughal"
+    },
+    {
+      "event": "ganesh-festival",
+      "era": "india-british"
+    },
+    {
+      "event": "hindutva",
+      "era": "india-british"
+    },
+    {
+      "event": "mahad-satyagraha",
+      "era": "india-british"
     }
   ],
   "people": [

@@ -283,5 +283,30 @@
     "id": "india-modern",
     "name": "Reformers and modern leaders",
     "tradition": "india"
+  },
+  {
+    "id": "hinduism-epics",
+    "name": "Gods and heroes of the epics",
+    "tradition": "hinduism"
+  },
+  {
+    "id": "hinduism-teachers",
+    "name": "Philosophers and founders",
+    "tradition": "hinduism"
+  },
+  {
+    "id": "hinduism-poets",
+    "name": "Poet saints",
+    "tradition": "hinduism"
+  },
+  {
+    "id": "hinduism-beyond",
+    "name": "Envoys, and Hindus in Southeast Asia",
+    "tradition": "hinduism"
+  },
+  {
+    "id": "hinduism-modern",
+    "name": "Reformers and modern teachers",
+    "tradition": "hinduism"
   }
 ]

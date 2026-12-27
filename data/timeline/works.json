@@ -4608,5 +4608,460 @@
     "id": "sikh-gurdwaras-act",
     "name": "Sikh Gurdwaras Act (1925)",
     "kind": "state record"
+  },
+  {
+    "id": "vishnu-purana",
+    "name": "Vishnu Purana",
+    "kind": "scripture"
+  },
+  {
+    "id": "bhagavata-purana",
+    "name": "Bhagavata Purana",
+    "kind": "scripture"
+  },
+  {
+    "id": "shiva-purana",
+    "name": "Shiva Purana",
+    "kind": "scripture"
+  },
+  {
+    "id": "garuda-purana",
+    "name": "Garuda Purana",
+    "kind": "scripture"
+  },
+  {
+    "id": "harivamsha",
+    "name": "Harivamsha",
+    "kind": "scripture"
+  },
+  {
+    "id": "mahabharata",
+    "name": "Mahabharata (chapters as in the critical edition)",
+    "kind": "scripture"
+  },
+  {
+    "id": "ramayana",
+    "name": "Ramayana of Valmiki (chapters as in the southern text)",
+    "kind": "scripture"
+  },
+  {
+    "id": "bhagavad-gita",
+    "name": "Bhagavad Gita",
+    "kind": "scripture"
+  },
+  {
+    "id": "devi-mahatmya",
+    "name": "Devi Mahatmya (Markandeya Purana)",
+    "kind": "scripture"
+  },
+  {
+    "id": "later-vedas",
+    "name": "Samaveda, Yajurveda and Atharvaveda",
+    "kind": "scripture"
+  },
+  {
+    "id": "chandogya",
+    "name": "Chandogya Upanishad",
+    "kind": "scripture"
+  },
+  {
+    "id": "katha-upanishad",
+    "name": "Katha Upanishad",
+    "kind": "scripture"
+  },
+  {
+    "id": "surya-siddhanta",
+    "name": "Surya Siddhanta",
+    "kind": "treatise"
+  },
+  {
+    "id": "narasimhan-2019",
+    "name": "Narasimhan and others, The Formation of Human Populations in South and Central Asia (Science, 2019)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "mitanni-treaty",
+    "name": "Treaty of Suppiluliuma I and Shattiwaza",
+    "kind": "ancient text"
+  },
+  {
+    "id": "panini-grammar",
+    "name": "Panini, Ashtadhyayi",
+    "kind": "treatise"
+  },
+  {
+    "id": "dharmasutras",
+    "name": "Dharmasutras of Apastamba, Gautama, Baudhayana and Vasishtha",
+    "kind": "scripture"
+  },
+  {
+    "id": "manusmriti",
+    "name": "Laws of Manu (Manava Dharmashastra)",
+    "kind": "scripture"
+  },
+  {
+    "id": "ayodhya-inscription",
+    "name": "Ayodhya inscription of Dhana",
+    "kind": "inscription"
+  },
+  {
+    "id": "bactrian-coins",
+    "name": "Coins of the Greek kings of Bactria and India",
+    "kind": "inscription"
+  },
+  {
+    "id": "natya-shastra",
+    "name": "Natya Shastra",
+    "kind": "treatise"
+  },
+  {
+    "id": "yoga-sutras",
+    "name": "Patanjali, Yoga Sutras",
+    "kind": "scripture"
+  },
+  {
+    "id": "samkhya-karika",
+    "name": "Ishvarakrishna, Samkhyakarika",
+    "kind": "treatise"
+  },
+  {
+    "id": "mathura-pillar",
+    "name": "Mathura pillar inscription of Chandragupta II (380)",
+    "kind": "inscription"
+  },
+  {
+    "id": "yupa-inscriptions",
+    "name": "Yupa inscriptions of Mulavarman, Kutai",
+    "kind": "inscription"
+  },
+  {
+    "id": "champa-inscriptions",
+    "name": "Inscriptions of Champa",
+    "kind": "inscription"
+  },
+  {
+    "id": "kalidasa-works",
+    "name": "Kalidasa, Shakuntala and The Birth of Kumara",
+    "kind": "literature"
+  },
+  {
+    "id": "badami-inscription",
+    "name": "Badami cave inscription of Mangalesha (578)",
+    "kind": "inscription"
+  },
+  {
+    "id": "tantras",
+    "name": "Early Shaiva Tantras (Nishvasa and others)",
+    "kind": "scripture"
+  },
+  {
+    "id": "divya-prabandham",
+    "name": "Nalayira Divya Prabandham",
+    "kind": "scripture"
+  },
+  {
+    "id": "periya-puranam",
+    "name": "Sekkizhar, Periya Puranam",
+    "kind": "later religious text"
+  },
+  {
+    "id": "kumarila-works",
+    "name": "Kumarila Bhatta, Shlokavarttika and Tantravarttika",
+    "kind": "treatise"
+  },
+  {
+    "id": "shankara-works",
+    "name": "Shankara, Commentary on the Brahma Sutras",
+    "kind": "treatise"
+  },
+  {
+    "id": "shankara-lives",
+    "name": "Madhava, Shankara Digvijaya",
+    "kind": "later religious text"
+  },
+  {
+    "id": "khmer-inscriptions",
+    "name": "Inscriptions of the Khmer kings (Sdok Kok Thom and others)",
+    "kind": "inscription"
+  },
+  {
+    "id": "java-inscriptions",
+    "name": "Inscriptions of the kingdoms of Java",
+    "kind": "inscription"
+  },
+  {
+    "id": "kakawins",
+    "name": "Old Javanese poems (Kakawin Ramayana, Arjunawiwaha and Bharatayuddha)",
+    "kind": "literature"
+  },
+  {
+    "id": "abhinavagupta-works",
+    "name": "Abhinavagupta, Tantraloka",
+    "kind": "treatise"
+  },
+  {
+    "id": "gorakhnath-works",
+    "name": "Goraksha Shataka and songs of the Nath yogis",
+    "kind": "scripture"
+  },
+  {
+    "id": "ramanuja-works",
+    "name": "Ramanuja, Shri Bhashya",
+    "kind": "treatise"
+  },
+  {
+    "id": "sri-vaishnava-lives",
+    "name": "Lives of the Sri Vaishnava teachers (Guruparampara)",
+    "kind": "later religious text"
+  },
+  {
+    "id": "gita-govinda",
+    "name": "Jayadeva, Gita Govinda",
+    "kind": "scripture"
+  },
+  {
+    "id": "madhva-works",
+    "name": "Madhva, Commentary on the Brahma Sutras",
+    "kind": "treatise"
+  },
+  {
+    "id": "madhva-vijaya",
+    "name": "Narayana Pandita, Madhva Vijaya",
+    "kind": "later religious text"
+  },
+  {
+    "id": "jnaneshwari",
+    "name": "Jnaneshwar, Jnaneshwari",
+    "kind": "scripture"
+  },
+  {
+    "id": "varkari-lives",
+    "name": "Mahipati, Bhaktavijaya",
+    "kind": "later religious text"
+  },
+  {
+    "id": "koil-olugu",
+    "name": "Koil Olugu, Chronicle of the Srirangam temple",
+    "kind": "chronicle"
+  },
+  {
+    "id": "sayana-commentary",
+    "name": "Sayana, Commentary on the Rigveda",
+    "kind": "treatise"
+  },
+  {
+    "id": "lalla-verses",
+    "name": "Verses of Lal Ded",
+    "kind": "scripture"
+  },
+  {
+    "id": "nagarakretagama",
+    "name": "Prapanca, Nagarakretagama (1365)",
+    "kind": "literature"
+  },
+  {
+    "id": "dai-viet-chronicle",
+    "name": "Complete Annals of Dai Viet",
+    "kind": "chronicle"
+  },
+  {
+    "id": "dwijendra-tattwa",
+    "name": "Dwijendra Tattwa",
+    "kind": "chronicle"
+  },
+  {
+    "id": "bhaktamal",
+    "name": "Nabhadas, Bhaktamal",
+    "kind": "later religious text"
+  },
+  {
+    "id": "ravidas-songs",
+    "name": "Songs of Ravidas",
+    "kind": "scripture"
+  },
+  {
+    "id": "chaitanya-charitamrita",
+    "name": "Krishnadasa Kaviraja, Chaitanya Charitamrita",
+    "kind": "later religious text"
+  },
+  {
+    "id": "vallabha-lives",
+    "name": "Works of Vallabha and lives of his followers (Varta)",
+    "kind": "later religious text"
+  },
+  {
+    "id": "sankardev-works",
+    "name": "Shankardev, Kirtan Ghosa, and his biographies",
+    "kind": "scripture"
+  },
+  {
+    "id": "mirabai-songs",
+    "name": "Songs of Mirabai",
+    "kind": "scripture"
+  },
+  {
+    "id": "tirumala-inscriptions",
+    "name": "Inscriptions of the Tirumala temple",
+    "kind": "inscription"
+  },
+  {
+    "id": "goa-laws",
+    "name": "Laws of Portuguese India",
+    "kind": "state record"
+  },
+  {
+    "id": "razmnama",
+    "name": "Razmnama, the Persian Mahabharata",
+    "kind": "translation"
+  },
+  {
+    "id": "vrindavan-records",
+    "name": "Inscriptions and grants of the Vrindavan temples",
+    "kind": "inscription"
+  },
+  {
+    "id": "ramcharitmanas",
+    "name": "Tulsidas, Ramcharitmanas",
+    "kind": "scripture"
+  },
+  {
+    "id": "tukaram-abhangas",
+    "name": "Tukaram, Gatha (songs)",
+    "kind": "scripture"
+  },
+  {
+    "id": "ramprasad-songs",
+    "name": "Songs of Ramprasad Sen",
+    "kind": "literature"
+  },
+  {
+    "id": "gorkha-chronicles",
+    "name": "Prithvi Narayan Shah, Dibya Upadesh",
+    "kind": "chronicle"
+  },
+  {
+    "id": "holkar-records",
+    "name": "Records of the Holkar state",
+    "kind": "state record"
+  },
+  {
+    "id": "wilkins-gita",
+    "name": "Charles Wilkins, The Bhagvat-Geeta (1785)",
+    "kind": "translation"
+  },
+  {
+    "id": "tyagaraja-songs",
+    "name": "Songs of Tyagaraja",
+    "kind": "literature"
+  },
+  {
+    "id": "vachanamrut",
+    "name": "Vachanamrut of Swaminarayan",
+    "kind": "scripture"
+  },
+  {
+    "id": "colonial-labour-records",
+    "name": "Colonial records of Indian indentured labour",
+    "kind": "state record"
+  },
+  {
+    "id": "muller-rigveda",
+    "name": "Max Müller, Rig-Veda-Sanhita (1849–1874)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "phule-works",
+    "name": "Jyotirao Phule, Collected Works",
+    "kind": "modern publication"
+  },
+  {
+    "id": "ramakrishna-gospel",
+    "name": "Mahendranath Gupta, The Gospel of Sri Ramakrishna",
+    "kind": "later religious text"
+  },
+  {
+    "id": "narayana-guru-works",
+    "name": "Narayana Guru, Collected Works",
+    "kind": "modern publication"
+  },
+  {
+    "id": "tilak-works",
+    "name": "Bal Gangadhar Tilak, Writings and speeches",
+    "kind": "modern publication"
+  },
+  {
+    "id": "ramana-talks",
+    "name": "Talks with Sri Ramana Maharshi",
+    "kind": "modern publication"
+  },
+  {
+    "id": "aurobindo-works",
+    "name": "Sri Aurobindo, Complete Works",
+    "kind": "modern publication"
+  },
+  {
+    "id": "yogananda-autobiography",
+    "name": "Yogananda, Autobiography of a Yogi (1946)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "savarkar-hindutva",
+    "name": "V. D. Savarkar, Hindutva (1923)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "krishnamacharya-works",
+    "name": "Krishnamacharya, Yoga Makaranda (1934)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "shirdi-lives",
+    "name": "Shri Sai Satcharita",
+    "kind": "later religious text"
+  },
+  {
+    "id": "india-acts",
+    "name": "Acts of the Indian Parliament",
+    "kind": "state record"
+  },
+  {
+    "id": "india-courts",
+    "name": "Judgments of the Supreme Court of India",
+    "kind": "state record"
+  },
+  {
+    "id": "prabhupada-works",
+    "name": "A. C. Bhaktivedanta Swami Prabhupada, Bhagavad-gita As It Is",
+    "kind": "modern publication"
+  },
+  {
+    "id": "maharishi-works",
+    "name": "Maharishi Mahesh Yogi, Science of Being and Art of Living (1963)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "world-press",
+    "name": "International newspapers and news agencies",
+    "kind": "modern publication"
+  },
+  {
+    "id": "nepal-parliament",
+    "name": "Proclamations of the Parliament and Constituent Assembly of Nepal",
+    "kind": "state record"
+  },
+  {
+    "id": "indonesia-records",
+    "name": "Records of the Indonesian Ministry of Religion",
+    "kind": "state record"
+  },
+  {
+    "id": "un-documents",
+    "name": "United Nations General Assembly resolutions",
+    "kind": "UN document"
+  },
+  {
+    "id": "pew-2025",
+    "name": "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020 (2025)",
+    "kind": "statistics"
   }
 ]

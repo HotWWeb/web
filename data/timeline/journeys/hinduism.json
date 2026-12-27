@@ -1,0 +1,2725 @@
+[
+  {
+    "id": "rama-into-exile",
+    "title": "Rama's years in the forest",
+    "summary": "Rama, Sita and Lakshmana leave Ayodhya and live for years among hermits, moving slowly south.",
+    "people": [
+      "rama",
+      "sita"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -5114,
+      "end": -1000
+    },
+    "sequence": 10,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "rama-exiled",
+    "stops": [
+      {
+        "place": "ayodhya",
+        "certainty": "traditional",
+        "summary": "The people weep and follow the chariot out of the city.",
+        "event": "rama-exiled",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 2, Chapters 31–46"
+          }
+        ]
+      },
+      {
+        "place": "prayagraj",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "They cross the Ganges, and the sage Bharadvaja welcomes them.",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 2, Chapters 52–55"
+          }
+        ]
+      },
+      {
+        "place": "chitrakoot",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "They build a hut on a hill. His brother Bharata begs him to come home, and takes back Rama's sandals to put on the throne.",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 2, Chapters 56–116"
+          }
+        ]
+      },
+      {
+        "place": "nashik",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "At Panchavati they are happy until Ravana carries Sita off.",
+        "event": "sita-carried-off",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 3, Chapters 14–54"
+          }
+        ]
+      }
+    ],
+    "note": "The poem sets this in an age long past and gives no year. The dates here only give the line a place on the timeline, and cover the years that modern writers have proposed. The sites are those of later tradition."
+  },
+  {
+    "id": "rama-to-lanka",
+    "title": "Rama's march to Lanka",
+    "summary": "Rama goes south to find Sita, wins allies and crosses the sea.",
+    "people": [
+      "rama"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -5100,
+      "end": -1000
+    },
+    "sequence": 20,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "rama-defeats-ravana",
+    "stops": [
+      {
+        "place": "nashik",
+        "certainty": "traditional",
+        "summary": "He finds the hut empty, and a dying vulture tells him who took her.",
+        "event": "sita-carried-off",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 3, Chapters 57–68"
+          }
+        ]
+      },
+      {
+        "place": "hampi",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "At Kishkindha he helps Sugriva to the throne of the monkeys, and meets Hanuman.",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "rameswaram",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "The monkeys build a bridge over the sea. Later tradition says that he prays to Shiva here.",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 6, Chapters 4–22"
+          }
+        ]
+      },
+      {
+        "place": "lanka",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He kills Ravana after a long battle. Sita walks through fire to prove that she was faithful.",
+        "event": "rama-defeats-ravana",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 6, Chapters 41–120"
+          }
+        ]
+      },
+      {
+        "place": "ayodhya",
+        "certainty": "traditional",
+        "summary": "They fly home in a chariot of the gods, and he is crowned.",
+        "event": "rama-returns-to-ayodhya",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 6, Chapters 121–128"
+          }
+        ]
+      }
+    ],
+    "note": "The dates only give the line a place on the timeline. Lanka is shown in Sri Lanka, as most Hindus believe. The poem does not say where it lay."
+  },
+  {
+    "id": "sita-taken-to-lanka",
+    "title": "Sita is carried to Lanka and comes home",
+    "summary": "Ravana flies with Sita across the south to his island. She refuses him and waits for Rama.",
+    "people": [
+      "sita"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -5100,
+      "end": -1000
+    },
+    "sequence": 30,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "sita-carried-off",
+    "stops": [
+      {
+        "place": "nashik",
+        "certainty": "traditional",
+        "summary": "A golden deer draws the brothers away, and Ravana comes dressed as a holy man.",
+        "event": "sita-carried-off",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 3, Chapters 42–54"
+          }
+        ]
+      },
+      {
+        "place": "hampi",
+        "certainty": "traditional",
+        "summary": "She drops her jewels to monkeys on a hill, as a sign for Rama.",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 3, Chapter 54"
+          }
+        ]
+      },
+      {
+        "place": "lanka",
+        "certainty": "traditional",
+        "summary": "She is kept in a garden, and Hanuman finds her there.",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 5, Chapters 13–40"
+          }
+        ]
+      },
+      {
+        "place": "ayodhya",
+        "certainty": "traditional",
+        "summary": "She returns with Rama as queen.",
+        "event": "rama-returns-to-ayodhya",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 6, Chapters 121–128"
+          }
+        ]
+      }
+    ],
+    "note": "The dates only give the line a place on the timeline."
+  },
+  {
+    "id": "hanuman-leaps-to-lanka",
+    "title": "Hanuman's leap",
+    "summary": "Hanuman jumps across the sea to look for Sita, and comes back with her jewel.",
+    "people": [
+      "hanuman"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -5100,
+      "end": -1000
+    },
+    "sequence": 40,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "rama-defeats-ravana",
+    "stops": [
+      {
+        "place": "hampi",
+        "certainty": "traditional",
+        "summary": "Rama gives him a ring to show to Sita.",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 4, Chapters 41–44"
+          }
+        ]
+      },
+      {
+        "place": "rameswaram",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "On the shore, his friends remind him how strong he is.",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 4, Chapters 64–67"
+          }
+        ]
+      },
+      {
+        "place": "lanka",
+        "certainty": "traditional",
+        "summary": "He finds Sita, lets himself be caught and sets fire to the city with his burning tail.",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 5, Chapters 1–55"
+          }
+        ]
+      },
+      {
+        "place": "hampi",
+        "certainty": "traditional",
+        "summary": "He brings Rama the news and the jewel.",
+        "sources": [
+          {
+            "work": "ramayana",
+            "ref": "Book 5, Chapters 57–68"
+          }
+        ]
+      }
+    ],
+    "note": "The dates only give the line a place on the timeline."
+  },
+  {
+    "id": "krishna-life",
+    "title": "The life of Krishna",
+    "summary": "Krishna grows up among cowherds, frees Mathura and leads his people to the western sea.",
+    "people": [
+      "krishna"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -3228,
+      "end": -3102
+    },
+    "sequence": 50,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "birth-of-krishna",
+    "stops": [
+      {
+        "place": "mathura",
+        "certainty": "traditional",
+        "date": {
+          "precision": "traditional",
+          "start": -3228,
+          "end": -3228
+        },
+        "summary": "He is born at midnight in a prison.",
+        "event": "birth-of-krishna",
+        "sources": [
+          {
+            "work": "bhagavata-purana",
+            "ref": "Book 10, Chapter 3"
+          }
+        ]
+      },
+      {
+        "place": "gokul",
+        "certainty": "traditional",
+        "summary": "His father carries him across the river to Nanda and Yashoda, who bring him up.",
+        "sources": [
+          {
+            "work": "bhagavata-purana",
+            "ref": "Book 10, Chapters 3–11"
+          }
+        ]
+      },
+      {
+        "place": "vrindavan",
+        "certainty": "traditional",
+        "summary": "He tends cows, dances with the cowherd women and defeats demons.",
+        "sources": [
+          {
+            "work": "bhagavata-purana",
+            "ref": "Book 10, Chapters 11–39"
+          }
+        ]
+      },
+      {
+        "place": "mathura",
+        "certainty": "traditional",
+        "summary": "He kills his uncle, the tyrant Kamsa.",
+        "sources": [
+          {
+            "work": "bhagavata-purana",
+            "ref": "Book 10, Chapters 41–45"
+          }
+        ]
+      },
+      {
+        "place": "dwarka",
+        "certainty": "traditional",
+        "summary": "He builds a city by the sea and rules there with Rukmini.",
+        "event": "krishna-at-dvaraka",
+        "sources": [
+          {
+            "work": "bhagavata-purana",
+            "ref": "Book 10, Chapters 50–54"
+          }
+        ]
+      }
+    ],
+    "note": "Dates are those of tradition."
+  },
+  {
+    "id": "pandavas-exile",
+    "title": "The Pandavas between palace and forest",
+    "summary": "The five brothers win a kingdom, lose it at dice and come back to fight for it.",
+    "people": [
+      "pandavas"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -3160,
+      "end": -3102
+    },
+    "sequence": 60,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "kurukshetra-war",
+    "stops": [
+      {
+        "place": "hastinapur",
+        "certainty": "traditional",
+        "summary": "They grow up with their cousins, who come to hate them.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "indraprastha",
+        "certainty": "traditional",
+        "summary": "They build a splendid city in the forest. Then Yudhishthira gambles everything away, even their wife Draupadi.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 1, Chapter 199 and Book 2"
+          }
+        ]
+      },
+      {
+        "place": "kamyaka",
+        "certainty": "traditional",
+        "summary": "They live in the forest for twelve years.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "virata",
+        "certainty": "traditional",
+        "summary": "They spend a thirteenth year in disguise, as cook, dance teacher and grooms at a king's court.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "kurukshetra",
+        "certainty": "traditional",
+        "summary": "They win the war, and lose nearly everyone they love.",
+        "event": "kurukshetra-war",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Books 6–10"
+          }
+        ]
+      }
+    ],
+    "note": "Dates are those of tradition. The sites are those of later tradition."
+  },
+  {
+    "id": "krishna-at-the-war",
+    "title": "Krishna goes to the great war",
+    "summary": "Krishna tries to make peace, then drives Arjuna's chariot, and dies when his own people destroy one another.",
+    "people": [
+      "krishna"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -3138,
+      "end": -3102
+    },
+    "sequence": 70,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "krishna-teaches-arjuna",
+    "stops": [
+      {
+        "place": "dwarka",
+        "certainty": "traditional",
+        "summary": "Both sides ask for his help. One takes his army, and Arjuna takes Krishna himself, unarmed.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 5, Chapter 7"
+          }
+        ]
+      },
+      {
+        "place": "hastinapur",
+        "certainty": "traditional",
+        "summary": "He goes to the Kauravas to ask for peace, and they try to seize him.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 5, Chapters 81–129"
+          }
+        ]
+      },
+      {
+        "place": "jyotisar",
+        "certainty": "traditional",
+        "summary": "He teaches Arjuna on the field of battle.",
+        "event": "krishna-teaches-arjuna",
+        "sources": [
+          {
+            "work": "bhagavad-gita",
+            "ref": "Chapters 1–18"
+          }
+        ]
+      },
+      {
+        "place": "dwarka",
+        "certainty": "traditional",
+        "summary": "After 36 years, his clan kill each other in a drunken fight.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 16, Chapters 1–4"
+          }
+        ]
+      },
+      {
+        "place": "bhalka",
+        "certainty": "traditional",
+        "summary": "A hunter takes his foot for a deer and shoots him.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 16, Chapter 5"
+          },
+          {
+            "work": "bhagavata-purana",
+            "ref": "Book 11, Chapter 30"
+          }
+        ]
+      }
+    ],
+    "note": "Dates are those of tradition."
+  },
+  {
+    "id": "pandavas-last-journey",
+    "title": "The last walk of the Pandavas",
+    "summary": "The brothers and Draupadi give up the throne and walk north towards heaven.",
+    "people": [
+      "pandavas"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -3102,
+      "end": -3065
+    },
+    "sequence": 80,
+    "traditions": [
+      "hinduism"
+    ],
+    "stops": [
+      {
+        "place": "hastinapur",
+        "certainty": "traditional",
+        "summary": "They leave the kingdom to Arjuna's grandson. A dog follows them.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 17, Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "dwarka",
+        "certainty": "traditional",
+        "summary": "They see that the sea has covered Krishna's city.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 17, Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "badrinath",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "In the high mountains they fall one by one. Yudhishthira will not enter heaven without the dog, who is the god of justice.",
+        "sources": [
+          {
+            "work": "mahabharata",
+            "ref": "Book 17, Chapters 2–3"
+          }
+        ]
+      }
+    ],
+    "note": "Dates are those of tradition."
+  },
+  {
+    "id": "heliodorus-to-vidisha",
+    "title": "A Greek envoy in central India",
+    "summary": "Heliodorus carries messages from a Greek king to an Indian one, and becomes a devotee of Vasudeva.",
+    "people": [
+      "heliodorus-envoy"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -115,
+      "end": -110
+    },
+    "sequence": 90,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "heliodorus-pillar",
+    "stops": [
+      {
+        "place": "taxila",
+        "certainty": "known",
+        "summary": "He comes from Taxila, sent by King Antialkidas.",
+        "sources": [
+          {
+            "work": "heliodorus-inscription",
+            "ref": "Whole inscription"
+          }
+        ]
+      },
+      {
+        "place": "vidisha",
+        "certainty": "known",
+        "summary": "He puts up a pillar topped by Garuda, the eagle of Vishnu.",
+        "event": "heliodorus-pillar",
+        "sources": [
+          {
+            "work": "heliodorus-inscription",
+            "ref": "Whole inscription"
+          }
+        ]
+      }
+    ],
+    "note": "Known only from his own inscription."
+  },
+  {
+    "id": "kaundinya-to-funan",
+    "title": "Kaundinya sails to the Mekong",
+    "summary": "A dream sends a Brahman across the sea to be a king.",
+    "people": [
+      "kaundinya"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1,
+      "end": 100
+    },
+    "sequence": 100,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "kaundinya-in-funan",
+    "stops": [
+      {
+        "place": "oc-eo",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He shoots an arrow through the queen's boat, marries her and rules the land.",
+        "event": "kaundinya-in-funan",
+        "sources": [
+          {
+            "work": "liangshu",
+            "ref": "Chapter 54"
+          }
+        ]
+      }
+    ],
+    "note": "A legend from Chinese histories. The oldest version was gathered by an envoy around AD 250, and it does not say which Indian port he left from."
+  },
+  {
+    "id": "appar-pilgrimage",
+    "title": "Appar walks from temple to temple",
+    "summary": "Appar leaves the Jains for Shiva and spends a long life on the road, clearing weeds from temple yards.",
+    "people": [
+      "appar"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 600,
+      "end": 660
+    },
+    "sequence": 16000,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "shaiva-poet-saints",
+    "stops": [
+      {
+        "place": "pataliputra-tamil",
+        "certainty": "traditional",
+        "summary": "He lives as a Jain monk until a pain in the stomach sends him home.",
+        "sources": [
+          {
+            "work": "periya-puranam",
+            "ref": "Life of Appar"
+          }
+        ]
+      },
+      {
+        "place": "thiruvathigai",
+        "certainty": "known",
+        "summary": "His sister gives him holy ash, he sings his first song and is healed.",
+        "sources": [
+          {
+            "work": "periya-puranam",
+            "ref": "Life of Appar"
+          },
+          {
+            "work": "tevaram",
+            "ref": "4.1"
+          }
+        ]
+      },
+      {
+        "place": "chidambaram",
+        "certainty": "known",
+        "summary": "He sings to the dancing Shiva.",
+        "sources": [
+          {
+            "work": "tevaram",
+            "ref": "Books 4–6"
+          }
+        ]
+      },
+      {
+        "place": "vedaranyam",
+        "certainty": "known",
+        "summary": "With the boy Sambandar he sings to open the locked doors of the temple.",
+        "sources": [
+          {
+            "work": "periya-puranam",
+            "ref": "Life of Appar"
+          }
+        ]
+      },
+      {
+        "place": "thiruvaiyaru",
+        "certainty": "traditional",
+        "summary": "Too old to reach Mount Kailash, he sinks into a pool, and sees Shiva's mountain here.",
+        "sources": [
+          {
+            "work": "periya-puranam",
+            "ref": "Life of Appar"
+          }
+        ]
+      }
+    ],
+    "note": "His own songs name the temples, but the story of his life was written some 500 years later. His dates are uncertain."
+  },
+  {
+    "id": "sambandar-pilgrimage",
+    "title": "Sambandar, the child who sang",
+    "summary": "Sambandar sings from the age of three and visits more than 200 temples in a short life.",
+    "people": [
+      "sambandar"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 640,
+      "end": 670
+    },
+    "sequence": 16400,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "shaiva-poet-saints",
+    "stops": [
+      {
+        "place": "sirkazhi",
+        "certainty": "known",
+        "summary": "The goddess gives the crying child a cup of milk, and he begins to sing.",
+        "sources": [
+          {
+            "work": "periya-puranam",
+            "ref": "Life of Sambandar"
+          },
+          {
+            "work": "tevaram",
+            "ref": "1.1"
+          }
+        ]
+      },
+      {
+        "place": "chidambaram",
+        "certainty": "known",
+        "summary": "He sings at the temple of the dance.",
+        "sources": [
+          {
+            "work": "tevaram",
+            "ref": "Books 1–3"
+          }
+        ]
+      },
+      {
+        "place": "vedaranyam",
+        "certainty": "known",
+        "summary": "He travels with the old Appar, whom he calls father.",
+        "sources": [
+          {
+            "work": "periya-puranam",
+            "ref": "Life of Sambandar"
+          }
+        ]
+      },
+      {
+        "place": "madurai",
+        "certainty": "known",
+        "summary": "He heals the Pandya king and wins a contest with the Jains by fire and water.",
+        "sources": [
+          {
+            "work": "periya-puranam",
+            "ref": "Life of Sambandar"
+          }
+        ]
+      }
+    ],
+    "note": "The story was written down some 500 years later. It ends with 8,000 Jains being impaled at Madurai, which most historians doubt. No Jain source knows of it."
+  },
+  {
+    "id": "shankara-across-india",
+    "title": "Shankara's victory tour",
+    "summary": "Tradition sends Shankara to every corner of India to debate and to found monasteries.",
+    "people": [
+      "shankara"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 700,
+      "end": 820
+    },
+    "sequence": 17000,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "shankara-advaita",
+    "stops": [
+      {
+        "place": "kaladi",
+        "certainty": "known",
+        "summary": "A crocodile holds him by the leg until his mother lets him become a monk.",
+        "sources": [
+          {
+            "work": "shankara-lives",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "omkareshwar",
+        "certainty": "known",
+        "summary": "He becomes a pupil of Govinda in a cave by the river Narmada.",
+        "sources": [
+          {
+            "work": "shankara-lives",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known",
+        "summary": "He tells an outcaste to move aside, and is asked: my body, or my soul?",
+        "sources": [
+          {
+            "work": "shankara-lives",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "badrinath",
+        "certainty": "known",
+        "summary": "He writes his great commentary, and founds a monastery nearby.",
+        "sources": [
+          {
+            "work": "shankara-lives",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "puri",
+        "certainty": "known",
+        "summary": "He founds the monastery of the east.",
+        "sources": [
+          {
+            "work": "shankara-lives",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "sringeri",
+        "certainty": "known",
+        "summary": "He founds the monastery of the south, by tradition the first.",
+        "sources": [
+          {
+            "work": "shankara-lives",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "dwarka",
+        "certainty": "known",
+        "summary": "He founds the monastery of the west.",
+        "sources": [
+          {
+            "work": "shankara-lives",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "kedarnath",
+        "certainty": "known",
+        "summary": "He dies in the mountains at 32.",
+        "sources": [
+          {
+            "work": "shankara-lives",
+            "ref": "Whole work"
+          }
+        ]
+      }
+    ],
+    "note": "The accounts of his life were written centuries later, most of them after 1300, and differ from one another. Kanchipuram also claims him."
+  },
+  {
+    "id": "andal-to-srirangam",
+    "title": "Andal goes to her wedding",
+    "summary": "Andal will marry no one but Vishnu, and is taken to his temple as a bride.",
+    "people": [
+      "andal"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 750,
+      "end": 900
+    },
+    "sequence": 17500,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "vaishnava-poet-saints",
+    "stops": [
+      {
+        "place": "srivilliputhur",
+        "certainty": "known",
+        "summary": "Found as a baby in a garden, she tries on the god's garland before giving it to him.",
+        "sources": [
+          {
+            "work": "divya-prabandham",
+            "ref": "Tiruppavai and Nachiyar Tirumoli"
+          },
+          {
+            "work": "sri-vaishnava-lives",
+            "ref": "Life of Andal"
+          }
+        ]
+      },
+      {
+        "place": "srirangam",
+        "certainty": "known",
+        "by": "land",
+        "summary": "She steps up to the image and is seen no more.",
+        "sources": [
+          {
+            "work": "sri-vaishnava-lives",
+            "ref": "Life of Andal"
+          }
+        ]
+      }
+    ],
+    "note": "The dates are the likely range for her poems. The story comes from later lives of the saints."
+  },
+  {
+    "id": "jayavarman-to-kulen",
+    "title": "Jayavarman II wins a kingdom",
+    "summary": "A prince comes back from \"Java\", gathers the Khmer lands and is made king of kings.",
+    "people": [
+      "jayavarman-ii"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 770,
+      "end": 802
+    },
+    "sequence": 17700,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "jayavarman-ii",
+    "stops": [
+      {
+        "place": "banteay-prei-nokor",
+        "certainty": "traditional",
+        "summary": "He makes his first capital, Indrapura, in the east of Cambodia.",
+        "sources": [
+          {
+            "work": "khmer-inscriptions",
+            "ref": "Sdok Kok Thom inscription (1053)"
+          }
+        ]
+      },
+      {
+        "place": "hariharalaya",
+        "certainty": "known",
+        "summary": "He moves to the plain beside the great lake, where he will also die.",
+        "sources": [
+          {
+            "work": "khmer-inscriptions",
+            "ref": "Sdok Kok Thom inscription (1053)"
+          }
+        ]
+      },
+      {
+        "place": "phnom-kulen",
+        "certainty": "known",
+        "summary": "A Brahman performs the rite that frees his land from \"Java\".",
+        "event": "jayavarman-ii",
+        "sources": [
+          {
+            "work": "khmer-inscriptions",
+            "ref": "Sdok Kok Thom inscription (1053)"
+          }
+        ]
+      }
+    ],
+    "note": "From an inscription of 1052. Scholars doubt that \"Java\" here means today's island, so the start is not shown."
+  },
+  {
+    "id": "ramanuja-life",
+    "title": "Ramanuja's long road",
+    "summary": "Ramanuja leaves his teacher over a single verse, leads the temple of Srirangam and goes into exile.",
+    "people": [
+      "ramanuja"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1077,
+      "end": 1137
+    },
+    "sequence": 20770,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "ramanuja",
+    "stops": [
+      {
+        "place": "sriperumbudur",
+        "certainty": "traditional",
+        "summary": "He is born here.",
+        "sources": [
+          {
+            "work": "sri-vaishnava-lives",
+            "ref": "Life of Ramanuja"
+          }
+        ]
+      },
+      {
+        "place": "kanchipuram",
+        "certainty": "known",
+        "summary": "He studies, quarrels with his teacher and serves in the temple of Vishnu.",
+        "sources": [
+          {
+            "work": "sri-vaishnava-lives",
+            "ref": "Life of Ramanuja"
+          }
+        ]
+      },
+      {
+        "place": "srirangam",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He leads the great temple and writes his works.",
+        "event": "ramanuja",
+        "sources": [
+          {
+            "work": "sri-vaishnava-lives",
+            "ref": "Life of Ramanuja"
+          }
+        ]
+      },
+      {
+        "place": "melukote",
+        "certainty": "known",
+        "by": "land",
+        "summary": "In exile he rebuilds a temple, and lets \"untouchables\" enter it on certain days.",
+        "sources": [
+          {
+            "work": "sri-vaishnava-lives",
+            "ref": "Life of Ramanuja"
+          }
+        ]
+      },
+      {
+        "place": "srirangam",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He returns and dies here.",
+        "sources": [
+          {
+            "work": "sri-vaishnava-lives",
+            "ref": "Life of Ramanuja"
+          }
+        ]
+      }
+    ],
+    "note": "Early lives of Ramanuja were written soon after him, but in many versions. The exile, by a Chola king who favoured Shiva, is told only by his followers."
+  },
+  {
+    "id": "madhva-to-badrinath",
+    "title": "Madhva walks to the Himalayas",
+    "summary": "Twice Madhva walks the length of India to meet Vyasa, the author of the Mahabharata, in the snow.",
+    "people": [
+      "madhva"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1255,
+      "end": 1317
+    },
+    "sequence": 22550,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "madhva",
+    "stops": [
+      {
+        "place": "udupi",
+        "certainty": "known",
+        "summary": "Born nearby, he becomes a monk as a boy and argues with his teacher.",
+        "sources": [
+          {
+            "work": "madhva-vijaya",
+            "ref": "Cantos 2–5"
+          }
+        ]
+      },
+      {
+        "place": "badrinath",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He goes on alone into the mountains, and says that he met Vyasa.",
+        "sources": [
+          {
+            "work": "madhva-vijaya",
+            "ref": "Cantos 6–8"
+          }
+        ]
+      },
+      {
+        "place": "udupi",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He sets up an image of Krishna, by tradition saved from a ship.",
+        "event": "madhva",
+        "sources": [
+          {
+            "work": "madhva-vijaya",
+            "ref": "Canto 9"
+          }
+        ]
+      }
+    ],
+    "note": "From the Madhva Vijaya, by the son of one of his pupils."
+  },
+  {
+    "id": "jnaneshwar-with-namdev",
+    "title": "Jnaneshwar and Namdev on pilgrimage",
+    "summary": "The two friends go from holy place to holy place, singing.",
+    "people": [
+      "jnaneshwar",
+      "namdev"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1290,
+      "end": 1296
+    },
+    "sequence": 22900,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "jnaneshwar",
+    "stops": [
+      {
+        "place": "nevasa",
+        "certainty": "known",
+        "summary": "Jnaneshwar completes his work on the Gita in 1290.",
+        "sources": [
+          {
+            "work": "jnaneshwari",
+            "ref": "Closing verses"
+          }
+        ]
+      },
+      {
+        "place": "pandharpur",
+        "certainty": "traditional",
+        "summary": "The friends set out from Vitthal's temple.",
+        "sources": [
+          {
+            "work": "varkari-lives",
+            "ref": "Lives of Jnaneshwar and Namdev"
+          }
+        ]
+      },
+      {
+        "place": "varanasi",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "They reach the city of Shiva.",
+        "sources": [
+          {
+            "work": "varkari-lives",
+            "ref": "Lives of Jnaneshwar and Namdev"
+          }
+        ]
+      },
+      {
+        "place": "pandharpur",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "They come home to Vitthal.",
+        "sources": [
+          {
+            "work": "varkari-lives",
+            "ref": "Lives of Jnaneshwar and Namdev"
+          }
+        ]
+      },
+      {
+        "place": "alandi",
+        "certainty": "known",
+        "by": "land",
+        "summary": "At about 21, Jnaneshwar has himself closed into an underground room in meditation, and never comes out.",
+        "sources": [
+          {
+            "work": "varkari-lives",
+            "ref": "Life of Jnaneshwar"
+          }
+        ]
+      }
+    ],
+    "note": "From songs under Namdev's name and later lives."
+  },
+  {
+    "id": "namdev-in-punjab",
+    "title": "Namdev in the Punjab",
+    "summary": "After his friend's death Namdev is said to spend many years in the north.",
+    "people": [
+      "namdev"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1300,
+      "end": 1350
+    },
+    "sequence": 23000,
+    "traditions": [
+      "hinduism"
+    ],
+    "stops": [
+      {
+        "place": "pandharpur",
+        "certainty": "traditional",
+        "summary": "He leaves the temple in grief.",
+        "sources": [
+          {
+            "work": "varkari-lives",
+            "ref": "Life of Namdev"
+          }
+        ]
+      },
+      {
+        "place": "ghuman",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "A village in the Punjab grows up around him. Sixty-one of his hymns are in the Sikh scripture.",
+        "sources": [
+          {
+            "work": "adi-granth",
+            "ref": "Hymns of Namdev"
+          }
+        ]
+      }
+    ],
+    "note": "Told in Sikh and local tradition. Some scholars think that there were two Namdevs."
+  },
+  {
+    "id": "kabir-to-maghar",
+    "title": "Kabir goes to die at Maghar",
+    "summary": "Whoever dies in Varanasi is said to go to heaven, and whoever dies in Maghar comes back as a donkey. Kabir chooses Maghar.",
+    "people": [
+      "kabir-poet"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1448,
+      "end": 1518
+    },
+    "sequence": 24480,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "kabir",
+    "stops": [
+      {
+        "place": "varanasi",
+        "certainty": "known",
+        "summary": "He weaves and sings here all his life.",
+        "sources": [
+          {
+            "work": "kabir-bijak",
+            "ref": "Whole collections"
+          }
+        ]
+      },
+      {
+        "place": "maghar",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "He dies here. Hindus and Muslims quarrel over his body and find only flowers. A tomb and a shrine stand side by side.",
+        "sources": [
+          {
+            "work": "kabir-bijak",
+            "ref": "Songs on Kashi and Maghar"
+          },
+          {
+            "work": "adi-granth",
+            "ref": "Hymns of Kabir"
+          }
+        ]
+      }
+    ],
+    "note": "Accounts of his death give 1448 or 1518."
+  },
+  {
+    "id": "shankardev-pilgrimage",
+    "title": "Shankardev's twelve years on the road",
+    "summary": "After the death of his wife, Shankardev goes to the holy places of India and comes home a teacher.",
+    "people": [
+      "shankardev"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1481,
+      "end": 1493
+    },
+    "sequence": 24810,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "shankardev",
+    "stops": [
+      {
+        "place": "batadrava",
+        "certainty": "known",
+        "summary": "He leaves with 17 companions.",
+        "sources": [
+          {
+            "work": "sankardev-works",
+            "ref": "Biographies"
+          }
+        ]
+      },
+      {
+        "place": "puri",
+        "certainty": "known",
+        "summary": "He stays long at the temple of Jagannath.",
+        "sources": [
+          {
+            "work": "sankardev-works",
+            "ref": "Biographies"
+          }
+        ]
+      },
+      {
+        "place": "vrindavan",
+        "certainty": "traditional",
+        "summary": "He sees the land of Krishna.",
+        "sources": [
+          {
+            "work": "sankardev-works",
+            "ref": "Biographies"
+          }
+        ]
+      },
+      {
+        "place": "batadrava",
+        "certainty": "known",
+        "summary": "He comes home, builds a prayer hall and puts on a play.",
+        "event": "shankardev",
+        "sources": [
+          {
+            "work": "sankardev-works",
+            "ref": "Biographies"
+          }
+        ]
+      }
+    ],
+    "note": "From lives written by his followers. The list of places is not the same in all of them."
+  },
+  {
+    "id": "nirartha-to-bali",
+    "title": "Nirartha crosses to Bali",
+    "summary": "As Majapahit falls, a priest takes the old faith to Bali.",
+    "people": [
+      "nirartha"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1489,
+      "end": 1550
+    },
+    "sequence": 24890,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "nirartha",
+    "stops": [
+      {
+        "place": "trowulan",
+        "certainty": "traditional",
+        "summary": "He belongs to a line of priests of Majapahit.",
+        "sources": [
+          {
+            "work": "dwijendra-tattwa",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "gelgel",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He becomes priest to the king of Bali.",
+        "sources": [
+          {
+            "work": "dwijendra-tattwa",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "uluwatu",
+        "certainty": "traditional",
+        "summary": "On a cliff above the sea he leaves his body and is joined with God.",
+        "sources": [
+          {
+            "work": "dwijendra-tattwa",
+            "ref": "Whole work"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vallabha-to-govardhan",
+    "title": "Vallabha finds the image of Krishna",
+    "summary": "Vallabha walks around India three times, and at Govardhan sets up the image that his followers still serve.",
+    "people": [
+      "vallabha"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1492,
+      "end": 1531
+    },
+    "sequence": 24920,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "vallabha",
+    "stops": [
+      {
+        "place": "champaranya",
+        "certainty": "traditional",
+        "summary": "He is born in a forest while his parents flee trouble at Varanasi.",
+        "sources": [
+          {
+            "work": "vallabha-lives",
+            "ref": "Whole works"
+          }
+        ]
+      },
+      {
+        "place": "hampi",
+        "certainty": "traditional",
+        "summary": "He wins a debate at the court of Vijayanagara.",
+        "sources": [
+          {
+            "work": "vallabha-lives",
+            "ref": "Whole works"
+          }
+        ]
+      },
+      {
+        "place": "govardhan",
+        "certainty": "known",
+        "summary": "He opens a shrine for an image of the boy Krishna holding up the hill. It was moved to Nathdwara in Rajasthan in 1672.",
+        "event": "vallabha",
+        "sources": [
+          {
+            "work": "vallabha-lives",
+            "ref": "Whole works"
+          }
+        ]
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known",
+        "summary": "At the end he walks into the Ganges.",
+        "sources": [
+          {
+            "work": "vallabha-lives",
+            "ref": "Whole works"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chaitanya-to-puri",
+    "title": "Chaitanya becomes a monk",
+    "summary": "At 24 Chaitanya leaves his mother and young wife for a life given to Krishna.",
+    "people": [
+      "chaitanya"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1510,
+      "end": 1510
+    },
+    "sequence": 25100,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "chaitanya",
+    "stops": [
+      {
+        "place": "nabadwip",
+        "certainty": "known",
+        "summary": "He leads singing crowds through the streets, against the orders of the local judge.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Adi Lila"
+          }
+        ]
+      },
+      {
+        "place": "katwa",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He takes the vows of a monk.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapters 1–3"
+          }
+        ]
+      },
+      {
+        "place": "puri",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He runs into the temple of Jagannath and faints with love.",
+        "event": "chaitanya",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapters 3–6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chaitanya-in-the-south",
+    "title": "Chaitanya's walk through the south",
+    "summary": "He walks south for two years, singing the names of Krishna.",
+    "people": [
+      "chaitanya"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1510,
+      "end": 1512
+    },
+    "sequence": 25101,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "chaitanya",
+    "stops": [
+      {
+        "place": "puri",
+        "certainty": "known",
+        "summary": "He leaves with one companion.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapter 7"
+          }
+        ]
+      },
+      {
+        "place": "rajahmundry",
+        "certainty": "known",
+        "summary": "He talks through the night about Radha's love with the governor Ramananda Raya.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapter 8"
+          }
+        ]
+      },
+      {
+        "place": "srirangam",
+        "certainty": "known",
+        "summary": "He stays through the rains.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapter 9"
+          }
+        ]
+      },
+      {
+        "place": "udupi",
+        "certainty": "traditional",
+        "summary": "He debates with the followers of Madhva.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapter 9"
+          }
+        ]
+      },
+      {
+        "place": "puri",
+        "certainty": "known",
+        "summary": "He comes back to Jagannath.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapter 10"
+          }
+        ]
+      }
+    ],
+    "note": "Our fullest source was written about a century later, using notes by people who knew him. Not all his stops are certain."
+  },
+  {
+    "id": "chaitanya-to-vrindavan",
+    "title": "Chaitanya in Krishna's own land",
+    "summary": "Chaitanya goes to Vrindavan and sends pupils there to bring it back to life.",
+    "people": [
+      "chaitanya"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1514,
+      "end": 1534
+    },
+    "sequence": 25140,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "vrindavan-temples",
+    "stops": [
+      {
+        "place": "puri",
+        "certainty": "known",
+        "summary": "He slips away through the forest, where, it is told, tigers and deer dance to his song.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapters 16–17"
+          }
+        ]
+      },
+      {
+        "place": "vrindavan",
+        "certainty": "known",
+        "summary": "He finds the places of Krishna's childhood in fields and thickets.",
+        "event": "vrindavan-temples",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapters 17–18"
+          }
+        ]
+      },
+      {
+        "place": "prayagraj",
+        "certainty": "known",
+        "summary": "He teaches Rupa Goswami for ten days.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapter 19"
+          }
+        ]
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known",
+        "summary": "He teaches Rupa's brother Sanatana, and wins over monks who follow Shankara.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Madhya Lila, Chapters 20–25"
+          }
+        ]
+      },
+      {
+        "place": "puri",
+        "certainty": "known",
+        "summary": "He lives here until his death in 1534, more and more lost in longing for Krishna.",
+        "sources": [
+          {
+            "work": "chaitanya-charitamrita",
+            "ref": "Antya Lila"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mirabai-to-dwarka",
+    "title": "Mirabai leaves the palace",
+    "summary": "Mira leaves her husband's family to live where Krishna lived.",
+    "people": [
+      "mirabai"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1516,
+      "end": 1547
+    },
+    "sequence": 25160,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "mirabai",
+    "stops": [
+      {
+        "place": "merta",
+        "certainty": "known",
+        "summary": "She grows up devoted to a small image of Krishna.",
+        "sources": [
+          {
+            "work": "bhaktamal",
+            "ref": "Verses on Mirabai"
+          }
+        ]
+      },
+      {
+        "place": "chittorgarh",
+        "certainty": "traditional",
+        "summary": "Married to a prince of Mewar, she shocks the court by dancing in the temple.",
+        "sources": [
+          {
+            "work": "bhaktamal",
+            "ref": "Verses on Mirabai"
+          }
+        ]
+      },
+      {
+        "place": "vrindavan",
+        "certainty": "traditional",
+        "summary": "A Goswami will not see a woman. She replies that she thought Krishna was the only man there.",
+        "sources": [
+          {
+            "work": "bhaktamal",
+            "ref": "Verses on Mirabai, with Priyadas's commentary"
+          }
+        ]
+      },
+      {
+        "place": "dwarka",
+        "certainty": "traditional",
+        "summary": "Called back to Mewar, she goes into the shrine and is taken into the image.",
+        "sources": [
+          {
+            "work": "bhaktamal",
+            "ref": "Verses on Mirabai, with Priyadas's commentary"
+          }
+        ]
+      }
+    ],
+    "note": "Told in lives of the saints from about 1600 on, with many differences."
+  },
+  {
+    "id": "shankardev-in-koch",
+    "title": "Shankardev's last years",
+    "summary": "Accused before the Ahom king, Shankardev moves west to the Koch kingdom.",
+    "people": [
+      "shankardev"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1540,
+      "end": 1568
+    },
+    "sequence": 25400,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "shankardev",
+    "stops": [
+      {
+        "place": "barpeta",
+        "certainty": "known",
+        "summary": "He settles near Barpeta and gathers a community.",
+        "sources": [
+          {
+            "work": "sankardev-works",
+            "ref": "Biographies"
+          }
+        ]
+      },
+      {
+        "place": "cooch-behar",
+        "certainty": "traditional",
+        "summary": "He answers his accusers before King Naranarayan, wins his favour and dies here.",
+        "sources": [
+          {
+            "work": "sankardev-works",
+            "ref": "Biographies"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tulsidas-writes",
+    "title": "Tulsidas between Ayodhya and Varanasi",
+    "summary": "Tulsidas begins the story of Rama in Rama's city and ends it in Shiva's.",
+    "people": [
+      "tulsidas"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1574,
+      "end": 1623
+    },
+    "sequence": 25740,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "ramcharitmanas",
+    "stops": [
+      {
+        "place": "ayodhya",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1574,
+          "end": 1574
+        },
+        "summary": "He starts writing on Rama's birthday.",
+        "event": "ramcharitmanas",
+        "sources": [
+          {
+            "work": "ramcharitmanas",
+            "ref": "Book 1 (Bal Kand), verse 34"
+          }
+        ]
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known",
+        "summary": "He finishes the poem and lives by the river until his death in 1623.",
+        "sources": [
+          {
+            "work": "ramcharitmanas",
+            "ref": "Book 4 (Kishkindha Kand), opening verses"
+          }
+        ]
+      }
+    ],
+    "note": "The poem gives the day and place of its beginning. The rest comes from tradition."
+  },
+  {
+    "id": "tukaram-to-pandharpur",
+    "title": "Tukaram walks to Pandharpur",
+    "summary": "Year by year, Tukaram joins the pilgrims on their way to Vitthal.",
+    "people": [
+      "tukaram"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1630,
+      "end": 1650
+    },
+    "sequence": 26300,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "tukaram",
+    "stops": [
+      {
+        "place": "dehu",
+        "certainty": "known",
+        "summary": "He loses family and goods in a famine, and turns to God on a hill above the village.",
+        "sources": [
+          {
+            "work": "tukaram-abhangas",
+            "ref": "Whole collection"
+          }
+        ]
+      },
+      {
+        "place": "pandharpur",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He stands before the dark image and cannot look away.",
+        "sources": [
+          {
+            "work": "tukaram-abhangas",
+            "ref": "Songs of the pilgrimage"
+          }
+        ]
+      },
+      {
+        "place": "dehu",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He vanishes in 1650. His followers say that Vishnu's chariot took him to heaven.",
+        "event": "tukaram",
+        "sources": [
+          {
+            "work": "varkari-lives",
+            "ref": "Life of Tukaram"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "swaminarayan-walk",
+    "title": "A boy walks around India",
+    "summary": "At eleven he leaves home alone, and walks for seven years, asking each teacher five questions about God.",
+    "people": [
+      "swaminarayan"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1792,
+      "end": 1801
+    },
+    "sequence": 27920,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "swaminarayan",
+    "stops": [
+      {
+        "place": "chhapaiya",
+        "certainty": "known",
+        "summary": "He goes after the death of his parents.",
+        "sources": [
+          {
+            "work": "vachanamrut",
+            "ref": "Accounts of his early life"
+          }
+        ]
+      },
+      {
+        "place": "badrinath",
+        "certainty": "traditional",
+        "summary": "He visits the shrines of the Himalayas.",
+        "sources": [
+          {
+            "work": "vachanamrut",
+            "ref": "Accounts of his early life"
+          }
+        ]
+      },
+      {
+        "place": "puri",
+        "certainty": "traditional",
+        "summary": "He stays at Jagannath's temple.",
+        "sources": [
+          {
+            "work": "vachanamrut",
+            "ref": "Accounts of his early life"
+          }
+        ]
+      },
+      {
+        "place": "rameswaram",
+        "certainty": "traditional",
+        "summary": "He reaches the far south.",
+        "sources": [
+          {
+            "work": "vachanamrut",
+            "ref": "Accounts of his early life"
+          }
+        ]
+      },
+      {
+        "place": "loj",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1799,
+          "end": 1801
+        },
+        "summary": "In Gujarat he meets the followers of Ramanand Swami, who soon makes him their leader.",
+        "event": "swaminarayan",
+        "sources": [
+          {
+            "work": "vachanamrut",
+            "ref": "Accounts of his early life"
+          }
+        ]
+      }
+    ],
+    "note": "From writings by his followers. Only a few of his stops are shown."
+  },
+  {
+    "id": "ramakrishna-life",
+    "title": "Ramakrishna at the Kali temple",
+    "summary": "A boy from a village becomes the holy man whom all Kolkata comes to see.",
+    "people": [
+      "ramakrishna"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1852,
+      "end": 1886
+    },
+    "sequence": 28520,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "ramakrishna",
+    "stops": [
+      {
+        "place": "kamarpukur",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1852,
+          "end": 1852
+        },
+        "summary": "He leaves his village to help his brother in the city.",
+        "sources": [
+          {
+            "work": "ramakrishna-gospel",
+            "ref": "Introduction"
+          }
+        ]
+      },
+      {
+        "place": "dakshineswar",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1855,
+          "end": 1885
+        },
+        "summary": "He serves Kali, and sees her in everything, in people, animals and stones.",
+        "event": "ramakrishna",
+        "sources": [
+          {
+            "work": "ramakrishna-gospel",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "cossipore",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1885,
+          "end": 1886
+        },
+        "summary": "Ill with throat cancer, he gives his young pupils ochre robes and dies here.",
+        "sources": [
+          {
+            "work": "ramakrishna-gospel",
+            "ref": "Last chapters"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dayananda-preaches",
+    "title": "Dayananda against the idols",
+    "summary": "Taught by a blind master to clear away false beliefs, Dayananda debates all over north India.",
+    "people": [
+      "dayananda"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1860,
+      "end": 1883
+    },
+    "sequence": 28600,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "arya-samaj",
+    "stops": [
+      {
+        "place": "mathura",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1860,
+          "end": 1863
+        },
+        "summary": "He studies with the blind scholar Virajananda.",
+        "sources": [
+          {
+            "work": "satyarth-prakash",
+            "ref": "Autobiographical notes"
+          }
+        ]
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1869,
+          "end": 1869
+        },
+        "summary": "He debates with the city's scholars: do the Vedas allow the worship of images? Both sides claim to have won.",
+        "sources": [
+          {
+            "work": "satyarth-prakash",
+            "ref": "Autobiographical notes"
+          }
+        ]
+      },
+      {
+        "place": "mumbai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1875,
+          "end": 1875
+        },
+        "summary": "He founds the Arya Samaj.",
+        "event": "arya-samaj",
+        "sources": [
+          {
+            "work": "satyarth-prakash",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "lahore",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1877,
+          "end": 1877
+        },
+        "summary": "His society grows fastest in the Punjab.",
+        "sources": [
+          {
+            "work": "satyarth-prakash",
+            "ref": "Autobiographical notes"
+          }
+        ]
+      },
+      {
+        "place": "ajmer",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1883,
+          "end": 1883
+        },
+        "summary": "He dies after an illness. Many believe that he was poisoned.",
+        "sources": [
+          {
+            "work": "satyarth-prakash",
+            "ref": "Accounts of his death"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aurobindo-to-puducherry",
+    "title": "Aurobindo from England to Puducherry",
+    "summary": "Sent to England at seven to be made an Englishman, Aurobindo comes back a rebel.",
+    "people": [
+      "aurobindo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1879,
+      "end": 1950
+    },
+    "sequence": 28790,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "aurobindo",
+    "stops": [
+      {
+        "place": "london",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1879,
+          "end": 1893
+        },
+        "summary": "He studies in Manchester, London and Cambridge.",
+        "sources": [
+          {
+            "work": "aurobindo-works",
+            "ref": "Autobiographical Notes"
+          }
+        ]
+      },
+      {
+        "place": "vadodara",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1893,
+          "end": 1906
+        },
+        "summary": "He teaches at a college, learns Sanskrit and starts yoga.",
+        "sources": [
+          {
+            "work": "aurobindo-works",
+            "ref": "Autobiographical Notes"
+          }
+        ]
+      },
+      {
+        "place": "kolkata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1906,
+          "end": 1910
+        },
+        "summary": "He leads the call for full independence, and spends a year in jail, where he feels Krishna near him.",
+        "sources": [
+          {
+            "work": "aurobindo-works",
+            "ref": "Autobiographical Notes"
+          }
+        ]
+      },
+      {
+        "place": "puducherry",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1910,
+          "end": 1950
+        },
+        "summary": "He lives here until his death.",
+        "event": "aurobindo",
+        "sources": [
+          {
+            "work": "aurobindo-works",
+            "ref": "The Life Divine"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "narayana-guru-consecrates",
+    "title": "Narayana Guru builds new temples",
+    "summary": "Narayana Guru opens more than 40 temples, and in the later ones puts a lamp or a mirror in place of a god.",
+    "people": [
+      "narayana-guru"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1888,
+      "end": 1928
+    },
+    "sequence": 28880,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "narayana-guru",
+    "stops": [
+      {
+        "place": "aruvippuram",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1888,
+          "end": 1888
+        },
+        "summary": "He takes a stone from the river and sets it up as Shiva.",
+        "event": "narayana-guru",
+        "sources": [
+          {
+            "work": "narayana-guru-works",
+            "ref": "Aruvippuram inscription"
+          }
+        ]
+      },
+      {
+        "place": "sivagiri",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1904,
+          "end": 1928
+        },
+        "summary": "He settles on this hill, opens schools and dies here.",
+        "sources": [
+          {
+            "work": "narayana-guru-works",
+            "ref": "Whole works"
+          }
+        ]
+      },
+      {
+        "place": "aluva",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1924,
+          "end": 1924
+        },
+        "summary": "He calls a meeting of all religions, \"to know and to let know, not to argue and win\".",
+        "sources": [
+          {
+            "work": "narayana-guru-works",
+            "ref": "Aluva conference"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ramana-to-arunachala",
+    "title": "Ramana runs away to the holy hill",
+    "summary": "A schoolboy takes a train to Arunachala and stays for 54 years.",
+    "people": [
+      "ramana"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1896,
+      "end": 1950
+    },
+    "sequence": 28960,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "ramana-maharshi",
+    "stops": [
+      {
+        "place": "madurai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1896,
+          "end": 1896
+        },
+        "summary": "He lies down, imagines his own death and loses all fear.",
+        "sources": [
+          {
+            "work": "ramana-talks",
+            "ref": "Accounts of his youth"
+          }
+        ]
+      },
+      {
+        "place": "tiruvannamalai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1896,
+          "end": 1950
+        },
+        "summary": "He throws away his money, and sits so still in the temple that insects eat his skin.",
+        "event": "ramana-maharshi",
+        "sources": [
+          {
+            "work": "ramana-talks",
+            "ref": "Whole work"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yogananda-to-america",
+    "title": "Yogananda's mission to America",
+    "summary": "Yogananda speaks to full halls from coast to coast, and visits India once more.",
+    "people": [
+      "yogananda"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1920,
+      "end": 1936
+    },
+    "sequence": 29200,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "yogananda",
+    "stops": [
+      {
+        "place": "kolkata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1920,
+          "end": 1920
+        },
+        "summary": "His teacher tells him: \"All doors are open for you.\"",
+        "sources": [
+          {
+            "work": "yogananda-autobiography",
+            "ref": "Chapter 37"
+          }
+        ]
+      },
+      {
+        "place": "boston",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1920,
+          "end": 1920
+        },
+        "summary": "He speaks at a congress of religious liberals.",
+        "event": "yogananda",
+        "sources": [
+          {
+            "work": "yogananda-autobiography",
+            "ref": "Chapter 37"
+          }
+        ]
+      },
+      {
+        "place": "los-angeles",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1925,
+          "end": 1935
+        },
+        "summary": "He opens a centre on Mount Washington.",
+        "sources": [
+          {
+            "work": "yogananda-autobiography",
+            "ref": "Chapter 37"
+          }
+        ]
+      },
+      {
+        "place": "ranchi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1935,
+          "end": 1936
+        },
+        "summary": "He goes back to India and to the school that he founded here.",
+        "sources": [
+          {
+            "work": "yogananda-autobiography",
+            "ref": "Chapter 40"
+          }
+        ]
+      },
+      {
+        "place": "los-angeles",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1936,
+          "end": 1936
+        },
+        "summary": "He comes home to California, where he dies in 1952.",
+        "sources": [
+          {
+            "work": "yogananda-autobiography",
+            "ref": "Chapter 47"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maharishi-around-the-world",
+    "title": "Maharishi teaches the world to meditate",
+    "summary": "Maharishi leaves the mountains to teach a simple way of meditation to anyone.",
+    "people": [
+      "maharishi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1958,
+      "end": 1968
+    },
+    "sequence": 29580,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "beatles-in-rishikesh",
+    "stops": [
+      {
+        "place": "chennai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1958,
+          "end": 1958
+        },
+        "summary": "He starts a movement for the \"spiritual regeneration\" of the world.",
+        "sources": [
+          {
+            "work": "maharishi-works",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "los-angeles",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1959,
+          "end": 1959
+        },
+        "summary": "He finds his first students in California.",
+        "sources": [
+          {
+            "work": "maharishi-works",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "rishikesh",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1968,
+          "end": 1968
+        },
+        "summary": "The Beatles come to his ashram by the Ganges and write dozens of songs.",
+        "event": "beatles-in-rishikesh",
+        "sources": [
+          {
+            "work": "world-press",
+            "ref": "Reports of February and March 1968"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "prabhupada-to-new-york",
+    "title": "An old monk sails to New York",
+    "summary": "Prabhupada crosses the ocean on a cargo ship, and in his last twelve years goes around the world 14 times.",
+    "people": [
+      "prabhupada"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1965,
+      "end": 1977
+    },
+    "sequence": 29650,
+    "traditions": [
+      "hinduism"
+    ],
+    "event": "hare-krishna",
+    "stops": [
+      {
+        "place": "kolkata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1965,
+          "end": 1965
+        },
+        "summary": "He sails on the Jaladuta and has two heart attacks on the way.",
+        "sources": [
+          {
+            "work": "prabhupada-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "boston",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1965,
+          "end": 1965
+        },
+        "summary": "He writes a poem on the pier: \"I do not know why You have brought me here.\"",
+        "sources": [
+          {
+            "work": "prabhupada-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "new-york-lower-east-side",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1965,
+          "end": 1967
+        },
+        "summary": "He sings under a tree in a park, and young people join in.",
+        "event": "hare-krishna",
+        "sources": [
+          {
+            "work": "prabhupada-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "san-francisco",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1967,
+          "end": 1967
+        },
+        "summary": "He opens a temple among the hippies and holds the first chariot festival in the West.",
+        "sources": [
+          {
+            "work": "prabhupada-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1969,
+          "end": 1969
+        },
+        "summary": "George Harrison of the Beatles helps his followers record the Hare Krishna chant.",
+        "sources": [
+          {
+            "work": "prabhupada-works",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "vrindavan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1977,
+          "end": 1977
+        },
+        "summary": "He comes back to Krishna's land to die.",
+        "sources": [
+          {
+            "work": "prabhupada-works",
+            "ref": "Letters"
+          }
+        ]
+      }
+    ],
+    "note": "Only a few stops are shown."
+  }
+]

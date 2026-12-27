@@ -2467,7 +2467,8 @@
     "group": "india-teachers",
     "sequence": 7030,
     "traditions": [
-      "india"
+      "india",
+      "hinduism"
     ],
     "summary": "Minister and poet who founded the Lingayat movement against caste."
   },
@@ -2567,7 +2568,8 @@
     "group": "india-modern",
     "sequence": 7130,
     "traditions": [
-      "india"
+      "india",
+      "hinduism"
     ],
     "summary": "Reformer who founded the Brahmo Samaj and fought the burning of widows."
   },
@@ -2577,7 +2579,8 @@
     "group": "india-modern",
     "sequence": 7140,
     "traditions": [
-      "india"
+      "india",
+      "hinduism"
     ],
     "summary": "Monk who brought Hindu thought to the West."
   },
@@ -2587,8 +2590,339 @@
     "group": "india-modern",
     "sequence": 7150,
     "traditions": [
-      "india"
+      "india",
+      "hinduism"
     ],
     "summary": "Leader of the struggle for independence through non-violence."
+  },
+  {
+    "id": "rama",
+    "name": "Rama",
+    "group": "hinduism-epics",
+    "sequence": 8010,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Prince of Ayodhya and descent of Vishnu, hero of the Ramayana."
+  },
+  {
+    "id": "sita",
+    "name": "Sita",
+    "group": "hinduism-epics",
+    "sequence": 8020,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Wife of Rama, honoured as a form of the goddess Lakshmi."
+  },
+  {
+    "id": "hanuman",
+    "name": "Hanuman",
+    "group": "hinduism-epics",
+    "sequence": 8030,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Monkey hero and son of the wind, the model of a devoted servant of Rama."
+  },
+  {
+    "id": "krishna",
+    "name": "Krishna",
+    "group": "hinduism-epics",
+    "sequence": 8040,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Cowherd, prince and teacher, worshipped as a descent of Vishnu or as God himself."
+  },
+  {
+    "id": "pandavas",
+    "name": "The Pandavas",
+    "group": "hinduism-epics",
+    "sequence": 8050,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Five brothers, Arjuna among them, who with their wife Draupadi stand at the centre of the Mahabharata."
+  },
+  {
+    "id": "shankara",
+    "name": "Shankara",
+    "group": "hinduism-teachers",
+    "sequence": 8060,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Philosopher of Advaita, who taught that the self and brahman are one."
+  },
+  {
+    "id": "ramanuja",
+    "name": "Ramanuja",
+    "group": "hinduism-teachers",
+    "sequence": 8070,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Philosopher who taught loving surrender to Vishnu."
+  },
+  {
+    "id": "madhva",
+    "name": "Madhva",
+    "group": "hinduism-teachers",
+    "sequence": 8080,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Philosopher who taught that God and souls are always distinct."
+  },
+  {
+    "id": "vallabha",
+    "name": "Vallabha",
+    "group": "hinduism-teachers",
+    "sequence": 8090,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Founder of the Pushtimarg, the way of Krishna's grace."
+  },
+  {
+    "id": "appar",
+    "name": "Appar",
+    "group": "hinduism-poets",
+    "sequence": 8100,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Tamil poet saint of Shiva who had been a Jain monk."
+  },
+  {
+    "id": "sambandar",
+    "name": "Sambandar",
+    "group": "hinduism-poets",
+    "sequence": 8110,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Child poet of Shiva, said to have won the king of Madurai from the Jains."
+  },
+  {
+    "id": "andal",
+    "name": "Andal",
+    "group": "hinduism-poets",
+    "sequence": 8120,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "The only woman among the Alvars, who longed to marry Vishnu."
+  },
+  {
+    "id": "namdev",
+    "name": "Namdev",
+    "group": "hinduism-poets",
+    "sequence": 8130,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Tailor and singer of Vitthal, whose hymns are also in the Sikh scripture."
+  },
+  {
+    "id": "jnaneshwar",
+    "name": "Jnaneshwar",
+    "group": "hinduism-poets",
+    "sequence": 8140,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Young poet who opened the Bhagavad Gita to speakers of Marathi."
+  },
+  {
+    "id": "kabir-poet",
+    "name": "Kabir",
+    "group": "hinduism-poets",
+    "sequence": 8150,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Weaver of Varanasi who sang of a God beyond temple and mosque."
+  },
+  {
+    "id": "shankardev",
+    "name": "Shankardev",
+    "group": "hinduism-poets",
+    "sequence": 8160,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Poet, playwright and reformer who shaped the religion of Assam."
+  },
+  {
+    "id": "chaitanya",
+    "name": "Chaitanya",
+    "group": "hinduism-poets",
+    "sequence": 8170,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Ecstatic devotee of Krishna, honoured by his followers as Krishna himself."
+  },
+  {
+    "id": "mirabai",
+    "name": "Mirabai",
+    "group": "hinduism-poets",
+    "sequence": 8180,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Rajput princess and poet devoted to Krishna."
+  },
+  {
+    "id": "tulsidas",
+    "name": "Tulsidas",
+    "group": "hinduism-poets",
+    "sequence": 8190,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Poet of the Ramcharitmanas, the story of Rama in Awadhi."
+  },
+  {
+    "id": "tukaram",
+    "name": "Tukaram",
+    "group": "hinduism-poets",
+    "sequence": 8200,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Marathi poet and grocer, devoted to Vitthal."
+  },
+  {
+    "id": "heliodorus-envoy",
+    "name": "Heliodorus",
+    "group": "hinduism-beyond",
+    "sequence": 8210,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Greek envoy who set up a pillar to Vasudeva in central India."
+  },
+  {
+    "id": "kaundinya",
+    "name": "Kaundinya",
+    "group": "hinduism-beyond",
+    "sequence": 8220,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Brahman of legend who became the first king of Funan."
+  },
+  {
+    "id": "jayavarman-ii",
+    "name": "Jayavarman II",
+    "group": "hinduism-beyond",
+    "sequence": 8230,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "King who founded the Khmer Empire."
+  },
+  {
+    "id": "nirartha",
+    "name": "Nirartha",
+    "group": "hinduism-beyond",
+    "sequence": 8240,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Javanese priest honoured as the father of Bali's high priests."
+  },
+  {
+    "id": "swaminarayan",
+    "name": "Swaminarayan (Sahajanand Swami)",
+    "group": "hinduism-modern",
+    "sequence": 8250,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Reformer in Gujarat whose followers worship him as God."
+  },
+  {
+    "id": "dayananda",
+    "name": "Dayananda Saraswati",
+    "group": "hinduism-modern",
+    "sequence": 8260,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Founder of the Arya Samaj, who called Hindus back to the Vedas."
+  },
+  {
+    "id": "ramakrishna",
+    "name": "Ramakrishna",
+    "group": "hinduism-modern",
+    "sequence": 8270,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Mystic of Dakshineswar and teacher of Vivekananda."
+  },
+  {
+    "id": "narayana-guru",
+    "name": "Narayana Guru",
+    "group": "hinduism-modern",
+    "sequence": 8280,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Reformer in Kerala who taught one caste, one religion and one God."
+  },
+  {
+    "id": "ramana",
+    "name": "Ramana Maharshi",
+    "group": "hinduism-modern",
+    "sequence": 8290,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Sage of Arunachala who taught by the question \"Who am I?\""
+  },
+  {
+    "id": "aurobindo",
+    "name": "Sri Aurobindo",
+    "group": "hinduism-modern",
+    "sequence": 8300,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Nationalist who became a philosopher and teacher of yoga."
+  },
+  {
+    "id": "yogananda",
+    "name": "Yogananda",
+    "group": "hinduism-modern",
+    "sequence": 8310,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Monk who made yoga and meditation known in America."
+  },
+  {
+    "id": "prabhupada",
+    "name": "A. C. Bhaktivedanta Swami Prabhupada",
+    "group": "hinduism-modern",
+    "sequence": 8320,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Founder of the Hare Krishna movement."
+  },
+  {
+    "id": "maharishi",
+    "name": "Maharishi Mahesh Yogi",
+    "group": "hinduism-modern",
+    "sequence": 8330,
+    "traditions": [
+      "hinduism"
+    ],
+    "summary": "Teacher of Transcendental Meditation."
   }
 ]
