@@ -213,5 +213,25 @@
     "id": "judaism-modern",
     "name": "Modern lives",
     "tradition": "judaism"
+  },
+  {
+    "id": "zoroastrianism-prophets",
+    "name": "Prophets and priests",
+    "tradition": "zoroastrianism"
+  },
+  {
+    "id": "zoroastrianism-kings",
+    "name": "Kings and princes",
+    "tradition": "zoroastrianism"
+  },
+  {
+    "id": "zoroastrianism-keepers",
+    "name": "Keepers of the faith in India and Iran",
+    "tradition": "zoroastrianism"
+  },
+  {
+    "id": "zoroastrianism-modern",
+    "name": "Modern lives",
+    "tradition": "zoroastrianism"
   }
 ]

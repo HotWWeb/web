@@ -1,0 +1,155 @@
+{
+  "events": [
+    {
+      "event": "belshazzars-feast",
+      "era": "zoroastrianism-achaemenids",
+      "title": "Cyrus takes Babylon",
+      "summary": "Babylon falls to Cyrus the Persian. A clay cylinder says that he restored the city’s temples and let its captive peoples go home.",
+      "note": "The cylinder credits the Babylonian god Marduk. It does not mention Ahura Mazda.",
+      "sources": [
+        {
+          "work": "nabonidus-chronicle",
+          "ref": "Year 17 of Nabonidus"
+        },
+        {
+          "work": "cyrus-cylinder-text",
+          "ref": "Lines 20–36"
+        }
+      ]
+    },
+    {
+      "event": "edict-of-cyrus",
+      "era": "zoroastrianism-achaemenids",
+      "summary": "Cyrus lets the Jews return from exile and rebuild their Temple. The Bible calls him the Lord’s anointed. It is the start of two centuries in which Jews live under Persian rule.",
+      "note": "The Persian text of the decree does not survive. The Cyrus Cylinder shows the same policy but does not name the Jews."
+    },
+    {
+      "event": "persians-burn-the-acropolis",
+      "era": "zoroastrianism-achaemenids",
+      "sequence": 1105,
+      "summary": "Xerxes crosses into Greece with magi in his army and burns the temples of Athens. The next day he has Athenian exiles offer sacrifice there.",
+      "sources": [
+        {
+          "work": "herodotus",
+          "ref": "7.43 and 7.113"
+        },
+        {
+          "work": "herodotus",
+          "ref": "8.51–55"
+        }
+      ]
+    },
+    {
+      "event": "alexander-the-great",
+      "era": "zoroastrianism-achaemenids",
+      "summary": "Alexander destroys the Persian Empire. Zoroastrian tradition remembers him not as the Great but as “the accursed”, who killed priests and put out fires.",
+      "sources": [
+        {
+          "work": "arrian",
+          "ref": "Books 1–7"
+        },
+        {
+          "work": "arda-wiraz",
+          "ref": "Chapter 1"
+        },
+        {
+          "work": "bundahishn",
+          "ref": "Chapter 33"
+        }
+      ]
+    },
+    {
+      "event": "visit-of-the-magi",
+      "era": "zoroastrianism-parthians",
+      "summary": "The Gospel of Matthew tells of magi from the east who bring gifts to the child Jesus. Magi is the Greek name for Persian priests, and early Christian art shows them in Persian dress.",
+      "note": "By then the word could also mean an astrologer of any people. Matthew does not say where they came from, and the story is not known outside Christian sources. Whether Persian ideas reached Christianity by way of Judaism is debated."
+    },
+    {
+      "event": "kanishka-reign",
+      "era": "zoroastrianism-parthians",
+      "title": "Iranian gods on Kanishka’s coins",
+      "summary": "The Kushan king Kanishka puts Mithra, the wind, fire, victory and other Iranian gods on his coins, next to Greek gods and the Buddha. An inscription at Rabatak names Ahura Mazda among them.",
+      "note": "His people’s religion was an eastern Iranian one, close to Zoroastrianism but not the same. His dates were long disputed.",
+      "sources": [
+        {
+          "work": "coins",
+          "ref": "Kanishka I"
+        },
+        {
+          "work": "rabatak-inscription",
+          "ref": "Kanishka I"
+        }
+      ]
+    },
+    {
+      "event": "armenia-becomes-christian",
+      "era": "zoroastrianism-sasanians",
+      "summary": "King Tiridates IV makes Armenia Christian. The temples of Aramazd, Anahit and Vahagn, Armenian forms of Iranian gods, are pulled down.",
+      "note": "Armenia had long shared much of Iran’s religion. The date is given as 301 or 314.",
+      "sources": [
+        {
+          "work": "agathangelos",
+          "ref": "Sections 778–790"
+        }
+      ]
+    },
+    {
+      "event": "philosophers-in-persia",
+      "era": "zoroastrianism-sasanians",
+      "summary": "When the emperor Justinian closes the way to pagan teachers, seven philosophers travel to the court of Khosrow I. They are disappointed, but his treaty with Rome protects them."
+    },
+    {
+      "event": "persians-take-jerusalem-614",
+      "era": "zoroastrianism-sasanians",
+      "summary": "The army of Khosrow II captures Jerusalem and carries the relic of the Cross to Ctesiphon. It is part of the last great war between Zoroastrian Persia and Christian Rome.",
+      "note": "Khosrow had a Christian wife, Shirin, and the war was not simply about religion."
+    },
+    {
+      "event": "battle-of-qadisiyya",
+      "era": "zoroastrianism-conquest",
+      "summary": "An Arab Muslim army defeats the Persians, whose general Rostam is killed. The capital, Ctesiphon, falls soon after."
+    },
+    {
+      "event": "battle-of-nahavand",
+      "era": "zoroastrianism-conquest",
+      "summary": "The last large Sasanian army is beaten. Zoroastrianism loses the state that had protected it for four centuries."
+    },
+    {
+      "event": "manichaean-temples",
+      "era": "zoroastrianism-conquest",
+      "note": "Manichaeism is a separate religion that began in Sasanian Persia. Zoroastrians rejected it."
+    },
+    {
+      "event": "huichang-persecution",
+      "era": "zoroastrianism-conquest",
+      "title": "Foreign faiths are banned in China",
+      "summary": "Emperor Wuzong closes thousands of Buddhist monasteries. Zoroastrian priests, with Christians, are also ordered back to ordinary life, and their temples fade from the record.",
+      "sources": [
+        {
+          "work": "jiu-tangshu",
+          "ref": "Chapter 18"
+        }
+      ]
+    },
+    {
+      "event": "guangzhou-massacre",
+      "era": "zoroastrianism-conquest"
+    },
+    {
+      "event": "akbar-house-of-worship",
+      "era": "zoroastrianism-survival"
+    },
+    {
+      "event": "iranian-revolution",
+      "era": "zoroastrianism-today",
+      "summary": "The shah is overthrown and Iran becomes an Islamic Republic. Its constitution recognises Zoroastrians as a protected minority with a seat in parliament, but not as equals in law. Many leave.",
+      "note": null,
+      "sources": [
+        {
+          "work": "iran-constitution",
+          "ref": "Articles 13 and 64"
+        }
+      ]
+    }
+  ]
+}

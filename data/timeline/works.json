@@ -3843,5 +3843,405 @@
     "id": "sefer-zerubbabel",
     "name": "Book of Zerubbabel (Sefer Zerubbabel)",
     "kind": "Jewish apocalypse"
+  },
+  {
+    "id": "gathas",
+    "name": "Gathas of Zoroaster (in the Yasna)",
+    "kind": "scripture"
+  },
+  {
+    "id": "yashts",
+    "name": "Yashts (Avesta)",
+    "kind": "scripture"
+  },
+  {
+    "id": "vendidad",
+    "name": "Vendidad (Avesta)",
+    "kind": "scripture"
+  },
+  {
+    "id": "rigveda",
+    "name": "Rigveda",
+    "kind": "scripture"
+  },
+  {
+    "id": "bundahishn",
+    "name": "Bundahishn",
+    "kind": "Pahlavi text"
+  },
+  {
+    "id": "denkard",
+    "name": "Denkard",
+    "kind": "Pahlavi text"
+  },
+  {
+    "id": "zadspram",
+    "name": "Selections of Zadspram",
+    "kind": "Pahlavi text"
+  },
+  {
+    "id": "arda-wiraz",
+    "name": "Book of Arda Wiraz (Arda Wiraz Namag)",
+    "kind": "Pahlavi text"
+  },
+  {
+    "id": "adurbad-counsels",
+    "name": "Counsels of Adurbad son of Mahraspand",
+    "kind": "Pahlavi text"
+  },
+  {
+    "id": "gujastak-abalish",
+    "name": "Gujastak Abalish (The Accursed Abalish)",
+    "kind": "Pahlavi text"
+  },
+  {
+    "id": "manushchihr-letters",
+    "name": "Letters of Manushchihr",
+    "kind": "Pahlavi text"
+  },
+  {
+    "id": "shahnameh",
+    "name": "Ferdowsi, Shahnameh (Book of Kings)",
+    "kind": "epic poem"
+  },
+  {
+    "id": "old-persian-inscriptions",
+    "name": "Old Persian royal inscriptions",
+    "kind": "inscription"
+  },
+  {
+    "id": "nabonidus-chronicle",
+    "name": "Nabonidus Chronicle",
+    "kind": "Babylonian chronicle"
+  },
+  {
+    "id": "cyrus-cylinder-text",
+    "name": "Cyrus Cylinder",
+    "kind": "inscription"
+  },
+  {
+    "id": "persepolis-tablets",
+    "name": "Persepolis administrative tablets",
+    "kind": "archaeology"
+  },
+  {
+    "id": "coins",
+    "name": "Coins",
+    "kind": "archaeology"
+  },
+  {
+    "id": "rabatak-inscription",
+    "name": "Rabatak inscription",
+    "kind": "inscription"
+  },
+  {
+    "id": "sasanian-inscriptions",
+    "name": "Sasanian royal and priestly inscriptions",
+    "kind": "inscription"
+  },
+  {
+    "id": "berossus",
+    "name": "Berossus, Babylonian History (fragments)",
+    "kind": "ancient history"
+  },
+  {
+    "id": "letter-of-tansar",
+    "name": "Letter of Tansar",
+    "kind": "Sasanian letter, in Persian"
+  },
+  {
+    "id": "cologne-mani-codex",
+    "name": "Cologne Mani Codex",
+    "kind": "Manichaean text"
+  },
+  {
+    "id": "kephalaia",
+    "name": "Kephalaia of the Teacher",
+    "kind": "Manichaean text"
+  },
+  {
+    "id": "manichaean-psalms",
+    "name": "Coptic Manichaean Psalm-Book",
+    "kind": "Manichaean text"
+  },
+  {
+    "id": "turfan-manichaean",
+    "name": "Manichaean mission history from Turfan (M 2)",
+    "kind": "Manichaean text"
+  },
+  {
+    "id": "sozomen",
+    "name": "Sozomen, Church History",
+    "kind": "early Church history"
+  },
+  {
+    "id": "persian-martyrs",
+    "name": "Syriac Acts of the Persian Martyrs",
+    "kind": "martyr acts"
+  },
+  {
+    "id": "synodicon-orientale",
+    "name": "Synodicon Orientale (councils of the Church of the East)",
+    "kind": "Church document"
+  },
+  {
+    "id": "eznik",
+    "name": "Eznik of Kolb, Refutation of the Sects",
+    "kind": "Armenian text"
+  },
+  {
+    "id": "elishe",
+    "name": "Elishe, History of Vardan and the Armenian War",
+    "kind": "Armenian history"
+  },
+  {
+    "id": "lazar-parpetsi",
+    "name": "Lazar of Parpi, History of the Armenians",
+    "kind": "Armenian history"
+  },
+  {
+    "id": "sebeos",
+    "name": "Armenian History attributed to Sebeos",
+    "kind": "Armenian history"
+  },
+  {
+    "id": "siyasatnama",
+    "name": "Nizam al-Mulk, Book of Government",
+    "kind": "medieval Persian text"
+  },
+  {
+    "id": "al-biruni-chronology",
+    "name": "Al-Biruni, Chronology of Ancient Nations",
+    "kind": "medieval Muslim text"
+  },
+  {
+    "id": "ibn-khordadbeh",
+    "name": "Ibn Khordadbeh, Book of Roads and Kingdoms",
+    "kind": "medieval Muslim geography"
+  },
+  {
+    "id": "istakhri",
+    "name": "Al-Istakhri, Book of Roads and Kingdoms",
+    "kind": "medieval Muslim geography"
+  },
+  {
+    "id": "yaqut",
+    "name": "Yaqut, Dictionary of Countries",
+    "kind": "medieval Muslim geography"
+  },
+  {
+    "id": "tarikh-i-bayhaq",
+    "name": "Ibn Funduq, History of Bayhaq",
+    "kind": "medieval Persian history"
+  },
+  {
+    "id": "tongdian",
+    "name": "Du You, Tongdian",
+    "kind": "Chinese encyclopedia"
+  },
+  {
+    "id": "changan-zhi",
+    "name": "Song Minqiu, Record of Chang’an",
+    "kind": "Chinese gazetteer"
+  },
+  {
+    "id": "xin-tangshu",
+    "name": "New Book of Tang (Xin Tangshu)",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "qissa-i-sanjan",
+    "name": "Bahman Kaikobad, Qissa-i Sanjan (Story of Sanjan)",
+    "kind": "Parsi poem"
+  },
+  {
+    "id": "kanheri-pahlavi",
+    "name": "Pahlavi inscriptions at Kanheri",
+    "kind": "inscription"
+  },
+  {
+    "id": "neryosang-sanskrit",
+    "name": "Neryosang Dhaval, Sanskrit translations",
+    "kind": "Parsi text"
+  },
+  {
+    "id": "rivayats",
+    "name": "Persian Rivayats",
+    "kind": "letters"
+  },
+  {
+    "id": "parsee-prakash",
+    "name": "Bomanji Patel, Parsee Prakash",
+    "kind": "Parsi chronicle"
+  },
+  {
+    "id": "karaka",
+    "name": "Dosabhai Karaka, History of the Parsis (1884)",
+    "kind": "modern history"
+  },
+  {
+    "id": "della-valle",
+    "name": "Pietro della Valle, Travels",
+    "kind": "travel account"
+  },
+  {
+    "id": "chardin",
+    "name": "Jean Chardin, Travels in Persia",
+    "kind": "travel account"
+  },
+  {
+    "id": "de-bruyn",
+    "name": "Cornelis de Bruyn, Travels",
+    "kind": "travel account"
+  },
+  {
+    "id": "anquetil-zend-avesta",
+    "name": "Anquetil-Duperron, Zend-Avesta (1771)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "jones-letter",
+    "name": "William Jones, Letter to Anquetil du Perron (1771)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "wilson-parsi-religion",
+    "name": "John Wilson, The Parsi Religion (1843)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "naoroji-writings",
+    "name": "Dadabhai Naoroji, papers on the Parsis",
+    "kind": "modern publication"
+  },
+  {
+    "id": "hataria-report",
+    "name": "Manekji Limji Hataria, report on Iran",
+    "kind": "report"
+  },
+  {
+    "id": "haug-essays",
+    "name": "Martin Haug, Essays on the Parsis",
+    "kind": "modern publication"
+  },
+  {
+    "id": "ztfe-history",
+    "name": "Zoroastrian Trust Funds of Europe",
+    "kind": "community record"
+  },
+  {
+    "id": "qajar-farman",
+    "name": "Decree of Naser al-Din Shah",
+    "kind": "royal decree"
+  },
+  {
+    "id": "nietzsche-zarathustra-book",
+    "name": "Nietzsche, Thus Spoke Zarathustra",
+    "kind": "modern publication"
+  },
+  {
+    "id": "nietzsche-ecce-homo",
+    "name": "Nietzsche, Ecce Homo",
+    "kind": "modern publication"
+  },
+  {
+    "id": "ilm-e-khshnoom-writings",
+    "name": "Ilm-e-Khshnoom writings",
+    "kind": "modern publication"
+  },
+  {
+    "id": "petit-v-jeejeebhoy",
+    "name": "Petit v. Jijibhai (Bombay High Court)",
+    "kind": "legal record"
+  },
+  {
+    "id": "iran-electoral-laws",
+    "name": "Iran, electoral laws",
+    "kind": "law"
+  },
+  {
+    "id": "yazd-inscription",
+    "name": "Inscription of the Yazd fire temple",
+    "kind": "inscription"
+  },
+  {
+    "id": "world-zoroastrian-congress",
+    "name": "World Zoroastrian Congress",
+    "kind": "community record"
+  },
+  {
+    "id": "fezana",
+    "name": "Federation of Zoroastrian Associations of North America (FEZANA)",
+    "kind": "community record"
+  },
+  {
+    "id": "vulture-study",
+    "name": "Studies of the loss of South Asian vultures",
+    "kind": "research report"
+  },
+  {
+    "id": "unesco-general-conference",
+    "name": "UNESCO General Conference, anniversaries",
+    "kind": "UN document"
+  },
+  {
+    "id": "un-nowruz",
+    "name": "United Nations, International Day of Nowruz",
+    "kind": "UN document"
+  },
+  {
+    "id": "press-zoroastrian",
+    "name": "Press reports on Zoroastrians",
+    "kind": "modern publication"
+  },
+  {
+    "id": "india-census",
+    "name": "Census of India",
+    "kind": "statistics"
+  },
+  {
+    "id": "jiyo-parsi-scheme",
+    "name": "Government of India, Jiyo Parsi scheme",
+    "kind": "government document"
+  },
+  {
+    "id": "shaked-influence",
+    "name": "Shaul Shaked, in The Cambridge History of Judaism, volume 1 (1984)",
+    "kind": "modern study"
+  },
+  {
+    "id": "barr-influence",
+    "name": "James Barr, in Journal of the American Academy of Religion 53 (1985)",
+    "kind": "modern study"
+  },
+  {
+    "id": "silverman-influence",
+    "name": "Jason Silverman, in The Bible and Interpretation (2011)",
+    "kind": "modern study"
+  },
+  {
+    "id": "goldziher-parsism",
+    "name": "Ignaz Goldziher, on Islam and Parsism (1901)",
+    "kind": "modern study"
+  },
+  {
+    "id": "boyce-history",
+    "name": "Mary Boyce, A History of Zoroastrianism",
+    "kind": "modern study"
+  },
+  {
+    "id": "bulliet-conversion",
+    "name": "Richard Bulliet, Conversion to Islam in the Medieval Period (1979)",
+    "kind": "modern study"
+  },
+  {
+    "id": "iranica",
+    "name": "Encyclopaedia Iranica",
+    "kind": "reference work"
+  },
+  {
+    "id": "mercury-press",
+    "name": "Obituaries of Freddie Mercury",
+    "kind": "modern publication"
   }
 ]
