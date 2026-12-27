@@ -72,9 +72,9 @@ Some points are taken from, and most of the biblical ones were compared with, th
 
 Most points in China and on the routes from it were compared with [Wikidata](https://www.wikidata.org/) (CC0), Wikipedia or GeoNames, and many archaeological and temple sites are taken from Wikidata, rounded. For towns, the reference is the modern place.
 
-These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp`, `sri-ksetra`, `hara`, `jambukola`, `chishan` and `hue`. `pava` is placed at Fazilnagar from general knowledge, because the point given by Wikipedia and Wikidata falls at Kushinagar instead.
+These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp`, `hara`, `jambukola`, `chishan` and `hue`. `pava` is placed at Fazilnagar from general knowledge, because the point given by Wikipedia and Wikidata falls at Kushinagar instead.
 
-Most points for Buddhism are taken from Wikidata, or from Wikipedia where Wikidata has none, rounded.
+Most points for Buddhism are taken from Wikidata, or from Wikipedia where Wikidata has none, rounded. `sri-ksetra` comes from the UNESCO World Heritage List.
 
 To add a religion, add it to `traditions.json`, add its eras, regions and works, and create its events file. If it shares events with a religion already here, create its readings file too. Its people need a group in `people-groups.json` and a journeys file.
 
