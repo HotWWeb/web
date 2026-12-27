@@ -1,6 +1,31 @@
 {
   "events": [
     {
+      "event": "creation",
+      "era": "islam-prophets",
+      "title": "God creates the heavens and the earth",
+      "summary": "God creates the heavens and the earth in six days. They were once joined together and he parted them, and he made every living thing from water.",
+      "note": "The Qur'an says that creating them did not tire God. Many Muslims understand the six days as long ages, because the Qur'an elsewhere speaks of a day of God as a thousand or fifty thousand years.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "7:54"
+        },
+        {
+          "work": "quran",
+          "ref": "21:30"
+        },
+        {
+          "work": "quran",
+          "ref": "41:9–12"
+        },
+        {
+          "work": "quran",
+          "ref": "50:38"
+        }
+      ]
+    },
+    {
       "event": "adam-and-eve",
       "era": "islam-prophets",
       "title": "Adam, the first human and first prophet",

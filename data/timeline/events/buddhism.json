@@ -1,5 +1,32 @@
 [
   {
+    "id": "no-first-beginning",
+    "title": "A world with no first beginning",
+    "summary": "The Buddha teaches that no first point can be found in the round of birth and death. Worlds form and dissolve again and again over vast ages, with no creator who began it all.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 5,
+    "era": "buddhism-buddha",
+    "region": "world",
+    "place": "Before all known time",
+    "traditions": [
+      "buddhism"
+    ],
+    "sources": [
+      {
+        "work": "samyutta-nikaya",
+        "ref": "15.1"
+      },
+      {
+        "work": "digha-nikaya",
+        "ref": "27"
+      }
+    ],
+    "note": "This is a teaching about time rather than an event. It stands here beside the creation stories of other traditions."
+  },
+  {
     "id": "dipankara-prophecy",
     "title": "The prophecy of Dipankara",
     "summary": "Ages ago a young man spreads his hair over the mud for the Buddha Dipankara to walk on, and is told that he will be a Buddha himself. Buddhists hold that many Buddhas came before the one of our age.",
