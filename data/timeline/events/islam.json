@@ -5935,7 +5935,7 @@
     "place": "New York and Washington",
     "locations": [
       {
-        "place": "new-york",
+        "place": "lower-manhattan",
         "certainty": "known"
       },
       {
