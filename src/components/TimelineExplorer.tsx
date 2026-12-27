@@ -340,7 +340,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 <li><i data-precision="exact" />Dated</li>
                 <li><i data-precision="traditional" />Traditional date</li>
                 <li><i data-precision="undated" />No agreed date</li>
-                <li>Dashed: no dated events yet</li>
+                <li>Faint line: no dated events yet</li>
                 <li>Same-date events are spread in story order</li>
                 {openIds.length < lanes.length && <li>Point at or tap a mark for its name</li>}
               </ul>

@@ -10,7 +10,7 @@ interface Props {
   dawnAt?: number;
 }
 
-/** A tradition's line, dashed until its first dated event. */
+/** A tradition's line, faint until its first dated event. */
 export function Baseline({ lane, scale, top, dawnAt = lane.dawn?.position ?? lane.range.start }: Props) {
   const within = (position: number) => Math.min(scale.width, Math.max(0, toPixel(scale, position)));
   const from = within(dawnAt);

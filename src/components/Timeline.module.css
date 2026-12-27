@@ -206,8 +206,7 @@
 }
 
 .baseline[data-undated] {
-  background: repeating-linear-gradient(90deg, var(--tone) 0 4px, transparent 4px 9px);
-  opacity: 0.75;
+  opacity: 0.4;
 }
 
 .merged {
@@ -225,8 +224,7 @@
 }
 
 .merged path[data-undated] {
-  stroke-dasharray: 4 5;
-  opacity: 0.75;
+  opacity: 0.4;
 }
 
 .caption {
