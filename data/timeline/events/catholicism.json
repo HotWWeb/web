@@ -1,0 +1,5527 @@
+[
+  {
+    "id": "creation",
+    "title": "Creation of the world",
+    "summary": "God creates the heavens, the earth and all living things, and rests on the seventh day.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "primeval",
+    "region": "world",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 1:1–2:4"
+      }
+    ],
+    "note": "The Church does not teach a date. The older Christmas proclamation in the Roman Martyrology counted 5,199 years from Creation to the birth of Christ."
+  },
+  {
+    "id": "adam-and-eve",
+    "title": "Adam and Eve in Eden",
+    "summary": "God forms the first man and woman and places them in the garden of Eden.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "primeval",
+    "region": "world",
+    "place": "Eden",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 2:4–25"
+      }
+    ]
+  },
+  {
+    "id": "the-fall",
+    "title": "The Fall",
+    "summary": "Adam and Eve disobey God and are sent out of Eden. Catholic teaching sees here the origin of original sin and the first promise of a redeemer.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "primeval",
+    "region": "world",
+    "place": "Eden",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 3:1–24"
+      }
+    ]
+  },
+  {
+    "id": "cain-and-abel",
+    "title": "Cain kills Abel",
+    "summary": "Cain murders his brother Abel out of jealousy over their offerings and becomes a wanderer.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "primeval",
+    "region": "world",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 4:1–16"
+      }
+    ]
+  },
+  {
+    "id": "the-flood",
+    "title": "Noah and the Flood",
+    "summary": "God sends a flood because of human wickedness and saves Noah, his family and the animals in the ark.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "primeval",
+    "region": "world",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 6:5–8:22"
+      }
+    ],
+    "note": "No agreed date. The older Roman Martyrology counted 2,957 years from the Flood to the birth of Christ."
+  },
+  {
+    "id": "covenant-with-noah",
+    "title": "Covenant with Noah",
+    "summary": "God promises never again to destroy the earth by flood, with the rainbow as the sign.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "primeval",
+    "region": "world",
+    "place": "Ararat",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 9:1–17"
+      }
+    ]
+  },
+  {
+    "id": "tower-of-babel",
+    "title": "Tower of Babel",
+    "summary": "People try to build a tower to the sky. God confuses their language and scatters them.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "primeval",
+    "region": "mesopotamia",
+    "place": "Babel (Shinar)",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 11:1–9"
+      }
+    ]
+  },
+  {
+    "id": "job",
+    "title": "The trials of Job",
+    "summary": "Job, a righteous man, loses everything, questions God and is finally restored.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "primeval",
+    "region": "world",
+    "place": "Land of Uz",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Job 1:1–2:13"
+      },
+      {
+        "work": "bible",
+        "ref": "Job 42:1–17"
+      }
+    ],
+    "note": "The book gives no date. It is placed here because its setting resembles the age of the patriarchs."
+  },
+  {
+    "id": "call-of-abraham",
+    "title": "Call of Abraham",
+    "summary": "God calls Abram to leave his homeland for Canaan and promises to make him a great nation.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 90,
+    "era": "patriarchs",
+    "region": "mesopotamia",
+    "place": "Haran",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 12:1–9"
+      }
+    ],
+    "note": "The older Roman Martyrology counted 2,015 years from the birth of Abraham to the birth of Christ."
+  },
+  {
+    "id": "melchizedek",
+    "title": "Melchizedek blesses Abram",
+    "summary": "The priest-king of Salem brings out bread and wine and blesses Abram, which Christians read as a sign of the Eucharist.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 100,
+    "era": "patriarchs",
+    "region": "holy-land",
+    "place": "Salem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 14:17–20"
+      },
+      {
+        "work": "bible",
+        "ref": "Hebrews 7:1–3"
+      }
+    ]
+  },
+  {
+    "id": "covenant-with-abraham",
+    "title": "Covenant with Abraham",
+    "summary": "God promises Abraham land and descendants, and gives circumcision as the sign of the covenant.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 110,
+    "era": "patriarchs",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 15:1–21"
+      },
+      {
+        "work": "bible",
+        "ref": "Genesis 17:1–27"
+      }
+    ]
+  },
+  {
+    "id": "hagar-and-ishmael",
+    "title": "Birth of Ishmael",
+    "summary": "Hagar bears Abraham's son Ishmael. They are later sent away, and God promises that Ishmael too will become a great nation.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 120,
+    "era": "patriarchs",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 16:1–16"
+      },
+      {
+        "work": "bible",
+        "ref": "Genesis 21:8–21"
+      }
+    ]
+  },
+  {
+    "id": "sodom-and-gomorrah",
+    "title": "Destruction of Sodom and Gomorrah",
+    "summary": "Abraham pleads for the cities, but they are destroyed. Lot and his daughters escape.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 130,
+    "era": "patriarchs",
+    "region": "holy-land",
+    "place": "Dead Sea region",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 18:16–19:29"
+      }
+    ]
+  },
+  {
+    "id": "birth-of-isaac",
+    "title": "Birth of Isaac",
+    "summary": "Sarah bears the promised son, Isaac, in her old age.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 140,
+    "era": "patriarchs",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 21:1–7"
+      }
+    ]
+  },
+  {
+    "id": "sacrifice-of-isaac",
+    "title": "The testing of Abraham",
+    "summary": "Abraham is ready to offer Isaac, but God stops him and provides a ram instead.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 150,
+    "era": "patriarchs",
+    "region": "holy-land",
+    "place": "Land of Moriah",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 22:1–19"
+      }
+    ]
+  },
+  {
+    "id": "isaac-and-rebekah",
+    "title": "Isaac marries Rebekah",
+    "summary": "Abraham's servant finds Rebekah at a well and brings her to Canaan to marry Isaac.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1950,
+      "end": -1750
+    },
+    "sequence": 160,
+    "era": "patriarchs",
+    "region": "mesopotamia",
+    "place": "Aram Naharaim",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 24:1–67"
+      }
+    ]
+  },
+  {
+    "id": "jacob-and-esau",
+    "title": "Jacob takes Esau's blessing",
+    "summary": "Jacob obtains his twin brother's birthright and then his father's blessing, and flees from Esau.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1900,
+      "end": -1700
+    },
+    "sequence": 170,
+    "era": "patriarchs",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 25:19–34"
+      },
+      {
+        "work": "bible",
+        "ref": "Genesis 27:1–45"
+      }
+    ]
+  },
+  {
+    "id": "jacobs-ladder",
+    "title": "Jacob's dream at Bethel",
+    "summary": "Jacob dreams of a stairway to heaven, and God renews the promise made to Abraham.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1900,
+      "end": -1700
+    },
+    "sequence": 180,
+    "era": "patriarchs",
+    "region": "holy-land",
+    "place": "Bethel",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 28:10–22"
+      }
+    ]
+  },
+  {
+    "id": "jacob-in-haran",
+    "title": "Jacob marries Leah and Rachel",
+    "summary": "Jacob works for Laban, marries Leah and Rachel, and fathers most of the sons who give the tribes of Israel their names.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1900,
+      "end": -1700
+    },
+    "sequence": 190,
+    "era": "patriarchs",
+    "region": "mesopotamia",
+    "place": "Haran",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 29:1–30:24"
+      }
+    ]
+  },
+  {
+    "id": "jacob-named-israel",
+    "title": "Jacob wrestles and is named Israel",
+    "summary": "Jacob wrestles through the night with a mysterious figure and receives the name Israel.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1900,
+      "end": -1700
+    },
+    "sequence": 200,
+    "era": "patriarchs",
+    "region": "transjordan",
+    "place": "Penuel",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 32:23–33"
+      }
+    ]
+  },
+  {
+    "id": "joseph-sold",
+    "title": "Joseph is sold into Egypt",
+    "summary": "Joseph's jealous brothers sell him to traders, who take him to Egypt as a slave.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1750,
+      "end": -1600
+    },
+    "sequence": 210,
+    "era": "patriarchs",
+    "region": "egypt",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 37:1–36"
+      }
+    ]
+  },
+  {
+    "id": "joseph-governor",
+    "title": "Joseph governs Egypt",
+    "summary": "Joseph explains Pharaoh's dreams, is put in charge of Egypt and stores grain against famine.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1750,
+      "end": -1600
+    },
+    "sequence": 220,
+    "era": "patriarchs",
+    "region": "egypt",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 41:1–57"
+      }
+    ]
+  },
+  {
+    "id": "jacob-family-to-egypt",
+    "title": "Jacob's family settles in Egypt",
+    "summary": "Joseph forgives his brothers, and Jacob's whole family moves to Egypt to survive the famine.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1750,
+      "end": -1600
+    },
+    "sequence": 230,
+    "era": "patriarchs",
+    "region": "egypt",
+    "place": "Goshen",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Genesis 45:1–47:12"
+      }
+    ]
+  },
+  {
+    "id": "slavery-in-egypt",
+    "title": "Israel enslaved in Egypt",
+    "summary": "A new king fears the growing Israelites, forces them into hard labour and orders their newborn boys killed.",
+    "kind": "span",
+    "date": {
+      "precision": "traditional",
+      "start": -1600,
+      "end": -1250
+    },
+    "sequence": 240,
+    "era": "exodus",
+    "region": "egypt",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Exodus 1:1–22"
+      }
+    ],
+    "note": "The start is only a rough marker. Exodus 12:40 gives the whole stay in Egypt as 430 years."
+  },
+  {
+    "id": "birth-of-moses",
+    "title": "Birth of Moses",
+    "summary": "Moses is hidden in a basket on the Nile and adopted by Pharaoh's daughter.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1330,
+      "end": -1330
+    },
+    "sequence": 250,
+    "era": "exodus",
+    "region": "egypt",
+    "place": "River Nile",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Exodus 2:1–10"
+      }
+    ],
+    "note": "Worked out from Exodus 7:7, which makes Moses 80 when he confronts Pharaoh."
+  },
+  {
+    "id": "burning-bush",
+    "title": "The burning bush",
+    "summary": "God speaks to Moses from a burning bush, reveals the divine name and sends him to free Israel.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1250,
+      "end": -1250
+    },
+    "sequence": 260,
+    "era": "exodus",
+    "region": "sinai",
+    "place": "Mount Horeb",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Exodus 3:1–4:17"
+      }
+    ]
+  },
+  {
+    "id": "ten-plagues",
+    "title": "The ten plagues",
+    "summary": "Pharaoh refuses to free Israel, and ten plagues strike Egypt, ending with the death of the firstborn.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1250,
+      "end": -1250
+    },
+    "sequence": 270,
+    "era": "exodus",
+    "region": "egypt",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Exodus 7:14–11:10"
+      },
+      {
+        "work": "bible",
+        "ref": "Exodus 12:29–30"
+      }
+    ]
+  },
+  {
+    "id": "first-passover",
+    "title": "The first Passover",
+    "summary": "Israelite families eat the Passover lamb and mark their doors with its blood, so that death passes over them.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1250,
+      "end": -1250
+    },
+    "sequence": 280,
+    "era": "exodus",
+    "region": "egypt",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Exodus 12:1–28"
+      }
+    ]
+  },
+  {
+    "id": "exodus-and-red-sea",
+    "title": "The Exodus and crossing of the sea",
+    "summary": "Israel leaves Egypt, and God parts the sea to save the people from Pharaoh's army.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1250,
+      "end": -1250
+    },
+    "sequence": 290,
+    "era": "exodus",
+    "region": "egypt",
+    "place": "Red Sea (Sea of Reeds)",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Exodus 12:31–42"
+      },
+      {
+        "work": "bible",
+        "ref": "Exodus 14:1–31"
+      }
+    ],
+    "note": "Many scholars who accept a historical exodus favour the 13th century BC. Reading 1 Kings 6:1 literally gives about 1446 BC, and the older Roman Martyrology implies 1510 BC. No Egyptian record of it is known."
+  },
+  {
+    "id": "manna-in-the-desert",
+    "title": "Manna from heaven",
+    "summary": "God feeds the people in the desert with manna and quail. John's Gospel links the manna to the Eucharist.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1250,
+      "end": -1250
+    },
+    "sequence": 300,
+    "era": "exodus",
+    "region": "sinai",
+    "place": "Desert of Sin",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Exodus 16:1–36"
+      }
+    ]
+  },
+  {
+    "id": "ten-commandments",
+    "title": "The Ten Commandments and the Sinai covenant",
+    "summary": "God gives Moses the Law, and Israel enters into a covenant with God.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1250,
+      "end": -1250
+    },
+    "sequence": 310,
+    "era": "exodus",
+    "region": "sinai",
+    "place": "Mount Sinai",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Exodus 19:1–20:21"
+      },
+      {
+        "work": "bible",
+        "ref": "Exodus 24:1–18"
+      }
+    ]
+  },
+  {
+    "id": "golden-calf",
+    "title": "The golden calf",
+    "summary": "While Moses is on the mountain the people worship a golden calf. The covenant is broken and then renewed.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1250,
+      "end": -1250
+    },
+    "sequence": 320,
+    "era": "exodus",
+    "region": "sinai",
+    "place": "Mount Sinai",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Exodus 32:1–35"
+      },
+      {
+        "work": "bible",
+        "ref": "Exodus 34:1–28"
+      }
+    ]
+  },
+  {
+    "id": "tabernacle",
+    "title": "The tabernacle and Ark of the Covenant",
+    "summary": "The Israelites build a tent sanctuary and an ark for the tablets of the Law, and God's glory fills it.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1249,
+      "end": -1249
+    },
+    "sequence": 330,
+    "era": "exodus",
+    "region": "sinai",
+    "place": "Mount Sinai",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Exodus 25:1–22"
+      },
+      {
+        "work": "bible",
+        "ref": "Exodus 40:1–38"
+      }
+    ]
+  },
+  {
+    "id": "aaronic-priesthood",
+    "title": "Aaron and his sons made priests",
+    "summary": "Moses consecrates Aaron and his sons as Israel's first priests.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1249,
+      "end": -1249
+    },
+    "sequence": 340,
+    "era": "exodus",
+    "region": "sinai",
+    "place": "Mount Sinai",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Leviticus 8:1–9:24"
+      }
+    ]
+  },
+  {
+    "id": "twelve-scouts",
+    "title": "Scouts sent into Canaan",
+    "summary": "Twelve scouts explore Canaan. Ten spread fear, and only Joshua and Caleb urge the people to go on.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1249,
+      "end": -1249
+    },
+    "sequence": 350,
+    "era": "exodus",
+    "region": "sinai",
+    "place": "Kadesh",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Numbers 13:1–14:19"
+      }
+    ]
+  },
+  {
+    "id": "wilderness-years",
+    "title": "Forty years in the wilderness",
+    "summary": "Because they refused to trust God, the people wander for forty years until a new generation grows up.",
+    "kind": "span",
+    "date": {
+      "precision": "traditional",
+      "start": -1250,
+      "end": -1210
+    },
+    "sequence": 360,
+    "era": "exodus",
+    "region": "sinai",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Numbers 14:20–38"
+      },
+      {
+        "work": "bible",
+        "ref": "Deuteronomy 8:1–6"
+      }
+    ]
+  },
+  {
+    "id": "bronze-serpent",
+    "title": "The bronze serpent",
+    "summary": "Those bitten by serpents live when they look at a bronze serpent, which Jesus later uses as an image of the cross.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1210,
+      "end": -1210
+    },
+    "sequence": 370,
+    "era": "exodus",
+    "region": "sinai",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Numbers 21:4–9"
+      },
+      {
+        "work": "bible",
+        "ref": "John 3:14–15"
+      }
+    ]
+  },
+  {
+    "id": "balaam",
+    "title": "Balaam blesses Israel",
+    "summary": "Hired to curse Israel, Balaam blesses it instead and speaks of a star rising from Jacob.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1210,
+      "end": -1210
+    },
+    "sequence": 380,
+    "era": "exodus",
+    "region": "transjordan",
+    "place": "Moab",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Numbers 22:1–24:25"
+      }
+    ]
+  },
+  {
+    "id": "death-of-moses",
+    "title": "Death of Moses",
+    "summary": "Moses sees the promised land from Mount Nebo and dies there. Joshua succeeds him.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1210,
+      "end": -1210
+    },
+    "sequence": 390,
+    "era": "exodus",
+    "region": "transjordan",
+    "place": "Mount Nebo",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Deuteronomy 34:1–12"
+      }
+    ]
+  },
+  {
+    "id": "crossing-the-jordan",
+    "title": "Israel crosses the Jordan",
+    "summary": "Joshua leads Israel across the Jordan on dry ground, with the Ark going ahead.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1210,
+      "end": -1210
+    },
+    "sequence": 400,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "place": "River Jordan",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Joshua 3:1–4:24"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-jericho",
+    "title": "Fall of Jericho",
+    "summary": "The walls fall after seven days of marching. Rahab, who hid the scouts, is spared.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1210,
+      "end": -1210
+    },
+    "sequence": 410,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "place": "Jericho",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Joshua 2:1–24"
+      },
+      {
+        "work": "bible",
+        "ref": "Joshua 6:1–27"
+      }
+    ],
+    "note": "Archaeologists disagree about whether Jericho was a walled city at this time."
+  },
+  {
+    "id": "settlement-of-canaan",
+    "title": "Settlement of Canaan",
+    "summary": "Israel fights the kings of Canaan, and the land is divided among the tribes.",
+    "kind": "span",
+    "date": {
+      "precision": "traditional",
+      "start": -1210,
+      "end": -1180
+    },
+    "sequence": 420,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Joshua 10:1–21:45"
+      }
+    ]
+  },
+  {
+    "id": "covenant-at-shechem",
+    "title": "Covenant renewed at Shechem",
+    "summary": "Near the end of his life Joshua gathers the tribes, who promise to serve the Lord alone.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1180,
+      "end": -1180
+    },
+    "sequence": 430,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "place": "Shechem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Joshua 24:1–28"
+      }
+    ]
+  },
+  {
+    "id": "time-of-the-judges",
+    "title": "Time of the judges",
+    "summary": "With no king, Israel is led by a series of judges through repeated cycles of unfaithfulness, defeat and rescue.",
+    "kind": "span",
+    "date": {
+      "precision": "traditional",
+      "start": -1180,
+      "end": -1050
+    },
+    "sequence": 440,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Judges 2:6–23"
+      }
+    ]
+  },
+  {
+    "id": "deborah",
+    "title": "Deborah and Barak defeat Sisera",
+    "summary": "The prophet and judge Deborah calls Barak to battle, and the Canaanite army is defeated.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1125,
+      "end": -1125
+    },
+    "sequence": 450,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "place": "Mount Tabor",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Judges 4:1–5:31"
+      }
+    ]
+  },
+  {
+    "id": "gideon",
+    "title": "Gideon defeats Midian",
+    "summary": "Gideon defeats the Midianites with only 300 men.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1110,
+      "end": -1110
+    },
+    "sequence": 460,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "place": "Jezreel Valley",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Judges 6:1–8:28"
+      }
+    ]
+  },
+  {
+    "id": "ruth",
+    "title": "Ruth and Boaz",
+    "summary": "Ruth, a Moabite widow, stays loyal to her mother-in-law Naomi and marries Boaz. She becomes King David's great-grandmother.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1100,
+      "end": -1100
+    },
+    "sequence": 470,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "place": "Bethlehem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Ruth 1:1–4:22"
+      }
+    ]
+  },
+  {
+    "id": "jephthah",
+    "title": "Jephthah and his daughter",
+    "summary": "Jephthah defeats the Ammonites, but his rash vow costs his daughter her life.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1090,
+      "end": -1090
+    },
+    "sequence": 480,
+    "era": "conquest-judges",
+    "region": "transjordan",
+    "place": "Gilead",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Judges 11:1–40"
+      }
+    ]
+  },
+  {
+    "id": "samson",
+    "title": "Samson and the Philistines",
+    "summary": "Samson fights the Philistines with great strength, is betrayed by Delilah and dies bringing down their temple.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1075,
+      "end": -1075
+    },
+    "sequence": 490,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "place": "Gaza",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Judges 13:1–16:31"
+      }
+    ]
+  },
+  {
+    "id": "call-of-samuel",
+    "title": "Call of Samuel",
+    "summary": "Hannah's son Samuel is dedicated to God, who calls him by night to be a prophet.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1075,
+      "end": -1075
+    },
+    "sequence": 500,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "place": "Shiloh",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Samuel 1:1–28"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Samuel 3:1–21"
+      }
+    ]
+  },
+  {
+    "id": "ark-captured",
+    "title": "The Philistines capture the Ark",
+    "summary": "Israel loses the Ark in battle, but the Philistines send it back after a series of afflictions.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1060,
+      "end": -1060
+    },
+    "sequence": 510,
+    "era": "conquest-judges",
+    "region": "holy-land",
+    "place": "Aphek",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Samuel 4:1–7:1"
+      }
+    ]
+  },
+  {
+    "id": "reign-of-saul",
+    "title": "Reign of Saul",
+    "summary": "Samuel anoints Saul as Israel's first king. Saul wins battles but is rejected for disobeying God.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1050,
+      "end": -1010
+    },
+    "sequence": 520,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Gibeah",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Samuel 9:1–10:27"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Samuel 13:1–15:35"
+      }
+    ]
+  },
+  {
+    "id": "david-anointed",
+    "title": "Samuel anoints David",
+    "summary": "God chooses David, the youngest son of Jesse, to be the next king.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1025,
+      "end": -1025
+    },
+    "sequence": 530,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Bethlehem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Samuel 16:1–13"
+      }
+    ],
+    "note": "The older Roman Martyrology implies 1032 BC for David's anointing."
+  },
+  {
+    "id": "david-and-goliath",
+    "title": "David and Goliath",
+    "summary": "The young David kills the Philistine champion Goliath with a sling and a stone.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1020,
+      "end": -1020
+    },
+    "sequence": 540,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Valley of Elah",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Samuel 17:1–58"
+      }
+    ]
+  },
+  {
+    "id": "death-of-saul",
+    "title": "Death of Saul and Jonathan",
+    "summary": "The Philistines defeat Israel, and Saul and three of his sons die.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1010,
+      "end": -1010
+    },
+    "sequence": 550,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Mount Gilboa",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Samuel 31:1–13"
+      }
+    ]
+  },
+  {
+    "id": "reign-of-david",
+    "title": "Reign of David",
+    "summary": "David rules first over Judah and then over all Israel, for forty years in total.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1010,
+      "end": -970
+    },
+    "sequence": 560,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Hebron, then Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Samuel 2:1–7"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Samuel 5:1–5"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Kings 2:10–12"
+      }
+    ]
+  },
+  {
+    "id": "jerusalem-captured",
+    "title": "David makes Jerusalem his capital",
+    "summary": "David takes Jerusalem from the Jebusites and brings the Ark there.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1003,
+      "end": -1003
+    },
+    "sequence": 570,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Samuel 5:6–12"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Samuel 6:1–19"
+      }
+    ]
+  },
+  {
+    "id": "covenant-with-david",
+    "title": "Covenant with David",
+    "summary": "Through the prophet Nathan, God promises that David's throne will last for ever. Christians see this fulfilled in Jesus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1000,
+      "end": -1000
+    },
+    "sequence": 580,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Samuel 7:1–29"
+      }
+    ]
+  },
+  {
+    "id": "david-and-bathsheba",
+    "title": "David and Bathsheba",
+    "summary": "David takes Bathsheba and arranges her husband Uriah's death. He repents when Nathan confronts him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -990,
+      "end": -990
+    },
+    "sequence": 590,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Samuel 11:1–12:25"
+      },
+      {
+        "work": "bible",
+        "ref": "Psalm 51:1–21"
+      }
+    ]
+  },
+  {
+    "id": "absaloms-revolt",
+    "title": "Absalom's revolt",
+    "summary": "David's son Absalom seizes the throne and is killed in battle, to his father's grief.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -977,
+      "end": -977
+    },
+    "sequence": 600,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Jerusalem and Ephraim",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Samuel 15:1–19:1"
+      }
+    ]
+  },
+  {
+    "id": "reign-of-solomon",
+    "title": "Reign of Solomon",
+    "summary": "David's son Solomon asks God for wisdom and rules a wealthy kingdom, but turns to other gods in old age.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -970,
+      "end": -931
+    },
+    "sequence": 610,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 1:28–53"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Kings 3:1–28"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Kings 11:1–43"
+      }
+    ]
+  },
+  {
+    "id": "first-temple",
+    "title": "Solomon builds the First Temple",
+    "summary": "Solomon builds the Temple in seven years, brings in the Ark and dedicates it.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -966,
+      "end": -959
+    },
+    "sequence": 620,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 6:1–38"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Kings 8:1–66"
+      }
+    ]
+  },
+  {
+    "id": "queen-of-sheba",
+    "title": "Visit of the Queen of Sheba",
+    "summary": "The Queen of Sheba travels to test Solomon's wisdom and leaves amazed.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -950,
+      "end": -950
+    },
+    "sequence": 630,
+    "era": "united-monarchy",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 10:1–13"
+      }
+    ]
+  },
+  {
+    "id": "kingdom-divides",
+    "title": "The kingdom divides",
+    "summary": "Ten northern tribes reject Solomon's son Rehoboam. Israel in the north and Judah in the south become separate kingdoms.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -931,
+      "end": -931
+    },
+    "sequence": 640,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Shechem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 12:1–24"
+      }
+    ]
+  },
+  {
+    "id": "kingdom-of-israel",
+    "title": "Northern kingdom of Israel",
+    "summary": "Nineteen kings rule the northern kingdom until Assyria destroys it.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -931,
+      "end": -722
+    },
+    "sequence": 650,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Shechem, later Samaria",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 12:20–33"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Kings 17:1–23"
+      }
+    ]
+  },
+  {
+    "id": "kingdom-of-judah",
+    "title": "Southern kingdom of Judah",
+    "summary": "David's descendants rule Judah from Jerusalem until Babylon destroys the city.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -931,
+      "end": -587
+    },
+    "sequence": 660,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 14:21–31"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Kings 25:1–21"
+      }
+    ]
+  },
+  {
+    "id": "jeroboams-golden-calves",
+    "title": "Jeroboam sets up golden calves",
+    "summary": "Israel's first king builds rival shrines so that his people will not go to worship in Jerusalem.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -930,
+      "end": -930
+    },
+    "sequence": 670,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Bethel and Dan",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 12:25–33"
+      }
+    ]
+  },
+  {
+    "id": "shishak-invades",
+    "title": "Shishak of Egypt raids Jerusalem",
+    "summary": "Pharaoh Shishak carries off the treasures of the Temple and palace.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -925,
+      "end": -925
+    },
+    "sequence": 680,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 14:25–28"
+      }
+    ],
+    "note": "Usually identified with Pharaoh Shoshenq I, whose campaign is carved on a wall at Karnak."
+  },
+  {
+    "id": "reign-of-asa",
+    "title": "Reign of Asa",
+    "summary": "Asa of Judah removes idols and reforms worship.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -911,
+      "end": -870
+    },
+    "sequence": 690,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 15:9–24"
+      }
+    ]
+  },
+  {
+    "id": "omri-founds-samaria",
+    "title": "Omri founds Samaria",
+    "summary": "King Omri builds Samaria as the new capital of the northern kingdom.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -880,
+      "end": -880
+    },
+    "sequence": 700,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Samaria",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 16:23–28"
+      }
+    ]
+  },
+  {
+    "id": "reign-of-ahab",
+    "title": "Reign of Ahab and Jezebel",
+    "summary": "Ahab and his wife Jezebel promote the worship of Baal and have Naboth killed for his vineyard.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -874,
+      "end": -853
+    },
+    "sequence": 710,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Samaria",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 16:29–33"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Kings 21:1–29"
+      }
+    ]
+  },
+  {
+    "id": "elijah-at-carmel",
+    "title": "Elijah on Mount Carmel",
+    "summary": "Elijah challenges the prophets of Baal, and fire from heaven consumes his offering.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -860,
+      "end": -860
+    },
+    "sequence": 720,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Mount Carmel",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 18:1–46"
+      }
+    ]
+  },
+  {
+    "id": "elijah-at-horeb",
+    "title": "Elijah hears God at Horeb",
+    "summary": "Fleeing Jezebel, Elijah meets God not in wind, earthquake or fire but in a quiet whisper.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -860,
+      "end": -860
+    },
+    "sequence": 730,
+    "era": "divided-kingdoms",
+    "region": "sinai",
+    "place": "Mount Horeb",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Kings 19:1–18"
+      }
+    ]
+  },
+  {
+    "id": "elijah-taken-up",
+    "title": "Elijah is taken up to heaven",
+    "summary": "Elijah is carried up in a whirlwind, and Elisha takes up his cloak and his work.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -850,
+      "end": -850
+    },
+    "sequence": 740,
+    "era": "divided-kingdoms",
+    "region": "transjordan",
+    "place": "Near the Jordan",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 2:1–18"
+      }
+    ]
+  },
+  {
+    "id": "ministry-of-elisha",
+    "title": "Ministry of Elisha",
+    "summary": "Elisha works many miracles, including raising a boy to life and healing Naaman the Syrian of leprosy.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -850,
+      "end": -797
+    },
+    "sequence": 750,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 4:1–5:27"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Kings 13:14–21"
+      }
+    ]
+  },
+  {
+    "id": "jehus-revolt",
+    "title": "Jehu overthrows Ahab's family",
+    "summary": "Jehu is anointed king, kills Jezebel and Ahab's family, and ends the official worship of Baal.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -841,
+      "end": -841
+    },
+    "sequence": 760,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jezreel",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 9:1–10:36"
+      }
+    ],
+    "note": "The Black Obelisk of Shalmaneser III records Jehu paying tribute to Assyria in about 841 BC."
+  },
+  {
+    "id": "athaliah-and-joash",
+    "title": "Athaliah seizes Judah",
+    "summary": "Queen Athaliah kills the royal family, but the infant Joash is hidden in the Temple and later crowned.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -841,
+      "end": -835
+    },
+    "sequence": 770,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 11:1–20"
+      }
+    ]
+  },
+  {
+    "id": "jonah",
+    "title": "Jonah and Nineveh",
+    "summary": "Jonah flees God's call, spends three days inside a great fish, then preaches to Nineveh, which repents.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -780,
+      "end": -750
+    },
+    "sequence": 780,
+    "era": "divided-kingdoms",
+    "region": "mesopotamia",
+    "place": "Nineveh",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Jonah 1:1–4:11"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Kings 14:25"
+      }
+    ],
+    "note": "The date comes from the prophet Jonah in 2 Kings 14:25. Many Catholic scholars read the book as a parable written later."
+  },
+  {
+    "id": "amos",
+    "title": "Amos preaches justice",
+    "summary": "A shepherd from Judah condemns Israel for worshipping God while oppressing the poor.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -760,
+      "end": -760
+    },
+    "sequence": 790,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Bethel",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Amos 1:1–2"
+      },
+      {
+        "work": "bible",
+        "ref": "Amos 5:21–24"
+      },
+      {
+        "work": "bible",
+        "ref": "Amos 7:10–17"
+      }
+    ]
+  },
+  {
+    "id": "hosea",
+    "title": "Hosea preaches God's faithful love",
+    "summary": "Hosea's painful marriage becomes an image of God's love for unfaithful Israel.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -755,
+      "end": -725
+    },
+    "sequence": 800,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Hosea 1:1–3:5"
+      },
+      {
+        "work": "bible",
+        "ref": "Hosea 11:1–9"
+      }
+    ]
+  },
+  {
+    "id": "call-of-isaiah",
+    "title": "Call of Isaiah",
+    "summary": "In the year King Uzziah dies, Isaiah sees God's glory in the Temple and is sent as a prophet.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -740,
+      "end": -740
+    },
+    "sequence": 810,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Isaiah 6:1–13"
+      }
+    ]
+  },
+  {
+    "id": "immanuel-prophecy",
+    "title": "Isaiah's Immanuel prophecy",
+    "summary": "With Judah under attack, Isaiah promises King Ahaz a child named Immanuel. Matthew applies this to the birth of Jesus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -734,
+      "end": -734
+    },
+    "sequence": 820,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Isaiah 7:1–17"
+      },
+      {
+        "work": "bible",
+        "ref": "Isaiah 9:1–6"
+      },
+      {
+        "work": "bible",
+        "ref": "Matthew 1:22–23"
+      }
+    ]
+  },
+  {
+    "id": "micah",
+    "title": "Micah prophesies about Bethlehem",
+    "summary": "Micah calls for justice and foretells a ruler who will come from Bethlehem.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -730,
+      "end": -700
+    },
+    "sequence": 830,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Judah",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Micah 5:1–4"
+      },
+      {
+        "work": "bible",
+        "ref": "Micah 6:6–8"
+      },
+      {
+        "work": "bible",
+        "ref": "Matthew 2:3–6"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-samaria",
+    "title": "Assyria conquers the northern kingdom",
+    "summary": "Samaria falls after a three-year siege, and many Israelites are deported.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -722,
+      "end": -721
+    },
+    "sequence": 840,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Samaria",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 17:1–41"
+      }
+    ]
+  },
+  {
+    "id": "tobit",
+    "title": "Tobit and Tobiah",
+    "summary": "Tobit, an exile in Nineveh, stays faithful through blindness. The angel Raphael guides his son Tobiah and brings healing.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -720,
+      "end": -680
+    },
+    "sequence": 850,
+    "era": "divided-kingdoms",
+    "region": "mesopotamia",
+    "place": "Nineveh",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Tobit 1:1–14:15"
+      }
+    ],
+    "note": "This is the setting of the story. Many Catholic scholars read it as a religious tale written around 200 BC."
+  },
+  {
+    "id": "reign-of-hezekiah",
+    "title": "Reign of Hezekiah",
+    "summary": "Hezekiah removes idols from Judah and trusts God in illness and war.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -715,
+      "end": -686
+    },
+    "sequence": 860,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 18:1–8"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Kings 20:1–21"
+      }
+    ]
+  },
+  {
+    "id": "sennacheribs-siege",
+    "title": "Sennacherib threatens Jerusalem",
+    "summary": "Assyria overruns Judah and surrounds Jerusalem, but the city is not taken.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -701,
+      "end": -701
+    },
+    "sequence": 870,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 18:13–19:37"
+      },
+      {
+        "work": "bible",
+        "ref": "Isaiah 36:1–37:38"
+      }
+    ],
+    "note": "Sennacherib's own inscriptions also describe the campaign."
+  },
+  {
+    "id": "reign-of-manasseh",
+    "title": "Reign of Manasseh",
+    "summary": "Manasseh restores idol worship during Judah's longest reign. Chronicles says that he later repented.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -697,
+      "end": -642
+    },
+    "sequence": 880,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 21:1–18"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Chronicles 33:10–20"
+      }
+    ]
+  },
+  {
+    "id": "judith",
+    "title": "Judith defeats Holofernes",
+    "summary": "Judith, a devout widow, saves her besieged town by killing the enemy general Holofernes.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 890,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Bethulia",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Judith 8:1–13:20"
+      }
+    ],
+    "note": "The book mixes details from different centuries, so no date fits. Many Catholic scholars read it as a story rather than a historical record."
+  },
+  {
+    "id": "reign-of-josiah",
+    "title": "Reign of Josiah",
+    "summary": "Josiah becomes king at eight, leads Judah back to God and dies fighting Egypt at Megiddo.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -640,
+      "end": -609
+    },
+    "sequence": 900,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 22:1–2"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Kings 23:28–30"
+      }
+    ]
+  },
+  {
+    "id": "call-of-jeremiah",
+    "title": "Call of Jeremiah",
+    "summary": "God calls the young Jeremiah, who warns Judah for the next forty years.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -627,
+      "end": -627
+    },
+    "sequence": 910,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Anathoth",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Jeremiah 1:1–19"
+      }
+    ]
+  },
+  {
+    "id": "book-of-the-law-found",
+    "title": "The Book of the Law is found",
+    "summary": "A book of the Law is found during Temple repairs, and Josiah launches a sweeping reform.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -622,
+      "end": -622
+    },
+    "sequence": 920,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 22:3–23:25"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-nineveh",
+    "title": "Fall of Nineveh",
+    "summary": "Babylon and its allies destroy the Assyrian capital, as Nahum had proclaimed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -612,
+      "end": -612
+    },
+    "sequence": 930,
+    "era": "divided-kingdoms",
+    "region": "mesopotamia",
+    "place": "Nineveh",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Nahum 2:1–3:19"
+      }
+    ]
+  },
+  {
+    "id": "new-covenant-prophecy",
+    "title": "Jeremiah promises a new covenant",
+    "summary": "Jeremiah foretells a covenant written on the heart, which Jesus takes up at the Last Supper.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -600,
+      "end": -587
+    },
+    "sequence": 940,
+    "era": "divided-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Jeremiah 31:31–34"
+      },
+      {
+        "work": "bible",
+        "ref": "Luke 22:20"
+      }
+    ]
+  },
+  {
+    "id": "first-deportation",
+    "title": "Babylon captures Jerusalem",
+    "summary": "Nebuchadnezzar takes King Jehoiachin and thousands of others to Babylon.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -597,
+      "end": -597
+    },
+    "sequence": 950,
+    "era": "exile",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 24:8–17"
+      }
+    ],
+    "note": "The Babylonian Chronicle dates the capture to March 597 BC."
+  },
+  {
+    "id": "call-of-ezekiel",
+    "title": "Call of Ezekiel",
+    "summary": "Among the exiles, the priest Ezekiel sees a vision of God's glory and becomes a prophet.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -593,
+      "end": -593
+    },
+    "sequence": 960,
+    "era": "exile",
+    "region": "mesopotamia",
+    "place": "River Chebar",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Ezekiel 1:1–3:15"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-jerusalem",
+    "title": "Destruction of Jerusalem and the First Temple",
+    "summary": "After a long siege Babylon burns the city and Solomon's Temple.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -587,
+      "end": -586
+    },
+    "sequence": 970,
+    "era": "exile",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 25:1–21"
+      },
+      {
+        "work": "bible",
+        "ref": "Jeremiah 52:1–30"
+      }
+    ],
+    "note": "Historians are divided between 587 and 586 BC."
+  },
+  {
+    "id": "babylonian-exile",
+    "title": "Babylonian exile",
+    "summary": "Much of Judah lives in exile in Babylon and learns to keep its faith without a Temple.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -587,
+      "end": -538
+    },
+    "sequence": 980,
+    "era": "exile",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 25:11–12"
+      },
+      {
+        "work": "bible",
+        "ref": "Psalm 137:1–9"
+      }
+    ]
+  },
+  {
+    "id": "gedaliah-murdered",
+    "title": "Gedaliah murdered",
+    "summary": "The governor left in Judah is assassinated, and many survivors flee to Egypt.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -587,
+      "end": -582
+    },
+    "sequence": 990,
+    "era": "exile",
+    "region": "holy-land",
+    "place": "Mizpah",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 25:22–26"
+      },
+      {
+        "work": "bible",
+        "ref": "Jeremiah 40:7–41:18"
+      }
+    ]
+  },
+  {
+    "id": "lamentations",
+    "title": "Lament for Jerusalem",
+    "summary": "Poems of grief mourn the ruined city and still hope in God's mercy.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -586,
+      "end": -580
+    },
+    "sequence": 1000,
+    "era": "exile",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Lamentations 1:1–22"
+      },
+      {
+        "work": "bible",
+        "ref": "Lamentations 3:22–33"
+      }
+    ]
+  },
+  {
+    "id": "valley-of-dry-bones",
+    "title": "Ezekiel's vision of the dry bones",
+    "summary": "Ezekiel sees a valley of bones come to life, a promise that God will restore Israel.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -585,
+      "end": -573
+    },
+    "sequence": 1010,
+    "era": "exile",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Ezekiel 37:1–14"
+      }
+    ]
+  },
+  {
+    "id": "fiery-furnace",
+    "title": "The three young men in the furnace",
+    "summary": "Three Jews refuse to worship a golden statue and are kept safe in the fire. The Catholic text includes their song of praise.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -600,
+      "end": -562
+    },
+    "sequence": 1020,
+    "era": "exile",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Daniel 3:1–97"
+      }
+    ],
+    "note": "This is the setting of the story. Most scholars date the Book of Daniel to about 165 BC."
+  },
+  {
+    "id": "susanna",
+    "title": "Daniel saves Susanna",
+    "summary": "The young Daniel exposes two elders who falsely accused Susanna.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -600,
+      "end": -539
+    },
+    "sequence": 1030,
+    "era": "exile",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Daniel 13:1–64"
+      }
+    ],
+    "note": "This chapter is in Catholic and Orthodox Bibles. Protestant Bibles leave it out or place it in the Apocrypha."
+  },
+  {
+    "id": "jehoiachin-released",
+    "title": "King Jehoiachin released from prison",
+    "summary": "A new Babylonian king frees Judah's captive king and gives him a place at his table.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -561,
+      "end": -561
+    },
+    "sequence": 1040,
+    "era": "exile",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 25:27–30"
+      }
+    ]
+  },
+  {
+    "id": "belshazzars-feast",
+    "title": "Belshazzar's feast and the fall of Babylon",
+    "summary": "Daniel reads the writing on the wall, and Babylon falls to the Persian empire.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -539,
+      "end": -539
+    },
+    "sequence": 1050,
+    "era": "exile",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Daniel 5:1–6:1"
+      }
+    ],
+    "note": "The fall of Babylon in 539 BC is well attested. The feast is known mainly from Daniel."
+  },
+  {
+    "id": "daniel-lions-den",
+    "title": "Daniel in the lions' den",
+    "summary": "Daniel is thrown to the lions for praying to God and comes out unharmed.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -539,
+      "end": -530
+    },
+    "sequence": 1060,
+    "era": "exile",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Daniel 6:2–29"
+      }
+    ]
+  },
+  {
+    "id": "edict-of-cyrus",
+    "title": "Cyrus lets the exiles go home",
+    "summary": "The Persian king Cyrus allows the Jews to return and rebuild the Temple.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -538,
+      "end": -538
+    },
+    "sequence": 1070,
+    "era": "return",
+    "region": "persia",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Ezra 1:1–11"
+      },
+      {
+        "work": "bible",
+        "ref": "Isaiah 45:1–7"
+      }
+    ]
+  },
+  {
+    "id": "first-return",
+    "title": "First return to Jerusalem",
+    "summary": "Exiles return under Zerubbabel and Jeshua, restore the altar and lay the Temple's foundations.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -538,
+      "end": -536
+    },
+    "sequence": 1080,
+    "era": "return",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Ezra 2:1–3:13"
+      }
+    ]
+  },
+  {
+    "id": "haggai-and-zechariah",
+    "title": "Haggai and Zechariah urge rebuilding",
+    "summary": "Two prophets stir the people to restart work on the Temple.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -520,
+      "end": -520
+    },
+    "sequence": 1090,
+    "era": "return",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Haggai 1:1–15"
+      },
+      {
+        "work": "bible",
+        "ref": "Zechariah 1:1–17"
+      },
+      {
+        "work": "bible",
+        "ref": "Ezra 5:1–2"
+      }
+    ]
+  },
+  {
+    "id": "second-temple",
+    "title": "The Second Temple is completed",
+    "summary": "The rebuilt Temple is dedicated with joy, about seventy years after the first was destroyed.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -515,
+      "end": -515
+    },
+    "sequence": 1100,
+    "era": "return",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Ezra 6:13–22"
+      }
+    ]
+  },
+  {
+    "id": "esther",
+    "title": "Esther saves her people",
+    "summary": "Esther, the Jewish queen of Persia, risks her life to stop a plot to kill the Jews. The feast of Purim recalls it.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -479,
+      "end": -473
+    },
+    "sequence": 1110,
+    "era": "return",
+    "region": "persia",
+    "place": "Susa",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Esther 2:1–18"
+      },
+      {
+        "work": "bible",
+        "ref": "Esther 4:1–17"
+      },
+      {
+        "work": "bible",
+        "ref": "Esther 7:1–10"
+      }
+    ],
+    "note": "Set under Ahasuerus, usually identified with Xerxes I. Many scholars read the book as a historical story."
+  },
+  {
+    "id": "ezra-returns",
+    "title": "Ezra brings the Law to Jerusalem",
+    "summary": "The priest and scribe Ezra leads another group home and teaches the Law.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -458,
+      "end": -458
+    },
+    "sequence": 1120,
+    "era": "return",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Ezra 7:1–8:36"
+      }
+    ],
+    "note": "Some scholars place Ezra after Nehemiah, in 398 BC."
+  },
+  {
+    "id": "nehemiah-rebuilds-walls",
+    "title": "Nehemiah rebuilds Jerusalem's walls",
+    "summary": "The Persian king's cupbearer returns as governor, and the walls are rebuilt in 52 days.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -445,
+      "end": -445
+    },
+    "sequence": 1130,
+    "era": "return",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Nehemiah 2:1–20"
+      },
+      {
+        "work": "bible",
+        "ref": "Nehemiah 6:1–19"
+      }
+    ]
+  },
+  {
+    "id": "reading-of-the-law",
+    "title": "Ezra reads the Law to the people",
+    "summary": "Ezra reads the Law aloud in public, and the people weep, celebrate and renew the covenant.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -445,
+      "end": -445
+    },
+    "sequence": 1140,
+    "era": "return",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Nehemiah 8:1–18"
+      }
+    ]
+  },
+  {
+    "id": "malachi",
+    "title": "Malachi foretells a messenger",
+    "summary": "Malachi announces a messenger who will prepare the Lord's way, whom the Gospels identify with John the Baptist.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -460,
+      "end": -430
+    },
+    "sequence": 1150,
+    "era": "return",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Malachi 3:1–5"
+      },
+      {
+        "work": "bible",
+        "ref": "Malachi 3:23–24"
+      }
+    ]
+  },
+  {
+    "id": "alexander-the-great",
+    "title": "Conquests of Alexander the Great",
+    "summary": "Alexander defeats Persia and brings the Jewish people under Greek rule. His generals divide the empire after his death.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -334,
+      "end": -323
+    },
+    "sequence": 1160,
+    "era": "maccabees",
+    "region": "persia",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 1:1–9"
+      }
+    ]
+  },
+  {
+    "id": "septuagint",
+    "title": "The Scriptures translated into Greek",
+    "summary": "Jewish scholars in Alexandria begin the Greek translation known as the Septuagint, which the first Christians used widely.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -280,
+      "end": -250
+    },
+    "sequence": 1170,
+    "era": "maccabees",
+    "region": "egypt",
+    "place": "Alexandria",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "letter-of-aristeas",
+        "ref": "whole work"
+      }
+    ],
+    "note": "The Letter of Aristeas tells how the Law was translated. The other books followed over the next two centuries."
+  },
+  {
+    "id": "seleucids-take-judea",
+    "title": "Judea passes to the Seleucid kings",
+    "summary": "Antiochus III of Syria takes Judea from the Ptolemies of Egypt.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -200,
+      "end": -198
+    },
+    "sequence": 1180,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "antiquities",
+        "ref": "12.3.3"
+      }
+    ]
+  },
+  {
+    "id": "book-of-sirach",
+    "title": "Ben Sira writes the Book of Sirach",
+    "summary": "A Jerusalem teacher collects his wisdom sayings, which his grandson later translates into Greek.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -200,
+      "end": -175
+    },
+    "sequence": 1190,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Sirach 50:27–29"
+      }
+    ]
+  },
+  {
+    "id": "heliodorus",
+    "title": "Heliodorus driven from the Temple",
+    "summary": "A Seleucid official sent to seize the Temple treasury is struck down by heavenly figures.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -178,
+      "end": -178
+    },
+    "sequence": 1200,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Maccabees 3:1–40"
+      }
+    ]
+  },
+  {
+    "id": "antiochus-iv",
+    "title": "Reign of Antiochus IV Epiphanes",
+    "summary": "The Seleucid king promotes Greek customs in Jerusalem, sells the high priesthood and turns to persecution.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -175,
+      "end": -164
+    },
+    "sequence": 1210,
+    "era": "maccabees",
+    "region": "syria",
+    "place": "Antioch",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 1:10–15"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 6:1–17"
+      }
+    ]
+  },
+  {
+    "id": "temple-desecrated",
+    "title": "The Temple is desecrated",
+    "summary": "Antiochus bans Jewish practice and sets up a pagan altar in the Temple.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -167,
+      "end": -167
+    },
+    "sequence": 1220,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 1:41–64"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Maccabees 6:1–11"
+      }
+    ]
+  },
+  {
+    "id": "maccabean-martyrs",
+    "title": "Martyrdom of Eleazar and the seven brothers",
+    "summary": "Eleazar, seven brothers and their mother die rather than break the Law, trusting in the resurrection of the dead.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -167,
+      "end": -167
+    },
+    "sequence": 1230,
+    "era": "maccabees",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Maccabees 6:18–7:42"
+      }
+    ]
+  },
+  {
+    "id": "maccabean-revolt",
+    "title": "Mattathias starts the Maccabean revolt",
+    "summary": "The priest Mattathias refuses to offer pagan sacrifice and flees to the hills with his sons.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -167,
+      "end": -166
+    },
+    "sequence": 1240,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Modein",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 2:1–70"
+      }
+    ]
+  },
+  {
+    "id": "judas-maccabeus",
+    "title": "Judas Maccabeus leads the revolt",
+    "summary": "Judas wins a series of victories against larger Seleucid armies before falling in battle.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -166,
+      "end": -160
+    },
+    "sequence": 1250,
+    "era": "maccabees",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 3:1–4:35"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 9:1–22"
+      }
+    ]
+  },
+  {
+    "id": "temple-rededicated",
+    "title": "The Temple is rededicated",
+    "summary": "Judas purifies the Temple and restores its worship. The feast of Hanukkah recalls it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -164,
+      "end": -164
+    },
+    "sequence": 1260,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 4:36–61"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Maccabees 10:1–8"
+      }
+    ]
+  },
+  {
+    "id": "prayer-for-the-dead",
+    "title": "Judas has sacrifice offered for the dead",
+    "summary": "Judas sends an offering for his fallen soldiers, a passage Catholics cite in support of prayer for the dead.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -163,
+      "end": -163
+    },
+    "sequence": 1270,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Adullam",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Maccabees 12:38–46"
+      }
+    ]
+  },
+  {
+    "id": "jonathan-high-priest",
+    "title": "Jonathan becomes high priest",
+    "summary": "Judas's brother Jonathan, now leader, is appointed high priest.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -152,
+      "end": -152
+    },
+    "sequence": 1280,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 10:1–21"
+      }
+    ]
+  },
+  {
+    "id": "simon-independence",
+    "title": "Judea gains independence under Simon",
+    "summary": "Simon, the last of the brothers, frees Judea from tribute and is made leader and high priest.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -142,
+      "end": -142
+    },
+    "sequence": 1290,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 13:31–53"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 14:25–49"
+      }
+    ]
+  },
+  {
+    "id": "death-of-simon",
+    "title": "Simon is murdered",
+    "summary": "Simon is killed by his son-in-law, and his son John Hyrcanus takes over. The Old Testament's history ends here.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -134,
+      "end": -134
+    },
+    "sequence": 1300,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Fortress of Dok, near Jericho",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Maccabees 16:11–24"
+      }
+    ]
+  },
+  {
+    "id": "book-of-wisdom",
+    "title": "The Book of Wisdom is written",
+    "summary": "A Greek-speaking Jewish author writes on wisdom and life after death, probably the last Old Testament book written.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -100,
+      "end": -1
+    },
+    "sequence": 1310,
+    "era": "maccabees",
+    "region": "egypt",
+    "place": "Alexandria",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Wisdom 1:1–15"
+      },
+      {
+        "work": "bible",
+        "ref": "Wisdom 3:1–9"
+      }
+    ]
+  },
+  {
+    "id": "pompey-takes-jerusalem",
+    "title": "Rome takes Jerusalem",
+    "summary": "The Roman general Pompey captures Jerusalem, and Judea comes under Roman power.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -63,
+      "end": -63
+    },
+    "sequence": 1320,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "antiquities",
+        "ref": "14.4"
+      }
+    ]
+  },
+  {
+    "id": "reign-of-herod",
+    "title": "Reign of Herod the Great",
+    "summary": "Rome's client king rules Judea and is on the throne when Jesus is born.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -37,
+      "end": -4
+    },
+    "sequence": 1330,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 2:1"
+      },
+      {
+        "work": "antiquities",
+        "ref": "14.16–17.8"
+      }
+    ],
+    "note": "Rome named Herod king around 40 BC, and he took Jerusalem in 37 BC."
+  },
+  {
+    "id": "herod-rebuilds-temple",
+    "title": "Herod begins rebuilding the Temple",
+    "summary": "Herod greatly enlarges the Second Temple, the one Jesus knew.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -20,
+      "end": -19
+    },
+    "sequence": 1340,
+    "era": "maccabees",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 2:20"
+      },
+      {
+        "work": "antiquities",
+        "ref": "15.11"
+      }
+    ]
+  },
+  {
+    "id": "birth-of-mary",
+    "title": "Birth of the Virgin Mary",
+    "summary": "Mary is born to Joachim and Anne, according to early Christian tradition. Catholics celebrate her birth on 8 September.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -25,
+      "end": -15
+    },
+    "sequence": 1350,
+    "era": "early-life-of-jesus",
+    "region": "holy-land",
+    "place": "Jerusalem or Nazareth",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "protoevangelium",
+        "ref": "1–5"
+      }
+    ],
+    "note": "Not told in the Bible. The date is a rough estimate from the birth of Jesus."
+  },
+  {
+    "id": "john-the-baptist-announced",
+    "title": "Birth of John the Baptist foretold",
+    "summary": "The angel Gabriel tells the priest Zechariah that his wife Elizabeth will bear a son.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -7,
+      "end": -5
+    },
+    "sequence": 1360,
+    "era": "early-life-of-jesus",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 1:5–25"
+      }
+    ]
+  },
+  {
+    "id": "annunciation",
+    "title": "The Annunciation",
+    "summary": "Gabriel tells Mary that she will conceive Jesus by the Holy Spirit, and she says yes.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -7,
+      "end": -5
+    },
+    "sequence": 1370,
+    "era": "early-life-of-jesus",
+    "region": "holy-land",
+    "place": "Nazareth",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 1:26–38"
+      }
+    ]
+  },
+  {
+    "id": "visitation",
+    "title": "The Visitation",
+    "summary": "Mary visits her relative Elizabeth and proclaims the Magnificat.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -7,
+      "end": -5
+    },
+    "sequence": 1380,
+    "era": "early-life-of-jesus",
+    "region": "holy-land",
+    "place": "Hill country of Judah",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 1:39–56"
+      }
+    ]
+  },
+  {
+    "id": "birth-of-john-the-baptist",
+    "title": "Birth of John the Baptist",
+    "summary": "John is born, and his father Zechariah regains his speech and praises God.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -7,
+      "end": -5
+    },
+    "sequence": 1390,
+    "era": "early-life-of-jesus",
+    "region": "holy-land",
+    "place": "Hill country of Judah",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 1:57–80"
+      }
+    ]
+  },
+  {
+    "id": "birth-of-jesus",
+    "title": "Birth of Jesus",
+    "summary": "Jesus is born in Bethlehem, and shepherds come to see him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -6,
+      "end": -4
+    },
+    "sequence": 1400,
+    "era": "early-life-of-jesus",
+    "region": "holy-land",
+    "place": "Bethlehem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 2:1–20"
+      },
+      {
+        "work": "bible",
+        "ref": "Matthew 1:18–25"
+      }
+    ],
+    "note": "Jesus was born before Herod died, usually dated to 4 BC. The AD count was fixed centuries later and is a few years out."
+  },
+  {
+    "id": "presentation-in-the-temple",
+    "title": "The Presentation in the Temple",
+    "summary": "Mary and Joseph present Jesus in the Temple, where Simeon and Anna recognise him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -6,
+      "end": -4
+    },
+    "sequence": 1410,
+    "era": "early-life-of-jesus",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 2:22–38"
+      }
+    ]
+  },
+  {
+    "id": "visit-of-the-magi",
+    "title": "Visit of the Magi",
+    "summary": "Wise men from the east follow a star and bring gifts to the child Jesus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -6,
+      "end": -4
+    },
+    "sequence": 1420,
+    "era": "early-life-of-jesus",
+    "region": "holy-land",
+    "place": "Bethlehem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 2:1–12"
+      }
+    ]
+  },
+  {
+    "id": "flight-into-egypt",
+    "title": "Flight into Egypt",
+    "summary": "The Holy Family escapes to Egypt as Herod orders the killing of Bethlehem's infant boys. They later settle in Nazareth.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -6,
+      "end": -4
+    },
+    "sequence": 1430,
+    "era": "early-life-of-jesus",
+    "region": "egypt",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 2:13–23"
+      }
+    ]
+  },
+  {
+    "id": "finding-in-the-temple",
+    "title": "Jesus found in the Temple",
+    "summary": "At twelve, Jesus is found among the teachers after being missing for three days.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 7,
+      "end": 9
+    },
+    "sequence": 1440,
+    "era": "early-life-of-jesus",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 2:41–52"
+      }
+    ]
+  },
+  {
+    "id": "john-the-baptist-preaches",
+    "title": "John the Baptist preaches",
+    "summary": "John calls people to repentance and baptises them, announcing one greater than himself.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 27,
+      "end": 29
+    },
+    "sequence": 1450,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "River Jordan",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 3:1–18"
+      },
+      {
+        "work": "bible",
+        "ref": "Matthew 3:1–12"
+      }
+    ],
+    "note": "Luke dates this to the fifteenth year of the emperor Tiberius."
+  },
+  {
+    "id": "baptism-of-jesus",
+    "title": "Baptism of Jesus",
+    "summary": "John baptises Jesus, the Spirit descends like a dove, and a voice from heaven calls him the beloved Son.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 27,
+      "end": 29
+    },
+    "sequence": 1460,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "River Jordan",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 3:13–17"
+      },
+      {
+        "work": "bible",
+        "ref": "Mark 1:9–11"
+      }
+    ]
+  },
+  {
+    "id": "temptation-of-jesus",
+    "title": "Temptation in the desert",
+    "summary": "Jesus fasts for forty days and rejects the devil's temptations.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 27,
+      "end": 29
+    },
+    "sequence": 1470,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Judean desert",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 4:1–11"
+      },
+      {
+        "work": "bible",
+        "ref": "Luke 4:1–13"
+      }
+    ]
+  },
+  {
+    "id": "wedding-at-cana",
+    "title": "Wedding at Cana",
+    "summary": "At his mother's request Jesus turns water into wine, the first of his signs in John's Gospel.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 27,
+      "end": 29
+    },
+    "sequence": 1480,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Cana",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 2:1–12"
+      }
+    ]
+  },
+  {
+    "id": "nicodemus",
+    "title": "Jesus and Nicodemus",
+    "summary": "Jesus tells the Pharisee Nicodemus that he must be born of water and Spirit.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1490,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 3:1–21"
+      }
+    ]
+  },
+  {
+    "id": "samaritan-woman",
+    "title": "Jesus and the Samaritan woman",
+    "summary": "Jesus asks a woman for a drink at Jacob's well and offers her living water.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1500,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Sychar, Samaria",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 4:4–42"
+      }
+    ]
+  },
+  {
+    "id": "rejection-at-nazareth",
+    "title": "Jesus rejected at Nazareth",
+    "summary": "Jesus reads from Isaiah in his home synagogue, and the townspeople drive him out.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1510,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Nazareth",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 4:16–30"
+      }
+    ]
+  },
+  {
+    "id": "first-disciples",
+    "title": "Jesus calls the first disciples",
+    "summary": "Simon Peter, Andrew, James and John leave their nets to follow Jesus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1520,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Sea of Galilee",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 1:16–20"
+      },
+      {
+        "work": "bible",
+        "ref": "Luke 5:1–11"
+      }
+    ]
+  },
+  {
+    "id": "healing-the-paralytic",
+    "title": "Jesus heals and forgives a paralysed man",
+    "summary": "Friends lower a paralysed man through a roof. Jesus forgives his sins and heals him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1530,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Capernaum",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 2:1–12"
+      }
+    ]
+  },
+  {
+    "id": "twelve-apostles",
+    "title": "Jesus chooses the Twelve Apostles",
+    "summary": "After a night in prayer Jesus chooses twelve to be with him and to preach.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1540,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Galilee",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 3:13–19"
+      },
+      {
+        "work": "bible",
+        "ref": "Luke 6:12–16"
+      }
+    ]
+  },
+  {
+    "id": "sermon-on-the-mount",
+    "title": "Sermon on the Mount",
+    "summary": "Jesus teaches the Beatitudes, love of enemies and the Our Father.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1550,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Galilee",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 5:1–7:29"
+      }
+    ]
+  },
+  {
+    "id": "calming-the-storm",
+    "title": "Jesus calms the storm",
+    "summary": "Jesus stills a storm with a word, and his disciples wonder who he is.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1560,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Sea of Galilee",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 4:35–41"
+      }
+    ]
+  },
+  {
+    "id": "jairus-daughter",
+    "title": "Jesus raises Jairus's daughter",
+    "summary": "Jesus heals a woman who touches his cloak and raises a synagogue leader's daughter to life.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1570,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Galilee",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 5:21–43"
+      }
+    ]
+  },
+  {
+    "id": "death-of-john-the-baptist",
+    "title": "Death of John the Baptist",
+    "summary": "Herod Antipas has John beheaded at the request of Herodias's daughter.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1580,
+    "era": "ministry-of-jesus",
+    "region": "transjordan",
+    "place": "Machaerus",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 6:14–29"
+      },
+      {
+        "work": "antiquities",
+        "ref": "18.5.2"
+      }
+    ],
+    "note": "Josephus names the fortress of Machaerus as the place."
+  },
+  {
+    "id": "feeding-the-five-thousand",
+    "title": "Feeding of the five thousand",
+    "summary": "Jesus feeds a great crowd with five loaves and two fish.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1590,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Sea of Galilee",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 6:30–44"
+      },
+      {
+        "work": "bible",
+        "ref": "John 6:1–15"
+      }
+    ]
+  },
+  {
+    "id": "walking-on-water",
+    "title": "Jesus walks on the water",
+    "summary": "Jesus walks across the lake to his disciples. Peter steps out to him and begins to sink.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1600,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Sea of Galilee",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 14:22–33"
+      }
+    ]
+  },
+  {
+    "id": "bread-of-life",
+    "title": "The Bread of Life teaching",
+    "summary": "Jesus calls himself the living bread from heaven, a key text for Catholic belief in the Eucharist.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1610,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Capernaum",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 6:22–71"
+      }
+    ]
+  },
+  {
+    "id": "peters-confession",
+    "title": "Peter's confession and the keys",
+    "summary": "Peter calls Jesus the Messiah, and Jesus gives him the keys of the kingdom. Catholics see here the basis of the papacy.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1620,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Caesarea Philippi",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 16:13–20"
+      }
+    ]
+  },
+  {
+    "id": "transfiguration",
+    "title": "The Transfiguration",
+    "summary": "Jesus shines with glory before Peter, James and John, with Moses and Elijah beside him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1630,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "A high mountain, traditionally Tabor",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 17:1–8"
+      },
+      {
+        "work": "bible",
+        "ref": "Luke 9:28–36"
+      }
+    ]
+  },
+  {
+    "id": "good-samaritan",
+    "title": "Parable of the Good Samaritan",
+    "summary": "Asked who counts as a neighbour, Jesus tells of a Samaritan who helps a wounded stranger.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1640,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 10:25–37"
+      }
+    ]
+  },
+  {
+    "id": "prodigal-son",
+    "title": "Parable of the Prodigal Son",
+    "summary": "Jesus tells of a father who runs to welcome home his lost son.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 28,
+      "end": 30
+    },
+    "sequence": 1650,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 15:11–32"
+      }
+    ]
+  },
+  {
+    "id": "raising-of-lazarus",
+    "title": "Raising of Lazarus",
+    "summary": "Jesus calls his friend Lazarus out of the tomb after four days.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1660,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Bethany",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 11:1–44"
+      }
+    ]
+  },
+  {
+    "id": "zacchaeus",
+    "title": "Jesus and Zacchaeus",
+    "summary": "A tax collector climbs a tree to see Jesus, welcomes him home and promises to repay those he cheated.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1670,
+    "era": "ministry-of-jesus",
+    "region": "holy-land",
+    "place": "Jericho",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 19:1–10"
+      }
+    ]
+  },
+  {
+    "id": "palm-sunday",
+    "title": "Entry into Jerusalem (Palm Sunday)",
+    "summary": "Jesus rides into Jerusalem on a donkey, and crowds greet him with branches.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1680,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 21:1–11"
+      },
+      {
+        "work": "bible",
+        "ref": "John 12:12–19"
+      }
+    ]
+  },
+  {
+    "id": "cleansing-the-temple",
+    "title": "Jesus clears the Temple",
+    "summary": "Jesus drives out the traders and money changers.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1690,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 11:15–19"
+      },
+      {
+        "work": "bible",
+        "ref": "John 2:13–22"
+      }
+    ],
+    "note": "John places this at the start of Jesus' ministry rather than in his last week."
+  },
+  {
+    "id": "judas-betrays",
+    "title": "Judas agrees to betray Jesus",
+    "summary": "Judas Iscariot agrees to hand Jesus over for thirty pieces of silver.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1700,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 26:14–16"
+      }
+    ]
+  },
+  {
+    "id": "last-supper",
+    "title": "The Last Supper",
+    "summary": "Jesus shares bread and wine as his body and blood, and washes his disciples' feet. Catholics see here the start of the Eucharist and the priesthood.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1710,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 22:7–23"
+      },
+      {
+        "work": "bible",
+        "ref": "John 13:1–20"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Corinthians 11:23–26"
+      }
+    ]
+  },
+  {
+    "id": "agony-in-the-garden",
+    "title": "Agony in the garden and arrest",
+    "summary": "Jesus prays in anguish and accepts his Father's will. He is then arrested.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1720,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Gethsemane",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 14:32–52"
+      }
+    ]
+  },
+  {
+    "id": "trial-before-sanhedrin",
+    "title": "Trial before the high priest, and Peter's denial",
+    "summary": "Jesus is condemned by the council, while Peter denies three times that he knows him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1730,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 14:53–72"
+      }
+    ]
+  },
+  {
+    "id": "trial-before-pilate",
+    "title": "Trial before Pilate",
+    "summary": "The Roman governor finds no guilt in Jesus but hands him over to be crucified.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1740,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 18:28–19:16"
+      },
+      {
+        "work": "bible",
+        "ref": "Luke 23:1–25"
+      }
+    ]
+  },
+  {
+    "id": "crucifixion",
+    "title": "Crucifixion and death of Jesus",
+    "summary": "Jesus is crucified between two criminals and dies on the cross.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1750,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Golgotha, Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 15:21–41"
+      },
+      {
+        "work": "bible",
+        "ref": "John 19:17–37"
+      }
+    ],
+    "note": "The two most favoured dates are April AD 30 and April AD 33. This list uses 30 throughout."
+  },
+  {
+    "id": "burial-of-jesus",
+    "title": "Burial of Jesus",
+    "summary": "Joseph of Arimathea lays Jesus in a new tomb, and a guard is set.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1760,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 27:57–66"
+      },
+      {
+        "work": "bible",
+        "ref": "John 19:38–42"
+      }
+    ]
+  },
+  {
+    "id": "resurrection",
+    "title": "The Resurrection",
+    "summary": "On the third day the tomb is found empty, and the risen Jesus appears to Mary Magdalene and others.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1770,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 28:1–10"
+      },
+      {
+        "work": "bible",
+        "ref": "John 20:1–18"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Corinthians 15:3–8"
+      }
+    ]
+  },
+  {
+    "id": "road-to-emmaus",
+    "title": "The road to Emmaus",
+    "summary": "Two disciples meet the risen Jesus on the road and recognise him in the breaking of the bread.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1780,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Emmaus",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 24:13–35"
+      }
+    ]
+  },
+  {
+    "id": "doubting-thomas",
+    "title": "Jesus appears to the apostles and Thomas",
+    "summary": "Jesus gives the apostles the Holy Spirit and power to forgive sins. A week later Thomas believes.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1790,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 20:19–29"
+      }
+    ]
+  },
+  {
+    "id": "feed-my-sheep",
+    "title": "Jesus tells Peter to feed his sheep",
+    "summary": "By the lake, Peter three times declares his love, and Jesus entrusts his flock to him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1800,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Sea of Galilee",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 21:1–19"
+      }
+    ]
+  },
+  {
+    "id": "great-commission",
+    "title": "The Great Commission",
+    "summary": "Jesus sends the disciples to baptise and teach all nations.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1810,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Galilee",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 28:16–20"
+      }
+    ]
+  },
+  {
+    "id": "ascension",
+    "title": "The Ascension",
+    "summary": "Forty days after the Resurrection, Jesus is taken up into heaven.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1820,
+    "era": "passion-and-resurrection",
+    "region": "holy-land",
+    "place": "Mount of Olives",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 1:1–12"
+      },
+      {
+        "work": "bible",
+        "ref": "Luke 24:50–53"
+      }
+    ]
+  },
+  {
+    "id": "matthias-chosen",
+    "title": "Matthias replaces Judas",
+    "summary": "The apostles pray and cast lots, and Matthias joins the Twelve.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1830,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 1:15–26"
+      }
+    ]
+  },
+  {
+    "id": "pentecost",
+    "title": "Pentecost",
+    "summary": "The Holy Spirit comes upon the disciples, Peter preaches, and about three thousand people are baptised.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 30,
+      "end": 30
+    },
+    "sequence": 1840,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 2:1–41"
+      }
+    ]
+  },
+  {
+    "id": "first-deacons",
+    "title": "The Seven are chosen to serve",
+    "summary": "The apostles lay hands on seven men, including Stephen, traditionally seen as the first deacons.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 31,
+      "end": 34
+    },
+    "sequence": 1850,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 6:1–7"
+      }
+    ]
+  },
+  {
+    "id": "martyrdom-of-stephen",
+    "title": "Martyrdom of Stephen",
+    "summary": "Stephen becomes the first Christian martyr, stoned as Saul looks on.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 33,
+      "end": 36
+    },
+    "sequence": 1860,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 6:8–8:1"
+      }
+    ]
+  },
+  {
+    "id": "philip-and-the-ethiopian",
+    "title": "Philip baptises the Ethiopian official",
+    "summary": "Philip explains Isaiah to an Ethiopian court official and baptises him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 33,
+      "end": 36
+    },
+    "sequence": 1870,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Road to Gaza",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 8:26–40"
+      }
+    ]
+  },
+  {
+    "id": "conversion-of-paul",
+    "title": "Conversion of Paul",
+    "summary": "The risen Jesus appears to Saul, who had persecuted Christians, and he becomes the apostle Paul.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 33,
+      "end": 36
+    },
+    "sequence": 1880,
+    "era": "early-church",
+    "region": "syria",
+    "place": "Road to Damascus",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 9:1–19"
+      },
+      {
+        "work": "bible",
+        "ref": "Galatians 1:11–17"
+      }
+    ]
+  },
+  {
+    "id": "cornelius-baptised",
+    "title": "Peter baptises Cornelius",
+    "summary": "After a vision, Peter baptises a Roman centurion and his household, opening the Church to Gentiles.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 37,
+      "end": 41
+    },
+    "sequence": 1890,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Caesarea",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 10:1–48"
+      }
+    ]
+  },
+  {
+    "id": "christians-at-antioch",
+    "title": "Disciples first called Christians",
+    "summary": "Barnabas and Saul teach at Antioch, where the name \"Christian\" is first used.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 40,
+      "end": 44
+    },
+    "sequence": 1900,
+    "era": "early-church",
+    "region": "syria",
+    "place": "Antioch",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 11:19–26"
+      }
+    ]
+  },
+  {
+    "id": "james-killed-peter-freed",
+    "title": "James is killed and Peter freed",
+    "summary": "Herod Agrippa I has the apostle James killed. An angel frees Peter from prison.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 41,
+      "end": 44
+    },
+    "sequence": 1910,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 12:1–19"
+      }
+    ]
+  },
+  {
+    "id": "death-of-herod-agrippa",
+    "title": "Death of Herod Agrippa I",
+    "summary": "The king dies suddenly after accepting praise as a god.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 44,
+      "end": 44
+    },
+    "sequence": 1920,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Caesarea",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 12:20–23"
+      },
+      {
+        "work": "antiquities",
+        "ref": "19.8.2"
+      }
+    ]
+  },
+  {
+    "id": "pauls-first-journey",
+    "title": "Paul's first missionary journey",
+    "summary": "Paul and Barnabas preach in Cyprus and Asia Minor and found communities among Gentiles.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 46,
+      "end": 49
+    },
+    "sequence": 1930,
+    "era": "early-church",
+    "region": "asia-minor",
+    "place": "Cyprus and southern Asia Minor",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 13:1–14:28"
+      }
+    ]
+  },
+  {
+    "id": "council-of-jerusalem",
+    "title": "Council of Jerusalem",
+    "summary": "The apostles and elders decide that Gentile converts need not be circumcised.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 49,
+      "end": 50
+    },
+    "sequence": 1940,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 15:1–35"
+      },
+      {
+        "work": "bible",
+        "ref": "Galatians 2:1–10"
+      }
+    ]
+  },
+  {
+    "id": "pauls-second-journey",
+    "title": "Paul's second missionary journey",
+    "summary": "Paul carries the Gospel into Europe, preaching at Philippi, Thessalonica, Athens and Corinth.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 50,
+      "end": 52
+    },
+    "sequence": 1950,
+    "era": "early-church",
+    "region": "greece",
+    "place": "Asia Minor, Macedonia and Greece",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 15:36–18:22"
+      }
+    ]
+  },
+  {
+    "id": "first-thessalonians",
+    "title": "Paul writes 1 Thessalonians",
+    "summary": "Paul encourages the church at Thessalonica in what is probably the oldest New Testament book.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 50,
+      "end": 51
+    },
+    "sequence": 1960,
+    "era": "early-church",
+    "region": "greece",
+    "place": "Corinth",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Thessalonians 1:1–10"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Thessalonians 4:13–18"
+      }
+    ]
+  },
+  {
+    "id": "paul-before-gallio",
+    "title": "Paul before Gallio",
+    "summary": "The Roman governor Gallio dismisses a case against Paul.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 51,
+      "end": 52
+    },
+    "sequence": 1970,
+    "era": "early-church",
+    "region": "greece",
+    "place": "Corinth",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 18:12–17"
+      }
+    ],
+    "note": "An inscription at Delphi dates Gallio's term, making this the firmest date in Paul's life."
+  },
+  {
+    "id": "pauls-third-journey",
+    "title": "Paul's third missionary journey",
+    "summary": "Paul spends over two years at Ephesus and revisits the churches of Macedonia and Greece.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 53,
+      "end": 58
+    },
+    "sequence": 1980,
+    "era": "early-church",
+    "region": "asia-minor",
+    "place": "Ephesus, Macedonia and Greece",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 18:23–21:16"
+      }
+    ]
+  },
+  {
+    "id": "letters-to-corinth",
+    "title": "Paul writes to the Corinthians",
+    "summary": "Paul addresses divisions in Corinth and writes on love, the Eucharist and the resurrection.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 54,
+      "end": 57
+    },
+    "sequence": 1990,
+    "era": "early-church",
+    "region": "asia-minor",
+    "place": "Ephesus and Macedonia",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "1 Corinthians 13:1–13"
+      },
+      {
+        "work": "bible",
+        "ref": "1 Corinthians 15:1–58"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Corinthians 5:16–21"
+      }
+    ]
+  },
+  {
+    "id": "letter-to-romans",
+    "title": "Paul writes to the Romans",
+    "summary": "Paul sets out his teaching on faith, grace and salvation before a planned visit to Rome.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 56,
+      "end": 58
+    },
+    "sequence": 2000,
+    "era": "early-church",
+    "region": "greece",
+    "place": "Corinth",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Romans 1:1–17"
+      },
+      {
+        "work": "bible",
+        "ref": "Romans 16:21–23"
+      }
+    ]
+  },
+  {
+    "id": "paul-arrested",
+    "title": "Paul arrested in Jerusalem",
+    "summary": "Paul is seized at the Temple, taken into Roman custody and sent to Caesarea.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 58,
+      "end": 58
+    },
+    "sequence": 2010,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 21:27–23:35"
+      }
+    ]
+  },
+  {
+    "id": "paul-in-caesarea",
+    "title": "Paul imprisoned at Caesarea",
+    "summary": "Paul defends himself before Felix, Festus and Agrippa II, and appeals to Caesar.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 58,
+      "end": 60
+    },
+    "sequence": 2020,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Caesarea",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 24:1–26:32"
+      }
+    ]
+  },
+  {
+    "id": "paul-shipwrecked",
+    "title": "Paul's voyage and shipwreck",
+    "summary": "Sent to Rome by sea, Paul is shipwrecked on Malta.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 60,
+      "end": 61
+    },
+    "sequence": 2030,
+    "era": "early-church",
+    "region": "mediterranean",
+    "place": "Malta",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 27:1–28:10"
+      }
+    ]
+  },
+  {
+    "id": "paul-in-rome",
+    "title": "Paul under house arrest in Rome",
+    "summary": "Paul preaches freely for two years while awaiting trial. The Acts of the Apostles ends here.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 61,
+      "end": 63
+    },
+    "sequence": 2040,
+    "era": "early-church",
+    "region": "italy",
+    "place": "Rome",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Acts 28:16–31"
+      }
+    ]
+  },
+  {
+    "id": "james-of-jerusalem-killed",
+    "title": "Death of James, leader in Jerusalem",
+    "summary": "James, called the brother of the Lord, is stoned to death on the high priest's orders.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 62,
+      "end": 62
+    },
+    "sequence": 2050,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "antiquities",
+        "ref": "20.9.1"
+      }
+    ],
+    "note": "Not told in the New Testament. Catholic teaching understands \"brother\" here as a close relative."
+  },
+  {
+    "id": "neros-persecution",
+    "title": "Nero persecutes the Christians of Rome",
+    "summary": "After the great fire of Rome, the emperor Nero blames the Christians and has many killed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 64,
+      "end": 64
+    },
+    "sequence": 2060,
+    "era": "early-church",
+    "region": "italy",
+    "place": "Rome",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "annals",
+        "ref": "15.44"
+      }
+    ],
+    "note": "The fire is firmly dated to AD 64. The killings may have continued into the following year."
+  },
+  {
+    "id": "martyrdom-of-peter",
+    "title": "Martyrdom of Peter",
+    "summary": "Peter is crucified in Rome under Nero. Catholics honour him as the first pope.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 64,
+      "end": 67
+    },
+    "sequence": 2070,
+    "era": "early-church",
+    "region": "italy",
+    "place": "Rome",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 21:18–19"
+      },
+      {
+        "work": "church-history",
+        "ref": "2.25"
+      }
+    ],
+    "note": "John's Gospel hints at how Peter died. The details come from early Church tradition."
+  },
+  {
+    "id": "martyrdom-of-paul",
+    "title": "Martyrdom of Paul",
+    "summary": "Paul is beheaded in Rome under Nero, according to early Church tradition.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 64,
+      "end": 67
+    },
+    "sequence": 2080,
+    "era": "early-church",
+    "region": "italy",
+    "place": "Rome",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Timothy 4:6–8"
+      },
+      {
+        "work": "church-history",
+        "ref": "2.25"
+      }
+    ]
+  },
+  {
+    "id": "gospel-of-mark",
+    "title": "The Gospel of Mark is written",
+    "summary": "Mark writes what most scholars think is the earliest Gospel. Early tradition says that he recorded Peter's preaching.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 65,
+      "end": 70
+    },
+    "sequence": 2090,
+    "era": "early-church",
+    "region": "italy",
+    "place": "Traditionally Rome",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Mark 1:1"
+      },
+      {
+        "work": "church-history",
+        "ref": "3.39"
+      }
+    ]
+  },
+  {
+    "id": "destruction-of-second-temple",
+    "title": "Rome destroys Jerusalem and the Temple",
+    "summary": "Roman forces under Titus burn the Temple during the Jewish revolt.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 70,
+      "end": 70
+    },
+    "sequence": 2100,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Luke 21:5–24"
+      },
+      {
+        "work": "jewish-war",
+        "ref": "6.4–6.10"
+      }
+    ],
+    "note": "Jesus foretells the Temple's destruction in the Gospels. Josephus describes the event."
+  },
+  {
+    "id": "assumption-of-mary",
+    "title": "The Assumption of Mary",
+    "summary": "At the end of her earthly life Mary is taken body and soul into heavenly glory, according to Catholic teaching.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 2110,
+    "era": "early-church",
+    "region": "holy-land",
+    "place": "Traditionally Jerusalem or Ephesus",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "munificentissimus-deus",
+        "ref": "44"
+      }
+    ],
+    "note": "Not told in the Bible. Defined as dogma by Pope Pius XII in 1950, without giving a date or place."
+  },
+  {
+    "id": "gospels-of-matthew-and-luke",
+    "title": "The Gospels of Matthew and Luke are written",
+    "summary": "Two longer Gospels are written, both probably drawing on Mark. Luke's continues in the Acts of the Apostles.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 80,
+      "end": 90
+    },
+    "sequence": 2120,
+    "era": "early-church",
+    "region": "syria",
+    "place": "Matthew possibly at Antioch, Luke unknown",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Matthew 1:1"
+      },
+      {
+        "work": "bible",
+        "ref": "Luke 1:1–4"
+      },
+      {
+        "work": "bible",
+        "ref": "Acts 1:1–2"
+      }
+    ],
+    "note": "Older Church tradition held that Matthew wrote first, and some scholars still date these books before 70."
+  },
+  {
+    "id": "gospel-of-john",
+    "title": "The Gospel of John is written",
+    "summary": "The fourth Gospel presents Jesus as the eternal Word made flesh.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 90,
+      "end": 100
+    },
+    "sequence": 2130,
+    "era": "early-church",
+    "region": "asia-minor",
+    "place": "Traditionally Ephesus",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "John 1:1–18"
+      },
+      {
+        "work": "bible",
+        "ref": "John 20:30–31"
+      },
+      {
+        "work": "bible",
+        "ref": "John 21:24–25"
+      }
+    ]
+  },
+  {
+    "id": "book-of-revelation",
+    "title": "John's visions on Patmos",
+    "summary": "Exiled on Patmos, John writes down visions of Christ's final victory and a new heaven and earth, the last book of the Bible.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 95,
+      "end": 95
+    },
+    "sequence": 2140,
+    "era": "early-church",
+    "region": "greece",
+    "place": "Patmos",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Revelation 1:1–20"
+      },
+      {
+        "work": "bible",
+        "ref": "Revelation 21:1–8"
+      }
+    ],
+    "note": "Early tradition places this near the end of Domitian's reign (AD 81–96)."
+  },
+  {
+    "id": "death-of-john",
+    "title": "Death of the apostle John",
+    "summary": "By tradition John, the last of the apostles, dies at Ephesus in old age. This closes the age of the apostles.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 98,
+      "end": 100
+    },
+    "sequence": 2150,
+    "era": "early-church",
+    "region": "asia-minor",
+    "place": "Ephesus",
+    "traditions": [
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "against-heresies",
+        "ref": "3.3.4"
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "world",
+    "name": "Location unknown or worldwide"
+  },
+  {
+    "id": "holy-land",
+    "name": "Canaan, Israel and Judea"
+  },
+  {
+    "id": "transjordan",
+    "name": "East of the Jordan"
+  },
+  {
+    "id": "egypt",
+    "name": "Egypt"
+  },
+  {
+    "id": "sinai",
+    "name": "Sinai and the wilderness"
+  },
+  {
+    "id": "mesopotamia",
+    "name": "Mesopotamia"
+  },
+  {
+    "id": "persia",
+    "name": "Persia"
+  },
+  {
+    "id": "syria",
+    "name": "Syria"
+  },
+  {
+    "id": "asia-minor",
+    "name": "Asia Minor (Turkey)"
+  },
+  {
+    "id": "greece",
+    "name": "Greece and the Aegean"
+  },
+  {
+    "id": "mediterranean",
+    "name": "Mediterranean islands"
+  },
+  {
+    "id": "italy",
+    "name": "Italy"
+  }
+]

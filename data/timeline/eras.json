@@ -1,0 +1,67 @@
+[
+  {
+    "id": "primeval",
+    "tradition": "catholicism",
+    "name": "Creation and the first people"
+  },
+  {
+    "id": "patriarchs",
+    "tradition": "catholicism",
+    "name": "The patriarchs"
+  },
+  {
+    "id": "exodus",
+    "tradition": "catholicism",
+    "name": "Exodus and wilderness"
+  },
+  {
+    "id": "conquest-judges",
+    "tradition": "catholicism",
+    "name": "Settlement and the judges"
+  },
+  {
+    "id": "united-monarchy",
+    "tradition": "catholicism",
+    "name": "The united kingdom"
+  },
+  {
+    "id": "divided-kingdoms",
+    "tradition": "catholicism",
+    "name": "The divided kingdoms"
+  },
+  {
+    "id": "exile",
+    "tradition": "catholicism",
+    "name": "Exile in Babylon"
+  },
+  {
+    "id": "return",
+    "tradition": "catholicism",
+    "name": "Return and Persian rule"
+  },
+  {
+    "id": "maccabees",
+    "tradition": "catholicism",
+    "name": "Greek rule, the Maccabees and Rome"
+  },
+  {
+    "id": "early-life-of-jesus",
+    "tradition": "catholicism",
+    "name": "Birth and early life of Jesus"
+  },
+  {
+    "id": "ministry-of-jesus",
+    "tradition": "catholicism",
+    "name": "Ministry of Jesus"
+  },
+  {
+    "id": "passion-and-resurrection",
+    "tradition": "catholicism",
+    "name": "Passion and Resurrection"
+  },
+  {
+    "id": "early-church",
+    "tradition": "catholicism",
+    "name": "The early Church"
+  }
+]
