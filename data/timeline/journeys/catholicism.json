@@ -6208,5 +6208,4547 @@
         ]
       }
     ]
+  },
+  {
+    "id": "ignatius-taken-to-rome",
+    "title": "A prisoner's road to Rome",
+    "summary": "Ignatius travels under guard from Antioch to Rome, writing to churches along the way.",
+    "people": [
+      "ignatius-of-antioch"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 107,
+      "end": 117
+    },
+    "sequence": 850,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "ignatius-to-rome",
+    "stops": [
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "He is condemned and sent to Rome in chains.",
+        "sources": [
+          {
+            "work": "ignatius-letters",
+            "ref": "Romans 5"
+          }
+        ]
+      },
+      {
+        "place": "smyrna",
+        "certainty": "known",
+        "summary": "He meets Polycarp and writes to Ephesus, Magnesia, Tralles and Rome.",
+        "sources": [
+          {
+            "work": "ignatius-letters",
+            "ref": "Ephesians 21, Romans 10"
+          }
+        ]
+      },
+      {
+        "place": "troas",
+        "certainty": "known",
+        "summary": "He writes to Philadelphia, Smyrna and Polycarp before being hurried aboard ship.",
+        "sources": [
+          {
+            "work": "ignatius-letters",
+            "ref": "Smyrnaeans 12, Polycarp 8"
+          }
+        ]
+      },
+      {
+        "place": "neapolis",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He lands in Macedonia.",
+        "sources": [
+          {
+            "work": "ignatius-letters",
+            "ref": "Polycarp 8"
+          }
+        ]
+      },
+      {
+        "place": "philippi",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The church here welcomes him and asks Polycarp for copies of his letters.",
+        "sources": [
+          {
+            "work": "polycarp-philippians",
+            "ref": "1, 9, 13"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He dies here, thrown to wild beasts by the common account.",
+        "event": "ignatius-to-rome",
+        "sources": [
+          {
+            "work": "church-history",
+            "ref": "3.36"
+          }
+        ]
+      }
+    ],
+    "note": "The letters name the stops as far as Neapolis. The rest of the route is not recorded."
+  },
+  {
+    "id": "helena-to-the-holy-land",
+    "title": "Helena's pilgrimage",
+    "summary": "In old age the emperor's mother visits the holy places and founds churches there.",
+    "people": [
+      "helena"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 326,
+      "end": 328
+    },
+    "sequence": 860,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "helena-and-the-holy-sepulchre",
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "She sets out from the west.",
+        "assumed": true
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "She prays at the holy places and gives to the poor.",
+        "sources": [
+          {
+            "work": "life-of-constantine",
+            "ref": "3.42–45"
+          }
+        ]
+      },
+      {
+        "place": "bethlehem",
+        "certainty": "known",
+        "by": "land",
+        "summary": "She dedicates a church at the cave of the Nativity.",
+        "sources": [
+          {
+            "work": "life-of-constantine",
+            "ref": "3.43"
+          }
+        ]
+      },
+      {
+        "place": "mount-of-olives",
+        "certainty": "known",
+        "by": "land",
+        "summary": "She founds a church at the place of the Ascension.",
+        "sources": [
+          {
+            "work": "life-of-constantine",
+            "ref": "3.43"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "athanasius-exiles",
+    "title": "Exile in the west and the desert",
+    "summary": "Emperors drive Athanasius out again and again, and each time he comes back.",
+    "people": [
+      "athanasius"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 335,
+      "end": 373
+    },
+    "sequence": 870,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "athanasius-exiled",
+    "stops": [
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 335,
+          "end": 335
+        },
+        "summary": "He is bishop here.",
+        "sources": [
+          {
+            "work": "socrates-church-history",
+            "ref": "1.15"
+          }
+        ]
+      },
+      {
+        "place": "tyre",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 335,
+          "end": 335
+        },
+        "summary": "A council of his opponents condemns him.",
+        "sources": [
+          {
+            "work": "socrates-church-history",
+            "ref": "1.28–32"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 335,
+          "end": 335
+        },
+        "summary": "He appeals to Constantine, who sends him to Gaul.",
+        "sources": [
+          {
+            "work": "socrates-church-history",
+            "ref": "1.34–35"
+          }
+        ]
+      },
+      {
+        "place": "trier",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 335,
+          "end": 337
+        },
+        "summary": "He spends his first exile at the court in Trier.",
+        "sources": [
+          {
+            "work": "athanasius-history-of-the-arians",
+            "ref": "33, 50"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 337,
+          "end": 339
+        },
+        "summary": "He returns after Constantine's death and is driven out again.",
+        "sources": [
+          {
+            "work": "athanasius-history-of-the-arians",
+            "ref": "8–11"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 339,
+          "end": 343
+        },
+        "summary": "Pope Julius takes his side.",
+        "sources": [
+          {
+            "work": "athanasius-apology",
+            "ref": "20–35"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 346,
+          "end": 356
+        },
+        "summary": "He is welcomed home for his longest time in office.",
+        "sources": [
+          {
+            "work": "athanasius-history-of-the-arians",
+            "ref": "25"
+          }
+        ]
+      },
+      {
+        "place": "mount-colzim",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 356,
+          "end": 361
+        },
+        "summary": "He hides with the monks of the desert.",
+        "sources": [
+          {
+            "work": "socrates-church-history",
+            "ref": "2.11, 3.4"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 362,
+          "end": 373
+        },
+        "summary": "After two more short exiles he stays until his death in 373.",
+        "sources": [
+          {
+            "work": "socrates-church-history",
+            "ref": "3.4, 4.13, 4.20"
+          }
+        ]
+      }
+    ],
+    "note": "Only his longer stays are shown."
+  },
+  {
+    "id": "jerome-to-bethlehem",
+    "title": "From Rome to Bethlehem",
+    "summary": "After Pope Damasus dies, Jerome leaves Rome and settles with Paula and other companions in Bethlehem.",
+    "people": [
+      "jerome"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 385,
+      "end": 420
+    },
+    "sequence": 880,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "jerome-translates-the-bible",
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 385,
+          "end": 385
+        },
+        "summary": "He leaves after quarrels with the Roman clergy.",
+        "sources": [
+          {
+            "work": "jerome-letters",
+            "ref": "45"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 385,
+          "end": 386
+        },
+        "summary": "Paula joins him here.",
+        "sources": [
+          {
+            "work": "jerome-letters",
+            "ref": "108.7"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 385,
+          "end": 386
+        },
+        "summary": "They tour the holy places.",
+        "sources": [
+          {
+            "work": "jerome-letters",
+            "ref": "108.9"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 386,
+          "end": 386
+        },
+        "summary": "He hears the blind scholar Didymus.",
+        "sources": [
+          {
+            "work": "jerome-letters",
+            "ref": "84.3"
+          }
+        ]
+      },
+      {
+        "place": "bethlehem",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 386,
+          "end": 420
+        },
+        "summary": "They build two monasteries, and he translates and writes until his death.",
+        "sources": [
+          {
+            "work": "jerome-letters",
+            "ref": "108.14, 108.20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "augustine-to-italy-and-back",
+    "title": "To Milan and back to Africa",
+    "summary": "A teacher from a small African town finds his faith in Italy and comes home to be a bishop.",
+    "people": [
+      "augustine-of-hippo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 370,
+      "end": 430
+    },
+    "sequence": 890,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "conversion-of-augustine",
+    "stops": [
+      {
+        "place": "thagaste",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 370,
+          "end": 371
+        },
+        "summary": "He grows up here, son of Monica and the pagan Patricius.",
+        "sources": [
+          {
+            "work": "confessions",
+            "ref": "1.11, 2.3"
+          }
+        ]
+      },
+      {
+        "place": "carthage",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 371,
+          "end": 383
+        },
+        "summary": "He studies and teaches rhetoric.",
+        "sources": [
+          {
+            "work": "confessions",
+            "ref": "3.1, 5.8"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 383,
+          "end": 383
+        },
+        "summary": "He slips away from his mother to sail to Rome.",
+        "sources": [
+          {
+            "work": "confessions",
+            "ref": "5.8"
+          }
+        ]
+      },
+      {
+        "place": "milan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 384,
+          "end": 387
+        },
+        "summary": "He hears Ambrose, is converted and is baptised.",
+        "event": "conversion-of-augustine",
+        "sources": [
+          {
+            "work": "confessions",
+            "ref": "5.13–14, 8.12, 9.6"
+          }
+        ]
+      },
+      {
+        "place": "ostia",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 387,
+          "end": 387
+        },
+        "summary": "Monica dies as they wait for a ship.",
+        "sources": [
+          {
+            "work": "confessions",
+            "ref": "9.10–11"
+          }
+        ]
+      },
+      {
+        "place": "thagaste",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 388,
+          "end": 391
+        },
+        "summary": "He lives with friends in a small community.",
+        "sources": [
+          {
+            "work": "life-of-augustine",
+            "ref": "3"
+          }
+        ]
+      },
+      {
+        "place": "hippo",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 391,
+          "end": 430
+        },
+        "summary": "The people press him to become a priest, and later he is their bishop.",
+        "event": "death-of-augustine",
+        "sources": [
+          {
+            "work": "life-of-augustine",
+            "ref": "4, 8, 31"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "patrick-to-ireland",
+    "title": "Slave, runaway and bishop",
+    "summary": "Taken to Ireland as a slave at about 16, Patrick escapes, and later returns to preach.",
+    "people": [
+      "patrick"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 400,
+      "end": 461
+    },
+    "sequence": 900,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "patrick-in-ireland",
+    "stops": [
+      {
+        "place": "britain",
+        "certainty": "approximate",
+        "summary": "He grows up in Britain, at a place that has not been identified.",
+        "sources": [
+          {
+            "work": "patrick-confession",
+            "ref": "1"
+          }
+        ]
+      },
+      {
+        "place": "slemish",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "By tradition he herds sheep here for six years as a slave.",
+        "sources": [
+          {
+            "work": "patrick-confession",
+            "ref": "16–17"
+          },
+          {
+            "work": "muirchu",
+            "ref": "1.1"
+          }
+        ]
+      },
+      {
+        "place": "britain",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He escapes and finds his family, then dreams that the Irish call him back.",
+        "sources": [
+          {
+            "work": "patrick-confession",
+            "ref": "17–23"
+          }
+        ]
+      },
+      {
+        "place": "armagh",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He returns as a bishop. Armagh later claims to be his main church.",
+        "event": "patrick-in-ireland",
+        "sources": [
+          {
+            "work": "muirchu",
+            "ref": "1.24"
+          }
+        ]
+      }
+    ],
+    "note": "Patrick names almost no places and gives no dates. Slemish and Armagh come from lives written in the 7th century."
+  },
+  {
+    "id": "columbanus-to-italy",
+    "title": "From Bangor to Bobbio",
+    "summary": "Columbanus leaves Ireland with twelve companions to be a pilgrim for Christ, and keeps being moved on.",
+    "people": [
+      "columbanus"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 590,
+      "end": 615
+    },
+    "sequence": 910,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "bangor",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 590,
+          "end": 591
+        },
+        "summary": "He sets out from his monastery.",
+        "sources": [
+          {
+            "work": "jonas-columbanus",
+            "ref": "1.4"
+          }
+        ]
+      },
+      {
+        "place": "luxeuil",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 591,
+          "end": 610
+        },
+        "summary": "He founds his main monastery in the ruins of a Roman spa.",
+        "sources": [
+          {
+            "work": "jonas-columbanus",
+            "ref": "1.10"
+          }
+        ]
+      },
+      {
+        "place": "bregenz",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 610,
+          "end": 612
+        },
+        "summary": "Expelled for rebuking the king, he preaches by Lake Constance.",
+        "sources": [
+          {
+            "work": "jonas-columbanus",
+            "ref": "1.27"
+          }
+        ]
+      },
+      {
+        "place": "bobbio",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 612,
+          "end": 615
+        },
+        "summary": "He founds a last monastery in the Apennines and dies there.",
+        "sources": [
+          {
+            "work": "jonas-columbanus",
+            "ref": "1.30"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "augustine-to-kent",
+    "title": "The mission to Kent",
+    "summary": "Pope Gregory sends some forty monks to the edge of the known world.",
+    "people": [
+      "augustine-of-canterbury"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 596,
+      "end": 597
+    },
+    "sequence": 920,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "augustine-of-canterbury",
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 596,
+          "end": 596
+        },
+        "summary": "They leave their monastery on the Caelian Hill.",
+        "sources": [
+          {
+            "work": "bede",
+            "ref": "1.23"
+          }
+        ]
+      },
+      {
+        "place": "arles",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 596,
+          "end": 597
+        },
+        "summary": "Gregory asks the bishop here to help them, and Augustine is later consecrated in Gaul.",
+        "sources": [
+          {
+            "work": "bede",
+            "ref": "1.24, 1.27"
+          }
+        ]
+      },
+      {
+        "place": "thanet",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 597,
+          "end": 597
+        },
+        "summary": "They land, and King Æthelberht meets them in the open air.",
+        "sources": [
+          {
+            "work": "bede",
+            "ref": "1.25"
+          }
+        ]
+      },
+      {
+        "place": "canterbury",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 597,
+          "end": 597
+        },
+        "summary": "The king gives them a home and a church.",
+        "event": "augustine-of-canterbury",
+        "sources": [
+          {
+            "work": "bede",
+            "ref": "1.25–26"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "boniface-to-germany",
+    "title": "Boniface among the Germans",
+    "summary": "Born Wynfrith in Wessex, Boniface spends nearly forty years preaching, founding dioceses and reforming the Frankish Church.",
+    "people": [
+      "boniface"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 716,
+      "end": 754
+    },
+    "sequence": 930,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "martyrdom-of-boniface",
+    "stops": [
+      {
+        "place": "nursling",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 716,
+          "end": 716
+        },
+        "summary": "He leaves his monastery for a first, failed mission to Frisia.",
+        "sources": [
+          {
+            "work": "life-of-boniface",
+            "ref": "4"
+          }
+        ]
+      },
+      {
+        "place": "utrecht",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 716,
+          "end": 716
+        },
+        "summary": "War with the Franks sends him home.",
+        "sources": [
+          {
+            "work": "life-of-boniface",
+            "ref": "4"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 719,
+          "end": 719
+        },
+        "summary": "Pope Gregory II gives him his mission and the name Boniface.",
+        "sources": [
+          {
+            "work": "life-of-boniface",
+            "ref": "5"
+          }
+        ]
+      },
+      {
+        "place": "fritzlar",
+        "certainty": "traditional",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 723,
+          "end": 732
+        },
+        "summary": "He fells an oak sacred to Donar near here and builds a chapel from the wood.",
+        "sources": [
+          {
+            "work": "life-of-boniface",
+            "ref": "6"
+          }
+        ]
+      },
+      {
+        "place": "mainz",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 746,
+          "end": 754
+        },
+        "summary": "He becomes archbishop here.",
+        "sources": [
+          {
+            "work": "life-of-boniface",
+            "ref": "8"
+          }
+        ]
+      },
+      {
+        "place": "dokkum",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 754,
+          "end": 754
+        },
+        "summary": "He is killed with his companions on a last mission.",
+        "event": "martyrdom-of-boniface",
+        "sources": [
+          {
+            "work": "life-of-boniface",
+            "ref": "8"
+          }
+        ]
+      },
+      {
+        "place": "fulda",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 754,
+          "end": 754
+        },
+        "summary": "He is buried in the abbey he founded.",
+        "sources": [
+          {
+            "work": "life-of-boniface",
+            "ref": "8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ansgar-to-the-north",
+    "title": "Mission to the Danes and Swedes",
+    "summary": "Ansgar founds churches among the Danes and Swedes. They nearly all fail after his death, and he is still called the apostle of the North.",
+    "people": [
+      "ansgar"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 826,
+      "end": 865
+    },
+    "sequence": 940,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "corbie",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 826,
+          "end": 826
+        },
+        "summary": "He leaves the monastic life he learned here to go north.",
+        "sources": [
+          {
+            "work": "life-of-ansgar",
+            "ref": "2, 7"
+          }
+        ]
+      },
+      {
+        "place": "hedeby",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 826,
+          "end": 829
+        },
+        "summary": "He goes to Denmark with the newly baptised King Harald.",
+        "sources": [
+          {
+            "work": "life-of-ansgar",
+            "ref": "7–8"
+          }
+        ]
+      },
+      {
+        "place": "birka",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 829,
+          "end": 831
+        },
+        "summary": "King Björn lets him preach, and a royal steward builds a church.",
+        "sources": [
+          {
+            "work": "life-of-ansgar",
+            "ref": "10–11"
+          }
+        ]
+      },
+      {
+        "place": "hamburg",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 831,
+          "end": 845
+        },
+        "summary": "He becomes archbishop, until Vikings burn the town.",
+        "sources": [
+          {
+            "work": "life-of-ansgar",
+            "ref": "12, 16"
+          }
+        ]
+      },
+      {
+        "place": "bremen",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 847,
+          "end": 865
+        },
+        "summary": "His see is moved here, and he dies here.",
+        "sources": [
+          {
+            "work": "life-of-ansgar",
+            "ref": "22, 41"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cyril-and-methodius-to-moravia",
+    "title": "To Moravia and Rome",
+    "summary": "The brothers bring a Slavonic Bible and liturgy to Moravia and win the pope's approval.",
+    "people": [
+      "cyril",
+      "methodius"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 863,
+      "end": 869
+    },
+    "sequence": 950,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "cyril-and-methodius",
+    "stops": [
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 863,
+          "end": 863
+        },
+        "summary": "The emperor sends them at the request of Prince Rastislav.",
+        "sources": [
+          {
+            "work": "life-of-constantine-cyril",
+            "ref": "14"
+          }
+        ]
+      },
+      {
+        "place": "great-moravia",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 863,
+          "end": 867
+        },
+        "summary": "They teach in Slavonic, over the protests of Frankish clergy.",
+        "event": "cyril-and-methodius",
+        "sources": [
+          {
+            "work": "life-of-constantine-cyril",
+            "ref": "15"
+          }
+        ]
+      },
+      {
+        "place": "venice",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 867,
+          "end": 867
+        },
+        "summary": "They argue with clergy who hold that God may be praised only in Hebrew, Greek and Latin.",
+        "sources": [
+          {
+            "work": "life-of-constantine-cyril",
+            "ref": "16"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 867,
+          "end": 869
+        },
+        "summary": "Pope Hadrian II blesses the Slavonic books. Cyril dies here in 869.",
+        "sources": [
+          {
+            "work": "life-of-constantine-cyril",
+            "ref": "17–18"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "methodius-returns-to-moravia",
+    "title": "Methodius alone",
+    "summary": "Methodius goes back as archbishop, is locked up by German bishops, and carries on until his death.",
+    "people": [
+      "methodius"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 869,
+      "end": 885
+    },
+    "sequence": 960,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 869,
+          "end": 870
+        },
+        "summary": "The pope makes him archbishop of Pannonia.",
+        "sources": [
+          {
+            "work": "life-of-methodius",
+            "ref": "8"
+          }
+        ]
+      },
+      {
+        "place": "ellwangen",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 870,
+          "end": 873
+        },
+        "summary": "Bavarian bishops hold him prisoner in a monastery in Swabia.",
+        "sources": [
+          {
+            "work": "life-of-methodius",
+            "ref": "9"
+          }
+        ]
+      },
+      {
+        "place": "great-moravia",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 873,
+          "end": 885
+        },
+        "summary": "Freed at the pope's demand, he works here until he dies.",
+        "sources": [
+          {
+            "work": "life-of-methodius",
+            "ref": "10–17"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "urban-preaches-the-crusade",
+    "title": "Urban II preaches in France",
+    "summary": "Urban tours France for a year, holding councils and calling for volunteers.",
+    "people": [
+      "urban-ii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1095,
+      "end": 1096
+    },
+    "sequence": 970,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "council-of-clermont",
+    "stops": [
+      {
+        "place": "piacenza",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1095,
+          "end": 1095
+        },
+        "summary": "Envoys from Constantinople ask for help.",
+        "event": "council-of-piacenza",
+        "sources": [
+          {
+            "work": "bernold-chronicle",
+            "ref": "Year 1095"
+          }
+        ]
+      },
+      {
+        "place": "le-puy",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1095,
+          "end": 1095
+        },
+        "summary": "He meets Bishop Adhemar, who will be his legate, and summons the council.",
+        "sources": [
+          {
+            "work": "urban-ii-itinerary",
+            "ref": "August 1095"
+          }
+        ]
+      },
+      {
+        "place": "cluny",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1095,
+          "end": 1095
+        },
+        "summary": "He consecrates the high altar of the abbey where he had been prior.",
+        "sources": [
+          {
+            "work": "urban-ii-itinerary",
+            "ref": "October 1095"
+          }
+        ]
+      },
+      {
+        "place": "clermont",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1095,
+          "end": 1095
+        },
+        "summary": "He calls the crusade on 27 November.",
+        "event": "council-of-clermont",
+        "sources": [
+          {
+            "work": "fulcher",
+            "ref": "1.1–3"
+          }
+        ]
+      },
+      {
+        "place": "limoges",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1095,
+          "end": 1095
+        },
+        "summary": "He spends Christmas here and preaches again.",
+        "sources": [
+          {
+            "work": "urban-ii-itinerary",
+            "ref": "December 1095"
+          }
+        ]
+      },
+      {
+        "place": "tours",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "He holds a council in March.",
+        "sources": [
+          {
+            "work": "urban-ii-itinerary",
+            "ref": "March 1096"
+          }
+        ]
+      },
+      {
+        "place": "nimes",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "He holds a last council in France before going home.",
+        "sources": [
+          {
+            "work": "urban-ii-itinerary",
+            "ref": "July 1096"
+          }
+        ]
+      }
+    ],
+    "note": "Only a few of his many stops are shown."
+  },
+  {
+    "id": "peter-the-hermit-to-jerusalem",
+    "title": "Peter the Hermit's road",
+    "summary": "Peter leads a huge, poorly armed crowd to Constantinople, loses most of it, and goes on with the main army.",
+    "people": [
+      "peter-the-hermit"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1096,
+      "end": 1099
+    },
+    "sequence": 980,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "peoples-crusade",
+    "stops": [
+      {
+        "place": "cologne",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "He gathers followers at Easter.",
+        "sources": [
+          {
+            "work": "albert-of-aachen",
+            "ref": "1.6–7"
+          },
+          {
+            "work": "orderic",
+            "ref": "9.4"
+          }
+        ]
+      },
+      {
+        "place": "belgrade",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "His people storm Semlin nearby and find Belgrade deserted.",
+        "sources": [
+          {
+            "work": "albert-of-aachen",
+            "ref": "1.7–8"
+          }
+        ]
+      },
+      {
+        "place": "nish",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "A fight with the Byzantine garrison costs him many followers.",
+        "sources": [
+          {
+            "work": "albert-of-aachen",
+            "ref": "1.9–12"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "The emperor Alexios advises him to wait for the knights.",
+        "sources": [
+          {
+            "work": "alexiad",
+            "ref": "10.5–6"
+          }
+        ]
+      },
+      {
+        "place": "civetot",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "The Turks destroy his army while he is away in Constantinople.",
+        "event": "peoples-crusade",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "1.2"
+          },
+          {
+            "work": "alexiad",
+            "ref": "10.6"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1098,
+          "end": 1098
+        },
+        "summary": "He is sent to parley with Kerbogha.",
+        "event": "siege-of-antioch",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "9.28"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1099,
+          "end": 1099
+        },
+        "summary": "He preaches to the army on the Mount of Olives before the assault.",
+        "event": "first-crusade-takes-jerusalem",
+        "sources": [
+          {
+            "work": "raymond-of-aguilers",
+            "ref": "The siege of Jerusalem"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "godfrey-to-jerusalem",
+    "title": "Godfrey's march to Jerusalem",
+    "summary": "Godfrey leads the army from Lorraine and the Rhineland down the Danube, and is chosen to rule Jerusalem.",
+    "people": [
+      "godfrey-of-bouillon"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1096,
+      "end": 1100
+    },
+    "sequence": 990,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "first-crusade",
+    "stops": [
+      {
+        "place": "bouillon",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "He pledges his castle to raise money, and leaves in August.",
+        "sources": [
+          {
+            "work": "albert-of-aachen",
+            "ref": "2.1"
+          }
+        ]
+      },
+      {
+        "place": "belgrade",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "He crosses Hungary in peace and enters the Byzantine empire.",
+        "sources": [
+          {
+            "work": "albert-of-aachen",
+            "ref": "2.6–7"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1096,
+          "end": 1097
+        },
+        "summary": "After a tense winter he swears an oath to Alexios.",
+        "sources": [
+          {
+            "work": "albert-of-aachen",
+            "ref": "2.10–16"
+          },
+          {
+            "work": "alexiad",
+            "ref": "10.9"
+          }
+        ]
+      },
+      {
+        "place": "nicaea",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1097,
+          "end": 1097
+        },
+        "summary": "He joins the siege.",
+        "event": "siege-of-nicaea-1097",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "2.7–8"
+          }
+        ]
+      },
+      {
+        "place": "dorylaeum",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1097,
+          "end": 1097
+        },
+        "summary": "His knights help to rescue Bohemond's half of the army.",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "3.9"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1097,
+          "end": 1098
+        },
+        "summary": "He fights through the long siege.",
+        "event": "siege-of-antioch",
+        "sources": [
+          {
+            "work": "albert-of-aachen",
+            "ref": "3.36–4.56"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1099,
+          "end": 1100
+        },
+        "summary": "His siege tower is the first to reach the wall. He rules as Advocate of the Holy Sepulchre until he dies a year later.",
+        "event": "first-crusade-takes-jerusalem",
+        "sources": [
+          {
+            "work": "albert-of-aachen",
+            "ref": "6.10–33, 7.18–21"
+          },
+          {
+            "work": "gesta-francorum",
+            "ref": "10.38–39"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "raymond-to-the-east",
+    "title": "Raymond's march to Jerusalem and Tripoli",
+    "summary": "Raymond leads the largest army, quarrels with Bohemond over Antioch, and ends his life trying to take Tripoli.",
+    "people": [
+      "raymond-of-toulouse"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1096,
+      "end": 1105
+    },
+    "sequence": 1000,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "first-crusade",
+    "stops": [
+      {
+        "place": "toulouse",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "He leaves with the papal legate, Adhemar of Le Puy.",
+        "sources": [
+          {
+            "work": "raymond-of-aguilers",
+            "ref": "The march through Slavonia"
+          }
+        ]
+      },
+      {
+        "place": "durazzo",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1097,
+          "end": 1097
+        },
+        "summary": "He reaches Byzantine land after a hard winter march down the Dalmatian side.",
+        "sources": [
+          {
+            "work": "raymond-of-aguilers",
+            "ref": "The march through Slavonia"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1097,
+          "end": 1097
+        },
+        "summary": "He will swear only a limited oath to Alexios.",
+        "sources": [
+          {
+            "work": "raymond-of-aguilers",
+            "ref": "Constantinople"
+          },
+          {
+            "work": "alexiad",
+            "ref": "10.11"
+          }
+        ]
+      },
+      {
+        "place": "nicaea",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1097,
+          "end": 1097
+        },
+        "summary": "He joins the siege.",
+        "event": "siege-of-nicaea-1097",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "2.8"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1097,
+          "end": 1098
+        },
+        "summary": "One of his followers claims to find the Holy Lance.",
+        "event": "siege-of-antioch",
+        "sources": [
+          {
+            "work": "raymond-of-aguilers",
+            "ref": "The finding of the Lance"
+          }
+        ]
+      },
+      {
+        "place": "maarrat-al-numan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1098,
+          "end": 1099
+        },
+        "summary": "The crusaders take the town and kill its people. Starving soldiers are said to have eaten the dead.",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "10.33"
+          },
+          {
+            "work": "ibn-al-qalanisi",
+            "ref": "Year 492 AH"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1099,
+          "end": 1099
+        },
+        "summary": "He accepts the surrender of the Tower of David and lets the garrison go.",
+        "event": "first-crusade-takes-jerusalem",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "10.38"
+          }
+        ]
+      },
+      {
+        "place": "tripoli",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1102,
+          "end": 1105
+        },
+        "summary": "He builds a castle outside the city and dies there.",
+        "sources": [
+          {
+            "work": "william-of-tyre",
+            "ref": "10.27, 11.2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bohemond-to-antioch",
+    "title": "Bohemond's march to Antioch",
+    "summary": "Once an enemy of Byzantium, Bohemond joins the crusade and takes Antioch for himself.",
+    "people": [
+      "bohemond"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1096,
+      "end": 1098
+    },
+    "sequence": 1010,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "first-crusade",
+    "stops": [
+      {
+        "place": "bari",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1096,
+          "end": 1096
+        },
+        "summary": "He crosses the Adriatic with a small Norman army.",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "1.4"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1097,
+          "end": 1097
+        },
+        "summary": "He readily swears the oath to Alexios.",
+        "sources": [
+          {
+            "work": "alexiad",
+            "ref": "10.11"
+          },
+          {
+            "work": "gesta-francorum",
+            "ref": "2.6"
+          }
+        ]
+      },
+      {
+        "place": "nicaea",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1097,
+          "end": 1097
+        },
+        "summary": "He joins the siege.",
+        "event": "siege-of-nicaea-1097",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "2.7"
+          }
+        ]
+      },
+      {
+        "place": "dorylaeum",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1097,
+          "end": 1097
+        },
+        "summary": "He holds off Kilij Arslan until the rest of the army arrives.",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "3.9"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1097,
+          "end": 1098
+        },
+        "summary": "He arranges the betrayal of a tower, and keeps the city.",
+        "event": "siege-of-antioch",
+        "sources": [
+          {
+            "work": "gesta-francorum",
+            "ref": "8.20"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sigurd-to-jerusalem",
+    "title": "From Norway to Jerusalem",
+    "summary": "Sigurd takes some 60 ships around Spain to the Holy Land and comes home overland.",
+    "people": [
+      "sigurd-the-crusader"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1107,
+      "end": 1111
+    },
+    "sequence": 1020,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "norwegian-crusade",
+    "stops": [
+      {
+        "place": "bergen",
+        "certainty": "traditional",
+        "date": {
+          "precision": "exact",
+          "start": 1107,
+          "end": 1107
+        },
+        "summary": "He sails from Norway.",
+        "sources": [
+          {
+            "work": "heimskringla",
+            "ref": "Saga of the Sons of Magnus 3"
+          }
+        ]
+      },
+      {
+        "place": "britain",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1107,
+          "end": 1108
+        },
+        "summary": "He winters with King Henry I.",
+        "sources": [
+          {
+            "work": "heimskringla",
+            "ref": "Saga of the Sons of Magnus 3"
+          }
+        ]
+      },
+      {
+        "place": "santiago-de-compostela",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1108,
+          "end": 1109
+        },
+        "summary": "He spends a winter in Galicia.",
+        "sources": [
+          {
+            "work": "heimskringla",
+            "ref": "Saga of the Sons of Magnus 4"
+          }
+        ]
+      },
+      {
+        "place": "lisbon",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1109,
+          "end": 1109
+        },
+        "summary": "He fights the city's Muslim rulers on the way south.",
+        "sources": [
+          {
+            "work": "heimskringla",
+            "ref": "Saga of the Sons of Magnus 5"
+          }
+        ]
+      },
+      {
+        "place": "palermo",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1109,
+          "end": 1110
+        },
+        "summary": "Roger of Sicily receives him.",
+        "sources": [
+          {
+            "work": "heimskringla",
+            "ref": "Saga of the Sons of Magnus 8"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1110,
+          "end": 1110
+        },
+        "summary": "King Baldwin rides with him to the Jordan and gives him a splinter of the Cross.",
+        "sources": [
+          {
+            "work": "heimskringla",
+            "ref": "Saga of the Sons of Magnus 10–11"
+          }
+        ]
+      },
+      {
+        "place": "sidon",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1110,
+          "end": 1110
+        },
+        "summary": "His fleet helps to capture the city.",
+        "event": "norwegian-crusade",
+        "sources": [
+          {
+            "work": "heimskringla",
+            "ref": "Saga of the Sons of Magnus 11"
+          },
+          {
+            "work": "fulcher",
+            "ref": "2.44"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1110,
+          "end": 1111
+        },
+        "summary": "He leaves his ships with the emperor and rides home.",
+        "sources": [
+          {
+            "work": "heimskringla",
+            "ref": "Saga of the Sons of Magnus 12–13"
+          }
+        ]
+      }
+    ],
+    "note": "The main account was written about 1230, from older poems."
+  },
+  {
+    "id": "bernard-preaches",
+    "title": "Bernard preaches the crusade",
+    "summary": "Bernard travels through France, Flanders and Germany for the crusade, and against attacks on Jews.",
+    "people": [
+      "bernard-of-clairvaux"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1146,
+      "end": 1147
+    },
+    "sequence": 1030,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "bernard-preaches-second-crusade",
+    "stops": [
+      {
+        "place": "clairvaux",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1146,
+          "end": 1146
+        },
+        "summary": "He leaves his abbey at the pope's request.",
+        "sources": [
+          {
+            "work": "odo-of-deuil",
+            "ref": "1"
+          }
+        ]
+      },
+      {
+        "place": "vezelay",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1146,
+          "end": 1146
+        },
+        "summary": "So many ask for crosses that he is said to have cut up his own clothes.",
+        "event": "bernard-preaches-second-crusade",
+        "sources": [
+          {
+            "work": "odo-of-deuil",
+            "ref": "1"
+          }
+        ]
+      },
+      {
+        "place": "mainz",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1146,
+          "end": 1146
+        },
+        "summary": "He orders the monk Radulf, who had stirred up attacks on Jews, back to his monastery.",
+        "sources": [
+          {
+            "work": "otto-of-freising",
+            "ref": "1.40–42"
+          },
+          {
+            "work": "ephraim-of-bonn",
+            "ref": "The events of 1146"
+          }
+        ]
+      },
+      {
+        "place": "speyer",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1146,
+          "end": 1146
+        },
+        "summary": "At Christmas he persuades King Conrad III to go.",
+        "sources": [
+          {
+            "work": "otto-of-freising",
+            "ref": "1.42"
+          }
+        ]
+      },
+      {
+        "place": "frankfurt",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1147,
+          "end": 1147
+        },
+        "summary": "He supports a separate crusade against the Wends.",
+        "sources": [
+          {
+            "work": "bernard-letters",
+            "ref": "On the crusade against the Wends"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "louis-and-eleanor-to-jerusalem",
+    "title": "The French on the Second Crusade",
+    "summary": "The king and queen of France reach the Holy Land with a broken army, and a marriage in trouble.",
+    "people": [
+      "louis-vii",
+      "eleanor-of-aquitaine"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1147,
+      "end": 1149
+    },
+    "sequence": 1040,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "second-crusade",
+    "stops": [
+      {
+        "place": "saint-denis",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1147,
+          "end": 1147
+        },
+        "summary": "The king takes the pilgrim's staff and the abbey's banner.",
+        "sources": [
+          {
+            "work": "odo-of-deuil",
+            "ref": "1"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1147,
+          "end": 1147
+        },
+        "summary": "Manuel I entertains them.",
+        "sources": [
+          {
+            "work": "odo-of-deuil",
+            "ref": "3–4"
+          }
+        ]
+      },
+      {
+        "place": "ephesus",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1147,
+          "end": 1147
+        },
+        "summary": "They spend Christmas in the valley nearby.",
+        "sources": [
+          {
+            "work": "odo-of-deuil",
+            "ref": "6"
+          }
+        ]
+      },
+      {
+        "place": "attalia",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1148,
+          "end": 1148
+        },
+        "summary": "After heavy losses the king sails on and leaves most of the foot soldiers behind.",
+        "sources": [
+          {
+            "work": "odo-of-deuil",
+            "ref": "6–7"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1148,
+          "end": 1148
+        },
+        "summary": "Eleanor's closeness to her uncle, Prince Raymond, causes a scandal.",
+        "sources": [
+          {
+            "work": "william-of-tyre",
+            "ref": "16.27"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1148,
+          "end": 1148
+        },
+        "summary": "They visit the holy places.",
+        "sources": [
+          {
+            "work": "william-of-tyre",
+            "ref": "16.29"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1148,
+          "end": 1148
+        },
+        "summary": "The king's army takes part in the failed siege.",
+        "event": "siege-of-damascus-1148",
+        "sources": [
+          {
+            "work": "william-of-tyre",
+            "ref": "17.2–7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "conrad-to-damascus",
+    "title": "The Germans on the Second Crusade",
+    "summary": "Conrad loses most of his army to the Turks and carries on by sea.",
+    "people": [
+      "conrad-iii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1147,
+      "end": 1149
+    },
+    "sequence": 1050,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "second-crusade",
+    "stops": [
+      {
+        "place": "regensburg",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1147,
+          "end": 1147
+        },
+        "summary": "The army gathers on the Danube.",
+        "sources": [
+          {
+            "work": "otto-of-freising",
+            "ref": "1.46"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1147,
+          "end": 1147
+        },
+        "summary": "He crosses to Asia ahead of the French.",
+        "sources": [
+          {
+            "work": "odo-of-deuil",
+            "ref": "3"
+          }
+        ]
+      },
+      {
+        "place": "dorylaeum",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1147,
+          "end": 1147
+        },
+        "summary": "The Turks destroy most of his army near here.",
+        "sources": [
+          {
+            "work": "odo-of-deuil",
+            "ref": "5"
+          },
+          {
+            "work": "william-of-tyre",
+            "ref": "16.21–22"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1147,
+          "end": 1148
+        },
+        "summary": "He falls ill and recovers under the emperor's care.",
+        "sources": [
+          {
+            "work": "william-of-tyre",
+            "ref": "16.23"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1148,
+          "end": 1148
+        },
+        "summary": "He lands and joins the great council of the crusade.",
+        "sources": [
+          {
+            "work": "william-of-tyre",
+            "ref": "16.28, 17.1"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1148,
+          "end": 1148
+        },
+        "summary": "The siege fails after four days.",
+        "event": "siege-of-damascus-1148",
+        "sources": [
+          {
+            "work": "william-of-tyre",
+            "ref": "17.2–7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barbarossa-to-the-saleph",
+    "title": "Barbarossa's last march",
+    "summary": "An emperor nearly 70 years old leads the largest army of the crusade overland, and dies a few days from Syria.",
+    "people": [
+      "frederick-barbarossa"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1189,
+      "end": 1190
+    },
+    "sequence": 1060,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "barbarossa-drowns",
+    "stops": [
+      {
+        "place": "regensburg",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1189,
+          "end": 1189
+        },
+        "summary": "He sets out in May.",
+        "sources": [
+          {
+            "work": "expedition-of-frederick",
+            "ref": "The departure"
+          }
+        ]
+      },
+      {
+        "place": "belgrade",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1189,
+          "end": 1189
+        },
+        "summary": "He holds court on the way.",
+        "sources": [
+          {
+            "work": "expedition-of-frederick",
+            "ref": "The march down the Danube"
+          }
+        ]
+      },
+      {
+        "place": "adrianople",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1189,
+          "end": 1190
+        },
+        "summary": "He seizes the city and winters here while quarrelling with the Byzantine emperor.",
+        "sources": [
+          {
+            "work": "expedition-of-frederick",
+            "ref": "The winter in Thrace"
+          },
+          {
+            "work": "choniates",
+            "ref": "The reign of Isaac II"
+          }
+        ]
+      },
+      {
+        "place": "iconium",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1190,
+          "end": 1190
+        },
+        "summary": "He storms the Seljuk capital.",
+        "sources": [
+          {
+            "work": "expedition-of-frederick",
+            "ref": "The capture of Iconium"
+          }
+        ]
+      },
+      {
+        "place": "silifke",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1190,
+          "end": 1190
+        },
+        "summary": "He drowns in the river on 10 June.",
+        "event": "barbarossa-drowns",
+        "sources": [
+          {
+            "work": "expedition-of-frederick",
+            "ref": "The death of the emperor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "richard-to-the-holy-land",
+    "title": "Richard's crusade",
+    "summary": "Richard sails by way of Sicily and Cyprus, takes Acre, and twice turns back within a day's march of Jerusalem.",
+    "people": [
+      "richard-i"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1190,
+      "end": 1192
+    },
+    "sequence": 1070,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "third-crusade",
+    "stops": [
+      {
+        "place": "vezelay",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1190,
+          "end": 1190
+        },
+        "summary": "He and Philip II of France set out together in July.",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "2.7–9"
+          }
+        ]
+      },
+      {
+        "place": "marseille",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1190,
+          "end": 1190
+        },
+        "summary": "He takes ship.",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "2.10"
+          }
+        ]
+      },
+      {
+        "place": "messina",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1190,
+          "end": 1191
+        },
+        "summary": "He seizes the city and winters in Sicily.",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "2.12–26"
+          }
+        ]
+      },
+      {
+        "place": "limassol",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1191,
+          "end": 1191
+        },
+        "summary": "He conquers Cyprus and marries Berengaria of Navarre.",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "2.29–41"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1191,
+          "end": 1191
+        },
+        "summary": "Acre surrenders five weeks after he lands.",
+        "event": "siege-of-acre-1191",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "3.2–18"
+          }
+        ]
+      },
+      {
+        "place": "arsuf",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1191,
+          "end": 1191
+        },
+        "summary": "He defeats Saladin on the march south.",
+        "event": "battle-of-arsuf",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "4.17–19"
+          }
+        ]
+      },
+      {
+        "place": "joppa",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1191,
+          "end": 1192
+        },
+        "summary": "He retakes the port, saves it a second time, and makes a truce.",
+        "event": "treaty-of-jaffa-1192",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "4.25, 6.13–29"
+          }
+        ]
+      },
+      {
+        "place": "beit-nuba",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1192,
+          "end": 1192
+        },
+        "summary": "He comes within about 20 km of Jerusalem and turns back, judging that he could not hold it.",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "5.1, 6.1–8"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1192,
+          "end": 1192
+        },
+        "summary": "He sails for home in October.",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "6.37"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "richard-captured",
+    "title": "Shipwreck and prison",
+    "summary": "On the way home Richard falls into the hands of an enemy, and England pays a huge ransom.",
+    "people": [
+      "richard-i"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1192,
+      "end": 1194
+    },
+    "sequence": 1080,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "aquileia",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1192,
+          "end": 1192
+        },
+        "summary": "He is shipwrecked nearby and travels on in disguise.",
+        "sources": [
+          {
+            "work": "ralph-of-coggeshall",
+            "ref": "Year 1192"
+          }
+        ]
+      },
+      {
+        "place": "vienna",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1192,
+          "end": 1192
+        },
+        "summary": "Duke Leopold of Austria, whom he had insulted at Acre, arrests him.",
+        "sources": [
+          {
+            "work": "ralph-of-coggeshall",
+            "ref": "Year 1192"
+          }
+        ]
+      },
+      {
+        "place": "trifels",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1193,
+          "end": 1193
+        },
+        "summary": "The emperor Henry VI holds him here for a time.",
+        "sources": [
+          {
+            "work": "roger-of-howden",
+            "ref": "Year 1193"
+          }
+        ]
+      },
+      {
+        "place": "mainz",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1194,
+          "end": 1194
+        },
+        "summary": "He is freed in February.",
+        "sources": [
+          {
+            "work": "roger-of-howden",
+            "ref": "Year 1194"
+          }
+        ]
+      },
+      {
+        "place": "britain",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1194,
+          "end": 1194
+        },
+        "summary": "London welcomes him home in March.",
+        "sources": [
+          {
+            "work": "roger-of-howden",
+            "ref": "Year 1194"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "philip-to-acre",
+    "title": "Philip II's short crusade",
+    "summary": "Philip helps to take Acre, then goes home to deal with affairs in France.",
+    "people": [
+      "philip-ii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1190,
+      "end": 1191
+    },
+    "sequence": 1090,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "third-crusade",
+    "stops": [
+      {
+        "place": "vezelay",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1190,
+          "end": 1190
+        },
+        "summary": "He sets out with Richard.",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "2.7–9"
+          }
+        ]
+      },
+      {
+        "place": "genoa",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1190,
+          "end": 1190
+        },
+        "summary": "He sails from here.",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "2.10"
+          }
+        ]
+      },
+      {
+        "place": "messina",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1190,
+          "end": 1191
+        },
+        "summary": "He winters in Sicily and quarrels with Richard.",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "2.12–26"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1191,
+          "end": 1191
+        },
+        "summary": "He arrives in April and leaves within weeks of the city's fall.",
+        "event": "siege-of-acre-1191",
+        "sources": [
+          {
+            "work": "itinerarium",
+            "ref": "3.4, 3.22"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dandolo-to-constantinople",
+    "title": "The Fourth Crusade by sea",
+    "summary": "The doge goes with the crusade his city has paid to ship, and ends his life in conquered Constantinople.",
+    "people": [
+      "enrico-dandolo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1202,
+      "end": 1205
+    },
+    "sequence": 1100,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "fourth-crusade",
+    "stops": [
+      {
+        "place": "venice",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1202,
+          "end": 1202
+        },
+        "summary": "He takes the cross and sails in October.",
+        "sources": [
+          {
+            "work": "villehardouin",
+            "ref": "The Conquest of Constantinople"
+          }
+        ]
+      },
+      {
+        "place": "zara",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1202,
+          "end": 1202
+        },
+        "summary": "The fleet takes this Christian city for Venice.",
+        "sources": [
+          {
+            "work": "villehardouin",
+            "ref": "The Conquest of Constantinople"
+          }
+        ]
+      },
+      {
+        "place": "corfu",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1203,
+          "end": 1203
+        },
+        "summary": "The leaders agree to put a Byzantine prince on his throne.",
+        "sources": [
+          {
+            "work": "villehardouin",
+            "ref": "The Conquest of Constantinople"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1203,
+          "end": 1205
+        },
+        "summary": "The city falls twice, and is sacked in 1204. He dies here the next year.",
+        "event": "sack-of-constantinople-1204",
+        "sources": [
+          {
+            "work": "villehardouin",
+            "ref": "The Conquest of Constantinople"
+          },
+          {
+            "work": "robert-of-clari",
+            "ref": "The Conquest of Constantinople"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "francis-to-egypt",
+    "title": "Francis goes to the sultan",
+    "summary": "Unarmed, Francis joins the Fifth Crusade in Egypt and asks to see the sultan.",
+    "people": [
+      "francis-of-assisi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1219,
+      "end": 1220
+    },
+    "sequence": 1110,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "francis-meets-al-kamil",
+    "stops": [
+      {
+        "place": "ancona",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1219,
+          "end": 1219
+        },
+        "summary": "He sails for the east.",
+        "sources": [
+          {
+            "work": "bonaventure-life-of-francis",
+            "ref": "9"
+          }
+        ]
+      },
+      {
+        "place": "damietta",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1219,
+          "end": 1219
+        },
+        "summary": "He warns the crusaders of defeat, then crosses to the camp of al-Kamil.",
+        "event": "francis-meets-al-kamil",
+        "sources": [
+          {
+            "work": "jacques-de-vitry",
+            "ref": "Letter 6"
+          },
+          {
+            "work": "bonaventure-life-of-francis",
+            "ref": "9.7–9"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1219,
+          "end": 1220
+        },
+        "summary": "He visits his friars in the crusader states.",
+        "sources": [
+          {
+            "work": "jordan-of-giano",
+            "ref": "11–14"
+          }
+        ]
+      },
+      {
+        "place": "assisi",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1220,
+          "end": 1220
+        },
+        "summary": "News of trouble in the order calls him back to Italy.",
+        "sources": [
+          {
+            "work": "jordan-of-giano",
+            "ref": "12–15"
+          }
+        ]
+      }
+    ],
+    "note": "A visit to the holy places is likely but not certain."
+  },
+  {
+    "id": "frederick-to-jerusalem",
+    "title": "Frederick II's crusade",
+    "summary": "Excommunicated for delay, Frederick sails anyway and bargains with al-Kamil.",
+    "people": [
+      "frederick-ii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1228,
+      "end": 1229
+    },
+    "sequence": 1120,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "sixth-crusade-regains-jerusalem",
+    "stops": [
+      {
+        "place": "brindisi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1228,
+          "end": 1228
+        },
+        "summary": "He sails in June.",
+        "sources": [
+          {
+            "work": "roger-of-wendover",
+            "ref": "Year 1228"
+          }
+        ]
+      },
+      {
+        "place": "limassol",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1228,
+          "end": 1228
+        },
+        "summary": "He quarrels with the lord regent of Cyprus.",
+        "sources": [
+          {
+            "work": "philip-of-novara",
+            "ref": "The war of Frederick II in Cyprus"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1228,
+          "end": 1228
+        },
+        "summary": "Many here will not obey an excommunicated man.",
+        "sources": [
+          {
+            "work": "roger-of-wendover",
+            "ref": "Year 1228"
+          }
+        ]
+      },
+      {
+        "place": "joppa",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1228,
+          "end": 1229
+        },
+        "summary": "He rebuilds the walls while envoys work out the treaty.",
+        "event": "sixth-crusade-regains-jerusalem",
+        "sources": [
+          {
+            "work": "roger-of-wendover",
+            "ref": "Year 1229"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1229,
+          "end": 1229
+        },
+        "summary": "He wears the crown in the Church of the Holy Sepulchre on 18 March.",
+        "sources": [
+          {
+            "work": "roger-of-wendover",
+            "ref": "Year 1229"
+          }
+        ]
+      },
+      {
+        "place": "brindisi",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1229,
+          "end": 1229
+        },
+        "summary": "He hurries home, as papal troops have invaded his lands.",
+        "sources": [
+          {
+            "work": "roger-of-wendover",
+            "ref": "Year 1229"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "louis-ix-to-egypt",
+    "title": "Louis IX in Egypt and the Holy Land",
+    "summary": "Louis takes Damietta, loses his army and his freedom, and stays on for four years to repair the crusader towns.",
+    "people": [
+      "louis-ix"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1248,
+      "end": 1254
+    },
+    "sequence": 1130,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "seventh-crusade",
+    "stops": [
+      {
+        "place": "aigues-mortes",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1248,
+          "end": 1248
+        },
+        "summary": "He sails from the port he had built.",
+        "sources": [
+          {
+            "work": "matthew-paris",
+            "ref": "Year 1248"
+          }
+        ]
+      },
+      {
+        "place": "limassol",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1248,
+          "end": 1249
+        },
+        "summary": "He winters in Cyprus.",
+        "sources": [
+          {
+            "work": "joinville",
+            "ref": "130–147"
+          }
+        ]
+      },
+      {
+        "place": "damietta",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1249,
+          "end": 1249
+        },
+        "summary": "The city falls almost without a fight.",
+        "sources": [
+          {
+            "work": "joinville",
+            "ref": "148–166"
+          }
+        ]
+      },
+      {
+        "place": "mansura",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1250,
+          "end": 1250
+        },
+        "summary": "The army is beaten and struck by disease, and the king is captured.",
+        "sources": [
+          {
+            "work": "joinville",
+            "ref": "215–338"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1250,
+          "end": 1254
+        },
+        "summary": "Freed for ransom, he spends his time fortifying Acre, Caesarea, Jaffa and Sidon.",
+        "sources": [
+          {
+            "work": "joinville",
+            "ref": "404–616"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "louis-ix-to-tunis",
+    "title": "Louis IX's last crusade",
+    "summary": "Louis lands in Africa in the summer heat and dies within weeks.",
+    "people": [
+      "louis-ix"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1270,
+      "end": 1270
+    },
+    "sequence": 1140,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "eighth-crusade",
+    "stops": [
+      {
+        "place": "aigues-mortes",
+        "certainty": "known",
+        "summary": "He sails in July.",
+        "sources": [
+          {
+            "work": "joinville",
+            "ref": "730–738"
+          }
+        ]
+      },
+      {
+        "place": "cagliari",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "The fleet gathers in Sardinia, and Tunis is chosen as the target.",
+        "sources": [
+          {
+            "work": "primat",
+            "ref": "The crusade to Tunis"
+          }
+        ]
+      },
+      {
+        "place": "carthage",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He dies in camp on 25 August.",
+        "event": "eighth-crusade",
+        "sources": [
+          {
+            "work": "joinville",
+            "ref": "738–759"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "edward-to-acre",
+    "title": "Lord Edward at Acre",
+    "summary": "Edward arrives too late for Tunis and goes on to Acre.",
+    "people": [
+      "edward-i"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1270,
+      "end": 1272
+    },
+    "sequence": 1150,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "lord-edwards-crusade",
+    "stops": [
+      {
+        "place": "britain",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1270,
+          "end": 1270
+        },
+        "summary": "He leaves England in August.",
+        "sources": [
+          {
+            "work": "walter-of-guisborough",
+            "ref": "The crusade of Lord Edward"
+          }
+        ]
+      },
+      {
+        "place": "carthage",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1270,
+          "end": 1270
+        },
+        "summary": "He finds Louis dead and peace already made.",
+        "sources": [
+          {
+            "work": "walter-of-guisborough",
+            "ref": "The crusade of Lord Edward"
+          }
+        ]
+      },
+      {
+        "place": "trapani",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1270,
+          "end": 1271
+        },
+        "summary": "He winters in Sicily.",
+        "sources": [
+          {
+            "work": "walter-of-guisborough",
+            "ref": "The crusade of Lord Edward"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1271,
+          "end": 1272
+        },
+        "summary": "He raids, survives an assassin's knife and accepts a truce.",
+        "event": "lord-edwards-crusade",
+        "sources": [
+          {
+            "work": "templar-of-tyre",
+            "ref": "Years 1271–1272"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rubruck-to-the-mongols",
+    "title": "To the court of the Great Khan",
+    "summary": "Sent with a letter from Louis IX, William crosses the steppe and debates with Muslims, Buddhists and eastern Christians at the Mongol court.",
+    "people": [
+      "william-of-rubruck"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1253,
+      "end": 1255
+    },
+    "sequence": 1160,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1253,
+          "end": 1253
+        },
+        "summary": "He sets out in May.",
+        "sources": [
+          {
+            "work": "rubruck",
+            "ref": "1"
+          }
+        ]
+      },
+      {
+        "place": "sudak",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1253,
+          "end": 1253
+        },
+        "summary": "He lands in Crimea.",
+        "sources": [
+          {
+            "work": "rubruck",
+            "ref": "1"
+          }
+        ]
+      },
+      {
+        "place": "sarai",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1253,
+          "end": 1253
+        },
+        "summary": "Batu Khan, camped on the Volga, sends him on to the Great Khan.",
+        "sources": [
+          {
+            "work": "rubruck",
+            "ref": "19"
+          }
+        ]
+      },
+      {
+        "place": "karakorum",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1254,
+          "end": 1254
+        },
+        "summary": "He takes part in a debate between the faiths before Möngke's judges.",
+        "sources": [
+          {
+            "work": "rubruck",
+            "ref": "30–33"
+          }
+        ]
+      },
+      {
+        "place": "tripoli",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1255,
+          "end": 1255
+        },
+        "summary": "He writes his report to the king from the Holy Land.",
+        "sources": [
+          {
+            "work": "rubruck",
+            "ref": "38"
+          }
+        ]
+      }
+    ],
+    "note": "His own account is the source."
+  },
+  {
+    "id": "catherine-to-avignon",
+    "title": "Catherine goes to Avignon",
+    "summary": "A dyer's daughter argues with a pope for peace, reform and his return to Rome.",
+    "people": [
+      "catherine-of-siena"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1376,
+      "end": 1380
+    },
+    "sequence": 1170,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "pope-returns-to-rome",
+    "stops": [
+      {
+        "place": "siena",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1376,
+          "end": 1376
+        },
+        "summary": "She lives here as a lay Dominican.",
+        "sources": [
+          {
+            "work": "raymond-of-capua",
+            "ref": "Part 2"
+          }
+        ]
+      },
+      {
+        "place": "florence",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1376,
+          "end": 1376
+        },
+        "summary": "The city, at war with the pope, asks her to speak for it.",
+        "sources": [
+          {
+            "work": "raymond-of-capua",
+            "ref": "Part 3"
+          }
+        ]
+      },
+      {
+        "place": "avignon",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1376,
+          "end": 1376
+        },
+        "summary": "She meets Gregory XI, who leaves for Rome that September.",
+        "sources": [
+          {
+            "work": "catherine-letters",
+            "ref": "Letters to Gregory XI"
+          },
+          {
+            "work": "raymond-of-capua",
+            "ref": "Part 2"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1378,
+          "end": 1380
+        },
+        "summary": "She supports Urban VI in the schism and dies here at 33.",
+        "sources": [
+          {
+            "work": "raymond-of-capua",
+            "ref": "Part 3"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "joan-to-rouen",
+    "title": "Joan's road to Rouen",
+    "summary": "In little more than two years Joan goes from her village to a king's crowning and to the stake.",
+    "people": [
+      "joan-of-arc"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1429,
+      "end": 1431
+    },
+    "sequence": 1180,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "joan-of-arc",
+    "stops": [
+      {
+        "place": "domremy",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1429,
+          "end": 1429
+        },
+        "summary": "She says that saints have told her to help the king.",
+        "sources": [
+          {
+            "work": "joan-trial",
+            "ref": "Session of 22 February 1431"
+          }
+        ]
+      },
+      {
+        "place": "chinon",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1429,
+          "end": 1429
+        },
+        "summary": "She wins over the dauphin Charles.",
+        "sources": [
+          {
+            "work": "joan-trial",
+            "ref": "Session of 22 February 1431"
+          }
+        ]
+      },
+      {
+        "place": "orleans",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1429,
+          "end": 1429
+        },
+        "summary": "The English siege is broken in days.",
+        "sources": [
+          {
+            "work": "joan-trial",
+            "ref": "Session of 27 February 1431"
+          }
+        ]
+      },
+      {
+        "place": "reims",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1429,
+          "end": 1429
+        },
+        "summary": "She stands beside Charles as he is crowned.",
+        "sources": [
+          {
+            "work": "joan-trial",
+            "ref": "Session of 3 March 1431"
+          }
+        ]
+      },
+      {
+        "place": "compiegne",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1430,
+          "end": 1430
+        },
+        "summary": "Burgundian soldiers capture her.",
+        "sources": [
+          {
+            "work": "joan-trial",
+            "ref": "Session of 10 March 1431"
+          }
+        ]
+      },
+      {
+        "place": "rouen",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1431,
+          "end": 1431
+        },
+        "summary": "She is tried and burned on 30 May.",
+        "event": "joan-of-arc",
+        "sources": [
+          {
+            "work": "joan-trial",
+            "ref": "Trial of condemnation"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ignatius-to-rome-loyola",
+    "title": "The pilgrim from Loyola",
+    "summary": "A wounded soldier becomes a pilgrim, a late student and the head of a worldwide order.",
+    "people": [
+      "ignatius-of-loyola"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1521,
+      "end": 1556
+    },
+    "sequence": 1190,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "jesuits-founded",
+    "stops": [
+      {
+        "place": "pamplona",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1521,
+          "end": 1521
+        },
+        "summary": "A cannonball shatters his leg.",
+        "sources": [
+          {
+            "work": "ignatius-autobiography",
+            "ref": "1–2"
+          }
+        ]
+      },
+      {
+        "place": "loyola",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1521,
+          "end": 1522
+        },
+        "summary": "Reading lives of the saints as he recovers changes him.",
+        "sources": [
+          {
+            "work": "ignatius-autobiography",
+            "ref": "4–12"
+          }
+        ]
+      },
+      {
+        "place": "montserrat",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1522,
+          "end": 1522
+        },
+        "summary": "He leaves his sword at the altar of Our Lady.",
+        "sources": [
+          {
+            "work": "ignatius-autobiography",
+            "ref": "16–18"
+          }
+        ]
+      },
+      {
+        "place": "manresa",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1522,
+          "end": 1523
+        },
+        "summary": "Months of prayer lead to his Spiritual Exercises.",
+        "sources": [
+          {
+            "work": "ignatius-autobiography",
+            "ref": "18–34"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1523,
+          "end": 1523
+        },
+        "summary": "He hopes to stay, but the Franciscans send him home.",
+        "sources": [
+          {
+            "work": "ignatius-autobiography",
+            "ref": "45–48"
+          }
+        ]
+      },
+      {
+        "place": "paris",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1528,
+          "end": 1535
+        },
+        "summary": "He takes vows at Montmartre in 1534 with Francis Xavier and five others.",
+        "sources": [
+          {
+            "work": "ignatius-autobiography",
+            "ref": "73–85"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1537,
+          "end": 1556
+        },
+        "summary": "The pope approves the Society, and he leads it until his death.",
+        "event": "jesuits-founded",
+        "sources": [
+          {
+            "work": "ignatius-autobiography",
+            "ref": "96–98"
+          }
+        ]
+      }
+    ],
+    "note": "He told his own story to a companion between 1553 and 1555."
+  },
+  {
+    "id": "xavier-to-asia",
+    "title": "Xavier's travels in Asia",
+    "summary": "In ten years Xavier crosses Asia by sea, and dies within sight of China.",
+    "people": [
+      "francis-xavier"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1541,
+      "end": 1552
+    },
+    "sequence": 1200,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "xavier-in-japan",
+    "stops": [
+      {
+        "place": "lisbon",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1541,
+          "end": 1541
+        },
+        "summary": "He sails with the India fleet.",
+        "sources": [
+          {
+            "work": "xavier-letters",
+            "ref": "Letters from Lisbon, 1541"
+          }
+        ]
+      },
+      {
+        "place": "goa",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1542,
+          "end": 1542
+        },
+        "summary": "He begins with the sick, prisoners and children.",
+        "sources": [
+          {
+            "work": "xavier-letters",
+            "ref": "Letter from Goa, September 1542"
+          }
+        ]
+      },
+      {
+        "place": "cape-comorin",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1542,
+          "end": 1544
+        },
+        "summary": "He works among the pearl fishers of the southern coast.",
+        "sources": [
+          {
+            "work": "xavier-letters",
+            "ref": "Letter from Cochin, January 1544"
+          }
+        ]
+      },
+      {
+        "place": "malacca",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1545,
+          "end": 1545
+        },
+        "summary": "He preaches in the busy Portuguese port.",
+        "sources": [
+          {
+            "work": "xavier-letters",
+            "ref": "Letter from Malacca, November 1545"
+          }
+        ]
+      },
+      {
+        "place": "ambon",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1546,
+          "end": 1547
+        },
+        "summary": "He visits the Christians of the Spice Islands.",
+        "sources": [
+          {
+            "work": "xavier-letters",
+            "ref": "Letter from Ambon, May 1546"
+          }
+        ]
+      },
+      {
+        "place": "kagoshima",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1549,
+          "end": 1549
+        },
+        "summary": "He lands in Japan on 15 August.",
+        "event": "xavier-in-japan",
+        "sources": [
+          {
+            "work": "xavier-letters",
+            "ref": "Letter from Kagoshima, 5 November 1549"
+          }
+        ]
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1551,
+          "end": 1551
+        },
+        "summary": "He hopes to see the emperor, but finds a ruined capital.",
+        "sources": [
+          {
+            "work": "xavier-letters",
+            "ref": "Letter from Cochin, January 1552"
+          }
+        ]
+      },
+      {
+        "place": "yamaguchi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1551,
+          "end": 1551
+        },
+        "summary": "The local lord lets him preach.",
+        "sources": [
+          {
+            "work": "xavier-letters",
+            "ref": "Letter from Cochin, January 1552"
+          }
+        ]
+      },
+      {
+        "place": "shangchuan",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1552,
+          "end": 1552
+        },
+        "summary": "He dies on this island while waiting for a boat to China.",
+        "sources": [
+          {
+            "work": "xavier-letters",
+            "ref": "Last letters, November 1552"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "las-casas-in-the-americas",
+    "title": "Las Casas and the Americas",
+    "summary": "Las Casas gives up his forced labourers and spends fifty years defending the peoples of the Americas.",
+    "people": [
+      "bartolome-de-las-casas"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1502,
+      "end": 1566
+    },
+    "sequence": 1210,
+    "traditions": [
+      "catholicism"
+    ],
+    "stops": [
+      {
+        "place": "santo-domingo",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1502,
+          "end": 1512
+        },
+        "summary": "He arrives as a settler.",
+        "sources": [
+          {
+            "work": "las-casas-history",
+            "ref": "2.3"
+          }
+        ]
+      },
+      {
+        "place": "sancti-spiritus",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1513,
+          "end": 1515
+        },
+        "summary": "In Cuba he gives up his land grant and preaches against forced labour.",
+        "sources": [
+          {
+            "work": "las-casas-history",
+            "ref": "3.79"
+          }
+        ]
+      },
+      {
+        "place": "cumana",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1521,
+          "end": 1522
+        },
+        "summary": "His attempt at a peaceful colony in Venezuela fails.",
+        "sources": [
+          {
+            "work": "las-casas-history",
+            "ref": "3.157–159"
+          }
+        ]
+      },
+      {
+        "place": "guatemala",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": 1536,
+          "end": 1540
+        },
+        "summary": "He argues for conversion without force.",
+        "sources": [
+          {
+            "work": "remesal",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "san-cristobal",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1545,
+          "end": 1545
+        },
+        "summary": "As bishop of Chiapas he refuses absolution to slave owners, and has to leave.",
+        "sources": [
+          {
+            "work": "remesal",
+            "ref": "Book 6"
+          }
+        ]
+      },
+      {
+        "place": "valladolid",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1550,
+          "end": 1551
+        },
+        "summary": "He debates Juan Ginés de Sepúlveda on whether the conquests are just.",
+        "sources": [
+          {
+            "work": "las-casas-valladolid",
+            "ref": "The debate of 1550–1551"
+          }
+        ]
+      },
+      {
+        "place": "madrid",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1566,
+          "end": 1566
+        },
+        "summary": "He dies here.",
+        "sources": [
+          {
+            "work": "remesal",
+            "ref": "Book 10"
+          }
+        ]
+      }
+    ],
+    "note": "For a time he proposed bringing in enslaved Africans instead, and later bitterly regretted it."
+  },
+  {
+    "id": "paul-vi-to-the-holy-land",
+    "title": "Paul VI in the Holy Land",
+    "summary": "In January Paul VI becomes the first reigning pope to visit the Holy Land.",
+    "people": [
+      "paul-vi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1964,
+      "end": 1964
+    },
+    "sequence": 1220,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "paul-vi-meets-athenagoras",
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He leaves on 4 January.",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "Paul VI, pilgrimage to the Holy Land, 4–6 January 1964"
+          }
+        ]
+      },
+      {
+        "place": "amman",
+        "certainty": "known",
+        "summary": "King Hussein of Jordan welcomes him.",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "Paul VI, pilgrimage to the Holy Land, 4–6 January 1964"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He meets Patriarch Athenagoras.",
+        "event": "paul-vi-meets-athenagoras",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "Paul VI, pilgrimage to the Holy Land, 4–6 January 1964"
+          }
+        ]
+      },
+      {
+        "place": "nazareth",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He speaks on the family life of Jesus.",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "Paul VI, address at Nazareth, 5 January 1964"
+          }
+        ]
+      },
+      {
+        "place": "bethlehem",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He says Mass at the Epiphany.",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "Paul VI, address at Bethlehem, 6 January 1964"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "john-paul-ii-to-poland",
+    "title": "John Paul II goes home to Poland",
+    "summary": "Huge crowds greet the first pope to visit a communist country.",
+    "people": [
+      "john-paul-ii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1979,
+      "end": 1979
+    },
+    "sequence": 1230,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "john-paul-ii-elected",
+    "stops": [
+      {
+        "place": "warsaw",
+        "certainty": "known",
+        "summary": "He prays in Victory Square for the Spirit to renew \"this land\".",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "John Paul II, homily in Warsaw, 2 June 1979"
+          }
+        ]
+      },
+      {
+        "place": "czestochowa",
+        "certainty": "known",
+        "summary": "He visits the Black Madonna.",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "John Paul II, homily at Jasna Góra, 4 June 1979"
+          }
+        ]
+      },
+      {
+        "place": "auschwitz",
+        "certainty": "known",
+        "summary": "He says Mass at Birkenau.",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "John Paul II, homily at Brzezinka, 7 June 1979"
+          }
+        ]
+      },
+      {
+        "place": "krakow",
+        "certainty": "known",
+        "summary": "He ends in the city where he was archbishop.",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "John Paul II, homily in Krakow, 10 June 1979"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "john-paul-ii-jubilee-pilgrimage",
+    "title": "A pilgrimage through the Bible lands",
+    "summary": "For the Jubilee the pope follows Moses, Jesus and Paul.",
+    "people": [
+      "john-paul-ii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 2000,
+      "end": 2001
+    },
+    "sequence": 1240,
+    "traditions": [
+      "catholicism"
+    ],
+    "event": "john-paul-ii-in-athens-and-damascus",
+    "stops": [
+      {
+        "place": "mount-sinai",
+        "certainty": "traditional",
+        "date": {
+          "precision": "exact",
+          "start": 2000,
+          "end": 2000
+        },
+        "summary": "He prays at Saint Catherine's Monastery.",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "John Paul II, homily at Mount Sinai, 26 February 2000"
+          }
+        ]
+      },
+      {
+        "place": "mount-nebo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 2000,
+          "end": 2000
+        },
+        "summary": "He looks out over the Jordan valley.",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "John Paul II, address at Mount Nebo, 20 March 2000"
+          }
+        ]
+      },
+      {
+        "place": "bethlehem",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 2000,
+          "end": 2000
+        },
+        "summary": "He says Mass in Manger Square.",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "John Paul II, homily at Bethlehem, 22 March 2000"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 2000,
+          "end": 2000
+        },
+        "summary": "He leaves a prayer for forgiveness in the Western Wall.",
+        "event": "day-of-pardon",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "John Paul II, prayer at the Western Wall, 26 March 2000"
+          }
+        ]
+      },
+      {
+        "place": "athens",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 2001,
+          "end": 2001
+        },
+        "summary": "He asks pardon for the sack of Constantinople.",
+        "event": "john-paul-ii-in-athens-and-damascus",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "John Paul II, address to Archbishop Christodoulos, 4 May 2001"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 2001,
+          "end": 2001
+        },
+        "summary": "He enters the Umayyad Mosque.",
+        "event": "john-paul-ii-in-athens-and-damascus",
+        "sources": [
+          {
+            "work": "papal-documents",
+            "ref": "John Paul II, address at the Umayyad Mosque, 6 May 2001"
+          }
+        ]
+      }
+    ]
   }
 ]

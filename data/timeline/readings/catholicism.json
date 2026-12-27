@@ -1,0 +1,36 @@
+{
+  "events": [
+    {
+      "event": "montecorvino-in-beijing",
+      "era": "late-medieval",
+      "sequence": 22941
+    },
+    {
+      "event": "ricci-enters-china",
+      "era": "reformation-and-missions",
+      "sequence": 25831
+    },
+    {
+      "event": "ricci-in-beijing",
+      "era": "reformation-and-missions",
+      "sequence": 26011
+    },
+    {
+      "event": "edict-of-toleration",
+      "era": "reformation-and-missions",
+      "sequence": 26921
+    },
+    {
+      "event": "rites-controversy",
+      "era": "reformation-and-missions",
+      "sequence": 27151
+    }
+  ],
+  "people": [
+    {
+      "person": "matteo-ricci",
+      "group": "missionaries-to-the-world"
+    }
+  ],
+  "journeys": []
+}
