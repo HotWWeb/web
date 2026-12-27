@@ -50,6 +50,8 @@ function indexData(data: TimelineData) {
     for (const { event, position } of lane.points) extents.set(event.id, { start: position, end: position });
     for (const { event, start, end } of lane.spans) extents.set(event.id, { start, end });
   }
+  const erasOf = new Map<string, string[]>();
+  for (const { event, era } of lanes.flatMap((lane) => lane.events)) erasOf.set(event.id, [...(erasOf.get(event.id) ?? []), era]);
   for (const journey of data.journeys) extents.set(journey.id, journeyRange(journey));
   return {
     lanes,
@@ -65,9 +67,8 @@ function indexData(data: TimelineData) {
     }),
     eraRanges: new Map<string, Range>(lanes.flatMap((lane) => lane.eras.map(({ era, start, end }) => [era.id, { start, end }]))),
     // Sequence is only comparable within a tradition, so the lanes follow one another.
-    storyOrder: [...new Set(lanes.flatMap(({ tradition }) =>
-      data.events.filter(({ traditions }) => traditions.includes(tradition)).sort((a, b) => a.sequence - b.sequence),
-    ))],
+    storyOrder: [...new Set(lanes.flatMap((lane) => lane.events.map(({ event }) => event)))],
+    erasOf,
     eventById: new Map(data.events.map((event) => [event.id, event])),
     journeyById: new Map(data.journeys.map((journey) => [journey.id, journey])),
     personById: new Map(data.people.map((person) => [person.id, person])),
@@ -102,7 +103,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   const following = followed.length > 0;
   const { view, jump, glide } = useTimelineView(index.limits);
 
-  const events = useMemo(() => filterEvents(index.storyOrder, filters), [index, filters]);
+  const events = useMemo(() => filterEvents(index.storyOrder, filters, index.erasOf), [index, filters]);
   const visible = useMemo(() => new Set(events.map(({ id }) => id)), [events]);
   const selected = selectedId ? index.eventById.get(selectedId) : undefined;
   const journey = journeyId ? index.journeyById.get(journeyId) : undefined;
@@ -333,14 +334,14 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
             </>
           )}
           {mode === "list" && (
-            <EventList events={events} eras={data.eras} traditions={data.traditions} selectedId={selectedId} onSelect={select} />
+            <EventList lanes={index.lanes} traditionNames={index.traditionNames} visible={visible} selectedId={selectedId} onSelect={select} />
           )}
         </div>
         {selected && (
           <EventPanel
             event={selected}
             names={{
-              era: index.eraNames.get(selected.era) ?? selected.era,
+              era: (index.erasOf.get(selected.id) ?? [selected.era]).map((id) => index.eraNames.get(id) ?? id).join(", "),
               region: index.regionNames.get(selected.region) ?? selected.region,
               traditions: selected.traditions.map((id) => index.traditionNames.get(id) ?? id),
               works: index.workNames,
