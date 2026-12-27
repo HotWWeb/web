@@ -233,5 +233,30 @@
     "id": "korea-new-faiths",
     "name": "Catholics and new religions",
     "tradition": "korea"
+  },
+  {
+    "id": "japan-legends",
+    "name": "Legends and first rulers",
+    "tradition": "japan"
+  },
+  {
+    "id": "japan-monks",
+    "name": "Buddhist monks",
+    "tradition": "japan"
+  },
+  {
+    "id": "japan-thinkers",
+    "name": "Rulers, scholars and poets",
+    "tradition": "japan"
+  },
+  {
+    "id": "japan-christians",
+    "name": "Christians",
+    "tradition": "japan"
+  },
+  {
+    "id": "japan-new-religions",
+    "name": "Founders of new religions",
+    "tradition": "japan"
   }
 ]

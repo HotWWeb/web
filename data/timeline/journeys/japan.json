@@ -1,0 +1,1375 @@
+[
+  {
+    "id": "jimmu-goes-east",
+    "title": "Jimmu's march to the east",
+    "summary": "Jimmu leaves Kyushu to find a land at the centre of the world.",
+    "people": [
+      "jimmu"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -667,
+      "end": -660
+    },
+    "sequence": 10,
+    "traditions": [
+      "japan"
+    ],
+    "event": "emperor-jimmu",
+    "stops": [
+      {
+        "place": "miyazaki",
+        "certainty": "traditional",
+        "summary": "He sets out with his brothers from Himuka.",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "usa",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "A local couple build a hall for him and hold a feast.",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "okayama",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He stays some years at Kibi and gathers ships.",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "naniwa",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "His brother is wounded, because they fight facing the sun, and later dies.",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "shingu",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He lands at Kumano. A great crow sent from heaven leads him through the mountains.",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "kashihara",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "He builds his palace and becomes the first emperor.",
+        "event": "emperor-jimmu",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 3"
+          }
+        ]
+      }
+    ],
+    "note": "Told in the Kojiki and Nihon shoki. The two differ in how long he stayed at each place."
+  },
+  {
+    "id": "yamatohime-to-ise",
+    "title": "Yamatohime looks for a home for the sun goddess",
+    "summary": "Yamatohime carries the sacred mirror through the land until the goddess is content.",
+    "people": [
+      "yamatohime"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -5,
+      "end": -4
+    },
+    "sequence": 20,
+    "traditions": [
+      "japan"
+    ],
+    "event": "ise-shrine-founded",
+    "stops": [
+      {
+        "place": "sakurai",
+        "certainty": "traditional",
+        "summary": "She takes over the mirror from an older princess.",
+        "sources": [
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 6"
+          }
+        ]
+      },
+      {
+        "place": "lake-biwa",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "She goes round through Omi and Mino.",
+        "sources": [
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 6"
+          }
+        ]
+      },
+      {
+        "place": "ise",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Amaterasu says: \"This is a good land. I wish to live here.\"",
+        "event": "ise-shrine-founded",
+        "sources": [
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 6"
+          }
+        ]
+      }
+    ],
+    "note": "Later shrine books add many more stops and a journey of some 30 years."
+  },
+  {
+    "id": "yamato-takeru-in-the-east",
+    "title": "Yamato Takeru's last war",
+    "summary": "The prince is sent east and never comes home.",
+    "people": [
+      "yamato-takeru"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": 110,
+      "end": 113
+    },
+    "sequence": 11100,
+    "traditions": [
+      "japan"
+    ],
+    "event": "yamato-takeru",
+    "stops": [
+      {
+        "place": "ise",
+        "certainty": "traditional",
+        "summary": "His aunt Yamatohime gives him the sacred sword.",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 7"
+          }
+        ]
+      },
+      {
+        "place": "yaizu",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "Enemies set the grass on fire around him, and he cuts his way out with the sword.",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 7"
+          }
+        ]
+      },
+      {
+        "place": "uraga",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "In a storm on the strait his wife gives herself to the sea god to save him.",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 7"
+          }
+        ]
+      },
+      {
+        "place": "atsuta",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "He leaves the sword behind with a new wife. It is said to rest at Atsuta Shrine.",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 7"
+          }
+        ]
+      },
+      {
+        "place": "kameyama",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "Sick from the curse of a mountain god, he dies at Nobono and becomes a white bird.",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Book 2"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 7"
+          }
+        ]
+      }
+    ],
+    "note": "Told in the Kojiki and Nihon shoki, which differ in many details."
+  },
+  {
+    "id": "en-no-gyoja-exile",
+    "title": "En no Gyoja is sent to an island",
+    "summary": "The hermit of Katsuragi is banished to Oshima.",
+    "people": [
+      "en-no-gyoja"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 699,
+      "end": 701
+    },
+    "sequence": 16990,
+    "traditions": [
+      "japan"
+    ],
+    "event": "en-no-gyoja",
+    "stops": [
+      {
+        "place": "katsuragi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 699,
+          "end": 699
+        },
+        "summary": "A pupil accuses him of leading people astray by magic.",
+        "sources": [
+          {
+            "work": "shoku-nihongi",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "izu-oshima",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 699,
+          "end": 701
+        },
+        "summary": "By day he keeps to the island. By night, people say, he flies to Mount Fuji.",
+        "sources": [
+          {
+            "work": "shoku-nihongi",
+            "ref": "Book 1"
+          },
+          {
+            "work": "nihon-ryoiki",
+            "ref": "Book 1"
+          }
+        ]
+      }
+    ],
+    "note": "The court history records only the exile. The wonders come from a book of about 800, and the pardon in 701 from later accounts."
+  },
+  {
+    "id": "michizane-exile",
+    "title": "Michizane goes into exile",
+    "summary": "A rival's slander sends the minister from the capital to the far west.",
+    "people": [
+      "sugawara-no-michizane"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 901,
+      "end": 903
+    },
+    "sequence": 19010,
+    "traditions": [
+      "japan"
+    ],
+    "event": "michizane-becomes-a-god",
+    "stops": [
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 901,
+          "end": 901
+        },
+        "summary": "He says farewell to the plum tree in his garden, which legend says flew after him.",
+        "sources": [
+          {
+            "work": "kanke-koso",
+            "ref": "Poems of exile"
+          }
+        ]
+      },
+      {
+        "place": "dazaifu",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 901,
+          "end": 903
+        },
+        "summary": "He lives in poverty, writes poems and dies. A shrine stands over his grave.",
+        "event": "michizane-becomes-a-god",
+        "sources": [
+          {
+            "work": "kanke-koso",
+            "ref": "Poems of exile"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "honen-exile",
+    "title": "Honen is banished in old age",
+    "summary": "After a scandal at court, Honen is sent to Shikoku at about 75.",
+    "people": [
+      "honen"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1207,
+      "end": 1212
+    },
+    "sequence": 22070,
+    "traditions": [
+      "japan"
+    ],
+    "event": "honen-pure-land",
+    "stops": [
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1207,
+          "end": 1207
+        },
+        "summary": "Two pupils are put to death and others are banished.",
+        "sources": [
+          {
+            "work": "honen-biography",
+            "ref": "Scroll 33"
+          }
+        ]
+      },
+      {
+        "place": "marugame",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1207,
+          "end": 1207
+        },
+        "summary": "He teaches fishermen on the way, and people in Sanuki.",
+        "sources": [
+          {
+            "work": "honen-biography",
+            "ref": "Scrolls 34 and 35"
+          }
+        ]
+      },
+      {
+        "place": "minoh",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1207,
+          "end": 1211
+        },
+        "summary": "Pardoned but not allowed into the capital, he waits at the temple Katsuo-ji.",
+        "sources": [
+          {
+            "work": "honen-biography",
+            "ref": "Scroll 36"
+          }
+        ]
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1211,
+          "end": 1212
+        },
+        "summary": "He comes home, writes his teaching on one sheet of paper and dies.",
+        "sources": [
+          {
+            "work": "honen-biography",
+            "ref": "Scrolls 36 and 37"
+          }
+        ]
+      }
+    ],
+    "note": "He was sentenced to Tosa but stayed in Sanuki."
+  },
+  {
+    "id": "ippen-wandering",
+    "title": "Ippen walks through Japan",
+    "summary": "For 15 years Ippen has no home, and gives out paper slips with the name of Amida.",
+    "people": [
+      "ippen"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1274,
+      "end": 1289
+    },
+    "sequence": 22740,
+    "traditions": [
+      "japan"
+    ],
+    "event": "ippen-dancing",
+    "stops": [
+      {
+        "place": "matsuyama",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1274,
+          "end": 1274
+        },
+        "summary": "He leaves his home province of Iyo.",
+        "sources": [
+          {
+            "work": "ippen-hijiri-e",
+            "ref": "Scroll 2"
+          }
+        ]
+      },
+      {
+        "place": "kumano",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1274,
+          "end": 1274
+        },
+        "summary": "The god of Kumano tells him to give the slips to all, whether they believe or not.",
+        "event": "ippen-dancing",
+        "sources": [
+          {
+            "work": "ippen-hijiri-e",
+            "ref": "Scroll 3"
+          }
+        ]
+      },
+      {
+        "place": "saku",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1279,
+          "end": 1279
+        },
+        "summary": "His followers begin to dance as they pray.",
+        "event": "ippen-dancing",
+        "sources": [
+          {
+            "work": "ippen-hijiri-e",
+            "ref": "Scroll 4"
+          }
+        ]
+      },
+      {
+        "place": "kamakura",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1282,
+          "end": 1282
+        },
+        "summary": "Guards turn him away from the city, but crowds come out to him.",
+        "sources": [
+          {
+            "work": "ippen-hijiri-e",
+            "ref": "Scroll 5"
+          }
+        ]
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1284,
+          "end": 1284
+        },
+        "summary": "People press around him in the capital.",
+        "sources": [
+          {
+            "work": "ippen-hijiri-e",
+            "ref": "Scroll 7"
+          }
+        ]
+      },
+      {
+        "place": "kobe",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1289,
+          "end": 1289
+        },
+        "summary": "He burns his books, saying that all his teaching has become the name of Amida, and dies.",
+        "sources": [
+          {
+            "work": "ippen-hijiri-e",
+            "ref": "Scroll 12"
+          }
+        ]
+      }
+    ],
+    "note": "Only a few of his many stops are shown. The illustrated life was made ten years after his death."
+  },
+  {
+    "id": "rennyo-path",
+    "title": "Rennyo moves from place to place",
+    "summary": "Driven from Kyoto by the monks of Mount Hiei, Rennyo builds a new centre wherever he goes.",
+    "people": [
+      "rennyo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1465,
+      "end": 1499
+    },
+    "sequence": 24650,
+    "traditions": [
+      "japan"
+    ],
+    "event": "rennyo-at-yoshizaki",
+    "stops": [
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1465,
+          "end": 1465
+        },
+        "summary": "Armed monks destroy his temple, Hongan-ji.",
+        "sources": [
+          {
+            "work": "rennyo-letters",
+            "ref": "Later recollections"
+          }
+        ]
+      },
+      {
+        "place": "yoshizaki",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1471,
+          "end": 1475
+        },
+        "summary": "Pilgrims pour in from the north. He leaves when his followers are drawn into war.",
+        "event": "rennyo-at-yoshizaki",
+        "sources": [
+          {
+            "work": "rennyo-letters",
+            "ref": "Letters of 1471–1475"
+          }
+        ]
+      },
+      {
+        "place": "yamashina",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1478,
+          "end": 1489
+        },
+        "summary": "He rebuilds Hongan-ji in splendour.",
+        "event": "rennyo-at-yoshizaki",
+        "sources": [
+          {
+            "work": "rennyo-letters",
+            "ref": "Letters of 1478–1489"
+          }
+        ]
+      },
+      {
+        "place": "osaka-castle",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1496,
+          "end": 1498
+        },
+        "summary": "He builds a hall at a place that he calls Osaka. The great city grows from it.",
+        "event": "rennyo-at-yoshizaki",
+        "sources": [
+          {
+            "work": "rennyo-letters",
+            "ref": "Letters of 1496–1498"
+          }
+        ]
+      },
+      {
+        "place": "yamashina",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1499,
+          "end": 1499
+        },
+        "summary": "He returns to die at Yamashina.",
+        "sources": [
+          {
+            "work": "rennyo-letters",
+            "ref": "Later recollections"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ukon-loses-his-lands",
+    "title": "Takayama Ukon loses his lands",
+    "summary": "Asked to choose between his faith and his fief, Ukon chooses his faith.",
+    "people": [
+      "takayama-ukon"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1573,
+      "end": 1614
+    },
+    "sequence": 25730,
+    "traditions": [
+      "japan"
+    ],
+    "event": "hideyoshi-expels-missionaries",
+    "stops": [
+      {
+        "place": "takatsuki",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1573,
+          "end": 1585
+        },
+        "summary": "As lord he builds churches, and most of his people are baptised.",
+        "sources": [
+          {
+            "work": "ukon-letters",
+            "ref": "Reports of 1576–1585"
+          }
+        ]
+      },
+      {
+        "place": "akashi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1585,
+          "end": 1587
+        },
+        "summary": "Hideyoshi orders him to give up Christianity. He refuses and loses everything.",
+        "event": "hideyoshi-expels-missionaries",
+        "sources": [
+          {
+            "work": "ukon-letters",
+            "ref": "Reports of 1587"
+          }
+        ]
+      },
+      {
+        "place": "kanazawa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1588,
+          "end": 1614
+        },
+        "summary": "The Maeda family shelter him for 26 years.",
+        "sources": [
+          {
+            "work": "ukon-letters",
+            "ref": "Reports of 1588–1614"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ito-mancio-to-rome",
+    "title": "Four boys travel to Rome",
+    "summary": "Ito Mancio, Chijiwa Miguel, Nakaura Julian and Hara Martino go to Europe and back.",
+    "people": [
+      "ito-mancio"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1582,
+      "end": 1590
+    },
+    "sequence": 25820,
+    "traditions": [
+      "japan"
+    ],
+    "event": "tensho-embassy",
+    "stops": [
+      {
+        "place": "nagasaki",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1582,
+          "end": 1582
+        },
+        "summary": "They sail with the Jesuit Alessandro Valignano.",
+        "sources": [
+          {
+            "work": "de-sande",
+            "ref": "Dialogue 1"
+          }
+        ]
+      },
+      {
+        "place": "macau",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1582,
+          "end": 1582
+        },
+        "summary": "They wait nine months for the wind.",
+        "sources": [
+          {
+            "work": "de-sande",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "goa",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1583,
+          "end": 1584
+        },
+        "summary": "Valignano stays behind here.",
+        "sources": [
+          {
+            "work": "de-sande",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "lisbon",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1584,
+          "end": 1584
+        },
+        "summary": "They land in Europe on 11 August.",
+        "sources": [
+          {
+            "work": "de-sande",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "madrid",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1584,
+          "end": 1584
+        },
+        "summary": "Philip II embraces them.",
+        "sources": [
+          {
+            "work": "de-sande",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1585,
+          "end": 1585
+        },
+        "summary": "Gregory XIII receives them. He dies soon after, and they see Sixtus V crowned.",
+        "event": "tensho-embassy",
+        "sources": [
+          {
+            "work": "de-sande",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "nagasaki",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1590,
+          "end": 1590
+        },
+        "summary": "They bring home a printing press. Later one dies a martyr and one leaves the Church.",
+        "sources": [
+          {
+            "work": "de-sande",
+            "ref": "Whole work"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hasekura-to-rome",
+    "title": "A samurai crosses two oceans",
+    "summary": "Date Masamune of Sendai sends Hasekura to win trade with Spain and missionaries for his land.",
+    "people": [
+      "hasekura-tsunenaga"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1613,
+      "end": 1620
+    },
+    "sequence": 26130,
+    "traditions": [
+      "japan"
+    ],
+    "stops": [
+      {
+        "place": "ishinomaki",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1613,
+          "end": 1613
+        },
+        "summary": "He sails in a ship built in Japan, with the friar Luis Sotelo.",
+        "sources": [
+          {
+            "work": "hasekura-documents",
+            "ref": "Letters of Date Masamune"
+          }
+        ]
+      },
+      {
+        "place": "acapulco",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1614,
+          "end": 1614
+        },
+        "summary": "He arrives in New Spain in January.",
+        "sources": [
+          {
+            "work": "hasekura-documents",
+            "ref": "Reports from New Spain"
+          }
+        ]
+      },
+      {
+        "place": "mexico-city",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1614,
+          "end": 1614
+        },
+        "summary": "Some of his men are baptised.",
+        "sources": [
+          {
+            "work": "hasekura-documents",
+            "ref": "Reports from New Spain"
+          }
+        ]
+      },
+      {
+        "place": "seville",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1614,
+          "end": 1614
+        },
+        "summary": "He enters the city in October.",
+        "sources": [
+          {
+            "work": "hasekura-documents",
+            "ref": "Letter to the city of Seville"
+          }
+        ]
+      },
+      {
+        "place": "madrid",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1615,
+          "end": 1615
+        },
+        "summary": "He is baptised with the king present.",
+        "sources": [
+          {
+            "work": "hasekura-documents",
+            "ref": "Reports from Spain"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1615,
+          "end": 1615
+        },
+        "summary": "Pope Paul V receives him, and Rome makes him a citizen.",
+        "sources": [
+          {
+            "work": "hasekura-documents",
+            "ref": "Letter of Date Masamune to Paul V"
+          }
+        ]
+      },
+      {
+        "place": "manila",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1618,
+          "end": 1620
+        },
+        "summary": "He returns by way of Mexico and waits two years here.",
+        "sources": [
+          {
+            "work": "hasekura-documents",
+            "ref": "Letters from Manila"
+          }
+        ]
+      },
+      {
+        "place": "sendai",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1620,
+          "end": 1620
+        },
+        "summary": "He comes home to a country where Christianity is banned.",
+        "sources": [
+          {
+            "work": "hasekura-documents",
+            "ref": "Records of Sendai"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ukon-to-manila",
+    "title": "Takayama Ukon dies in exile",
+    "summary": "Banished with 300 other Christians, Ukon sails to the Philippines.",
+    "people": [
+      "takayama-ukon"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1614,
+      "end": 1615
+    },
+    "sequence": 26140,
+    "traditions": [
+      "japan"
+    ],
+    "event": "christianity-banned-in-japan",
+    "stops": [
+      {
+        "place": "kanazawa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1614,
+          "end": 1614
+        },
+        "summary": "He walks through the snow to Kyoto and is sent on to Nagasaki.",
+        "sources": [
+          {
+            "work": "ukon-letters",
+            "ref": "Reports of 1614"
+          }
+        ]
+      },
+      {
+        "place": "nagasaki",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1614,
+          "end": 1614
+        },
+        "summary": "He is put on a ship in November.",
+        "event": "christianity-banned-in-japan",
+        "sources": [
+          {
+            "work": "ukon-letters",
+            "ref": "Reports of 1614"
+          }
+        ]
+      },
+      {
+        "place": "manila",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1614,
+          "end": 1615
+        },
+        "summary": "The city welcomes him as a hero. He dies of fever about 40 days later. The Church beatified him in 2017.",
+        "sources": [
+          {
+            "work": "ukon-letters",
+            "ref": "Reports of 1615"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ieyasu-to-nikko",
+    "title": "The body of Ieyasu goes to Nikko",
+    "summary": "Even after his death the first shogun makes a journey.",
+    "people": [
+      "tokugawa-ieyasu"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1616,
+      "end": 1617
+    },
+    "sequence": 26160,
+    "traditions": [
+      "japan"
+    ],
+    "event": "nikko-toshogu",
+    "stops": [
+      {
+        "place": "shizuoka",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1616,
+          "end": 1616
+        },
+        "summary": "Ieyasu dies here in the summer.",
+        "sources": [
+          {
+            "work": "tokugawa-jikki",
+            "ref": "Entry for 1616"
+          }
+        ]
+      },
+      {
+        "place": "kunozan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1616,
+          "end": 1617
+        },
+        "summary": "He is buried on Mount Kuno the same night.",
+        "event": "nikko-toshogu",
+        "sources": [
+          {
+            "work": "tokugawa-jikki",
+            "ref": "Entry for 1616"
+          }
+        ]
+      },
+      {
+        "place": "nikko",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1617,
+          "end": 1617
+        },
+        "summary": "The monk Tenkai leads the procession that takes him to a new shrine in the mountains.",
+        "event": "nikko-toshogu",
+        "sources": [
+          {
+            "work": "tokugawa-jikki",
+            "ref": "Entry for 1617"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "basho-to-the-north",
+    "title": "Basho walks to the deep north",
+    "summary": "In about five months Basho and his friend Sora cover some 2,400 kilometres.",
+    "people": [
+      "matsuo-basho"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1689,
+      "end": 1689
+    },
+    "sequence": 26890,
+    "traditions": [
+      "japan"
+    ],
+    "event": "basho-narrow-road",
+    "stops": [
+      {
+        "place": "edo",
+        "certainty": "known",
+        "summary": "He sells his house and sets out in spring.",
+        "event": "basho-narrow-road",
+        "sources": [
+          {
+            "work": "oku-no-hosomichi",
+            "ref": "Opening"
+          }
+        ]
+      },
+      {
+        "place": "nikko",
+        "certainty": "known",
+        "summary": "He bows at the shrine of Ieyasu.",
+        "sources": [
+          {
+            "work": "oku-no-hosomichi",
+            "ref": "Nikko"
+          }
+        ]
+      },
+      {
+        "place": "matsushima",
+        "certainty": "known",
+        "summary": "The islands leave him without a poem.",
+        "sources": [
+          {
+            "work": "oku-no-hosomichi",
+            "ref": "Matsushima"
+          }
+        ]
+      },
+      {
+        "place": "hiraizumi",
+        "certainty": "known",
+        "summary": "He weeps among the grass where warriors dreamed, and sees the golden hall.",
+        "event": "basho-narrow-road",
+        "sources": [
+          {
+            "work": "oku-no-hosomichi",
+            "ref": "Hiraizumi"
+          }
+        ]
+      },
+      {
+        "place": "yamadera",
+        "certainty": "known",
+        "summary": "At a mountain temple he writes of cicadas whose cry sinks into the rocks.",
+        "sources": [
+          {
+            "work": "oku-no-hosomichi",
+            "ref": "Ryushaku-ji"
+          }
+        ]
+      },
+      {
+        "place": "dewa-sanzan",
+        "certainty": "known",
+        "summary": "He climbs the holy mountains with their ascetics.",
+        "sources": [
+          {
+            "work": "oku-no-hosomichi",
+            "ref": "The three mountains of Dewa"
+          }
+        ]
+      },
+      {
+        "place": "kanazawa",
+        "certainty": "known",
+        "summary": "He mourns a young poet.",
+        "sources": [
+          {
+            "work": "oku-no-hosomichi",
+            "ref": "Kanazawa"
+          }
+        ]
+      },
+      {
+        "place": "ogaki",
+        "certainty": "known",
+        "summary": "He ends his walk, then leaves at once to see the rebuilding of the shrine of Ise.",
+        "event": "basho-narrow-road",
+        "sources": [
+          {
+            "work": "oku-no-hosomichi",
+            "ref": "Ogaki"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nakayama-miki-in-prison",
+    "title": "Nakayama Miki and the police",
+    "summary": "Miki teaches at her home for 50 years and is locked up many times for it.",
+    "people": [
+      "nakayama-miki"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1838,
+      "end": 1887
+    },
+    "sequence": 28380,
+    "traditions": [
+      "japan"
+    ],
+    "event": "tenrikyo",
+    "stops": [
+      {
+        "place": "tenri",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1838,
+          "end": 1887
+        },
+        "summary": "She teaches a sacred dance around the spot where, she says, people were first made.",
+        "event": "tenrikyo",
+        "sources": [
+          {
+            "work": "tenrikyo-life",
+            "ref": "Chapters 1–10"
+          }
+        ]
+      },
+      {
+        "place": "nara-city",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1875,
+          "end": 1886
+        },
+        "summary": "She is held by the police, the last time at 87 in the coldest winter for years.",
+        "sources": [
+          {
+            "work": "tenrikyo-life",
+            "ref": "Chapter 9"
+          }
+        ]
+      }
+    ]
+  }
+]

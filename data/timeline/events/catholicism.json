@@ -12633,7 +12633,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "japan"
     ],
     "sources": [
       {
@@ -12881,7 +12882,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "japan"
     ],
     "sources": [
       {
@@ -12944,7 +12946,7 @@
     "place": "Edo and Nagasaki",
     "locations": [
       {
-        "place": "tokyo",
+        "place": "edo",
         "certainty": "known"
       },
       {
@@ -12953,7 +12955,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "japan"
     ],
     "sources": [
       {

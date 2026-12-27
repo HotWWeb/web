@@ -1,0 +1,3153 @@
+[
+  {
+    "id": "izanagi-and-izanami",
+    "title": "Izanagi and Izanami make the islands",
+    "summary": "After heaven and earth have parted, a god and goddess stir the sea with a jewelled spear and give birth to the islands of Japan. When Izanami dies, Izanagi follows her to the land of the dead, flees in horror and washes himself clean. From this washing come the sun goddess, the moon god and the storm god.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Awaji Island in tradition",
+    "locations": [
+      {
+        "place": "awaji",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kojiki",
+        "ref": "Book 1"
+      },
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "amaterasu-in-the-cave",
+    "title": "The sun goddess hides in a cave",
+    "summary": "Angry at her brother Susanoo, Amaterasu shuts herself in a cave and the world goes dark. The other gods laugh at a wild dance until she looks out, and light returns. Many shrine dances and festivals look back to this story.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Takachiho in tradition",
+    "locations": [
+      {
+        "place": "takachiho",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kojiki",
+        "ref": "Book 1"
+      },
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "susanoo-and-the-serpent",
+    "title": "Susanoo kills the eight-headed serpent",
+    "summary": "Driven from heaven, the storm god saves a girl from a serpent with eight heads. In its tail he finds a sword, one of the three treasures of the emperors.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Izumo",
+    "locations": [
+      {
+        "place": "izumo",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kojiki",
+        "ref": "Book 1"
+      },
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "okuninushi-gives-up-the-land",
+    "title": "Okuninushi gives up the land",
+    "summary": "The lord of Izumo yields the land to the children of the sun goddess and is given a great shrine in return. By tradition the gods of all Japan meet at Izumo each autumn.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Izumo",
+    "locations": [
+      {
+        "place": "izumo",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kojiki",
+        "ref": "Book 1"
+      },
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 2"
+      }
+    ]
+  },
+  {
+    "id": "ninigi-descends",
+    "title": "The grandson of the sun comes down",
+    "summary": "Amaterasu sends her grandson Ninigi to rule the earth, with a mirror, a jewel and a sword. The emperors trace their line to him.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Takachiho in Kyushu",
+    "locations": [
+      {
+        "place": "takachiho",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kojiki",
+        "ref": "Book 1"
+      },
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 2"
+      }
+    ],
+    "note": "Two places in Kyushu claim the descent: the town of Takachiho and Mount Takachiho."
+  },
+  {
+    "id": "jomon-stone-circles",
+    "title": "Stone circles of the Jomon people",
+    "summary": "Hunters and gatherers in the north lay out two great rings of stones over graves. They seem to be places for rites, and one stone may mark the sunrise and sunset.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2000,
+      "end": -1500
+    },
+    "sequence": 60,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Oyu, Akita",
+    "locations": [
+      {
+        "place": "oyu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Jomon Prehistoric Sites in Northern Japan (site 1632)"
+      }
+    ]
+  },
+  {
+    "id": "jomon-figurines",
+    "title": "Clay figures with large eyes",
+    "summary": "Jomon people make clay figures, most of them female, often broken on purpose. They may have been used in rites for birth or healing.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1000,
+      "end": -400
+    },
+    "sequence": 70,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Kamegaoka, Aomori",
+    "locations": [
+      {
+        "place": "kamegaoka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Kamegaoka site, Tsugaru"
+      }
+    ]
+  },
+  {
+    "id": "emperor-jimmu",
+    "title": "Jimmu becomes the first emperor",
+    "summary": "A descendant of the sun goddess fights his way east and takes the throne in Yamato. Japan still keeps 11 February as National Foundation Day in memory of him.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -660,
+      "end": -660
+    },
+    "sequence": 80,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Kashihara",
+    "locations": [
+      {
+        "place": "kashihara",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kojiki",
+        "ref": "Book 2"
+      },
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 3"
+      }
+    ],
+    "note": "Historians regard him as a legend. The date was worked out by early chroniclers."
+  },
+  {
+    "id": "yayoi-bronze-bells",
+    "title": "Bronze bells for the harvest",
+    "summary": "Farmers who grow rice bury bronze bells and weapons in groups on hillsides, probably in rites for good harvests.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -200,
+      "end": 200
+    },
+    "sequence": 90,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Kojindani and Kamo-Iwakura, Izumo",
+    "locations": [
+      {
+        "place": "kojindani",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Kojindani and Kamo-Iwakura, Shimane"
+      }
+    ]
+  },
+  {
+    "id": "ise-shrine-founded",
+    "title": "Amaterasu finds her home at Ise",
+    "summary": "After long travels with the sacred mirror, the princess Yamatohime hears the sun goddess choose Ise as her home. Its Inner Shrine is the most sacred in Japan.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -4,
+      "end": -4
+    },
+    "sequence": 100,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Ise",
+    "locations": [
+      {
+        "place": "ise",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 6"
+      }
+    ],
+    "note": "Many historians date the shrine to between the 3rd and 7th centuries."
+  },
+  {
+    "id": "yamato-takeru",
+    "title": "Yamato Takeru, the wandering prince",
+    "summary": "Sent by his father to one war after another, the prince wins with cunning and a sacred sword. He dies far from home and his soul flies away as a white bird.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 110,
+      "end": 113
+    },
+    "sequence": 11100,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Ise and eastern Japan",
+    "locations": [
+      {
+        "place": "ise",
+        "certainty": "traditional"
+      },
+      {
+        "place": "atsuta",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kojiki",
+        "ref": "Book 2"
+      },
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 7"
+      }
+    ]
+  },
+  {
+    "id": "jingu",
+    "title": "Empress Jingu and the war god",
+    "summary": "Possessed by gods, the empress is said to cross the sea and conquer in Korea while pregnant. Her son, Emperor Ojin, is later worshipped as Hachiman, god of war.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 200,
+      "end": 270
+    },
+    "sequence": 12000,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Tsukushi and Osaka Bay",
+    "locations": [
+      {
+        "place": "sumiyoshi",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 9"
+      },
+      {
+        "work": "kojiki",
+        "ref": "Book 2"
+      }
+    ],
+    "note": "Few historians accept the conquest, and Korean records do not support it."
+  },
+  {
+    "id": "himiko",
+    "title": "Queen Himiko of Yamatai",
+    "summary": "Chinese visitors describe a queen who rules by magic, lives unseen with a thousand women and a single man, and sends an embassy to the Wei court.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 238,
+      "end": 239
+    },
+    "sequence": 12380,
+    "era": "japan-legendary",
+    "region": "japan",
+    "place": "Yamatai, place unknown",
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "sanguozhi",
+        "ref": "Chapter 30"
+      }
+    ],
+    "note": "Whether Yamatai lay in Kyushu or near Nara is still argued."
+  },
+  {
+    "id": "kofun-period",
+    "title": "Kofun period",
+    "summary": "Rulers are buried under great keyhole-shaped mounds with mirrors and jewels, ringed by clay figures. The court of Yamato grows into a kingdom.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 250,
+      "end": 538
+    },
+    "sequence": 12500,
+    "era": "japan-kofun-asuka",
+    "region": "japan",
+    "place": "Nara and Osaka",
+    "locations": [
+      {
+        "place": "sakurai",
+        "certainty": "known"
+      },
+      {
+        "place": "sakai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "nihon-shoki",
+        "ref": "Books 5–17"
+      },
+      {
+        "work": "unesco",
+        "ref": "Mozu-Furuichi Kofun Group (site 1593)"
+      }
+    ]
+  },
+  {
+    "id": "okinoshima-rites",
+    "title": "Rites on the island of Okinoshima",
+    "summary": "For more than 500 years, offerings are left on a holy island for safe voyages to Korea and China. Women are still not allowed to land there.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 350,
+      "end": 900
+    },
+    "sequence": 13500,
+    "era": "japan-kofun-asuka",
+    "region": "japan",
+    "place": "Okinoshima",
+    "locations": [
+      {
+        "place": "okinoshima",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Sacred Island of Okinoshima (site 1535)"
+      }
+    ]
+  },
+  {
+    "id": "great-tomb-of-sakai",
+    "title": "The largest tomb in Japan",
+    "summary": "A mound 486 metres long is raised, one of the largest tombs on earth. Tradition gives it to Emperor Nintoku.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 400,
+      "end": 500
+    },
+    "sequence": 14000,
+    "era": "japan-kofun-asuka",
+    "region": "japan",
+    "place": "Sakai",
+    "locations": [
+      {
+        "place": "sakai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Mozu-Furuichi Kofun Group (site 1593)"
+      }
+    ],
+    "note": "The Imperial Household Agency does not allow it to be dug."
+  },
+  {
+    "id": "soga-defeat-the-mononobe",
+    "title": "The clans fight over the Buddha",
+    "summary": "The Soga clan, who favour Buddhism, destroy the Mononobe, who say that it angers the gods of the land.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 587,
+      "end": 587
+    },
+    "sequence": 15870,
+    "era": "japan-kofun-asuka",
+    "region": "japan",
+    "place": "Shigisan and Yao, near Osaka",
+    "locations": [
+      {
+        "place": "yao",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 21"
+      }
+    ]
+  },
+  {
+    "id": "asukadera",
+    "title": "Japan's first full temple",
+    "summary": "Craftsmen from Baekje build Asuka-dera for the Soga clan. A bronze Buddha made there in the early 7th century still sits in place.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 588,
+      "end": 596
+    },
+    "sequence": 15880,
+    "era": "japan-kofun-asuka",
+    "region": "japan",
+    "place": "Asuka-dera",
+    "locations": [
+      {
+        "place": "asuka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "nihon-shoki",
+        "ref": "Books 21–22"
+      }
+    ]
+  },
+  {
+    "id": "asuka-period",
+    "title": "Asuka period",
+    "summary": "Empresses and emperors at Asuka take up Buddhism, Chinese law and writing, and begin to call the country Nihon, \"origin of the sun\".",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 592,
+      "end": 710
+    },
+    "sequence": 15920,
+    "era": "japan-kofun-asuka",
+    "region": "japan",
+    "place": "Asuka",
+    "locations": [
+      {
+        "place": "asuka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "nihon-shoki",
+        "ref": "Books 22–30"
+      }
+    ],
+    "note": "Some count the period from 538."
+  },
+  {
+    "id": "taika-reform",
+    "title": "The Taika reforms",
+    "summary": "The Soga chiefs are overthrown, and the court begins to reshape the state on the Chinese model, with the emperor at its centre.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 645,
+      "end": 646
+    },
+    "sequence": 16450,
+    "era": "japan-kofun-asuka",
+    "region": "japan",
+    "place": "Asuka and Naniwa",
+    "locations": [
+      {
+        "place": "asuka",
+        "certainty": "known"
+      },
+      {
+        "place": "naniwa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "nihon-shoki",
+        "ref": "Books 24–25"
+      }
+    ]
+  },
+  {
+    "id": "ise-rebuilt",
+    "title": "The shrine of Ise is made new",
+    "summary": "Under Empress Jito the Inner Shrine is rebuilt for the first time in what becomes a custom. Every 20 years a new shrine rises beside the old one, most recently in 2013.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 690,
+      "end": 690
+    },
+    "sequence": 16900,
+    "era": "japan-kofun-asuka",
+    "region": "japan",
+    "place": "Ise",
+    "locations": [
+      {
+        "place": "ise",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "engishiki",
+        "ref": "Book 4"
+      }
+    ],
+    "note": "The first rebuilding is dated 690 in shrine records."
+  },
+  {
+    "id": "en-no-gyoja",
+    "title": "The wizard of the mountains is banished",
+    "summary": "En no Gyoja, a hermit said to command spirits, is exiled after a pupil accuses him. Shugendo, the way of mountain ascetics that mixes Buddhism with the worship of peaks, honours him as its founder.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 699,
+      "end": 699
+    },
+    "sequence": 16990,
+    "era": "japan-kofun-asuka",
+    "region": "japan",
+    "place": "Mount Katsuragi and Izu Oshima",
+    "locations": [
+      {
+        "place": "katsuragi",
+        "certainty": "known"
+      },
+      {
+        "place": "izu-oshima",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "shoku-nihongi",
+        "ref": "Book 1"
+      },
+      {
+        "work": "nihon-ryoiki",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "taiho-code",
+    "title": "A department for the gods",
+    "summary": "The Taiho Code sets up two high offices, one for government and one for the worship of the gods. The state now keeps a calendar of offerings and controls monks and nuns.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 701,
+      "end": 701
+    },
+    "sequence": 17010,
+    "era": "japan-kofun-asuka",
+    "region": "japan",
+    "place": "Fujiwara-kyo",
+    "locations": [
+      {
+        "place": "kashihara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "shoku-nihongi",
+        "ref": "Book 2"
+      }
+    ]
+  },
+  {
+    "id": "nara-period",
+    "title": "Nara period",
+    "summary": "The court settles in its first lasting capital. Great temples grow so strong that they trouble the throne.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 710,
+      "end": 794
+    },
+    "sequence": 17100,
+    "era": "japan-nara",
+    "region": "japan",
+    "place": "Nara",
+    "locations": [
+      {
+        "place": "heijo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "shoku-nihongi",
+        "ref": "Books 4–40"
+      }
+    ]
+  },
+  {
+    "id": "kojiki-written",
+    "title": "The stories of the gods are written down",
+    "summary": "The Kojiki in 712 and the Nihon shoki in 720 set down the age of the gods and the line of the emperors. They become the chief texts of Shinto.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 712,
+      "end": 720
+    },
+    "sequence": 17120,
+    "era": "japan-nara",
+    "region": "japan",
+    "place": "Nara",
+    "locations": [
+      {
+        "place": "heijo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kojiki",
+        "ref": "Preface"
+      },
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 30"
+      },
+      {
+        "work": "shoku-nihongi",
+        "ref": "Book 8"
+      }
+    ]
+  },
+  {
+    "id": "gyoki",
+    "title": "Gyoki builds bridges for the people",
+    "summary": "The monk Gyoki preaches to crowds and leads them in building bridges, ponds and inns. The court first forbids it, then asks him to help to raise the Great Buddha.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 717,
+      "end": 749
+    },
+    "sequence": 17170,
+    "era": "japan-nara",
+    "region": "japan",
+    "place": "Nara and Osaka Bay",
+    "locations": [
+      {
+        "place": "heijo",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "shoku-nihongi",
+        "ref": "Books 7 and 17"
+      }
+    ]
+  },
+  {
+    "id": "provincial-temples",
+    "title": "A temple in every province",
+    "summary": "After smallpox kills perhaps a third of the people, Emperor Shomu orders a monastery and a nunnery in each province to pray for the country.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 741,
+      "end": 741
+    },
+    "sequence": 17410,
+    "era": "japan-nara",
+    "region": "japan",
+    "place": "Nara",
+    "locations": [
+      {
+        "place": "heijo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "shoku-nihongi",
+        "ref": "Book 14"
+      }
+    ]
+  },
+  {
+    "id": "manyoshu",
+    "title": "Ten thousand leaves",
+    "summary": "The oldest collection of Japanese poetry gathers some 4,500 poems by emperors, soldiers and farmers, full of love, loss and holy mountains.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 759,
+      "end": 785
+    },
+    "sequence": 17590,
+    "era": "japan-nara",
+    "region": "japan",
+    "place": "Nara",
+    "locations": [
+      {
+        "place": "heijo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "manyoshu",
+        "ref": "Whole collection"
+      }
+    ]
+  },
+  {
+    "id": "dokyo-and-the-oracle",
+    "title": "A monk reaches for the throne",
+    "summary": "An oracle of the god Hachiman is said to promise the throne to the monk Dokyo, favourite of Empress Shotoku. A second oracle says that only one of the imperial line may rule, and Dokyo falls.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 769,
+      "end": 769
+    },
+    "sequence": 17690,
+    "era": "japan-nara",
+    "region": "japan",
+    "place": "Usa Shrine",
+    "locations": [
+      {
+        "place": "usa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "shoku-nihongi",
+        "ref": "Book 30"
+      }
+    ]
+  },
+  {
+    "id": "heian-period",
+    "title": "Heian period",
+    "summary": "The court moves to Kyoto, away from the temples of Nara. Gods and Buddhas come to be worshipped together, the gods often seen as forms that Buddhas take in Japan.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 794,
+      "end": 1185
+    },
+    "sequence": 17940,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Heian-kyo, now Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "nihon-koki",
+        "ref": "Book 3"
+      }
+    ]
+  },
+  {
+    "id": "hachiman-comes-to-kyoto",
+    "title": "Hachiman comes to guard the capital",
+    "summary": "The monk Gyokyo brings the god Hachiman from Usa to a hill near Kyoto. Called a great bodhisattva, he later becomes the guardian of the Minamoto warriors.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 859,
+      "end": 860
+    },
+    "sequence": 18590,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Iwashimizu Hachimangu",
+    "locations": [
+      {
+        "place": "iwashimizu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "iwashimizu-records",
+        "ref": "Founding account"
+      }
+    ]
+  },
+  {
+    "id": "gion-festival",
+    "title": "The Gion festival begins",
+    "summary": "Plague strikes, and the court sets up 66 halberds, one for each province, to calm angry spirits. Kyoto still holds the festival every July.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 869,
+      "end": 869
+    },
+    "sequence": 18690,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Yasaka Shrine, Kyoto",
+    "locations": [
+      {
+        "place": "gion",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "yasaka-records",
+        "ref": "Entry for 869"
+      }
+    ]
+  },
+  {
+    "id": "michizane-becomes-a-god",
+    "title": "A wronged scholar becomes a god",
+    "summary": "Sugawara no Michizane dies in exile. Lightning and deaths at court are blamed on his spirit, and a shrine is built at Kitano. As Tenjin, he is now the god of learning.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 903,
+      "end": 947
+    },
+    "sequence": 19030,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Dazaifu and Kitano, Kyoto",
+    "locations": [
+      {
+        "place": "dazaifu",
+        "certainty": "known"
+      },
+      {
+        "place": "kitano",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kitano-engi",
+        "ref": "Whole work"
+      },
+      {
+        "work": "fuso-ryakki",
+        "ref": "Entries for 903 to 947"
+      }
+    ]
+  },
+  {
+    "id": "engishiki",
+    "title": "Laws for the shrines",
+    "summary": "A great set of rules lists 2,861 shrines and writes down the ancient prayers of the state cult.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 927,
+      "end": 927
+    },
+    "sequence": 19270,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "engishiki",
+        "ref": "Books 1–10"
+      }
+    ]
+  },
+  {
+    "id": "kuya",
+    "title": "Kuya dances with the name of Amida",
+    "summary": "The holy man Kuya walks through the markets of the capital calling on Amida Buddha, digging wells and burying the dead.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 938,
+      "end": 951
+    },
+    "sequence": 19380,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kuyarui",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "abe-no-seimei",
+    "title": "Abe no Seimei reads the stars",
+    "summary": "The most famous master of yin and yang serves the court with calendars, stars and rites against evil. Tales make him a wizard who commands spirits.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 960,
+      "end": 1005
+    },
+    "sequence": 19600,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "konjaku",
+        "ref": "Book 24"
+      }
+    ]
+  },
+  {
+    "id": "genshin-pure-land",
+    "title": "Genshin describes heaven and hell",
+    "summary": "The monk Genshin gathers texts on the terrors of hell and the joys of the Pure Land. His book shapes how Japan pictures the next life.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 985,
+      "end": 985
+    },
+    "sequence": 19850,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Yokawa, Mount Hiei",
+    "locations": [
+      {
+        "place": "mount-hiei",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "ojoyoshu",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "tale-of-genji",
+    "title": "The Tale of Genji",
+    "summary": "Murasaki Shikibu, a lady at court, writes a long novel of love and passing beauty, with karma, spirits and prayer running through it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1001,
+      "end": 1014
+    },
+    "sequence": 20010,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "genji",
+        "ref": "Whole work"
+      },
+      {
+        "work": "murasaki-diary",
+        "ref": "Entry for 1008"
+      }
+    ]
+  },
+  {
+    "id": "age-of-decline",
+    "title": "The age of the law's decline",
+    "summary": "Many believe that the last, dark age of Buddhism begins in 1052. Fujiwara no Yorimichi turns his villa into a temple, with a hall built as an image of the Pure Land.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1052,
+      "end": 1053
+    },
+    "sequence": 20520,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Byodo-in, Uji",
+    "locations": [
+      {
+        "place": "byodoin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "fuso-ryakki",
+        "ref": "Entry for 1052"
+      }
+    ]
+  },
+  {
+    "id": "kumano-pilgrimage",
+    "title": "Emperors walk to Kumano",
+    "summary": "Retired emperors make the hard mountain pilgrimage to Kumano again and again, and people of every rank follow them. Its three shrines are honoured as Buddhas too.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1090,
+      "end": 1221
+    },
+    "sequence": 20900,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Kumano Hongu",
+    "locations": [
+      {
+        "place": "kumano",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "chuyuki",
+        "ref": "Entry for 1109"
+      },
+      {
+        "work": "unesco",
+        "ref": "Sacred Sites and Pilgrimage Routes in the Kii Mountain Range (site 1142)"
+      }
+    ]
+  },
+  {
+    "id": "golden-hall-of-hiraizumi",
+    "title": "A golden hall in the north",
+    "summary": "The northern Fujiwara cover a hall for Amida in gold leaf, in thanks for peace, and pray for the dead of both sides in their wars.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1124,
+      "end": 1126
+    },
+    "sequence": 21240,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Chuson-ji, Hiraizumi",
+    "locations": [
+      {
+        "place": "hiraizumi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "chusonji-vow",
+        "ref": "Whole text"
+      },
+      {
+        "work": "unesco",
+        "ref": "Hiraizumi (site 1277)"
+      }
+    ]
+  },
+  {
+    "id": "heike-at-itsukushima",
+    "title": "The Taira honour the sea goddess",
+    "summary": "Taira no Kiyomori gives richly painted sutras to the island shrine and rebuilds it over the tide.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1164,
+      "end": 1168
+    },
+    "sequence": 21640,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Itsukushima",
+    "locations": [
+      {
+        "place": "itsukushima",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "heike-nokyo",
+        "ref": "Vow of 1164"
+      },
+      {
+        "work": "unesco",
+        "ref": "Itsukushima Shinto Shrine (site 776)"
+      }
+    ]
+  },
+  {
+    "id": "genpei-war",
+    "title": "The Genpei War",
+    "summary": "The Taira and Minamoto fight for the country. The Taira burn the great temples of Nara, and at last drown at Dan-no-ura with the child emperor Antoku.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1180,
+      "end": 1185
+    },
+    "sequence": 21800,
+    "era": "japan-heian",
+    "region": "japan",
+    "place": "Nara to Dan-no-ura",
+    "locations": [
+      {
+        "place": "heijo",
+        "certainty": "known"
+      },
+      {
+        "place": "dan-no-ura",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "heike",
+        "ref": "Books 4–11"
+      },
+      {
+        "work": "gyokuyo",
+        "ref": "Entries for 1180 and 1181"
+      }
+    ]
+  },
+  {
+    "id": "kamakura-period",
+    "title": "Kamakura period",
+    "summary": "Warriors rule from Kamakura while the emperor stays in Kyoto. New Buddhist movements reach ordinary people and soldiers.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1185,
+      "end": 1333
+    },
+    "sequence": 21850,
+    "era": "japan-kamakura",
+    "region": "japan",
+    "place": "Kamakura",
+    "locations": [
+      {
+        "place": "kamakura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "azuma-kagami",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Some count the period from 1192, when Yoritomo became shogun."
+  },
+  {
+    "id": "todaiji-rebuilt",
+    "title": "The Great Buddha rises again",
+    "summary": "The old monk Chogen travels the country to raise money. Todai-ji, burned in the war, is dedicated again with the shogun Yoritomo present.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1185,
+      "end": 1195
+    },
+    "sequence": 21851,
+    "era": "japan-kamakura",
+    "region": "japan",
+    "place": "Todai-ji, Nara",
+    "locations": [
+      {
+        "place": "todaiji",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "azuma-kagami",
+        "ref": "Entry for 1195"
+      },
+      {
+        "work": "gyokuyo",
+        "ref": "Entry for 1185"
+      }
+    ]
+  },
+  {
+    "id": "jokyu-war",
+    "title": "The shogun's men banish an emperor",
+    "summary": "The retired emperor Go-Toba tries to bring down the warriors and is sent to the Oki Islands. Later writers argue over what this meant for a throne given by the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1221,
+      "end": 1221
+    },
+    "sequence": 22210,
+    "era": "japan-kamakura",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "azuma-kagami",
+        "ref": "Entries for 1221"
+      }
+    ]
+  },
+  {
+    "id": "great-buddha-of-kamakura",
+    "title": "The Great Buddha of Kamakura",
+    "summary": "Casting begins on a bronze Amida more than 11 metres high, paid for by gifts from ordinary people.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1252,
+      "end": 1252
+    },
+    "sequence": 22520,
+    "era": "japan-kamakura",
+    "region": "japan",
+    "place": "Kotoku-in, Kamakura",
+    "locations": [
+      {
+        "place": "kamakura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "azuma-kagami",
+        "ref": "Entry for 1252"
+      }
+    ]
+  },
+  {
+    "id": "mongol-invasions-of-japan",
+    "title": "The Mongols and the divine wind",
+    "summary": "Kublai Khan's fleets attack twice. Storms help to wreck them, and shrines and temples claim that the gods sent a divine wind, kamikaze, in answer to prayer.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1274,
+      "end": 1281
+    },
+    "sequence": 22740,
+    "era": "japan-kamakura",
+    "region": "japan",
+    "place": "Hakata Bay",
+    "locations": [
+      {
+        "place": "hakata",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "hachiman-gudokun",
+        "ref": "Account of the invasions"
+      },
+      {
+        "work": "yuanshi",
+        "ref": "Chapter 208"
+      }
+    ]
+  },
+  {
+    "id": "ippen-dancing",
+    "title": "Ippen's dancing prayer",
+    "summary": "After a vision at Kumano, Ippen travels for 15 years handing out slips with the name of Amida, and dances with his followers. The Ji school grows from them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1274,
+      "end": 1289
+    },
+    "sequence": 22741,
+    "era": "japan-kamakura",
+    "region": "japan",
+    "place": "All Japan",
+    "locations": [
+      {
+        "place": "kumano",
+        "certainty": "known"
+      },
+      {
+        "place": "saku",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "ippen-hijiri-e",
+        "ref": "Scrolls 3 and 4"
+      }
+    ]
+  },
+  {
+    "id": "ise-shinto",
+    "title": "The priests of Ise write of the Way",
+    "summary": "The Watarai family of the Outer Shrine put together secret books that give Shinto a teaching of its own, with purity and honesty at its heart.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1280,
+      "end": 1320
+    },
+    "sequence": 22800,
+    "era": "japan-kamakura",
+    "region": "japan",
+    "place": "Outer Shrine, Ise",
+    "locations": [
+      {
+        "place": "ise",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "shinto-gobusho",
+        "ref": "Whole set"
+      }
+    ],
+    "note": "They claimed that the books were ancient."
+  },
+  {
+    "id": "kemmu-restoration",
+    "title": "Go-Daigo takes back power",
+    "summary": "Emperor Go-Daigo overthrows Kamakura and rules in person for three years. Driven out, he sets up a rival court at Yoshino, and Japan has two emperors until 1392.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1333,
+      "end": 1336
+    },
+    "sequence": 23330,
+    "era": "japan-muromachi",
+    "region": "japan",
+    "place": "Kyoto and Yoshino",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      },
+      {
+        "place": "yoshino",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "taiheiki",
+        "ref": "Books 12–18"
+      }
+    ]
+  },
+  {
+    "id": "muromachi-period",
+    "title": "Muromachi period",
+    "summary": "The Ashikaga shoguns rule from Kyoto and support Zen, whose taste shapes gardens, painting, theatre and tea. From 1467 the country falls into a century of war.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1336,
+      "end": 1573
+    },
+    "sequence": 23360,
+    "era": "japan-muromachi",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "taiheiki",
+        "ref": "Book 17"
+      }
+    ]
+  },
+  {
+    "id": "jinno-shotoki",
+    "title": "\"Japan is the land of the gods\"",
+    "summary": "Kitabatake Chikafusa writes a history for the southern court, arguing that Japan is special because its rulers descend from the sun goddess without a break.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1339,
+      "end": 1339
+    },
+    "sequence": 23390,
+    "era": "japan-muromachi",
+    "region": "japan",
+    "place": "Oda Castle, Hitachi",
+    "locations": [
+      {
+        "place": "oda-castle",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "jinno-shotoki",
+        "ref": "Preface"
+      }
+    ]
+  },
+  {
+    "id": "tenryuji",
+    "title": "A Zen temple for an emperor's ghost",
+    "summary": "The Zen master Muso Soseki persuades the shogun to build Tenryu-ji for the soul of his enemy Go-Daigo. A trading ship to China helps to pay for it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1339,
+      "end": 1345
+    },
+    "sequence": 23391,
+    "era": "japan-muromachi",
+    "region": "japan",
+    "place": "Tenryu-ji, Kyoto",
+    "locations": [
+      {
+        "place": "tenryuji",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "taiheiki",
+        "ref": "Book 24"
+      }
+    ]
+  },
+  {
+    "id": "golden-pavilion",
+    "title": "The Golden Pavilion",
+    "summary": "The shogun Ashikaga Yoshimitsu builds a villa with a golden hall that joins a palace, a warrior's house and a Zen hall. It becomes a temple after his death.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1397,
+      "end": 1397
+    },
+    "sequence": 23970,
+    "era": "japan-muromachi",
+    "region": "japan",
+    "place": "Kinkaku-ji, Kyoto",
+    "locations": [
+      {
+        "place": "kinkakuji",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Historic Monuments of Ancient Kyoto (site 688)"
+      }
+    ]
+  },
+  {
+    "id": "zeami-and-noh",
+    "title": "Zeami shapes the Noh theatre",
+    "summary": "Zeami turns shrine and temple plays into a slow, masked art. Ghosts tell their stories to a wandering monk, and find peace through prayer.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1400,
+      "end": 1424
+    },
+    "sequence": 24000,
+    "era": "japan-muromachi",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "fushikaden",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "onin-war",
+    "title": "The Onin War",
+    "summary": "Rival lords burn most of Kyoto, with its temples and shrines. A century of civil war follows.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1467,
+      "end": 1477
+    },
+    "sequence": 24670,
+    "era": "japan-muromachi",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "onin-ki",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "rennyo-at-yoshizaki",
+    "title": "Rennyo builds a mass movement",
+    "summary": "With simple letters read aloud in villages, Rennyo turns Shinran's small school into the largest in Japan.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1471,
+      "end": 1499
+    },
+    "sequence": 24710,
+    "era": "japan-muromachi",
+    "region": "japan",
+    "place": "Yoshizaki, Yamashina and Osaka",
+    "locations": [
+      {
+        "place": "yoshizaki",
+        "certainty": "known"
+      },
+      {
+        "place": "yamashina",
+        "certainty": "known"
+      },
+      {
+        "place": "osaka-castle",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "rennyo-letters",
+        "ref": "Letters of 1471–1498"
+      }
+    ]
+  },
+  {
+    "id": "yoshida-shinto",
+    "title": "Yoshida Kanetomo's One Shinto",
+    "summary": "Kanetomo teaches that Shinto is the root, Confucianism the branches and Buddhism the flowers and fruit. He builds a hall for all the gods, and his family comes to license priests across Japan.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1484,
+      "end": 1484
+    },
+    "sequence": 24840,
+    "era": "japan-muromachi",
+    "region": "japan",
+    "place": "Yoshida Shrine, Kyoto",
+    "locations": [
+      {
+        "place": "yoshida",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kanetomo-works",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "kaga-ikki",
+    "title": "Peasants and monks rule a province",
+    "summary": "Leagues of True Pure Land believers overthrow the lord of Kaga and run the province for nearly a century.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1488,
+      "end": 1580
+    },
+    "sequence": 24880,
+    "era": "japan-muromachi",
+    "region": "japan",
+    "place": "Kaga, now Kanazawa",
+    "locations": [
+      {
+        "place": "kanazawa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "rennyo-letters",
+        "ref": "Letters of 1488"
+      }
+    ]
+  },
+  {
+    "id": "azuchi-momoyama-period",
+    "title": "Azuchi-Momoyama period",
+    "summary": "Oda Nobunaga, Toyotomi Hideyoshi and Tokugawa Ieyasu unite Japan by war. Christian missions reach their height, and then the ban begins.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1573,
+      "end": 1603
+    },
+    "sequence": 25730,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Azuchi, Osaka and Kyoto",
+    "locations": [
+      {
+        "place": "azuchi",
+        "certainty": "known"
+      },
+      {
+        "place": "osaka-castle",
+        "certainty": "known"
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "frois-martyrs",
+        "ref": "Reports of 1573–1597"
+      }
+    ],
+    "note": "Some end the period in 1600."
+  },
+  {
+    "id": "tensho-embassy",
+    "title": "Four Japanese boys meet the pope",
+    "summary": "Christian lords of Kyushu send four young nobles to Europe with the Jesuits. Pope Gregory XIII receives them in 1585. When they come home, Christianity is already under a ban.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1582,
+      "end": 1590
+    },
+    "sequence": 25820,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Nagasaki to Rome",
+    "locations": [
+      {
+        "place": "nagasaki",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "de-sande",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "hideyoshi-expels-missionaries",
+    "title": "Hideyoshi orders the missionaries out",
+    "summary": "Hideyoshi declares that Japan is the land of the gods and gives the priests 20 days to leave. The order is hardly enforced for ten years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1587,
+      "end": 1587
+    },
+    "sequence": 25870,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Hakozaki, Hakata",
+    "locations": [
+      {
+        "place": "hakata",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "bateren-edict",
+        "ref": "Whole text"
+      }
+    ]
+  },
+  {
+    "id": "sen-no-rikyu",
+    "title": "Tea in a plain room",
+    "summary": "Sen no Rikyu, tea master to Hideyoshi, makes tea a quiet art close to Zen, with a tiny room and rough bowls. In 1591 Hideyoshi orders him to kill himself.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1587,
+      "end": 1591
+    },
+    "sequence": 25871,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Kyoto and Sakai",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      },
+      {
+        "place": "sakai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "yamanoue-soji-ki",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "edo-period",
+    "title": "Edo period",
+    "summary": "The Tokugawa shoguns keep the peace for more than 250 years. Confucian ideas order society, every family belongs to a temple, and pilgrims crowd the roads.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1603,
+      "end": 1868
+    },
+    "sequence": 26030,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Edo, now Tokyo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tokugawa-jikki",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "nikko-toshogu",
+    "title": "Ieyasu becomes a god",
+    "summary": "A year after his death the first Tokugawa shogun is enshrined at Nikko as the \"Great Avatar who Lights the East\", by rites that join Tendai Buddhism and Shinto.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1616,
+      "end": 1617
+    },
+    "sequence": 26160,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Kunozan and Nikko",
+    "locations": [
+      {
+        "place": "kunozan",
+        "certainty": "known"
+      },
+      {
+        "place": "nikko",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tokugawa-jikki",
+        "ref": "Entries for 1616 and 1617"
+      }
+    ]
+  },
+  {
+    "id": "fumi-e",
+    "title": "Treading on the image of Christ",
+    "summary": "Officials in Nagasaki make people step on Christian images to prove that they are not believers. The yearly test lasts until the 1850s.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1626,
+      "end": 1629
+    },
+    "sequence": 26260,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Nagasaki",
+    "locations": [
+      {
+        "place": "nagasaki",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "frois-martyrs",
+        "ref": "Later mission reports"
+      }
+    ]
+  },
+  {
+    "id": "hayashi-razan-school",
+    "title": "A Confucian school for the shogun",
+    "summary": "Hayashi Razan, adviser to four shoguns, opens a school and a shrine to Confucius. Zhu Xi's teaching becomes the learning of the ruling class.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1630,
+      "end": 1632
+    },
+    "sequence": 26300,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Ueno, Edo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tokugawa-jikki",
+        "ref": "Entries for 1630 and 1632"
+      }
+    ]
+  },
+  {
+    "id": "shimabara-rebellion",
+    "title": "The Shimabara rebellion",
+    "summary": "Hungry peasants, many of them Christians, rise under the teenage leader Amakusa Shiro. The shogun's army kills almost all of those inside Hara Castle, perhaps 37,000 people.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1637,
+      "end": 1638
+    },
+    "sequence": 26370,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Hara Castle, Shimabara",
+    "locations": [
+      {
+        "place": "hara-castle",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tokugawa-jikki",
+        "ref": "Entries for 1637 and 1638"
+      },
+      {
+        "work": "unesco",
+        "ref": "Hidden Christian Sites in the Nagasaki Region (site 1495)"
+      }
+    ]
+  },
+  {
+    "id": "japan-closes",
+    "title": "Japan shuts its doors",
+    "summary": "The Portuguese are banned, largely for fear of Christianity. Only the Dutch, Chinese, Koreans and Ryukyuans may trade.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1639,
+      "end": 1639
+    },
+    "sequence": 26390,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Nagasaki",
+    "locations": [
+      {
+        "place": "nagasaki",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tokugawa-jikki",
+        "ref": "Entry for 1639"
+      }
+    ]
+  },
+  {
+    "id": "yamazaki-ansai",
+    "title": "Confucianism and Shinto are one",
+    "summary": "Yamazaki Ansai, a strict follower of Zhu Xi, founds Suika Shinto. It teaches reverence for the emperor as heir of the sun goddess.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1665,
+      "end": 1682
+    },
+    "sequence": 26650,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "suika-works",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "basho-narrow-road",
+    "title": "Basho's narrow road",
+    "summary": "The poet Basho walks north to old shrines, temples and battlefields, touched by Zen. His travel book is one of Japan's best loved.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1689,
+      "end": 1689
+    },
+    "sequence": 26890,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Edo to Ogaki",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      },
+      {
+        "place": "hiraizumi",
+        "certainty": "known"
+      },
+      {
+        "place": "ogaki",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "oku-no-hosomichi",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "forty-seven-ronin",
+    "title": "The 47 masterless samurai",
+    "summary": "Forty-seven samurai avenge their lord and are ordered to kill themselves. Confucian scholars argue whether loyalty or law should come first.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1703,
+      "end": 1703
+    },
+    "sequence": 27030,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Sengaku-ji, Edo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tokugawa-jikki",
+        "ref": "Entries for 1702 and 1703"
+      }
+    ]
+  },
+  {
+    "id": "pilgrims-to-ise",
+    "title": "Millions walk to Ise",
+    "summary": "In waves about 60 years apart, crowds leave work without permission and set off for Ise. In 1830 perhaps five million go in a few months.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1705,
+      "end": 1830
+    },
+    "sequence": 27050,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Ise",
+    "locations": [
+      {
+        "place": "ise",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tokugawa-jikki",
+        "ref": "Entry for 1705"
+      }
+    ]
+  },
+  {
+    "id": "hagakure",
+    "title": "\"The way of the warrior is found in death\"",
+    "summary": "Yamamoto Tsunetomo, a samurai turned monk, talks of loyalty and readiness to die. The book is little known until the 20th century, when it is used to stir up soldiers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1709,
+      "end": 1716
+    },
+    "sequence": 27090,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Saga",
+    "locations": [
+      {
+        "place": "saga",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "hagakure",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "ogyu-sorai",
+    "title": "Ogyu Sorai goes back to the early kings",
+    "summary": "Sorai rejects Zhu Xi and says that the Way was made by the ancient kings of China to bring peace. Reading old texts closely becomes the new method.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1717,
+      "end": 1717
+    },
+    "sequence": 27170,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Edo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "bendo",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "ishida-baigan",
+    "title": "A shopkeeper's philosophy",
+    "summary": "Ishida Baigan gives free lectures that mix Confucian, Buddhist and Shinto ideas. He tells merchants that honest trade is as worthy as a samurai's service.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1729,
+      "end": 1739
+    },
+    "sequence": 27290,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Kyoto",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tohi-mondo",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "motoori-norinaga",
+    "title": "Norinaga finds the old Japanese heart",
+    "summary": "For 34 years a country doctor, Motoori Norinaga, works on the Kojiki. He wants to clear away Chinese ideas and hear the wonder of the age of the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1764,
+      "end": 1798
+    },
+    "sequence": 27640,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Matsusaka",
+    "locations": [
+      {
+        "place": "matsusaka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kojikiden",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "kansei-edict",
+    "title": "Only Zhu Xi may be taught",
+    "summary": "The shogun's government forbids other kinds of Confucianism at its academy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1790,
+      "end": 1790
+    },
+    "sequence": 27900,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Edo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tokugawa-jikki",
+        "ref": "Continuation, entry for 1790"
+      }
+    ]
+  },
+  {
+    "id": "hirata-atsutane",
+    "title": "Hirata Atsutane and the unseen world",
+    "summary": "After his wife's death Atsutane writes that the dead stay close by in an unseen world. His many followers in the villages help to prepare the Meiji Restoration.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1812,
+      "end": 1812
+    },
+    "sequence": 28120,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Edo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tama-no-mihashira",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "kurozumikyo",
+    "title": "A priest swallows the sun",
+    "summary": "Dying of illness, the Shinto priest Kurozumi Munetada prays to the rising sun, feels it enter him and is healed. Kurozumikyo is among the first of Japan's new religions.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1814,
+      "end": 1814
+    },
+    "sequence": 28140,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Okayama",
+    "locations": [
+      {
+        "place": "okayama",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "kurozumi-letters",
+        "ref": "Account of 1814"
+      }
+    ]
+  },
+  {
+    "id": "tenrikyo",
+    "title": "A farmer's wife speaks for God",
+    "summary": "During a healing rite, Nakayama Miki is taken over by \"God the Parent\". She gives away the family's wealth and teaches a joyous life. Tenrikyo becomes one of the largest new religions.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1838,
+      "end": 1838
+    },
+    "sequence": 28380,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Tenri",
+    "locations": [
+      {
+        "place": "tenri",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "tenrikyo-life",
+        "ref": "Chapter 1"
+      }
+    ]
+  },
+  {
+    "id": "perry-arrives",
+    "title": "American warships end the isolation",
+    "summary": "Commodore Perry forces Japan to open ports. The shock turns many towards the emperor and the gods of the land.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1853,
+      "end": 1854
+    },
+    "sequence": 28530,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Uraga and Yokohama",
+    "locations": [
+      {
+        "place": "uraga",
+        "certainty": "known"
+      },
+      {
+        "place": "yokohama",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "perry-narrative",
+        "ref": "Volume 1"
+      }
+    ]
+  },
+  {
+    "id": "konkokyo",
+    "title": "Konko Daijin listens for others",
+    "summary": "The farmer Kawate Bunjiro leaves his fields to sit all day passing prayers to God and answers back to people. Konkokyo grows from this work.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1859,
+      "end": 1859
+    },
+    "sequence": 28590,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Asakuchi, Okayama",
+    "locations": [
+      {
+        "place": "asakuchi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "konko-scripture",
+        "ref": "Memoirs of Konko Daijin"
+      }
+    ]
+  },
+  {
+    "id": "hidden-christians-found",
+    "title": "The hidden Christians come forward",
+    "summary": "A group from Urakami whispers to the French priest Bernard Petitjean that their hearts are the same as his. They had kept the faith in secret for some 250 years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1865,
+      "end": 1865
+    },
+    "sequence": 28650,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Oura Church, Nagasaki",
+    "locations": [
+      {
+        "place": "oura-church",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "petitjean-letters",
+        "ref": "Letter of March 1865"
+      },
+      {
+        "work": "unesco",
+        "ref": "Hidden Christian Sites in the Nagasaki Region (site 1495)"
+      }
+    ]
+  },
+  {
+    "id": "ee-ja-nai-ka",
+    "title": "Dancing in the streets",
+    "summary": "Shrine charms are said to fall from the sky, and crowds dance for days shouting \"Isn't it good?\" as the shogun's rule falls apart.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1867,
+      "end": 1868
+    },
+    "sequence": 28670,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Nagoya to Kyoto and Osaka",
+    "locations": [
+      {
+        "place": "nagoya",
+        "certainty": "known"
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "japan-press",
+        "ref": "Accounts of 1867"
+      }
+    ]
+  },
+  {
+    "id": "last-persecution-of-christians",
+    "title": "The last persecution of Japan's Christians",
+    "summary": "More than 3,000 Christians of Urakami are sent into exile, and hundreds die. After protests from abroad the notice boards that ban Christianity come down in 1873.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1867,
+      "end": 1873
+    },
+    "sequence": 28671,
+    "era": "japan-edo",
+    "region": "japan",
+    "place": "Urakami, Nagasaki",
+    "locations": [
+      {
+        "place": "urakami",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "petitjean-letters",
+        "ref": "Letters of 1867–1873"
+      },
+      {
+        "work": "meiji-decrees",
+        "ref": "Removal of the notice boards, 1873"
+      }
+    ]
+  },
+  {
+    "id": "empire-of-japan",
+    "title": "Empire of Japan",
+    "summary": "The emperor returns as head of a modern state. Shrine rites become a duty of citizens, and Japan builds an empire that ends in defeat in 1945.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1868,
+      "end": 1947
+    },
+    "sequence": 28681,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Tokyo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "constitution-1889",
+        "ref": "Whole text"
+      }
+    ]
+  },
+  {
+    "id": "meiji-restoration",
+    "title": "The Meiji Restoration",
+    "summary": "Rule returns to the emperor. The new government brings back the ancient department for the gods, and orders shrines to be cut apart from Buddhism.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1868,
+      "end": 1868
+    },
+    "sequence": 28682,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Kyoto and Tokyo",
+    "locations": [
+      {
+        "place": "kyoto",
+        "certainty": "known"
+      },
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "meiji-decrees",
+        "ref": "Charter Oath and orders on Shinto, 1868"
+      }
+    ]
+  },
+  {
+    "id": "yasukuni",
+    "title": "A shrine for the war dead",
+    "summary": "The emperor founds a shrine for those who died for him. It is named Yasukuni in 1879 and in time honours nearly 2.5 million dead, among them, since 1978, convicted war criminals.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1869,
+      "end": 1869
+    },
+    "sequence": 28690,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Yasukuni Shrine, Tokyo",
+    "locations": [
+      {
+        "place": "yasukuni",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "meiji-decrees",
+        "ref": "Founding of the Shokonsha, 1869"
+      }
+    ]
+  },
+  {
+    "id": "freedom-of-religion-1889",
+    "title": "A sacred emperor and freedom of belief",
+    "summary": "The Meiji Constitution calls the emperor sacred. It allows freedom of belief as long as people keep their duties as subjects.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1889,
+      "end": 1889
+    },
+    "sequence": 28890,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Tokyo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "constitution-1889",
+        "ref": "Articles 3 and 28"
+      }
+    ]
+  },
+  {
+    "id": "rescript-on-education",
+    "title": "Loyalty taught in every school",
+    "summary": "Children bow as the emperor's words on loyalty and family duty are read. In 1891 the Christian teacher Uchimura Kanzo is forced out for not bowing deeply enough.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1890,
+      "end": 1890
+    },
+    "sequence": 28900,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Tokyo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "rescript-education",
+        "ref": "Whole text"
+      }
+    ]
+  },
+  {
+    "id": "omoto",
+    "title": "Deguchi Nao and Omoto",
+    "summary": "A poor widow is possessed by a god who promises to rebuild the world. Omoto spreads fast, and the police wreck its buildings in 1921 and again in 1935.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1892,
+      "end": 1935
+    },
+    "sequence": 28920,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Ayabe, Kyoto",
+    "locations": [
+      {
+        "place": "ayabe",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "ofudesaki-omoto",
+        "ref": "First writings"
+      },
+      {
+        "work": "japan-press",
+        "ref": "Reports of 1921 and 1935"
+      }
+    ]
+  },
+  {
+    "id": "meiji-shrine",
+    "title": "A forest shrine for an emperor",
+    "summary": "Tens of thousands of volunteers plant a forest in Tokyo around a shrine to Emperor Meiji and his wife.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1920,
+      "end": 1920
+    },
+    "sequence": 29200,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Meiji Shrine, Tokyo",
+    "locations": [
+      {
+        "place": "meiji-shrine",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "japan-press",
+        "ref": "Reports of November 1920"
+      }
+    ]
+  },
+  {
+    "id": "shrines-in-the-colonies",
+    "title": "Shrines across the empire",
+    "summary": "Japan builds Chosen Shrine above Seoul for Amaterasu and Emperor Meiji. In the 1930s Koreans are made to bow there, and Christians who refuse are jailed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1925,
+      "end": 1945
+    },
+    "sequence": 29250,
+    "era": "japan-empire",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "japan-press",
+        "ref": "Government-General reports on Chosen Shrine"
+      }
+    ]
+  },
+  {
+    "id": "religious-organizations-law",
+    "title": "The state takes charge of religion",
+    "summary": "A new law puts Buddhist, Christian and other bodies under tight control for the war. Leaders who refuse to honour the state cult, among them the founders of Soka Gakkai, are jailed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1939,
+      "end": 1945
+    },
+    "sequence": 29390,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Tokyo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "japan-press",
+        "ref": "Religious Organizations Law, 1939"
+      }
+    ]
+  },
+  {
+    "id": "atomic-bomb-urakami",
+    "title": "The bomb falls over Urakami",
+    "summary": "The atomic bomb of 9 August explodes near the largest cathedral in East Asia during confessions. About 8,500 of the 12,000 Catholics of the parish are killed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1945,
+      "end": 1945
+    },
+    "sequence": 29450,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Urakami, Nagasaki",
+    "locations": [
+      {
+        "place": "urakami",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "japan-press",
+        "ref": "Reports of the bombing of Nagasaki"
+      }
+    ]
+  },
+  {
+    "id": "state-shinto-ends",
+    "title": "State Shinto comes to an end",
+    "summary": "The occupation forces cut all ties between the state and the shrines. On New Year's Day 1946 the emperor tells the people that their bond does not rest on the false idea that he is a god.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1945,
+      "end": 1946
+    },
+    "sequence": 29451,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Tokyo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "shinto-directive",
+        "ref": "Whole text"
+      },
+      {
+        "work": "humanity-declaration",
+        "ref": "Whole text"
+      }
+    ]
+  },
+  {
+    "id": "constitution-of-japan",
+    "title": "A constitution with no state religion",
+    "summary": "The emperor becomes a symbol of the nation, and the state may support no religion. New faiths grow quickly in the years that follow.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1947,
+      "end": 1947
+    },
+    "sequence": 29470,
+    "era": "japan-empire",
+    "region": "japan",
+    "place": "Tokyo",
+    "locations": [
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "constitution-1947",
+        "ref": "Articles 1, 20 and 89"
+      }
+    ],
+    "note": "The imperial house continues today. This timeline stops here because its rule under the old order ends."
+  }
+]

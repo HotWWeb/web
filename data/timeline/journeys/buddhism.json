@@ -1056,7 +1056,8 @@
     },
     "sequence": 18040,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "tendai-saicho",
     "stops": [
@@ -1161,7 +1162,8 @@
     },
     "sequence": 18040,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "shingon-kukai",
     "stops": [
@@ -1249,7 +1251,8 @@
     },
     "sequence": 18090,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "shingon-kukai",
     "stops": [
@@ -1308,7 +1311,8 @@
     },
     "sequence": 18380,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "huichang-persecution",
     "stops": [
@@ -1448,7 +1452,8 @@
     },
     "sequence": 21870,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "eisai-zen",
     "stops": [
@@ -1608,7 +1613,8 @@
     },
     "sequence": 22070,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "shinran",
     "stops": [
@@ -1699,7 +1705,8 @@
     },
     "sequence": 22230,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "dogen-soto-zen",
     "stops": [
@@ -1804,7 +1811,8 @@
     },
     "sequence": 22330,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "dogen-soto-zen",
     "stops": [
@@ -1893,7 +1901,8 @@
     },
     "sequence": 22530,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "nichiren",
     "stops": [
@@ -2031,7 +2040,8 @@
     },
     "sequence": 26540,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "obaku-zen",
     "stops": [
@@ -2892,7 +2902,8 @@
     },
     "sequence": 28970,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "event": "parliament-of-religions",
     "stops": [

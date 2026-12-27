@@ -420,7 +420,8 @@
     "group": "china-rulers",
     "sequence": 1070,
     "traditions": [
-      "china"
+      "china",
+      "japan"
     ],
     "summary": "Court magician sent to sea by the First Emperor to find the islands of the immortals."
   },
@@ -602,7 +603,8 @@
     "sequence": 1240,
     "traditions": [
       "china",
-      "buddhism"
+      "buddhism",
+      "japan"
     ],
     "summary": "Monk from Yangzhou who tried six times to reach Japan and brought monastic ordination there."
   },
@@ -1004,7 +1006,8 @@
     "group": "missionaries-to-the-world",
     "sequence": 690,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "japan"
     ],
     "summary": "Jesuit who preached in India, the Moluccas and Japan."
   },
@@ -1137,7 +1140,8 @@
     "summary": "Founder of the Tendai school on Mount Hiei.",
     "sequence": 2210,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ]
   },
   {
@@ -1147,7 +1151,8 @@
     "summary": "Founder of the esoteric Shingon school on Mount Koya, and one of the most loved figures in Japanese Buddhism.",
     "sequence": 2220,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ]
   },
   {
@@ -1157,7 +1162,8 @@
     "summary": "Tendai monk whose diary of nine years in China records the great suppression of Buddhism.",
     "sequence": 2230,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ]
   },
   {
@@ -1167,7 +1173,8 @@
     "summary": "Monk who brought Rinzai Zen and tea seeds to Japan.",
     "sequence": 2240,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ]
   },
   {
@@ -1177,7 +1184,8 @@
     "summary": "Exiled follower of Honen and founder of Jodo Shinshu, the True Pure Land school.",
     "sequence": 2250,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ]
   },
   {
@@ -1187,7 +1195,8 @@
     "summary": "Founder of Soto Zen in Japan, and one of its deepest writers.",
     "sequence": 2260,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ]
   },
   {
@@ -1197,7 +1206,8 @@
     "summary": "Preacher of the Lotus Sutra, twice exiled for his warnings to Japan's rulers.",
     "sequence": 2270,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ]
   },
   {
@@ -1207,7 +1217,8 @@
     "summary": "Chinese master who founded the Obaku school of Zen in Japan.",
     "sequence": 2280,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ]
   },
   {
@@ -1277,7 +1288,8 @@
     "summary": "Japanese scholar whose books and lectures made Zen known in the West.",
     "sequence": 2360,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "japan"
     ]
   },
   {
@@ -2147,7 +2159,8 @@
     "group": "korea-founders",
     "sequence": 5030,
     "traditions": [
-      "korea"
+      "korea",
+      "japan"
     ],
     "summary": "Baekje scholar said to have brought the Confucian classics to Japan."
   },
@@ -2280,5 +2293,145 @@
       "korea"
     ],
     "summary": "Founder of Donghak, the first of Korea's modern religions."
+  },
+  {
+    "id": "jimmu",
+    "name": "Emperor Jimmu",
+    "group": "japan-legends",
+    "sequence": 6010,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Legendary first emperor, descended from the sun goddess."
+  },
+  {
+    "id": "yamatohime",
+    "name": "Yamatohime",
+    "group": "japan-legends",
+    "sequence": 6020,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Princess said to have carried the mirror of the sun goddess to Ise."
+  },
+  {
+    "id": "yamato-takeru",
+    "name": "Yamato Takeru",
+    "group": "japan-legends",
+    "sequence": 6030,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Prince of legend who fought from Kyushu to the east and died on the way home."
+  },
+  {
+    "id": "en-no-gyoja",
+    "name": "En no Gyoja",
+    "group": "japan-monks",
+    "sequence": 6040,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Mountain hermit honoured as the founder of Shugendo."
+  },
+  {
+    "id": "honen",
+    "name": "Honen",
+    "group": "japan-monks",
+    "sequence": 6050,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Monk who taught that calling on Amida Buddha is enough for salvation."
+  },
+  {
+    "id": "ippen",
+    "name": "Ippen",
+    "group": "japan-monks",
+    "sequence": 6060,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Wandering monk who spread the name of Amida by dancing."
+  },
+  {
+    "id": "rennyo",
+    "name": "Rennyo",
+    "group": "japan-monks",
+    "sequence": 6070,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Leader who made True Pure Land Buddhism a movement of the people."
+  },
+  {
+    "id": "sugawara-no-michizane",
+    "name": "Sugawara no Michizane",
+    "group": "japan-thinkers",
+    "sequence": 6080,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Scholar and minister who died in exile and became Tenjin, god of learning."
+  },
+  {
+    "id": "tokugawa-ieyasu",
+    "name": "Tokugawa Ieyasu",
+    "group": "japan-thinkers",
+    "sequence": 6090,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "First Tokugawa shogun, worshipped after his death at Nikko."
+  },
+  {
+    "id": "matsuo-basho",
+    "name": "Matsuo Basho",
+    "group": "japan-thinkers",
+    "sequence": 6100,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Haiku poet who walked to the holy and historic places of the north."
+  },
+  {
+    "id": "ito-mancio",
+    "name": "Ito Mancio",
+    "group": "japan-christians",
+    "sequence": 6110,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Leader of the four boys sent to Rome in 1582, later a Jesuit priest."
+  },
+  {
+    "id": "takayama-ukon",
+    "name": "Takayama Ukon",
+    "group": "japan-christians",
+    "sequence": 6120,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Christian lord who gave up his lands for his faith and died in exile in Manila."
+  },
+  {
+    "id": "hasekura-tsunenaga",
+    "name": "Hasekura Tsunenaga",
+    "group": "japan-christians",
+    "sequence": 6130,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Samurai who crossed two oceans to meet the pope."
+  },
+  {
+    "id": "nakayama-miki",
+    "name": "Nakayama Miki",
+    "group": "japan-new-religions",
+    "sequence": 6140,
+    "traditions": [
+      "japan"
+    ],
+    "summary": "Farmer's wife who founded Tenrikyo."
   }
 ]
