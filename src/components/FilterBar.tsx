@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import { isFiltering, NO_FILTERS, type Filters } from "@/timeline/filter";
 import type { Era, Named } from "@/timeline/types";
 import styles from "./TimelineExplorer.module.css";
@@ -8,9 +9,10 @@ interface Props {
   eras: Era[];
   regions: Named[];
   onChange: (filters: Filters) => void;
+  children?: ReactNode;
 }
 
-export function FilterBar({ filters, traditions, eras, regions, onChange }: Props) {
+export function FilterBar({ filters, traditions, eras, regions, onChange, children }: Props) {
   return (
     <div className={styles.filters} role="search">
       <input
@@ -34,6 +36,7 @@ export function FilterBar({ filters, traditions, eras, regions, onChange }: Prop
         {regions.map((region) => <option key={region.id} value={region.id}>{region.name}</option>)}
       </select>
       {isFiltering(filters) && <button type="button" onClick={() => onChange(NO_FILTERS)}>Clear</button>}
+      {children}
     </div>
   );
 }

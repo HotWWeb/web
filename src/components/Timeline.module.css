@@ -21,7 +21,13 @@
 }
 
 .lanes {
+  display: flex;
+  flex-direction: column;
   overflow: hidden;
+}
+
+.lanes > * {
+  flex: none;
 }
 
 .lane {
@@ -299,6 +305,11 @@
 }
 
 @media (max-width: 700px) {
+  /* There is only room for part of the timeline, so the people being followed come first. */
+  .lanes > .track {
+    order: -1;
+  }
+
   .controls {
     flex-wrap: wrap;
     padding-inline: 16px;
@@ -307,4 +318,61 @@
   .overview {
     flex-basis: 150px;
   }
+}
+
+.track {
+  position: relative;
+  overflow: hidden;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.track h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 28px;
+  padding-left: 20px;
+  font: 700 15px/1 var(--font-text), system-ui, sans-serif;
+}
+
+.track h3::before {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: var(--tone);
+}
+
+.journey {
+  position: absolute;
+  height: 24px;
+  padding: 0 6px;
+  border: 2px solid var(--tone);
+  border-radius: 4px;
+  background: var(--bg);
+  font-size: 14px;
+  line-height: 19px;
+  text-align: left;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.journey[data-basis="scripture"] {
+  background: color-mix(in oklab, var(--tone) 22%, var(--bg));
+}
+
+.journey[data-basis="early"] {
+  border-style: dashed;
+}
+
+.journey[data-basis="later"] {
+  border-style: dotted;
+}
+
+.journey:hover,
+.journey[data-selected="true"] {
+  background: var(--tone);
+  color: var(--on-tone);
 }

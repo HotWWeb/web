@@ -3,16 +3,23 @@
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { filterEvents, isFiltering, NO_FILTERS, type Filters } from "@/timeline/filter";
+import { coveringRange, followedJourneys, journeyRange, BASES, toggleFollowed } from "@/timeline/journeys";
 import { groupByPlace } from "@/timeline/map";
 import { formatYear, positionToYear } from "@/timeline/dates";
 import { buildLane, type Range } from "@/timeline/placement";
-import type { Named, TimelineData, TimelineEvent } from "@/timeline/types";
+import type { Journey, Named, TimelineData, TimelineEvent } from "@/timeline/types";
+import { BasisLine } from "./BasisLine";
 import { EventList } from "./EventList";
 import { EventPanel } from "./EventPanel";
 import { FilterBar } from "./FilterBar";
+import { JourneyPanel } from "./JourneyPanel";
+import { BASIS_NOTES } from "./notes";
+import { PeoplePanel } from "./PeoplePanel";
+import { buildTrack } from "./PeopleTracks";
 import { PlacePanel } from "./PlacePanel";
 import { TimelineControls } from "./TimelineControls";
 import { TimelineStage, frameRange } from "./TimelineStage";
+import { useFollowedPeople } from "./useFollowedPeople";
 import { useTimelineView } from "./useTimelineView";
 import styles from "./TimelineExplorer.module.css";
 
@@ -39,6 +46,7 @@ function indexData(data: TimelineData) {
     for (const { event, position } of lane.points) extents.set(event.id, { start: position, end: position });
     for (const { event, start, end } of lane.spans) extents.set(event.id, { start, end });
   }
+  for (const journey of data.journeys) extents.set(journey.id, journeyRange(journey));
   return {
     lanes,
     extents,
@@ -49,7 +57,7 @@ function indexData(data: TimelineData) {
     lastYear: Math.max(...lanes.map(({ range }) => range.end)) - 1,
     limits: frameRange({
       start: Math.min(...lanes.map(({ range }) => range.start)),
-      end: Math.max(...lanes.map(({ range }) => range.end)),
+      end: Math.max(...lanes.map(({ range }) => range.end), ...data.journeys.map((journey) => journeyRange(journey).end)),
     }),
     eraRanges: new Map<string, Range>(lanes.flatMap((lane) => lane.eras.map(({ era, start, end }) => [era.id, { start, end }]))),
     // Sequence is only comparable within a tradition, so the lanes follow one another.
@@ -57,6 +65,9 @@ function indexData(data: TimelineData) {
       data.events.filter(({ traditions }) => traditions.includes(tradition)).sort((a, b) => a.sequence - b.sequence),
     ))],
     eventById: new Map(data.events.map((event) => [event.id, event])),
+    journeyById: new Map(data.journeys.map((journey) => [journey.id, journey])),
+    personById: new Map(data.people.map((person) => [person.id, person])),
+    personNames: nameById(data.people),
     ranks: new Map(data.highlights.map((id, i) => [id, i])),
     traditionNames: nameById(data.traditions),
     eraNames: nameById(data.eras),
@@ -70,23 +81,44 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   const [filters, setFilters] = useState<Filters>(NO_FILTERS);
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [placeId, setPlaceId] = useState<string | null>(null);
+  const [journeyId, setJourneyId] = useState<string | null>(null);
+  const [peopleOpen, setPeopleOpen] = useState(false);
   const [mode, setMode] = useState<Mode>("timeline");
+  const { followed, setFollowed, bases, toggleBasis, journeys, include } = useFollowedPeople(data.journeys);
+  const following = followed.length > 0;
   const { view, jump, glide } = useTimelineView(index.limits);
 
   const events = useMemo(() => filterEvents(index.storyOrder, filters), [index, filters]);
   const visible = useMemo(() => new Set(events.map(({ id }) => id)), [events]);
   const selected = selectedId ? index.eventById.get(selectedId) : undefined;
+  const journey = journeyId ? index.journeyById.get(journeyId) : undefined;
+  const tracks = useMemo(
+    () => followed.flatMap(({ id, slot }) => {
+      const person = index.personById.get(id);
+      return person ? [buildTrack(person, slot, journeys)] : [];
+    }),
+    [followed, journeys, index],
+  );
 
   // Framed by the filters alone, so the map holds still while the years change.
-  const framePlaces = useMemo(() => groupByPlace(events, index.places).map(({ place }) => place), [events, index]);
+  const framePlaces = useMemo(() => {
+    if (!following) return groupByPlace(events, index.places).map(({ place }) => place);
+    const shown = journey ? [journey] : journeys.map((item) => item.journey);
+    return shown.flatMap(({ stops }) => stops.flatMap((stop) => index.places.get(stop.place) ?? []));
+  }, [events, following, journey, journeys, index]);
   const groups = useMemo(() => {
-    if (mode !== "map") return [];
+    // Event circles would hide the journeys, so the map shows one or the other.
+    if (mode !== "map" || following) return [];
     const inYears = events.filter(({ id }) => {
       const extent = index.extents.get(id);
       return extent && extent.end >= view.start && extent.start <= view.end;
     });
     return groupByPlace(inYears, index.places);
-  }, [mode, events, index, view]);
+  }, [mode, following, events, index, view]);
+  const mapJourneys = useMemo(
+    () => journeys.filter((item) => item.journey.id === journeyId || (item.end > view.start && item.start < view.end)),
+    [journeys, journeyId, view],
+  );
   const mappedCount = new Set(groups.flatMap((group) => group.events.map(({ id }) => id))).size;
   const placeGroup = mode === "map" ? groups.find(({ place }) => place.id === placeId) : undefined;
   const yearAt = (position: number) => (position < index.firstDated ? "undated beginnings" : formatYear(positionToYear(position)));
@@ -110,28 +142,63 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     reveal(event.id);
   }, [reveal]);
 
-  // Closing an event opened from a place goes back to that place.
-  const close = useCallback(() => {
-    if (!selectedId) setPlaceId(null);
+  const selectJourney = useCallback((next: Journey) => {
+    include(next);
     setSelectedId(null);
-    window.history.replaceState(null, "", window.location.pathname + window.location.search);
-  }, [selectedId]);
+    setJourneyId(next.id);
+    window.history.replaceState(null, "", `#${next.id}`);
+    reveal(next.id);
+  }, [include, reveal]);
+
+  // Closes what is in front and goes back to what it was opened from: event, journey, people, place.
+  const close = useCallback(() => {
+    if (selectedId) setSelectedId(null);
+    else if (journeyId) setJourneyId(null);
+    else if (peopleOpen) setPeopleOpen(false);
+    else setPlaceId(null);
+    const behind = selectedId && journeyId ? `#${journeyId}` : "";
+    window.history.replaceState(null, "", window.location.pathname + window.location.search + behind);
+  }, [selectedId, journeyId, peopleOpen]);
 
   const selectPlace = useCallback((id: string) => {
-    close();
+    setSelectedId(null);
+    setPeopleOpen(false);
     setPlaceId(id);
-  }, [close]);
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+  }, []);
 
-  // A link such as /#pentecost opens that event.
+  const togglePeople = () => {
+    setPeopleOpen(!(peopleOpen && !selected && !journey));
+    setSelectedId(null);
+    setJourneyId(null);
+    window.history.replaceState(null, "", window.location.pathname + window.location.search);
+  };
+
+  /** Follows or stops following someone, and shows the years of everyone left. */
+  const togglePerson = (id: string) => {
+    const next = toggleFollowed(followed, id);
+    setFollowed(next);
+    const range = coveringRange(followedJourneys(data.journeys, next, bases));
+    glide(() => (range ? frameRange(range) : index.limits));
+  };
+
+  // A link such as /#pentecost or /#paul-to-rome opens that event or journey.
   useEffect(() => {
     const openLinked = () => {
-      const event = index.eventById.get(window.location.hash.slice(1));
+      const id = window.location.hash.slice(1);
+      const event = index.eventById.get(id);
+      const linkedJourney = index.journeyById.get(id);
       if (event) select(event);
+      else if (linkedJourney) {
+        selectJourney(linkedJourney);
+        const range = coveringRange(data.journeys.filter(({ people }) => people.includes(linkedJourney.people[0])).map(journeyRange));
+        if (range) glide(() => frameRange(range));
+      }
     };
     openLinked();
     window.addEventListener("hashchange", openLinked);
     return () => window.removeEventListener("hashchange", openLinked);
-  }, [index, select]);
+  }, [data, index, select, selectJourney, glide]);
 
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => event.key === "Escape" && close();
@@ -152,11 +219,21 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     return next && (() => select(next));
   };
 
+  const journeyPlace = journeys.findIndex((item) => item.journey.id === journeyId);
+  const stepJourney = (by: number) => {
+    const next = journeyPlace < 0 ? undefined : journeys[journeyPlace + by];
+    return next && (() => selectJourney(next.journey));
+  };
+  const showMap = mode === "map" ? undefined : () => setMode("map");
+  const journeyKey = BASES.map((basis) => <li key={basis}><BasisLine basis={basis} />{BASIS_NOTES[basis].name}</li>);
+
   return (
     <>
-      <header className={styles.header} data-panel-open={Boolean(selected ?? placeGroup)}>
+      <header className={styles.header} data-panel-open={Boolean(selected ?? journey ?? placeGroup) || peopleOpen}>
         <h1>History of the World</h1>
-        <FilterBar filters={filters} traditions={data.traditions} eras={data.eras} regions={data.regions} onChange={changeFilters} />
+        <FilterBar filters={filters} traditions={data.traditions} eras={data.eras} regions={data.regions} onChange={changeFilters}>
+          <button type="button" aria-expanded={peopleOpen} onClick={togglePeople}>{following ? `People (${followed.length})` : "People"}</button>
+        </FilterBar>
         <div className={styles.modes} role="group" aria-label="View">
           {MODES.map(({ id, name }) => (
             <button key={id} type="button" aria-pressed={mode === id} onClick={() => setMode(id)}>{name}</button>
@@ -174,12 +251,23 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
           </p>
           {mode === "map" && (
             <>
-              <EventMap groups={groups} places={index.places} framePlaces={framePlaces} selectedEvent={selected} selectedPlaceId={placeId} onSelectPlace={selectPlace} />
+              <EventMap groups={groups} places={index.places} framePlaces={framePlaces} selectedEvent={selected} selectedPlaceId={placeId} onSelectPlace={selectPlace}
+                journeys={mapJourneys}
+                selectedJourneyId={journeyId}
+                onSelectJourney={(id) => {
+                  const next = index.journeyById.get(id);
+                  if (next) selectJourney(next);
+                }}
+              />
               <p className={styles.years}>
-                {mappedCount} events, {yearAt(view.start)} to {yearAt(Math.min(view.end, index.lastYear))}
+                {following ? `${mapJourneys.length} journeys` : `${mappedCount} events`}, {yearAt(view.start)} to {yearAt(Math.min(view.end, index.lastYear))}
               </p>
               <TimelineControls lanes={index.lanes} limits={index.limits} view={view} jump={jump} glide={glide} labels={MAP_LABELS} />
-              <p className={styles.key}>Drag along the strip to move through time. Circles show how many events happened at each place.</p>
+              {following ? (
+                <ul className={styles.key}>{journeyKey}<li>Faint lines start from an assumed place.</li></ul>
+              ) : (
+                <p className={styles.key}>Drag along the strip to move through time. Circles show how many events happened at each place.</p>
+              )}
             </>
           )}
           {mode === "timeline" && (
@@ -196,8 +284,14 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 selectedId={selectedId}
                 onSelect={select}
                 onSelectEra={(era) => changeFilters({ ...filters, era })}
+                tracks={tracks}
+                selectedJourneyId={journeyId}
+                onSelectJourney={selectJourney}
               />
-              <ul className={styles.key}>
+              {following && (
+                <ul className={styles.key}>{journeyKey}<li>Bars cover the likely years, not how long a journey took.</li></ul>
+              )}
+              <ul className={styles.key} data-following={following}>
                 <li><i data-precision="exact" />Dated</li>
                 <li><i data-precision="traditional" />Traditional date</li>
                 <li><i data-precision="undated" />No agreed date</li>
@@ -222,10 +316,38 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
             onPrevious={step(-1)}
             onNext={step(1)}
             onClose={close}
-            onShowMap={mode !== "map" && selected.locations?.length ? () => setMode("map") : undefined}
+            onShowMap={selected.locations?.length ? showMap : undefined}
           />
         )}
-        {!selected && placeGroup && <PlacePanel group={placeGroup} onSelect={select} onClose={close} />}
+        {!selected && journey && (
+          <JourneyPanel
+            journey={journey}
+            slot={journeys[journeyPlace]?.slot ?? 0}
+            names={{ people: index.personNames, places: index.placeNames, works: index.workNames }}
+            eventById={index.eventById}
+            conflicts={(journey.conflictsWith ?? []).flatMap((id) => index.journeyById.get(id) ?? [])}
+            onSelectEvent={select}
+            onSelectJourney={selectJourney}
+            onPrevious={stepJourney(-1)}
+            onNext={stepJourney(1)}
+            onClose={close}
+            onShowMap={showMap}
+          />
+        )}
+        {!selected && !journey && peopleOpen && (
+          <PeoplePanel
+            people={data.people}
+            groups={data.peopleGroups}
+            followed={followed}
+            journeys={journeys}
+            bases={bases}
+            onToggle={togglePerson}
+            onToggleBasis={toggleBasis}
+            onSelect={selectJourney}
+            onClose={close}
+          />
+        )}
+        {!selected && !journey && !peopleOpen && placeGroup && <PlacePanel group={placeGroup} onSelect={select} onClose={close} />}
       </main>
     </>
   );

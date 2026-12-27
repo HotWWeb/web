@@ -124,3 +124,96 @@
   border-radius: 6px;
   background: none;
 }
+
+.add {
+  width: 100%;
+  height: 44px;
+  margin-top: 14px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}
+
+.bases {
+  margin: 16px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.bases legend {
+  padding: 0;
+  color: var(--ink-soft);
+  font-size: 15px;
+}
+
+.bases label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 36px;
+}
+
+.bases input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--ink);
+}
+
+.person,
+.group {
+  margin-top: 24px;
+}
+
+.personName {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.personName::before {
+  content: "";
+  flex: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--tone);
+}
+
+.personName h3,
+.group h3 {
+  font-size: 21px;
+}
+
+.personName button {
+  height: 36px;
+  margin-left: auto;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: none;
+}
+
+.body .basis {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.basis svg {
+  flex: none;
+  color: var(--tone);
+}
+
+.textLink {
+  padding: 4px 0;
+  border: 0;
+  background: none;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.body .stop {
+  margin-bottom: 18px;
+}

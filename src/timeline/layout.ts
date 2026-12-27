@@ -1,5 +1,5 @@
 import { positionToYear, formatYear, yearToPosition } from "./dates.ts";
-import type { PlacedPoint, PlacedSpan, Range } from "./placement.ts";
+import type { PlacedPoint, Range } from "./placement.ts";
 
 /** Maps positions on the timeline to pixels for the part in view. */
 export interface Scale {
@@ -147,8 +147,8 @@ export function placeLabels(
 }
 
 /** Stacks overlapping spans in as few rows as possible. Expects spans sorted by start. */
-export function stackSpans(spans: PlacedSpan[]): PlacedSpan[][] {
-  const rows: PlacedSpan[][] = [];
+export function stackSpans<T extends Range>(spans: T[]): T[][] {
+  const rows: T[][] = [];
   for (const span of spans) {
     const free = rows.find((row) => row[row.length - 1].end <= span.start);
     if (free) free.push(span);

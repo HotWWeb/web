@@ -5,7 +5,13 @@ export type LocationCertainty = "known" | "traditional" | "approximate";
 /** Years are negative for BC. There is no year 0. */
 export type EventDate =
   | { precision: "undated"; start?: undefined; end?: undefined }
-  | { precision: Exclude<DatePrecision, "undated">; start: number; end: number };
+  | DatedEventDate;
+
+export interface DatedEventDate {
+  precision: Exclude<DatePrecision, "undated">;
+  start: number;
+  end: number;
+}
 
 export interface TimelineEvent {
   id: string;
@@ -27,6 +33,44 @@ export interface TimelineEvent {
   note?: string;
 }
 
+/**
+ * How a journey is known: told in the tradition's scripture, first recorded within about three
+ * centuries of it, or first recorded after that.
+ */
+export type Basis = "scripture" | "early" | "later";
+
+export interface JourneyStop {
+  place: string;
+  /** How sure the site is on the map, not whether anyone went there. */
+  certainty: LocationCertainty;
+  summary: string;
+  /** Missing only when the stop is assumed. */
+  sources?: { work: string; ref: string }[];
+  by?: "land" | "sea";
+  /** Given when it differs from the journey's date. */
+  date?: DatedEventDate;
+  event?: string;
+  /** True when no source gives the stop, and it only gives the line somewhere to start. */
+  assumed?: boolean;
+}
+
+export interface Journey {
+  id: string;
+  title: string;
+  summary: string;
+  people: string[];
+  basis: Basis;
+  date: DatedEventDate;
+  sequence: number;
+  traditions: string[];
+  /** In travel order. One stop records where someone stayed or died. */
+  stops: JourneyStop[];
+  event?: string;
+  /** Journeys that give a different account of the same years. */
+  conflictsWith?: string[];
+  note?: string;
+}
+
 export interface Named {
   id: string;
   name: string;
@@ -41,6 +85,17 @@ export interface Place extends Named {
   lng: number;
 }
 
+export interface PeopleGroup extends Named {
+  tradition: string;
+}
+
+export interface Person extends Named {
+  group: string;
+  summary: string;
+  sequence: number;
+  traditions: string[];
+}
+
 export interface TimelineData {
   traditions: Named[];
   eras: Era[];
@@ -48,6 +103,9 @@ export interface TimelineData {
   works: Named[];
   places: Place[];
   events: TimelineEvent[];
+  people: Person[];
+  peopleGroups: PeopleGroup[];
+  journeys: Journey[];
   /** Event ids, most important first. These are named first when space is short. */
   highlights: string[];
 }

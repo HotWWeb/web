@@ -13,6 +13,19 @@
   --tone: light-dark(#a3153c, #f07f98);
 }
 
+/* One colour per followed person. They stay apart for colour-blind readers, on land and sea. */
+[data-person="0"] {
+  --tone: light-dark(#1f5fd0, #338ced);
+}
+
+[data-person="1"] {
+  --tone: light-dark(#bf4a00, #e76624);
+}
+
+[data-person="2"] {
+  --tone: light-dark(#0a7d5a, #00a888);
+}
+
 * {
   box-sizing: border-box;
   min-width: 0;

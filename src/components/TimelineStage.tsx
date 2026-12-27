@@ -2,7 +2,8 @@ import { useRef, useState, type SyntheticEvent } from "react";
 import { formatYear, positionToYear } from "@/timeline/dates";
 import { buildTicks, padRange, toPixel } from "@/timeline/layout";
 import type { Lane, Range } from "@/timeline/placement";
-import type { TimelineEvent } from "@/timeline/types";
+import type { Journey, TimelineEvent } from "@/timeline/types";
+import { PeopleTracks, tracksHeight, type Track } from "./PeopleTracks";
 import { TimelineLane, laneMinHeight } from "./TimelineLane";
 import { TimelineControls } from "./TimelineControls";
 import { useElementSize } from "./useElementSize";
@@ -21,6 +22,9 @@ interface Props {
   selectedId: string | null;
   onSelect: (event: TimelineEvent) => void;
   onSelectEra: (id: string) => void;
+  tracks: Track[];
+  selectedJourneyId: string | null;
+  onSelectJourney: (journey: Journey) => void;
 }
 
 const LABELS = { less: "−", lessHint: "Zoom out", more: "+", moreHint: "Zoom in", all: "Show all" };
@@ -32,13 +36,14 @@ interface Tip {
 }
 
 export function TimelineStage(props: Props) {
-  const { lanes, limits, view, jump, glide, traditionNames, visible, ranks, selectedId, onSelect, onSelectEra } = props;
+  const { lanes, limits, view, jump, glide, traditionNames, visible, ranks, selectedId, onSelect, onSelectEra, tracks, selectedJourneyId, onSelectJourney } = props;
   const viewport = useRef<HTMLDivElement>(null);
   const { width, height } = useElementSize(viewport);
   const [tip, setTip] = useState<Tip | null>(null);
   usePanAndZoom(viewport, jump);
 
   const scale = { view, width };
+  const laneSpace = height - tracksHeight(tracks);
   const firstDated = Math.min(...lanes.map((lane) => lane.prologue?.end ?? lane.range.start));
   const ticks = buildTicks(scale, 84).filter(({ position }) => position >= firstDated);
   // Names the left edge when no tick is near it, so a close view still says when it is.
@@ -71,7 +76,7 @@ export function TimelineStage(props: Props) {
               lane={lane}
               name={traditionNames.get(lane.tradition) ?? lane.tradition}
               scale={scale}
-              height={Math.max(laneMinHeight(lane), height / lanes.length)}
+              height={Math.max(laneMinHeight(lane), laneSpace / lanes.length)}
               visible={visible}
               ranks={ranks}
               selectedId={selectedId}
@@ -80,6 +85,7 @@ export function TimelineStage(props: Props) {
               onZoomTo={(range) => glide(() => range)}
             />
           ))}
+          <PeopleTracks tracks={tracks} scale={scale} selectedId={selectedJourneyId} onSelect={onSelectJourney} />
         </div>
         {tip && (
           <div className={styles.tip} style={{ left: tip.x, top: tip.y }} aria-hidden="true">
@@ -90,7 +96,7 @@ export function TimelineStage(props: Props) {
 
       <div className={styles.axis} aria-hidden="true">
         {needsStart && <em>{startLabel}</em>}
-        {ticks.map(({ position, label }) => (
+        {ticks.filter(({ position }) => !needsStart || toPixel(scale, position) >= 0).map(({ position, label }) => (
           <span key={position} style={{ left: toPixel(scale, position) }}>{label}</span>
         ))}
       </div>
