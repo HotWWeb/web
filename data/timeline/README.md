@@ -74,11 +74,11 @@ Most points in China and on the routes from it were compared with [Wikidata](htt
 
 Points added for Catholicism after AD 100 come from Wikidata, rounded. `great-moravia` and `mincio` stand for wider areas.
 
+Most points for Buddhism are taken from Wikidata, or from Wikipedia where Wikidata has none, rounded. `sri-ksetra` comes from the UNESCO World Heritage List. `pava` is placed at Fazilnagar from general knowledge, because the point given by Wikipedia and Wikidata falls at Kushinagar instead.
+
 The points for Islam are taken from [Wikidata](https://www.wikidata.org/) (CC0), or from Wikipedia or GeoNames coordinates where Wikidata had none, and rounded. A town is often marked by its main mosque, shrine or monument.
 
 Most points added for Judaism are taken from Wikidata, rounded. `betar`, `usha`, `tudela` and `khmelnytskyi` come from Wikipedia. `tluste` has no reference behind it, and `gaza-border`, `sinai-peninsula` and `golan-heights` stand for wide areas.
-
-Most points for Buddhism are taken from Wikidata, or from Wikipedia where Wikidata has none, rounded. `sri-ksetra` comes from the UNESCO World Heritage List. `pava` is placed at Fazilnagar from general knowledge, because the point given by Wikipedia and Wikidata falls at Kushinagar instead.
 
 These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp`, `sarai`, `hara`, `jambukola`, `chishan`, `hue`, `hudaybiyya` and `sifawa`.
 

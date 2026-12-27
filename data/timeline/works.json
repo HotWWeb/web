@@ -2215,11 +2215,6 @@
     "kind": "medieval Muslim history"
   },
   {
-    "id": "juzjani",
-    "name": "Juzjani, Tabaqat-i Nasiri",
-    "kind": "medieval Muslim history"
-  },
-  {
     "id": "rashid-al-din",
     "name": "Rashid al-Din, Compendium of Chronicles",
     "kind": "medieval Muslim history"
@@ -2563,6 +2558,11 @@
     "id": "pew",
     "name": "Pew Research Center",
     "kind": "research report"
+  },
+  {
+    "id": "juzjani",
+    "name": "Juzjani, Tabaqat-i Nasiri",
+    "kind": "medieval Muslim history"
   },
   {
     "id": "hebrew-bible",
