@@ -6,7 +6,7 @@ import { BASES, followedJourneys, journeyLegs, MAX_FOLLOWED, toggleFollowed, vis
 import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels, stackSpans, toggleOpen, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
 import { boundsOf, eventPlaces, groupByPlace, mapLine } from "./map.ts";
-import { buildLane } from "./placement.ts";
+import { buildLane, sharedPrologue } from "./placement.ts";
 import { buildTellings, tellOnce } from "./readings.ts";
 import type { EventDate, Journey, TimelineData, TimelineEvent } from "./types.ts";
 
@@ -40,6 +40,15 @@ test("undated events sit between their neighbours, and openings come before all 
   assert.equal(lane.prologue?.end, yearToPosition(-100));
 });
 
+test("openings line up in every tradition, apart from its first date", () => {
+  const story = (id: string, first: number) => [event(`${id}1`, 1, undated, { traditions: [id] }), event(`${id}2`, 2, undated, { traditions: [id] }), event(`${id}3`, 3, exact(first), { traditions: [id] })];
+  const all = [...story("t", -3000), ...story("u", -600)];
+  const [t, u] = ["t", "u"].map((id) => buildLane(id, all, eras, sharedPrologue(all))!);
+  assert.equal(t.points[0].position, u.points[0].position);
+  assert.ok(u.points[1].position < yearToPosition(-3000));
+  assert.equal(u.firstDated, yearToPosition(-600));
+});
+
 test("an event whose date contradicts the story order keeps its date", () => {
   const lane = buildLane("t", [event("late", 1, exact(50)), event("early", 2, exact(-100)), event("next", 3, exact(60))], eras)!;
   assert.deepEqual(lane.points.map((point) => positionToYear(point.position)), [-100, 50, 60]);
@@ -58,7 +67,7 @@ for (const tradition of data.traditions) {
     }
     const positions = lane.points.map(({ position }) => position);
     assert.equal(new Set(positions).size, positions.length, "no two points share a position");
-    lane.eras.forEach((era, i) => assert.ok(era.start < era.end && (i === 0 || era.start === lane.eras[i - 1].end), era.era.id));
+    lane.eras.forEach((era, i) => assert.ok(era.start < era.end && (i === 0 || era.start >= lane.eras[i - 1].end), era.era.id));
   });
 }
 
@@ -70,7 +79,7 @@ test("a shared event, person or journey is told in each tradition's own words", 
     traditions: [{ id: "t", name: "T" }, { id: "u", name: "U" }],
     eras: [...eras, { id: "e2", name: "Other", tradition: "u" }],
     peopleGroups: [{ id: "g", name: "G", tradition: "t" }, { id: "g2", name: "G2", tradition: "u" }],
-    events: [shared, event("only", 6, exact(1))],
+    events: [shared, event("only", 6, exact(1)), event("p", 7, exact(2))],
     people: [{ id: "p", name: "Name", group: "g", summary: "", sequence: 1, traditions: ["t", "u"] }],
     journeys: [journey],
     readings: { u: { works: { w: "w2" }, events: [{ event: "s", era: "e2", title: "Retold", note: null }], people: [{ person: "p", group: "g2" }] } },
@@ -83,6 +92,7 @@ test("a shared event, person or journey is told in each tradition's own words", 
   assert.equal(u.people.get("p")!.group, "g2");
   assert.equal(u.journeys.get("j")!.stops[0].sources![0].work, "w2");
   assert.equal(u.events.get("only"), t.events.get("only"), "what a tradition does not tell is as its own does");
+  assert.equal(u.events.get("p")!.title, "p", "an event and a person can share an id");
   assert.deepEqual([first, second].map(linkTo), ["s", "u/s"]);
   assert.deepEqual([find("s").event, find("u/s").event, find("nothing").event], [first, second, undefined]);
   assert.deepEqual(tellOnce([first, second], ["u"], tellerOf), [second]);

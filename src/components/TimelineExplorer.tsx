@@ -8,7 +8,7 @@ import { carryView, toggleOpen } from "@/timeline/layout";
 import { groupByPlace } from "@/timeline/map";
 import { formatYear, positionToYear } from "@/timeline/dates";
 import { buildTellings, tellOnce } from "@/timeline/readings";
-import { buildLane, type Range } from "@/timeline/placement";
+import { buildLane, sharedPrologue, type Range } from "@/timeline/placement";
 import type { Journey, Named, TimelineData, TimelineEvent } from "@/timeline/types";
 import { BasisLine } from "./BasisLine";
 import { EventList } from "./EventList";
@@ -46,28 +46,35 @@ const nameById = (items: Named[]) => new Map(items.map(({ id, name }) => [id, na
 
 function indexData(data: TimelineData) {
   const tellings = buildTellings(data);
-  const lanes = data.traditions
-    .map(({ id }) => buildLane(id, [...tellings.byTradition.get(id)!.events.values()], data.eras))
-    .filter((lane) => lane !== null);
-  // By telling, since traditions can place a shared event differently.
-  const extents = new Map<TimelineEvent, Range>();
-  for (const lane of lanes) {
-    for (const { event, position } of lane.points) extents.set(event, { start: position, end: position });
-    for (const { event, start, end } of lane.spans) extents.set(event, { start, end });
-  }
+  const place = (prologue?: Range) => {
+    const lanes = data.traditions
+      .map(({ id }) => buildLane(id, [...tellings.byTradition.get(id)!.events.values()], data.eras, prologue))
+      .filter((lane) => lane !== null);
+    // By telling, since traditions can place a shared event differently.
+    const extents = new Map<TimelineEvent, Range>();
+    for (const lane of lanes) {
+      for (const { event, position } of lane.points) extents.set(event, { start: position, end: position });
+      for (const { event, start, end } of lane.spans) extents.set(event, { start, end });
+    }
+    return { lanes, extents };
+  };
+  // Closed bands line up their undated openings. An open tradition keeps them beside its own first date.
+  const aligned = place(sharedPrologue(data.events));
+  const { lanes } = aligned;
+  const separate = place();
   return {
-    lanes,
-    extents,
+    aligned,
+    separate,
     places: new Map(data.places.map((place) => [place.id, place])),
     placeNames: nameById(data.places),
-    firstDated: Math.min(...lanes.map(({ range, prologue }) => prologue?.end ?? range.start)),
+    firstDated: Math.min(...lanes.map((lane) => lane.firstDated)),
     // A range ends where the following year begins.
     lastYear: Math.max(...lanes.map(({ range }) => range.end)) - 1,
     limits: frameRange({
       start: Math.min(...lanes.map(({ range }) => range.start)),
       end: Math.max(...lanes.map(({ range }) => range.end), ...data.journeys.map((journey) => journeyRange(journey).end)),
     }),
-    eraRanges: new Map<string, Range>(lanes.flatMap((lane) => lane.eras.map(({ era, start, end }) => [era.id, { start, end }]))),
+    eraRanges: new Map<string, Range>(separate.lanes.flatMap((lane) => lane.eras.map(({ era, start, end }) => [era.id, { start, end }]))),
     // Sequence is only comparable within a tradition, so the lanes follow one another.
     storyOrder: lanes.flatMap((lane) => lane.events),
     tellings,
@@ -96,11 +103,12 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   const [mode, setMode] = useState<Mode>("timeline");
   const [openedIds, setOpenedIds] = useState<string[]>([]);
   // A single tradition has nothing to share the timeline with, so it is always open.
-  const single = index.lanes.length === 1;
-  const openIds = single ? [index.lanes[0].tradition] : openedIds;
+  const single = index.aligned.lanes.length === 1;
+  const openIds = single ? [index.aligned.lanes[0].tradition] : openedIds;
+  const { lanes, extents } = openIds.length ? index.separate : index.aligned;
   /** The years of everything open, or of the whole timeline. */
   const yearsOf = (ids: string[]) => {
-    const range = coveringRange(index.lanes.filter(({ tradition }) => ids.includes(tradition)).map((lane) => lane.range));
+    const range = coveringRange(index.separate.lanes.filter(({ tradition }) => ids.includes(tradition)).map((lane) => lane.range));
     return range && !single ? frameRange(range) : index.limits;
   };
   const home = yearsOf(openIds);
@@ -130,11 +138,11 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     // Event circles would hide the journeys, so the map shows one or the other.
     if (mode !== "map" || following) return [];
     const inYears = events.filter((event) => {
-      const extent = index.extents.get(event);
+      const extent = extents.get(event);
       return extent && extent.end >= view.start && extent.start <= view.end;
     });
     return groupByPlace(inYears, index.places);
-  }, [mode, following, events, index, view]);
+  }, [mode, following, events, extents, index, view]);
   const mapJourneys = useMemo(
     () => journeys.filter((item) => item.journey.id === journeyId || (item.end > view.start && item.start < view.end)),
     [journeys, journeyId, view],
@@ -166,7 +174,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   const select = (event: TimelineEvent) => {
     setSelected(event);
     window.history.replaceState(null, "", `#${linkTo(event)}`);
-    const extent = index.extents.get(event);
+    const extent = index.separate.extents.get(event);
     const teller = tellerOf(event);
     if (openIds.includes(teller)) return reveal(extent);
     setOpenedIds([teller]);
@@ -277,9 +285,8 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
       <main className={styles.main}>
         <div className={styles.content}>
           <p className={styles.status} role="status">
-            {data.traditions.map(({ name }) => name).join(", ")}
-            {": "}
             {isFiltering(filters) ? `${events.length} of ${data.events.length} events` : `${events.length} events`}
+            {single ? "" : ` in ${data.traditions.length} traditions`}
             {!events.length && ". Nothing matches. Try fewer words or clear the filters."}
           </p>
           {mode === "map" && (
@@ -295,7 +302,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
               <p className={styles.years}>
                 {following ? `${mapJourneys.length} ${mapJourneys.length === 1 ? "journey" : "journeys"}` : `${mappedCount} events`}, {yearAt(view.start)} to {yearAt(Math.min(view.end, index.lastYear))}
               </p>
-              <TimelineControls lanes={index.lanes} limits={index.limits} view={view} jump={jump} glide={glide} labels={MAP_LABELS} />
+              <TimelineControls lanes={lanes} limits={index.limits} view={view} jump={jump} glide={glide} labels={MAP_LABELS} />
               {following ? (
                 <ul className={styles.key}>{journeyKey}<li>Faint lines start from an assumed place.</li></ul>
               ) : (
@@ -306,7 +313,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
           {mode === "timeline" && (
             <>
               <TimelineStage
-                lanes={index.lanes}
+                lanes={lanes}
                 limits={index.limits}
                 view={view}
                 jump={jump}
@@ -332,12 +339,12 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 <li><i data-precision="traditional" />Traditional date</li>
                 <li><i data-precision="undated" />No agreed date</li>
                 <li>Events with the same date are spread out in story order.</li>
-                {openIds.length < index.lanes.length && <li>Bands show key events. Open one to see everything.</li>}
+                {openIds.length < lanes.length && <li>Closed bands show key events. Point at or tap a mark for its name.</li>}
               </ul>
             </>
           )}
           {mode === "list" && (
-            <EventList lanes={index.lanes} traditionNames={index.traditionNames} visible={visible} selectedId={selectedId} onSelect={select} />
+            <EventList lanes={lanes} traditionNames={index.traditionNames} visible={visible} selectedId={selectedId} onSelect={select} />
           )}
         </div>
         {selected && (
