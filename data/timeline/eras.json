@@ -473,5 +473,50 @@
     "id": "japan-empire",
     "tradition": "japan",
     "name": "The Empire of Japan"
+  },
+  {
+    "id": "india-first-cities",
+    "tradition": "india",
+    "name": "The first cities and the Vedic age"
+  },
+  {
+    "id": "india-kingdoms",
+    "tradition": "india",
+    "name": "The first kingdoms and the great teachers"
+  },
+  {
+    "id": "india-maurya",
+    "tradition": "india",
+    "name": "The Maurya empire"
+  },
+  {
+    "id": "india-crossroads",
+    "tradition": "india",
+    "name": "Shungas, Kushans and the south"
+  },
+  {
+    "id": "india-gupta",
+    "tradition": "india",
+    "name": "The Guptas and their heirs"
+  },
+  {
+    "id": "india-regional",
+    "tradition": "india",
+    "name": "Regional kingdoms"
+  },
+  {
+    "id": "india-sultans",
+    "tradition": "india",
+    "name": "Delhi, Vijayanagara and the Deccan"
+  },
+  {
+    "id": "india-mughal",
+    "tradition": "india",
+    "name": "The Mughals, Marathas and Sikhs"
+  },
+  {
+    "id": "india-british",
+    "tradition": "india",
+    "name": "British rule and independence"
   }
 ]

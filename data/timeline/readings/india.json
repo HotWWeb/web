@@ -1,0 +1,182 @@
+{
+  "events": [
+    {
+      "event": "awakening-of-the-buddha",
+      "era": "india-kingdoms"
+    },
+    {
+      "event": "first-sermon",
+      "era": "india-kingdoms"
+    },
+    {
+      "event": "death-of-the-buddha",
+      "era": "india-kingdoms"
+    },
+    {
+      "event": "first-council",
+      "era": "india-kingdoms"
+    },
+    {
+      "event": "ashoka-reign",
+      "era": "india-maurya"
+    },
+    {
+      "event": "kalinga-war",
+      "era": "india-maurya"
+    },
+    {
+      "event": "ashoka-edicts",
+      "era": "india-maurya"
+    },
+    {
+      "event": "ashoka-missions",
+      "era": "india-maurya"
+    },
+    {
+      "event": "sanchi-stupa",
+      "era": "india-maurya"
+    },
+    {
+      "event": "shunga-persecution",
+      "era": "india-crossroads"
+    },
+    {
+      "event": "menander-and-nagasena",
+      "era": "india-crossroads"
+    },
+    {
+      "event": "ajanta-caves",
+      "era": "india-crossroads"
+    },
+    {
+      "event": "first-buddha-images",
+      "era": "india-crossroads"
+    },
+    {
+      "event": "kanishka-reign",
+      "era": "india-crossroads"
+    },
+    {
+      "event": "faxian-pilgrimage",
+      "era": "india-gupta"
+    },
+    {
+      "event": "nalanda-founded",
+      "era": "india-gupta"
+    },
+    {
+      "event": "mihirakula",
+      "era": "india-gupta"
+    },
+    {
+      "event": "xuanzang-pilgrimage",
+      "era": "india-gupta"
+    },
+    {
+      "event": "conquest-of-sindh",
+      "era": "india-regional"
+    },
+    {
+      "event": "pala-monasteries",
+      "era": "india-regional"
+    },
+    {
+      "event": "cochin-copper-plates",
+      "era": "india-regional"
+    },
+    {
+      "event": "somnath-raid",
+      "era": "india-regional"
+    },
+    {
+      "event": "chishti-order",
+      "era": "india-regional"
+    },
+    {
+      "event": "nalanda-destroyed",
+      "era": "india-regional"
+    },
+    {
+      "event": "delhi-sultanate",
+      "era": "india-sultans"
+    },
+    {
+      "event": "mughal-empire",
+      "era": "india-mughal"
+    },
+    {
+      "event": "akbar-house-of-worship",
+      "era": "india-mughal"
+    },
+    {
+      "event": "taj-mahal",
+      "era": "india-mughal"
+    },
+    {
+      "event": "ashoka-deciphered",
+      "era": "india-british"
+    },
+    {
+      "event": "indian-rebellion-1857",
+      "era": "india-british",
+      "title": "The great rebellion",
+      "summary": "Hindu and Muslim soldiers rise against the Company, partly from fear for their religion: new cartridges are said to be greased with the fat of cows and pigs. Britain crushes the revolt and sends the last Mughal emperor into exile."
+    },
+    {
+      "event": "deoband",
+      "era": "india-british"
+    },
+    {
+      "event": "aligarh",
+      "era": "india-british"
+    },
+    {
+      "event": "ahmadiyya",
+      "era": "india-british"
+    },
+    {
+      "event": "maha-bodhi-society",
+      "era": "india-british"
+    },
+    {
+      "event": "pakistan-created",
+      "era": "india-british",
+      "title": "India is free and divided",
+      "summary": "British rule ends in August 1947, and the land is split into India and Pakistan. Up to 15 million Hindus, Muslims and Sikhs flee across the new borders, and hundreds of thousands are killed."
+    },
+    {
+      "event": "ambedkar-conversion",
+      "era": "india-british"
+    }
+  ],
+  "people": [
+    {
+      "person": "gautama-buddha",
+      "group": "india-teachers"
+    },
+    {
+      "person": "ashoka",
+      "group": "india-rulers"
+    },
+    {
+      "person": "faxian",
+      "group": "india-visitors"
+    },
+    {
+      "person": "xuanzang",
+      "group": "india-visitors"
+    },
+    {
+      "person": "muin-al-din-chishti",
+      "group": "india-teachers"
+    },
+    {
+      "person": "babur",
+      "group": "india-rulers"
+    },
+    {
+      "person": "dharmapala",
+      "group": "india-modern"
+    }
+  ]
+}

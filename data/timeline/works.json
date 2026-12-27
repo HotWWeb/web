@@ -4243,5 +4243,370 @@
     "id": "ukon-letters",
     "name": "Jesuit letters and reports on Takayama Ukon",
     "kind": "letter"
+  },
+  {
+    "id": "rigveda",
+    "name": "Rigveda",
+    "kind": "scripture"
+  },
+  {
+    "id": "arrian-indica",
+    "name": "Arrian, Indica",
+    "kind": "ancient history"
+  },
+  {
+    "id": "shatapatha-brahmana",
+    "name": "Shatapatha Brahmana",
+    "kind": "scripture"
+  },
+  {
+    "id": "brihadaranyaka",
+    "name": "Brihadaranyaka Upanishad",
+    "kind": "scripture"
+  },
+  {
+    "id": "kalpa-sutra",
+    "name": "Kalpa Sutra (Jain)",
+    "kind": "scripture"
+  },
+  {
+    "id": "bhagavati-sutra",
+    "name": "Vyakhyaprajnapti (Bhagavati Sutra)",
+    "kind": "scripture"
+  },
+  {
+    "id": "parishishtaparvan",
+    "name": "Hemachandra, Parishishtaparvan",
+    "kind": "Jain text"
+  },
+  {
+    "id": "brihatkathakosha",
+    "name": "Harishena, Brihatkathakosha (931)",
+    "kind": "Jain text"
+  },
+  {
+    "id": "darshanasara",
+    "name": "Devasena, Darshanasara",
+    "kind": "Jain text"
+  },
+  {
+    "id": "behistun-inscriptions",
+    "name": "Inscriptions of Darius I",
+    "kind": "inscription"
+  },
+  {
+    "id": "plutarch-alexander",
+    "name": "Plutarch, Life of Alexander",
+    "kind": "ancient history"
+  },
+  {
+    "id": "puranas-kings",
+    "name": "Lists of kings in the Puranas",
+    "kind": "scripture"
+  },
+  {
+    "id": "barabar-inscriptions",
+    "name": "Inscriptions of the Barabar Caves",
+    "kind": "inscription"
+  },
+  {
+    "id": "heliodorus-inscription",
+    "name": "Inscription of the Heliodorus pillar",
+    "kind": "inscription"
+  },
+  {
+    "id": "hathigumpha-inscription",
+    "name": "Hathigumpha inscription of Kharavela",
+    "kind": "inscription"
+  },
+  {
+    "id": "nashik-inscriptions",
+    "name": "Cave inscriptions of the Satavahanas at Nashik and Naneghat",
+    "kind": "inscription"
+  },
+  {
+    "id": "sangam-poems",
+    "name": "Sangam anthologies (Purananuru and others)",
+    "kind": "poetry"
+  },
+  {
+    "id": "kushan-coins",
+    "name": "Coins and inscriptions of the Kushans",
+    "kind": "inscription"
+  },
+  {
+    "id": "junagadh-inscription",
+    "name": "Junagadh rock inscription of Rudradaman",
+    "kind": "inscription"
+  },
+  {
+    "id": "allahabad-pillar",
+    "name": "Allahabad pillar inscription of Samudragupta",
+    "kind": "inscription"
+  },
+  {
+    "id": "gupta-inscriptions",
+    "name": "Inscriptions and coins of the Gupta kings",
+    "kind": "inscription"
+  },
+  {
+    "id": "aryabhatiya",
+    "name": "Aryabhata, Aryabhatiya",
+    "kind": "treatise"
+  },
+  {
+    "id": "aihole-inscription",
+    "name": "Aihole inscription of Pulakeshin II (634)",
+    "kind": "inscription"
+  },
+  {
+    "id": "pallava-inscriptions",
+    "name": "Inscriptions of the Pallava kings",
+    "kind": "inscription"
+  },
+  {
+    "id": "harshacharita",
+    "name": "Bana, Harshacharita",
+    "kind": "literature"
+  },
+  {
+    "id": "tevaram",
+    "name": "Tevaram and Divya Prabandham",
+    "kind": "scripture"
+  },
+  {
+    "id": "rajatarangini",
+    "name": "Kalhana, Rajatarangini",
+    "kind": "history"
+  },
+  {
+    "id": "qissa-i-sanjan",
+    "name": "Bahman Kaikobad, Qissa-i Sanjan (1599)",
+    "kind": "Zoroastrian text"
+  },
+  {
+    "id": "regional-inscriptions",
+    "name": "Inscriptions of the regional kingdoms",
+    "kind": "inscription"
+  },
+  {
+    "id": "chola-inscriptions",
+    "name": "Inscriptions of the Chola kings",
+    "kind": "inscription"
+  },
+  {
+    "id": "quilon-plates",
+    "name": "Quilon Syrian copper plates (849)",
+    "kind": "inscription"
+  },
+  {
+    "id": "shravanabelagola-inscriptions",
+    "name": "Inscriptions of Shravanabelagola",
+    "kind": "inscription"
+  },
+  {
+    "id": "vimala-vasahi-inscriptions",
+    "name": "Inscriptions of the Dilwara temples",
+    "kind": "inscription"
+  },
+  {
+    "id": "vachanas",
+    "name": "Vachanas of Basava and his companions",
+    "kind": "scripture"
+  },
+  {
+    "id": "basava-purana",
+    "name": "Palkuriki Somanatha, Basava Purana",
+    "kind": "later religious text"
+  },
+  {
+    "id": "kumarapala-lives",
+    "name": "Lives of Hemachandra and Kumarapala (Prabhavakacharita)",
+    "kind": "Jain text"
+  },
+  {
+    "id": "ahom-buranji",
+    "name": "Ahom Buranji",
+    "kind": "chronicle"
+  },
+  {
+    "id": "qutb-inscriptions",
+    "name": "Inscriptions of the Qutb complex, Delhi",
+    "kind": "inscription"
+  },
+  {
+    "id": "fawaid-al-fuad",
+    "name": "Amir Hasan Sijzi, Fawa'id al-Fu'ad",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "khazain-al-futuh",
+    "name": "Amir Khusrau, Khaza'in al-Futuh",
+    "kind": "history"
+  },
+  {
+    "id": "vijayanagara-inscriptions",
+    "name": "Inscriptions of Vijayanagara",
+    "kind": "inscription"
+  },
+  {
+    "id": "paes",
+    "name": "Domingo Paes, Account of Vijayanagara",
+    "kind": "travel account"
+  },
+  {
+    "id": "firishta",
+    "name": "Firishta, History (Gulshan-i Ibrahimi)",
+    "kind": "history"
+  },
+  {
+    "id": "zafarnama",
+    "name": "Sharaf al-Din Yazdi, Zafarnama",
+    "kind": "history"
+  },
+  {
+    "id": "kabir-bijak",
+    "name": "Kabir, Bijak and songs in the Adi Granth",
+    "kind": "scripture"
+  },
+  {
+    "id": "adi-granth",
+    "name": "Guru Granth Sahib",
+    "kind": "scripture"
+  },
+  {
+    "id": "janamsakhis",
+    "name": "Janamsakhis of Guru Nanak",
+    "kind": "later religious text"
+  },
+  {
+    "id": "bhai-gurdas",
+    "name": "Bhai Gurdas, Varan",
+    "kind": "Sikh text"
+  },
+  {
+    "id": "da-gama-journal",
+    "name": "Journal of the First Voyage of Vasco da Gama",
+    "kind": "travel account"
+  },
+  {
+    "id": "goa-inquisition-records",
+    "name": "Records of the Portuguese Inquisition in Goa",
+    "kind": "state record"
+  },
+  {
+    "id": "diamper-acts",
+    "name": "Acts of the Synod of Diamper (1599)",
+    "kind": "church record"
+  },
+  {
+    "id": "monserrate",
+    "name": "Antonio Monserrate, Commentary on his Journey to the Court of Akbar",
+    "kind": "travel account"
+  },
+  {
+    "id": "jahangirnama",
+    "name": "Jahangir, Memoirs (Jahangirnama)",
+    "kind": "history"
+  },
+  {
+    "id": "sirr-i-akbar",
+    "name": "Dara Shukoh, The Great Secret (Sirr-i Akbar)",
+    "kind": "translation"
+  },
+  {
+    "id": "sabhasad",
+    "name": "Krishnaji Anant Sabhasad, Life of Shivaji",
+    "kind": "chronicle"
+  },
+  {
+    "id": "maasir-i-alamgiri",
+    "name": "Saqi Mustaʿidd Khan, Maasir-i Alamgiri",
+    "kind": "history"
+  },
+  {
+    "id": "bachittar-natak",
+    "name": "Bachittar Natak (Dasam Granth)",
+    "kind": "Sikh text"
+  },
+  {
+    "id": "sri-gur-sobha",
+    "name": "Sainapati, Sri Gur Sobha",
+    "kind": "Sikh text"
+  },
+  {
+    "id": "halle-reports",
+    "name": "Halle Reports from Tranquebar",
+    "kind": "letter"
+  },
+  {
+    "id": "nadir-shah-history",
+    "name": "Mirza Mahdi Astarabadi, History of Nadir Shah",
+    "kind": "history"
+  },
+  {
+    "id": "company-records",
+    "name": "Records of the East India Company",
+    "kind": "state record"
+  },
+  {
+    "id": "asiatick-researches",
+    "name": "Asiatick Researches",
+    "kind": "journal"
+  },
+  {
+    "id": "umdat-ut-tawarikh",
+    "name": "Sohan Lal Suri, Umdat ut-Tawarikh",
+    "kind": "history"
+  },
+  {
+    "id": "serampore-letters",
+    "name": "Letters and accounts of the Serampore missionaries",
+    "kind": "letter"
+  },
+  {
+    "id": "roy-works",
+    "name": "Ram Mohan Roy, English Works",
+    "kind": "modern publication"
+  },
+  {
+    "id": "raj-documents",
+    "name": "Acts and proclamations of British India",
+    "kind": "state record"
+  },
+  {
+    "id": "satyarth-prakash",
+    "name": "Dayananda Saraswati, Satyarth Prakash",
+    "kind": "modern publication"
+  },
+  {
+    "id": "vivekananda-works",
+    "name": "Vivekananda, Complete Works",
+    "kind": "modern publication"
+  },
+  {
+    "id": "asi-reports",
+    "name": "Archaeological Survey of India, reports",
+    "kind": "modern publication"
+  },
+  {
+    "id": "gandhi-works",
+    "name": "Gandhi, Collected Works and Autobiography",
+    "kind": "modern publication"
+  },
+  {
+    "id": "india-press",
+    "name": "Indian newspapers and official inquiries",
+    "kind": "modern publication"
+  },
+  {
+    "id": "constitution-of-india",
+    "name": "Constitution of India",
+    "kind": "state record"
+  },
+  {
+    "id": "sikh-gurdwaras-act",
+    "name": "Sikh Gurdwaras Act (1925)",
+    "kind": "state record"
   }
 ]

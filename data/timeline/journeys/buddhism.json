@@ -14,7 +14,8 @@
     },
     "sequence": 10,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "event": "awakening-of-the-buddha",
     "stops": [
@@ -66,7 +67,8 @@
     },
     "sequence": 20,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "event": "first-sermon",
     "stops": [
@@ -153,7 +155,8 @@
     },
     "sequence": 30,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "stops": [
       {
@@ -221,7 +224,8 @@
     },
     "sequence": 40,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "event": "death-of-the-buddha",
     "stops": [
@@ -424,7 +428,8 @@
     },
     "sequence": 70,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "event": "ashoka-at-lumbini",
     "stops": [
@@ -479,7 +484,8 @@
     },
     "sequence": 80,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "stops": [
       {
@@ -2692,7 +2698,8 @@
     },
     "sequence": 28910,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "event": "maha-bodhi-society",
     "stops": [
@@ -2780,7 +2787,8 @@
     },
     "sequence": 28930,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "event": "parliament-of-religions",
     "stops": [

@@ -1780,7 +1780,8 @@
     "sequence": 250,
     "traditions": [
       "china",
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "event": "faxian-pilgrimage",
     "stops": [
@@ -2074,7 +2075,8 @@
     "sequence": 260,
     "traditions": [
       "china",
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "event": "faxian-pilgrimage",
     "stops": [
@@ -2424,7 +2426,8 @@
     "sequence": 300,
     "traditions": [
       "china",
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "event": "xuanzang-pilgrimage",
     "stops": [
@@ -2666,7 +2669,8 @@
     "sequence": 310,
     "traditions": [
       "china",
-      "buddhism"
+      "buddhism",
+      "india"
     ],
     "event": "xuanzang-pilgrimage",
     "stops": [

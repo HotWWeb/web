@@ -258,5 +258,30 @@
     "id": "japan-new-religions",
     "name": "Founders of new religions",
     "tradition": "japan"
+  },
+  {
+    "id": "india-teachers",
+    "name": "Teachers and saints",
+    "tradition": "india"
+  },
+  {
+    "id": "india-rulers",
+    "name": "Rulers",
+    "tradition": "india"
+  },
+  {
+    "id": "india-visitors",
+    "name": "Visitors and envoys",
+    "tradition": "india"
+  },
+  {
+    "id": "india-sikh-gurus",
+    "name": "Sikh Gurus",
+    "tradition": "india"
+  },
+  {
+    "id": "india-modern",
+    "name": "Reformers and modern leaders",
+    "tradition": "india"
   }
 ]

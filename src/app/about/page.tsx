@@ -40,7 +40,7 @@ const PLACE_CREDITS: Credit[] = [
     name: "Wikidata",
     url: "https://www.wikidata.org/",
     licence: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>,
-    use: "Many map points come from this data, rounded, and most others in China, Korea and Japan were compared with it.",
+    use: "Many map points come from this data, rounded, and most others in China, Korea, Japan and India were compared with it.",
   },
   {
     name: "GeoNames",
