@@ -293,7 +293,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 }}
               />
               <p className={styles.years}>
-                {following ? `${mapJourneys.length} journeys` : `${mappedCount} events`}, {yearAt(view.start)} to {yearAt(Math.min(view.end, index.lastYear))}
+                {following ? `${mapJourneys.length} ${mapJourneys.length === 1 ? "journey" : "journeys"}` : `${mappedCount} events`}, {yearAt(view.start)} to {yearAt(Math.min(view.end, index.lastYear))}
               </p>
               <TimelineControls lanes={index.lanes} limits={index.limits} view={view} jump={jump} glide={glide} labels={MAP_LABELS} />
               {following ? (

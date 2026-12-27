@@ -1,0 +1,802 @@
+{
+  "events": [
+    {
+      "event": "adam-and-eve",
+      "era": "islam-prophets",
+      "title": "Adam, the first human and first prophet",
+      "summary": "God makes Adam from clay, teaches him the names of things and tells the angels to bow to him. Iblis refuses. Adam and his wife live in the Garden.",
+      "note": "The Qur'an does not name Adam's wife. Tradition calls her Hawwa.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "2:30–35"
+        },
+        {
+          "work": "quran",
+          "ref": "7:11–19"
+        }
+      ]
+    },
+    {
+      "event": "the-fall",
+      "era": "islam-prophets",
+      "title": "Adam and his wife leave the Garden",
+      "summary": "Satan tempts them both to eat from the tree. They ask forgiveness, God accepts it, and they are sent to live on earth.",
+      "note": "Islam has no teaching of original sin.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "7:20–25"
+        },
+        {
+          "work": "quran",
+          "ref": "2:36–38"
+        },
+        {
+          "work": "quran",
+          "ref": "20:121–122"
+        }
+      ]
+    },
+    {
+      "event": "cain-and-abel",
+      "era": "islam-prophets",
+      "title": "The two sons of Adam",
+      "summary": "One son kills his brother. God sends a raven to show him how to bury the body. Killing one person, the Qur'an says, is like killing all people.",
+      "note": "Tradition calls them Qabil and Habil.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "5:27–32"
+        }
+      ]
+    },
+    {
+      "event": "the-flood",
+      "era": "islam-prophets",
+      "title": "Noah and the ark",
+      "summary": "Noah preaches for 950 years and few believe. God tells him to build the ark, and the flood drowns the rest, including one of his own sons.",
+      "note": "The Qur'an says that the ark came to rest on al-Judi.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "11:25–48"
+        },
+        {
+          "work": "quran",
+          "ref": "29:14"
+        },
+        {
+          "work": "quran",
+          "ref": "71:1–28"
+        }
+      ]
+    },
+    {
+      "event": "job",
+      "era": "islam-prophets",
+      "title": "Job's patience",
+      "summary": "Job calls on God in his suffering. God heals him and gives his family back.",
+      "note": null,
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "21:83–84"
+        },
+        {
+          "work": "quran",
+          "ref": "38:41–44"
+        }
+      ]
+    },
+    {
+      "event": "call-of-abraham",
+      "era": "islam-prophets",
+      "title": "Abraham rejects idols",
+      "summary": "Abraham sees that the stars, moon and sun all set and turns to the one God. He breaks his people's idols, and God saves him from their fire.",
+      "note": "Muslims honour Abraham as the friend of God, neither Jew nor Christian but one who submitted to God (3:67).",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "6:74–83"
+        },
+        {
+          "work": "quran",
+          "ref": "21:51–71"
+        }
+      ]
+    },
+    {
+      "event": "sodom-and-gomorrah",
+      "era": "islam-prophets",
+      "title": "Lot and his people",
+      "summary": "Lot warns his people, and they reject him. God saves him and his family, except his wife, and destroys the town.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "11:77–83"
+        },
+        {
+          "work": "quran",
+          "ref": "26:160–175"
+        }
+      ]
+    },
+    {
+      "event": "sacrifice-of-isaac",
+      "era": "islam-prophets",
+      "title": "Abraham is told to sacrifice his son",
+      "summary": "Abraham dreams that he must sacrifice his son, who agrees. God stops him and ransoms the boy with a great sacrifice. Muslims remember this at Eid al-Adha.",
+      "note": "The Qur'an does not name the son. Early Muslim scholars were divided, but most Muslims now hold that he was Ishmael. The map point is the biblical place, Jerusalem.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "37:100–113"
+        }
+      ],
+      "place": "Near Mecca, in most Muslim tradition"
+    },
+    {
+      "event": "joseph-sold",
+      "era": "islam-prophets",
+      "title": "Joseph and his brothers",
+      "summary": "Joseph's brothers throw him into a well. He is sold in Egypt, resists his master's wife, reads dreams and at last forgives his brothers. The Qur'an calls it the best of stories.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "12:1–101"
+        }
+      ]
+    },
+    {
+      "event": "birth-of-moses",
+      "era": "islam-prophets",
+      "title": "Moses is saved from Pharaoh",
+      "summary": "God inspires Moses' mother to put him in the river. Pharaoh's household takes him in, and his own mother nurses him.",
+      "note": "Moses is the person named most often in the Qur'an.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "28:3–13"
+        },
+        {
+          "work": "quran",
+          "ref": "20:38–40"
+        }
+      ]
+    },
+    {
+      "event": "burning-bush",
+      "era": "islam-prophets",
+      "title": "God speaks to Moses",
+      "summary": "Moses sees a fire and hears God's voice in the valley of Tuwa. He is sent to Pharaoh with his brother Aaron.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "20:9–48"
+        },
+        {
+          "work": "quran",
+          "ref": "28:29–35"
+        }
+      ]
+    },
+    {
+      "event": "exodus-and-red-sea",
+      "era": "islam-prophets",
+      "title": "Moses parts the sea",
+      "summary": "Moses strikes the sea with his staff and it divides. The Children of Israel cross, and Pharaoh and his army drown.",
+      "note": "Many Muslims fast on the day of Ashura in memory of this.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "26:52–68"
+        },
+        {
+          "work": "quran",
+          "ref": "10:90–92"
+        }
+      ]
+    },
+    {
+      "event": "ten-commandments",
+      "era": "islam-prophets",
+      "title": "Moses receives the Torah",
+      "summary": "God speaks to Moses on the mountain for forty nights and gives him the tablets. His people make a calf to worship while he is away.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "7:142–155"
+        }
+      ]
+    },
+    {
+      "event": "reign-of-david",
+      "era": "islam-prophets",
+      "title": "David, king and prophet",
+      "summary": "God gives David a kingdom, wisdom and the Psalms. Mountains and birds join in his praise.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "2:251"
+        },
+        {
+          "work": "quran",
+          "ref": "38:17–26"
+        },
+        {
+          "work": "quran",
+          "ref": "17:55"
+        }
+      ]
+    },
+    {
+      "event": "reign-of-solomon",
+      "era": "islam-prophets",
+      "title": "Solomon, king and prophet",
+      "summary": "God gives Solomon power over the wind and the jinn and teaches him the speech of birds.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "27:15–19"
+        },
+        {
+          "work": "quran",
+          "ref": "34:12–14"
+        },
+        {
+          "work": "quran",
+          "ref": "38:30–40"
+        }
+      ]
+    },
+    {
+      "event": "queen-of-sheba",
+      "era": "islam-prophets",
+      "title": "The Queen of Sheba",
+      "summary": "A hoopoe tells Solomon of a queen who worships the sun. She visits him and submits to the one God.",
+      "note": "Tradition calls her Bilqis.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "27:20–44"
+        }
+      ]
+    },
+    {
+      "event": "jonah",
+      "era": "islam-prophets",
+      "title": "Jonah and the great fish",
+      "summary": "Jonah leaves his people in anger and is swallowed by a fish. He calls on God from the darkness and is saved, and his people believe.",
+      "note": null,
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "37:139–148"
+        },
+        {
+          "work": "quran",
+          "ref": "21:87–88"
+        },
+        {
+          "work": "quran",
+          "ref": "10:98"
+        }
+      ]
+    },
+    {
+      "event": "annunciation",
+      "era": "islam-prophets",
+      "title": "Mary is told of Jesus",
+      "summary": "Angels tell Mary that God has chosen her and that she will bear a son without a father. She is the only woman the Qur'an names.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "3:42–47"
+        },
+        {
+          "work": "quran",
+          "ref": "19:16–21"
+        }
+      ]
+    },
+    {
+      "event": "birth-of-jesus",
+      "era": "islam-prophets",
+      "title": "Jesus, son of Mary, is born",
+      "summary": "Mary gives birth beneath a palm tree. The baby speaks from the cradle to defend her, saying that he is God's servant and prophet.",
+      "note": "Islam honours Jesus as Messiah and prophet but not as the son of God.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "19:22–34"
+        }
+      ]
+    },
+    {
+      "event": "crucifixion",
+      "era": "islam-prophets",
+      "title": "God raises Jesus to himself",
+      "summary": "The Qur'an says that Jesus was not killed or crucified, but that it was made to seem so, and that God raised him up. Most Muslims believe that he will come again.",
+      "note": "Christians and nearly all historians hold that Jesus was crucified.",
+      "sources": [
+        {
+          "work": "quran",
+          "ref": "4:157–159"
+        },
+        {
+          "work": "quran",
+          "ref": "3:55"
+        }
+      ]
+    },
+    {
+      "event": "islam-reaches-china",
+      "era": "islam-first-caliphs",
+      "title": "Muslims reach China",
+      "summary": "Envoys of the caliph Uthman reach the Tang court. Chinese Muslims later take this year as the arrival of Islam in China."
+    },
+    {
+      "event": "guangzhou-massacre",
+      "era": "islam-abbasids"
+    },
+    {
+      "event": "quanzhou-mosque",
+      "era": "islam-abbasids"
+    },
+    {
+      "event": "zheng-he-in-ceylon",
+      "era": "islam-sultanates"
+    },
+    {
+      "event": "raid-on-rome-846",
+      "era": "islam-abbasids",
+      "title": "Raiders reach Rome",
+      "summary": "Arab raiders plunder the churches of Peter and Paul outside the walls. They belong to the years when Muslim armies from Tunisia are taking Sicily and holding bases in southern Italy."
+    },
+    {
+      "event": "toledo-taken",
+      "era": "islam-abbasids",
+      "title": "Toledo is lost",
+      "summary": "Alfonso VI takes the first great Muslim city to fall in Spain. The frightened rulers of al-Andalus call in the Almoravids from Morocco, who defeat him the next year.",
+      "sources": [
+        {
+          "work": "ibn-idhari",
+          "ref": "The fall of Toledo"
+        }
+      ]
+    },
+    {
+      "event": "first-crusade",
+      "era": "islam-crusades",
+      "title": "The Franks invade Syria",
+      "summary": "Western armies, whom Muslims call the Franks, cross Anatolia and take Antioch and Jerusalem. The Seljuk princes are quarrelling with one another and with the Fatimids of Egypt, and no common defence is made.",
+      "sources": [
+        {
+          "work": "ibn-al-athir",
+          "ref": "Years 490–492 AH"
+        },
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Years 490–492 AH"
+        }
+      ],
+      "note": "Writing about 130 years later, Ibn al-Athir linked the invasion with Christian gains in Spain and Sicily."
+    },
+    {
+      "event": "siege-of-antioch",
+      "era": "islam-crusades",
+      "title": "Antioch falls to the Franks",
+      "summary": "The governor Yaghi-Siyan loses the city when a guard lets the Franks in, and is killed in flight. Kerbogha of Mosul comes too late, and his army breaks up because its leaders do not trust one another.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Year 491 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 491 AH"
+        }
+      ]
+    },
+    {
+      "event": "crusader-states",
+      "era": "islam-crusades",
+      "title": "The Franks in Syria and Palestine",
+      "summary": "Four Frankish states hold the coast for almost two centuries. War is often broken by truces, trade and alliances across religious lines. Usama ibn Munqidh writes of friends among the Franks as well as of battles.",
+      "sources": [
+        {
+          "work": "usama",
+          "ref": "On the character of the Franks"
+        },
+        {
+          "work": "ibn-jubayr",
+          "ref": "The journey from Damascus to Acre (1184)"
+        }
+      ]
+    },
+    {
+      "event": "first-crusade-takes-jerusalem",
+      "era": "islam-crusades",
+      "title": "Jerusalem falls to the Franks",
+      "summary": "The Franks storm the city, held by the Fatimids of Egypt, and kill many of its Muslims and Jews. The Dome of the Rock becomes a church. Refugees reach Baghdad and weep in the mosque, but the caliph can offer little.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Year 492 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 492 AH"
+        }
+      ],
+      "note": "Ibn al-Athir gives 70,000 dead in the al-Aqsa Mosque. Historians think this far too high. Ibn al-Qalanisi, writing earlier, gives no such number."
+    },
+    {
+      "event": "field-of-blood",
+      "era": "islam-crusades",
+      "summary": "Ilghazi of Mardin, called in by the people of Aleppo, destroys the army of Antioch. It is the first great victory over the Franks, but he does not follow it up.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Year 513 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 513 AH"
+        }
+      ]
+    },
+    {
+      "event": "fall-of-edessa",
+      "era": "islam-crusades",
+      "title": "Zengi retakes Edessa",
+      "summary": "Zengi of Mosul and Aleppo captures the first capital the Franks had founded. Muslim writers praise it as the victory that turned the tide.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Year 539 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 539 AH"
+        }
+      ]
+    },
+    {
+      "event": "siege-of-damascus-1148",
+      "era": "islam-crusades",
+      "title": "Damascus is saved",
+      "summary": "The people of Damascus defend their city against the kings of France, Germany and Jerusalem. An old jurist, al-Findalawi, is killed fighting. Damascus had been an ally of Jerusalem, and now turns towards Nur al-Din.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Year 543 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 543 AH"
+        }
+      ]
+    },
+    {
+      "event": "second-crusade",
+      "era": "islam-crusades",
+      "summary": "The kings of France and Germany lose most of their men to the Seljuk Turks in Anatolia and fail before Damascus. The failure strengthens Nur al-Din.",
+      "sources": [
+        {
+          "work": "ibn-al-qalanisi",
+          "ref": "Years 542–543 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 543 AH"
+        }
+      ]
+    },
+    {
+      "event": "lisbon-taken",
+      "era": "islam-crusades",
+      "title": "Lisbon is lost",
+      "summary": "Crusaders on their way east help the king of Portugal take Lisbon after a siege of four months. In the same year the Almohads capture Marrakesh from the Almoravids."
+    },
+    {
+      "event": "battle-of-hattin",
+      "era": "islam-crusades",
+      "title": "Victory at Hattin",
+      "summary": "Saladin cuts the Frankish army off from water in the July heat and destroys it. He spares King Guy but has Reynald of Châtillon, who had attacked caravans in time of truce, put to death, along with the captured Templars and Hospitallers.",
+      "sources": [
+        {
+          "work": "imad-al-din",
+          "ref": "The battle of Hattin"
+        },
+        {
+          "work": "baha-al-din",
+          "ref": "Year 583 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 583 AH"
+        }
+      ]
+    },
+    {
+      "event": "saladin-takes-jerusalem",
+      "era": "islam-crusades",
+      "title": "Saladin recovers Jerusalem",
+      "summary": "After 88 years the city returns to Muslim rule, by tradition on the anniversary of the Night Journey. Saladin accepts a ransom for the people, though thousands who cannot pay are enslaved. The al-Aqsa Mosque is purified and Friday prayer is held again.",
+      "sources": [
+        {
+          "work": "imad-al-din",
+          "ref": "The capture of Jerusalem"
+        },
+        {
+          "work": "baha-al-din",
+          "ref": "Year 583 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 583 AH"
+        }
+      ],
+      "note": "Muslim writers contrasted this with the killings of 1099. Ibn al-Athir says that Saladin first meant to take the city by force and was persuaded to accept terms."
+    },
+    {
+      "event": "third-crusade",
+      "era": "islam-crusades",
+      "title": "Saladin faces the kings of the West",
+      "summary": "Saladin holds together a tired army for three years. He loses Acre and the coast but keeps Jerusalem.",
+      "sources": [
+        {
+          "work": "baha-al-din",
+          "ref": "Years 585–588 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Years 585–588 AH"
+        }
+      ]
+    },
+    {
+      "event": "siege-of-acre-1191",
+      "era": "islam-crusades",
+      "title": "Acre is lost",
+      "summary": "The garrison surrenders after nearly two years. Richard has about 2,700 of the prisoners killed when the exchange is delayed, and Saladin has Frankish captives killed in return.",
+      "sources": [
+        {
+          "work": "baha-al-din",
+          "ref": "Years 585–587 AH"
+        }
+      ]
+    },
+    {
+      "event": "battle-of-arsuf",
+      "era": "islam-crusades",
+      "sources": [
+        {
+          "work": "baha-al-din",
+          "ref": "Year 587 AH"
+        }
+      ]
+    },
+    {
+      "event": "treaty-of-jaffa-1192",
+      "era": "islam-crusades",
+      "title": "Saladin and Richard agree a truce",
+      "summary": "Al-Adil, Saladin's brother, leads the talks. Jerusalem stays Muslim, the Franks keep the coast from Tyre to Jaffa, and pilgrims of both faiths may travel freely.",
+      "sources": [
+        {
+          "work": "baha-al-din",
+          "ref": "Year 588 AH"
+        }
+      ],
+      "note": "Baha al-Din, who was there, says that Saladin accepted the peace unwillingly because his men were worn out."
+    },
+    {
+      "event": "las-navas-de-tolosa",
+      "era": "islam-crusades",
+      "title": "The defeat at al-Iqab",
+      "summary": "The Almohad caliph al-Nasir loses to the kings of Castile, Aragon and Navarre. Within forty years Córdoba and Seville are lost, and only Granada remains.",
+      "sources": [
+        {
+          "work": "al-marrakushi",
+          "ref": "The reign of al-Nasir"
+        }
+      ],
+      "note": "Muslim historians call the battle al-Iqab."
+    },
+    {
+      "event": "fifth-crusade",
+      "era": "islam-crusades",
+      "title": "The Franks attack Egypt",
+      "summary": "The Franks take Damietta. Sultan al-Kamil offers to give up Jerusalem in exchange, and is refused. His forces trap the invaders in the Nile flood, and he lets them leave.",
+      "sources": [
+        {
+          "work": "ibn-al-athir",
+          "ref": "Years 614–618 AH"
+        },
+        {
+          "work": "ibn-wasil",
+          "ref": "Years 615–618 AH"
+        }
+      ]
+    },
+    {
+      "event": "francis-meets-al-kamil",
+      "era": "islam-crusades",
+      "summary": "During the siege of Damietta Francis of Assisi crosses the lines to preach to Sultan al-Kamil, who listens with courtesy and sends him back unharmed.",
+      "note": "No Muslim historian of the time clearly mentions the visit. An inscription on the tomb of the Egyptian Sufi al-Farisi may refer to it."
+    },
+    {
+      "event": "sixth-crusade-regains-jerusalem",
+      "era": "islam-crusades",
+      "title": "Al-Kamil hands Jerusalem to Frederick II",
+      "summary": "Al-Kamil, at odds with his family, gives up the city by treaty but keeps the Haram al-Sharif in Muslim hands. There is anger and public mourning in Damascus.",
+      "sources": [
+        {
+          "work": "ibn-wasil",
+          "ref": "Year 626 AH"
+        },
+        {
+          "work": "ibn-al-athir",
+          "ref": "Year 626 AH"
+        }
+      ]
+    },
+    {
+      "event": "jerusalem-lost-1244",
+      "era": "islam-crusades",
+      "title": "Jerusalem returns to Muslim rule",
+      "summary": "Khwarazmian horsemen allied to Egypt sack the city. Near Gaza the Egyptian army defeats the Franks, who are fighting beside the Muslim rulers of Damascus and Homs.",
+      "sources": [
+        {
+          "work": "ibn-wasil",
+          "ref": "Year 642 AH"
+        }
+      ]
+    },
+    {
+      "event": "seventh-crusade",
+      "era": "islam-crusades",
+      "title": "Louis IX is captured in Egypt",
+      "summary": "The Franks take Damietta as Sultan al-Salih lies dying. His widow Shajar al-Durr hides his death until his heir arrives. The Bahri Mamluks win at al-Mansura, capture the French king, and soon take power themselves.",
+      "sources": [
+        {
+          "work": "ibn-wasil",
+          "ref": "Years 647–648 AH"
+        }
+      ]
+    },
+    {
+      "event": "baybars-takes-antioch",
+      "era": "islam-crusades",
+      "title": "Baybars takes Antioch",
+      "summary": "The sultan storms the city, and its people are killed or enslaved. His secretary Ibn Abd al-Zahir preserves the taunting letter sent to its prince.",
+      "sources": [
+        {
+          "work": "ibn-abd-al-zahir",
+          "ref": "The conquest of Antioch"
+        }
+      ]
+    },
+    {
+      "event": "fall-of-tripoli",
+      "era": "islam-crusades",
+      "title": "Qalawun takes Tripoli",
+      "summary": "Sultan Qalawun captures the city after a month and has it rebuilt a little inland. The historian Abu'l-Fida was there as a young man.",
+      "sources": [
+        {
+          "work": "abu-l-fida",
+          "ref": "Year 688 AH"
+        }
+      ]
+    },
+    {
+      "event": "fall-of-acre",
+      "era": "islam-crusades",
+      "title": "Al-Ashraf Khalil takes Acre",
+      "summary": "The young sultan ends almost two centuries of Frankish rule on the coast. Abu'l-Fida, who helped bring a great siege engine from Krak des Chevaliers, describes the siege.",
+      "sources": [
+        {
+          "work": "abu-l-fida",
+          "ref": "Year 690 AH"
+        }
+      ]
+    },
+    {
+      "event": "battle-of-nicopolis",
+      "era": "islam-sultanates",
+      "summary": "Sultan Bayezid I defeats a large army of French, Burgundian and Hungarian crusaders. The Ottomans become the leading power in the Balkans.",
+      "sources": [
+        {
+          "work": "ottoman-chronicles",
+          "ref": "The reign of Bayezid I"
+        }
+      ]
+    },
+    {
+      "event": "battle-of-varna",
+      "era": "islam-sultanates",
+      "summary": "Murad II comes back from retirement to defeat the Hungarian and Polish crusaders. Constantinople is left almost without help.",
+      "sources": [
+        {
+          "work": "ottoman-chronicles",
+          "ref": "The reign of Murad II"
+        }
+      ]
+    },
+    {
+      "event": "great-siege-of-malta",
+      "era": "islam-empires",
+      "title": "The Ottomans fail at Malta",
+      "summary": "Suleiman's army lands to drive out the Hospitallers but withdraws after nearly four months. The corsair admiral Turgut Reis is killed.",
+      "sources": [
+        {
+          "work": "ottoman-chronicles",
+          "ref": "The reign of Suleiman I"
+        }
+      ]
+    },
+    {
+      "event": "battle-of-lepanto",
+      "era": "islam-empires",
+      "summary": "The Ottoman fleet is destroyed by an alliance of Catholic states. It is rebuilt within a year, and Venice gives up Cyprus.",
+      "sources": [
+        {
+          "work": "ottoman-chronicles",
+          "ref": "The reign of Selim II"
+        }
+      ]
+    },
+    {
+      "event": "john-paul-ii-in-athens-and-damascus",
+      "era": "islam-modern",
+      "title": "A pope visits the Great Mosque of Damascus",
+      "summary": "John Paul II is welcomed to the Umayyad Mosque by the grand mufti of Syria. He is the first pope known to have entered a mosque."
+    },
+    {
+      "event": "human-fraternity",
+      "era": "islam-modern",
+      "title": "The imam of al-Azhar and the pope sign a joint document",
+      "summary": "In Abu Dhabi Ahmad al-Tayyeb, grand imam of al-Azhar, and Pope Francis call for an end to violence in the name of religion."
+    },
+    {
+      "event": "francis-in-iraq",
+      "era": "islam-modern",
+      "title": "Ayatollah al-Sistani receives the pope",
+      "summary": "Grand Ayatollah Ali al-Sistani, the most senior Shia scholar in Iraq, meets Pope Francis at his home in Najaf and says that Christians should live in peace and security."
+    },
+    {
+      "event": "nalanda-destroyed",
+      "era": "islam-crusades",
+      "title": "Bakhtiyar Khalji conquers Bihar",
+      "summary": "The commander Bakhtiyar Khalji wins Bihar and then Bengal for the Ghurids and sacks a walled monastery on the way. Muslim rule and Sufi teachers follow in Bengal, which later becomes one of the largest Muslim regions of the world.",
+      "sources": [
+        {
+          "work": "tabaqat-i-nasiri",
+          "ref": "Section 20"
+        }
+      ],
+      "note": "The Persian historian Juzjani says that the soldiers took the monastery for a fortress and learned only afterwards that it was a place of study. How far the raids alone ended Buddhism in India is debated."
+    },
+    {
+      "event": "bamiyan-destroyed",
+      "era": "islam-modern",
+      "summary": "The Taliban blow up the two giant Buddhas, which had stood through more than a thousand years of Muslim rule. Muslim governments, including Pakistan and Saudi Arabia, joined the protests against it."
+    },
+    {
+      "event": "rohingya-expulsion",
+      "era": "islam-modern",
+      "title": "The Rohingya are driven from Myanmar",
+      "summary": "Myanmar's army drives more than 700,000 Rohingya, a Muslim people of Rakhine State, into Bangladesh. The Gambia, backed by the Organisation of Islamic Cooperation, brings a case of genocide to the International Court of Justice in 2019."
+    }
+  ],
+  "people": [
+    {
+      "person": "zheng-he",
+      "group": "islam-travellers",
+      "summary": "Muslim admiral of Ming China, son and grandson of men who had made the pilgrimage to Mecca."
+    }
+  ],
+  "journeys": []
+}

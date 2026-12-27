@@ -5,7 +5,8 @@
     "group": "patriarchs-and-exodus",
     "sequence": 10,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Called by God to leave his homeland for Canaan, and honoured as the father of God's people."
   },
@@ -15,7 +16,8 @@
     "group": "patriarchs-and-exodus",
     "sequence": 20,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Abraham's grandson, renamed Israel, whose twelve sons gave their names to the tribes."
   },
@@ -25,7 +27,8 @@
     "group": "patriarchs-and-exodus",
     "sequence": 30,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Sold into Egypt by his brothers, where he rose to govern the land."
   },
@@ -35,7 +38,8 @@
     "group": "patriarchs-and-exodus",
     "sequence": 40,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Led Israel out of Egypt and received the Law at Mount Sinai."
   },
@@ -45,7 +49,8 @@
     "group": "patriarchs-and-exodus",
     "sequence": 50,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Moses' successor, who led Israel into Canaan."
   },
@@ -55,7 +60,8 @@
     "group": "judges-kings-and-prophets",
     "sequence": 60,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "A Moabite widow who followed her mother-in-law to Bethlehem and became David's great-grandmother."
   },
@@ -65,7 +71,8 @@
     "group": "judges-kings-and-prophets",
     "sequence": 70,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Shepherd, fugitive and then king, who made Jerusalem his capital."
   },
@@ -75,7 +82,8 @@
     "group": "judges-kings-and-prophets",
     "sequence": 80,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Prophet in the northern kingdom who opposed the worship of Baal."
   },
@@ -85,7 +93,8 @@
     "group": "judges-kings-and-prophets",
     "sequence": 90,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Elijah's disciple and successor."
   },
@@ -95,7 +104,8 @@
     "group": "judges-kings-and-prophets",
     "sequence": 100,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "The prophet sent to Nineveh who first fled the other way."
   },
@@ -105,7 +115,8 @@
     "group": "exile-and-return",
     "sequence": 110,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Prophet who lived through the fall of Jerusalem and was taken to Egypt."
   },
@@ -115,7 +126,8 @@
     "group": "exile-and-return",
     "sequence": 120,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Priest and prophet among the exiles in Babylonia."
   },
@@ -125,7 +137,8 @@
     "group": "exile-and-return",
     "sequence": 130,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "A young exile who served at the courts of Babylon and Persia."
   },
@@ -135,7 +148,8 @@
     "group": "exile-and-return",
     "sequence": 140,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Priest and scribe who led a group home from Babylon and taught the Law."
   },
@@ -145,7 +159,8 @@
     "group": "exile-and-return",
     "sequence": 150,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "judaism"
     ],
     "summary": "Cupbearer to the Persian king who rebuilt Jerusalem's walls."
   },
@@ -435,7 +450,8 @@
     "group": "china-rulers",
     "sequence": 1100,
     "traditions": [
-      "china"
+      "china",
+      "islam"
     ],
     "summary": "Muslim-born admiral of the Ming treasure fleets, who honoured several faiths on his voyages."
   },
@@ -1283,6 +1299,827 @@
     "traditions": [
       "buddhism"
     ]
+  },
+  {
+    "id": "hagar",
+    "name": "Hagar",
+    "group": "islam-prophets",
+    "sequence": 2010,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Mother of Ishmael. Her search for water is re-enacted by every pilgrim who walks between Safa and Marwa in Mecca."
+  },
+  {
+    "id": "muhammad",
+    "name": "Muhammad",
+    "group": "islam-companions",
+    "sequence": 2020,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The Prophet of Islam, whom Muslims believe received the Qur'an and completed the message of earlier prophets."
+  },
+  {
+    "id": "abu-bakr",
+    "name": "Abu Bakr",
+    "group": "islam-companions",
+    "sequence": 2030,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Muhammad's close friend, father of Aisha and the first caliph."
+  },
+  {
+    "id": "jafar-ibn-abi-talib",
+    "name": "Ja'far ibn Abi Talib",
+    "group": "islam-companions",
+    "sequence": 2040,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Ali's brother, who spoke for the Muslims before the king of Aksum."
+  },
+  {
+    "id": "bilal",
+    "name": "Bilal",
+    "group": "islam-companions",
+    "sequence": 2050,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "A freed Abyssinian slave with a famous voice, the first to call Muslims to prayer."
+  },
+  {
+    "id": "umar",
+    "name": "Umar ibn al-Khattab",
+    "group": "islam-companions",
+    "sequence": 2060,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Second caliph, under whom Muslim rule spread over Syria, Egypt and Iraq."
+  },
+  {
+    "id": "khalid-ibn-al-walid",
+    "name": "Khalid ibn al-Walid",
+    "group": "islam-rulers",
+    "sequence": 2070,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The general called the Sword of God, who first fought against Muhammad and then for him."
+  },
+  {
+    "id": "amr-ibn-al-as",
+    "name": "Amr ibn al-As",
+    "group": "islam-rulers",
+    "sequence": 2080,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Conqueror and governor of Egypt."
+  },
+  {
+    "id": "aisha",
+    "name": "Aisha",
+    "group": "islam-companions",
+    "sequence": 2090,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Muhammad's wife, daughter of Abu Bakr and a leading source of hadith."
+  },
+  {
+    "id": "ali",
+    "name": "Ali ibn Abi Talib",
+    "group": "islam-family",
+    "sequence": 2100,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Muhammad's cousin and son-in-law, the fourth caliph and, for Shia, the first imam."
+  },
+  {
+    "id": "husayn",
+    "name": "Husayn ibn Ali",
+    "group": "islam-family",
+    "sequence": 2110,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Muhammad's grandson and the third Shia imam, killed at Karbala."
+  },
+  {
+    "id": "zaynab",
+    "name": "Zaynab bint Ali",
+    "group": "islam-family",
+    "sequence": 2120,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Husayn's sister, who led the survivors of Karbala and spoke out before Yazid."
+  },
+  {
+    "id": "abu-ayyub",
+    "name": "Abu Ayyub al-Ansari",
+    "group": "islam-companions",
+    "sequence": 2130,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The man of Medina in whose house Muhammad stayed after the Hijra."
+  },
+  {
+    "id": "uqba-ibn-nafi",
+    "name": "Uqba ibn Nafi",
+    "group": "islam-rulers",
+    "sequence": 2140,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Founder of Kairouan and leader of raids across North Africa."
+  },
+  {
+    "id": "tariq-ibn-ziyad",
+    "name": "Tariq ibn Ziyad",
+    "group": "islam-rulers",
+    "sequence": 2150,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The commander, probably a Berber, whose name lives on in Gibraltar, \"Tariq's mountain\"."
+  },
+  {
+    "id": "abd-al-rahman-i",
+    "name": "Abd al-Rahman I",
+    "group": "islam-rulers",
+    "sequence": 2160,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The Umayyad prince who fled Syria and founded a new state in Spain."
+  },
+  {
+    "id": "idris-i",
+    "name": "Idris I",
+    "group": "islam-rulers",
+    "sequence": 2170,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "A descendant of Ali and founder of the first Muslim dynasty of Morocco."
+  },
+  {
+    "id": "al-shafii-person",
+    "name": "Al-Shafi'i",
+    "group": "islam-scholars",
+    "sequence": 2180,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The jurist who set out the sources of Islamic law."
+  },
+  {
+    "id": "ali-al-rida",
+    "name": "Ali al-Rida",
+    "group": "islam-family",
+    "sequence": 2190,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The eighth Twelver Shia imam. His tomb gave the city of Mashhad its name."
+  },
+  {
+    "id": "al-bukhari-person",
+    "name": "Al-Bukhari",
+    "group": "islam-scholars",
+    "sequence": 2200,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Collector of the hadith book that Sunnis trust most."
+  },
+  {
+    "id": "ibn-fadlan-person",
+    "name": "Ibn Fadlan",
+    "group": "islam-travellers",
+    "sequence": 2210,
+    "traditions": [
+      "islam",
+      "norse"
+    ],
+    "summary": "The caliph's envoy to the Volga, whose report is a rare view of early Russia."
+  },
+  {
+    "id": "nasir-khusraw",
+    "name": "Nasir Khusraw",
+    "group": "islam-travellers",
+    "sequence": 2220,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Persian poet and Ismaili teacher who described Jerusalem before the Crusades."
+  },
+  {
+    "id": "al-ghazali",
+    "name": "Al-Ghazali",
+    "group": "islam-scholars",
+    "sequence": 2230,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Theologian and Sufi, among the most influential of all Muslim thinkers."
+  },
+  {
+    "id": "ibn-tumart",
+    "name": "Ibn Tumart",
+    "group": "islam-rulers",
+    "sequence": 2240,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Berber reformer whose followers founded the Almohad empire."
+  },
+  {
+    "id": "nur-al-din",
+    "name": "Nur al-Din",
+    "group": "islam-rulers",
+    "sequence": 2250,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Zengid ruler who united Muslim Syria and first planned the recovery of Jerusalem."
+  },
+  {
+    "id": "saladin",
+    "name": "Saladin (Salah al-Din)",
+    "group": "islam-rulers",
+    "sequence": 2260,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Kurdish founder of the Ayyubid dynasty, who retook Jerusalem in 1187. Muslims and Christians both praised his generosity."
+  },
+  {
+    "id": "ibn-jubayr",
+    "name": "Ibn Jubayr",
+    "group": "islam-travellers",
+    "sequence": 2270,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "A secretary from Granada whose diary describes the Holy Land under the crusaders."
+  },
+  {
+    "id": "ibn-arabi",
+    "name": "Ibn Arabi",
+    "group": "islam-scholars",
+    "sequence": 2280,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Sufi thinker from Spain, called the Greatest Master."
+  },
+  {
+    "id": "muin-al-din-chishti",
+    "name": "Mu'in al-Din Chishti",
+    "group": "islam-scholars",
+    "sequence": 2290,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "The saint of Ajmer, known as the Helper of the Poor."
+  },
+  {
+    "id": "rumi",
+    "name": "Rumi",
+    "group": "islam-scholars",
+    "sequence": 2300,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Persian poet and founder figure of the Mevlevi dervishes."
+  },
+  {
+    "id": "baybars",
+    "name": "Baybars",
+    "group": "islam-rulers",
+    "sequence": 2310,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "A Kipchak Turk sold as a slave, who became sultan and broke the power of the crusader states."
+  },
+  {
+    "id": "mansa-musa",
+    "name": "Mansa Musa",
+    "group": "islam-rulers",
+    "sequence": 2320,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "King of Mali, remembered for his wealth in gold and his pilgrimage."
+  },
+  {
+    "id": "ibn-battuta",
+    "name": "Ibn Battuta",
+    "group": "islam-travellers",
+    "sequence": 2330,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Moroccan lawyer who saw more of the Muslim world than anyone else known in his time."
+  },
+  {
+    "id": "ibn-khaldun-person",
+    "name": "Ibn Khaldun",
+    "group": "islam-scholars",
+    "sequence": 2340,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Historian and judge from Tunis, author of the Muqaddimah."
+  },
+  {
+    "id": "babur",
+    "name": "Babur",
+    "group": "islam-rulers",
+    "sequence": 2350,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Descendant of Timur and Genghis Khan, poet, and founder of the Mughal Empire."
+  },
+  {
+    "id": "usman-dan-fodio",
+    "name": "Usman dan Fodio",
+    "group": "islam-modern-figures",
+    "sequence": 2360,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Fulani scholar and reformer, founder of the Sokoto Caliphate."
+  },
+  {
+    "id": "abd-al-qadir",
+    "name": "Emir Abd al-Qadir",
+    "group": "islam-modern-figures",
+    "sequence": 2370,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Sufi and leader of Algerian resistance to France."
+  },
+  {
+    "id": "al-afghani",
+    "name": "Jamal al-Din al-Afghani",
+    "group": "islam-modern-figures",
+    "sequence": 2380,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "Restless campaigner for Muslim unity against European empires."
+  },
+  {
+    "id": "malcolm-x-person",
+    "name": "Malcolm X (el-Hajj Malik el-Shabazz)",
+    "group": "islam-modern-figures",
+    "sequence": 2390,
+    "traditions": [
+      "islam"
+    ],
+    "summary": "African American leader whose pilgrimage led him to Sunni Islam and away from judging people by race."
+  },
+  {
+    "id": "heracles",
+    "name": "Heracles",
+    "group": "greek-heroes",
+    "sequence": 10,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "The strongest of the heroes, son of Zeus and a mortal mother, worshipped across Greece as both hero and god."
+  },
+  {
+    "id": "jason",
+    "name": "Jason",
+    "group": "greek-heroes",
+    "sequence": 20,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Leader of the Argonauts, who sailed to Colchis for the Golden Fleece."
+  },
+  {
+    "id": "odysseus",
+    "name": "Odysseus",
+    "group": "greek-heroes",
+    "sequence": 30,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "King of Ithaca, whose ten-year voyage home from Troy is told in the Odyssey."
+  },
+  {
+    "id": "pythagoras",
+    "name": "Pythagoras",
+    "group": "greek-people",
+    "sequence": 40,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Philosopher of Samos who founded a religious community in southern Italy."
+  },
+  {
+    "id": "herodotus",
+    "name": "Herodotus",
+    "group": "greek-people",
+    "sequence": 50,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Historian who questioned priests in Greece, Egypt and Phoenicia about their gods."
+  },
+  {
+    "id": "alexander",
+    "name": "Alexander the Great",
+    "group": "greek-people",
+    "sequence": 60,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "King of Macedon who honoured Greek and foreign gods on his way across Asia, and was worshipped as a god himself."
+  },
+  {
+    "id": "apollonius-of-tyana",
+    "name": "Apollonius of Tyana",
+    "group": "greek-people",
+    "sequence": 70,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Wandering philosopher and reputed miracle worker of the first century AD."
+  },
+  {
+    "id": "aelius-aristides",
+    "name": "Aelius Aristides",
+    "group": "greek-people",
+    "sequence": 80,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Orator who recorded the dreams in which Asclepius treated his long illness."
+  },
+  {
+    "id": "pausanias-the-traveller",
+    "name": "Pausanias",
+    "group": "greek-people",
+    "sequence": 90,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Author of the only surviving guide to the sanctuaries of ancient Greece."
+  },
+  {
+    "id": "julian-the-apostate",
+    "name": "Julian",
+    "group": "greek-people",
+    "sequence": 100,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "The last pagan emperor of Rome, who tried to restore the old gods."
+  },
+  {
+    "id": "damascius",
+    "name": "Damascius",
+    "group": "greek-people",
+    "sequence": 110,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Last head of the philosophers’ school at Athens."
+  },
+  {
+    "id": "plethon",
+    "name": "Gemistos Plethon",
+    "group": "greek-people",
+    "sequence": 120,
+    "traditions": [
+      "greek"
+    ],
+    "summary": "Byzantine philosopher who secretly hoped to bring back the gods of Greece."
+  },
+  {
+    "id": "olaf-tryggvason",
+    "name": "Olaf Tryggvason",
+    "group": "norse-kings",
+    "sequence": 20,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Viking leader baptised abroad, who as king of Norway forced his people to convert."
+  },
+  {
+    "id": "olaf-haraldsson",
+    "name": "Olaf Haraldsson (St Olaf)",
+    "group": "norse-kings",
+    "sequence": 30,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "King of Norway who finished its conversion and became its patron saint."
+  },
+  {
+    "id": "harald-hardrada",
+    "name": "Harald Hardrada",
+    "group": "norse-kings",
+    "sequence": 40,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Half-brother of St Olaf who served the emperor in Constantinople and visited Jerusalem before he ruled Norway."
+  },
+  {
+    "id": "egil-skallagrimsson",
+    "name": "Egil Skallagrimsson",
+    "group": "norse-icelanders",
+    "sequence": 50,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Icelandic warrior, poet and follower of Odin."
+  },
+  {
+    "id": "erik-the-red",
+    "name": "Erik the Red",
+    "group": "norse-icelanders",
+    "sequence": 60,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Outlaw who led the settlement of Greenland and kept to the old gods."
+  },
+  {
+    "id": "leif-erikson",
+    "name": "Leif Erikson",
+    "group": "norse-icelanders",
+    "sequence": 70,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Son of Erik the Red, said to have brought Christianity to Greenland, and an early visitor to North America."
+  },
+  {
+    "id": "gudrid-thorbjarnardottir",
+    "name": "Gudrid Thorbjarnardottir",
+    "group": "norse-icelanders",
+    "sequence": 80,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Traveller to Greenland, North America and Rome, whose life spans the change from pagan to Christian."
+  },
+  {
+    "id": "snorri-sturluson",
+    "name": "Snorri Sturluson",
+    "group": "norse-icelanders",
+    "sequence": 90,
+    "traditions": [
+      "norse"
+    ],
+    "summary": "Icelandic chieftain and historian who preserved the Norse myths."
+  },
+  {
+    "id": "hillel",
+    "name": "Hillel",
+    "group": "judaism-sages",
+    "summary": "Teacher from Babylonia whose school shaped rabbinic Judaism.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5010
+  },
+  {
+    "id": "yohanan-ben-zakkai",
+    "name": "Yohanan ben Zakkai",
+    "group": "judaism-sages",
+    "summary": "Sage who gathered the scholars at Yavne after the Temple was destroyed.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5020
+  },
+  {
+    "id": "josephus",
+    "name": "Josephus",
+    "group": "judaism-sages",
+    "summary": "Priest, rebel commander and then historian, whose books are the main record of the revolt against Rome.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5030
+  },
+  {
+    "id": "rabbi-akiva",
+    "name": "Rabbi Akiva",
+    "group": "judaism-sages",
+    "summary": "One of the greatest of the early rabbis, put to death by Rome.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5040
+  },
+  {
+    "id": "judah-the-prince",
+    "name": "Judah the Prince",
+    "group": "judaism-sages",
+    "summary": "Leader of the Jews of Galilee who compiled the Mishnah.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5050
+  },
+  {
+    "id": "rav",
+    "name": "Rav (Abba Arikha)",
+    "group": "judaism-sages",
+    "summary": "Student of Judah the Prince who brought the Mishnah to Babylonia.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5060
+  },
+  {
+    "id": "saadia",
+    "name": "Saadia Gaon",
+    "group": "judaism-medieval",
+    "summary": "Philosopher and head of the academy of Sura, born in Egypt.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5070
+  },
+  {
+    "id": "rashi",
+    "name": "Rashi",
+    "group": "judaism-medieval",
+    "summary": "Rabbi of Troyes and the best-known commentator on the Bible and Talmud.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5080
+  },
+  {
+    "id": "judah-halevi",
+    "name": "Judah Halevi",
+    "group": "judaism-medieval",
+    "summary": "Poet and philosopher who left Spain for the Land of Israel.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5090
+  },
+  {
+    "id": "maimonides",
+    "name": "Maimonides",
+    "group": "judaism-medieval",
+    "summary": "Moses ben Maimon, the leading Jewish legal scholar and philosopher of the Middle Ages.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5100
+  },
+  {
+    "id": "benjamin-of-tudela",
+    "name": "Benjamin of Tudela",
+    "group": "judaism-medieval",
+    "summary": "Traveller who recorded Jewish communities from Spain to Iraq.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5110
+  },
+  {
+    "id": "nahmanides",
+    "name": "Nahmanides",
+    "group": "judaism-medieval",
+    "summary": "Rabbi of Girona, mystic and Bible commentator, who ended his life in the Land of Israel.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5120
+  },
+  {
+    "id": "isaac-abravanel",
+    "name": "Isaac Abravanel",
+    "group": "judaism-early-modern",
+    "summary": "Statesman and Bible commentator who left Spain with the exiles of 1492.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5130
+  },
+  {
+    "id": "gracia-nasi",
+    "name": "Gracia Nasi",
+    "group": "judaism-early-modern",
+    "summary": "Banker who helped converts escape the Inquisition and supported Jewish life in the Ottoman Empire.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5140
+  },
+  {
+    "id": "joseph-karo",
+    "name": "Joseph Karo",
+    "group": "judaism-early-modern",
+    "summary": "Author of the Shulchan Aruch, the standard code of Jewish law.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5150
+  },
+  {
+    "id": "isaac-luria",
+    "name": "Isaac Luria",
+    "group": "judaism-early-modern",
+    "summary": "Kabbalist known as the Ari, the Lion, whose ideas changed Jewish mysticism.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5160
+  },
+  {
+    "id": "menasseh-ben-israel",
+    "name": "Menasseh ben Israel",
+    "group": "judaism-early-modern",
+    "summary": "Rabbi and printer of Amsterdam who asked England to readmit the Jews.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5170
+  },
+  {
+    "id": "sabbatai-zevi",
+    "name": "Sabbatai Zevi",
+    "group": "judaism-early-modern",
+    "summary": "Claimed as the Messiah in 1665, he converted to Islam a year later.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5180
+  },
+  {
+    "id": "israel-baal-shem-tov",
+    "name": "Baal Shem Tov",
+    "group": "judaism-early-modern",
+    "summary": "Israel ben Eliezer, the healer and teacher from whom Hasidism grew.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5190
+  },
+  {
+    "id": "moses-mendelssohn",
+    "name": "Moses Mendelssohn",
+    "group": "judaism-modern",
+    "summary": "Philosopher of Berlin who opened the way for the Jewish Enlightenment.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5200
+  },
+  {
+    "id": "henrietta-szold",
+    "name": "Henrietta Szold",
+    "group": "judaism-modern",
+    "summary": "Founder of the women's organisation Hadassah, who helped to bring young people out of Nazi Germany.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5210
+  },
+  {
+    "id": "anne-frank",
+    "name": "Anne Frank",
+    "group": "judaism-modern",
+    "summary": "German Jewish girl whose diary of life in hiding is read around the world.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5220
+  },
+  {
+    "id": "menachem-mendel-schneerson",
+    "name": "Menachem Mendel Schneerson",
+    "group": "judaism-modern",
+    "summary": "The Lubavitcher Rebbe, who made Chabad a worldwide movement.",
+    "traditions": [
+      "judaism"
+    ],
+    "sequence": 5230
   },
   {
     "id": "jumong",

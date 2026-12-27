@@ -120,6 +120,101 @@
     "tradition": "buddhism"
   },
   {
+    "id": "islam-prophets",
+    "name": "Before Muhammad",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-companions",
+    "name": "Muhammad and his companions",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-family",
+    "name": "The Prophet's family and the Shia imams",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-rulers",
+    "name": "Rulers and commanders",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-scholars",
+    "name": "Scholars and mystics",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-travellers",
+    "name": "Travellers",
+    "tradition": "islam"
+  },
+  {
+    "id": "islam-modern-figures",
+    "name": "Modern figures",
+    "tradition": "islam"
+  },
+  {
+    "id": "greek-heroes",
+    "name": "Heroes of legend",
+    "tradition": "greek"
+  },
+  {
+    "id": "greek-people",
+    "name": "Philosophers, travellers and rulers",
+    "tradition": "greek"
+  },
+  {
+    "id": "norse-kings",
+    "name": "Kings and warriors",
+    "tradition": "norse"
+  },
+  {
+    "id": "norse-icelanders",
+    "name": "Icelanders and Greenlanders",
+    "tradition": "norse"
+  },
+  {
+    "id": "norse-observers",
+    "name": "Outside observers",
+    "tradition": "norse"
+  },
+  {
+    "id": "judaism-patriarchs-and-exodus",
+    "name": "Patriarchs and the Exodus",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-judges-kings-and-prophets",
+    "name": "Judges, kings and prophets",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-exile-and-return",
+    "name": "Exile and return",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-sages",
+    "name": "Sages and rabbis",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-medieval",
+    "name": "Medieval teachers and travellers",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-early-modern",
+    "name": "From the expulsion to Hasidism",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-modern",
+    "name": "Modern lives",
+    "tradition": "judaism"
+  },
+  {
     "id": "korea-founders",
     "name": "Founders and legends",
     "tradition": "korea"

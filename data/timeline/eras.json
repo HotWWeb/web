@@ -200,6 +200,211 @@
     "name": "Revival, loss and the wider world"
   },
   {
+    "id": "islam-prophets",
+    "tradition": "islam",
+    "name": "Prophets before Muhammad"
+  },
+  {
+    "id": "islam-muhammad",
+    "tradition": "islam",
+    "name": "The life of Muhammad"
+  },
+  {
+    "id": "islam-first-caliphs",
+    "tradition": "islam",
+    "name": "The first caliphs"
+  },
+  {
+    "id": "islam-umayyads",
+    "tradition": "islam",
+    "name": "The Umayyad caliphate"
+  },
+  {
+    "id": "islam-abbasids",
+    "tradition": "islam",
+    "name": "The Abbasids and their rivals"
+  },
+  {
+    "id": "islam-crusades",
+    "tradition": "islam",
+    "name": "The age of the Crusades and the Mongols"
+  },
+  {
+    "id": "islam-sultanates",
+    "tradition": "islam",
+    "name": "Sultanates and new lands"
+  },
+  {
+    "id": "islam-empires",
+    "tradition": "islam",
+    "name": "Ottomans, Safavids and Mughals"
+  },
+  {
+    "id": "islam-colonial",
+    "tradition": "islam",
+    "name": "Reform and colonial rule"
+  },
+  {
+    "id": "islam-modern",
+    "tradition": "islam",
+    "name": "Islam in the modern world"
+  },
+  {
+    "id": "greek-myths",
+    "tradition": "greek",
+    "name": "Myths of gods and heroes"
+  },
+  {
+    "id": "greek-bronze-age",
+    "tradition": "greek",
+    "name": "Minoans and Mycenaeans"
+  },
+  {
+    "id": "greek-archaic-early",
+    "tradition": "greek",
+    "name": "Early sanctuaries, Homer and Hesiod"
+  },
+  {
+    "id": "greek-classical",
+    "tradition": "greek",
+    "name": "The classical city-states"
+  },
+  {
+    "id": "greek-hellenistic",
+    "tradition": "greek",
+    "name": "The Hellenistic kingdoms"
+  },
+  {
+    "id": "greek-roman",
+    "tradition": "greek",
+    "name": "Under Rome"
+  },
+  {
+    "id": "greek-decline",
+    "tradition": "greek",
+    "name": "Christian empire and closing temples"
+  },
+  {
+    "id": "greek-afterlife",
+    "tradition": "greek",
+    "name": "Afterlife and revival"
+  },
+  {
+    "id": "norse-myths",
+    "tradition": "norse",
+    "name": "Myths of gods and heroes"
+  },
+  {
+    "id": "norse-early",
+    "tradition": "norse",
+    "name": "Bronze and Iron Age beginnings"
+  },
+  {
+    "id": "norse-migration",
+    "tradition": "norse",
+    "name": "Migration and Vendel periods"
+  },
+  {
+    "id": "norse-viking",
+    "tradition": "norse",
+    "name": "The Viking Age"
+  },
+  {
+    "id": "norse-conversion",
+    "tradition": "norse",
+    "name": "Conversion to Christianity"
+  },
+  {
+    "id": "norse-afterlife",
+    "tradition": "norse",
+    "name": "Afterlife and revival"
+  },
+  {
+    "id": "judaism-beginnings",
+    "tradition": "judaism",
+    "name": "Creation and the first generations"
+  },
+  {
+    "id": "judaism-patriarchs",
+    "tradition": "judaism",
+    "name": "The patriarchs and matriarchs"
+  },
+  {
+    "id": "judaism-exodus",
+    "tradition": "judaism",
+    "name": "The Exodus and Sinai"
+  },
+  {
+    "id": "judaism-judges",
+    "tradition": "judaism",
+    "name": "Settlement and the judges"
+  },
+  {
+    "id": "judaism-united-kingdom",
+    "tradition": "judaism",
+    "name": "The united kingdom"
+  },
+  {
+    "id": "judaism-two-kingdoms",
+    "tradition": "judaism",
+    "name": "Israel and Judah"
+  },
+  {
+    "id": "judaism-exile",
+    "tradition": "judaism",
+    "name": "Exile in Babylon"
+  },
+  {
+    "id": "judaism-return",
+    "tradition": "judaism",
+    "name": "Return and the Second Temple"
+  },
+  {
+    "id": "judaism-hasmoneans",
+    "tradition": "judaism",
+    "name": "Greek rule and the Hasmoneans"
+  },
+  {
+    "id": "judaism-rome",
+    "tradition": "judaism",
+    "name": "Rome and the end of the Temple"
+  },
+  {
+    "id": "judaism-rabbis",
+    "tradition": "judaism",
+    "name": "The Mishnah and the Talmuds"
+  },
+  {
+    "id": "judaism-geonim",
+    "tradition": "judaism",
+    "name": "The geonim and the lands of Islam"
+  },
+  {
+    "id": "judaism-medieval",
+    "tradition": "judaism",
+    "name": "Medieval Europe and Egypt"
+  },
+  {
+    "id": "judaism-early-modern",
+    "tradition": "judaism",
+    "name": "After the expulsion from Spain"
+  },
+  {
+    "id": "judaism-emancipation",
+    "tradition": "judaism",
+    "name": "Enlightenment and emancipation"
+  },
+  {
+    "id": "judaism-upheaval",
+    "tradition": "judaism",
+    "name": "Migration, Zionism and the Holocaust"
+  },
+  {
+    "id": "judaism-today",
+    "tradition": "judaism",
+    "name": "Israel and the Jewish world today"
+  },
+  {
     "id": "korea-legendary",
     "tradition": "korea",
     "name": "Gojoseon and the first kingdoms"

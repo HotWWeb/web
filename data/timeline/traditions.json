@@ -12,6 +12,22 @@
     "name": "Buddhism"
   },
   {
+    "id": "islam",
+    "name": "Islam"
+  },
+  {
+    "id": "greek",
+    "name": "Greek religion and myth"
+  },
+  {
+    "id": "norse",
+    "name": "Norse religion and myth"
+  },
+  {
+    "id": "judaism",
+    "name": "Judaism"
+  },
+  {
     "id": "korea",
     "name": "Korea: kingdoms and beliefs"
   }

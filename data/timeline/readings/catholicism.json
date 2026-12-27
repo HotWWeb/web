@@ -24,6 +24,174 @@
       "event": "rites-controversy",
       "era": "reformation-and-missions",
       "sequence": 27151
+    },
+    {
+      "event": "muslim-conquest-of-jerusalem",
+      "era": "early-medieval"
+    },
+    {
+      "event": "conquest-of-hispania",
+      "era": "early-medieval"
+    },
+    {
+      "event": "battle-of-tours",
+      "era": "early-medieval"
+    },
+    {
+      "event": "conquest-of-sicily",
+      "era": "early-medieval"
+    },
+    {
+      "event": "al-hakim-destroys-holy-sepulchre",
+      "era": "early-medieval"
+    },
+    {
+      "event": "battle-of-manzikert",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "battle-of-ayn-jalut",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "fall-of-constantinople",
+      "era": "late-medieval"
+    },
+    {
+      "event": "fall-of-granada",
+      "era": "late-medieval"
+    },
+    {
+      "event": "suleiman-and-vienna",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "expulsion-of-the-moriscos",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "siege-of-vienna",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "a-common-word",
+      "era": "modern-church"
+    },
+    {
+      "event": "julian-restores-the-gods",
+      "era": "christian-empire"
+    },
+    {
+      "event": "serapeum-destroyed",
+      "era": "christian-empire"
+    },
+    {
+      "event": "theodosius-bans-sacrifice",
+      "era": "christian-empire"
+    },
+    {
+      "event": "academy-closed",
+      "era": "early-medieval"
+    },
+    {
+      "event": "parthenon-becomes-church",
+      "era": "early-medieval"
+    },
+    {
+      "event": "syracuse-temple-becomes-cathedral",
+      "era": "early-medieval"
+    },
+    {
+      "event": "parthenon-catholic-cathedral",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "donars-oak",
+      "era": "early-medieval"
+    },
+    {
+      "event": "irminsul-destroyed",
+      "era": "early-medieval"
+    },
+    {
+      "event": "lindisfarne-raid",
+      "era": "early-medieval"
+    },
+    {
+      "event": "ansgar-at-birka",
+      "era": "early-medieval"
+    },
+    {
+      "event": "guthrum-baptised",
+      "era": "early-medieval"
+    },
+    {
+      "event": "rollo-baptised",
+      "era": "early-medieval"
+    },
+    {
+      "event": "harald-bluetooth-baptised",
+      "era": "early-medieval"
+    },
+    {
+      "event": "olaf-tryggvason-converts-norway",
+      "era": "early-medieval"
+    },
+    {
+      "event": "iceland-converts",
+      "era": "early-medieval"
+    },
+    {
+      "event": "olof-skotkonung-baptised",
+      "era": "early-medieval"
+    },
+    {
+      "event": "battle-of-stiklestad",
+      "era": "early-medieval"
+    },
+    {
+      "event": "uppsala-temple-ends",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "rhineland-massacres",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "york-massacre",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "paris-talmud-trial",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "barcelona-disputation",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "expulsion-from-spain",
+      "era": "late-medieval"
+    },
+    {
+      "event": "roman-ghetto",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "mortara-case",
+      "era": "revolutions"
+    },
+    {
+      "event": "holocaust",
+      "era": "modern-church"
+    },
+    {
+      "event": "nostra-aetate",
+      "era": "modern-church"
+    },
+    {
+      "event": "pope-visits-synagogue",
+      "era": "modern-church"
     }
   ],
   "people": [

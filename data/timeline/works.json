@@ -1960,6 +1960,1891 @@
     "kind": "modern publication"
   },
   {
+    "id": "quran",
+    "name": "The Qur'an",
+    "kind": "scripture"
+  },
+  {
+    "id": "bukhari",
+    "name": "Al-Bukhari, Sahih al-Bukhari (hadith numbers)",
+    "kind": "Sunni hadith collection"
+  },
+  {
+    "id": "muslim",
+    "name": "Muslim ibn al-Hajjaj, Sahih Muslim (hadith numbers)",
+    "kind": "Sunni hadith collection"
+  },
+  {
+    "id": "musnad-ahmad",
+    "name": "Ahmad ibn Hanbal, Musnad",
+    "kind": "Sunni hadith collection"
+  },
+  {
+    "id": "muwatta",
+    "name": "Malik ibn Anas, Al-Muwatta",
+    "kind": "early law book"
+  },
+  {
+    "id": "al-kafi",
+    "name": "Al-Kulayni, Al-Kafi",
+    "kind": "Shia hadith collection"
+  },
+  {
+    "id": "al-irshad",
+    "name": "Al-Shaykh al-Mufid, Kitab al-Irshad",
+    "kind": "Shia history"
+  },
+  {
+    "id": "ibn-ishaq",
+    "name": "Ibn Ishaq, Life of Muhammad, edited by Ibn Hisham",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "ibn-sad",
+    "name": "Ibn Sa'd, Book of the Major Classes",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "baladhuri",
+    "name": "Al-Baladhuri, The Origins of the Islamic State",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "ibn-abd-al-hakam",
+    "name": "Ibn Abd al-Hakam, The Conquest of Egypt",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "yaqubi",
+    "name": "Al-Ya'qubi, History",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "tabari",
+    "name": "Al-Tabari, History of the Prophets and Kings (by Hijri year)",
+    "kind": "early Muslim history"
+  },
+  {
+    "id": "ibn-shaddad-izz",
+    "name": "Izz al-Din Ibn Shaddad, History of al-Zahir Baybars",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "usama",
+    "name": "Usama ibn Munqidh, The Book of Contemplation",
+    "kind": "memoir"
+  },
+  {
+    "id": "al-sulami",
+    "name": "Al-Sulami, The Book of Jihad",
+    "kind": "medieval Muslim text"
+  },
+  {
+    "id": "ibn-kathir",
+    "name": "Ibn Kathir, The Beginning and the End (by Hijri year)",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "ibn-khallikan",
+    "name": "Ibn Khallikan, Biographical Dictionary",
+    "kind": "biographies"
+  },
+  {
+    "id": "tarikh-baghdad",
+    "name": "Al-Khatib al-Baghdadi, History of Baghdad",
+    "kind": "biographies"
+  },
+  {
+    "id": "ibn-idhari",
+    "name": "Ibn Idhari, Al-Bayan al-Mughrib",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "akhbar-majmua",
+    "name": "Akhbar Majmu'a",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "al-marrakushi",
+    "name": "Abd al-Wahid al-Marrakushi, History of the Almohads",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "al-baydhaq",
+    "name": "Al-Baydhaq, Memoirs",
+    "kind": "memoir"
+  },
+  {
+    "id": "al-bakri",
+    "name": "Al-Bakri, Book of Routes and Realms",
+    "kind": "geography"
+  },
+  {
+    "id": "ibn-khaldun",
+    "name": "Ibn Khaldun, Book of Lessons (Kitab al-Ibar)",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "muqaddimah-work",
+    "name": "Ibn Khaldun, Muqaddimah",
+    "kind": "medieval Muslim text"
+  },
+  {
+    "id": "ibn-khaldun-autobiography",
+    "name": "Ibn Khaldun, Autobiography",
+    "kind": "memoir"
+  },
+  {
+    "id": "ibn-al-khatib",
+    "name": "Ibn al-Khatib, The Shining of the Full Moon",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "nubdhat-al-asr",
+    "name": "Nubdhat al-Asr (anonymous account of the end of Granada)",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "granada-treaty",
+    "name": "Treaty of Granada (1491)",
+    "kind": "treaty"
+  },
+  {
+    "id": "narshakhi",
+    "name": "Narshakhi, History of Bukhara",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "utbi",
+    "name": "Al-Utbi, Kitab al-Yamini",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "al-biruni",
+    "name": "Al-Biruni, India",
+    "kind": "medieval Muslim text"
+  },
+  {
+    "id": "ibn-al-nadim",
+    "name": "Ibn al-Nadim, Fihrist",
+    "kind": "catalogue of books"
+  },
+  {
+    "id": "risala",
+    "name": "Al-Shafi'i, Al-Risala",
+    "kind": "early law book"
+  },
+  {
+    "id": "maqrizi",
+    "name": "Al-Maqrizi, Histories of Egypt",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "yahya-of-antioch",
+    "name": "Yahya of Antioch, Chronicle",
+    "kind": "medieval Christian history"
+  },
+  {
+    "id": "epistles-of-wisdom",
+    "name": "Epistles of Wisdom",
+    "kind": "Druze scripture"
+  },
+  {
+    "id": "canon-of-medicine",
+    "name": "Ibn Sina, The Canon of Medicine",
+    "kind": "medical text"
+  },
+  {
+    "id": "ghazali-deliverer",
+    "name": "Al-Ghazali, The Deliverer from Error",
+    "kind": "memoir"
+  },
+  {
+    "id": "ihya",
+    "name": "Al-Ghazali, The Revival of the Religious Sciences",
+    "kind": "religious text"
+  },
+  {
+    "id": "decisive-treatise",
+    "name": "Ibn Rushd (Averroes), The Decisive Treatise",
+    "kind": "philosophy"
+  },
+  {
+    "id": "fusus",
+    "name": "Ibn Arabi, The Bezels of Wisdom",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "futuhat",
+    "name": "Ibn Arabi, The Meccan Revelations",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "masnavi",
+    "name": "Rumi, Masnavi",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "aflaki",
+    "name": "Aflaki, The Feats of the Knowers of God",
+    "kind": "Sufi biography"
+  },
+  {
+    "id": "dawlatshah",
+    "name": "Dawlatshah, Memorial of the Poets",
+    "kind": "biographies"
+  },
+  {
+    "id": "attar",
+    "name": "Farid al-Din Attar, Memorial of the Saints",
+    "kind": "Sufi biography"
+  },
+  {
+    "id": "siyar-al-awliya",
+    "name": "Amir Khwurd, Siyar al-Awliya",
+    "kind": "Sufi biography"
+  },
+  {
+    "id": "rashahat",
+    "name": "Ali Safi, Beads of Dew from the Source of Life",
+    "kind": "Sufi biography"
+  },
+  {
+    "id": "juvayni",
+    "name": "Juvayni, History of the World Conqueror",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "rashid-al-din",
+    "name": "Rashid al-Din, Compendium of Chronicles",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "al-umari",
+    "name": "Al-Umari, Pathways of Vision",
+    "kind": "geography"
+  },
+  {
+    "id": "ibn-fadlan",
+    "name": "Ibn Fadlan, Report",
+    "kind": "travel account"
+  },
+  {
+    "id": "safarnama",
+    "name": "Nasir Khusraw, Book of Travels",
+    "kind": "travel account"
+  },
+  {
+    "id": "ibn-battuta",
+    "name": "Ibn Battuta, Travels",
+    "kind": "travel account"
+  },
+  {
+    "id": "kilwa-chronicle",
+    "name": "Kilwa Chronicle",
+    "kind": "local history"
+  },
+  {
+    "id": "tarikh-al-sudan",
+    "name": "Al-Sa'di, Tarikh al-Sudan",
+    "kind": "African history"
+  },
+  {
+    "id": "yazdi",
+    "name": "Sharaf al-Din Ali Yazdi, Zafarnama",
+    "kind": "court history"
+  },
+  {
+    "id": "ibn-arabshah",
+    "name": "Ibn Arabshah, The Wonders of Destiny in the Story of Timur",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "sejarah-melayu",
+    "name": "Malay Annals (Sejarah Melayu)",
+    "kind": "court history"
+  },
+  {
+    "id": "babad-tanah-jawi",
+    "name": "Babad Tanah Jawi",
+    "kind": "court history"
+  },
+  {
+    "id": "babad-diponegoro",
+    "name": "Babad Diponegoro",
+    "kind": "memoir"
+  },
+  {
+    "id": "pasai-gravestone",
+    "name": "Gravestone of al-Malik al-Salih, Samudera Pasai",
+    "kind": "inscription"
+  },
+  {
+    "id": "ottoman-chronicles",
+    "name": "Ottoman court chronicles",
+    "kind": "court history"
+  },
+  {
+    "id": "kritovoulos",
+    "name": "Kritovoulos, History of Mehmed the Conqueror",
+    "kind": "Greek history"
+  },
+  {
+    "id": "chronicle-of-754",
+    "name": "Chronicle of 754",
+    "kind": "medieval Christian history"
+  },
+  {
+    "id": "psellus",
+    "name": "Michael Psellus, Chronographia",
+    "kind": "medieval Christian history"
+  },
+  {
+    "id": "dome-inscription",
+    "name": "Inscription in the Dome of the Rock",
+    "kind": "inscription"
+  },
+  {
+    "id": "iskandar-munshi",
+    "name": "Iskandar Beg Munshi, History of Shah Abbas the Great",
+    "kind": "court history"
+  },
+  {
+    "id": "ibn-iyas",
+    "name": "Ibn Iyas, Chronicle of Egypt",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "baburnama",
+    "name": "Babur, Baburnama",
+    "kind": "memoir"
+  },
+  {
+    "id": "akbarnama",
+    "name": "Abu'l-Fazl, Akbarnama",
+    "kind": "court history"
+  },
+  {
+    "id": "badauni",
+    "name": "Al-Badayuni, Selection of Chronicles",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "futuh-al-habasha",
+    "name": "Shihab al-Din Ahmad, The Conquest of Abyssinia",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "kazan-chronicle",
+    "name": "Kazan Chronicle",
+    "kind": "Russian history"
+  },
+  {
+    "id": "morisco-decree",
+    "name": "Decree expelling the Moriscos of Valencia (1609)",
+    "kind": "state record"
+  },
+  {
+    "id": "maktubat",
+    "name": "Ahmad Sirhindi, Letters",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "fatawa-alamgiri",
+    "name": "Fatawa Alamgiri",
+    "kind": "law book"
+  },
+  {
+    "id": "ibn-ghannam",
+    "name": "Ibn Ghannam, History of Najd",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "ibn-bishr",
+    "name": "Ibn Bishr, The Sign of Glory in the History of Najd",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "hujjat-allah",
+    "name": "Shah Waliullah, The Conclusive Argument from God",
+    "kind": "religious text"
+  },
+  {
+    "id": "bluett",
+    "name": "Thomas Bluett, Memoirs of the Life of Job, the Son of Solomon (1734)",
+    "kind": "biography"
+  },
+  {
+    "id": "bahia-trial",
+    "name": "Records of the Malê revolt trials, Bahia",
+    "kind": "state record"
+  },
+  {
+    "id": "jabarti",
+    "name": "Al-Jabarti, History of Egypt (by Hijri year)",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "infaq-al-maysur",
+    "name": "Muhammad Bello, Infaq al-Maysur",
+    "kind": "African history"
+  },
+  {
+    "id": "bayan-wujub",
+    "name": "Usman dan Fodio, Bayan Wujub al-Hijra",
+    "kind": "religious text"
+  },
+  {
+    "id": "sokoto-tradition",
+    "name": "Tradition of the Hubbare, Sokoto",
+    "kind": "local tradition"
+  },
+  {
+    "id": "tuhfat-al-zair",
+    "name": "Muhammad ibn Abd al-Qadir, Tuhfat al-Za'ir",
+    "kind": "biography"
+  },
+  {
+    "id": "qarakhi",
+    "name": "Al-Qarakhi, The Shining of Daghestani Swords",
+    "kind": "Muslim history"
+  },
+  {
+    "id": "dawn-breakers",
+    "name": "Nabil-i-A'zam, The Dawn-Breakers",
+    "kind": "Baha'i history"
+  },
+  {
+    "id": "dastanbu",
+    "name": "Ghalib, Dastanbu",
+    "kind": "diary"
+  },
+  {
+    "id": "deoband-history",
+    "name": "Records of Darul Uloom Deoband",
+    "kind": "school record"
+  },
+  {
+    "id": "asbab",
+    "name": "Sayyid Ahmad Khan, Writings and Speeches",
+    "kind": "modern text"
+  },
+  {
+    "id": "mahdi-proclamations",
+    "name": "Letters of Muhammad Ahmad, the Mahdi",
+    "kind": "modern text"
+  },
+  {
+    "id": "masalik",
+    "name": "Amadou Bamba, Masalik al-Jinan",
+    "kind": "Sufi text"
+  },
+  {
+    "id": "barahin",
+    "name": "Mirza Ghulam Ahmad, Collected works",
+    "kind": "Ahmadi text"
+  },
+  {
+    "id": "woking-listing",
+    "name": "National Heritage List for England",
+    "kind": "reference work"
+  },
+  {
+    "id": "risalat-al-tawhid",
+    "name": "Muhammad Abduh, The Theology of Unity",
+    "kind": "modern text"
+  },
+  {
+    "id": "urwa",
+    "name": "Al-Afghani and Abduh, Al-Urwa al-Wuthqa, and early biographies",
+    "kind": "modern text"
+  },
+  {
+    "id": "hejaz-railway-reports",
+    "name": "Reports of the Hejaz Railway",
+    "kind": "state record"
+  },
+  {
+    "id": "statutes-indonesia",
+    "name": "Statutes of Muhammadiyah and Nahdlatul Ulama",
+    "kind": "modern document"
+  },
+  {
+    "id": "turkish-law-431",
+    "name": "Law No. 431 of the Republic of Turkey",
+    "kind": "law"
+  },
+  {
+    "id": "treaty-of-jeddah",
+    "name": "Treaty of Jeddah (1927)",
+    "kind": "treaty"
+  },
+  {
+    "id": "al-banna",
+    "name": "Hasan al-Banna, Memoirs",
+    "kind": "memoir"
+  },
+  {
+    "id": "malcolm-x",
+    "name": "The Autobiography of Malcolm X",
+    "kind": "memoir"
+  },
+  {
+    "id": "independence-act",
+    "name": "Acts of the United Kingdom Parliament",
+    "kind": "law"
+  },
+  {
+    "id": "shaltut-fatwa",
+    "name": "Mahmud Shaltut, Fatwa on the Shia school of law",
+    "kind": "modern document"
+  },
+  {
+    "id": "oic-charter",
+    "name": "Charter of the Organisation of Islamic Cooperation",
+    "kind": "modern document"
+  },
+  {
+    "id": "iran-constitution",
+    "name": "Constitution of the Islamic Republic of Iran",
+    "kind": "law"
+  },
+  {
+    "id": "khomeini",
+    "name": "Ruhollah Khomeini, Islamic Government",
+    "kind": "modern text"
+  },
+  {
+    "id": "saudi-ulama-fatwa",
+    "name": "Fatwa of the Saudi scholars on the Grand Mosque",
+    "kind": "modern document"
+  },
+  {
+    "id": "icty-krstic",
+    "name": "International Criminal Tribunal for the former Yugoslavia, Prosecutor v. Krstić",
+    "kind": "court judgment"
+  },
+  {
+    "id": "nine-eleven-report",
+    "name": "The 9/11 Commission Report",
+    "kind": "state record"
+  },
+  {
+    "id": "amman-message-text",
+    "name": "The Amman Message",
+    "kind": "modern document"
+  },
+  {
+    "id": "common-word-text",
+    "name": "A Common Word Between Us and You",
+    "kind": "modern document"
+  },
+  {
+    "id": "letter-to-baghdadi",
+    "name": "Open Letter to al-Baghdadi (2014)",
+    "kind": "modern document"
+  },
+  {
+    "id": "saudi-hajj-statement",
+    "name": "Saudi Ministry of Hajj and Umrah",
+    "kind": "state record"
+  },
+  {
+    "id": "hagia-sophia-decree",
+    "name": "Decree on Hagia Sophia, Republic of Turkey",
+    "kind": "state record"
+  },
+  {
+    "id": "pew",
+    "name": "Pew Research Center",
+    "kind": "research report"
+  },
+  {
+    "id": "theogony",
+    "name": "Hesiod, Theogony",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "works-and-days",
+    "name": "Hesiod, Works and Days",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "iliad",
+    "name": "Homer, Iliad",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "odyssey",
+    "name": "Homer, Odyssey",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "homeric-hymns",
+    "name": "Homeric Hymns",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "pindar",
+    "name": "Pindar, Odes",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "herodotus",
+    "name": "Herodotus, Histories",
+    "kind": "ancient history"
+  },
+  {
+    "id": "thucydides",
+    "name": "Thucydides, History of the Peloponnesian War",
+    "kind": "ancient history"
+  },
+  {
+    "id": "apollodorus",
+    "name": "Apollodorus, Library",
+    "kind": "ancient mythography"
+  },
+  {
+    "id": "apollonius-argonautica",
+    "name": "Apollonius of Rhodes, Argonautica",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "oedipus-tyrannus",
+    "name": "Sophocles, Oedipus Tyrannus",
+    "kind": "ancient play"
+  },
+  {
+    "id": "oresteia",
+    "name": "Aeschylus, Oresteia",
+    "kind": "ancient play"
+  },
+  {
+    "id": "bacchae",
+    "name": "Euripides, Bacchae",
+    "kind": "ancient play"
+  },
+  {
+    "id": "plutarch-lives",
+    "name": "Plutarch, Parallel Lives",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "plutarch-moralia",
+    "name": "Plutarch, Moralia",
+    "kind": "ancient text"
+  },
+  {
+    "id": "pausanias",
+    "name": "Pausanias, Description of Greece",
+    "kind": "ancient travel account"
+  },
+  {
+    "id": "strabo",
+    "name": "Strabo, Geography",
+    "kind": "ancient geography"
+  },
+  {
+    "id": "diodorus",
+    "name": "Diodorus Siculus, Library of History",
+    "kind": "ancient history"
+  },
+  {
+    "id": "clement-stromata",
+    "name": "Clement of Alexandria, Stromata",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "plato",
+    "name": "Plato, Dialogues",
+    "kind": "ancient text"
+  },
+  {
+    "id": "xenophanes",
+    "name": "Xenophanes, Fragments",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "diogenes-laertius",
+    "name": "Diogenes Laertius, Lives of the Eminent Philosophers",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "arrian",
+    "name": "Arrian, Anabasis of Alexander",
+    "kind": "ancient history"
+  },
+  {
+    "id": "livy",
+    "name": "Livy, History of Rome",
+    "kind": "ancient history"
+  },
+  {
+    "id": "tacitus-histories",
+    "name": "Tacitus, Histories",
+    "kind": "ancient history"
+  },
+  {
+    "id": "pliny-natural-history",
+    "name": "Pliny the Elder, Natural History",
+    "kind": "ancient text"
+  },
+  {
+    "id": "suetonius",
+    "name": "Suetonius, Lives of the Caesars",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "cassius-dio",
+    "name": "Cassius Dio, Roman History",
+    "kind": "ancient history"
+  },
+  {
+    "id": "lucian",
+    "name": "Lucian of Samosata, Works",
+    "kind": "ancient text"
+  },
+  {
+    "id": "aristides-orations",
+    "name": "Aelius Aristides, Orations",
+    "kind": "ancient text"
+  },
+  {
+    "id": "philostratus-apollonius",
+    "name": "Philostratus, Life of Apollonius of Tyana",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "contra-celsum",
+    "name": "Origen, Against Celsus",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "life-of-plotinus",
+    "name": "Porphyry, Life of Plotinus",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "historia-augusta",
+    "name": "Historia Augusta",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "zosimus",
+    "name": "Zosimus, New History",
+    "kind": "ancient history"
+  },
+  {
+    "id": "justinian-code",
+    "name": "Code of Justinian",
+    "kind": "law code"
+  },
+  {
+    "id": "ammianus",
+    "name": "Ammianus Marcellinus, Roman History",
+    "kind": "ancient history"
+  },
+  {
+    "id": "julian-works",
+    "name": "Julian, Orations and Letters",
+    "kind": "ancient text"
+  },
+  {
+    "id": "libanius-orations",
+    "name": "Libanius, Orations",
+    "kind": "ancient text"
+  },
+  {
+    "id": "eunapius-lives",
+    "name": "Eunapius, Lives of the Philosophers and Sophists",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "life-of-porphyry",
+    "name": "Mark the Deacon, Life of Porphyry of Gaza",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "marinus-proclus",
+    "name": "Marinus, Life of Proclus",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "malalas",
+    "name": "John Malalas, Chronicle",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "agathias",
+    "name": "Agathias, Histories",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "john-of-ephesus",
+    "name": "John of Ephesus, Church History",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "cedrenus",
+    "name": "George Cedrenus, Compendium of Histories",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "de-administrando",
+    "name": "Constantine VII, On the Governance of the Empire",
+    "kind": "Byzantine text"
+  },
+  {
+    "id": "artemidorus-arabic",
+    "name": "Artemidorus, Book of Dreams, translated by Hunayn ibn Ishaq",
+    "kind": "Arabic text"
+  },
+  {
+    "id": "innocent-letters",
+    "name": "Letters of Pope Innocent III",
+    "kind": "Church document"
+  },
+  {
+    "id": "plethon-laws",
+    "name": "Gemistos Plethon, Book of Laws",
+    "kind": "Byzantine text"
+  },
+  {
+    "id": "scholarios",
+    "name": "Gennadios Scholarios, Letters",
+    "kind": "Byzantine text"
+  },
+  {
+    "id": "botticelli-venus",
+    "name": "Sandro Botticelli, The Birth of Venus, Uffizi, Florence",
+    "kind": "work of art"
+  },
+  {
+    "id": "linear-b",
+    "name": "Linear B tablets",
+    "kind": "inscription"
+  },
+  {
+    "id": "greek-inscriptions",
+    "name": "Ancient Greek inscriptions",
+    "kind": "inscription"
+  },
+  {
+    "id": "derveni-papyrus",
+    "name": "Derveni Papyrus, Archaeological Museum of Thessaloniki",
+    "kind": "manuscript"
+  },
+  {
+    "id": "olympic-report",
+    "name": "The Olympic Games in 1896, official report",
+    "kind": "modern record"
+  },
+  {
+    "id": "greek-law-4301",
+    "name": "Recognition of Hellenic religion under Greek Law 4301/2014",
+    "kind": "modern record"
+  },
+  {
+    "id": "evelyn-parthenon",
+    "name": "Venetian accounts of the siege of Athens, 1687",
+    "kind": "modern record"
+  },
+  {
+    "id": "ovid-metamorphoses",
+    "name": "Ovid, Metamorphoses",
+    "kind": "ancient poem"
+  },
+  {
+    "id": "hieronymus-chronicle",
+    "name": "Jerome, Chronicle",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "syropoulos",
+    "name": "Sylvester Syropoulos, Memoirs on the Council of Florence",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "ficino-plotinus",
+    "name": "Marsilio Ficino, translation of Plotinus",
+    "kind": "Renaissance text"
+  },
+  {
+    "id": "rimini-tomb",
+    "name": "Tempio Malatestiano, Rimini",
+    "kind": "inscription"
+  },
+  {
+    "id": "voluspa",
+    "name": "Völuspá (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "havamal",
+    "name": "Hávamál (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "grimnismal",
+    "name": "Grímnismál (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "thrymskvida",
+    "name": "Þrymskviða (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "hymiskvida",
+    "name": "Hymiskviða (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "skirnismal",
+    "name": "Skírnismál (Poetic Edda)",
+    "kind": "Old Norse poem"
+  },
+  {
+    "id": "gylfaginning",
+    "name": "Snorri Sturluson, Prose Edda: Gylfaginning",
+    "kind": "Icelandic text"
+  },
+  {
+    "id": "skaldskaparmal",
+    "name": "Snorri Sturluson, Prose Edda: Skáldskaparmál",
+    "kind": "Icelandic text"
+  },
+  {
+    "id": "volsunga-saga",
+    "name": "Völsunga saga",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "hervarar-saga",
+    "name": "Hervarar saga",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "egils-saga",
+    "name": "Egils saga",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "eiriks-saga",
+    "name": "Eiríks saga rauða (Saga of Erik the Red)",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "graenlendinga-saga",
+    "name": "Grænlendinga saga (Saga of the Greenlanders)",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "sturlunga-saga",
+    "name": "Sturlunga saga",
+    "kind": "Icelandic saga"
+  },
+  {
+    "id": "islendingabok",
+    "name": "Ari Thorgilsson, Íslendingabók (Book of the Icelanders)",
+    "kind": "Icelandic history"
+  },
+  {
+    "id": "landnamabok",
+    "name": "Landnámabók (Book of Settlements)",
+    "kind": "Icelandic history"
+  },
+  {
+    "id": "eiriksmal",
+    "name": "Eiríksmál",
+    "kind": "skaldic poem"
+  },
+  {
+    "id": "hakonarmal",
+    "name": "Eyvind Finnsson, Hákonarmál",
+    "kind": "skaldic poem"
+  },
+  {
+    "id": "austrfararvisur",
+    "name": "Sigvat Thordarson, Austrfararvísur",
+    "kind": "skaldic poem"
+  },
+  {
+    "id": "caesar-gallic-war",
+    "name": "Julius Caesar, The Gallic War",
+    "kind": "ancient history"
+  },
+  {
+    "id": "germania",
+    "name": "Tacitus, Germania",
+    "kind": "ancient text"
+  },
+  {
+    "id": "procopius-wars",
+    "name": "Procopius, History of the Wars",
+    "kind": "ancient history"
+  },
+  {
+    "id": "bede-time",
+    "name": "Bede, The Reckoning of Time",
+    "kind": "medieval text"
+  },
+  {
+    "id": "anglo-saxon-chronicle",
+    "name": "Anglo-Saxon Chronicle",
+    "kind": "medieval history"
+  },
+  {
+    "id": "alcuin",
+    "name": "Alcuin, Letters",
+    "kind": "medieval letter"
+  },
+  {
+    "id": "dudo",
+    "name": "Dudo of Saint-Quentin, History of the Normans",
+    "kind": "medieval history"
+  },
+  {
+    "id": "widukind",
+    "name": "Widukind of Corvey, Deeds of the Saxons",
+    "kind": "medieval history"
+  },
+  {
+    "id": "adam-of-bremen",
+    "name": "Adam of Bremen, Deeds of the Bishops of Hamburg",
+    "kind": "medieval history"
+  },
+  {
+    "id": "merseburg-charms",
+    "name": "Merseburg Charms",
+    "kind": "medieval text"
+  },
+  {
+    "id": "saxon-vow",
+    "name": "Old Saxon baptismal vow",
+    "kind": "medieval text"
+  },
+  {
+    "id": "runes",
+    "name": "Runic inscriptions",
+    "kind": "inscription"
+  },
+  {
+    "id": "codex-regius",
+    "name": "Codex Regius of the Poetic Edda, Reykjavík",
+    "kind": "manuscript"
+  },
+  {
+    "id": "stockholm-court",
+    "name": "Stockholm court records, 1484",
+    "kind": "court record"
+  },
+  {
+    "id": "hylestad",
+    "name": "Carved doorway of Hylestad stave church, Oslo",
+    "kind": "work of art"
+  },
+  {
+    "id": "wagner-ring",
+    "name": "Richard Wagner, The Ring of the Nibelung",
+    "kind": "opera"
+  },
+  {
+    "id": "asatruarfelagid",
+    "name": "Records of Ásatrúarfélagið, Iceland",
+    "kind": "modern record"
+  },
+  {
+    "id": "william-jumieges",
+    "name": "William of Jumièges, Deeds of the Norman Dukes",
+    "kind": "medieval history"
+  },
+  {
+    "id": "kekaumenos",
+    "name": "Kekaumenos, Strategikon",
+    "kind": "Byzantine text"
+  },
+  {
+    "id": "vastgota-law",
+    "name": "Västgöta Law, list of kings",
+    "kind": "medieval history"
+  },
+  {
+    "id": "juzjani",
+    "name": "Juzjani, Tabaqat-i Nasiri",
+    "kind": "medieval Muslim history"
+  },
+  {
+    "id": "hebrew-bible",
+    "name": "Hebrew Bible (Tanakh), Jewish chapter and verse numbering",
+    "kind": "scripture"
+  },
+  {
+    "id": "mishnah",
+    "name": "Mishnah",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "babylonian-talmud",
+    "name": "Babylonian Talmud",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "jerusalem-talmud",
+    "name": "Jerusalem Talmud",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "song-of-songs-rabbah",
+    "name": "Song of Songs Rabbah",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "seder-olam",
+    "name": "Seder Olam Rabbah",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "first-maccabees",
+    "name": "1 Maccabees (not in the Hebrew Bible)",
+    "kind": "ancient history"
+  },
+  {
+    "id": "second-maccabees",
+    "name": "2 Maccabees (not in the Hebrew Bible)",
+    "kind": "ancient history"
+  },
+  {
+    "id": "ben-sira",
+    "name": "Wisdom of Ben Sira (not in the Hebrew Bible)",
+    "kind": "ancient text"
+  },
+  {
+    "id": "merneptah-stele",
+    "name": "Merneptah Stele, Egyptian Museum, Cairo",
+    "kind": "inscription"
+  },
+  {
+    "id": "tel-dan-stele",
+    "name": "Tel Dan Stele, Israel Museum",
+    "kind": "inscription"
+  },
+  {
+    "id": "mesha-stele",
+    "name": "Mesha Stele, Louvre",
+    "kind": "inscription"
+  },
+  {
+    "id": "ketef-hinnom-scrolls",
+    "name": "Ketef Hinnom scrolls, Israel Museum",
+    "kind": "inscription"
+  },
+  {
+    "id": "elephantine-papyri",
+    "name": "Elephantine papyri",
+    "kind": "ancient text"
+  },
+  {
+    "id": "dead-sea-scrolls",
+    "name": "Dead Sea Scrolls",
+    "kind": "ancient text"
+  },
+  {
+    "id": "philo-embassy",
+    "name": "Philo of Alexandria, On the Embassy to Gaius",
+    "kind": "ancient text"
+  },
+  {
+    "id": "josephus-life",
+    "name": "Josephus, Life",
+    "kind": "ancient history"
+  },
+  {
+    "id": "constitutio-antoniniana",
+    "name": "Constitutio Antoniniana, Giessen papyrus 40",
+    "kind": "Roman law"
+  },
+  {
+    "id": "digest",
+    "name": "Digest of Justinian",
+    "kind": "Roman law"
+  },
+  {
+    "id": "novellae-of-justinian",
+    "name": "Novels of Justinian",
+    "kind": "Roman law"
+  },
+  {
+    "id": "dura-europos-inscription",
+    "name": "Inscriptions of the Dura-Europos synagogue",
+    "kind": "inscription"
+  },
+  {
+    "id": "himyarite-inscriptions",
+    "name": "Royal inscriptions of Himyar",
+    "kind": "inscription"
+  },
+  {
+    "id": "book-of-the-himyarites",
+    "name": "Book of the Himyarites",
+    "kind": "ancient history"
+  },
+  {
+    "id": "visigothic-code",
+    "name": "Visigothic Code",
+    "kind": "law"
+  },
+  {
+    "id": "sherira-letter",
+    "name": "Letter of Sherira Gaon (986–987)",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "sefer-ha-ibbur",
+    "name": "Abraham bar Hiyya, Sefer ha-Ibbur (Book of Intercalation)",
+    "kind": "medieval text"
+  },
+  {
+    "id": "aleppo-codex",
+    "name": "Aleppo Codex, Israel Museum",
+    "kind": "manuscript"
+  },
+  {
+    "id": "khazar-correspondence",
+    "name": "Khazar Correspondence",
+    "kind": "letter"
+  },
+  {
+    "id": "book-of-lights",
+    "name": "Al-Qirqisani, Book of Lights and Watchtowers",
+    "kind": "Karaite text"
+  },
+  {
+    "id": "seder-rav-amram",
+    "name": "Amram Gaon, Seder Rav Amram",
+    "kind": "prayer book"
+  },
+  {
+    "id": "beliefs-and-opinions",
+    "name": "Saadia Gaon, Book of Beliefs and Opinions",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "saadia-letters",
+    "name": "Saadia Gaon, Letters",
+    "kind": "letter"
+  },
+  {
+    "id": "al-masudi-tanbih",
+    "name": "Al-Masudi, Book of Notification and Revision",
+    "kind": "medieval text"
+  },
+  {
+    "id": "sefer-ha-qabbalah",
+    "name": "Abraham ibn Daud, Book of Tradition (Sefer ha-Qabbalah)",
+    "kind": "medieval text"
+  },
+  {
+    "id": "meir-of-rothenburg-responsa",
+    "name": "Meir of Rothenburg, Responsa",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "cochin-plates",
+    "name": "Copper plates of the Jews of Cochin",
+    "kind": "inscription"
+  },
+  {
+    "id": "abd-allah-memoirs",
+    "name": "Abd Allah ibn Buluggin, Memoirs",
+    "kind": "medieval text"
+  },
+  {
+    "id": "rashi-commentary",
+    "name": "Rashi, Commentaries on the Bible and Talmud",
+    "kind": "Jewish commentary"
+  },
+  {
+    "id": "rashi-responsa",
+    "name": "Rashi, Responsa",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "solomon-bar-simson",
+    "name": "Chronicle of Solomon bar Simson",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "eliezer-bar-nathan",
+    "name": "Chronicle of Eliezer bar Nathan",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "mainz-anonymous",
+    "name": "Mainz Anonymous",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "kuzari",
+    "name": "Judah Halevi, The Kuzari",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "halevi-poems",
+    "name": "Judah Halevi, Poems",
+    "kind": "poetry"
+  },
+  {
+    "id": "thomas-of-monmouth",
+    "name": "Thomas of Monmouth, Life and Passion of William of Norwich",
+    "kind": "medieval text"
+  },
+  {
+    "id": "epistle-on-martyrdom",
+    "name": "Maimonides, Epistle on Martyrdom",
+    "kind": "letter"
+  },
+  {
+    "id": "maimonides-letters",
+    "name": "Maimonides, Letters",
+    "kind": "letter"
+  },
+  {
+    "id": "mishneh-torah",
+    "name": "Maimonides, Mishneh Torah",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "guide-for-the-perplexed",
+    "name": "Maimonides, Guide for the Perplexed",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "benjamin-itinerary",
+    "name": "Benjamin of Tudela, Itinerary",
+    "kind": "travel account"
+  },
+  {
+    "id": "william-of-newburgh",
+    "name": "William of Newburgh, History of English Affairs",
+    "kind": "medieval text"
+  },
+  {
+    "id": "vikuah-rabbenu-yehiel",
+    "name": "Disputation of Rabbi Yehiel of Paris (Hebrew account)",
+    "kind": "medieval text"
+  },
+  {
+    "id": "shaali-serufah",
+    "name": "Meir of Rothenburg, Ask, You Who Are Burned in Fire (Sha'ali serufah ba-esh)",
+    "kind": "poetry"
+  },
+  {
+    "id": "nahmanides-disputation",
+    "name": "Nahmanides, The Disputation",
+    "kind": "medieval text"
+  },
+  {
+    "id": "nahmanides-letter",
+    "name": "Nahmanides, Letters",
+    "kind": "letter"
+  },
+  {
+    "id": "nahmanides-torah",
+    "name": "Nahmanides, Commentary on the Torah",
+    "kind": "Jewish commentary"
+  },
+  {
+    "id": "statute-of-kalisz",
+    "name": "Statute of Kalisz (1264)",
+    "kind": "law"
+  },
+  {
+    "id": "zohar",
+    "name": "Zohar",
+    "kind": "Kabbalah"
+  },
+  {
+    "id": "sefer-yuhasin",
+    "name": "Abraham Zacuto, Book of Genealogies (Sefer Yuhasin)",
+    "kind": "chronicle"
+  },
+  {
+    "id": "edict-of-expulsion-england",
+    "name": "Edict of Expulsion and royal orders of 1290, England",
+    "kind": "law"
+  },
+  {
+    "id": "philip-iv-orders",
+    "name": "Orders of Philip IV of France",
+    "kind": "law"
+  },
+  {
+    "id": "konigshofen-chronicle",
+    "name": "Jakob Twinger von Königshofen, Chronicle",
+    "kind": "chronicle"
+  },
+  {
+    "id": "crescas-letter",
+    "name": "Hasdai Crescas, Letter on the massacres of 1391",
+    "kind": "letter"
+  },
+  {
+    "id": "shevet-yehudah",
+    "name": "Solomon ibn Verga, Sceptre of Judah (Shevet Yehudah)",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "reggio-rashi",
+    "name": "Rashi on the Torah, Reggio di Calabria (1475)",
+    "kind": "printed book"
+  },
+  {
+    "id": "alhambra-decree",
+    "name": "Alhambra Decree (1492)",
+    "kind": "law"
+  },
+  {
+    "id": "seder-eliyahu-zuta",
+    "name": "Elijah Capsali, Seder Eliyahu Zuta",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "manuel-i-edict",
+    "name": "Edict of Manuel I of Portugal (1496)",
+    "kind": "law"
+  },
+  {
+    "id": "venice-ghetto-decree",
+    "name": "Decree of the Venetian Senate (1516)",
+    "kind": "law"
+  },
+  {
+    "id": "bomberg-talmud",
+    "name": "Babylonian Talmud, Bomberg edition, Venice",
+    "kind": "printed book"
+  },
+  {
+    "id": "abravanel-commentaries",
+    "name": "Isaac Abravanel, Commentaries on the Bible",
+    "kind": "Jewish commentary"
+  },
+  {
+    "id": "abravanel-biography",
+    "name": "Baruch Hazketto, Life of Isaac Abravanel (1551)",
+    "kind": "biography"
+  },
+  {
+    "id": "luther-jews",
+    "name": "Martin Luther, On the Jews and Their Lies",
+    "kind": "Christian text"
+  },
+  {
+    "id": "consolation-for-tribulations",
+    "name": "Samuel Usque, Consolation for the Tribulations of Israel (1553)",
+    "kind": "chronicle"
+  },
+  {
+    "id": "ferrara-bible",
+    "name": "Ferrara Bible (1553)",
+    "kind": "printed book"
+  },
+  {
+    "id": "almosnino-sermons",
+    "name": "Moses Almosnino, Sermons",
+    "kind": "sermon"
+  },
+  {
+    "id": "maggid-meisharim",
+    "name": "Joseph Karo, Maggid Meisharim",
+    "kind": "Kabbalah"
+  },
+  {
+    "id": "karo-responsa",
+    "name": "Joseph Karo, Responsa",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "beit-yosef",
+    "name": "Joseph Karo, Beit Yosef",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "shulchan-aruch",
+    "name": "Joseph Karo, Shulchan Aruch",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "etz-hayyim",
+    "name": "Hayyim Vital, Tree of Life (Etz Hayyim)",
+    "kind": "Kabbalah"
+  },
+  {
+    "id": "shivhei-ha-ari",
+    "name": "In Praise of the Ari (Shivhei ha-Ari)",
+    "kind": "Kabbalah"
+  },
+  {
+    "id": "shalshelet-ha-kabbalah",
+    "name": "Gedaliah ibn Yahya, Chain of Tradition (1587)",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "council-of-four-lands-records",
+    "name": "Records of the Council of Four Lands",
+    "kind": "community record"
+  },
+  {
+    "id": "amsterdam-regulations",
+    "name": "Hugo Grotius, Remonstrance on the Jews (1615)",
+    "kind": "state record"
+  },
+  {
+    "id": "yeven-metzulah",
+    "name": "Nathan Hannover, Abyss of Despair (Yeven Metzulah, 1653)",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "west-india-company-letter",
+    "name": "Dutch West India Company, letter to Peter Stuyvesant",
+    "kind": "letter"
+  },
+  {
+    "id": "menasseh-humble-addresses",
+    "name": "Menasseh ben Israel, Humble Addresses (1655)",
+    "kind": "petition"
+  },
+  {
+    "id": "menasseh-grave",
+    "name": "Gravestone of Menasseh ben Israel, Ouderkerk aan de Amstel",
+    "kind": "inscription"
+  },
+  {
+    "id": "spinoza-ban",
+    "name": "Ban on Baruch Spinoza, Portuguese community of Amsterdam",
+    "kind": "community record"
+  },
+  {
+    "id": "theological-political-treatise",
+    "name": "Baruch Spinoza, Theological-Political Treatise",
+    "kind": "philosophy"
+  },
+  {
+    "id": "sasportas-letters",
+    "name": "Jacob Sasportas, Tzitzat Novel Tzvi (letters on Sabbatai Zevi)",
+    "kind": "letter"
+  },
+  {
+    "id": "sabbatean-letters",
+    "name": "Letters of Sabbatai Zevi and his followers",
+    "kind": "letter"
+  },
+  {
+    "id": "glikl-memoirs",
+    "name": "Glikl of Hameln, Memoirs",
+    "kind": "memoir"
+  },
+  {
+    "id": "shivhei-ha-besht",
+    "name": "In Praise of the Baal Shem Tov (Shivhei ha-Besht, 1814)",
+    "kind": "Hasidic text"
+  },
+  {
+    "id": "medzhybizh-tax-rolls",
+    "name": "Polish tax rolls of Medzhybizh",
+    "kind": "state record"
+  },
+  {
+    "id": "zemir-aritzim",
+    "name": "Zemir Aritzim (1772)",
+    "kind": "community record"
+  },
+  {
+    "id": "mendelssohn-jerusalem",
+    "name": "Moses Mendelssohn, Jerusalem (1783)",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "mendelssohn-letters",
+    "name": "Moses Mendelssohn, Letters",
+    "kind": "letter"
+  },
+  {
+    "id": "washington-newport-letter",
+    "name": "George Washington, Letter to the Hebrew Congregation in Newport",
+    "kind": "letter"
+  },
+  {
+    "id": "french-emancipation-decree",
+    "name": "French National Assembly, decree on the Jews",
+    "kind": "law"
+  },
+  {
+    "id": "catherine-ii-decree",
+    "name": "Catherine II, decree on the Jews",
+    "kind": "law"
+  },
+  {
+    "id": "nefesh-hahayyim",
+    "name": "Hayyim of Volozhin, Nefesh Ha-Hayyim",
+    "kind": "rabbinic text"
+  },
+  {
+    "id": "grand-sanhedrin-decisions",
+    "name": "Decisions of the Grand Sanhedrin (1807)",
+    "kind": "community record"
+  },
+  {
+    "id": "hamburg-prayer-book",
+    "name": "Prayer book of the Hamburg Temple",
+    "kind": "prayer book"
+  },
+  {
+    "id": "damascus-firman",
+    "name": "Decree of Sultan Abdulmejid I on the blood libel (1840)",
+    "kind": "law"
+  },
+  {
+    "id": "hirsch-nineteen-letters",
+    "name": "Samson Raphael Hirsch, Nineteen Letters (1836)",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "frankel-darkhei-hamishnah",
+    "name": "Zacharias Frankel, Darkhei ha-Mishnah (1859)",
+    "kind": "scholarship"
+  },
+  {
+    "id": "mortara-petition",
+    "name": "Petitions and records of the Mortara case",
+    "kind": "legal record"
+  },
+  {
+    "id": "german-emancipation-law",
+    "name": "North German Confederation, law on equality of religions",
+    "kind": "law"
+  },
+  {
+    "id": "may-laws",
+    "name": "May Laws of the Russian Empire",
+    "kind": "law"
+  },
+  {
+    "id": "us-immigration-act",
+    "name": "United States Immigration Act",
+    "kind": "law"
+  },
+  {
+    "id": "ben-yehuda-dictionary",
+    "name": "Eliezer Ben-Yehuda, Dictionary of the Hebrew Language",
+    "kind": "reference work"
+  },
+  {
+    "id": "mandate-for-palestine",
+    "name": "League of Nations, Mandate for Palestine",
+    "kind": "treaty"
+  },
+  {
+    "id": "bilu-manifesto",
+    "name": "Manifesto of the Bilu",
+    "kind": "political document"
+  },
+  {
+    "id": "pittsburgh-platform",
+    "name": "Pittsburgh Platform (1885)",
+    "kind": "religious statement"
+  },
+  {
+    "id": "jts-charter",
+    "name": "Charter of the Jewish Theological Seminary",
+    "kind": "institutional record"
+  },
+  {
+    "id": "zola-jaccuse",
+    "name": "Émile Zola, J'Accuse...!",
+    "kind": "newspaper"
+  },
+  {
+    "id": "basel-program",
+    "name": "Basel Program of the First Zionist Congress",
+    "kind": "political document"
+  },
+  {
+    "id": "bialik-slaughter",
+    "name": "Hayim Nahman Bialik, In the City of Slaughter (1904)",
+    "kind": "poetry"
+  },
+  {
+    "id": "times-protocols",
+    "name": "The Times, articles by Philip Graves on the Protocols",
+    "kind": "newspaper"
+  },
+  {
+    "id": "ahuzat-bayit-records",
+    "name": "Records of Ahuzat Bayit",
+    "kind": "community record"
+  },
+  {
+    "id": "schenirer-writings",
+    "name": "Sarah Schenirer, Writings",
+    "kind": "memoir"
+  },
+  {
+    "id": "balfour-declaration",
+    "name": "Balfour Declaration",
+    "kind": "letter"
+  },
+  {
+    "id": "kyiv-red-cross-report",
+    "name": "Red Cross reports on the pogroms in Ukraine",
+    "kind": "report"
+  },
+  {
+    "id": "jwa-encyclopedia",
+    "name": "Shalvi/Hyman Encyclopedia of Jewish Women",
+    "kind": "reference work"
+  },
+  {
+    "id": "shaw-report",
+    "name": "Report of the Shaw Commission",
+    "kind": "report"
+  },
+  {
+    "id": "ushmm",
+    "name": "United States Holocaust Memorial Museum, Holocaust Encyclopedia",
+    "kind": "reference work"
+  },
+  {
+    "id": "wannsee-protocol",
+    "name": "Protocol of the Wannsee Conference",
+    "kind": "state record"
+  },
+  {
+    "id": "judaism-as-a-civilization",
+    "name": "Mordecai Kaplan, Judaism as a Civilization (1934)",
+    "kind": "Jewish philosophy"
+  },
+  {
+    "id": "nuremberg-laws",
+    "name": "Nuremberg Laws",
+    "kind": "law"
+  },
+  {
+    "id": "einsatzgruppen-reports",
+    "name": "Einsatzgruppen operational reports",
+    "kind": "state record"
+  },
+  {
+    "id": "ringelblum-archive",
+    "name": "Emanuel Ringelblum and others, Underground Archive of the Warsaw Ghetto",
+    "kind": "testimony"
+  },
+  {
+    "id": "stroop-report",
+    "name": "Stroop Report",
+    "kind": "state record"
+  },
+  {
+    "id": "anne-frank-diary",
+    "name": "Anne Frank, The Diary of a Young Girl",
+    "kind": "diary"
+  },
+  {
+    "id": "anne-frank-house",
+    "name": "Anne Frank House, Amsterdam",
+    "kind": "reference work"
+  },
+  {
+    "id": "israel-declaration",
+    "name": "Declaration of the Establishment of the State of Israel",
+    "kind": "political document"
+  },
+  {
+    "id": "un-resolution-181",
+    "name": "United Nations General Assembly Resolution 181",
+    "kind": "UN document"
+  },
+  {
+    "id": "un-resolution-194",
+    "name": "United Nations General Assembly Resolution 194",
+    "kind": "UN document"
+  },
+  {
+    "id": "un-resolution-242",
+    "name": "United Nations Security Council Resolution 242",
+    "kind": "UN document"
+  },
+  {
+    "id": "un-resolution-338",
+    "name": "United Nations Security Council Resolution 338",
+    "kind": "UN document"
+  },
+  {
+    "id": "armistice-agreements",
+    "name": "Armistice agreements between Israel and its neighbours",
+    "kind": "treaty"
+  },
+  {
+    "id": "iraq-denaturalisation-law",
+    "name": "Iraq, law on giving up nationality",
+    "kind": "law"
+  },
+  {
+    "id": "law-of-return",
+    "name": "Israel, Law of Return",
+    "kind": "law"
+  },
+  {
+    "id": "schneerson-basi-legani",
+    "name": "Menachem Mendel Schneerson, Basi LeGani (first discourse)",
+    "kind": "Hasidic text"
+  },
+  {
+    "id": "schneerson-days-in-chabad",
+    "name": "Chabad, chronologies of the life of Menachem Mendel Schneerson",
+    "kind": "biography"
+  },
+  {
+    "id": "eichmann-judgment",
+    "name": "Judgment in the trial of Adolf Eichmann",
+    "kind": "legal record"
+  },
+  {
+    "id": "ovadia-yosef-ruling",
+    "name": "Ovadia Yosef, ruling on the Beta Israel",
+    "kind": "Jewish law"
+  },
+  {
+    "id": "israel-statistics",
+    "name": "Israel Central Bureau of Statistics",
+    "kind": "statistics"
+  },
+  {
+    "id": "oslo-accords",
+    "name": "Declaration of Principles on Interim Self-Government Arrangements",
+    "kind": "treaty"
+  },
+  {
+    "id": "us-v-bowers",
+    "name": "United States v. Robert Bowers",
+    "kind": "legal record"
+  },
+  {
+    "id": "un-coi-reports",
+    "name": "United Nations Commission of Inquiry on the Occupied Palestinian Territory and Israel",
+    "kind": "UN document"
+  },
+  {
+    "id": "gaza-health-ministry",
+    "name": "Gaza Ministry of Health",
+    "kind": "statistics"
+  },
+  {
+    "id": "sefer-zerubbabel",
+    "name": "Book of Zerubbabel (Sefer Zerubbabel)",
+    "kind": "Jewish apocalypse"
+  },
+  {
     "id": "goryeo-dogyeong",
     "name": "Xu Jing, Illustrated Account of Goryeo",
     "kind": "travel account"

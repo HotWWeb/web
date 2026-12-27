@@ -1,0 +1,4849 @@
+[
+  {
+    "id": "merneptah-stele",
+    "title": "First mention of Israel outside the Bible",
+    "summary": "A victory monument of Pharaoh Merneptah lists Israel among the peoples he claims to have defeated in Canaan.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1213,
+      "end": -1203
+    },
+    "sequence": 415,
+    "era": "judaism-judges",
+    "region": "egypt",
+    "place": "Thebes",
+    "locations": [
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "merneptah-stele",
+        "ref": "line 27"
+      }
+    ],
+    "note": "The stone names a people, not a kingdom. It is usually dated to about 1208 BC."
+  },
+  {
+    "id": "tel-dan-stele",
+    "title": "The Tel Dan inscription names the House of David",
+    "summary": "A king of Aram boasts of victories over Israel. His inscription is the earliest widely accepted mention of David outside the Bible.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -870,
+      "end": -750
+    },
+    "sequence": 766,
+    "era": "judaism-two-kingdoms",
+    "region": "holy-land",
+    "place": "Dan",
+    "locations": [
+      {
+        "place": "dan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "tel-dan-stele",
+        "ref": "line 9"
+      }
+    ],
+    "note": "Most scholars credit it to King Hazael of Damascus, in the second half of the ninth century BC."
+  },
+  {
+    "id": "mesha-stele",
+    "title": "The Mesha Stele",
+    "summary": "King Mesha of Moab records his revolt against Israel. His inscription mentions Israel's God by name.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -840,
+      "end": -840
+    },
+    "sequence": 767,
+    "era": "judaism-two-kingdoms",
+    "region": "transjordan",
+    "place": "Dibon, Moab",
+    "locations": [
+      {
+        "place": "dibon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "mesha-stele",
+        "ref": "whole text"
+      },
+      {
+        "work": "hebrew-bible",
+        "ref": "2 Kings 3:4–27"
+      }
+    ]
+  },
+  {
+    "id": "silver-scrolls",
+    "title": "The silver scrolls of Ketef Hinnom",
+    "summary": "The priestly blessing is written on two tiny silver scrolls, the oldest known copies of words from the Bible.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -650,
+      "end": -550
+    },
+    "sequence": 895,
+    "era": "judaism-two-kingdoms",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "ketef-hinnom-scrolls",
+        "ref": "both amulets"
+      },
+      {
+        "work": "hebrew-bible",
+        "ref": "Numbers 6:24–26"
+      }
+    ],
+    "note": "Found in a tomb in 1979. They are usually dated to about 600 BC."
+  },
+  {
+    "id": "elephantine-community",
+    "title": "Jews at Elephantine in Egypt",
+    "summary": "Jewish soldiers serving Persia live on an island in the Nile, where they have a temple of their own. Their letters and contracts survive.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -495,
+      "end": -399
+    },
+    "sequence": 1105,
+    "era": "judaism-return",
+    "region": "egypt",
+    "place": "Elephantine",
+    "locations": [
+      {
+        "place": "elephantine",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "elephantine-papyri",
+        "ref": "letters and contracts"
+      }
+    ],
+    "note": "The dates are those of the main surviving documents. The settlement is older."
+  },
+  {
+    "id": "great-assembly",
+    "title": "The Men of the Great Assembly",
+    "summary": "By rabbinic tradition a council of sages and prophets passes on the Torah after the exile and shapes the first set prayers.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -430,
+      "end": -335
+    },
+    "sequence": 1155,
+    "era": "judaism-return",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "mishnah",
+        "ref": "Avot 1:1"
+      },
+      {
+        "work": "babylonian-talmud",
+        "ref": "Berakhot 33a"
+      }
+    ],
+    "note": "It is known only from later rabbinic writings, and many historians doubt that it was a formal body."
+  },
+  {
+    "id": "jewish-sects",
+    "title": "Pharisees, Sadducees and Essenes",
+    "summary": "Jews disagree about how to interpret the Torah. Pharisees follow oral traditions, Sadducees reject them, and Essenes keep apart in strict communities.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -150,
+      "end": -140
+    },
+    "sequence": 1285,
+    "era": "judaism-hasmoneans",
+    "region": "holy-land",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "antiquities",
+        "ref": "13.5.9"
+      },
+      {
+        "work": "jewish-war",
+        "ref": "2.8"
+      }
+    ],
+    "note": "Josephus first mentions the three groups in the time of Jonathan."
+  },
+  {
+    "id": "john-hyrcanus",
+    "title": "John Hyrcanus expands the kingdom",
+    "summary": "Hyrcanus conquers his neighbours, destroys the Samaritan temple on Mount Gerizim and makes the Idumeans adopt Judaism.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -134,
+      "end": -104
+    },
+    "sequence": 1302,
+    "era": "judaism-hasmoneans",
+    "region": "holy-land",
+    "place": "Judea, Samaria and Idumea",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "mount-gerizim",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "antiquities",
+        "ref": "13.8–13.10"
+      }
+    ]
+  },
+  {
+    "id": "qumran-community",
+    "title": "The community at Qumran",
+    "summary": "A strict Jewish group lives near the caves where the Dead Sea Scrolls are later found.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -100,
+      "end": 68
+    },
+    "sequence": 1303,
+    "era": "judaism-hasmoneans",
+    "region": "holy-land",
+    "place": "Qumran, by the Dead Sea",
+    "locations": [
+      {
+        "place": "qumran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "dead-sea-scrolls",
+        "ref": "Community Rule"
+      },
+      {
+        "work": "jewish-war",
+        "ref": "2.8"
+      }
+    ],
+    "note": "Most scholars link the group to the Essenes, but this is disputed."
+  },
+  {
+    "id": "alexander-jannaeus",
+    "title": "Reign of Alexander Jannaeus",
+    "summary": "The Hasmonean king enlarges Judea and fights a civil war with opponents who include Pharisees.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -103,
+      "end": -76
+    },
+    "sequence": 1304,
+    "era": "judaism-hasmoneans",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "antiquities",
+        "ref": "13.12–13.15"
+      }
+    ]
+  },
+  {
+    "id": "salome-alexandra",
+    "title": "Reign of Queen Salome Alexandra",
+    "summary": "The last queen of an independent Judea makes peace with the Pharisees, and rabbinic tradition remembers her reign as a time of plenty.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -76,
+      "end": -67
+    },
+    "sequence": 1305,
+    "era": "judaism-hasmoneans",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "antiquities",
+        "ref": "13.16"
+      },
+      {
+        "work": "babylonian-talmud",
+        "ref": "Ta'anit 23a"
+      }
+    ]
+  },
+  {
+    "id": "hillel-and-shammai",
+    "title": "Hillel and Shammai teach",
+    "summary": "Two great teachers found rival schools. Hillel sums up the Torah as not doing to others what is hateful to you.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -30,
+      "end": 10
+    },
+    "sequence": 1345,
+    "era": "judaism-rome",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "mishnah",
+        "ref": "Avot 1:12–15"
+      },
+      {
+        "work": "babylonian-talmud",
+        "ref": "Shabbat 31a"
+      }
+    ]
+  },
+  {
+    "id": "roman-province-of-judea",
+    "title": "Judea comes under Roman governors",
+    "summary": "Rome removes Herod's son Archelaus and rules Judea directly. A census leads Judas the Galilean to call for resistance.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 6,
+      "end": 6
+    },
+    "sequence": 1425,
+    "era": "judaism-rome",
+    "region": "holy-land",
+    "place": "Judea",
+    "locations": [
+      {
+        "place": "caesarea",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "antiquities",
+        "ref": "17.13–18.1"
+      }
+    ]
+  },
+  {
+    "id": "philo-of-alexandria",
+    "title": "Philo pleads for the Jews of Alexandria",
+    "summary": "After mobs attack the Jews of Alexandria, the philosopher Philo leads a delegation to the emperor Caligula. His books read the Torah through Greek philosophy.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 38,
+      "end": 41
+    },
+    "sequence": 1900,
+    "era": "judaism-rome",
+    "region": "egypt",
+    "place": "Alexandria and Rome",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "philo-embassy",
+        "ref": "whole work"
+      },
+      {
+        "work": "antiquities",
+        "ref": "18.8"
+      }
+    ]
+  },
+  {
+    "id": "first-jewish-revolt",
+    "title": "The great revolt against Rome",
+    "summary": "Judea rises against Roman rule. Rome crushes Galilee first, then takes Jerusalem and the last fortresses.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 66,
+      "end": 73
+    },
+    "sequence": 2095,
+    "era": "judaism-rome",
+    "region": "holy-land",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "yodfat",
+        "certainty": "known"
+      },
+      {
+        "place": "gamla",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "jewish-war",
+        "ref": "2.17–7.9"
+      }
+    ],
+    "note": "The last fortress, Masada, fell in AD 73 or 74."
+  },
+  {
+    "id": "yavne",
+    "title": "Yohanan ben Zakkai gathers the sages at Yavne",
+    "summary": "By tradition the sage escapes besieged Jerusalem in a coffin and wins leave to teach at Yavne, where Judaism is rebuilt without a Temple.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 70,
+      "end": 70
+    },
+    "sequence": 2102,
+    "era": "judaism-rome",
+    "region": "holy-land",
+    "place": "Yavne",
+    "locations": [
+      {
+        "place": "yavne",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "babylonian-talmud",
+        "ref": "Gittin 56a–b"
+      },
+      {
+        "work": "mishnah",
+        "ref": "Rosh Hashanah 4:1"
+      }
+    ],
+    "note": "The Talmud tells more than one version of the story."
+  },
+  {
+    "id": "fall-of-masada",
+    "title": "The fall of Masada",
+    "summary": "The last rebels hold a desert fortress against a Roman siege. Josephus says that they killed themselves rather than surrender.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 73,
+      "end": 74
+    },
+    "sequence": 2103,
+    "era": "judaism-rome",
+    "region": "holy-land",
+    "place": "Masada",
+    "locations": [
+      {
+        "place": "masada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "jewish-war",
+        "ref": "7.8–7.9"
+      }
+    ],
+    "note": "Historians and archaeologists question parts of the account."
+  },
+  {
+    "id": "josephus-writes",
+    "title": "Josephus writes the history of his people",
+    "summary": "A former rebel commander, now living under Roman protection, records the revolt and then the whole history of the Jews.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 75,
+      "end": 94
+    },
+    "sequence": 2104,
+    "era": "judaism-rome",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "jewish-war",
+        "ref": "preface"
+      },
+      {
+        "work": "antiquities",
+        "ref": "preface; 20.12"
+      }
+    ]
+  },
+  {
+    "id": "prayers-at-yavne",
+    "title": "The daily prayers are put in order",
+    "summary": "Under Rabban Gamaliel II the sages arrange the eighteen blessings of the Amidah, the core of daily prayer ever since.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 80,
+      "end": 110
+    },
+    "sequence": 2125,
+    "era": "judaism-rome",
+    "region": "holy-land",
+    "place": "Yavne",
+    "locations": [
+      {
+        "place": "yavne",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "babylonian-talmud",
+        "ref": "Berakhot 28b"
+      }
+    ]
+  },
+  {
+    "id": "diaspora-revolt",
+    "title": "Revolts across the eastern Roman Empire",
+    "summary": "Jewish revolts spread through Cyrenaica, Egypt and Cyprus. Rome's response destroys many communities, including most of Egypt's.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 115,
+      "end": 117
+    },
+    "sequence": 11151,
+    "era": "judaism-rome",
+    "region": "egypt",
+    "place": "Cyrenaica, Egypt and Cyprus",
+    "locations": [
+      {
+        "place": "cyrene",
+        "certainty": "known"
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      },
+      {
+        "place": "salamis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "68.32"
+      },
+      {
+        "work": "church-history",
+        "ref": "4.2"
+      }
+    ]
+  },
+  {
+    "id": "bar-kokhba-revolt",
+    "title": "The Bar Kokhba revolt",
+    "summary": "Simon bar Kokhba leads a revolt and sets up a Jewish state, which some see as the start of the messianic age. Rome crushes it with huge loss of life.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 132,
+      "end": 135
+    },
+    "sequence": 11321,
+    "era": "judaism-rome",
+    "region": "holy-land",
+    "place": "Judea",
+    "locations": [
+      {
+        "place": "betar",
+        "certainty": "known"
+      },
+      {
+        "place": "herodium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "69.12–69.14"
+      },
+      {
+        "work": "church-history",
+        "ref": "4.6"
+      },
+      {
+        "work": "jerusalem-talmud",
+        "ref": "Ta'anit 4:5"
+      }
+    ],
+    "note": "Rabbi Akiva is said to have hailed Bar Kokhba as the Messiah. His own letters were found in caves near the Dead Sea."
+  },
+  {
+    "id": "aelia-capitolina",
+    "title": "Jews are barred from Jerusalem",
+    "summary": "Hadrian bans Jews from Jerusalem, now the Roman city of Aelia Capitolina. Judea is renamed Syria Palaestina.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 135,
+      "end": 136
+    },
+    "sequence": 11351,
+    "era": "judaism-rome",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "church-history",
+        "ref": "4.6"
+      },
+      {
+        "work": "cassius-dio",
+        "ref": "69.12"
+      }
+    ]
+  },
+  {
+    "id": "death-of-akiva",
+    "title": "Rabbi Akiva dies a martyr",
+    "summary": "Akiva is put to death for teaching the Torah. The Talmud says that he died reciting the Shema.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 135,
+      "end": 136
+    },
+    "sequence": 11352,
+    "era": "judaism-rome",
+    "region": "holy-land",
+    "place": "Caesarea",
+    "locations": [
+      {
+        "place": "caesarea",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "babylonian-talmud",
+        "ref": "Berakhot 61b"
+      }
+    ]
+  },
+  {
+    "id": "sages-at-usha",
+    "title": "The sages regroup in Galilee",
+    "summary": "After the revolt, Akiva's surviving students renew the study of the Torah in Galilee. Their teachings fill much of the Mishnah.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 138,
+      "end": 165
+    },
+    "sequence": 11381,
+    "era": "judaism-rabbis",
+    "region": "holy-land",
+    "place": "Usha",
+    "locations": [
+      {
+        "place": "usha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "song-of-songs-rabbah",
+        "ref": "2:5"
+      },
+      {
+        "work": "babylonian-talmud",
+        "ref": "Yevamot 62b"
+      }
+    ]
+  },
+  {
+    "id": "mishnah-compiled",
+    "title": "The Mishnah is compiled",
+    "summary": "Judah the Prince gathers the oral teachings of the sages into six orders. The Mishnah becomes the basis of rabbinic law.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 220
+    },
+    "sequence": 12001,
+    "era": "judaism-rabbis",
+    "region": "holy-land",
+    "place": "Sepphoris",
+    "locations": [
+      {
+        "place": "sepphoris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "mishnah",
+        "ref": "whole work"
+      },
+      {
+        "work": "sherira-letter",
+        "ref": "on the writing of the Mishnah"
+      }
+    ]
+  },
+  {
+    "id": "caracalla-citizenship",
+    "title": "Jews become Roman citizens",
+    "summary": "The emperor Caracalla gives citizenship to nearly all free people of the empire, Jews among them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 212,
+      "end": 212
+    },
+    "sequence": 12121,
+    "era": "judaism-rabbis",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "constitutio-antoniniana",
+        "ref": "whole text"
+      },
+      {
+        "work": "digest",
+        "ref": "50.2.3.3"
+      }
+    ]
+  },
+  {
+    "id": "academy-of-sura",
+    "title": "Rav founds the academy of Sura",
+    "summary": "Rav returns from Galilee with the Mishnah, and Babylonia becomes a centre of Jewish learning for eight centuries.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 219,
+      "end": 225
+    },
+    "sequence": 12191,
+    "era": "judaism-rabbis",
+    "region": "mesopotamia",
+    "place": "Sura, Babylonia",
+    "locations": [
+      {
+        "place": "sura",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "sherira-letter",
+        "ref": "on Rav and Samuel"
+      }
+    ]
+  },
+  {
+    "id": "dura-europos-synagogue",
+    "title": "The painted synagogue of Dura-Europos",
+    "summary": "A synagogue on the Euphrates is covered with paintings of Bible scenes, including Moses, Esther and Ezekiel.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 244,
+      "end": 245
+    },
+    "sequence": 12441,
+    "era": "judaism-rabbis",
+    "region": "syria",
+    "place": "Dura-Europos",
+    "locations": [
+      {
+        "place": "dura-europos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "dura-europos-inscription",
+        "ref": "building inscription"
+      }
+    ]
+  },
+  {
+    "id": "academy-of-pumbedita",
+    "title": "The academy of Pumbedita",
+    "summary": "After the town of Nehardea is destroyed, a second great academy grows up at Pumbedita under Judah bar Ezekiel.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 259,
+      "end": 260
+    },
+    "sequence": 12591,
+    "era": "judaism-rabbis",
+    "region": "mesopotamia",
+    "place": "Pumbedita, Babylonia",
+    "locations": [
+      {
+        "place": "pumbedita",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "sherira-letter",
+        "ref": "on Pumbedita"
+      }
+    ]
+  },
+  {
+    "id": "jews-of-cologne",
+    "title": "Jews are recorded in Cologne",
+    "summary": "An edict of Constantine lets Cologne's city council call on Jews to serve. It is the oldest written record of Jews in Germany.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 321,
+      "end": 321
+    },
+    "sequence": 13211,
+    "era": "judaism-rabbis",
+    "region": "western-europe",
+    "place": "Cologne",
+    "locations": [
+      {
+        "place": "cologne",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "theodosian-code",
+        "ref": "16.8.3"
+      }
+    ]
+  },
+  {
+    "id": "jerusalem-talmud",
+    "title": "The Jerusalem Talmud takes shape",
+    "summary": "The sages of Galilee complete their discussions of the Mishnah, known as the Jerusalem or Palestinian Talmud.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 350,
+      "end": 425
+    },
+    "sequence": 13501,
+    "era": "judaism-rabbis",
+    "region": "holy-land",
+    "place": "Tiberias",
+    "locations": [
+      {
+        "place": "tiberias",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "jerusalem-talmud",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "hillel-ii-calendar",
+    "title": "A fixed Jewish calendar",
+    "summary": "By tradition the patriarch Hillel II publishes the rules of the calendar, so that Jews everywhere can keep the festivals on the same days.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 358,
+      "end": 359
+    },
+    "sequence": 13581,
+    "era": "judaism-rabbis",
+    "region": "holy-land",
+    "place": "Tiberias",
+    "locations": [
+      {
+        "place": "tiberias",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "sefer-ha-ibbur",
+        "ref": "3.7"
+      }
+    ],
+    "note": "This is first recorded about 1123, quoting Hai Gaon. The calendar probably reached its present form centuries after Hillel."
+  },
+  {
+    "id": "julian-and-the-temple",
+    "title": "Julian plans to rebuild the Temple",
+    "summary": "The pagan emperor Julian orders the Temple rebuilt, but fire stops the work and he is soon killed in battle.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 363,
+      "end": 363
+    },
+    "sequence": 13631,
+    "era": "judaism-rabbis",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "ammianus",
+        "ref": "23.1.2–3"
+      }
+    ]
+  },
+  {
+    "id": "himyar",
+    "title": "Jewish kings of Himyar",
+    "summary": "The kings of Himyar in southern Arabia turn to Judaism. The last of them, Yusuf Dhu Nuwas, persecutes Christians and falls to an army from Ethiopia.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 380,
+      "end": 525
+    },
+    "sequence": 13801,
+    "era": "judaism-rabbis",
+    "region": "arabia",
+    "place": "Zafar, in Yemen",
+    "locations": [
+      {
+        "place": "zafar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "himyarite-inscriptions",
+        "ref": "royal inscriptions"
+      },
+      {
+        "work": "book-of-the-himyarites",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "end-of-the-patriarchate",
+    "title": "The patriarchate ends",
+    "summary": "The family that has led the Jews of the Roman Empire for centuries dies out or loses its office, and Rome does not replace it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 415,
+      "end": 429
+    },
+    "sequence": 14151,
+    "era": "judaism-rabbis",
+    "region": "holy-land",
+    "place": "Tiberias",
+    "locations": [
+      {
+        "place": "tiberias",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "theodosian-code",
+        "ref": "16.8.22; 16.8.29"
+      }
+    ]
+  },
+  {
+    "id": "babylonian-talmud",
+    "title": "The Babylonian Talmud is completed",
+    "summary": "Generations of debate on the Mishnah are edited into the Babylonian Talmud, the central text of rabbinic learning.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 500,
+      "end": 600
+    },
+    "sequence": 15001,
+    "era": "judaism-rabbis",
+    "region": "mesopotamia",
+    "place": "Sura and Pumbedita",
+    "locations": [
+      {
+        "place": "sura",
+        "certainty": "approximate"
+      },
+      {
+        "place": "pumbedita",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "babylonian-talmud",
+        "ref": "Bava Metzia 86a"
+      },
+      {
+        "work": "sherira-letter",
+        "ref": "on the end of the Talmud"
+      }
+    ],
+    "note": "Tradition credits Rav Ashi and Ravina, who both died by about AD 500. Scholars think that editing went on into the sixth century or later."
+  },
+  {
+    "id": "justinian-novella-146",
+    "title": "Justinian rules on synagogue reading",
+    "summary": "The emperor allows the Torah to be read in Greek in synagogues and bans the teaching of what he calls the deuterosis, the oral tradition.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 553,
+      "end": 553
+    },
+    "sequence": 15531,
+    "era": "judaism-rabbis",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "novellae-of-justinian",
+        "ref": "146"
+      }
+    ]
+  },
+  {
+    "id": "visigothic-persecution",
+    "title": "Persecution in Visigothic Spain",
+    "summary": "The Christian kings of Spain order Jews to convert or leave. Later laws ban Jewish practice, and in 694 a council condemns Jews to slavery.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 613,
+      "end": 711
+    },
+    "sequence": 16131,
+    "era": "judaism-rabbis",
+    "region": "iberia",
+    "place": "Toledo",
+    "locations": [
+      {
+        "place": "toledo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "visigothic-code",
+        "ref": "12.2–12.3"
+      },
+      {
+        "work": "councils",
+        "ref": "Toledo XVII (694), canon 8"
+      }
+    ],
+    "note": "The laws were not always enforced. They ended with the Muslim conquest that began in 711."
+  },
+  {
+    "id": "masoretes",
+    "title": "The Masoretes fix the text of the Bible",
+    "summary": "Scholars add vowels, accents and notes to the Hebrew text, so that it is copied and chanted in the same way everywhere.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 650,
+      "end": 950
+    },
+    "sequence": 16501,
+    "era": "judaism-geonim",
+    "region": "holy-land",
+    "place": "Tiberias",
+    "locations": [
+      {
+        "place": "tiberias",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "aleppo-codex",
+        "ref": "whole manuscript"
+      }
+    ]
+  },
+  {
+    "id": "khazar-conversion",
+    "title": "The Khazar rulers adopt Judaism",
+    "summary": "The rulers of the Khazars, a Turkic people north of the Caucasus, take up Judaism.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 740,
+      "end": 865
+    },
+    "sequence": 17401,
+    "era": "judaism-geonim",
+    "region": "eastern-europe",
+    "place": "Atil, on the lower Volga",
+    "locations": [
+      {
+        "place": "atil",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "khazar-correspondence",
+        "ref": "reply of King Joseph"
+      },
+      {
+        "work": "kuzari",
+        "ref": "1.1"
+      }
+    ],
+    "note": "Sources disagree about the date, and historians debate how many ordinary Khazars followed."
+  },
+  {
+    "id": "karaites",
+    "title": "Anan ben David and the Karaites",
+    "summary": "Anan breaks with the rabbis of Babylonia. The Karaite movement that later claims him accepts the written Bible but not the Talmud.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 760,
+      "end": 770
+    },
+    "sequence": 17601,
+    "era": "judaism-geonim",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "book-of-lights",
+        "ref": "part 1"
+      }
+    ]
+  },
+  {
+    "id": "first-prayer-book",
+    "title": "Amram Gaon writes a prayer book",
+    "summary": "The head of the Sura academy sends an order of prayers to a community in Spain. It is the oldest known complete Jewish prayer book.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 860,
+      "end": 875
+    },
+    "sequence": 18601,
+    "era": "judaism-geonim",
+    "region": "mesopotamia",
+    "place": "Sura, Babylonia",
+    "locations": [
+      {
+        "place": "sura",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "seder-rav-amram",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "aleppo-codex",
+    "title": "The Aleppo Codex",
+    "summary": "Aaron ben Asher adds the vowels and notes to a Bible manuscript that Maimonides later treats as the model text.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 920,
+      "end": 930
+    },
+    "sequence": 19201,
+    "era": "judaism-geonim",
+    "region": "holy-land",
+    "place": "Tiberias",
+    "locations": [
+      {
+        "place": "tiberias",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "aleppo-codex",
+        "ref": "whole manuscript"
+      },
+      {
+        "work": "mishneh-torah",
+        "ref": "Torah Scrolls 8:4"
+      }
+    ],
+    "note": "The book was kept in Aleppo for centuries. Part of it has been missing since a riot there in 1947."
+  },
+  {
+    "id": "saadia-gaon",
+    "title": "Saadia becomes head of the academy of Sura",
+    "summary": "Born in Egypt, Saadia defends rabbinic Judaism against the Karaites, translates the Bible into Arabic and writes the first major Jewish work of philosophy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 928,
+      "end": 928
+    },
+    "sequence": 19281,
+    "era": "judaism-geonim",
+    "region": "mesopotamia",
+    "place": "Sura, Babylonia",
+    "locations": [
+      {
+        "place": "sura",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "beliefs-and-opinions",
+        "ref": "whole work"
+      },
+      {
+        "work": "sherira-letter",
+        "ref": "on the geonim of Sura"
+      }
+    ]
+  },
+  {
+    "id": "hasdai-ibn-shaprut",
+    "title": "Hasdai ibn Shaprut at the court of Córdoba",
+    "summary": "A Jewish doctor and diplomat serves the caliph, supports Hebrew poets and scholars, and writes to the king of the Khazars.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 950,
+      "end": 961
+    },
+    "sequence": 19501,
+    "era": "judaism-geonim",
+    "region": "iberia",
+    "place": "Córdoba",
+    "locations": [
+      {
+        "place": "cordoba",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "khazar-correspondence",
+        "ref": "letter of Hasdai"
+      }
+    ]
+  },
+  {
+    "id": "golden-age-in-spain",
+    "title": "A golden age in Muslim Spain",
+    "summary": "Jews in Muslim Spain flourish in poetry, science, philosophy and government, though not without setbacks.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 950,
+      "end": 1148
+    },
+    "sequence": 19502,
+    "era": "judaism-geonim",
+    "region": "iberia",
+    "place": "Córdoba, Granada and Toledo",
+    "locations": [
+      {
+        "place": "cordoba",
+        "certainty": "known"
+      },
+      {
+        "place": "granada",
+        "certainty": "known"
+      },
+      {
+        "place": "toledo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "sefer-ha-qabbalah",
+        "ref": "on the rabbis of Spain"
+      }
+    ],
+    "note": "Historians disagree about how golden the age was and when it ended."
+  },
+  {
+    "id": "rabbenu-gershom",
+    "title": "Rabbenu Gershom's rulings",
+    "summary": "The leading rabbi of the Rhineland is said to ban marriage to more than one wife, divorce against a wife's will and the reading of other people's letters.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1000,
+      "end": 1000
+    },
+    "sequence": 20001,
+    "era": "judaism-geonim",
+    "region": "western-europe",
+    "place": "Mainz",
+    "locations": [
+      {
+        "place": "mainz",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "meir-of-rothenburg-responsa",
+        "ref": "collected rulings of Rabbenu Gershom"
+      }
+    ],
+    "note": "The rulings are recorded later, and some may come from later rabbis."
+  },
+  {
+    "id": "cochin-copper-plates",
+    "title": "The copper plates of Cochin",
+    "summary": "A king in Kerala grants the merchant Joseph Rabban and his heirs the rights of a noble, engraved on copper plates.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1000,
+      "end": 1000
+    },
+    "sequence": 20002,
+    "era": "judaism-geonim",
+    "region": "india",
+    "place": "Kodungallur, Kerala",
+    "locations": [
+      {
+        "place": "muziris",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "cochin-plates",
+        "ref": "whole text"
+      }
+    ],
+    "note": "The community's own tradition places its arrival many centuries earlier."
+  },
+  {
+    "id": "samuel-the-nagid",
+    "title": "Samuel the Nagid governs Granada",
+    "summary": "Rabbi, poet and general, Samuel ibn Naghrillah becomes chief minister of a Muslim kingdom.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1037,
+      "end": 1038
+    },
+    "sequence": 20371,
+    "era": "judaism-geonim",
+    "region": "iberia",
+    "place": "Granada",
+    "locations": [
+      {
+        "place": "granada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "sefer-ha-qabbalah",
+        "ref": "on Samuel the Nagid"
+      }
+    ]
+  },
+  {
+    "id": "granada-massacre",
+    "title": "Massacre in Granada",
+    "summary": "A mob kills Samuel's son Joseph, now chief minister, and many of the city's Jews.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1066,
+      "end": 1066
+    },
+    "sequence": 20661,
+    "era": "judaism-medieval",
+    "region": "iberia",
+    "place": "Granada",
+    "locations": [
+      {
+        "place": "granada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "sefer-ha-qabbalah",
+        "ref": "on Joseph the Nagid"
+      },
+      {
+        "work": "abd-allah-memoirs",
+        "ref": "on the fall of the Jewish vizier"
+      }
+    ]
+  },
+  {
+    "id": "rashi",
+    "title": "Rashi explains the Bible and Talmud",
+    "summary": "Rabbi Solomon ben Isaac writes clear commentaries that Jews still read beside the text of the Torah and Talmud.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1070,
+      "end": 1105
+    },
+    "sequence": 20701,
+    "era": "judaism-medieval",
+    "region": "western-europe",
+    "place": "Troyes",
+    "locations": [
+      {
+        "place": "troyes",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "rashi-commentary",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "rhineland-massacres",
+    "title": "Massacres in the Rhineland",
+    "summary": "Bands setting out on the First Crusade attack the Jews of the Rhine towns and demand baptism. Thousands are killed or take their own lives, though some bishops try to protect them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1096,
+      "end": 1096
+    },
+    "sequence": 20961,
+    "era": "judaism-medieval",
+    "region": "western-europe",
+    "place": "Speyer, Worms, Mainz and Cologne",
+    "locations": [
+      {
+        "place": "speyer",
+        "certainty": "known"
+      },
+      {
+        "place": "worms",
+        "certainty": "known"
+      },
+      {
+        "place": "mainz",
+        "certainty": "known"
+      },
+      {
+        "place": "cologne",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "solomon-bar-simson",
+        "ref": "whole work"
+      },
+      {
+        "work": "eliezer-bar-nathan",
+        "ref": "whole work"
+      },
+      {
+        "work": "mainz-anonymous",
+        "ref": "whole work"
+      },
+      {
+        "work": "albert-of-aachen",
+        "ref": "book 1"
+      }
+    ],
+    "note": "Hebrew chronicles of the attacks were written in the following decades. The victims are still mourned in synagogue poems."
+  },
+  {
+    "id": "judah-halevi",
+    "title": "Judah Halevi writes the Kuzari",
+    "summary": "The poet defends Judaism as a conversation with the Khazar king. Soon afterwards he leaves Spain for the Land of Israel.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1138,
+      "end": 1140
+    },
+    "sequence": 21381,
+    "era": "judaism-medieval",
+    "region": "iberia",
+    "place": "Spain",
+    "locations": [
+      {
+        "place": "toledo",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "kuzari",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "norwich-blood-libel",
+    "title": "The blood libel begins at Norwich",
+    "summary": "After a boy named William is found dead, Norwich's Jews are falsely accused of ritual murder. The lie spreads across Europe and costs many lives.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1144,
+      "end": 1144
+    },
+    "sequence": 21441,
+    "era": "judaism-medieval",
+    "region": "western-europe",
+    "place": "Norwich",
+    "locations": [
+      {
+        "place": "norwich",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "thomas-of-monmouth",
+        "ref": "whole work"
+      }
+    ],
+    "note": "The accusation was written up by the monk Thomas of Monmouth some years later."
+  },
+  {
+    "id": "almohad-persecution",
+    "title": "The Almohads persecute Jews and Christians",
+    "summary": "The Almohad rulers of Morocco and southern Spain demand conversion to Islam. Many Jews flee, among them the family of Maimonides.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1146,
+      "end": 1148
+    },
+    "sequence": 21461,
+    "era": "judaism-medieval",
+    "region": "iberia",
+    "place": "North Africa and southern Spain",
+    "locations": [
+      {
+        "place": "fez",
+        "certainty": "known"
+      },
+      {
+        "place": "cordoba",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "sefer-ha-qabbalah",
+        "ref": "on the Almohads"
+      },
+      {
+        "work": "epistle-on-martyrdom",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "benjamin-of-tudela",
+    "title": "The travels of Benjamin of Tudela",
+    "summary": "A traveller from Navarre visits Jewish communities from Spain to Baghdad and records their numbers, trades and leaders.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1165,
+      "end": 1173
+    },
+    "sequence": 21651,
+    "era": "judaism-medieval",
+    "region": "iberia",
+    "place": "Spain to Baghdad and back",
+    "locations": [
+      {
+        "place": "tudela",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "benjamin-itinerary",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "mishneh-torah",
+    "title": "Maimonides writes the Mishneh Torah",
+    "summary": "Moses Maimonides, rabbi and doctor in Egypt, sets out all of Jewish law in a clear order for the first time.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1170,
+      "end": 1180
+    },
+    "sequence": 21701,
+    "era": "judaism-medieval",
+    "region": "egypt",
+    "place": "Fustat, Cairo",
+    "locations": [
+      {
+        "place": "fustat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "mishneh-torah",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "guide-for-the-perplexed",
+    "title": "Maimonides writes the Guide for the Perplexed",
+    "summary": "Maimonides brings together the Torah and the philosophy of Aristotle. The book shapes Jewish thought and is burned by some opponents.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1185,
+      "end": 1191
+    },
+    "sequence": 21851,
+    "era": "judaism-medieval",
+    "region": "egypt",
+    "place": "Fustat, Cairo",
+    "locations": [
+      {
+        "place": "fustat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "guide-for-the-perplexed",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "york-massacre",
+    "title": "The York massacre",
+    "summary": "A mob traps the Jews of York in the royal castle. Most take their own lives, and the rest are killed. The attacks follow the crowning of Richard I and the call for a crusade.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1190,
+      "end": 1190
+    },
+    "sequence": 21901,
+    "era": "judaism-medieval",
+    "region": "western-europe",
+    "place": "York",
+    "locations": [
+      {
+        "place": "york-cliffords-tower",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "ephraim-of-bonn",
+        "ref": "on the events of 1190"
+      },
+      {
+        "work": "william-of-newburgh",
+        "ref": "4.9–4.10"
+      }
+    ],
+    "note": "About 150 people died."
+  },
+  {
+    "id": "paris-talmud-trial",
+    "title": "The Talmud on trial in Paris",
+    "summary": "After complaints from the convert Nicholas Donin and Pope Gregory IX, rabbis have to defend the Talmud in Paris. It is condemned, and cartloads of copies are burned.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1240,
+      "end": 1242
+    },
+    "sequence": 22401,
+    "era": "judaism-medieval",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "vikuah-rabbenu-yehiel",
+        "ref": "whole work"
+      },
+      {
+        "work": "shaali-serufah",
+        "ref": "whole poem"
+      }
+    ],
+    "note": "The burning is usually dated to 1242. Some historians prefer 1241 or 1244."
+  },
+  {
+    "id": "barcelona-disputation",
+    "title": "The Barcelona disputation",
+    "summary": "Nahmanides debates the Messiah and the Talmud with the friar Pablo Christiani before King James I of Aragon, who rewards him. He later has to leave Spain.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1263,
+      "end": 1263
+    },
+    "sequence": 22631,
+    "era": "judaism-medieval",
+    "region": "iberia",
+    "place": "Barcelona",
+    "locations": [
+      {
+        "place": "barcelona",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "nahmanides-disputation",
+        "ref": "whole work"
+      }
+    ],
+    "note": "Jewish and Christian records disagree about who won."
+  },
+  {
+    "id": "statute-of-kalisz",
+    "title": "Jews are protected in Poland",
+    "summary": "Duke Bolesław the Pious gives Jews legal rights and protection. Poland becomes a refuge for Jews leaving western Europe.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1264,
+      "end": 1264
+    },
+    "sequence": 22641,
+    "era": "judaism-medieval",
+    "region": "eastern-europe",
+    "place": "Kalisz",
+    "locations": [
+      {
+        "place": "kalisz",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "statute-of-kalisz",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "nahmanides-in-jerusalem",
+    "title": "Nahmanides restores a synagogue in Jerusalem",
+    "summary": "Nahmanides finds the city in ruins with almost no Jews. He sets up a synagogue and brings people to pray.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1267,
+      "end": 1267
+    },
+    "sequence": 22671,
+    "era": "judaism-medieval",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "nahmanides-letter",
+        "ref": "letter to his son"
+      }
+    ]
+  },
+  {
+    "id": "zohar",
+    "title": "The Zohar appears",
+    "summary": "Moses de León circulates the Zohar, which becomes the central work of Kabbalah, the Jewish mystical tradition.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1280,
+      "end": 1290
+    },
+    "sequence": 22801,
+    "era": "judaism-medieval",
+    "region": "iberia",
+    "place": "Castile",
+    "locations": [
+      {
+        "place": "guadalajara",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "zohar",
+        "ref": "whole work"
+      },
+      {
+        "work": "sefer-yuhasin",
+        "ref": "on the Zohar"
+      }
+    ],
+    "note": "The book presents itself as the teaching of the second-century sage Simeon bar Yohai. Most scholars think that Moses de León and others wrote it."
+  },
+  {
+    "id": "expulsion-from-england",
+    "title": "England expels its Jews",
+    "summary": "King Edward I orders all Jews out of England. They are not allowed to live there openly again for more than 350 years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1290,
+      "end": 1290
+    },
+    "sequence": 22901,
+    "era": "judaism-medieval",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "britain",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "edict-of-expulsion-england",
+        "ref": "18 July 1290"
+      }
+    ]
+  },
+  {
+    "id": "expulsion-from-france",
+    "title": "France expels its Jews",
+    "summary": "Philip IV seizes the property of France's Jews and drives them out. They are let back and expelled again, finally in 1394.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1306,
+      "end": 1306
+    },
+    "sequence": 23061,
+    "era": "judaism-medieval",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "philip-iv-orders",
+        "ref": "orders of 1306"
+      }
+    ]
+  },
+  {
+    "id": "black-death-massacres",
+    "title": "Massacres during the Black Death",
+    "summary": "Jews are falsely accused of causing the plague by poisoning wells, and hundreds of communities are attacked. Pope Clement VI condemns the killings.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1348,
+      "end": 1351
+    },
+    "sequence": 23481,
+    "era": "judaism-medieval",
+    "region": "western-europe",
+    "place": "Strasbourg, Mainz and many other towns",
+    "locations": [
+      {
+        "place": "strasbourg",
+        "certainty": "known"
+      },
+      {
+        "place": "mainz",
+        "certainty": "known"
+      },
+      {
+        "place": "basel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Clement VI, letters of July and September 1348"
+      },
+      {
+        "work": "konigshofen-chronicle",
+        "ref": "on Strasbourg in 1349"
+      }
+    ]
+  },
+  {
+    "id": "massacres-of-1391",
+    "title": "Massacres in Spain",
+    "summary": "Attacks that begin in Seville spread to other cities. Thousands are killed, and many others are forced to become Christians.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1391,
+      "end": 1391
+    },
+    "sequence": 23911,
+    "era": "judaism-medieval",
+    "region": "iberia",
+    "place": "Seville, then much of Spain",
+    "locations": [
+      {
+        "place": "seville",
+        "certainty": "known"
+      },
+      {
+        "place": "cordoba",
+        "certainty": "known"
+      },
+      {
+        "place": "toledo",
+        "certainty": "known"
+      },
+      {
+        "place": "valencia",
+        "certainty": "known"
+      },
+      {
+        "place": "barcelona",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "crescas-letter",
+        "ref": "letter to the Jews of Avignon"
+      }
+    ],
+    "note": "Those who converted, and their descendants, were called conversos."
+  },
+  {
+    "id": "tortosa-disputation",
+    "title": "The disputation of Tortosa",
+    "summary": "Rabbis of Aragon must defend the Talmud before Benedict XIII, a rival pope. Pressure to convert grows.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1413,
+      "end": 1414
+    },
+    "sequence": 24131,
+    "era": "judaism-medieval",
+    "region": "iberia",
+    "place": "Tortosa",
+    "locations": [
+      {
+        "place": "tortosa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "shevet-yehudah",
+        "ref": "on Tortosa"
+      }
+    ]
+  },
+  {
+    "id": "hebrew-printing",
+    "title": "The first dated Hebrew printed books",
+    "summary": "Rashi's commentary on the Torah is printed in southern Italy. Print soon carries Jewish books across the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1475,
+      "end": 1475
+    },
+    "sequence": 24751,
+    "era": "judaism-medieval",
+    "region": "italy",
+    "place": "Reggio di Calabria",
+    "locations": [
+      {
+        "place": "rhegium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "reggio-rashi",
+        "ref": "colophon"
+      }
+    ],
+    "note": "Undated Hebrew books printed in Rome may be a few years older."
+  },
+  {
+    "id": "expulsion-from-spain",
+    "title": "Spain expels its Jews",
+    "summary": "Ferdinand and Isabella order Jews to convert or leave. Those who go become known as Sephardim and settle around the Mediterranean and beyond.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1492,
+      "end": 1492
+    },
+    "sequence": 24921,
+    "era": "judaism-early-modern",
+    "region": "iberia",
+    "place": "Granada",
+    "locations": [
+      {
+        "place": "granada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "alhambra-decree",
+        "ref": "31 March 1492"
+      }
+    ],
+    "note": "Many modern historians think that between 40,000 and 100,000 left. Older estimates are higher."
+  },
+  {
+    "id": "sephardim-in-the-ottoman-empire",
+    "title": "Refugees settle in the Ottoman Empire",
+    "summary": "Sultan Bayezid II lets Jews from Spain settle in his lands. Salonica becomes a largely Jewish city.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1492,
+      "end": 1520
+    },
+    "sequence": 24922,
+    "era": "judaism-early-modern",
+    "region": "asia-minor",
+    "place": "Constantinople and Salonica",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      },
+      {
+        "place": "thessalonica",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "seder-eliyahu-zuta",
+        "ref": "on Bayezid II"
+      }
+    ]
+  },
+  {
+    "id": "forced-conversion-in-portugal",
+    "title": "Portugal forces Jews to convert",
+    "summary": "King Manuel I orders Jews to leave, then has most of them baptised by force. Many keep Jewish customs in secret.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1496,
+      "end": 1497
+    },
+    "sequence": 24961,
+    "era": "judaism-early-modern",
+    "region": "iberia",
+    "place": "Lisbon",
+    "locations": [
+      {
+        "place": "lisbon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "shevet-yehudah",
+        "ref": "on Portugal"
+      },
+      {
+        "work": "manuel-i-edict",
+        "ref": "5 December 1496"
+      }
+    ]
+  },
+  {
+    "id": "venice-ghetto",
+    "title": "The Venice ghetto",
+    "summary": "Venice makes its Jews live in one small district that is locked at night. Its name, ghetto, is later used for such places everywhere.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1516,
+      "end": 1516
+    },
+    "sequence": 25161,
+    "era": "judaism-early-modern",
+    "region": "italy",
+    "place": "Venice",
+    "locations": [
+      {
+        "place": "venice",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "venice-ghetto-decree",
+        "ref": "29 March 1516"
+      }
+    ]
+  },
+  {
+    "id": "printed-talmud",
+    "title": "The first complete printed Talmud",
+    "summary": "The Christian printer Daniel Bomberg publishes the whole Babylonian Talmud. Its page layout and numbering are still used.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1519,
+      "end": 1523
+    },
+    "sequence": 25191,
+    "era": "judaism-early-modern",
+    "region": "italy",
+    "place": "Venice",
+    "locations": [
+      {
+        "place": "venice",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "bomberg-talmud",
+        "ref": "whole edition"
+      }
+    ]
+  },
+  {
+    "id": "luther-against-the-jews",
+    "title": "Luther writes against the Jews",
+    "summary": "Martin Luther, once hopeful that Jews would convert, calls for their synagogues to be burned. The Nazis later quote him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1543,
+      "end": 1543
+    },
+    "sequence": 25431,
+    "era": "judaism-early-modern",
+    "region": "western-europe",
+    "place": "Wittenberg",
+    "locations": [
+      {
+        "place": "wittenberg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "luther-jews",
+        "ref": "whole work"
+      }
+    ],
+    "note": "Many Lutheran churches have since rejected these writings."
+  },
+  {
+    "id": "roman-ghetto",
+    "title": "The Talmud burned and the Roman ghetto set up",
+    "summary": "The Inquisition burns the Talmud in Rome in 1553. Two years later Pope Paul IV confines the city's Jews to a ghetto.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1553,
+      "end": 1555
+    },
+    "sequence": 25531,
+    "era": "judaism-early-modern",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "Paul IV, Cum nimis absurdum (14 July 1555)"
+      }
+    ],
+    "note": "The ghetto lasted, with short breaks, until 1870."
+  },
+  {
+    "id": "shulchan-aruch",
+    "title": "Joseph Karo's code of Jewish law",
+    "summary": "Karo finishes the Shulchan Aruch in Safed, and it is printed in Venice. With notes by Moses Isserles of Kraków it becomes the standard code of Jewish law.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1563,
+      "end": 1565
+    },
+    "sequence": 25631,
+    "era": "judaism-early-modern",
+    "region": "holy-land",
+    "place": "Safed and Venice",
+    "locations": [
+      {
+        "place": "safed",
+        "certainty": "known"
+      },
+      {
+        "place": "venice",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "shulchan-aruch",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "isaac-luria",
+    "title": "Isaac Luria teaches Kabbalah in Safed",
+    "summary": "In about two years Luria changes Kabbalah with his teaching on the broken vessels and the repair of the world. His student Hayyim Vital writes it down.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1570,
+      "end": 1572
+    },
+    "sequence": 25701,
+    "era": "judaism-early-modern",
+    "region": "holy-land",
+    "place": "Safed",
+    "locations": [
+      {
+        "place": "safed",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "etz-hayyim",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "council-of-four-lands",
+    "title": "The Council of Four Lands",
+    "summary": "Jews in Poland govern many of their own affairs through a council of rabbis and community leaders.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1580,
+      "end": 1764
+    },
+    "sequence": 25801,
+    "era": "judaism-early-modern",
+    "region": "eastern-europe",
+    "place": "Lublin",
+    "locations": [
+      {
+        "place": "lublin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "council-of-four-lands-records",
+        "ref": "minute book"
+      }
+    ]
+  },
+  {
+    "id": "jews-of-amsterdam",
+    "title": "Portuguese Jews settle in Amsterdam",
+    "summary": "Descendants of forced converts return openly to Judaism in the Dutch Republic, where Jews can worship in relative freedom.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1595,
+      "end": 1610
+    },
+    "sequence": 25951,
+    "era": "judaism-early-modern",
+    "region": "western-europe",
+    "place": "Amsterdam",
+    "locations": [
+      {
+        "place": "amsterdam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "amsterdam-regulations",
+        "ref": "Remonstrance of Hugo Grotius, 1615"
+      }
+    ]
+  },
+  {
+    "id": "khmelnytsky-massacres",
+    "title": "Massacres in the Khmelnytsky uprising",
+    "summary": "Cossacks and peasants rebel against Polish rule and kill many thousands of Jews.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1648,
+      "end": 1649
+    },
+    "sequence": 26481,
+    "era": "judaism-early-modern",
+    "region": "eastern-europe",
+    "place": "Nemyriv and other towns in Ukraine",
+    "locations": [
+      {
+        "place": "nemyriv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "yeven-metzulah",
+        "ref": "whole work"
+      }
+    ],
+    "note": "Early accounts give far higher numbers than modern historians, whose estimates run from under 20,000 upwards."
+  },
+  {
+    "id": "jews-of-new-amsterdam",
+    "title": "Jews arrive in New Amsterdam",
+    "summary": "Twenty-three refugees from Brazil land in the Dutch colony. Its governor wants them gone, but the Dutch West India Company lets them stay.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1654,
+      "end": 1654
+    },
+    "sequence": 26541,
+    "era": "judaism-early-modern",
+    "region": "americas",
+    "place": "New Amsterdam, now New York",
+    "locations": [
+      {
+        "place": "lower-manhattan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "west-india-company-letter",
+        "ref": "26 April 1655"
+      }
+    ]
+  },
+  {
+    "id": "jews-return-to-england",
+    "title": "Jews return to England",
+    "summary": "Menasseh ben Israel asks Oliver Cromwell to readmit the Jews. No law is passed, but they are allowed to worship and to buy a burial ground.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1655,
+      "end": 1657
+    },
+    "sequence": 26551,
+    "era": "judaism-early-modern",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "britain",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "menasseh-humble-addresses",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "spinoza-expelled",
+    "title": "Amsterdam expels Spinoza",
+    "summary": "The Portuguese community bans the young Baruch Spinoza for his opinions. His later work helps to start modern criticism of the Bible.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1656,
+      "end": 1656
+    },
+    "sequence": 26561,
+    "era": "judaism-early-modern",
+    "region": "western-europe",
+    "place": "Amsterdam",
+    "locations": [
+      {
+        "place": "amsterdam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "spinoza-ban",
+        "ref": "27 July 1656"
+      },
+      {
+        "work": "theological-political-treatise",
+        "ref": "chapters 7–10"
+      }
+    ]
+  },
+  {
+    "id": "sabbatai-zevi",
+    "title": "Sabbatai Zevi is hailed as the Messiah",
+    "summary": "Communities from Yemen to Amsterdam prepare for redemption. Arrested by the Ottoman sultan, Sabbatai converts to Islam, and most followers lose hope.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1665,
+      "end": 1666
+    },
+    "sequence": 26651,
+    "era": "judaism-early-modern",
+    "region": "asia-minor",
+    "place": "Gaza, Smyrna and Constantinople",
+    "locations": [
+      {
+        "place": "gaza",
+        "certainty": "known"
+      },
+      {
+        "place": "smyrna",
+        "certainty": "known"
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "glikl-memoirs",
+        "ref": "book 2"
+      }
+    ]
+  },
+  {
+    "id": "glikl-of-hameln",
+    "title": "Glikl of Hameln writes her memoirs",
+    "summary": "A businesswoman and mother of a large family records her life in Yiddish, a rare view of Jewish life through a woman's eyes.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1691,
+      "end": 1719
+    },
+    "sequence": 26911,
+    "era": "judaism-early-modern",
+    "region": "western-europe",
+    "place": "Hamburg and Metz",
+    "locations": [
+      {
+        "place": "hamburg",
+        "certainty": "known"
+      },
+      {
+        "place": "metz",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "glikl-memoirs",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "baal-shem-tov",
+    "title": "The Baal Shem Tov and the start of Hasidism",
+    "summary": "Israel ben Eliezer teaches that joy, prayer and closeness to God are open to every Jew. His followers become the Hasidic movement.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1736,
+      "end": 1760
+    },
+    "sequence": 27361,
+    "era": "judaism-early-modern",
+    "region": "eastern-europe",
+    "place": "Medzhybizh",
+    "locations": [
+      {
+        "place": "medzhybizh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "shivhei-ha-besht",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "vilna-ban-on-hasidism",
+    "title": "The Vilna Gaon opposes Hasidism",
+    "summary": "The community led by Elijah, the Vilna Gaon, bans the Hasidim. The two sides dispute how prayer and study should be balanced.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1772,
+      "end": 1772
+    },
+    "sequence": 27721,
+    "era": "judaism-emancipation",
+    "region": "eastern-europe",
+    "place": "Vilnius",
+    "locations": [
+      {
+        "place": "vilnius",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "zemir-aritzim",
+        "ref": "collected bans of 1772"
+      }
+    ]
+  },
+  {
+    "id": "haskalah",
+    "title": "Moses Mendelssohn and the Haskalah",
+    "summary": "Mendelssohn translates the Torah into German and, in Jerusalem, argues for freedom of conscience. He inspires the Jewish Enlightenment.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1783,
+      "end": 1783
+    },
+    "sequence": 27831,
+    "era": "judaism-emancipation",
+    "region": "western-europe",
+    "place": "Berlin",
+    "locations": [
+      {
+        "place": "berlin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "mendelssohn-jerusalem",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "letter-to-newport",
+    "title": "Washington writes to the Jews of Newport",
+    "summary": "The president promises a government that gives \"to bigotry no sanction\".",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1790,
+      "end": 1790
+    },
+    "sequence": 27901,
+    "era": "judaism-emancipation",
+    "region": "americas",
+    "place": "Newport, Rhode Island",
+    "locations": [
+      {
+        "place": "newport",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "washington-newport-letter",
+        "ref": "18 August 1790"
+      }
+    ]
+  },
+  {
+    "id": "emancipation-in-france",
+    "title": "France makes Jews equal citizens",
+    "summary": "The National Assembly gives Jews full citizenship. Other countries follow slowly over the next century and more.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1791,
+      "end": 1791
+    },
+    "sequence": 27911,
+    "era": "judaism-emancipation",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "french-emancipation-decree",
+        "ref": "27 September 1791"
+      }
+    ]
+  },
+  {
+    "id": "pale-of-settlement",
+    "title": "The Pale of Settlement",
+    "summary": "Russia limits most Jews to its western lands, home to the largest Jewish population in the world.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1791,
+      "end": 1917
+    },
+    "sequence": 27912,
+    "era": "judaism-emancipation",
+    "region": "eastern-europe",
+    "place": "Western Russian Empire",
+    "locations": [
+      {
+        "place": "vilnius",
+        "certainty": "approximate"
+      },
+      {
+        "place": "berdychiv",
+        "certainty": "approximate"
+      },
+      {
+        "place": "odesa",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "catherine-ii-decree",
+        "ref": "23 December 1791 (Old Style)"
+      }
+    ]
+  },
+  {
+    "id": "volozhin-yeshiva",
+    "title": "The yeshiva of Volozhin",
+    "summary": "Hayyim of Volozhin, a student of the Vilna Gaon, founds the model for the modern yeshiva.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1803,
+      "end": 1803
+    },
+    "sequence": 28031,
+    "era": "judaism-emancipation",
+    "region": "eastern-europe",
+    "place": "Volozhin",
+    "locations": [
+      {
+        "place": "volozhin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "nefesh-hahayyim",
+        "ref": "part 4"
+      }
+    ],
+    "note": "Some sources give a date up to 1807."
+  },
+  {
+    "id": "napoleons-sanhedrin",
+    "title": "Napoleon's Sanhedrin",
+    "summary": "Napoleon calls rabbis and leaders together under an ancient name. They declare that French Jews are loyal citizens.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1807,
+      "end": 1807
+    },
+    "sequence": 28071,
+    "era": "judaism-emancipation",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "grand-sanhedrin-decisions",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "reform-judaism",
+    "title": "The Hamburg Temple and Reform Judaism",
+    "summary": "A new congregation shortens the service and adds German prayers and an organ. It is an early landmark of Reform Judaism.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1818,
+      "end": 1818
+    },
+    "sequence": 28181,
+    "era": "judaism-emancipation",
+    "region": "western-europe",
+    "place": "Hamburg",
+    "locations": [
+      {
+        "place": "hamburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "hamburg-prayer-book",
+        "ref": "edition of 1819"
+      }
+    ]
+  },
+  {
+    "id": "damascus-affair",
+    "title": "The Damascus affair",
+    "summary": "Jews are falsely accused of murdering a monk and tortured. Jewish leaders in Britain and France campaign together for their release.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1840,
+      "end": 1840
+    },
+    "sequence": 28401,
+    "era": "judaism-emancipation",
+    "region": "syria",
+    "place": "Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "damascus-firman",
+        "ref": "sultan's decree of November 1840"
+      }
+    ]
+  },
+  {
+    "id": "modern-orthodoxy",
+    "title": "Samson Raphael Hirsch in Frankfurt",
+    "summary": "Hirsch leads a congregation that keeps Jewish law strictly while taking part in modern culture, a model for Modern Orthodoxy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1851,
+      "end": 1851
+    },
+    "sequence": 28511,
+    "era": "judaism-emancipation",
+    "region": "western-europe",
+    "place": "Frankfurt",
+    "locations": [
+      {
+        "place": "frankfurt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "hirsch-nineteen-letters",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "breslau-seminary",
+    "title": "The Breslau seminary",
+    "summary": "Zacharias Frankel heads a modern rabbinical school between Reform and Orthodoxy. Conservative Judaism grows from this approach.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1854,
+      "end": 1854
+    },
+    "sequence": 28541,
+    "era": "judaism-emancipation",
+    "region": "western-europe",
+    "place": "Breslau, now Wrocław",
+    "locations": [
+      {
+        "place": "wroclaw",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "frankel-darkhei-hamishnah",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "mortara-case",
+    "title": "The Mortara case",
+    "summary": "Papal police take six-year-old Edgardo Mortara from his Jewish parents because a servant had secretly baptised him. Pope Pius IX refuses to return him, despite protests.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1858,
+      "end": 1858
+    },
+    "sequence": 28581,
+    "era": "judaism-emancipation",
+    "region": "italy",
+    "place": "Bologna and Rome",
+    "locations": [
+      {
+        "place": "bologna",
+        "certainty": "known"
+      },
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "mortara-petition",
+        "ref": "petition to Pius IX"
+      }
+    ]
+  },
+  {
+    "id": "emancipation-in-western-europe",
+    "title": "Equal rights in Austria-Hungary and Germany",
+    "summary": "New laws end legal limits on Jews in Austria-Hungary in 1867 and across the German Empire by 1871.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1867,
+      "end": 1871
+    },
+    "sequence": 28671,
+    "era": "judaism-emancipation",
+    "region": "western-europe",
+    "place": "Vienna and Berlin",
+    "locations": [
+      {
+        "place": "vienna",
+        "certainty": "known"
+      },
+      {
+        "place": "berlin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "german-emancipation-law",
+        "ref": "3 July 1869"
+      }
+    ]
+  },
+  {
+    "id": "pogroms-of-1881",
+    "title": "Pogroms in the Russian Empire",
+    "summary": "After the murder of Tsar Alexander II, mobs attack Jews in many towns. New laws add to their hardship.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1881,
+      "end": 1882
+    },
+    "sequence": 28811,
+    "era": "judaism-upheaval",
+    "region": "eastern-europe",
+    "place": "Kropyvnytskyi, Kyiv and Odesa",
+    "locations": [
+      {
+        "place": "kropyvnytskyi",
+        "certainty": "known"
+      },
+      {
+        "place": "kyiv",
+        "certainty": "known"
+      },
+      {
+        "place": "odesa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "may-laws",
+        "ref": "3 May 1882 (Old Style)"
+      }
+    ]
+  },
+  {
+    "id": "great-migration",
+    "title": "The great migration from eastern Europe",
+    "summary": "More than two million Jews leave eastern Europe, most for the United States, fleeing poverty and violence.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1881,
+      "end": 1924
+    },
+    "sequence": 28812,
+    "era": "judaism-upheaval",
+    "region": "americas",
+    "place": "New York",
+    "locations": [
+      {
+        "place": "lower-manhattan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "us-immigration-act",
+        "ref": "1924"
+      }
+    ]
+  },
+  {
+    "id": "revival-of-hebrew",
+    "title": "Hebrew becomes a spoken language again",
+    "summary": "Eliezer Ben-Yehuda settles in Jerusalem and brings up his family in Hebrew. In 1922 it becomes an official language of British-ruled Palestine.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1881,
+      "end": 1922
+    },
+    "sequence": 28813,
+    "era": "judaism-upheaval",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "ben-yehuda-dictionary",
+        "ref": "introduction"
+      },
+      {
+        "work": "mandate-for-palestine",
+        "ref": "article 22"
+      }
+    ]
+  },
+  {
+    "id": "first-aliyah",
+    "title": "The First Aliyah",
+    "summary": "Jews from Russia, Romania and Yemen settle in Ottoman Palestine and found farming villages.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1882,
+      "end": 1903
+    },
+    "sequence": 28821,
+    "era": "judaism-upheaval",
+    "region": "holy-land",
+    "place": "Rishon LeZion and other farm villages",
+    "locations": [
+      {
+        "place": "rishon-lezion",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "bilu-manifesto",
+        "ref": "1882"
+      }
+    ]
+  },
+  {
+    "id": "pittsburgh-platform",
+    "title": "The Pittsburgh Platform",
+    "summary": "American Reform rabbis set aside dietary laws and the hope of a return to Zion. Reform Judaism later changes its mind on much of this.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1885,
+      "end": 1885
+    },
+    "sequence": 28851,
+    "era": "judaism-upheaval",
+    "region": "americas",
+    "place": "Pittsburgh",
+    "locations": [
+      {
+        "place": "pittsburgh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "pittsburgh-platform",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "jewish-theological-seminary",
+    "title": "Conservative Judaism takes root in America",
+    "summary": "The Jewish Theological Seminary is founded in answer to Reform. It becomes the centre of Conservative Judaism.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1886,
+      "end": 1887
+    },
+    "sequence": 28861,
+    "era": "judaism-upheaval",
+    "region": "americas",
+    "place": "New York",
+    "locations": [
+      {
+        "place": "new-york",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "jts-charter",
+        "ref": "1886"
+      }
+    ]
+  },
+  {
+    "id": "dreyfus-affair",
+    "title": "The Dreyfus affair",
+    "summary": "Alfred Dreyfus, a Jewish officer, is wrongly convicted of treason. The case divides France until he is cleared.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1894,
+      "end": 1906
+    },
+    "sequence": 28941,
+    "era": "judaism-upheaval",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "zola-jaccuse",
+        "ref": "13 January 1898"
+      }
+    ]
+  },
+  {
+    "id": "cairo-geniza",
+    "title": "Solomon Schechter and the Cairo Geniza",
+    "summary": "Prompted by a find of the scholars Agnes Lewis and Margaret Gibson, Schechter recovers a vast store of old manuscripts from a synagogue storeroom.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1896,
+      "end": 1897
+    },
+    "sequence": 28961,
+    "era": "judaism-upheaval",
+    "region": "egypt",
+    "place": "Ben Ezra Synagogue, Cairo",
+    "locations": [
+      {
+        "place": "fustat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "cairo-geniza",
+        "ref": "Taylor-Schechter Collection, Cambridge"
+      }
+    ]
+  },
+  {
+    "id": "first-zionist-congress",
+    "title": "The First Zionist Congress",
+    "summary": "Theodor Herzl brings together delegates who call for a home for the Jewish people in Palestine.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1897,
+      "end": 1897
+    },
+    "sequence": 28971,
+    "era": "judaism-upheaval",
+    "region": "western-europe",
+    "place": "Basel",
+    "locations": [
+      {
+        "place": "basel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "basel-program",
+        "ref": "30 August 1897"
+      }
+    ]
+  },
+  {
+    "id": "kishinev-pogrom",
+    "title": "The Kishinev pogrom",
+    "summary": "Nearly fifty Jews are killed and hundreds hurt over Easter. The news shocks the world and strengthens calls for Jewish self-defence.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1903,
+      "end": 1903
+    },
+    "sequence": 29031,
+    "era": "judaism-upheaval",
+    "region": "eastern-europe",
+    "place": "Chișinău",
+    "locations": [
+      {
+        "place": "chisinau",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "bialik-slaughter",
+        "ref": "whole poem"
+      }
+    ]
+  },
+  {
+    "id": "protocols-forgery",
+    "title": "The Protocols of the Elders of Zion",
+    "summary": "A Russian newspaper prints a forged plan for Jewish world rule. Shown to be a fake in 1921, it is still used to spread hatred.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1903,
+      "end": 1903
+    },
+    "sequence": 29032,
+    "era": "judaism-upheaval",
+    "region": "eastern-europe",
+    "place": "Saint Petersburg",
+    "locations": [
+      {
+        "place": "saint-petersburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "times-protocols",
+        "ref": "16–18 August 1921"
+      }
+    ]
+  },
+  {
+    "id": "tel-aviv",
+    "title": "Tel Aviv is founded",
+    "summary": "Sixty-six families draw lots for land in the dunes outside Jaffa. The suburb grows into the first modern Hebrew-speaking city.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1909,
+      "end": 1909
+    },
+    "sequence": 29091,
+    "era": "judaism-upheaval",
+    "region": "holy-land",
+    "place": "Tel Aviv",
+    "locations": [
+      {
+        "place": "tel-aviv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "ahuzat-bayit-records",
+        "ref": "land lottery of April 1909"
+      }
+    ]
+  },
+  {
+    "id": "bais-yaakov",
+    "title": "Sarah Schenirer opens a school for girls",
+    "summary": "A seamstress starts a religious school for girls in Kraków. Bais Yaakov schools spread across the Orthodox world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1917,
+      "end": 1917
+    },
+    "sequence": 29171,
+    "era": "judaism-upheaval",
+    "region": "eastern-europe",
+    "place": "Kraków",
+    "locations": [
+      {
+        "place": "krakow",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "schenirer-writings",
+        "ref": "collected writings"
+      }
+    ],
+    "note": "Some sources give 1918."
+  },
+  {
+    "id": "balfour-declaration",
+    "title": "The Balfour Declaration",
+    "summary": "Britain supports a national home for the Jewish people in Palestine, and says that the rights of its other communities must not be harmed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1917,
+      "end": 1917
+    },
+    "sequence": 29172,
+    "era": "judaism-upheaval",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "britain",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "balfour-declaration",
+        "ref": "2 November 1917"
+      }
+    ]
+  },
+  {
+    "id": "ukraine-pogroms",
+    "title": "Pogroms during the Russian Civil War",
+    "summary": "Armies and gangs in Ukraine kill tens of thousands of Jews in more than a thousand attacks.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1918,
+      "end": 1921
+    },
+    "sequence": 29181,
+    "era": "judaism-upheaval",
+    "region": "eastern-europe",
+    "place": "Proskuriv (now Khmelnytskyi), Kyiv and other towns",
+    "locations": [
+      {
+        "place": "khmelnytskyi",
+        "certainty": "known"
+      },
+      {
+        "place": "kyiv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "kyiv-red-cross-report",
+        "ref": "report on the pogroms of 1919"
+      }
+    ],
+    "note": "Estimates of the dead run from about 35,000 to well over 100,000."
+  },
+  {
+    "id": "first-bat-mitzvah",
+    "title": "The first bat mitzvah in America",
+    "summary": "Judith Kaplan, aged twelve, reads from the Torah in her father Mordecai Kaplan's synagogue.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1922,
+      "end": 1922
+    },
+    "sequence": 29221,
+    "era": "judaism-upheaval",
+    "region": "americas",
+    "place": "New York",
+    "locations": [
+      {
+        "place": "new-york",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "jwa-encyclopedia",
+        "ref": "Judith Kaplan Eisenstein"
+      }
+    ]
+  },
+  {
+    "id": "mandate-for-palestine",
+    "title": "The Mandate for Palestine",
+    "summary": "The League of Nations confirms British rule and the promise of a Jewish national home. Jewish immigration and Arab opposition both grow.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1922,
+      "end": 1948
+    },
+    "sequence": 29222,
+    "era": "judaism-upheaval",
+    "region": "holy-land",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "mandate-for-palestine",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "hebron-massacre",
+    "title": "Riots and the Hebron massacre",
+    "summary": "Arab riots follow a dispute over the Western Wall. Sixty-seven Jews are killed in Hebron, where Arab neighbours save hundreds. In all, 133 Jews and at least 116 Arabs die.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1929,
+      "end": 1929
+    },
+    "sequence": 29291,
+    "era": "judaism-upheaval",
+    "region": "holy-land",
+    "place": "Hebron",
+    "locations": [
+      {
+        "place": "hebron",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      },
+      {
+        "place": "safed",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "shaw-report",
+        "ref": "1930"
+      }
+    ],
+    "note": "Most of the Arabs were killed by British police and troops."
+  },
+  {
+    "id": "holocaust",
+    "title": "The Holocaust",
+    "summary": "Nazi Germany and its helpers persecute the Jews of Europe and then murder about six million of them, two in every three.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1933,
+      "end": 1945
+    },
+    "sequence": 29331,
+    "era": "judaism-upheaval",
+    "region": "eastern-europe",
+    "place": "Europe under German control",
+    "locations": [
+      {
+        "place": "berlin",
+        "certainty": "known"
+      },
+      {
+        "place": "auschwitz",
+        "certainty": "known"
+      },
+      {
+        "place": "treblinka",
+        "certainty": "known"
+      },
+      {
+        "place": "warsaw",
+        "certainty": "known"
+      },
+      {
+        "place": "babyn-yar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "ushmm",
+        "ref": "Introduction to the Holocaust"
+      },
+      {
+        "work": "wannsee-protocol",
+        "ref": "20 January 1942"
+      }
+    ],
+    "note": "Mass murder began in 1941. Millions of others were also killed, among them Roma, disabled people, Poles and Soviet prisoners of war."
+  },
+  {
+    "id": "mordecai-kaplan",
+    "title": "Mordecai Kaplan's new view of Judaism",
+    "summary": "In Judaism as a Civilization, Kaplan describes Judaism as the changing culture of a people. Reconstructionist Judaism grows from his ideas.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1934,
+      "end": 1934
+    },
+    "sequence": 29341,
+    "era": "judaism-upheaval",
+    "region": "americas",
+    "place": "New York",
+    "locations": [
+      {
+        "place": "new-york",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "judaism-as-a-civilization",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "nuremberg-laws",
+    "title": "The Nuremberg Laws",
+    "summary": "Germany strips Jews of citizenship and bans marriage between Jews and other Germans.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1935,
+      "end": 1935
+    },
+    "sequence": 29351,
+    "era": "judaism-upheaval",
+    "region": "western-europe",
+    "place": "Nuremberg",
+    "locations": [
+      {
+        "place": "nuremberg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "nuremberg-laws",
+        "ref": "15 September 1935"
+      }
+    ]
+  },
+  {
+    "id": "regina-jonas",
+    "title": "Regina Jonas, the first woman ordained as a rabbi",
+    "summary": "Jonas serves the Jews of Berlin and then prisoners at Theresienstadt. She is murdered at Auschwitz in 1944.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1935,
+      "end": 1935
+    },
+    "sequence": 29352,
+    "era": "judaism-upheaval",
+    "region": "western-europe",
+    "place": "Offenbach and Berlin",
+    "locations": [
+      {
+        "place": "offenbach",
+        "certainty": "known"
+      },
+      {
+        "place": "berlin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "jwa-encyclopedia",
+        "ref": "Regina Jonas"
+      }
+    ]
+  },
+  {
+    "id": "kristallnacht",
+    "title": "Kristallnacht",
+    "summary": "On 9 and 10 November Nazis burn hundreds of synagogues, wreck Jewish shops, kill many people and send about 30,000 Jewish men to camps.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1938,
+      "end": 1938
+    },
+    "sequence": 29381,
+    "era": "judaism-upheaval",
+    "region": "western-europe",
+    "place": "Germany and Austria",
+    "locations": [
+      {
+        "place": "berlin",
+        "certainty": "known"
+      },
+      {
+        "place": "vienna",
+        "certainty": "known"
+      },
+      {
+        "place": "frankfurt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "ushmm",
+        "ref": "Kristallnacht"
+      }
+    ]
+  },
+  {
+    "id": "babyn-yar",
+    "title": "The massacre at Babyn Yar",
+    "summary": "German units and local police shoot 33,771 Jews in two days at a ravine in Kyiv. Mobile killing units murder more than a million Jews in the east.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1941,
+      "end": 1941
+    },
+    "sequence": 29411,
+    "era": "judaism-upheaval",
+    "region": "eastern-europe",
+    "place": "Kyiv",
+    "locations": [
+      {
+        "place": "babyn-yar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "einsatzgruppen-reports",
+        "ref": "no. 101, 2 October 1941"
+      }
+    ]
+  },
+  {
+    "id": "farhud",
+    "title": "The Farhud in Baghdad",
+    "summary": "Mobs kill about 180 Jews during the festival of Shavuot. It is a turning point for one of the oldest Jewish communities.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1941,
+      "end": 1941
+    },
+    "sequence": 29412,
+    "era": "judaism-upheaval",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "ushmm",
+        "ref": "The Farhud"
+      }
+    ],
+    "note": "Counts of the dead differ."
+  },
+  {
+    "id": "wannsee-conference",
+    "title": "The Wannsee Conference",
+    "summary": "Senior German officials meet to organise the murder of all the Jews of Europe, which has already begun.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1942,
+      "end": 1942
+    },
+    "sequence": 29421,
+    "era": "judaism-upheaval",
+    "region": "western-europe",
+    "place": "Berlin",
+    "locations": [
+      {
+        "place": "berlin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "wannsee-protocol",
+        "ref": "20 January 1942"
+      }
+    ]
+  },
+  {
+    "id": "warsaw-ghetto-uprising",
+    "title": "The Warsaw Ghetto uprising",
+    "summary": "With few weapons, Jewish fighters hold out for almost a month against German troops sent to empty the ghetto.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1943,
+      "end": 1943
+    },
+    "sequence": 29431,
+    "era": "judaism-upheaval",
+    "region": "eastern-europe",
+    "place": "Warsaw",
+    "locations": [
+      {
+        "place": "warsaw",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "ringelblum-archive",
+        "ref": "Oyneg Shabes archive"
+      },
+      {
+        "work": "stroop-report",
+        "ref": "16 May 1943"
+      }
+    ]
+  },
+  {
+    "id": "liberation-of-the-camps",
+    "title": "The camps are liberated",
+    "summary": "Allied armies reach the camps and find survivors among the dead. The date Auschwitz was freed, 27 January, is now Holocaust Remembrance Day.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1945,
+      "end": 1945
+    },
+    "sequence": 29451,
+    "era": "judaism-upheaval",
+    "region": "western-europe",
+    "place": "Auschwitz, Bergen-Belsen and other camps",
+    "locations": [
+      {
+        "place": "auschwitz",
+        "certainty": "known"
+      },
+      {
+        "place": "bergen-belsen",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "ushmm",
+        "ref": "Liberation of Nazi Camps"
+      }
+    ],
+    "note": "Israel keeps its own day of remembrance, Yom HaShoah, in spring."
+  },
+  {
+    "id": "dead-sea-scrolls-found",
+    "title": "The Dead Sea Scrolls are found",
+    "summary": "Bedouin shepherds find scrolls in a cave. Among them are the oldest known copies of most books of the Hebrew Bible.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1946,
+      "end": 1947
+    },
+    "sequence": 29461,
+    "era": "judaism-today",
+    "region": "holy-land",
+    "place": "Qumran",
+    "locations": [
+      {
+        "place": "qumran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "dead-sea-scrolls",
+        "ref": "Great Isaiah Scroll"
+      }
+    ]
+  },
+  {
+    "id": "anne-franks-diary",
+    "title": "Anne Frank's diary is published",
+    "summary": "Otto Frank publishes the diary that his daughter kept in hiding before she was arrested. She died at Bergen-Belsen in 1945.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1947,
+      "end": 1947
+    },
+    "sequence": 29471,
+    "era": "judaism-today",
+    "region": "western-europe",
+    "place": "Amsterdam",
+    "locations": [
+      {
+        "place": "amsterdam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "anne-frank-diary",
+        "ref": "whole work"
+      }
+    ]
+  },
+  {
+    "id": "state-of-israel",
+    "title": "The State of Israel is declared",
+    "summary": "As British rule ends, David Ben-Gurion declares a Jewish state. The United Nations had voted to divide Palestine, which Arab leaders rejected.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1948,
+      "end": 1948
+    },
+    "sequence": 29481,
+    "era": "judaism-today",
+    "region": "holy-land",
+    "place": "Tel Aviv",
+    "locations": [
+      {
+        "place": "tel-aviv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "israel-declaration",
+        "ref": "14 May 1948"
+      },
+      {
+        "work": "un-resolution-181",
+        "ref": "29 November 1947"
+      }
+    ]
+  },
+  {
+    "id": "war-of-1948",
+    "title": "The first Arab-Israeli war",
+    "summary": "Neighbouring Arab states invade, and Israel survives and gains land. About 700,000 Palestinians flee or are driven out, which they call the Nakba, the catastrophe.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1948,
+      "end": 1949
+    },
+    "sequence": 29482,
+    "era": "judaism-today",
+    "region": "holy-land",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "armistice-agreements",
+        "ref": "1949"
+      },
+      {
+        "work": "un-resolution-194",
+        "ref": "11 December 1948"
+      }
+    ],
+    "note": "Historians still debate the causes and extent of the expulsions."
+  },
+  {
+    "id": "jews-leave-arab-lands",
+    "title": "Jews leave the Arab world",
+    "summary": "More than 800,000 Jews leave or are driven from Arab countries, where many communities were over two thousand years old. Most go to Israel.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1948,
+      "end": 1972
+    },
+    "sequence": 29483,
+    "era": "judaism-today",
+    "region": "mesopotamia",
+    "place": "Iraq, Yemen, Egypt and North Africa",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      },
+      {
+        "place": "sanaa",
+        "certainty": "known"
+      },
+      {
+        "place": "cairo",
+        "certainty": "known"
+      },
+      {
+        "place": "tripoli-libya",
+        "certainty": "known"
+      },
+      {
+        "place": "casablanca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "iraq-denaturalisation-law",
+        "ref": "Law No. 1 of 1950"
+      }
+    ]
+  },
+  {
+    "id": "law-of-return",
+    "title": "Israel's Law of Return",
+    "summary": "Israel gives every Jew the right to settle there. The law raises lasting questions about who is a Jew.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1950,
+      "end": 1950
+    },
+    "sequence": 29501,
+    "era": "judaism-today",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "law-of-return",
+        "ref": "5 July 1950"
+      }
+    ]
+  },
+  {
+    "id": "lubavitcher-rebbe",
+    "title": "Menachem Mendel Schneerson leads Chabad",
+    "summary": "The Lubavitcher Rebbe sends emissaries to bring Jews closer to Jewish life, and builds a Hasidic movement with centres around the world.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1951,
+      "end": 1994
+    },
+    "sequence": 29511,
+    "era": "judaism-today",
+    "region": "americas",
+    "place": "Brooklyn, New York",
+    "locations": [
+      {
+        "place": "crown-heights",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "schneerson-basi-legani",
+        "ref": "17 January 1951"
+      }
+    ]
+  },
+  {
+    "id": "eichmann-trial",
+    "title": "The Eichmann trial",
+    "summary": "Israel tries Adolf Eichmann, an organiser of the Holocaust. Survivors tell their stories to a worldwide audience.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1961,
+      "end": 1962
+    },
+    "sequence": 29611,
+    "era": "judaism-today",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "eichmann-judgment",
+        "ref": "District Court of Jerusalem, December 1961"
+      }
+    ]
+  },
+  {
+    "id": "nostra-aetate",
+    "title": "Nostra Aetate",
+    "summary": "The Second Vatican Council says that Jews must not be blamed as a people for the death of Jesus, and condemns antisemitism. It opens a new era between Catholics and Jews.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1965,
+      "end": 1965
+    },
+    "sequence": 29651,
+    "era": "judaism-today",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "st-peters",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Vatican II, Nostra Aetate, section 4"
+      }
+    ]
+  },
+  {
+    "id": "six-day-war",
+    "title": "The Six-Day War",
+    "summary": "With war looming, Israel strikes first, defeats Egypt, Jordan and Syria, and takes East Jerusalem, the West Bank, Gaza, Sinai and the Golan. Jews can pray at the Western Wall again, and a long occupation begins.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1967,
+      "end": 1967
+    },
+    "sequence": 29671,
+    "era": "judaism-today",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "un-resolution-242",
+        "ref": "22 November 1967"
+      }
+    ]
+  },
+  {
+    "id": "women-rabbis",
+    "title": "Sally Priesand is ordained in America",
+    "summary": "Priesand is the first woman ordained by an American rabbinical school. Reconstructionist and Conservative schools follow, and later some Orthodox ones.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1972,
+      "end": 1972
+    },
+    "sequence": 29721,
+    "era": "judaism-today",
+    "region": "americas",
+    "place": "Cincinnati",
+    "locations": [
+      {
+        "place": "cincinnati",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "jwa-encyclopedia",
+        "ref": "Sally Jane Priesand"
+      }
+    ]
+  },
+  {
+    "id": "yom-kippur-war",
+    "title": "The Yom Kippur War",
+    "summary": "Egypt and Syria attack Israel on the holiest day of the Jewish year. The war leads in time to peace between Israel and Egypt in 1979.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1973,
+      "end": 1973
+    },
+    "sequence": 29731,
+    "era": "judaism-today",
+    "region": "holy-land",
+    "locations": [
+      {
+        "place": "sinai-peninsula",
+        "certainty": "approximate"
+      },
+      {
+        "place": "golan-heights",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "un-resolution-338",
+        "ref": "22 October 1973"
+      }
+    ]
+  },
+  {
+    "id": "ethiopian-jews",
+    "title": "Ethiopia's Jews are flown to Israel",
+    "summary": "Israel brings the Beta Israel to safety in secret flights, then flies out more than 14,000 people in 36 hours in 1991.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1984,
+      "end": 1991
+    },
+    "sequence": 29841,
+    "era": "judaism-today",
+    "region": "sub-saharan-africa",
+    "place": "Sudan and Addis Ababa",
+    "locations": [
+      {
+        "place": "gondar",
+        "certainty": "known"
+      },
+      {
+        "place": "addis-ababa",
+        "certainty": "known"
+      },
+      {
+        "place": "tel-aviv",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "ovadia-yosef-ruling",
+        "ref": "ruling of 1973"
+      }
+    ],
+    "note": "The community had kept a form of Judaism in Ethiopia for many centuries."
+  },
+  {
+    "id": "pope-visits-synagogue",
+    "title": "John Paul II visits the synagogue of Rome",
+    "summary": "In the first known visit by a pope to a synagogue since the early Church, John Paul II calls Jews the Church's elder brothers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1986,
+      "end": 1986
+    },
+    "sequence": 29861,
+    "era": "judaism-today",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "papal-documents",
+        "ref": "John Paul II, address at the synagogue of Rome, 13 April 1986"
+      }
+    ]
+  },
+  {
+    "id": "soviet-jews-emigrate",
+    "title": "Jews leave the former Soviet Union",
+    "summary": "After decades of protest over the right to leave, about a million people move to Israel and many others to the United States and Germany.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1989,
+      "end": 2000
+    },
+    "sequence": 29891,
+    "era": "judaism-today",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "moscow",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "israel-statistics",
+        "ref": "immigration by country, 1989–2000"
+      }
+    ]
+  },
+  {
+    "id": "oslo-accords",
+    "title": "The Oslo Accords and the murder of Rabin",
+    "summary": "Israel and the Palestine Liberation Organization recognise each other and plan Palestinian self-rule. In 1995 a Jewish extremist kills Prime Minister Yitzhak Rabin.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1993,
+      "end": 1995
+    },
+    "sequence": 29931,
+    "era": "judaism-today",
+    "region": "holy-land",
+    "locations": [
+      {
+        "place": "tel-aviv",
+        "certainty": "known"
+      },
+      {
+        "place": "gaza",
+        "certainty": "known"
+      },
+      {
+        "place": "jericho",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "oslo-accords",
+        "ref": "13 September 1993"
+      }
+    ],
+    "note": "The talks later failed, and the conflict went on."
+  },
+  {
+    "id": "pittsburgh-synagogue-attack",
+    "title": "The Pittsburgh synagogue attack",
+    "summary": "A gunman kills eleven worshippers at the Tree of Life building, the deadliest attack on Jews in American history.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2018,
+      "end": 2018
+    },
+    "sequence": 30181,
+    "era": "judaism-today",
+    "region": "americas",
+    "place": "Pittsburgh",
+    "locations": [
+      {
+        "place": "pittsburgh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "us-v-bowers",
+        "ref": "verdict of 2023"
+      }
+    ]
+  },
+  {
+    "id": "october-7-attack",
+    "title": "The 7 October attack and the war in Gaza",
+    "summary": "Hamas leads an attack from Gaza that kills about 1,200 people in Israel and takes 251 hostages. Israel's war in Gaza that follows kills more than 74,000 Palestinians, according to Gaza's health ministry.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2023,
+      "end": 2023
+    },
+    "sequence": 30231,
+    "era": "judaism-today",
+    "region": "holy-land",
+    "place": "Southern Israel and Gaza",
+    "locations": [
+      {
+        "place": "gaza-border",
+        "certainty": "approximate"
+      },
+      {
+        "place": "gaza",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "un-coi-reports",
+        "ref": "A/HRC/56/26, June 2024"
+      },
+      {
+        "work": "gaza-health-ministry",
+        "ref": "count of September 2026"
+      }
+    ],
+    "note": "A ceasefire began in October 2025, but people have been killed since then too."
+  }
+]
