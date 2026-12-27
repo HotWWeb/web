@@ -1,0 +1,1636 @@
+[
+  {
+    "id": "aeneas-to-italy",
+    "title": "Aeneas sails from Troy to Italy",
+    "summary": "Aeneas carries the gods of Troy across the Mediterranean, looking for the home that prophecy has promised him.",
+    "people": [
+      "aeneas"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -1184,
+      "end": -1176
+    },
+    "sequence": 10,
+    "traditions": [
+      "roman"
+    ],
+    "event": "aeneas-lands-in-italy",
+    "note": "This is legend. It follows the Aeneid, written more than a thousand years after its supposed date. Other versions name different stops.",
+    "stops": [
+      {
+        "place": "ilion",
+        "certainty": "traditional",
+        "summary": "He leaves the burning city with his father, his son and the household gods.",
+        "event": "trojan-war",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "2.705–804"
+          }
+        ]
+      },
+      {
+        "place": "aenus",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He begins a town in Thrace, but the ghost of a murdered prince warns him away.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "3.13–68"
+          }
+        ]
+      },
+      {
+        "place": "delos",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "Apollo’s oracle tells him to seek his “ancient mother”.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "3.73–120"
+          }
+        ]
+      },
+      {
+        "place": "crete",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He settles here by mistake until a plague and a dream send him on to Italy.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "3.121–191"
+          }
+        ]
+      },
+      {
+        "place": "actium",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He holds games for Jupiter and hangs up a captured shield.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "3.274–288"
+          }
+        ]
+      },
+      {
+        "place": "butrint",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "The Trojan seer Helenus tells him how to reach Italy.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "3.289–505"
+          }
+        ]
+      },
+      {
+        "place": "trapani",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "His father Anchises dies.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "3.707–715"
+          }
+        ]
+      },
+      {
+        "place": "carthage",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "Queen Dido falls in love with him. Jupiter orders him to leave, and she kills herself.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "4"
+          }
+        ]
+      },
+      {
+        "place": "erice",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He holds funeral games for his father and founds a temple to Venus on Mount Eryx.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "5"
+          }
+        ]
+      },
+      {
+        "place": "cumae",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "The Sibyl leads him down to the underworld, where his father shows him the future of Rome.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "6"
+          }
+        ]
+      },
+      {
+        "place": "ostia",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "He sails into the mouth of the Tiber.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "7.25–36"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "Evander shows him the wooded hills where Rome will stand.",
+        "sources": [
+          {
+            "work": "aeneid",
+            "ref": "8.306–369"
+          }
+        ]
+      },
+      {
+        "place": "lavinium",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He marries Lavinia, founds a city named after her and gives his gods a home.",
+        "event": "aeneas-lands-in-italy",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "1.1"
+          },
+          {
+            "work": "dionysius-halicarnassus",
+            "ref": "1.57–59"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "numa-to-rome",
+    "title": "Numa is called from Cures to be king",
+    "summary": "The Romans choose a Sabine known for his piety, and the gods are asked to approve him.",
+    "people": [
+      "numa-pompilius"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -715,
+      "end": -715
+    },
+    "sequence": 20,
+    "traditions": [
+      "roman"
+    ],
+    "event": "numa-founds-the-priesthoods",
+    "note": "Numa may be a legend.",
+    "stops": [
+      {
+        "place": "cures",
+        "certainty": "known",
+        "summary": "Envoys find Numa living quietly in the Sabine country.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "1.18"
+          },
+          {
+            "work": "plutarch-lives",
+            "ref": "Numa 3–6"
+          }
+        ]
+      },
+      {
+        "place": "capitoline-hill",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "An augur watches the sky for signs from Jupiter before Numa is made king.",
+        "event": "numa-founds-the-priesthoods",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "1.18"
+          },
+          {
+            "work": "plutarch-lives",
+            "ref": "Numa 7"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tarquin-to-rome",
+    "title": "An eagle greets Tarquin at Rome",
+    "summary": "The son of a Greek exile leaves Etruscan Tarquinia with his wife Tanaquil, who can read omens.",
+    "people": [
+      "tarquin-the-elder"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -640,
+      "end": -616
+    },
+    "sequence": 30,
+    "traditions": [
+      "roman"
+    ],
+    "note": "The story is legend. The dates are the traditional ones for the reign before his and the start of his own.",
+    "stops": [
+      {
+        "place": "tarquinia",
+        "certainty": "known",
+        "summary": "The couple leave because the city looks down on a foreigner’s son.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "1.34"
+          }
+        ]
+      },
+      {
+        "place": "janiculum",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "An eagle snatches his cap and puts it back on his head. Tanaquil says that he will be great.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "1.34"
+          }
+        ]
+      },
+      {
+        "place": "temple-of-jupiter",
+        "certainty": "known",
+        "by": "land",
+        "summary": "As king he vows the temple of Jupiter and begins to level the ground for it.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "1.38"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paullus-tours-greece",
+    "title": "Aemilius Paullus tours the shrines of Greece",
+    "summary": "After defeating Macedon, the Roman general travels as a pilgrim and sightseer through the most famous sanctuaries of Greece.",
+    "people": [
+      "aemilius-paullus"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -167,
+      "end": -167
+    },
+    "sequence": 40,
+    "traditions": [
+      "roman"
+    ],
+    "stops": [
+      {
+        "place": "delphi",
+        "certainty": "known",
+        "summary": "He sacrifices to Apollo and takes over columns meant for statues of the king he has beaten.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.27"
+          },
+          {
+            "work": "plutarch-lives",
+            "ref": "Aemilius Paullus 28"
+          }
+        ]
+      },
+      {
+        "place": "livadeia",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He sees the cave of the oracle of Trophonius and sacrifices there.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.27"
+          }
+        ]
+      },
+      {
+        "place": "aulis",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He visits the temple of Artemis, where Agamemnon was said to have sacrificed his daughter.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.27"
+          }
+        ]
+      },
+      {
+        "place": "athens",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He sacrifices to Athena on the Acropolis.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.27"
+          }
+        ]
+      },
+      {
+        "place": "corinth",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He sees the city, 21 years before Rome destroys it.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.28"
+          }
+        ]
+      },
+      {
+        "place": "sicyon",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He visits Sicyon.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.28"
+          }
+        ]
+      },
+      {
+        "place": "argos",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He visits Argos.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.28"
+          }
+        ]
+      },
+      {
+        "place": "epidaurus",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He visits the temple of Asclepius, rich in gifts from the healed.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.28"
+          }
+        ]
+      },
+      {
+        "place": "sparta",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He goes to see Sparta for its way of life, not its buildings.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.28"
+          }
+        ]
+      },
+      {
+        "place": "megalopolis",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He passes through Megalopolis.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.28"
+          }
+        ]
+      },
+      {
+        "place": "olympia",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Moved by the statue of Zeus as if the god were present, he orders an unusually large sacrifice.",
+        "sources": [
+          {
+            "work": "livy",
+            "ref": "45.28"
+          },
+          {
+            "work": "plutarch-lives",
+            "ref": "Aemilius Paullus 28"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ovid-into-exile",
+    "title": "Ovid is banished",
+    "summary": "Ovid is sent to the edge of the empire with his poem on Rome’s festivals half finished.",
+    "people": [
+      "ovid"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 8,
+      "end": 17
+    },
+    "sequence": 50,
+    "traditions": [
+      "roman"
+    ],
+    "event": "ovids-fasti",
+    "note": "The reason for his exile is still unknown.",
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 8,
+          "end": 8
+        },
+        "summary": "Augustus banishes him for “a poem and a mistake”.",
+        "event": "ovids-fasti",
+        "sources": [
+          {
+            "work": "ovid-tristia",
+            "ref": "1.3"
+          },
+          {
+            "work": "ovid-tristia",
+            "ref": "2.207"
+          }
+        ]
+      },
+      {
+        "place": "cenchreae",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 8,
+          "end": 9
+        },
+        "summary": "He crosses the isthmus of Corinth and boards a ship protected by Minerva.",
+        "sources": [
+          {
+            "work": "ovid-tristia",
+            "ref": "1.10.1–10"
+          }
+        ]
+      },
+      {
+        "place": "samothrace",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 9,
+          "end": 9
+        },
+        "summary": "He changes ships at the island of the Mysteries.",
+        "sources": [
+          {
+            "work": "ovid-tristia",
+            "ref": "1.10.19–22"
+          }
+        ]
+      },
+      {
+        "place": "tomis",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 9,
+          "end": 17
+        },
+        "summary": "He lives out his life among strangers on the Black Sea.",
+        "sources": [
+          {
+            "work": "ovid-tristia",
+            "ref": "3.10"
+          },
+          {
+            "work": "hieronymus-chronicle",
+            "ref": "Year of Abraham 2033"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "germanicus-in-the-east",
+    "title": "Germanicus visits the shrines of the east",
+    "summary": "Sent to settle the eastern provinces, the heir to the empire goes out of his way to see temples and oracles. He dies believing that he has been cursed.",
+    "people": [
+      "germanicus"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 18,
+      "end": 19
+    },
+    "sequence": 60,
+    "traditions": [
+      "roman"
+    ],
+    "note": "Tacitus wrote about a century later from records of the time.",
+    "stops": [
+      {
+        "place": "actium",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 18,
+          "end": 18
+        },
+        "summary": "He sees the bay where Augustus beat Antony, and the trophies dedicated there.",
+        "sources": [
+          {
+            "work": "annals",
+            "ref": "2.53"
+          }
+        ]
+      },
+      {
+        "place": "athens",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 18,
+          "end": 18
+        },
+        "summary": "The Athenians receive him with great honours.",
+        "sources": [
+          {
+            "work": "annals",
+            "ref": "2.53"
+          }
+        ]
+      },
+      {
+        "place": "ilion",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 18,
+          "end": 18
+        },
+        "summary": "He visits Troy, the legendary home of the Romans.",
+        "sources": [
+          {
+            "work": "annals",
+            "ref": "2.54"
+          }
+        ]
+      },
+      {
+        "place": "claros",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 18,
+          "end": 18
+        },
+        "summary": "He consults Apollo’s oracle, which is said to hint at his early death.",
+        "sources": [
+          {
+            "work": "annals",
+            "ref": "2.54"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 19,
+          "end": 19
+        },
+        "summary": "He walks among the people in Greek dress.",
+        "sources": [
+          {
+            "work": "annals",
+            "ref": "2.59"
+          }
+        ]
+      },
+      {
+        "place": "memphis",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 19,
+          "end": 19
+        },
+        "summary": "The sacred bull Apis is said to refuse food from his hand, a bad omen.",
+        "sources": [
+          {
+            "work": "pliny-natural-history",
+            "ref": "8.185"
+          }
+        ]
+      },
+      {
+        "place": "egyptian-thebes",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 19,
+          "end": 19
+        },
+        "summary": "Priests read him the inscriptions, and he hears the statue of Memnon sing at sunrise.",
+        "sources": [
+          {
+            "work": "annals",
+            "ref": "2.60–61"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 19,
+          "end": 19
+        },
+        "summary": "He falls ill and dies. Human remains, spells and lead tablets with his name are found in his house.",
+        "sources": [
+          {
+            "work": "annals",
+            "ref": "2.69–73"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "vespasian-becomes-emperor",
+    "title": "Omens lead Vespasian to the throne",
+    "summary": "While Rome is at civil war, oracles and healings in the east persuade people that the gods have chosen Vespasian.",
+    "people": [
+      "vespasian"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 69,
+      "end": 70
+    },
+    "sequence": 70,
+    "traditions": [
+      "roman"
+    ],
+    "event": "vespasian-and-serapis",
+    "note": "In 69 the oracle at Carmel may have come before his visit to Beirut. Suetonius and Tacitus give no exact dates.",
+    "stops": [
+      {
+        "place": "mount-carmel",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 69,
+          "end": 69
+        },
+        "summary": "A priest reads the entrails and promises him whatever he has in mind.",
+        "sources": [
+          {
+            "work": "tacitus-histories",
+            "ref": "2.78"
+          },
+          {
+            "work": "suetonius",
+            "ref": "Vespasian 5"
+          }
+        ]
+      },
+      {
+        "place": "beirut",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 69,
+          "end": 69
+        },
+        "summary": "He holds a council of war as embassies arrive to support him.",
+        "sources": [
+          {
+            "work": "tacitus-histories",
+            "ref": "2.81"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "summary": "He is said to heal two men, and sees a vision in the temple of Serapis.",
+        "event": "vespasian-and-serapis",
+        "sources": [
+          {
+            "work": "tacitus-histories",
+            "ref": "4.81–82"
+          },
+          {
+            "work": "suetonius",
+            "ref": "Vespasian 7"
+          }
+        ]
+      },
+      {
+        "place": "temple-of-jupiter",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 70,
+          "end": 70
+        },
+        "summary": "Back in Rome, he carries away the first basket of rubble himself to start rebuilding Jupiter’s temple.",
+        "event": "capitol-burns-again",
+        "sources": [
+          {
+            "work": "suetonius",
+            "ref": "Vespasian 8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hadrian-tours-the-empire",
+    "title": "Hadrian tours the temples of the empire",
+    "summary": "Hadrian spends about half his reign travelling, taking part in local rites and founding temples and cities.",
+    "people": [
+      "hadrian"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 121,
+      "end": 135
+    },
+    "sequence": 80,
+    "traditions": [
+      "roman"
+    ],
+    "note": "This joins several journeys and leaves out many stops. The Historia Augusta is unreliable in places, and some of the order and dates are worked out by modern scholars.",
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He sets out to inspect the provinces.",
+        "sources": [
+          {
+            "work": "historia-augusta",
+            "ref": "Hadrian 10"
+          }
+        ]
+      },
+      {
+        "place": "tarragona",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 122,
+          "end": 123
+        },
+        "summary": "He rebuilds the temple of Augustus at his own cost.",
+        "sources": [
+          {
+            "work": "historia-augusta",
+            "ref": "Hadrian 12"
+          }
+        ]
+      },
+      {
+        "place": "eleusis",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 124,
+          "end": 125
+        },
+        "summary": "He is initiated into the Mysteries, following Hercules and Philip, people say.",
+        "sources": [
+          {
+            "work": "historia-augusta",
+            "ref": "Hadrian 13"
+          }
+        ]
+      },
+      {
+        "place": "etna",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 125,
+          "end": 126
+        },
+        "summary": "He climbs the volcano to watch the sunrise.",
+        "sources": [
+          {
+            "work": "historia-augusta",
+            "ref": "Hadrian 13"
+          }
+        ]
+      },
+      {
+        "place": "jebel-aqra",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 129,
+          "end": 130
+        },
+        "summary": "On Mount Casius lightning strikes the victim and the attendant as he is about to sacrifice.",
+        "sources": [
+          {
+            "work": "historia-augusta",
+            "ref": "Hadrian 14"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 130,
+          "end": 130
+        },
+        "summary": "He plans a Roman city with a temple of Jupiter on the ruins.",
+        "event": "aelia-capitolina",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "69.12"
+          }
+        ]
+      },
+      {
+        "place": "antinoopolis",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 130,
+          "end": 130
+        },
+        "summary": "Antinous drowns, and he founds a city where the young man is worshipped.",
+        "event": "antinous-made-a-god",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "69.11"
+          }
+        ]
+      },
+      {
+        "place": "egyptian-thebes",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 130,
+          "end": 130
+        },
+        "summary": "He and his wife Sabina hear the statue of Memnon sing. A poet in their party carves verses on its leg.",
+        "sources": [
+          {
+            "work": "greek-inscriptions",
+            "ref": "Poems of Julia Balbilla, Colossus of Memnon"
+          }
+        ]
+      },
+      {
+        "place": "athens",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 131,
+          "end": 132
+        },
+        "summary": "He dedicates the vast temple of Olympian Zeus.",
+        "event": "hadrian-olympian-zeus",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "69.16"
+          },
+          {
+            "work": "historia-augusta",
+            "ref": "Hadrian 13"
+          }
+        ]
+      },
+      {
+        "place": "temple-of-venus-and-roma",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 134,
+          "end": 135
+        },
+        "summary": "Back in Rome, he dedicates the temple of Venus and Rome.",
+        "event": "temple-of-venus-and-roma",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "69.4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "apuleius-and-the-mysteries",
+    "title": "Apuleius seeks out the mysteries",
+    "summary": "A student from North Africa is initiated into mystery religions in Greece, and is later tried for using magic to win a wife.",
+    "people": [
+      "apuleius"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 140,
+      "end": 170
+    },
+    "sequence": 90,
+    "traditions": [
+      "roman"
+    ],
+    "event": "golden-ass",
+    "note": "The order of his time in Athens and Rome is a reasonable guess from his own remarks.",
+    "stops": [
+      {
+        "place": "madauros",
+        "certainty": "known",
+        "summary": "He grows up here, the son of a leading citizen.",
+        "sources": [
+          {
+            "work": "apuleius-apology",
+            "ref": "24"
+          }
+        ]
+      },
+      {
+        "place": "carthage",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He goes to school and first studies philosophy.",
+        "sources": [
+          {
+            "work": "apuleius-florida",
+            "ref": "18"
+          },
+          {
+            "work": "apuleius-florida",
+            "ref": "20"
+          }
+        ]
+      },
+      {
+        "place": "athens",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He studies, and joins several mysteries in Greece. He keeps their tokens wrapped in linen.",
+        "sources": [
+          {
+            "work": "apuleius-florida",
+            "ref": "20"
+          },
+          {
+            "work": "apuleius-apology",
+            "ref": "55"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He spends time in Rome, where the hero of his novel also becomes a priest of Isis.",
+        "sources": [
+          {
+            "work": "apuleius-florida",
+            "ref": "17"
+          },
+          {
+            "work": "apuleius-golden-ass",
+            "ref": "11.26–30"
+          }
+        ]
+      },
+      {
+        "place": "tripoli-libya",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 155,
+          "end": 157
+        },
+        "summary": "At Oea, now Tripoli, he falls ill on a journey and marries a rich widow.",
+        "sources": [
+          {
+            "work": "apuleius-apology",
+            "ref": "72–73"
+          }
+        ]
+      },
+      {
+        "place": "sabratha",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 158,
+          "end": 159
+        },
+        "summary": "Her family have him tried as a magician. His witty defence survives.",
+        "sources": [
+          {
+            "work": "apuleius-apology",
+            "ref": "1"
+          },
+          {
+            "work": "apuleius-apology",
+            "ref": "25–43"
+          }
+        ]
+      },
+      {
+        "place": "carthage",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 160,
+          "end": 170
+        },
+        "summary": "He becomes a famous speaker and a priest.",
+        "event": "golden-ass",
+        "sources": [
+          {
+            "work": "apuleius-florida",
+            "ref": "16"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "severus-and-the-gods",
+    "title": "Septimius Severus follows his stars",
+    "summary": "A senator from Africa reads his future in dreams and horoscopes, wins the throne in a civil war and honours the gods of Africa and Egypt.",
+    "people": [
+      "septimius-severus"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 145,
+      "end": 211
+    },
+    "sequence": 100,
+    "traditions": [
+      "roman"
+    ],
+    "note": "The Historia Augusta tells many omens that may be invented.",
+    "stops": [
+      {
+        "place": "leptis-magna",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 145,
+          "end": 146
+        },
+        "summary": "He is born in a city whose chief gods are Bacchus and Hercules.",
+        "sources": [
+          {
+            "work": "historia-augusta",
+            "ref": "Severus 1"
+          }
+        ]
+      },
+      {
+        "place": "carnuntum",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 193,
+          "end": 193
+        },
+        "summary": "His troops proclaim him emperor.",
+        "sources": [
+          {
+            "work": "historia-augusta",
+            "ref": "Severus 5"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 193,
+          "end": 193
+        },
+        "summary": "He enters the city and gives the murdered emperor Pertinax a funeral as a god.",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "75.4"
+          },
+          {
+            "work": "historia-augusta",
+            "ref": "Severus 7"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 199,
+          "end": 201
+        },
+        "summary": "He tours Egypt and says that he most enjoyed the worship of Serapis.",
+        "sources": [
+          {
+            "work": "historia-augusta",
+            "ref": "Severus 17"
+          }
+        ]
+      },
+      {
+        "place": "campus-martius",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 204,
+          "end": 204
+        },
+        "summary": "He holds the Secular Games.",
+        "event": "secular-games-of-severus",
+        "sources": [
+          {
+            "work": "herodian",
+            "ref": "3.8.10"
+          }
+        ]
+      },
+      {
+        "place": "york",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 208,
+          "end": 211
+        },
+        "summary": "Bad omens greet him at a temple in the north of Britain, and he dies at York.",
+        "sources": [
+          {
+            "work": "historia-augusta",
+            "ref": "Severus 19"
+          },
+          {
+            "work": "historia-augusta",
+            "ref": "Severus 22"
+          },
+          {
+            "work": "cassius-dio",
+            "ref": "76.15"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "elagabalus-brings-his-god",
+    "title": "The sun god of Emesa travels to Rome",
+    "summary": "A boy priest of 14 becomes emperor and brings his god with him, a black stone said to have fallen from heaven.",
+    "people": [
+      "elagabalus-emperor"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 218,
+      "end": 219
+    },
+    "sequence": 110,
+    "traditions": [
+      "roman"
+    ],
+    "event": "elagabalus",
+    "stops": [
+      {
+        "place": "homs",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 218,
+          "end": 218
+        },
+        "summary": "Soldiers who come to watch him dance at the altar help to make him emperor.",
+        "sources": [
+          {
+            "work": "herodian",
+            "ref": "5.3"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 218,
+          "end": 218
+        },
+        "summary": "He enters the city after his rival is defeated.",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "80.1"
+          }
+        ]
+      },
+      {
+        "place": "nicomedia",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 218,
+          "end": 219
+        },
+        "summary": "He spends the winter here in a priest’s robes, and sends a painting of himself to Rome to prepare the senate.",
+        "sources": [
+          {
+            "work": "herodian",
+            "ref": "5.5"
+          },
+          {
+            "work": "cassius-dio",
+            "ref": "80.6"
+          }
+        ]
+      },
+      {
+        "place": "elagabalium",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 219,
+          "end": 219
+        },
+        "summary": "He builds the god a temple on the Palatine and takes it through the streets each summer in a chariot.",
+        "event": "elagabalus",
+        "sources": [
+          {
+            "work": "herodian",
+            "ref": "5.5–6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "constantine-changes-gods",
+    "title": "Constantine’s path from Apollo to Christ",
+    "summary": "Constantine is proclaimed emperor among pagan soldiers. He honours Apollo and the Sun, then gives his support to the Christian God.",
+    "people": [
+      "constantine"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 306,
+      "end": 337
+    },
+    "sequence": 120,
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "note": "The temple of Apollo is usually identified as the one at Grand in eastern France. The date of his refusal on the Capitol is disputed.",
+    "stops": [
+      {
+        "place": "york",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 306,
+          "end": 306
+        },
+        "summary": "His father dies, and the army proclaims him emperor.",
+        "sources": [
+          {
+            "work": "life-of-constantine",
+            "ref": "1.21–22"
+          },
+          {
+            "work": "zosimus",
+            "ref": "2.9"
+          }
+        ]
+      },
+      {
+        "place": "trier",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 306,
+          "end": 312
+        },
+        "summary": "He rules Britain and Gaul from here.",
+        "sources": [
+          {
+            "work": "latin-panegyrics",
+            "ref": "6 (7).21–22"
+          }
+        ]
+      },
+      {
+        "place": "grand",
+        "certainty": "traditional",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 310,
+          "end": 310
+        },
+        "summary": "A speaker tells him that at a splendid temple he saw Apollo offering him laurel crowns.",
+        "sources": [
+          {
+            "work": "latin-panegyrics",
+            "ref": "6 (7).21"
+          }
+        ]
+      },
+      {
+        "place": "milvian-bridge",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 312,
+          "end": 312
+        },
+        "summary": "He takes Rome, and gives credit to the God of the Christians.",
+        "event": "milvian-bridge",
+        "sources": [
+          {
+            "work": "on-the-deaths-of-the-persecutors",
+            "ref": "44"
+          },
+          {
+            "work": "life-of-constantine",
+            "ref": "1.28–38"
+          }
+        ]
+      },
+      {
+        "place": "milan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 313,
+          "end": 313
+        },
+        "summary": "He agrees with Licinius to let everyone worship as they choose.",
+        "event": "edict-of-milan",
+        "sources": [
+          {
+            "work": "on-the-deaths-of-the-persecutors",
+            "ref": "48"
+          }
+        ]
+      },
+      {
+        "place": "nicaea",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 325,
+          "end": 325
+        },
+        "summary": "He opens the first council of the whole Church.",
+        "event": "council-of-nicaea",
+        "sources": [
+          {
+            "work": "life-of-constantine",
+            "ref": "3.10–12"
+          }
+        ]
+      },
+      {
+        "place": "capitoline-hill",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": 312,
+          "end": 326
+        },
+        "summary": "On a visit to Rome he is said to refuse to take part in the rites on the Capitol, and turns the city against him.",
+        "sources": [
+          {
+            "work": "zosimus",
+            "ref": "2.29"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 330,
+          "end": 330
+        },
+        "summary": "He dedicates Constantinople, a new Rome filled with the statues of old gods.",
+        "event": "constantinople-founded",
+        "sources": [
+          {
+            "work": "life-of-constantine",
+            "ref": "3.48"
+          },
+          {
+            "work": "life-of-constantine",
+            "ref": "3.54"
+          },
+          {
+            "work": "zosimus",
+            "ref": "2.31"
+          }
+        ]
+      },
+      {
+        "place": "nicomedia",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 337,
+          "end": 337
+        },
+        "summary": "He is baptised on his deathbed nearby. The senate still declares him a god.",
+        "event": "death-of-constantine",
+        "sources": [
+          {
+            "work": "life-of-constantine",
+            "ref": "4.61–64"
+          },
+          {
+            "work": "eutropius",
+            "ref": "10.8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rutilius-sails-home",
+    "title": "Rutilius sails home past fading temples",
+    "summary": "Seven years after the sack of Rome, a pagan nobleman sails up the Italian coast to his ruined estates in Gaul and writes a poem about it.",
+    "people": [
+      "rutilius-namatianus"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 417,
+      "end": 417
+    },
+    "sequence": 130,
+    "traditions": [
+      "roman"
+    ],
+    "stops": [
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He kisses the gates and hails Rome as a goddess whose temples bring people close to heaven.",
+        "sources": [
+          {
+            "work": "rutilius-namatianus",
+            "ref": "1.43–164"
+          }
+        ]
+      },
+      {
+        "place": "portus",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He waits at the harbour for good weather.",
+        "sources": [
+          {
+            "work": "rutilius-namatianus",
+            "ref": "1.179–216"
+          }
+        ]
+      },
+      {
+        "place": "civitavecchia",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He stops at Centumcellae, and visits hot springs said to have been found by a bull.",
+        "sources": [
+          {
+            "work": "rutilius-namatianus",
+            "ref": "1.237–276"
+          }
+        ]
+      },
+      {
+        "place": "falesia",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He finds villagers celebrating the return to life of the Egyptian god Osiris.",
+        "sources": [
+          {
+            "work": "rutilius-namatianus",
+            "ref": "1.371–376"
+          }
+        ]
+      },
+      {
+        "place": "populonia",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "The ruins of the Etruscan port remind him that cities can die.",
+        "sources": [
+          {
+            "work": "rutilius-namatianus",
+            "ref": "1.401–414"
+          }
+        ]
+      },
+      {
+        "place": "pisa",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He sees a statue of his father in the forum.",
+        "sources": [
+          {
+            "work": "rutilius-namatianus",
+            "ref": "1.559–596"
+          }
+        ]
+      },
+      {
+        "place": "luni",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "The poem breaks off by the white marble hills.",
+        "sources": [
+          {
+            "work": "rutilius-namatianus",
+            "ref": "2.63–68"
+          }
+        ]
+      }
+    ]
+  }
+]

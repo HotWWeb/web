@@ -1,0 +1,241 @@
+{
+  "events": [
+    {
+      "event": "trojan-war",
+      "era": "roman-legends",
+      "sequence": 40,
+      "title": "Aeneas escapes the fall of Troy",
+      "summary": "As Troy burns, the prince Aeneas, son of Venus, carries his father out of the city with the household gods. Romans traced their nation to him.",
+      "note": "The date is the ancient reckoning, not a proven one.",
+      "sources": [
+        {
+          "work": "aeneid",
+          "ref": "2"
+        },
+        {
+          "work": "livy",
+          "ref": "1.1"
+        }
+      ]
+    },
+    {
+      "event": "asclepius-brought-to-rome",
+      "era": "roman-republic",
+      "sequence": 360
+    },
+    {
+      "event": "cybele-brought-to-rome",
+      "era": "roman-republic",
+      "sequence": 430,
+      "summary": "The black stone of the goddess Cybele is brought from Asia Minor to end the war with Hannibal. Romans honour her with games but keep citizens from joining her castrated priests.",
+      "sources": [
+        {
+          "work": "livy",
+          "ref": "29.10–14"
+        },
+        {
+          "work": "dionysius-halicarnassus",
+          "ref": "2.19"
+        }
+      ]
+    },
+    {
+      "event": "roman-rule-of-greece",
+      "era": "roman-republic",
+      "sequence": 470,
+      "title": "Greek gods and Roman gods merge",
+      "summary": "As Rome conquers the Greek world, Jupiter and Zeus, Venus and Aphrodite come to be seen as the same gods. Roman poets retell Greek myths as their own.",
+      "note": "The matching of the gods began centuries earlier. The span runs from the destruction of Corinth to the founding of Constantinople."
+    },
+    {
+      "event": "neros-persecution",
+      "era": "roman-emperors",
+      "sequence": 800,
+      "title": "Nero kills Christians after the great fire",
+      "summary": "Rome burns for days. Nero makes offerings to the gods, then blames the Christians, a new sect that Tacitus calls a “deadly superstition”."
+    },
+    {
+      "event": "destruction-of-second-temple",
+      "era": "roman-emperors",
+      "sequence": 830,
+      "title": "The Temple tax goes to Jupiter",
+      "summary": "Titus destroys the Temple at Jerusalem. Its treasures are carried in triumph through Rome, and Jews must now pay their Temple tax to Jupiter on the Capitol.",
+      "sources": [
+        {
+          "work": "jewish-war",
+          "ref": "7.121–157"
+        },
+        {
+          "work": "jewish-war",
+          "ref": "7.218"
+        },
+        {
+          "work": "cassius-dio",
+          "ref": "65.7"
+        }
+      ]
+    },
+    {
+      "event": "pliny-and-trajan",
+      "era": "roman-emperors",
+      "title": "Pliny tests Christians with incense",
+      "summary": "A governor makes suspects offer wine and incense to the emperor’s image. He reports that the temples, once almost deserted, are filling again."
+    },
+    {
+      "event": "antinous-made-a-god",
+      "era": "roman-emperors"
+    },
+    {
+      "event": "aelia-capitolina",
+      "era": "roman-emperors",
+      "title": "A city of Jupiter at Jerusalem",
+      "summary": "Hadrian refounds Jerusalem as a Roman city named after himself and Jupiter of the Capitol, with a temple to Jupiter. Jews are barred from it.",
+      "note": "Cassius Dio says that this plan set off the Jewish revolt. Others put it after the war.",
+      "sources": [
+        {
+          "work": "cassius-dio",
+          "ref": "69.12"
+        },
+        {
+          "work": "church-history",
+          "ref": "4.6"
+        }
+      ]
+    },
+    {
+      "event": "caracalla-citizenship",
+      "era": "roman-emperors",
+      "title": "Citizenship to thank the gods",
+      "summary": "Caracalla gives citizenship to nearly all free people of the empire, so that they may join him in thanking the gods.",
+      "note": "His reason comes from a damaged papyrus. Cassius Dio says that he wanted the taxes.",
+      "sources": [
+        {
+          "work": "constitutio-antoniniana",
+          "ref": "whole text"
+        },
+        {
+          "work": "cassius-dio",
+          "ref": "77.9"
+        }
+      ]
+    },
+    {
+      "event": "gods-in-the-weekdays",
+      "era": "roman-emperors",
+      "title": "The gods of the week",
+      "summary": "Romans name the seven days after the planets and their gods. In French and Spanish, Tuesday to Friday still belong to Mars, Mercury, Jupiter and Venus.",
+      "note": "The date is that of the Germanic version. The Roman week is older, and was in general use when Cassius Dio wrote in the early third century.",
+      "sources": [
+        {
+          "work": "cassius-dio",
+          "ref": "37.18–19"
+        }
+      ]
+    },
+    {
+      "event": "plotinus-in-rome",
+      "era": "roman-crisis"
+    },
+    {
+      "event": "decian-persecution",
+      "era": "roman-crisis",
+      "summary": "With the empire in crisis Decius orders everyone to sacrifice to the gods and get a certificate to prove it. It is the first demand of its kind, and many Christians refuse.",
+      "note": "Dozens of the certificates survive on papyrus from Egypt.",
+      "sources": [
+        {
+          "work": "church-history",
+          "ref": "6.39–42"
+        },
+        {
+          "work": "egyptian-papyri",
+          "ref": "Certificates of sacrifice, AD 250"
+        }
+      ]
+    },
+    {
+      "event": "didyma-and-the-great-persecution",
+      "era": "roman-crisis"
+    },
+    {
+      "event": "great-persecution",
+      "era": "roman-crisis",
+      "summary": "Diocletian believes that Christians have angered the gods. He orders churches destroyed and scriptures burned, and at last demands that everyone sacrifice."
+    },
+    {
+      "event": "edict-of-galerius",
+      "era": "roman-crisis",
+      "summary": "Dying of a painful disease, Galerius admits that force has failed. Christians may meet again, and he asks them to pray to their god for him and the state."
+    },
+    {
+      "event": "milvian-bridge",
+      "era": "roman-christian-emperors",
+      "title": "Constantine marches under a new god",
+      "summary": "Maxentius consults the Sibylline Books and is told that an enemy of Rome will die. He rides out and drowns in the Tiber. Constantine credits the Christian God."
+    },
+    {
+      "event": "edict-of-milan",
+      "era": "roman-christian-emperors",
+      "summary": "Constantine and Licinius let everyone follow the religion they choose, so that “whatever divinity there is in heaven” may favour them. Christianity is now equal with the old religion."
+    },
+    {
+      "event": "constantinople-takes-the-statues",
+      "era": "roman-christian-emperors"
+    },
+    {
+      "event": "constantius-bans-sacrifice",
+      "era": "roman-christian-emperors"
+    },
+    {
+      "event": "julian-restores-the-gods",
+      "era": "roman-christian-emperors",
+      "summary": "Julian, raised a Christian, returns to the old gods. He reopens temples, sacrifices so many bulls that people joke about it, and wants priests who care for the poor.",
+      "note": "Christians called him the Apostate."
+    },
+    {
+      "event": "edict-of-thessalonica",
+      "era": "roman-christian-emperors"
+    },
+    {
+      "event": "serapeum-destroyed",
+      "era": "roman-christian-emperors"
+    },
+    {
+      "event": "theodosius-bans-sacrifice",
+      "era": "roman-christian-emperors",
+      "summary": "Theodosius shuts the temples and forbids every sacrifice. Even lighting a lamp or burning incense to the spirits of the home becomes a crime."
+    },
+    {
+      "event": "sack-of-rome-410",
+      "era": "roman-last-pagans",
+      "summary": "Rome falls for the first time in 800 years. Pagans say that this is the price of abandoning the gods who protected it."
+    },
+    {
+      "event": "city-of-god",
+      "era": "roman-last-pagans",
+      "summary": "To answer the pagans Augustine takes Rome’s gods apart one by one. His quotations save much that we know about the old religion."
+    },
+    {
+      "event": "temples-ordered-destroyed",
+      "era": "roman-last-pagans"
+    },
+    {
+      "event": "benedict-at-monte-cassino",
+      "era": "roman-last-pagans",
+      "title": "Apollo’s grove at Monte Cassino",
+      "summary": "Benedict finds country people still worshipping Apollo on the mountain. He breaks the statue, cuts down the grove and builds chapels in its place.",
+      "sources": [
+        {
+          "work": "gregory-dialogues",
+          "ref": "2.8"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "person": "julian-the-apostate",
+      "group": "roman-rulers",
+      "sequence": 6125
+    }
+  ]
+}

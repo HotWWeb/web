@@ -200,12 +200,53 @@
     {
       "event": "battle-of-avarayr",
       "era": "christian-empire"
+    },
+    {
+      "event": "valerian-and-gallienus",
+      "era": "persecuted-church"
+    },
+    {
+      "event": "day-of-the-sun",
+      "era": "christian-empire"
+    },
+    {
+      "event": "calendar-of-354",
+      "era": "christian-empire"
+    },
+    {
+      "event": "altar-of-victory-removed",
+      "era": "christian-empire"
+    },
+    {
+      "event": "symmachus-and-ambrose",
+      "era": "christian-empire"
+    },
+    {
+      "event": "battle-of-the-frigidus",
+      "era": "christian-empire"
+    },
+    {
+      "event": "lupercalia-condemned",
+      "era": "early-medieval"
+    },
+    {
+      "event": "pagans-of-sardinia",
+      "era": "early-medieval"
+    },
+    {
+      "event": "pantheon-becomes-church",
+      "era": "early-medieval"
     }
   ],
   "people": [
     {
       "person": "matteo-ricci",
       "group": "missionaries-to-the-world"
+    },
+    {
+      "person": "constantine",
+      "group": "martyrs-and-fathers",
+      "sequence": 355
     }
   ],
   "journeys": []

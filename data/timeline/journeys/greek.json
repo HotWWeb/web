@@ -1138,7 +1138,8 @@
     },
     "sequence": 100,
     "traditions": [
-      "greek"
+      "greek",
+      "roman"
     ],
     "stops": [
       {

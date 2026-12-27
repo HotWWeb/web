@@ -15,14 +15,19 @@
     "beginning": "creation"
   },
   {
-    "id": "china",
-    "name": "China: dynasties and beliefs",
-    "beginning": "pangu"
+    "id": "zoroastrianism",
+    "name": "Zoroastrianism",
+    "beginning": "ahura-mazda-creates-the-world"
   },
   {
-    "id": "buddhism",
-    "name": "Buddhism",
-    "beginning": "no-first-beginning"
+    "id": "mesopotamia",
+    "name": "Ancient Mesopotamian religion",
+    "beginning": "heaven-and-earth-divided"
+  },
+  {
+    "id": "egypt",
+    "name": "Ancient Egyptian religion",
+    "beginning": "atum-creates-the-world"
   },
   {
     "id": "greek",
@@ -30,9 +35,34 @@
     "beginning": "chaos-and-gaia"
   },
   {
+    "id": "roman",
+    "name": "Roman religion",
+    "beginning": "roman-chaos-and-creation"
+  },
+  {
     "id": "norse",
     "name": "Norse religion and myth",
     "beginning": "ymir-and-the-void"
+  },
+  {
+    "id": "hinduism",
+    "name": "Hinduism",
+    "beginning": "hymn-of-creation"
+  },
+  {
+    "id": "india",
+    "name": "India: dynasties and beliefs",
+    "beginning": "hymn-of-creation"
+  },
+  {
+    "id": "buddhism",
+    "name": "Buddhism",
+    "beginning": "no-first-beginning"
+  },
+  {
+    "id": "china",
+    "name": "China: dynasties and beliefs",
+    "beginning": "pangu"
   },
   {
     "id": "korea",
@@ -43,30 +73,5 @@
     "id": "japan",
     "name": "Japan: ages and beliefs",
     "beginning": "izanagi-and-izanami"
-  },
-  {
-    "id": "india",
-    "name": "India: dynasties and beliefs",
-    "beginning": "hymn-of-creation"
-  },
-  {
-    "id": "hinduism",
-    "name": "Hinduism",
-    "beginning": "hymn-of-creation"
-  },
-  {
-    "id": "egypt",
-    "name": "Ancient Egyptian religion",
-    "beginning": "atum-creates-the-world"
-  },
-  {
-    "id": "mesopotamia",
-    "name": "Ancient Mesopotamian religion",
-    "beginning": "heaven-and-earth-divided"
-  },
-  {
-    "id": "zoroastrianism",
-    "name": "Zoroastrianism",
-    "beginning": "ahura-mazda-creates-the-world"
   }
 ]
