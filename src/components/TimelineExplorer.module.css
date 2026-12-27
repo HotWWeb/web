@@ -116,6 +116,12 @@
   background: var(--ink-soft);
 }
 
+.key i[data-precision="dawn"] {
+  width: 17px;
+  height: 17px;
+  background: radial-gradient(circle, var(--ink-soft) 3px, transparent 4px);
+}
+
 .key i[data-precision="undated"] {
   border-style: dotted;
 }

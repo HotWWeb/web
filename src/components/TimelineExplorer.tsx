@@ -48,7 +48,7 @@ function indexData(data: TimelineData) {
   const tellings = buildTellings(data);
   const place = (prologue?: Range) => {
     const lanes = data.traditions
-      .map(({ id }) => buildLane(id, [...tellings.byTradition.get(id)!.events.values()], data.eras, prologue))
+      .map(({ id, beginning }) => buildLane(id, [...tellings.byTradition.get(id)!.events.values()], data.eras, prologue, beginning))
       .filter((lane) => lane !== null);
     // By telling, since traditions can place a shared event differently.
     const extents = new Map<TimelineEvent, Range>();
@@ -336,11 +336,13 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 <ul className={styles.key}>{journeyKey}<li>Bars cover the likely years, not how long a journey took.</li></ul>
               )}
               <ul className={styles.key} data-following={following}>
+                <li><i data-precision="dawn" />Dawn of time</li>
                 <li><i data-precision="exact" />Dated</li>
                 <li><i data-precision="traditional" />Traditional date</li>
                 <li><i data-precision="undated" />No agreed date</li>
-                <li>Events with the same date are spread out in story order.</li>
-                {openIds.length < lanes.length && <li>Closed bands show key events. Point at or tap a mark for its name.</li>}
+                <li>Faint line: no dated events yet</li>
+                <li>Same-date events are spread in story order</li>
+                {openIds.length < lanes.length && <li>Point at or tap a mark for its name</li>}
               </ul>
             </>
           )}

@@ -1,10 +1,11 @@
 import { memo, useMemo } from "react";
 import { formatDate } from "@/timeline/dates";
-import { clusterPoints, placeLabels, stackSpans, type Scale } from "@/timeline/layout";
+import { placeLabels, stackSpans, type Scale } from "@/timeline/layout";
 import type { Lane, PlacedPoint, Range } from "@/timeline/placement";
 import type { TimelineEvent } from "@/timeline/types";
+import { Baseline } from "./Baseline";
 import { EventMarker } from "./EventMarker";
-import { onScreen, rangeBox } from "./laneGeometry";
+import { onScreen, placeMarkers, rangeBox } from "./laneGeometry";
 import { SpanBar } from "./SpanBar";
 import styles from "./Timeline.module.css";
 
@@ -41,7 +42,7 @@ export const TimelineLane = memo(function TimelineLane(props: Props) {
   // Rows come from every span, so a filter does not move the ones that stay.
   const spanRows = useMemo(() => stackSpans(lane.spans), [lane]);
 
-  const markers = clusterPoints(points, scale, MARKER_GAP);
+  const markers = placeMarkers(points, lane.dawn, scale, MARKER_GAP);
   const labelSpace = height - ERA_HEIGHT - MARKER_ROW - spanRows.length * SPAN_ROW - 12;
   const rank = ({ event }: PlacedPoint) => (event.id === selectedId ? -1 : (ranks.get(event.id) ?? Infinity));
   const labels = placeLabels(markers, rank, measureLabel, width, Math.max(1, Math.floor(labelSpace / LABEL_ROW)));
@@ -73,7 +74,7 @@ export const TimelineLane = memo(function TimelineLane(props: Props) {
         <div className={styles.prologue} style={{ ...rangeBox(scale, lane.prologue).style, top: ERA_HEIGHT }} aria-hidden="true" />
       )}
 
-      <div className={styles.baseline} style={{ top: markerTop + MARKER_ROW / 2 }} aria-hidden="true" />
+      <Baseline lane={lane} scale={scale} top={markerTop + MARKER_ROW / 2} />
 
       {labels.map(({ point: { event }, markerX, left, width: labelWidth, row }) => {
         const top = markerTop - (row + 1) * LABEL_ROW;
@@ -97,7 +98,7 @@ export const TimelineLane = memo(function TimelineLane(props: Props) {
       })}
 
       {markers.map((marker) => onScreen(scale, marker.x) && (
-        <EventMarker key={marker.points[0].event.id} marker={marker} y={markerTop + MARKER_ROW / 2} selectedId={selectedId} onSelect={onSelect} onZoomTo={onZoomTo} />
+        <EventMarker key={marker.points[0].event.id} marker={marker} dawn={marker.points[0] === lane.dawn} y={markerTop + MARKER_ROW / 2} selectedId={selectedId} onSelect={onSelect} onZoomTo={onZoomTo} />
       ))}
 
       {spanRows.flatMap((row, i) =>

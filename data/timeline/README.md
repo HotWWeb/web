@@ -65,6 +65,10 @@ Each stop has a `summary` and `sources`, and:
 
 Lines between stops show their order. They are not the roads or sea lanes people took.
 
+## Beginnings
+
+A tradition's `beginning` in `traditions.json` is the id of the event that tells how it sees the beginning of the world. Every band shows it as "Dawn of time", at the same place. It must be an undated `point` event and come first in the tradition's story order. Leave it out if the tradition has no such story, and never invent one. A view that there was no beginning counts, as in Buddhism.
+
 ## Links
 
 A link joins a tradition's closed band to its neighbour's line from the beginning until they part. It is for a story both tell, not for a meeting such as a war or a mission.

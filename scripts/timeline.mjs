@@ -143,6 +143,20 @@ const seenIds = new Set();
 for (const event of events) validate(event, seenIds);
 for (const era of eras) if (!lookup.tradition.has(era.tradition)) errors.push(`era ${era.id}: unknown tradition "${era.tradition}"`);
 
+for (const { id, beginning } of traditions) {
+  if (!beginning) continue;
+  const fail = (message) => errors.push(`tradition ${id}: ${message}`);
+  const event = lookup.event.get(beginning);
+  if (!event?.traditions.includes(id)) {
+    fail(`beginning "${beginning}" is not one of its events`);
+    continue;
+  }
+  const { events: told } = applyReadings(readings.get(id), { events: events.filter(({ traditions }) => traditions.includes(id)) });
+  const first = told.reduce((a, b) => (b.sequence < a.sequence ? b : a));
+  if (first.id !== beginning) fail(`beginning must come first in story order, but ${first.id} does`);
+  if (event.kind !== "point" || event.date.precision !== "undated") fail("beginning must be an undated point event");
+}
+
 const checks = { ID, lookup, errors, validateSources, validateTraditions, validateLocation, validateYears };
 validatePeople(people, groups, checks);
 validateJourneys(journeys, checks);

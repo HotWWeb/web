@@ -46,7 +46,9 @@ export function mergeBands(lanes: Lane[], links: Link[], openTraditions: string[
       });
       return [...told, ...joining.filter((item) => !isTold(item))].sort((a, b) => startOf(a) - startOf(b));
     };
-    const points = branch.points.filter(({ position }) => position <= end);
+    // Every band keeps its own story of the beginning.
+    const isDawn = ({ event }: PlacedPoint) => event === branch.dawn?.event;
+    const points = branch.points.filter((point) => point.position <= end && !isDawn(point));
     const spans = branch.spans.filter(({ start }) => start <= end);
     for (const { event } of [...points, ...spans]) guests.set(event, link.tradition);
     drawn[to] = {
@@ -56,7 +58,7 @@ export function mergeBands(lanes: Lane[], links: Link[], openTraditions: string[
     };
     drawn[from] = {
       ...branch,
-      points: branch.points.filter(({ position }) => position > end),
+      points: branch.points.filter((point) => point.position > end || isDawn(point)),
       spans: branch.spans.filter(({ start }) => start > end),
       eras: branch.eras.filter((era) => era.end > end).map((era) => ({ ...era, start: Math.max(era.start, end) })),
       prologue: null,

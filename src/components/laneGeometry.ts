@@ -1,5 +1,5 @@
 import { formatYearRange } from "@/timeline/dates";
-import { toPixel, type Marker, type Scale } from "@/timeline/layout";
+import { clusterPoints, toPixel, type Marker, type Scale } from "@/timeline/layout";
 import type { PlacedPoint, Range } from "@/timeline/placement";
 
 /** Marks stay mounted slightly past the edge, so they slide out of view and do not vanish. */
@@ -12,6 +12,14 @@ export function rangeBox(scale: Scale, range: Range) {
   const to = Math.min(scale.width + OVERSCAN, toPixel(scale, range.end));
   // Text keeps to the part of the box that is on screen.
   return { from, to, style: { left: from, width: to - from, paddingLeft: Math.max(0, -from) } };
+}
+
+/** The markers for some of a lane's points. Its story of the beginning is never merged into a count, or covered by one. */
+export function placeMarkers(points: PlacedPoint[], dawn: PlacedPoint | null, scale: Scale, gap: number): Marker[] {
+  if (!dawn || !points.includes(dawn)) return clusterPoints(points, scale, gap);
+  const x = toPixel(scale, dawn.position);
+  const others = clusterPoints(points.filter((point) => point !== dawn), scale, gap);
+  return [{ x, points: [dawn] }, ...others.map((marker) => ({ ...marker, x: Math.max(marker.x, x + gap) }))];
 }
 
 export function describeCluster(points: PlacedPoint[]) {
