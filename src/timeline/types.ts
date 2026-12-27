@@ -105,6 +105,20 @@ export interface Readings {
   journeys?: ({ journey: string; note?: string | null } & Partial<Pick<Journey, "title" | "summary">>)[];
 }
 
+/** Says that a tradition tells one story with its neighbour up to an event, so their closed bands share a line. */
+export interface Link {
+  /** The tradition that branches off, and the one it runs along with until then. */
+  tradition: string;
+  with: string;
+  /** The last event of the shared stretch, told by both. */
+  until: string;
+  label: string;
+  note: string;
+  /** Whether historians broadly accept the link, or argue over it. */
+  certainty: "accepted" | "debated";
+  sources: TimelineEvent["sources"];
+}
+
 export interface TimelineData {
   traditions: Named[];
   eras: Era[];
@@ -119,4 +133,5 @@ export interface TimelineData {
   readings: Record<string, Readings>;
   /** Event ids, most important first. These are named first when space is short. */
   highlights: string[];
+  links: Link[];
 }

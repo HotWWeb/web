@@ -1,0 +1,20 @@
+[
+  {
+    "tradition": "catholicism",
+    "with": "judaism",
+    "until": "herod-rebuilds-temple",
+    "label": "One story with Judaism until the birth of Jesus",
+    "note": "Christianity began among Jews, and keeps the Hebrew scriptures as its Old Testament. The two read these events differently.",
+    "certainty": "accepted",
+    "sources": [{ "work": "bible", "ref": "Romans 11:17-24" }, { "work": "councils", "ref": "Second Vatican Council, Nostra Aetate 4" }]
+  },
+  {
+    "tradition": "islam",
+    "with": "judaism",
+    "until": "jonah",
+    "label": "Shares prophets with Judaism, from Adam to Jonah",
+    "note": "The Qur'an names Noah, Abraham and Moses among its prophets and retells their stories in its own way. Islam as a community begins with Muhammad.",
+    "certainty": "accepted",
+    "sources": [{ "work": "quran", "ref": "42:13" }]
+  }
+]

@@ -6,6 +6,7 @@ import { BASES, followedJourneys, journeyLegs, MAX_FOLLOWED, toggleFollowed, vis
 import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels, stackSpans, toggleOpen, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
 import { boundsOf, eventPlaces, groupByPlace, mapLine } from "./map.ts";
+import { mergeBands } from "./merge.ts";
 import { buildLane, sharedPrologue } from "./placement.ts";
 import { buildTellings, tellOnce } from "./readings.ts";
 import type { EventDate, Journey, TimelineData, TimelineEvent } from "./types.ts";
@@ -47,6 +48,23 @@ test("openings line up in every tradition, apart from its first date", () => {
   assert.equal(t.points[0].position, u.points[0].position);
   assert.ok(u.points[1].position < yearToPosition(-3000));
   assert.equal(u.firstDated, yearToPosition(-600));
+});
+
+test("closed neighbours share a line until they part, with nothing lost or drawn twice", () => {
+  const both = { traditions: ["t", "u"] };
+  const all = [event("a", 1, exact(-900), both), event("b", 2, exact(-800), { traditions: ["u"] }), event("c", 3, exact(-700), both), event("d", 4, exact(-600), both)];
+  const lanes = ["t", "u", "v"].map((id) => buildLane(id, [...all, event("v", 5, exact(1), { traditions: ["v"] })], eras)!);
+  const link = { tradition: "u", with: "t", until: "c", label: "", note: "", certainty: "accepted" as const, sources: [] };
+  const merge = (open: string[], links = [link]) => mergeBands(lanes, links, open, new Set(all));
+  const idsOf = (merged: ReturnType<typeof merge>) => merged.lanes.map(({ points }) => points.map((point) => point.event.id).join(""));
+
+  const merged = merge([]);
+  assert.deepEqual(idsOf(merged), ["abcd", "d", "v"]);
+  assert.equal(merged.branches.get("u")!.end, lanes[1].points[2].position);
+  assert.equal(merged.guests.get(all[1]), "u");
+  assert.deepEqual(idsOf(merge(["v"])), ["abcd", "d", "v"]);
+  assert.deepEqual(idsOf(merge(["u"])), ["acd", "abcd", "v"], "an open tradition has its whole line");
+  assert.equal(merge([], [{ ...link, tradition: "t", with: "v", until: "a" }]).branches.size, 0, "lines never cross a band between them");
 });
 
 test("an event whose date contradicts the story order keeps its date", () => {

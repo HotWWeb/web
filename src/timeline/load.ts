@@ -28,6 +28,7 @@ export function loadTimeline(): TimelineData {
     works: readJson("works.json"),
     places: readJson("places.json"),
     highlights: readJson("highlights.json"),
+    links: readJson("links.json"),
     events: readFolder<TimelineEvent>("events"),
     people: readJson<Person[]>("people.json").sort((a, b) => a.sequence - b.sequence),
     peopleGroups: readJson("people-groups.json"),

@@ -11,21 +11,26 @@ interface Props {
   top: number;
   /** Too low for a name. */
   slim?: boolean;
+  /** The tradition telling it, when that is not the one whose line it is on. */
+  teller?: string;
+  /** Who else tells it. */
+  also?: string;
   selected: boolean;
   onSelect: (event: TimelineEvent) => void;
 }
 
 /** Something that lasted, such as a reign or a dynasty. */
-export function SpanBar({ span, scale, top, slim, selected, onSelect }: Props) {
+export function SpanBar({ span, scale, top, slim, teller, also, selected, onSelect }: Props) {
   const { event } = span;
   const { from, to, style } = rangeBox(scale, span);
   if (!onScreen(scale, from, to)) return null;
   const named = !slim && to - from > 34;
-  const text = `${event.title}, ${formatDate(event.date)}`;
+  const text = `${event.title}, ${formatDate(event.date)}${also ? `\n${also}` : ""}`;
   return (
     <button
       type="button"
       className={styles.span}
+      data-tradition={teller}
       data-selected={selected}
       data-slim={slim}
       data-traditional={event.date.precision === "traditional"}

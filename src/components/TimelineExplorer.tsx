@@ -320,6 +320,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 glide={glide}
                 traditionNames={index.traditionNames}
                 openTraditions={openIds}
+                links={data.links}
                 onToggleTradition={single ? undefined : toggleTradition}
                 visible={visible}
                 filtering={isFiltering(filters)}

@@ -68,6 +68,9 @@ export function buildTellings(data: TimelineData): Tellings {
     journeys: index(allJourneys, journeys),
   }]));
 
+  // A plain link means the telling of the tradition that introduced the item.
+  const home = { events: index(allEvents, []), journeys: index(allJourneys, []) };
+
   const tellerOf = (item: object) => tellers.get(item)!;
   return {
     byTradition,
@@ -75,7 +78,7 @@ export function buildTellings(data: TimelineData): Tellings {
     linkTo: (item) => (own.has(item) ? item.id : `${tellerOf(item)}/${item.id}`),
     find: (link) => {
       const [id, tradition] = link.split("/").reverse();
-      const telling = byTradition.get(tradition ?? data.traditions[0].id);
+      const telling = tradition ? byTradition.get(tradition) : home;
       return { event: telling?.events.get(id), journey: telling?.journeys.get(id) };
     },
   };
