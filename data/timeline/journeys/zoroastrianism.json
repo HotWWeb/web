@@ -1,0 +1,1701 @@
+[
+  {
+    "id": "zoroaster-to-vishtaspa",
+    "title": "To the court of King Vishtaspa",
+    "summary": "Later tradition brings the prophet from western Iran to the king who accepts his faith.",
+    "people": [
+      "zoroaster"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -1200,
+      "end": -900
+    },
+    "sequence": 10,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "vishtaspa-accepts-the-faith",
+    "stops": [
+      {
+        "place": "takht-e-soleyman",
+        "certainty": "traditional",
+        "summary": "Some medieval writers say that he came from Shiz in Azerbaijan.",
+        "sources": [
+          {
+            "work": "yaqut",
+            "ref": "Shiz"
+          }
+        ]
+      },
+      {
+        "place": "bactra",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "He wins King Vishtaspa and, many years later, is killed here.",
+        "event": "vishtaspa-accepts-the-faith",
+        "sources": [
+          {
+            "work": "shahnameh",
+            "ref": "The reign of Goshtasp"
+          }
+        ]
+      },
+      {
+        "place": "kashmar",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "He plants a cypress to mark the king’s conversion.",
+        "event": "cypress-of-kashmar",
+        "sources": [
+          {
+            "work": "shahnameh",
+            "ref": "The reign of Goshtasp"
+          },
+          {
+            "work": "tarikh-i-bayhaq",
+            "ref": "The cypress of Kashmar"
+          }
+        ]
+      }
+    ],
+    "note": "His own hymns say only that he had to flee and name no town. Most scholars place him in the east and doubt the link with Azerbaijan. The stops come from different books, so their order is a guess."
+  },
+  {
+    "id": "cyrus-builds-an-empire",
+    "title": "Cyrus builds an empire",
+    "summary": "In twenty years Cyrus conquers the Medes, Lydia and Babylon.",
+    "people": [
+      "cyrus"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -550,
+      "end": -530
+    },
+    "sequence": 20,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "stops": [
+      {
+        "place": "pasargadae",
+        "certainty": "known",
+        "summary": "He starts from the Persian homeland.",
+        "assumed": true
+      },
+      {
+        "place": "hamadan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -550,
+          "end": -550
+        },
+        "summary": "He takes Ecbatana, capital of the Medes.",
+        "sources": [
+          {
+            "work": "nabonidus-chronicle",
+            "ref": "Year 6 of Nabonidus"
+          }
+        ]
+      },
+      {
+        "place": "sardis",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": -547,
+          "end": -546
+        },
+        "summary": "He defeats King Croesus of Lydia.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "1.84–86"
+          }
+        ]
+      },
+      {
+        "place": "babylon",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -539,
+          "end": -539
+        },
+        "summary": "The city opens to him. He later lets the Jews go home.",
+        "event": "belshazzars-feast",
+        "sources": [
+          {
+            "work": "nabonidus-chronicle",
+            "ref": "Year 17 of Nabonidus"
+          },
+          {
+            "work": "cyrus-cylinder-text",
+            "ref": "Lines 15–36"
+          }
+        ]
+      },
+      {
+        "place": "pasargadae",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": -530,
+          "end": -530
+        },
+        "summary": "He dies on a campaign in the northeast and is buried here.",
+        "event": "tomb-of-cyrus",
+        "sources": [
+          {
+            "work": "arrian",
+            "ref": "6.29.4–11"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xerxes-into-greece",
+    "title": "Xerxes marches on Greece",
+    "summary": "Herodotus tells how magi made offerings along the road of the great invasion.",
+    "people": [
+      "xerxes"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -481,
+      "end": -480
+    },
+    "sequence": 30,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "stops": [
+      {
+        "place": "sardis",
+        "certainty": "known",
+        "summary": "The army spends the winter here.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "7.32–37"
+          }
+        ]
+      },
+      {
+        "place": "ilion",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -480,
+          "end": -480
+        },
+        "summary": "Xerxes sacrifices a thousand oxen at Troy, and the magi pour offerings to the heroes.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "7.43"
+          }
+        ]
+      },
+      {
+        "place": "abydos",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -480,
+          "end": -480
+        },
+        "summary": "At sunrise he pours wine into the sea from a golden cup, prays towards the sun and crosses on a bridge of boats.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "7.54"
+          }
+        ]
+      },
+      {
+        "place": "amphipolis",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -480,
+          "end": -480
+        },
+        "summary": "Magi sacrifice white horses at the river Strymon.",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "7.113"
+          }
+        ]
+      },
+      {
+        "place": "athens",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -480,
+          "end": -480
+        },
+        "summary": "He burns the temples on the Acropolis.",
+        "event": "persians-burn-the-acropolis",
+        "sources": [
+          {
+            "work": "herodotus",
+            "ref": "8.51–55"
+          }
+        ]
+      }
+    ],
+    "note": "The only full account is Greek."
+  },
+  {
+    "id": "tiridates-to-rome",
+    "title": "A king who would not cross the sea",
+    "summary": "Tiridates rides for nine months to be crowned by Nero.",
+    "people": [
+      "tiridates-of-armenia"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 65,
+      "end": 66
+    },
+    "sequence": 40,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "tiridates-meets-nero",
+    "stops": [
+      {
+        "place": "artaxata",
+        "certainty": "known",
+        "summary": "He sets out from Armenia with his family, magi and 3,000 horsemen.",
+        "assumed": true
+      },
+      {
+        "place": "naples",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 66,
+          "end": 66
+        },
+        "summary": "Nero receives him.",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "63.2"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 66,
+          "end": 66
+        },
+        "summary": "He kneels to Nero in the Forum and is crowned.",
+        "event": "tiridates-meets-nero",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "63.4–5"
+          }
+        ]
+      },
+      {
+        "place": "brindisi",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 66,
+          "end": 66
+        },
+        "summary": "He leaves Italy by a different road.",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "63.7"
+          }
+        ]
+      },
+      {
+        "place": "durazzo",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 66,
+          "end": 66
+        },
+        "summary": "He takes the short crossing by ship.",
+        "sources": [
+          {
+            "work": "cassius-dio",
+            "ref": "63.7"
+          }
+        ]
+      }
+    ],
+    "note": "Pliny says that he refused to sail because magi must not pollute the sea. Dio nevertheless has him cross the Adriatic on the way home."
+  },
+  {
+    "id": "mani-to-india-and-shapur",
+    "title": "Mani goes to India and meets the king",
+    "summary": "Mani preaches in the Indus region, then returns and wins the favour of Shapur I.",
+    "people": [
+      "mani"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 240,
+      "end": 243
+    },
+    "sequence": 50,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "stops": [
+      {
+        "place": "ctesiphon",
+        "certainty": "known",
+        "summary": "After his second vision he leaves the baptist community he grew up in.",
+        "sources": [
+          {
+            "work": "cologne-mani-codex",
+            "ref": "On his break with the baptists"
+          }
+        ]
+      },
+      {
+        "place": "debal",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He sails to the Indus region and is said to win over a local king.",
+        "sources": [
+          {
+            "work": "kephalaia",
+            "ref": "Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "ctesiphon",
+        "certainty": "known",
+        "summary": "He is received by Shapur I, who lets him teach across the empire.",
+        "event": "mani-founds-a-religion",
+        "sources": [
+          {
+            "work": "kephalaia",
+            "ref": "Chapter 1"
+          },
+          {
+            "work": "ibn-al-nadim",
+            "ref": "On the Manichaeans"
+          }
+        ]
+      }
+    ],
+    "note": "The place of the meeting is not certain. Ibn al-Nadim sets it on a coronation day."
+  },
+  {
+    "id": "mani-last-journey",
+    "title": "Mani’s last journey",
+    "summary": "Called before King Bahram I, Mani is accused by the priests and dies in chains.",
+    "people": [
+      "mani"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 274,
+      "end": 277
+    },
+    "sequence": 60,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "death-of-mani",
+    "stops": [
+      {
+        "place": "ctesiphon",
+        "certainty": "approximate",
+        "summary": "He passes through on the way and takes leave of his followers.",
+        "sources": [
+          {
+            "work": "manichaean-psalms",
+            "ref": "Psalms of the Bema"
+          }
+        ]
+      },
+      {
+        "place": "gundeshapur",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He is chained in prison and dies after 26 days.",
+        "event": "death-of-mani",
+        "sources": [
+          {
+            "work": "manichaean-psalms",
+            "ref": "Psalms of the Bema"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kartir-with-the-army",
+    "title": "Kartir follows the armies",
+    "summary": "Kartir says that he set the magi and fires in order wherever Shapur’s horses reached.",
+    "people": [
+      "kartir"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 252,
+      "end": 262
+    },
+    "sequence": 70,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "kartir-high-priest",
+    "stops": [
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "He visits Antioch in Syria.",
+        "sources": [
+          {
+            "work": "sasanian-inscriptions",
+            "ref": "Kartir on the Ka‘ba-ye Zartosht"
+          }
+        ]
+      },
+      {
+        "place": "tarsus",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He reaches Tarsus in Cilicia.",
+        "sources": [
+          {
+            "work": "sasanian-inscriptions",
+            "ref": "Kartir on the Ka‘ba-ye Zartosht"
+          }
+        ]
+      },
+      {
+        "place": "caesarea-cappadocia",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He goes on to Caesarea in Cappadocia, where there were already magi.",
+        "sources": [
+          {
+            "work": "sasanian-inscriptions",
+            "ref": "Kartir on the Ka‘ba-ye Zartosht"
+          }
+        ]
+      },
+      {
+        "place": "artaxata",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He lists Armenia, Georgia and Albania too.",
+        "sources": [
+          {
+            "work": "sasanian-inscriptions",
+            "ref": "Kartir on the Ka‘ba-ye Zartosht"
+          }
+        ]
+      }
+    ],
+    "note": "The inscription lists the lands and does not describe a road."
+  },
+  {
+    "id": "mar-ammo-to-the-east",
+    "title": "Mar Ammo carries Mani’s message east",
+    "summary": "Sent by Mani, Mar Ammo travels with a Parthian prince to the borders of the Kushan land.",
+    "people": [
+      "mar-ammo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 244,
+      "end": 276
+    },
+    "sequence": 80,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "stops": [
+      {
+        "place": "hulwan",
+        "certainty": "known",
+        "summary": "Mani chooses him because he knows the Parthian language.",
+        "sources": [
+          {
+            "work": "turfan-manichaean",
+            "ref": "On the mission to the east"
+          }
+        ]
+      },
+      {
+        "place": "nishapur",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He reaches Abarshahr, the land of Nishapur.",
+        "sources": [
+          {
+            "work": "turfan-manichaean",
+            "ref": "On the mission to the east"
+          }
+        ]
+      },
+      {
+        "place": "merv",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He goes on to Merv.",
+        "sources": [
+          {
+            "work": "turfan-manichaean",
+            "ref": "On the mission to the east"
+          }
+        ]
+      },
+      {
+        "place": "bactra",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "At the Kushan border a spirit first bars his way, then lets him pass.",
+        "sources": [
+          {
+            "work": "turfan-manichaean",
+            "ref": "On the mission to the east"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "flight-of-yazdegerd",
+    "title": "The flight of the last king",
+    "summary": "For fourteen years Yazdegerd III retreats across Iran before the Arab armies.",
+    "people": [
+      "yazdegerd-iii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 637,
+      "end": 651
+    },
+    "sequence": 90,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "death-of-yazdegerd-iii",
+    "stops": [
+      {
+        "place": "ctesiphon",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 637,
+          "end": 637
+        },
+        "summary": "He leaves his capital as the Arabs close in.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 16 AH"
+          }
+        ]
+      },
+      {
+        "place": "hulwan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 637,
+          "end": 637
+        },
+        "summary": "He gathers an army in the hills.",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 16 AH"
+          }
+        ]
+      },
+      {
+        "place": "isfahan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 642,
+          "end": 642
+        },
+        "summary": "He moves on after the defeat at Nahavand.",
+        "sources": [
+          {
+            "work": "baladhuri",
+            "ref": "The conquest of Isfahan"
+          }
+        ]
+      },
+      {
+        "place": "istakhr",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 643,
+          "end": 649
+        },
+        "summary": "He tries to hold the homeland of his dynasty.",
+        "sources": [
+          {
+            "work": "baladhuri",
+            "ref": "The conquest of Fars"
+          }
+        ]
+      },
+      {
+        "place": "kerman",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 649,
+          "end": 650
+        },
+        "summary": "He is driven east.",
+        "sources": [
+          {
+            "work": "baladhuri",
+            "ref": "The conquest of Kerman"
+          }
+        ]
+      },
+      {
+        "place": "sistan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 650,
+          "end": 651
+        },
+        "summary": "He quarrels with the governor and cannot stay.",
+        "sources": [
+          {
+            "work": "baladhuri",
+            "ref": "The conquest of Khurasan"
+          }
+        ]
+      },
+      {
+        "place": "merv",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 651,
+          "end": 651
+        },
+        "summary": "He is murdered near the city.",
+        "event": "death-of-yazdegerd-iii",
+        "sources": [
+          {
+            "work": "tabari",
+            "ref": "Year 31 AH"
+          }
+        ]
+      }
+    ],
+    "note": "The accounts differ on the order of stops and on who killed him."
+  },
+  {
+    "id": "peroz-to-china",
+    "title": "Peroz seeks help from China",
+    "summary": "The prince holds out on the eastern border, then lives at the Tang court.",
+    "people": [
+      "peroz-iii"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 661,
+      "end": 679
+    },
+    "sequence": 100,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "peroz-in-china",
+    "stops": [
+      {
+        "place": "sistan",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 661,
+          "end": 663
+        },
+        "summary": "The Tang make him governor of Persia, with a seat probably near Zaranj.",
+        "sources": [
+          {
+            "work": "jiu-tangshu",
+            "ref": "Chapter 198"
+          }
+        ]
+      },
+      {
+        "place": "changan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 670,
+          "end": 674
+        },
+        "summary": "He comes to the emperor’s court and is made a general.",
+        "event": "peroz-in-china",
+        "sources": [
+          {
+            "work": "jiu-tangshu",
+            "ref": "Chapter 198"
+          }
+        ]
+      },
+      {
+        "place": "suyab",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 679,
+          "end": 679
+        },
+        "summary": "A Chinese army sets out to restore a Persian prince but stops here.",
+        "sources": [
+          {
+            "work": "jiu-tangshu",
+            "ref": "Chapter 84"
+          },
+          {
+            "work": "xin-tangshu",
+            "ref": "Chapter 221"
+          }
+        ]
+      }
+    ],
+    "note": "The Chinese histories disagree on whether this last prince was Peroz or his son Narseh."
+  },
+  {
+    "id": "voyage-to-sanjan",
+    "title": "The voyage to India",
+    "summary": "Zoroastrian families leave Khurasan for the coast and sail to Gujarat.",
+    "people": [
+      "settlers-of-sanjan"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 716,
+      "end": 936
+    },
+    "sequence": 110,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "settling-at-sanjan",
+    "stops": [
+      {
+        "place": "nishapur",
+        "certainty": "approximate",
+        "summary": "They live hidden in the mountains of Khurasan for a hundred years.",
+        "sources": [
+          {
+            "work": "qissa-i-sanjan",
+            "ref": "The years in Kohistan"
+          }
+        ]
+      },
+      {
+        "place": "hormuz",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "They stay fifteen years.",
+        "sources": [
+          {
+            "work": "qissa-i-sanjan",
+            "ref": "Hormuz"
+          }
+        ]
+      },
+      {
+        "place": "diu",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "They stay nineteen years.",
+        "sources": [
+          {
+            "work": "qissa-i-sanjan",
+            "ref": "Diu"
+          }
+        ]
+      },
+      {
+        "place": "sanjan",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "They survive a storm, land and are allowed to settle by a king called Jadi Rana. They light a great fire.",
+        "event": "settling-at-sanjan",
+        "sources": [
+          {
+            "work": "qissa-i-sanjan",
+            "ref": "Sanjan"
+          }
+        ]
+      }
+    ],
+    "note": "The poem was written in 1599, and its round numbers are not firm dates."
+  },
+  {
+    "id": "journey-of-the-iranshah",
+    "title": "The travels of the Iranshah fire",
+    "summary": "For nearly three centuries priests carry their oldest fire from one refuge to another.",
+    "people": [
+      "settlers-of-sanjan"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1465,
+      "end": 1742
+    },
+    "sequence": 120,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "iranshah-reaches-udvada",
+    "stops": [
+      {
+        "place": "sanjan",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1465,
+          "end": 1490
+        },
+        "summary": "The town is sacked and the priests escape with the fire.",
+        "event": "sanjan-falls",
+        "sources": [
+          {
+            "work": "qissa-i-sanjan",
+            "ref": "The fall of Sanjan"
+          }
+        ]
+      },
+      {
+        "place": "bahrot",
+        "certainty": "traditional",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1465,
+          "end": 1502
+        },
+        "summary": "It is hidden in a hill cave for twelve years.",
+        "sources": [
+          {
+            "work": "qissa-i-sanjan",
+            "ref": "Bahrot"
+          }
+        ]
+      },
+      {
+        "place": "vansda",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1477,
+          "end": 1516
+        },
+        "summary": "It rests in the forest town of Vansda.",
+        "sources": [
+          {
+            "work": "qissa-i-sanjan",
+            "ref": "Bansda"
+          }
+        ]
+      },
+      {
+        "place": "navsari",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1477,
+          "end": 1740
+        },
+        "summary": "Changa Asa invites the priests to bring it here, where it stays for over two centuries.",
+        "sources": [
+          {
+            "work": "qissa-i-sanjan",
+            "ref": "Navsari"
+          }
+        ]
+      },
+      {
+        "place": "surat",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1733,
+          "end": 1736
+        },
+        "summary": "It is moved for safety for about three years.",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Parsi communities i. Early history"
+          }
+        ]
+      },
+      {
+        "place": "valsad",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1740,
+          "end": 1742
+        },
+        "summary": "The Sanjan priests take it away after a quarrel at Navsari.",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Parsi communities i. Early history"
+          }
+        ]
+      },
+      {
+        "place": "udvada",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1742,
+          "end": 1742
+        },
+        "summary": "It is enthroned in the village where it still burns.",
+        "event": "iranshah-reaches-udvada",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Parsi communities i. Early history"
+          }
+        ]
+      }
+    ],
+    "note": "The dates before 1733 are disputed. The fire went back to Navsari between Surat and Valsad."
+  },
+  {
+    "id": "nariman-hoshang-to-yazd",
+    "title": "To Yazd with questions",
+    "summary": "Nariman Hoshang goes to Iran to ask its priests how rites should be done.",
+    "people": [
+      "nariman-hoshang"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1476,
+      "end": 1478
+    },
+    "sequence": 130,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "persian-rivayats",
+    "stops": [
+      {
+        "place": "bharuch",
+        "certainty": "known",
+        "summary": "He is a layman of the port of Broach.",
+        "sources": [
+          {
+            "work": "rivayats",
+            "ref": "Nariman Hoshang, 1478"
+          }
+        ]
+      },
+      {
+        "place": "yazd",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1477,
+          "end": 1478
+        },
+        "summary": "He learns Persian and meets the priests.",
+        "sources": [
+          {
+            "work": "rivayats",
+            "ref": "Nariman Hoshang, 1478"
+          }
+        ]
+      },
+      {
+        "place": "sharifabad",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1478,
+          "end": 1478
+        },
+        "summary": "The high priests of this village and nearby Turkabad write the reply.",
+        "event": "persian-rivayats",
+        "sources": [
+          {
+            "work": "rivayats",
+            "ref": "Nariman Hoshang, 1478"
+          }
+        ]
+      }
+    ],
+    "note": "The length of his stay comes from later tradition."
+  },
+  {
+    "id": "meherji-rana-to-akbar",
+    "title": "From Navsari to Akbar’s court",
+    "summary": "A village priest is called to explain his faith to the most powerful ruler in India.",
+    "people": [
+      "meherji-rana"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1573,
+      "end": 1579
+    },
+    "sequence": 140,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "meherji-rana-meets-akbar",
+    "stops": [
+      {
+        "place": "navsari",
+        "certainty": "known",
+        "summary": "He serves as a priest here.",
+        "assumed": true
+      },
+      {
+        "place": "surat",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1573,
+          "end": 1573
+        },
+        "summary": "He probably meets Akbar during the siege of the city.",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Parsi communities i. Early history"
+          }
+        ]
+      },
+      {
+        "place": "fatehpur-sikri",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1578,
+          "end": 1578
+        },
+        "summary": "He takes part in the emperor’s debates on religion.",
+        "event": "meherji-rana-meets-akbar",
+        "sources": [
+          {
+            "work": "badauni",
+            "ref": "Akbar and the fire-worshippers of Navsari"
+          }
+        ]
+      },
+      {
+        "place": "navsari",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1579,
+          "end": 1579
+        },
+        "summary": "He comes home with a grant of land, and the priests accept him as their head.",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Parsi communities i. Early history"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anquetil-to-india",
+    "title": "The hunt for the Avesta",
+    "summary": "A young Frenchman crosses India to learn the language of Zoroaster’s books.",
+    "people": [
+      "anquetil-duperron"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1755,
+      "end": 1762
+    },
+    "sequence": 150,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "avesta-reaches-europe",
+    "stops": [
+      {
+        "place": "lorient",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1755,
+          "end": 1755
+        },
+        "summary": "He sails as a passenger of the French East India Company.",
+        "sources": [
+          {
+            "work": "anquetil-zend-avesta",
+            "ref": "Volume 1, account of his travels"
+          }
+        ]
+      },
+      {
+        "place": "pondicherry",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1755,
+          "end": 1755
+        },
+        "summary": "He lands in India in August.",
+        "sources": [
+          {
+            "work": "anquetil-zend-avesta",
+            "ref": "Volume 1, account of his travels"
+          }
+        ]
+      },
+      {
+        "place": "chandannagar",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1756,
+          "end": 1757
+        },
+        "summary": "He falls ill in Bengal. The British take the town and he leaves on foot.",
+        "sources": [
+          {
+            "work": "anquetil-zend-avesta",
+            "ref": "Volume 1, account of his travels"
+          }
+        ]
+      },
+      {
+        "place": "pondicherry",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1757,
+          "end": 1757
+        },
+        "summary": "He walks back along the coast in about a hundred days.",
+        "sources": [
+          {
+            "work": "anquetil-zend-avesta",
+            "ref": "Volume 1, account of his travels"
+          }
+        ]
+      },
+      {
+        "place": "surat",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1758,
+          "end": 1761
+        },
+        "summary": "The priest Darab teaches him, and he gathers about 180 manuscripts.",
+        "sources": [
+          {
+            "work": "anquetil-zend-avesta",
+            "ref": "Volume 1, account of his travels"
+          }
+        ]
+      },
+      {
+        "place": "portsmouth",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1761,
+          "end": 1761
+        },
+        "summary": "He comes home on an English ship and is held as an enemy.",
+        "sources": [
+          {
+            "work": "anquetil-zend-avesta",
+            "ref": "Volume 1, account of his travels"
+          }
+        ]
+      },
+      {
+        "place": "oxford",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1762,
+          "end": 1762
+        },
+        "summary": "He compares his copies with those in the Bodleian Library.",
+        "sources": [
+          {
+            "work": "anquetil-zend-avesta",
+            "ref": "Volume 1, account of his travels"
+          }
+        ]
+      },
+      {
+        "place": "paris",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1762,
+          "end": 1762
+        },
+        "summary": "He gives the manuscripts to the royal library.",
+        "event": "avesta-reaches-europe",
+        "sources": [
+          {
+            "work": "anquetil-zend-avesta",
+            "ref": "Volume 1, account of his travels"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "manekji-to-iran",
+    "title": "Manekji’s mission to Iran",
+    "summary": "The Parsis of Bombay send an agent to find out how their fellow believers live.",
+    "people": [
+      "manekji-hataria"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1854,
+      "end": 1890
+    },
+    "sequence": 160,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "manekji-goes-to-iran",
+    "stops": [
+      {
+        "place": "mumbai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1854,
+          "end": 1854
+        },
+        "summary": "He sails on 31 March 1854.",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Hataria, Manekji Limji"
+          }
+        ]
+      },
+      {
+        "place": "hormuz",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1854,
+          "end": 1854
+        },
+        "summary": "He passes the old port on the strait.",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Hataria, Manekji Limji"
+          }
+        ]
+      },
+      {
+        "place": "bushehr",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1854,
+          "end": 1854
+        },
+        "summary": "He lands in Iran.",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Hataria, Manekji Limji"
+          }
+        ]
+      },
+      {
+        "place": "shiraz",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1854,
+          "end": 1854
+        },
+        "summary": "He joins a party going north.",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Hataria, Manekji Limji"
+          }
+        ]
+      },
+      {
+        "place": "yazd",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1854,
+          "end": 1854
+        },
+        "summary": "He finds the largest community and sets up a council.",
+        "event": "manekji-goes-to-iran",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Hataria, Manekji Limji"
+          }
+        ]
+      },
+      {
+        "place": "kerman",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He helps to found another council and repair the fire temple.",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Hataria, Manekji Limji"
+          }
+        ]
+      },
+      {
+        "place": "tehran",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He opens a school and pleads with the shah until the poll tax ends. He dies here in 1890.",
+        "event": "poll-tax-ended",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Hataria, Manekji Limji"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "naoroji-to-london",
+    "title": "From Bombay to Parliament",
+    "summary": "A founder of the Parsi reform movement goes to London and enters the House of Commons.",
+    "people": [
+      "dadabhai-naoroji"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1851,
+      "end": 1917
+    },
+    "sequence": 170,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "stops": [
+      {
+        "place": "mumbai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1851,
+          "end": 1851
+        },
+        "summary": "He helps to found a society to reform the faith.",
+        "event": "reform-society-founded",
+        "sources": [
+          {
+            "work": "naoroji-writings",
+            "ref": "The Parsee Religion"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1855,
+          "end": 1907
+        },
+        "summary": "He comes to work in trade, helps to found a Zoroastrian society and is elected to Parliament in 1892.",
+        "event": "zoroastrians-of-europe",
+        "sources": [
+          {
+            "work": "ztfe-history",
+            "ref": "Foundation, 1861"
+          }
+        ]
+      },
+      {
+        "place": "mumbai",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1917,
+          "end": 1917
+        },
+        "summary": "He dies in the city of his youth, honoured as the Grand Old Man of India.",
+        "sources": [
+          {
+            "work": "naoroji-writings",
+            "ref": "Biographies"
+          }
+        ]
+      }
+    ],
+    "note": "He travelled between India and Britain several times. Only the main moves are shown."
+  },
+  {
+    "id": "shroff-and-the-hidden-masters",
+    "title": "Behramshah Shroff and the hidden masters",
+    "summary": "His followers tell how he was led to a secret community inside a mountain.",
+    "people": [
+      "behramshah-shroff"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 1876,
+      "end": 1907
+    },
+    "sequence": 180,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "event": "ilm-e-khshnoom",
+    "stops": [
+      {
+        "place": "surat",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1876,
+          "end": 1876
+        },
+        "summary": "He leaves home at about eighteen.",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Behramshah Naoroji Shroff"
+          }
+        ]
+      },
+      {
+        "place": "peshawar",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1876,
+          "end": 1876
+        },
+        "summary": "He meets a caravan of Zoroastrians who live in hiding.",
+        "sources": [
+          {
+            "work": "ilm-e-khshnoom-writings",
+            "ref": "Life of Behramshah Shroff"
+          }
+        ]
+      },
+      {
+        "place": "mount-damavand",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "He studies with their masters for about three years.",
+        "sources": [
+          {
+            "work": "ilm-e-khshnoom-writings",
+            "ref": "Life of Behramshah Shroff"
+          }
+        ]
+      },
+      {
+        "place": "surat",
+        "certainty": "known",
+        "summary": "He comes home and says nothing for some thirty years, then begins to teach.",
+        "event": "ilm-e-khshnoom",
+        "sources": [
+          {
+            "work": "iranica",
+            "ref": "Behramshah Naoroji Shroff"
+          }
+        ]
+      }
+    ],
+    "note": "Nothing outside his own account supports the visit to Damavand."
+  },
+  {
+    "id": "freddie-mercury-life",
+    "title": "A Parsi rock star",
+    "summary": "Farrokh Bulsara goes to school in India, flees Zanzibar with his family and becomes famous in London.",
+    "people": [
+      "freddie-mercury"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1946,
+      "end": 1991
+    },
+    "sequence": 190,
+    "traditions": [
+      "zoroastrianism"
+    ],
+    "stops": [
+      {
+        "place": "zanzibar",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1946,
+          "end": 1946
+        },
+        "summary": "He is born to a Parsi family in Stone Town.",
+        "sources": [
+          {
+            "work": "mercury-press",
+            "ref": "1991"
+          }
+        ]
+      },
+      {
+        "place": "panchgani",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1954,
+          "end": 1963
+        },
+        "summary": "He goes to boarding school from the age of eight.",
+        "sources": [
+          {
+            "work": "mercury-press",
+            "ref": "1991"
+          }
+        ]
+      },
+      {
+        "place": "zanzibar",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1963,
+          "end": 1964
+        },
+        "summary": "He returns to his family, who leave in the revolution of 1964.",
+        "sources": [
+          {
+            "work": "mercury-press",
+            "ref": "1991"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1964,
+          "end": 1991
+        },
+        "summary": "He makes his name with the band Queen. Zoroastrian priests lead his funeral in November 1991.",
+        "sources": [
+          {
+            "work": "mercury-press",
+            "ref": "1991"
+          }
+        ]
+      }
+    ],
+    "note": "He was not known as a practising Zoroastrian."
+  }
+]

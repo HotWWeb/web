@@ -78,6 +78,16 @@
       "sequence": 1697,
       "title": "Heracles guards the Buddha",
       "summary": "In Gandhara, where Greek kings once ruled, sculptors dress the Buddha in Greek and Roman robes. They give his guardian Vajrapani the look of the hero Heracles."
+    },
+    {
+      "event": "zoroaster-among-the-greeks",
+      "era": "greek-classical",
+      "sequence": 1465
+    },
+    {
+      "event": "antiochus-of-commagene",
+      "era": "greek-roman",
+      "sequence": 1680
     }
   ]
 }
