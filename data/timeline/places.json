@@ -143,7 +143,7 @@
   {"id": "sinope", "name": "Sinope", "lat": 42.026, "lng": 35.151},
   {"id": "nicaea", "name": "Nicaea", "lat": 40.429, "lng": 29.721},
   {"id": "nicomedia", "name": "Nicomedia", "lat": 40.765, "lng": 29.92},
-  {"id": "byzantium", "name": "Byzantium", "lat": 41.013, "lng": 28.984},
+  {"id": "byzantium", "name": "Constantinople (Byzantium, now Istanbul)", "lat": 41.013, "lng": 28.984},
   {"id": "perinthus", "name": "Perinthus", "lat": 40.9713, "lng": 27.9529},
   {"id": "samothrace", "name": "Samothrace", "lat": 40.501, "lng": 25.53},
   {"id": "neapolis", "name": "Neapolis (Kavala)", "lat": 40.935, "lng": 24.413},

@@ -212,7 +212,7 @@ The man of Medina in whose house Muhammad stayed after the Hijra.
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Medina |  | He leaves his home city. |  |
-| Byzantium |  | He dies during the campaign and is buried near the walls. | Al-Tabari, History of the Prophets and Kings (by Hijri year), Year 49 AH; Ibn Sa'd, Book of the Major Classes, Abu Ayyub |
+| Constantinople (Byzantium, now Istanbul) |  | He dies during the campaign and is buried near the walls. | Al-Tabari, History of the Prophets and Kings (by Hijri year), Year 49 AH; Ibn Sa'd, Book of the Major Classes, Abu Ayyub |
 
 _His tomb was said to be found after the conquest of 1453. Ottoman sultans were girded with a sword there._
 
@@ -805,7 +805,7 @@ Restless campaigner for Muslim unity against European empires.
 | Cairo | AD 1871–1879 | Muhammad Abduh becomes his student. | Al-Afghani and Abduh, Al-Urwa al-Wuthqa, and early biographies, Life of al-Afghani by Muhammad Abduh |
 | Paris | AD 1883–1884 | With Abduh he publishes the paper The Firmest Bond. | Al-Afghani and Abduh, Al-Urwa al-Wuthqa, and early biographies, Issues of 1884 |
 | Tehran | AD 1889–1891 | The shah invites him and then throws him out. | Al-Afghani and Abduh, Al-Urwa al-Wuthqa, and early biographies, Later biography |
-| Byzantium | AD 1892–1897 | He dies in Istanbul under the sultan's watch. | Al-Afghani and Abduh, Al-Urwa al-Wuthqa, and early biographies, Later biography |
+| Constantinople (Byzantium, now Istanbul) | AD 1892–1897 | He dies in Istanbul under the sultan's watch. | Al-Afghani and Abduh, Al-Urwa al-Wuthqa, and early biographies, Later biography |
 
 _He called himself an Afghan and a Sunni. Most historians think he was an Iranian brought up as a Shia._
 
