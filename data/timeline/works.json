@@ -1418,5 +1418,545 @@
     "id": "john-jay-report",
     "name": "John Jay College, study of the abuse of minors by priests",
     "kind": "report"
+  },
+  {
+    "id": "digha-nikaya",
+    "name": "Long Discourses of the Buddha (Digha Nikaya)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "majjhima-nikaya",
+    "name": "Middle-Length Discourses of the Buddha (Majjhima Nikaya)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "samyutta-nikaya",
+    "name": "Connected Discourses of the Buddha (Samyutta Nikaya)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "anguttara-nikaya",
+    "name": "Numerical Discourses of the Buddha (Anguttara Nikaya)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "sutta-nipata",
+    "name": "Sutta Nipata",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "vinaya-pali",
+    "name": "Book of Discipline (Vinaya Pitaka)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "buddhavamsa",
+    "name": "Chronicle of Buddhas (Buddhavamsa)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "lotus-sutra",
+    "name": "Lotus Sutra",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "ashtasahasrika",
+    "name": "Perfection of Wisdom in Eight Thousand Lines",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "jataka-nidana",
+    "name": "Story of the Beginnings (Jataka Nidanakatha)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "mahavamsa",
+    "name": "Great Chronicle of Sri Lanka (Mahavamsa)",
+    "kind": "Buddhist chronicle"
+  },
+  {
+    "id": "dipavamsa",
+    "name": "Chronicle of the Island (Dipavamsa)",
+    "kind": "Buddhist chronicle"
+  },
+  {
+    "id": "culavamsa",
+    "name": "Lesser Chronicle of Sri Lanka (Culavamsa)",
+    "kind": "Buddhist chronicle"
+  },
+  {
+    "id": "dathavamsa",
+    "name": "Chronicle of the Tooth Relic (Dathavamsa)",
+    "kind": "Buddhist chronicle"
+  },
+  {
+    "id": "ashokavadana",
+    "name": "Legend of Ashoka (Ashokavadana)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "ashoka-edicts",
+    "name": "Edicts of Ashoka",
+    "kind": "inscription"
+  },
+  {
+    "id": "samayabhedoparacanacakra",
+    "name": "Vasumitra, Treatise on the Different Schools",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "milindapanha",
+    "name": "Questions of King Milinda (Milindapanha)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "buswell-lopez",
+    "name": "Buswell and Lopez, Princeton Dictionary of Buddhism",
+    "kind": "reference work"
+  },
+  {
+    "id": "wikipedia",
+    "name": "Wikipedia",
+    "kind": "reference work"
+  },
+  {
+    "id": "gandharan-scrolls",
+    "name": "Gandharan birch-bark scrolls",
+    "kind": "manuscript"
+  },
+  {
+    "id": "mulamadhyamakakarika",
+    "name": "Nagarjuna, Root Verses on the Middle Way",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "vasubandhu-life",
+    "name": "Paramartha, Life of Vasubandhu",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "abhidharmakosha",
+    "name": "Vasubandhu, Treasury of Abhidharma",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "visuddhimagga",
+    "name": "Buddhaghosa, Path of Purification",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "samguk-sagi",
+    "name": "Kim Busik, History of the Three Kingdoms (Samguk sagi)",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "samguk-yusa",
+    "name": "Iryeon, Memorabilia of the Three Kingdoms (Samguk yusa)",
+    "kind": "Buddhist chronicle"
+  },
+  {
+    "id": "nihon-shoki",
+    "name": "Chronicles of Japan (Nihon shoki)",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "gangoji-engi",
+    "name": "Origins of Gango-ji",
+    "kind": "temple record"
+  },
+  {
+    "id": "shoku-nihongi",
+    "name": "Chronicles of Japan, Continued (Shoku Nihongi)",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "shoku-nihon-koki",
+    "name": "Later Chronicles of Japan, Continued (Shoku Nihon koki)",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "song-yun",
+    "name": "Travels of Song Yun and Huisheng",
+    "kind": "travel account"
+  },
+  {
+    "id": "testament-of-ba",
+    "name": "Testament of Ba",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "buton-history",
+    "name": "Buton, History of Buddhism",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "blue-annals",
+    "name": "Go Lotsawa, Blue Annals",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "taranatha",
+    "name": "Taranatha, History of Buddhism in India",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "eizan-daishiden",
+    "name": "Life of the Great Master of Mount Hiei (Eizan Daishiden)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "goshorai-mokuroku",
+    "name": "Kukai, List of Items Brought from China",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "seireishu",
+    "name": "Kukai, Collected Prose and Poetry (Seireishu)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "barlaam-and-josaphat",
+    "name": "Barlaam and Josaphat",
+    "kind": "medieval text"
+  },
+  {
+    "id": "goryeosa",
+    "name": "History of Goryeo",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "bodhipathapradipa",
+    "name": "Atisha, Lamp for the Path to Awakening",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "atisha-biography",
+    "name": "Tibetan lives of Atisha",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "glass-palace-chronicle",
+    "name": "Glass Palace Chronicle",
+    "kind": "royal chronicle"
+  },
+  {
+    "id": "tabaqat-i-nasiri",
+    "name": "Minhaj-i Siraj Juzjani, Tabaqat-i Nasiri",
+    "kind": "medieval text"
+  },
+  {
+    "id": "dharmasvamin",
+    "name": "Life of Dharmasvamin",
+    "kind": "travel account"
+  },
+  {
+    "id": "senchakushu",
+    "name": "Honen, Passages on the Selection of the Nembutsu",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "kozen-gokokuron",
+    "name": "Eisai, Promoting Zen to Protect the Country",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "genko-shakusho",
+    "name": "Kokan Shiren, Genko Era Account of Buddhism",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "azuma-kagami",
+    "name": "Mirror of the East (Azuma kagami)",
+    "kind": "medieval text"
+  },
+  {
+    "id": "jinul-works",
+    "name": "Jinul, Collected Works",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "kyogyoshinsho",
+    "name": "Shinran, Teaching, Practice, Faith and Realisation",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "godensho",
+    "name": "Kakunyo, Life of Shinran (Godensho)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "shobogenzo",
+    "name": "Dogen, Treasury of the True Dharma Eye",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "hokyoki",
+    "name": "Dogen, Record of the Hokyo Era",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "tenzo-kyokun",
+    "name": "Dogen, Instructions to the Cook",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "eihei-koroku",
+    "name": "Dogen, Extensive Record",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "sanso-gyogoki",
+    "name": "Record of the First Three Abbots of Eihei-ji",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "rissho-ankokuron",
+    "name": "Nichiren, On Establishing the Right Teaching for the Peace of the Land",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "nichiren-writings",
+    "name": "Nichiren, Letters and treatises",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "ramkhamhaeng-inscription",
+    "name": "Ramkhamhaeng Inscription",
+    "kind": "inscription"
+  },
+  {
+    "id": "tran-buddhist-texts",
+    "name": "Records of the Truc Lam school",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "lao-chronicles",
+    "name": "Lao royal chronicles",
+    "kind": "royal chronicle"
+  },
+  {
+    "id": "joseon-annals",
+    "name": "Veritable Records of the Joseon Dynasty",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "tsongkhapa-works",
+    "name": "Tsongkhapa, Collected Works",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "tsongkhapa-biography",
+    "name": "Khedrup Je, Life of Tsongkhapa",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "kalyani-inscriptions",
+    "name": "Kalyani Inscriptions, Bago",
+    "kind": "inscription"
+  },
+  {
+    "id": "shincho-koki",
+    "name": "Ota Gyuichi, Chronicle of Lord Nobunaga",
+    "kind": "medieval text"
+  },
+  {
+    "id": "mongol-chronicles",
+    "name": "Mongol chronicles",
+    "kind": "royal chronicle"
+  },
+  {
+    "id": "bhutan-chronicles",
+    "name": "Bhutanese chronicles",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "tokugawa-edicts",
+    "name": "Edicts of the Tokugawa shogunate",
+    "kind": "state record"
+  },
+  {
+    "id": "fifth-dalai-lama-works",
+    "name": "Fifth Dalai Lama, Autobiography and histories",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "obaku-shingi",
+    "name": "Obaku Monastic Code",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "ingen-chronicle",
+    "name": "Yearly chronicle of Ingen's life",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "hakuin-works",
+    "name": "Hakuin, Letters and talks",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "siamese-embassy",
+    "name": "Siamese and Kandyan accounts of the embassies of the 1750s",
+    "kind": "travel account"
+  },
+  {
+    "id": "royal-chronicles-bangkok",
+    "name": "Royal Chronicles of the Bangkok Era",
+    "kind": "royal chronicle"
+  },
+  {
+    "id": "hyecho-memoir",
+    "name": "Hyecho, Memoir of a Pilgrimage to the Five Regions of India",
+    "kind": "travel account"
+  },
+  {
+    "id": "ennin-diary",
+    "name": "Ennin, Record of a Pilgrimage to China in Search of the Law",
+    "kind": "travel account"
+  },
+  {
+    "id": "zanglingma",
+    "name": "Nyangrel Nyima Ozer, Life of Padmasambhava",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "padma-kathang",
+    "name": "Orgyen Lingpa, Chronicle of Padma",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "paro-taktsang-tradition",
+    "name": "Tradition of Paro Taktsang, Bhutan",
+    "kind": "local tradition"
+  },
+  {
+    "id": "asiatic-society-journal",
+    "name": "Journal of the Asiatic Society of Bengal",
+    "kind": "modern publication"
+  },
+  {
+    "id": "meiji-edicts",
+    "name": "Edicts of the Meiji government",
+    "kind": "state record"
+  },
+  {
+    "id": "kuthodaw-inscriptions",
+    "name": "Marble canon of the Kuthodaw Pagoda",
+    "kind": "inscription"
+  },
+  {
+    "id": "panadura-report",
+    "name": "Reports of the Panadura debate",
+    "kind": "modern publication"
+  },
+  {
+    "id": "light-of-asia-book",
+    "name": "Edwin Arnold, The Light of Asia",
+    "kind": "modern publication"
+  },
+  {
+    "id": "olcott-diary",
+    "name": "Henry Steel Olcott, Old Diary Leaves",
+    "kind": "modern publication"
+  },
+  {
+    "id": "pali-text-society-journal",
+    "name": "Journal of the Pali Text Society",
+    "kind": "modern publication"
+  },
+  {
+    "id": "maha-bodhi-journal",
+    "name": "Journal of the Maha Bodhi Society",
+    "kind": "modern publication"
+  },
+  {
+    "id": "dharmapala-diaries",
+    "name": "Anagarika Dharmapala, Diaries",
+    "kind": "modern publication"
+  },
+  {
+    "id": "parliament-1893",
+    "name": "The World's Parliament of Religions (1893)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "suzuki-writings",
+    "name": "D. T. Suzuki, Essays and lectures",
+    "kind": "modern publication"
+  },
+  {
+    "id": "soka-kyoikugaku",
+    "name": "Tsunesaburo Makiguchi, The System of Value-Creating Pedagogy",
+    "kind": "modern publication"
+  },
+  {
+    "id": "mongolian-records",
+    "name": "Records of the Mongolian repressions",
+    "kind": "state record"
+  },
+  {
+    "id": "mahasi-works",
+    "name": "Mahasi Sayadaw, Meditation manuals",
+    "kind": "modern publication"
+  },
+  {
+    "id": "sixth-council-edition",
+    "name": "Sixth Council edition of the Pali Canon",
+    "kind": "modern publication"
+  },
+  {
+    "id": "ambedkar-works",
+    "name": "B. R. Ambedkar, Writings",
+    "kind": "modern publication"
+  },
+  {
+    "id": "dalai-lama-autobiography",
+    "name": "The 14th Dalai Lama, Autobiography",
+    "kind": "modern publication"
+  },
+  {
+    "id": "press-1963",
+    "name": "Press reports, 1963",
+    "kind": "modern publication"
+  },
+  {
+    "id": "zen-mind",
+    "name": "Shunryu Suzuki, Zen Mind, Beginner's Mind",
+    "kind": "modern publication"
+  },
+  {
+    "id": "panchen-petition",
+    "name": "The 10th Panchen Lama, Petition",
+    "kind": "state record"
+  },
+  {
+    "id": "khmer-rouge-tribunal",
+    "name": "Extraordinary Chambers in the Courts of Cambodia",
+    "kind": "court record"
+  },
+  {
+    "id": "thich-nhat-hanh-works",
+    "name": "Thich Nhat Hanh, Books and biography",
+    "kind": "modern publication"
+  },
+  {
+    "id": "nobel-prize",
+    "name": "Nobel Prize records",
+    "kind": "modern publication"
+  },
+  {
+    "id": "un-myanmar-report",
+    "name": "UN Fact-Finding Mission on Myanmar",
+    "kind": "modern publication"
+  },
+  {
+    "id": "dalai-lama-office",
+    "name": "Office of the Dalai Lama",
+    "kind": "modern publication"
+  },
+  {
+    "id": "pew-buddhists",
+    "name": "Pew Research Center, Buddhist population change (2025)",
+    "kind": "modern publication"
   }
 ]

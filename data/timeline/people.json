@@ -475,7 +475,8 @@
     "group": "china-buddhists",
     "sequence": 1140,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Monk from Parthia who made the first Chinese translations of Buddhist texts known to survive."
   },
@@ -485,7 +486,8 @@
     "group": "china-buddhists",
     "sequence": 1150,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Monk who gave the early Chinese Buddhist community its rules, its first full catalogue of scriptures and the shared surname Shi."
   },
@@ -495,7 +497,8 @@
     "group": "china-buddhists",
     "sequence": 1160,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Pupil of Dao'an, honoured as the founder of Pure Land Buddhism in China."
   },
@@ -505,7 +508,8 @@
     "group": "china-buddhists",
     "sequence": 1170,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Monk from Kucha whose Chinese translations are still the most widely read."
   },
@@ -515,7 +519,8 @@
     "group": "china-buddhists",
     "sequence": 1180,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Monk who walked to India around the age of 60 and wrote the earliest surviving Chinese account of such a journey."
   },
@@ -525,7 +530,8 @@
     "group": "china-buddhists",
     "sequence": 1190,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Monk from the west or from India honoured as the founder of Chan (Zen) in China."
   },
@@ -535,7 +541,8 @@
     "group": "china-buddhists",
     "sequence": 1200,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Founder of the Tiantai school, based on the Lotus Sutra."
   },
@@ -545,7 +552,8 @@
     "group": "china-buddhists",
     "sequence": 1210,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Tang monk who spent 16 years travelling to India and back, the model for the novel Journey to the West."
   },
@@ -555,7 +563,8 @@
     "group": "china-buddhists",
     "sequence": 1220,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "The Sixth Patriarch of Chan, the teacher in the Platform Sutra."
   },
@@ -565,7 +574,8 @@
     "group": "china-buddhists",
     "sequence": 1230,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Monk who sailed to India and recorded Buddhist life there and in Southeast Asia."
   },
@@ -575,7 +585,8 @@
     "group": "china-buddhists",
     "sequence": 1240,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Monk from Yangzhou who tried six times to reach Japan and brought monastic ordination there."
   },
@@ -585,7 +596,8 @@
     "group": "china-buddhists",
     "sequence": 1250,
     "traditions": [
-      "china"
+      "china",
+      "buddhism"
     ],
     "summary": "Tibetan lama who became Kublai Khan's religious teacher."
   },
@@ -1009,5 +1021,265 @@
       "catholicism"
     ],
     "summary": "Polish pope who visited well over a hundred countries."
+  },
+  {
+    "id": "gautama-buddha",
+    "name": "The Buddha (Siddhartha Gautama)",
+    "group": "buddhism-first-followers",
+    "summary": "Teacher from the Shakya people of the Himalayan foothills whose awakening and teaching began Buddhism.",
+    "sequence": 2010,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "mahapajapati",
+    "name": "Mahapajapati Gotami",
+    "group": "buddhism-first-followers",
+    "summary": "The Buddha's aunt and foster mother, honoured as the first Buddhist nun.",
+    "sequence": 2020,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "ashoka",
+    "name": "Ashoka",
+    "group": "buddhism-missions",
+    "summary": "Mauryan emperor who turned from conquest to dharma and became the model of a Buddhist king.",
+    "sequence": 2030,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "mahinda",
+    "name": "Mahinda",
+    "group": "buddhism-missions",
+    "summary": "Monk, said to be Ashoka's son, who brought Buddhism to Sri Lanka.",
+    "sequence": 2040,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "sanghamitta",
+    "name": "Sanghamitta",
+    "group": "buddhism-missions",
+    "summary": "Nun, said to be Ashoka's daughter, who brought a branch of the Bodhi tree and the order of nuns to Sri Lanka.",
+    "sequence": 2050,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "buddhaghosa",
+    "name": "Buddhaghosa",
+    "group": "buddhism-missions",
+    "summary": "Scholar from India whose Pali commentaries set the standard for Theravada Buddhism.",
+    "sequence": 2090,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "upali-of-siam",
+    "name": "Upali of Ayutthaya",
+    "group": "buddhism-missions",
+    "summary": "Siamese monk who restored full ordination in Sri Lanka in 1753.",
+    "sequence": 2100,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "hyecho",
+    "name": "Hyecho",
+    "group": "buddhism-pilgrims",
+    "summary": "Korean monk whose record of his travels in India was found at Dunhuang in 1908.",
+    "sequence": 2140,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "uisang",
+    "name": "Uisang",
+    "group": "buddhism-korea-japan",
+    "summary": "Korean monk who founded the Hwaeom (Huayan) school in Silla.",
+    "sequence": 2190,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "saicho",
+    "name": "Saicho",
+    "group": "buddhism-korea-japan",
+    "summary": "Founder of the Tendai school on Mount Hiei.",
+    "sequence": 2210,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "kukai",
+    "name": "Kukai (Kobo Daishi)",
+    "group": "buddhism-korea-japan",
+    "summary": "Founder of the esoteric Shingon school on Mount Koya, and one of the most loved figures in Japanese Buddhism.",
+    "sequence": 2220,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "ennin",
+    "name": "Ennin",
+    "group": "buddhism-korea-japan",
+    "summary": "Tendai monk whose diary of nine years in China records the great suppression of Buddhism.",
+    "sequence": 2230,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "eisai",
+    "name": "Eisai",
+    "group": "buddhism-korea-japan",
+    "summary": "Monk who brought Rinzai Zen and tea seeds to Japan.",
+    "sequence": 2240,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "shinran",
+    "name": "Shinran",
+    "group": "buddhism-korea-japan",
+    "summary": "Exiled follower of Honen and founder of Jodo Shinshu, the True Pure Land school.",
+    "sequence": 2250,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "dogen",
+    "name": "Dogen",
+    "group": "buddhism-korea-japan",
+    "summary": "Founder of Soto Zen in Japan, and one of its deepest writers.",
+    "sequence": 2260,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "nichiren",
+    "name": "Nichiren",
+    "group": "buddhism-korea-japan",
+    "summary": "Preacher of the Lotus Sutra, twice exiled for his warnings to Japan's rulers.",
+    "sequence": 2270,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "ingen",
+    "name": "Ingen (Yinyuan)",
+    "group": "buddhism-korea-japan",
+    "summary": "Chinese master who founded the Obaku school of Zen in Japan.",
+    "sequence": 2280,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "shantarakshita",
+    "name": "Shantarakshita",
+    "group": "buddhism-tibet-himalayas",
+    "summary": "Indian philosopher who ordained the first Tibetan monks at Samye.",
+    "sequence": 2290,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "padmasambhava",
+    "name": "Padmasambhava (Guru Rinpoche)",
+    "group": "buddhism-tibet-himalayas",
+    "summary": "Tantric master honoured by Tibetans as a second Buddha. Little about his life is certain.",
+    "sequence": 2300,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "atisha",
+    "name": "Atisha",
+    "group": "buddhism-tibet-himalayas",
+    "summary": "Bengali scholar whose teaching in Tibet shaped all its later schools.",
+    "sequence": 2310,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "tsongkhapa",
+    "name": "Tsongkhapa",
+    "group": "buddhism-tibet-himalayas",
+    "summary": "Scholar from Amdo who founded Ganden monastery and the Gelug school.",
+    "sequence": 2330,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "zhabdrung",
+    "name": "The Zhabdrung (Ngawang Namgyal)",
+    "group": "buddhism-tibet-himalayas",
+    "summary": "Tibetan lama who united Bhutan.",
+    "sequence": 2340,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "dharmapala",
+    "name": "Anagarika Dharmapala",
+    "group": "buddhism-modern-teachers",
+    "summary": "Sri Lankan reformer who fought to win back Bodh Gaya and spoke for Buddhism in Chicago.",
+    "sequence": 2350,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "dt-suzuki",
+    "name": "D. T. Suzuki",
+    "group": "buddhism-modern-teachers",
+    "summary": "Japanese scholar whose books and lectures made Zen known in the West.",
+    "sequence": 2360,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "dalai-lama-14",
+    "name": "The 14th Dalai Lama (Tenzin Gyatso)",
+    "group": "buddhism-modern-teachers",
+    "summary": "Tibetan leader who has lived in exile in India since 1959, and a Nobel Peace Prize winner.",
+    "sequence": 2370,
+    "traditions": [
+      "buddhism"
+    ]
+  },
+  {
+    "id": "thich-nhat-hanh",
+    "name": "Thich Nhat Hanh",
+    "group": "buddhism-modern-teachers",
+    "summary": "Vietnamese Zen monk, peace worker and teacher of mindfulness who spent 39 years in exile.",
+    "sequence": 2380,
+    "traditions": [
+      "buddhism"
+    ]
   }
 ]
