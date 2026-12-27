@@ -563,5 +563,110 @@
     "id": "hinduism-modern",
     "tradition": "hinduism",
     "name": "Independence and the wider world"
+  },
+  {
+    "id": "egypt-myths",
+    "tradition": "egypt",
+    "name": "Myths of gods and creation"
+  },
+  {
+    "id": "egypt-first-kings",
+    "tradition": "egypt",
+    "name": "First shrines and first kings"
+  },
+  {
+    "id": "egypt-old-kingdom",
+    "tradition": "egypt",
+    "name": "The Old Kingdom and the pyramids"
+  },
+  {
+    "id": "egypt-middle-kingdom",
+    "tradition": "egypt",
+    "name": "The Middle Kingdom and Osiris"
+  },
+  {
+    "id": "egypt-new-kingdom",
+    "tradition": "egypt",
+    "name": "The New Kingdom and Amun"
+  },
+  {
+    "id": "egypt-late",
+    "tradition": "egypt",
+    "name": "Priests, Kushites and Persians"
+  },
+  {
+    "id": "egypt-ptolemies",
+    "tradition": "egypt",
+    "name": "Under the Ptolemies"
+  },
+  {
+    "id": "egypt-rome",
+    "tradition": "egypt",
+    "name": "Under Rome"
+  },
+  {
+    "id": "egypt-last-temples",
+    "tradition": "egypt",
+    "name": "Christian empire and the last temples"
+  },
+  {
+    "id": "egypt-afterlife",
+    "tradition": "egypt",
+    "name": "Afterlife and rediscovery"
+  },
+  {
+    "id": "mesopotamia-myths",
+    "tradition": "mesopotamia",
+    "name": "Myths of gods and the flood"
+  },
+  {
+    "id": "mesopotamia-first-temples",
+    "tradition": "mesopotamia",
+    "name": "First temples and first cities"
+  },
+  {
+    "id": "mesopotamia-city-states",
+    "tradition": "mesopotamia",
+    "name": "The city-states of Sumer"
+  },
+  {
+    "id": "mesopotamia-akkad-ur",
+    "tradition": "mesopotamia",
+    "name": "Akkad and the kings of Ur"
+  },
+  {
+    "id": "mesopotamia-old-babylonian",
+    "tradition": "mesopotamia",
+    "name": "Old Babylon and early Assyria"
+  },
+  {
+    "id": "mesopotamia-kassite",
+    "tradition": "mesopotamia",
+    "name": "Marduk, Ashur and the Kassite kings"
+  },
+  {
+    "id": "mesopotamia-assyrian-empire",
+    "tradition": "mesopotamia",
+    "name": "The Assyrian Empire"
+  },
+  {
+    "id": "mesopotamia-babylonian-empire",
+    "tradition": "mesopotamia",
+    "name": "The Babylonian Empire"
+  },
+  {
+    "id": "mesopotamia-persians-greeks",
+    "tradition": "mesopotamia",
+    "name": "Under Persians, Greeks and Parthians"
+  },
+  {
+    "id": "mesopotamia-last-temples",
+    "tradition": "mesopotamia",
+    "name": "The last temples"
+  },
+  {
+    "id": "mesopotamia-rediscovery",
+    "tradition": "mesopotamia",
+    "name": "Rediscovery"
   }
 ]

@@ -1366,7 +1366,7 @@
   },
   {
     "id": "dallet",
-    "name": "Charles Dallet, History of the Church in Korea (1874)",
+    "name": "Charles Dallet, History of the Church of Korea",
     "kind": "history"
   },
   {
@@ -3920,11 +3920,6 @@
     "kind": "Buddhist text"
   },
   {
-    "id": "dallet",
-    "name": "Charles Dallet, History of the Church of Korea",
-    "kind": "history"
-  },
-  {
     "id": "andrew-kim-letters",
     "name": "Letters of Andrew Kim Taegon",
     "kind": "letter"
@@ -5063,5 +5058,580 @@
     "id": "pew-2025",
     "name": "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020 (2025)",
     "kind": "statistics"
+  },
+  {
+    "id": "pyramid-texts",
+    "name": "Pyramid Texts",
+    "kind": "Egyptian religious text"
+  },
+  {
+    "id": "coffin-texts",
+    "name": "Coffin Texts",
+    "kind": "Egyptian religious text"
+  },
+  {
+    "id": "book-of-the-dead",
+    "name": "Book of the Dead",
+    "kind": "Egyptian religious text"
+  },
+  {
+    "id": "shabaka-stone",
+    "name": "Shabaka Stone, British Museum",
+    "kind": "inscription"
+  },
+  {
+    "id": "esna-texts",
+    "name": "Inscriptions of the temple of Esna",
+    "kind": "inscription"
+  },
+  {
+    "id": "chester-beatty-i",
+    "name": "Papyrus Chester Beatty I",
+    "kind": "Egyptian papyrus"
+  },
+  {
+    "id": "heavenly-cow",
+    "name": "Book of the Heavenly Cow",
+    "kind": "Egyptian religious text"
+  },
+  {
+    "id": "amduat",
+    "name": "Amduat, the Book of the Hidden Chamber",
+    "kind": "Egyptian religious text"
+  },
+  {
+    "id": "shaw-egypt",
+    "name": "Ian Shaw (ed.), The Oxford History of Ancient Egypt",
+    "kind": "modern history"
+  },
+  {
+    "id": "palermo-stone",
+    "name": "Palermo Stone",
+    "kind": "inscription"
+  },
+  {
+    "id": "manetho",
+    "name": "Manetho, History of Egypt",
+    "kind": "ancient history"
+  },
+  {
+    "id": "papyrus-westcar",
+    "name": "Papyrus Westcar, Berlin",
+    "kind": "Egyptian papyrus"
+  },
+  {
+    "id": "ptahhotep",
+    "name": "The Maxims of Ptahhotep",
+    "kind": "Egyptian wisdom text"
+  },
+  {
+    "id": "neferti",
+    "name": "The Prophecy of Neferti",
+    "kind": "Egyptian literature"
+  },
+  {
+    "id": "berlin-leather-roll",
+    "name": "Berlin Leather Roll (P. Berlin 3029)",
+    "kind": "Egyptian manuscript"
+  },
+  {
+    "id": "ikhernofret-stela",
+    "name": "Stela of Ikhernofret, Berlin",
+    "kind": "inscription"
+  },
+  {
+    "id": "against-apion",
+    "name": "Josephus, Against Apion",
+    "kind": "ancient history"
+  },
+  {
+    "id": "papyrus-sallier-i",
+    "name": "Papyrus Sallier I, British Museum",
+    "kind": "Egyptian papyrus"
+  },
+  {
+    "id": "ahmose-son-of-ibana",
+    "name": "Tomb inscription of Ahmose son of Ibana, Elkab",
+    "kind": "inscription"
+  },
+  {
+    "id": "deir-el-bahari-reliefs",
+    "name": "Reliefs of Hatshepsut",
+    "kind": "inscription"
+  },
+  {
+    "id": "annals-of-thutmose-iii",
+    "name": "Annals of Thutmose III, Karnak",
+    "kind": "inscription"
+  },
+  {
+    "id": "dream-stela",
+    "name": "Dream Stela of Thutmose IV, Giza",
+    "kind": "inscription"
+  },
+  {
+    "id": "amarna-letters",
+    "name": "Amarna Letters",
+    "kind": "clay tablets"
+  },
+  {
+    "id": "amarna-boundary-stelae",
+    "name": "Boundary stelae of Amarna",
+    "kind": "inscription"
+  },
+  {
+    "id": "great-hymn-to-the-aten",
+    "name": "Great Hymn to the Aten",
+    "kind": "Egyptian hymn"
+  },
+  {
+    "id": "restoration-stela",
+    "name": "Restoration Stela of Tutankhamun, Cairo",
+    "kind": "inscription"
+  },
+  {
+    "id": "kadesh-inscriptions",
+    "name": "Kadesh inscriptions of Ramesses II",
+    "kind": "inscription"
+  },
+  {
+    "id": "egyptian-hittite-treaty",
+    "name": "Treaty of Ramesses II and Hattusili III",
+    "kind": "treaty"
+  },
+  {
+    "id": "votive-stelae",
+    "name": "Votive stelae of Deir el-Medina",
+    "kind": "inscription"
+  },
+  {
+    "id": "medinet-habu",
+    "name": "Inscriptions of Medinet Habu",
+    "kind": "inscription"
+  },
+  {
+    "id": "papyrus-harris",
+    "name": "Great Harris Papyrus, British Museum",
+    "kind": "Egyptian papyrus"
+  },
+  {
+    "id": "amenemope",
+    "name": "The Instruction of Amenemope",
+    "kind": "Egyptian wisdom text"
+  },
+  {
+    "id": "tomb-robbery-papyri",
+    "name": "Tomb Robbery Papyri",
+    "kind": "Egyptian papyrus"
+  },
+  {
+    "id": "adoption-stela-nitocris",
+    "name": "Adoption Stela of Nitocris, Cairo",
+    "kind": "inscription"
+  },
+  {
+    "id": "piye-stela",
+    "name": "Victory Stela of Piye, Cairo",
+    "kind": "inscription"
+  },
+  {
+    "id": "esarhaddon-inscriptions",
+    "name": "Royal inscriptions of Esarhaddon",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "ashurbanipal-inscriptions",
+    "name": "Royal inscriptions of Ashurbanipal",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "babylonian-chronicle",
+    "name": "Babylonian Chronicles",
+    "kind": "cuneiform tablets"
+  },
+  {
+    "id": "udjahorresnet",
+    "name": "Statue of Udjahorresnet, Vatican Museums",
+    "kind": "inscription"
+  },
+  {
+    "id": "edfu-texts",
+    "name": "Inscriptions of the temple of Edfu",
+    "kind": "inscription"
+  },
+  {
+    "id": "canopus-decree-text",
+    "name": "Decree of Canopus",
+    "kind": "inscription"
+  },
+  {
+    "id": "rosetta-stone",
+    "name": "Rosetta Stone, British Museum",
+    "kind": "inscription"
+  },
+  {
+    "id": "apuleius",
+    "name": "Apuleius, The Golden Ass (Metamorphoses)",
+    "kind": "ancient novel"
+  },
+  {
+    "id": "corpus-hermeticum",
+    "name": "Corpus Hermeticum",
+    "kind": "ancient religious text"
+  },
+  {
+    "id": "buchis-stelae",
+    "name": "Stelae of the Buchis bulls",
+    "kind": "inscription"
+  },
+  {
+    "id": "graffito-esmet-akhom",
+    "name": "Graffito of Esmet-Akhom, Philae",
+    "kind": "inscription"
+  },
+  {
+    "id": "shenoute",
+    "name": "Shenoute, Writings",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "philae-graffiti",
+    "name": "Demotic graffiti of Philae",
+    "kind": "inscription"
+  },
+  {
+    "id": "lettre-a-dacier",
+    "name": "Jean-François Champollion, Letter to M. Dacier (1822)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "carter-journals",
+    "name": "Howard Carter, Journals",
+    "kind": "excavation diary"
+  },
+  {
+    "id": "egypt-antiquities-ministry",
+    "name": "Egyptian Ministry of Tourism and Antiquities",
+    "kind": "government statement"
+  },
+  {
+    "id": "karnak-reliefs",
+    "name": "Reliefs of Shoshenq I, Karnak",
+    "kind": "inscription"
+  },
+  {
+    "id": "sennacherib-annals",
+    "name": "Annals of Sennacherib",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "harkhuf-inscription",
+    "name": "Tomb inscription of Harkhuf, Aswan",
+    "kind": "inscription"
+  },
+  {
+    "id": "sinuhe-text",
+    "name": "The Story of Sinuhe",
+    "kind": "Egyptian literature"
+  },
+  {
+    "id": "wenamun-text",
+    "name": "The Report of Wenamun",
+    "kind": "Egyptian literature"
+  },
+  {
+    "id": "champollion-letters",
+    "name": "Champollion, Letters from Egypt and Nubia",
+    "kind": "letters"
+  },
+  {
+    "id": "song-of-the-hoe",
+    "name": "The Song of the Hoe",
+    "kind": "Sumerian literature"
+  },
+  {
+    "id": "gilgamesh-huwawa",
+    "name": "Sumerian poems of Gilgamesh",
+    "kind": "Sumerian literature"
+  },
+  {
+    "id": "enki-and-ninmah-text",
+    "name": "Enki and Ninmah",
+    "kind": "Sumerian literature"
+  },
+  {
+    "id": "enuma-elish",
+    "name": "Enuma Elish",
+    "kind": "Babylonian creation poem"
+  },
+  {
+    "id": "inana-and-enki",
+    "name": "Inana and Enki",
+    "kind": "Sumerian literature"
+  },
+  {
+    "id": "inanas-descent",
+    "name": "Inana’s Descent to the Nether World",
+    "kind": "Sumerian literature"
+  },
+  {
+    "id": "ishtars-descent",
+    "name": "Ishtar’s Descent to the Underworld",
+    "kind": "Akkadian literature"
+  },
+  {
+    "id": "sumerian-king-list",
+    "name": "Sumerian King List",
+    "kind": "Sumerian literature"
+  },
+  {
+    "id": "atrahasis",
+    "name": "Atrahasis",
+    "kind": "Babylonian poem"
+  },
+  {
+    "id": "gilgamesh",
+    "name": "The Epic of Gilgamesh",
+    "kind": "Babylonian epic"
+  },
+  {
+    "id": "sumerian-flood-story",
+    "name": "The Sumerian flood story (Eridu Genesis)",
+    "kind": "Sumerian literature"
+  },
+  {
+    "id": "adapa",
+    "name": "Adapa",
+    "kind": "Akkadian literature"
+  },
+  {
+    "id": "enmerkar-aratta",
+    "name": "Enmerkar and the Lord of Aratta",
+    "kind": "Sumerian literature"
+  },
+  {
+    "id": "van-de-mieroop",
+    "name": "Marc Van De Mieroop, A History of the Ancient Near East",
+    "kind": "modern history"
+  },
+  {
+    "id": "tummal-inscription",
+    "name": "Tummal Inscription",
+    "kind": "Sumerian text"
+  },
+  {
+    "id": "kesh-hymn",
+    "name": "Kesh Temple Hymn",
+    "kind": "Sumerian hymn"
+  },
+  {
+    "id": "instructions-of-shuruppak-text",
+    "name": "Instructions of Shuruppak",
+    "kind": "Sumerian wisdom text"
+  },
+  {
+    "id": "urukagina-cones",
+    "name": "Reform inscriptions of Urukagina",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "sargon-birth-legend",
+    "name": "Legends of Sargon’s birth and rise",
+    "kind": "Akkadian literature"
+  },
+  {
+    "id": "akkadian-inscriptions",
+    "name": "Royal inscriptions of Akkad",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "exaltation-of-inana",
+    "name": "Enheduanna, The Exaltation of Inana",
+    "kind": "Sumerian hymn"
+  },
+  {
+    "id": "sumerian-temple-hymns",
+    "name": "Sumerian Temple Hymns",
+    "kind": "Sumerian hymn"
+  },
+  {
+    "id": "curse-of-agade",
+    "name": "The Cursing of Agade",
+    "kind": "Sumerian literature"
+  },
+  {
+    "id": "gudea-cylinders-text",
+    "name": "Gudea Cylinders, Louvre",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "ur-nammu-laws",
+    "name": "Laws of Ur-Nammu",
+    "kind": "law collection"
+  },
+  {
+    "id": "shulgi-hymns",
+    "name": "Hymns of Shulgi",
+    "kind": "Sumerian hymn"
+  },
+  {
+    "id": "iddin-dagan-hymn",
+    "name": "Hymn to Inana for Iddin-Dagan",
+    "kind": "Sumerian hymn"
+  },
+  {
+    "id": "lament-for-ur",
+    "name": "Lament for the Destruction of Ur",
+    "kind": "Sumerian literature"
+  },
+  {
+    "id": "assyrian-royal-inscriptions",
+    "name": "Royal inscriptions of Assyria",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "kanesh-tablets",
+    "name": "Tablets of the Assyrian merchants at Kanesh",
+    "kind": "clay tablets"
+  },
+  {
+    "id": "mari-letters",
+    "name": "Letters from Mari",
+    "kind": "clay tablets"
+  },
+  {
+    "id": "laws-of-hammurabi",
+    "name": "Laws of Hammurabi, Louvre",
+    "kind": "law collection"
+  },
+  {
+    "id": "marduk-prophecy",
+    "name": "Marduk Prophecy",
+    "kind": "Akkadian literature"
+  },
+  {
+    "id": "tukulti-ninurta-epic",
+    "name": "Epic of Tukulti-Ninurta",
+    "kind": "Akkadian literature"
+  },
+  {
+    "id": "ludlul",
+    "name": "Ludlul bel nemeqi, the Poem of the Righteous Sufferer",
+    "kind": "Babylonian poem"
+  },
+  {
+    "id": "nebuchadnezzar-i-texts",
+    "name": "Texts about Nebuchadnezzar I",
+    "kind": "cuneiform texts"
+  },
+  {
+    "id": "assyrian-prophecies",
+    "name": "Assyrian Prophecies",
+    "kind": "clay tablets"
+  },
+  {
+    "id": "state-archives-of-assyria",
+    "name": "State Archives of Assyria",
+    "kind": "clay tablets"
+  },
+  {
+    "id": "nebuchadnezzar-ii-inscriptions",
+    "name": "Royal inscriptions of Nebuchadnezzar II",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "esagila-tablet",
+    "name": "Esagila Tablet, Louvre",
+    "kind": "clay tablet"
+  },
+  {
+    "id": "akitu-ritual",
+    "name": "Ritual text for the New Year festival at Babylon",
+    "kind": "clay tablets"
+  },
+  {
+    "id": "ration-tablets",
+    "name": "Ration tablets from Babylon, Berlin",
+    "kind": "clay tablets"
+  },
+  {
+    "id": "nabonidus-inscriptions",
+    "name": "Royal inscriptions of Nabonidus",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "verse-account",
+    "name": "Verse Account of Nabonidus",
+    "kind": "Babylonian poem"
+  },
+  {
+    "id": "cyrus-cylinder-text",
+    "name": "Cyrus Cylinder, British Museum",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "berossus",
+    "name": "Berossus, Babyloniaca (fragments)",
+    "kind": "ancient history"
+  },
+  {
+    "id": "antiochus-cylinder-text",
+    "name": "Cylinder of Antiochus I, British Museum",
+    "kind": "cuneiform inscription"
+  },
+  {
+    "id": "astronomical-diaries",
+    "name": "Babylonian Astronomical Diaries",
+    "kind": "clay tablets"
+  },
+  {
+    "id": "almanacs",
+    "name": "Babylonian almanacs",
+    "kind": "clay tablets"
+  },
+  {
+    "id": "assur-aramaic-inscriptions",
+    "name": "Aramaic inscriptions of Assur",
+    "kind": "inscription"
+  },
+  {
+    "id": "layard",
+    "name": "Austen Henry Layard, Nineveh and Its Remains (1849)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "royal-asiatic-society",
+    "name": "Journal of the Royal Asiatic Society",
+    "kind": "journal"
+  },
+  {
+    "id": "george-smith-paper",
+    "name": "George Smith, The Chaldean Account of the Deluge (1872)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "george-smith-discoveries",
+    "name": "George Smith, Assyrian Discoveries (1875)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "al-yahudu-tablets",
+    "name": "Al-Yahudu tablets",
+    "kind": "clay tablets"
+  },
+  {
+    "id": "lachish-reliefs",
+    "name": "Lachish reliefs, British Museum",
+    "kind": "carving"
+  },
+  {
+    "id": "hammurabi-year-names",
+    "name": "Year names of Hammurabi",
+    "kind": "cuneiform texts"
+  },
+  {
+    "id": "vitruvius",
+    "name": "Vitruvius, On Architecture",
+    "kind": "ancient handbook"
   }
 ]

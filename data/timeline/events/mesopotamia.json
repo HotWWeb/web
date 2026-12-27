@@ -1,0 +1,2836 @@
+[
+  {
+    "id": "heaven-and-earth-divided",
+    "title": "Heaven and earth are pulled apart",
+    "summary": "In the oldest Sumerian accounts heaven and earth are joined until the god Enlil separates them, so that seeds can grow. In one poem people sprout from the ground at Nippur.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "mesopotamia-myths",
+    "region": "mesopotamia",
+    "place": "Nippur",
+    "locations": [
+      {
+        "place": "nippur",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "song-of-the-hoe",
+        "ref": "lines 1–20"
+      },
+      {
+        "work": "gilgamesh-huwawa",
+        "ref": "Gilgamesh, Enkidu and the Nether World, lines 1–13"
+      }
+    ],
+    "note": "Sumer had no single creation story. Each great city told its own."
+  },
+  {
+    "id": "enki-and-ninmah",
+    "title": "Enki and Ninmah make people from clay",
+    "summary": "The gods are tired of digging canals. Enki, god of wisdom and fresh water, has people formed from clay to do the work for them.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "mesopotamia-myths",
+    "region": "mesopotamia",
+    "place": "Eridu",
+    "locations": [
+      {
+        "place": "eridu",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "enki-and-ninmah-text",
+        "ref": "lines 1–51"
+      }
+    ],
+    "note": "Genesis 2:7 also has the first man formed from the ground, but there people are not made to spare God from work."
+  },
+  {
+    "id": "marduk-makes-the-world",
+    "title": "Marduk kills Tiamat and makes the world",
+    "summary": "In the beginning the waters of Apsu and Tiamat mingle. Their descendant Marduk kills Tiamat, makes heaven and earth from her body, and has people formed from the blood of a rebel god. The gods build him Babylon.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "mesopotamia-myths",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "enuma-elish",
+        "ref": "tablets I–VII"
+      }
+    ],
+    "note": "This is Enuma Elish, the best-known creation story of Babylon, written centuries after the Sumerian ones. Genesis 1 also begins with deep waters, and with light and sky before people, but has one God and no battle. Scholars disagree on how far one influenced the other."
+  },
+  {
+    "id": "inanna-takes-the-me",
+    "title": "Inanna wins the powers of civilisation",
+    "summary": "Inanna drinks with Enki until he gives her the me, the divine powers behind kingship, crafts and worship. She carries them off to her own city, Uruk.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "mesopotamia-myths",
+    "region": "mesopotamia",
+    "place": "Eridu and Uruk",
+    "locations": [
+      {
+        "place": "eridu",
+        "certainty": "traditional"
+      },
+      {
+        "place": "uruk",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "inana-and-enki",
+        "ref": "segments D–J"
+      }
+    ]
+  },
+  {
+    "id": "descent-of-inanna",
+    "title": "Inanna goes down to the land of the dead",
+    "summary": "The goddess of love and war gives up a garment at each of seven gates and is killed by her sister. She is revived, but her husband Dumuzi must take her place for half of each year.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "mesopotamia-myths",
+    "region": "mesopotamia",
+    "place": "Uruk",
+    "locations": [
+      {
+        "place": "uruk",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "inanas-descent",
+        "ref": "lines 1–412"
+      },
+      {
+        "work": "ishtars-descent",
+        "ref": "whole text"
+      }
+    ],
+    "note": "Dumuzi is the Tammuz of the Bible, mourned by women in Jerusalem in Ezekiel 8:14."
+  },
+  {
+    "id": "kingship-from-heaven",
+    "title": "Kingship comes down from heaven",
+    "summary": "The gods send kingship down to Eridu. Eight kings in five cities rule for 241,200 years before the Flood.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "mesopotamia-myths",
+    "region": "mesopotamia",
+    "place": "Eridu",
+    "locations": [
+      {
+        "place": "eridu",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "sumerian-king-list",
+        "ref": "lines 1–39"
+      }
+    ],
+    "note": "The number of kings and their reigns differ between copies. The very long lives of the people before the Flood in Genesis 5 are often compared with this list."
+  },
+  {
+    "id": "mesopotamian-flood",
+    "title": "The gods send a flood",
+    "summary": "The god Enlil sends a flood to wipe out noisy humanity. Enki warns one good man, who builds a boat, saves his family and the animals, and offers a sacrifice when the waters fall. He is called Ziusudra, Atrahasis or Utnapishtim.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "mesopotamia-myths",
+    "region": "mesopotamia",
+    "place": "Shuruppak",
+    "locations": [
+      {
+        "place": "shuruppak",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "atrahasis",
+        "ref": "tablets II–III"
+      },
+      {
+        "work": "gilgamesh",
+        "ref": "tablet XI"
+      },
+      {
+        "work": "sumerian-flood-story",
+        "ref": "segments A–E"
+      }
+    ],
+    "note": "The likeness to Noah is close: the warning, the boat, the birds sent out, the mountain and the sacrifice. The oldest surviving copies, of about 1800–1630 BC, are much older than any copy of Genesis. Most scholars think that the Bible’s story draws on this tradition. No single flood covering Mesopotamia has been found."
+  },
+  {
+    "id": "adapa-loses-eternal-life",
+    "title": "Adapa turns down eternal life",
+    "summary": "Adapa, a priest of Eridu, is offered the food and water of life in heaven. He refuses them, because the god Ea has told him that they will kill him.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "mesopotamia-myths",
+    "region": "mesopotamia",
+    "place": "Eridu",
+    "locations": [
+      {
+        "place": "eridu",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "adapa",
+        "ref": "fragments A–D"
+      }
+    ],
+    "note": "It is often compared with the story of Adam, who also loses the chance to live for ever."
+  },
+  {
+    "id": "confusion-of-tongues",
+    "title": "Enki changes the languages of the world",
+    "summary": "A Sumerian poem tells of a time when everyone addresses Enlil in one language, until Enki changes the speech in their mouths.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 90,
+    "era": "mesopotamia-myths",
+    "region": "mesopotamia",
+    "place": "Eridu and Uruk",
+    "locations": [
+      {
+        "place": "eridu",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "enmerkar-aratta",
+        "ref": "lines 134–155"
+      }
+    ],
+    "note": "The lines are hard to translate and may describe the future instead. They are often compared with the Tower of Babel."
+  },
+  {
+    "id": "gilgamesh-seeks-eternal-life",
+    "title": "Gilgamesh looks for eternal life",
+    "summary": "Gilgamesh, king of Uruk, loses his friend Enkidu and goes to the end of the world to escape death. The survivor of the Flood shows him that no one can.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 100,
+    "era": "mesopotamia-myths",
+    "region": "mesopotamia",
+    "place": "Uruk",
+    "locations": [
+      {
+        "place": "uruk",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "gilgamesh",
+        "ref": "tablets I–XI"
+      }
+    ],
+    "note": "A real king may lie behind the story, about 2700 BC, but no inscription of his own is known."
+  },
+  {
+    "id": "eridu-first-shrine",
+    "title": "The first shrine at Eridu",
+    "summary": "A small mud-brick room is built on clean sand. Eighteen buildings follow on the same spot, ending in great temples. Sumerians later call Eridu the oldest city and the home of Enki.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -5400,
+      "end": -5000
+    },
+    "sequence": 120,
+    "era": "mesopotamia-first-temples",
+    "region": "mesopotamia",
+    "place": "Eridu",
+    "locations": [
+      {
+        "place": "eridu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Eridu, temple sequence, levels XVII–VI"
+      }
+    ],
+    "note": "Offerings and altars are clear only in the later levels. That the first rooms were already a shrine of Enki is a reasonable guess. Dates here before about 2350 BC are archaeological estimates."
+  },
+  {
+    "id": "uruk-temple-city",
+    "title": "Uruk grows around its temples",
+    "summary": "The world’s first large city has two sacred centres, for the sky god An and for Inanna.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -3500,
+      "end": -3100
+    },
+    "sequence": 130,
+    "era": "mesopotamia-first-temples",
+    "region": "mesopotamia",
+    "place": "Uruk",
+    "locations": [
+      {
+        "place": "uruk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Eanna precinct, Uruk, levels V–IV"
+      }
+    ]
+  },
+  {
+    "id": "white-temple",
+    "title": "The White Temple at Uruk",
+    "summary": "A whitewashed temple stands on a high platform that can be seen far across the plain. Platforms like this lead to the later stepped towers called ziggurats.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -3500,
+      "end": -3000
+    },
+    "sequence": 140,
+    "era": "mesopotamia-first-temples",
+    "region": "mesopotamia",
+    "place": "Uruk",
+    "locations": [
+      {
+        "place": "uruk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Anu precinct, Uruk"
+      }
+    ]
+  },
+  {
+    "id": "writing-begins",
+    "title": "Writing begins in the temples",
+    "summary": "Clerks press signs into clay to keep track of grain, animals and workers. The sign for a god is a star.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -3350,
+      "end": -3100
+    },
+    "sequence": 150,
+    "era": "mesopotamia-first-temples",
+    "region": "mesopotamia",
+    "place": "Uruk",
+    "locations": [
+      {
+        "place": "uruk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Archaic tablets from Uruk, level IV"
+      }
+    ]
+  },
+  {
+    "id": "uruk-vase",
+    "title": "The Uruk Vase",
+    "summary": "Carved bands show plants, animals and men bringing offerings to the goddess Inanna. It is one of the oldest pictures of worship that tells a story.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -3200,
+      "end": -3000
+    },
+    "sequence": 160,
+    "era": "mesopotamia-first-temples",
+    "region": "mesopotamia",
+    "place": "Uruk",
+    "locations": [
+      {
+        "place": "uruk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Uruk (Warka) Vase, Iraq Museum"
+      }
+    ]
+  },
+  {
+    "id": "early-dynastic-sumer",
+    "title": "Sumerian City-States",
+    "summary": "Each city belongs to its own god, whose temple holds land, herds and workers. The king rules as the god’s steward.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -2900,
+      "end": -2350
+    },
+    "sequence": 170,
+    "era": "mesopotamia-city-states",
+    "region": "mesopotamia",
+    "locations": [
+      {
+        "place": "uruk",
+        "certainty": "known"
+      },
+      {
+        "place": "ur",
+        "certainty": "known"
+      },
+      {
+        "place": "girsu",
+        "certainty": "known"
+      },
+      {
+        "place": "nippur",
+        "certainty": "known"
+      },
+      {
+        "place": "kish",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "van-de-mieroop",
+        "ref": "chapter 3"
+      }
+    ],
+    "note": "Dates follow the Middle Chronology, in which Hammurabi reigns from 1792 to 1750 BC. Other systems move events before about 1400 BC by some 60 to 100 years."
+  },
+  {
+    "id": "tell-asmar-statues",
+    "title": "Statues that pray without rest",
+    "summary": "Worshippers place small figures with wide eyes and folded hands in the temple of Abu, to stand before the god in their place.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2900,
+      "end": -2550
+    },
+    "sequence": 180,
+    "era": "mesopotamia-city-states",
+    "region": "mesopotamia",
+    "place": "Eshnunna",
+    "locations": [
+      {
+        "place": "eshnunna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Tell Asmar hoard"
+      }
+    ]
+  },
+  {
+    "id": "nippur-of-enlil",
+    "title": "Nippur, city of Enlil",
+    "summary": "Kings from rival cities all send gifts to the temple of Enlil, the head of the gods. No king is fully king of Sumer without its approval.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2700,
+      "end": -2500
+    },
+    "sequence": 190,
+    "era": "mesopotamia-city-states",
+    "region": "mesopotamia",
+    "place": "Nippur",
+    "locations": [
+      {
+        "place": "nippur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "tummal-inscription",
+        "ref": "lines 1–6"
+      },
+      {
+        "work": "excavations",
+        "ref": "Temple of Inanna, Nippur"
+      }
+    ]
+  },
+  {
+    "id": "oldest-hymns",
+    "title": "The oldest hymns and wise sayings",
+    "summary": "Clay tablets hold a hymn to the temple of Kesh and the advice of a man of Shuruppak to his son Ziusudra. They are among the oldest works of literature known.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2600,
+      "end": -2500
+    },
+    "sequence": 200,
+    "era": "mesopotamia-city-states",
+    "region": "mesopotamia",
+    "place": "Abu Salabikh",
+    "locations": [
+      {
+        "place": "abu-salabikh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "kesh-hymn",
+        "ref": "whole text"
+      },
+      {
+        "work": "instructions-of-shuruppak-text",
+        "ref": "whole text"
+      }
+    ],
+    "note": "Copies of both were still being made some 800 years later."
+  },
+  {
+    "id": "royal-tombs-of-ur",
+    "title": "The royal tombs of Ur",
+    "summary": "Queen Puabi and others are buried with harps, gold and dozens of servants who were put to death to go with them.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2600,
+      "end": -2450
+    },
+    "sequence": 210,
+    "era": "mesopotamia-city-states",
+    "region": "mesopotamia",
+    "place": "Ur",
+    "locations": [
+      {
+        "place": "ur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Royal Cemetery of Ur"
+      }
+    ]
+  },
+  {
+    "id": "stele-of-the-vultures",
+    "title": "A god nets his enemies",
+    "summary": "Eannatum of Lagash defeats the city of Umma over a field that the gods had marked out. A carved stone shows the god Ningirsu holding the enemy in a net.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2450,
+      "end": -2425
+    },
+    "sequence": 220,
+    "era": "mesopotamia-city-states",
+    "region": "mesopotamia",
+    "place": "Girsu",
+    "locations": [
+      {
+        "place": "girsu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Stele of the Vultures, Louvre"
+      }
+    ]
+  },
+  {
+    "id": "urukagina-reforms",
+    "title": "Urukagina protects the poor",
+    "summary": "The ruler of Lagash says that he gave the god’s fields back to the god, cut the fees of priests and stopped the strong from seizing the property of widows and orphans.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2350,
+      "end": -2340
+    },
+    "sequence": 230,
+    "era": "mesopotamia-city-states",
+    "region": "mesopotamia",
+    "place": "Girsu",
+    "locations": [
+      {
+        "place": "girsu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "urukagina-cones",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "akkadian-empire",
+    "title": "Akkadian Empire",
+    "summary": "Sargon of Akkad joins the Sumerian cities into one of the first empires. Sumerian gods are matched with Akkadian ones, such as Inanna with Ishtar.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -2334,
+      "end": -2154
+    },
+    "sequence": 240,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "locations": [
+      {
+        "place": "akkad",
+        "certainty": "approximate"
+      },
+      {
+        "place": "nippur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "van-de-mieroop",
+        "ref": "chapter 4"
+      }
+    ],
+    "note": "The site of the city of Akkad has not been found."
+  },
+  {
+    "id": "sargon-rises",
+    "title": "Sargon is loved by Ishtar",
+    "summary": "Sargon conquers Sumer and thanks Enlil at Nippur. Later legend says that his mother set him adrift on the river in a basket and that Ishtar loved him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2334,
+      "end": -2279
+    },
+    "sequence": 250,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "place": "Akkad",
+    "locations": [
+      {
+        "place": "akkad",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "sargon-birth-legend",
+        "ref": "lines 1–15"
+      },
+      {
+        "work": "akkadian-inscriptions",
+        "ref": "Sargon"
+      }
+    ],
+    "note": "The legend is often compared with the baby Moses. Its copies date from the 7th century BC, long after Sargon."
+  },
+  {
+    "id": "enheduanna-hymns",
+    "title": "Enheduanna, the first named author",
+    "summary": "Sargon’s daughter is high priestess of the moon god at Ur. Hymns to Inanna and to the temples of Sumer carry her name.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2285,
+      "end": -2250
+    },
+    "sequence": 260,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "place": "Ur",
+    "locations": [
+      {
+        "place": "ur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "exaltation-of-inana",
+        "ref": "lines 1–154"
+      },
+      {
+        "work": "sumerian-temple-hymns",
+        "ref": "whole text"
+      }
+    ],
+    "note": "The copies are several centuries later, and some scholars doubt that she wrote them. Objects from her own time prove that she lived."
+  },
+  {
+    "id": "naram-sin-a-god",
+    "title": "Naram-Sin becomes a living god",
+    "summary": "After he survives a great revolt, the people of Akkad ask the gods to make their king the god of their city. He is the first ruler here to claim to be a god in his lifetime.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2254,
+      "end": -2218
+    },
+    "sequence": 270,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "place": "Akkad",
+    "locations": [
+      {
+        "place": "akkad",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "akkadian-inscriptions",
+        "ref": "Bassetki statue"
+      }
+    ]
+  },
+  {
+    "id": "curse-of-akkad",
+    "title": "The Curse of Akkad",
+    "summary": "A poem blames the fall of the empire on Naram-Sin, who pulls down Enlil’s temple at Nippur. Enlil sends the Gutians from the mountains.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2154,
+      "end": -2100
+    },
+    "sequence": 280,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "place": "Nippur",
+    "locations": [
+      {
+        "place": "nippur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "curse-of-agade",
+        "ref": "lines 1–281"
+      }
+    ],
+    "note": "Inscriptions show that Naram-Sin was in fact rebuilding the temple."
+  },
+  {
+    "id": "gudea-builds-eninnu",
+    "title": "Gudea dreams of a temple",
+    "summary": "The ruler of Lagash sees the god Ningirsu in a dream and builds him a temple. The two clay cylinders that tell the story are the longest known text in Sumerian.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2144,
+      "end": -2124
+    },
+    "sequence": 290,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "place": "Girsu",
+    "locations": [
+      {
+        "place": "girsu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "gudea-cylinders-text",
+        "ref": "cylinders A and B"
+      }
+    ],
+    "note": "A god giving a ruler the plan of a temple is often compared with the plans shown to Moses and David in the Bible."
+  },
+  {
+    "id": "third-dynasty-of-ur",
+    "title": "Third Dynasty of Ur",
+    "summary": "Ur-Nammu and his family rule a tightly run state from the city of the moon god Nanna.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -2112,
+      "end": -2004
+    },
+    "sequence": 300,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "locations": [
+      {
+        "place": "ur",
+        "certainty": "known"
+      },
+      {
+        "place": "nippur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "van-de-mieroop",
+        "ref": "chapter 4"
+      }
+    ]
+  },
+  {
+    "id": "ziggurat-of-ur",
+    "title": "Ur-Nammu builds the ziggurat of Ur",
+    "summary": "A stepped tower of three levels raises the moon god’s shrine above the city. Similar towers follow at Eridu, Uruk and Nippur. The king also issues the oldest law collection to survive.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2112,
+      "end": -2095
+    },
+    "sequence": 310,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "place": "Ur",
+    "locations": [
+      {
+        "place": "ur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Ziggurat of Ur"
+      },
+      {
+        "work": "ur-nammu-laws",
+        "ref": "prologue"
+      }
+    ]
+  },
+  {
+    "id": "shulgi-divine-king",
+    "title": "Shulgi, king and god",
+    "summary": "Shulgi builds a system to share the cost of the temples of Nippur among the provinces. He is worshipped as a god, and boasts in hymns of running to two festivals in one day.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2094,
+      "end": -2047
+    },
+    "sequence": 320,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "place": "Ur and Nippur",
+    "locations": [
+      {
+        "place": "ur",
+        "certainty": "known"
+      },
+      {
+        "place": "nippur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "shulgi-hymns",
+        "ref": "Shulgi A"
+      }
+    ]
+  },
+  {
+    "id": "sacred-marriage",
+    "title": "The king marries Inanna",
+    "summary": "Hymns describe the king as Dumuzi, sharing the bed of the goddess at the new year to bring plenty.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2094,
+      "end": -1900
+    },
+    "sequence": 330,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "place": "Uruk and Isin",
+    "locations": [
+      {
+        "place": "uruk",
+        "certainty": "known"
+      },
+      {
+        "place": "isin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "iddin-dagan-hymn",
+        "ref": "lines 169–210"
+      }
+    ],
+    "note": "Whether this was acted out, and how, is not known."
+  },
+  {
+    "id": "fall-of-ur",
+    "title": "The gods abandon Ur",
+    "summary": "Elamites sack Ur and carry off its king. A lament has the goddess Ningal weep as Enlil decides that the city must fall.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2004,
+      "end": -2004
+    },
+    "sequence": 340,
+    "era": "mesopotamia-akkad-ur",
+    "region": "mesopotamia",
+    "place": "Ur",
+    "locations": [
+      {
+        "place": "ur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "lament-for-ur",
+        "ref": "lines 1–436"
+      }
+    ],
+    "note": "It is often compared with the Bible’s Book of Lamentations over Jerusalem."
+  },
+  {
+    "id": "temple-of-ashur",
+    "title": "The house of the god Ashur",
+    "summary": "King Erishum rebuilds the temple of the god Ashur. The god has the same name as his city, and its rulers call themselves only his stewards.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1974,
+      "end": -1935
+    },
+    "sequence": 360,
+    "era": "mesopotamia-old-babylonian",
+    "region": "mesopotamia",
+    "place": "Assur",
+    "locations": [
+      {
+        "place": "assur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "assyrian-royal-inscriptions",
+        "ref": "Erishum I"
+      }
+    ]
+  },
+  {
+    "id": "old-assyrian-merchants",
+    "title": "Assyrian traders swear by their gods",
+    "summary": "Merchants from Assur live at Kanesh in Anatolia. Their letters mention offerings, dreams, women who question the gods, and loans of temple silver.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1945,
+      "end": -1835
+    },
+    "sequence": 370,
+    "era": "mesopotamia-old-babylonian",
+    "region": "asia-minor",
+    "place": "Kanesh",
+    "locations": [
+      {
+        "place": "kanesh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "kanesh-tablets",
+        "ref": "letters"
+      }
+    ]
+  },
+  {
+    "id": "first-dynasty-of-babylon",
+    "title": "First Dynasty of Babylon",
+    "summary": "Amorite kings turn a small town into the greatest city of the region. Its god Marduk begins to rise with it.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1894,
+      "end": -1595
+    },
+    "sequence": 380,
+    "era": "mesopotamia-old-babylonian",
+    "region": "mesopotamia",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "van-de-mieroop",
+        "ref": "chapters 5 and 6"
+      }
+    ]
+  },
+  {
+    "id": "gilgamesh-first-epic",
+    "title": "The first Epic of Gilgamesh",
+    "summary": "Babylonian poets join older Sumerian tales into one long story about friendship and the fear of death.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1800,
+      "end": -1700
+    },
+    "sequence": 390,
+    "era": "mesopotamia-old-babylonian",
+    "region": "mesopotamia",
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "gilgamesh",
+        "ref": "Old Babylonian version"
+      }
+    ]
+  },
+  {
+    "id": "mari-prophets",
+    "title": "Prophets write to the king of Mari",
+    "summary": "Letters to King Zimri-Lim pass on messages that men and women have received from gods such as Dagan and Adad.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1775,
+      "end": -1761
+    },
+    "sequence": 400,
+    "era": "mesopotamia-old-babylonian",
+    "region": "syria",
+    "place": "Mari",
+    "locations": [
+      {
+        "place": "mari",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "mari-letters",
+        "ref": "ARM 26 191–223"
+      }
+    ],
+    "note": "They are the closest early parallel to the prophets of Israel."
+  },
+  {
+    "id": "code-of-hammurabi",
+    "title": "The Laws of Hammurabi",
+    "summary": "Hammurabi stands before Shamash, the sun god and god of justice, at the top of a stone covered with about 282 laws. He says that the gods chose him to protect the weak from the strong.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1755,
+      "end": -1750
+    },
+    "sequence": 410,
+    "era": "mesopotamia-old-babylonian",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "laws-of-hammurabi",
+        "ref": "prologue, laws 1–282 and epilogue"
+      }
+    ],
+    "note": "Several laws are close to those in Exodus 21–23, such as “an eye for an eye” and the case of an ox that gores. Most scholars see a shared legal tradition, and some a direct link."
+  },
+  {
+    "id": "atrahasis-tablets",
+    "title": "The flood story is written down",
+    "summary": "A scribe copies the story of Atrahasis, from the making of people out of clay to the Flood, on three tablets. A Sumerian version from Nippur is of about the same age.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1646,
+      "end": -1626
+    },
+    "sequence": 420,
+    "era": "mesopotamia-old-babylonian",
+    "region": "mesopotamia",
+    "place": "Sippar",
+    "locations": [
+      {
+        "place": "sippar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "atrahasis",
+        "ref": "tablets I–III"
+      },
+      {
+        "work": "sumerian-flood-story",
+        "ref": "Nippur tablet"
+      }
+    ],
+    "note": "These are among the oldest copies of a flood story, and are far older than any copy of the Bible."
+  },
+  {
+    "id": "sack-of-babylon-1595",
+    "title": "The Hittites carry off Marduk",
+    "summary": "Hittite raiders end Hammurabi’s dynasty. Later texts say that Marduk’s statue left the city and was brought back a generation later.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1595,
+      "end": -1595
+    },
+    "sequence": 430,
+    "era": "mesopotamia-old-babylonian",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "marduk-prophecy",
+        "ref": "lines 1–20"
+      },
+      {
+        "work": "babylonian-chronicle",
+        "ref": "ABC 20"
+      }
+    ]
+  },
+  {
+    "id": "kassite-dynasty",
+    "title": "Kassite Dynasty",
+    "summary": "Kings from the Zagros mountains rule Babylonia for over 400 years. They keep their own gods but honour Enlil and Marduk.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1595,
+      "end": -1155
+    },
+    "sequence": 440,
+    "era": "mesopotamia-kassite",
+    "region": "mesopotamia",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      },
+      {
+        "place": "dur-kurigalzu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "van-de-mieroop",
+        "ref": "chapter 8"
+      }
+    ]
+  },
+  {
+    "id": "kassite-ziggurat",
+    "title": "A new city with a ziggurat for Enlil",
+    "summary": "King Kurigalzu builds a capital with temples to Enlil and his family. Its tower still stands about 50 metres high near Baghdad.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1400,
+      "end": -1375
+    },
+    "sequence": 450,
+    "era": "mesopotamia-kassite",
+    "region": "mesopotamia",
+    "place": "Dur-Kurigalzu",
+    "locations": [
+      {
+        "place": "dur-kurigalzu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Aqar Quf"
+      }
+    ]
+  },
+  {
+    "id": "middle-assyrian-kings",
+    "title": "Ashur becomes the god of an empire",
+    "summary": "Assyria breaks free from Mittani and expands. Its kings fight in the name of Ashur, who takes over the titles of Enlil.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1363,
+      "end": -1328
+    },
+    "sequence": 460,
+    "era": "mesopotamia-kassite",
+    "region": "mesopotamia",
+    "place": "Assur",
+    "locations": [
+      {
+        "place": "assur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "assyrian-royal-inscriptions",
+        "ref": "Ashur-uballit I"
+      }
+    ]
+  },
+  {
+    "id": "righteous-sufferer",
+    "title": "A good man asks why he suffers",
+    "summary": "In the poem Ludlul bel nemeqi a pious man loses his health, wealth and friends without knowing why, until Marduk heals him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1300,
+      "end": -1100
+    },
+    "sequence": 480,
+    "era": "mesopotamia-kassite",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "ludlul",
+        "ref": "tablets I–V"
+      }
+    ],
+    "note": "It is often compared with the Book of Job."
+  },
+  {
+    "id": "tukulti-ninurta-takes-marduk",
+    "title": "Assyria captures the god of Babylon",
+    "summary": "Tukulti-Ninurta I defeats Babylon and takes Marduk’s statue to Assur. An Assyrian poem says that Babylon’s own gods had left in anger at its king.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1225,
+      "end": -1215
+    },
+    "sequence": 490,
+    "era": "mesopotamia-kassite",
+    "region": "mesopotamia",
+    "place": "Babylon to Assur",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      },
+      {
+        "place": "assur",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "babylonian-chronicle",
+        "ref": "Chronicle P (ABC 22)"
+      },
+      {
+        "work": "tukulti-ninurta-epic",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "enuma-elish-composed",
+    "title": "Enuma Elish crowns Marduk king of the gods",
+    "summary": "Babylon’s great poem of creation tells how Marduk earned his rule. It is later recited to him at the new year.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -1100
+    },
+    "sequence": 500,
+    "era": "mesopotamia-kassite",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "enuma-elish",
+        "ref": "tablets I–VII"
+      }
+    ],
+    "note": "The date is debated. Many scholars link it with the return of the statue. The oldest copies, from Assur, are of the 9th century BC."
+  },
+  {
+    "id": "standard-gilgamesh",
+    "title": "The Epic of Gilgamesh takes its final form",
+    "summary": "A scholar named Sin-leqi-unninni is credited with the version in twelve tablets that later libraries copy. The Flood fills the eleventh.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -1000
+    },
+    "sequence": 510,
+    "era": "mesopotamia-kassite",
+    "region": "mesopotamia",
+    "place": "Babylonia",
+    "locations": [
+      {
+        "place": "uruk",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "gilgamesh",
+        "ref": "Standard Babylonian version"
+      }
+    ]
+  },
+  {
+    "id": "nebuchadnezzar-i-returns-marduk",
+    "title": "Marduk comes home from Elam",
+    "summary": "Nebuchadnezzar I defeats Elam and brings back the statue that the Elamites had carried off. Marduk is now praised as king of the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1125,
+      "end": -1104
+    },
+    "sequence": 520,
+    "era": "mesopotamia-kassite",
+    "region": "mesopotamia",
+    "place": "Susa to Babylon",
+    "locations": [
+      {
+        "place": "susa",
+        "certainty": "known"
+      },
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "nebuchadnezzar-i-texts",
+        "ref": "kudurru of Shitti-Marduk and related poems"
+      }
+    ]
+  },
+  {
+    "id": "assyrian-empire",
+    "title": "Neo-Assyrian Empire",
+    "summary": "The largest empire yet seen fights, builds and deports whole peoples in the name of the god Ashur.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -911,
+      "end": -609
+    },
+    "sequence": 530,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "mesopotamia",
+    "locations": [
+      {
+        "place": "assur",
+        "certainty": "known"
+      },
+      {
+        "place": "nimrud",
+        "certainty": "known"
+      },
+      {
+        "place": "nineveh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "van-de-mieroop",
+        "ref": "chapters 12 and 13"
+      }
+    ],
+    "note": "From 911 BC on, Assyrian lists of officials give dates that are usually exact."
+  },
+  {
+    "id": "ninurta-temple-nimrud",
+    "title": "A new capital and its temples at Nimrud",
+    "summary": "Ashurnasirpal II builds nine temples and invites the gods and 69,574 guests to a ten-day feast. Winged guardians protect his doors.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -879,
+      "end": -865
+    },
+    "sequence": 540,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "mesopotamia",
+    "place": "Nimrud",
+    "locations": [
+      {
+        "place": "nimrud",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "assyrian-royal-inscriptions",
+        "ref": "Ashurnasirpal II, Banquet Stele"
+      }
+    ]
+  },
+  {
+    "id": "qarqar-and-ahab",
+    "title": "Assyria meets King Ahab at Qarqar",
+    "summary": "Shalmaneser III fights twelve allied kings. His record lists “Ahab the Israelite” with 2,000 chariots and 10,000 soldiers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -853,
+      "end": -853
+    },
+    "sequence": 550,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "syria",
+    "place": "Qarqar",
+    "locations": [
+      {
+        "place": "qarqar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "assyrian-royal-inscriptions",
+        "ref": "Kurkh Monolith of Shalmaneser III"
+      }
+    ],
+    "note": "This is the first mention of a king of Israel in an Assyrian text. The Bible does not tell of the battle. The number of chariots may be a scribe’s mistake."
+  },
+  {
+    "id": "jehu-bows",
+    "title": "King Jehu on the Black Obelisk",
+    "summary": "A carved stone from Nimrud shows Jehu of Israel, or his envoy, bowing before Shalmaneser III under the signs of Ashur and Ishtar.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -841,
+      "end": -841
+    },
+    "sequence": 560,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "mesopotamia",
+    "place": "Nimrud",
+    "locations": [
+      {
+        "place": "nimrud",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "assyrian-royal-inscriptions",
+        "ref": "Black Obelisk"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Kings 9–10"
+      }
+    ],
+    "note": "It is the only known picture of an Israelite king from his own time. The Bible does not mention the tribute."
+  },
+  {
+    "id": "tiglath-pileser-and-israel",
+    "title": "Assyria takes land from Israel",
+    "summary": "Tiglath-pileser III seizes Galilee, takes Damascus and receives tribute from Ahaz of Judah. His own texts name Menahem, Pekah, Hoshea and Ahaz.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -734,
+      "end": -732
+    },
+    "sequence": 570,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "holy-land",
+    "place": "Damascus and Galilee",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      },
+      {
+        "place": "galilee",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "assyrian-royal-inscriptions",
+        "ref": "Tiglath-pileser III, Summary Inscriptions"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Kings 15:29–16:18"
+      }
+    ],
+    "note": "2 Kings says that Ahaz copied an altar he saw at Damascus."
+  },
+  {
+    "id": "khorsabad",
+    "title": "Sargon II builds a city for his gods",
+    "summary": "The conqueror of Samaria founds a new capital with a ziggurat and a temple to Nabu, god of writing. He dies in battle soon after, and the city is left as an ill omen.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -717,
+      "end": -706
+    },
+    "sequence": 590,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "mesopotamia",
+    "place": "Khorsabad",
+    "locations": [
+      {
+        "place": "khorsabad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "assyrian-royal-inscriptions",
+        "ref": "Sargon II"
+      }
+    ]
+  },
+  {
+    "id": "sennacherib-destroys-babylon",
+    "title": "Sennacherib destroys Babylon",
+    "summary": "After years of revolt the king smashes the temples and says that he flooded the city. The statue of Marduk is broken or taken. Assyrian scribes put Ashur in Marduk’s place in the creation poem.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -689,
+      "end": -689
+    },
+    "sequence": 610,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "assyrian-royal-inscriptions",
+        "ref": "Sennacherib, Bavian Inscription"
+      }
+    ]
+  },
+  {
+    "id": "prophets-of-ishtar",
+    "title": "Prophets of Ishtar of Arbela",
+    "summary": "Women and men speak in the name of Ishtar, telling Esarhaddon not to be afraid. The palace keeps copies of their words.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -681,
+      "end": -650
+    },
+    "sequence": 620,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "mesopotamia",
+    "place": "Arbela",
+    "locations": [
+      {
+        "place": "arbela",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "assyrian-prophecies",
+        "ref": "collections 1–3"
+      }
+    ],
+    "note": "They lived at the time of the later prophets of Israel and Judah, and use similar language."
+  },
+  {
+    "id": "esarhaddon-restores-babylon",
+    "title": "Esarhaddon rebuilds Marduk’s temple",
+    "summary": "Sennacherib’s son says that Marduk himself had been angry with Babylon for 70 years, then turned the number upside down to make it 11.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -680,
+      "end": -669
+    },
+    "sequence": 630,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "esarhaddon-inscriptions",
+        "ref": "Babylon inscriptions"
+      }
+    ],
+    "note": "Written in cuneiform, the signs for 70 become 11 when they change places."
+  },
+  {
+    "id": "substitute-king",
+    "title": "A substitute king dies for the real one",
+    "summary": "When an eclipse foretells the death of the king, a prisoner or simple man is put on the throne to take the evil on himself, and is then killed. The king hides under the title “farmer”.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -671,
+      "end": -666
+    },
+    "sequence": 650,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "mesopotamia",
+    "place": "Nineveh and Akkad",
+    "locations": [
+      {
+        "place": "nineveh",
+        "certainty": "known"
+      },
+      {
+        "place": "akkad",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "state-archives-of-assyria",
+        "ref": "SAA 10"
+      }
+    ]
+  },
+  {
+    "id": "library-of-ashurbanipal",
+    "title": "The library of Ashurbanipal",
+    "summary": "The king gathers copies of prayers, omens, spells and myths from every temple. Most of what we know of Mesopotamian religion comes from its more than 30,000 tablets and fragments.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -668,
+      "end": -631
+    },
+    "sequence": 660,
+    "era": "mesopotamia-assyrian-empire",
+    "region": "mesopotamia",
+    "place": "Nineveh",
+    "locations": [
+      {
+        "place": "nineveh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Library of Ashurbanipal, British Museum"
+      }
+    ]
+  },
+  {
+    "id": "neo-babylonian-empire",
+    "title": "Neo-Babylonian Empire",
+    "summary": "Nabopolassar and his son Nebuchadnezzar II make Babylon the centre of the Near East and rebuild its temples.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -626,
+      "end": -539
+    },
+    "sequence": 690,
+    "era": "mesopotamia-babylonian-empire",
+    "region": "mesopotamia",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "van-de-mieroop",
+        "ref": "chapter 14"
+      }
+    ]
+  },
+  {
+    "id": "etemenanki",
+    "title": "The great tower of Babylon",
+    "summary": "Nebuchadnezzar completes Etemenanki, the “foundation of heaven and earth”. This ziggurat has seven levels and is said to be about 90 metres high.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -610,
+      "end": -562
+    },
+    "sequence": 700,
+    "era": "mesopotamia-babylonian-empire",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "nebuchadnezzar-ii-inscriptions",
+        "ref": "Etemenanki cylinders"
+      },
+      {
+        "work": "esagila-tablet",
+        "ref": "lines 36–42"
+      },
+      {
+        "work": "herodotus",
+        "ref": "1.181–183"
+      }
+    ],
+    "note": "Most scholars think that this tower, or the older one it replaced, lies behind the Bible’s Tower of Babel. Exiles from Judah would have seen it."
+  },
+  {
+    "id": "nebuchadnezzar-rebuilds-babylon",
+    "title": "Nebuchadnezzar rebuilds the city of Marduk",
+    "summary": "The Esagila, Marduk’s temple, is covered in gold. The blue Ishtar Gate and Processional Way are lined with lions, bulls and dragons.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -604,
+      "end": -562
+    },
+    "sequence": 720,
+    "era": "mesopotamia-babylonian-empire",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "nebuchadnezzar-ii-inscriptions",
+        "ref": "East India House Inscription"
+      }
+    ]
+  },
+  {
+    "id": "new-year-festival",
+    "title": "The New Year festival of Babylon",
+    "summary": "For eleven days or more each spring, Marduk’s statue goes in procession to a house outside the walls. A priest slaps the king and makes him swear that he has not failed the god.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -604,
+      "end": -539
+    },
+    "sequence": 730,
+    "era": "mesopotamia-babylonian-empire",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "akitu-ritual",
+        "ref": "days 2–5"
+      }
+    ],
+    "note": "The ritual text survives in copies of the Greek period."
+  },
+  {
+    "id": "jehoiachin-rations",
+    "title": "Rations for the captive king of Judah",
+    "summary": "Clay tablets from the palace of Babylon list oil for “Jehoiachin, king of the land of Judah” and his five sons.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -595,
+      "end": -570
+    },
+    "sequence": 750,
+    "era": "mesopotamia-babylonian-empire",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "ration-tablets",
+        "ref": "Babylon 28178 and others"
+      },
+      {
+        "work": "bible",
+        "ref": "2 Kings 25:27–30"
+      }
+    ],
+    "note": "They confirm that the king whom the Bible says was exiled lived at Babylon."
+  },
+  {
+    "id": "weeping-for-tammuz",
+    "title": "Women weep for Tammuz in Jerusalem",
+    "summary": "The prophet Ezekiel is shocked to see women at the Temple mourning Tammuz, the Dumuzi of Sumer.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -592,
+      "end": -591
+    },
+    "sequence": 760,
+    "era": "mesopotamia-babylonian-empire",
+    "region": "holy-land",
+    "place": "Jerusalem",
+    "locations": [
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "Ezekiel 8:14–15"
+      }
+    ],
+    "note": "A month of the Jewish calendar is still called Tammuz. The Jewish month names came from Babylon."
+  },
+  {
+    "id": "nabonidus-and-sin",
+    "title": "Nabonidus and the moon god",
+    "summary": "The last king of Babylon favours Sin, the moon god of Harran, above Marduk. He lives for ten years in the Arabian oasis of Tayma, and the New Year festival is not held.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -556,
+      "end": -539
+    },
+    "sequence": 790,
+    "era": "mesopotamia-babylonian-empire",
+    "region": "mesopotamia",
+    "place": "Harran and Tayma",
+    "locations": [
+      {
+        "place": "haran",
+        "certainty": "known"
+      },
+      {
+        "place": "tayma",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "nabonidus-inscriptions",
+        "ref": "Harran Stele"
+      },
+      {
+        "work": "verse-account",
+        "ref": "whole text"
+      }
+    ],
+    "note": "Many scholars think that memories of him lie behind the madness of Nebuchadnezzar in Daniel 4. A Dead Sea Scroll, the Prayer of Nabonidus, tells a similar story about Nabonidus."
+  },
+  {
+    "id": "ennigaldi-priestess",
+    "title": "A king’s daughter becomes priestess at Ur",
+    "summary": "After an eclipse Nabonidus revives an office last held centuries before, and makes his daughter high priestess of the moon god.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -547,
+      "end": -547
+    },
+    "sequence": 800,
+    "era": "mesopotamia-babylonian-empire",
+    "region": "mesopotamia",
+    "place": "Ur",
+    "locations": [
+      {
+        "place": "ur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "nabonidus-inscriptions",
+        "ref": "En-nigaldi-Nanna Cylinder"
+      }
+    ]
+  },
+  {
+    "id": "cyrus-cylinder",
+    "title": "Cyrus says that Marduk chose him",
+    "summary": "A clay cylinder says that Marduk, angry with Nabonidus, searched for a just king and took Cyrus of Persia by the hand. Cyrus sends captured gods back to their temples.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -539,
+      "end": -538
+    },
+    "sequence": 820,
+    "era": "mesopotamia-persians-greeks",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "cyrus-cylinder-text",
+        "ref": "lines 1–45"
+      }
+    ],
+    "note": "It mentions towns near Babylon but neither the Jews nor Jerusalem. It does show the policy described in Ezra 1. Isaiah 45:1 has the God of Israel take Cyrus by the hand."
+  },
+  {
+    "id": "babylon-revolts-against-xerxes",
+    "title": "Babylon revolts against Xerxes",
+    "summary": "Two revolts are crushed. The old priestly families of northern Babylonia lose their places, and many of their archives stop in this year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -484,
+      "end": -484
+    },
+    "sequence": 840,
+    "era": "mesopotamia-persians-greeks",
+    "region": "mesopotamia",
+    "place": "Babylon, Borsippa and Sippar",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      },
+      {
+        "place": "borsippa",
+        "certainty": "known"
+      },
+      {
+        "place": "sippar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "End of temple archives in 484 BC"
+      },
+      {
+        "work": "herodotus",
+        "ref": "1.183"
+      }
+    ],
+    "note": "Greek writers say that Xerxes took a golden statue and wrecked the temple. How much damage he did is debated."
+  },
+  {
+    "id": "astronomer-priests",
+    "title": "Priests who read the stars",
+    "summary": "Temple scholars track the planets night by night, divide the sky into twelve signs and draw up the first birth horoscopes. Greeks, Egyptians and Indians take over their work.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -450,
+      "end": -50
+    },
+    "sequence": 850,
+    "era": "mesopotamia-persians-greeks",
+    "region": "mesopotamia",
+    "place": "Babylon and Uruk",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      },
+      {
+        "place": "uruk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "astronomical-diaries",
+        "ref": "whole series"
+      }
+    ]
+  },
+  {
+    "id": "seleucid-babylonia",
+    "title": "Seleucid Rule in Babylonia",
+    "summary": "Greek kings pay for the old temples and sometimes take part in the rites, while Greek cities grow beside them.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -311,
+      "end": -141
+    },
+    "sequence": 870,
+    "era": "mesopotamia-persians-greeks",
+    "region": "mesopotamia",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      },
+      {
+        "place": "uruk",
+        "certainty": "known"
+      },
+      {
+        "place": "seleucia-tigris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "van-de-mieroop",
+        "ref": "epilogue"
+      },
+      {
+        "work": "babylonian-chronicle",
+        "ref": "Chronicles of the Hellenistic period"
+      }
+    ]
+  },
+  {
+    "id": "berossus-writes",
+    "title": "Berossus tells Babylon’s story in Greek",
+    "summary": "A priest of Marduk writes a history from creation and the Flood to his own time for a Greek king.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -290,
+      "end": -270
+    },
+    "sequence": 880,
+    "era": "mesopotamia-persians-greeks",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "berossus",
+        "ref": "books 1–3"
+      }
+    ],
+    "note": "It survives in quotations. Josephus and Eusebius used it to support the Bible."
+  },
+  {
+    "id": "antiochus-at-borsippa",
+    "title": "A Greek king rebuilds the temple of Nabu",
+    "summary": "Antiochus I moulds the first bricks with his own hands and prays to Nabu. His cylinder is the last known royal building record in the old Babylonian style.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -268,
+      "end": -268
+    },
+    "sequence": 890,
+    "era": "mesopotamia-persians-greeks",
+    "region": "mesopotamia",
+    "place": "Borsippa",
+    "locations": [
+      {
+        "place": "borsippa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "antiochus-cylinder-text",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "great-temples-of-uruk",
+    "title": "New temples for Anu at Uruk",
+    "summary": "Local governors with both Babylonian and Greek names build huge temples for the sky god Anu and for Ishtar.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -244,
+      "end": -201
+    },
+    "sequence": 900,
+    "era": "mesopotamia-persians-greeks",
+    "region": "mesopotamia",
+    "place": "Uruk",
+    "locations": [
+      {
+        "place": "uruk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Resh temple and Irigal, Uruk"
+      }
+    ]
+  },
+  {
+    "id": "bel-at-palmyra",
+    "title": "A great temple for Bel at Palmyra",
+    "summary": "The desert city dedicates its temple to Bel, whose name and New Year feast come from Marduk of Babylon.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 32,
+      "end": 32
+    },
+    "sequence": 910,
+    "era": "mesopotamia-last-temples",
+    "region": "syria",
+    "place": "Palmyra",
+    "locations": [
+      {
+        "place": "palmyra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temple of Bel, Palmyra"
+      }
+    ]
+  },
+  {
+    "id": "last-cuneiform",
+    "title": "The last cuneiform tablets",
+    "summary": "Astronomers in the old temple cities write the last clay tablets that can be dated, after more than three thousand years.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 75,
+      "end": 80
+    },
+    "sequence": 920,
+    "era": "mesopotamia-last-temples",
+    "region": "mesopotamia",
+    "place": "Babylon and Uruk",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      },
+      {
+        "place": "uruk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "almanacs",
+        "ref": "Almanacs for AD 74/75 (Babylon) and 79/80 (Uruk)"
+      }
+    ],
+    "note": "The Uruk tablet, W 22340a, was dated to AD 79/80 by Hermann Hunger and Teije de Jong. Some scholars think that the script was read for longer."
+  },
+  {
+    "id": "end-of-ashurs-temple",
+    "title": "The end of Ashur’s temple",
+    "summary": "The people of Assur still carve their names and prayers to Ashur and his wife Sherua eight centuries after the empire fell. A Sasanian Persian army then destroys the city.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 226,
+      "end": 241
+    },
+    "sequence": 12261,
+    "era": "mesopotamia-last-temples",
+    "region": "mesopotamia",
+    "place": "Assur",
+    "locations": [
+      {
+        "place": "assur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "assur-aramaic-inscriptions",
+        "ref": "temple dedications"
+      }
+    ]
+  },
+  {
+    "id": "harran-stays-pagan",
+    "title": "Harran keeps its old gods",
+    "summary": "The emperor Julian worships the moon at Harran on his way to war. Nearly two centuries later the Persians spare the city because most of its people still hold to the old religion.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 363,
+      "end": 549
+    },
+    "sequence": 13632,
+    "era": "mesopotamia-last-temples",
+    "region": "asia-minor",
+    "place": "Harran",
+    "locations": [
+      {
+        "place": "haran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "ammianus",
+        "ref": "23.3.1–2"
+      },
+      {
+        "work": "procopius-wars",
+        "ref": "2.13.7"
+      }
+    ],
+    "note": "How much of its worship was still Mesopotamian, and how much Greek, is uncertain."
+  },
+  {
+    "id": "sabians-of-harran",
+    "title": "The star-worshippers of Harran are called Sabians",
+    "summary": "The caliph al-Ma’mun is said to ask the people of Harran which protected faith they follow. They answer that they are Sabians, a people named in the Qur’an.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 830,
+      "end": 830
+    },
+    "sequence": 18301,
+    "era": "mesopotamia-last-temples",
+    "region": "asia-minor",
+    "place": "Harran",
+    "locations": [
+      {
+        "place": "haran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "ibn-al-nadim",
+        "ref": "9.1"
+      }
+    ],
+    "note": "The story was told by a Christian writer and may be a legend. Scholars from Harran, such as Thabit ibn Qurra, became famous in Baghdad."
+  },
+  {
+    "id": "last-temple-of-harran",
+    "title": "The last moon temple of Harran",
+    "summary": "The last temple of the Sabians is destroyed. The worship of the moon at Harran had lasted some three thousand years.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1032,
+      "end": 1083
+    },
+    "sequence": 20321,
+    "era": "mesopotamia-last-temples",
+    "region": "asia-minor",
+    "place": "Harran",
+    "locations": [
+      {
+        "place": "haran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "ibn-shaddad-izz",
+        "ref": "Harran"
+      }
+    ],
+    "note": "The year is not certain. Medieval writers point to 1032 or to about 1081."
+  },
+  {
+    "id": "layard-at-nimrud",
+    "title": "Assyria is dug out of the ground",
+    "summary": "Austen Henry Layard and Hormuzd Rassam of Mosul find winged bulls, palaces and the library of Ashurbanipal. Names known only from the Bible appear in Assyria’s own records.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1845,
+      "end": 1851
+    },
+    "sequence": 28451,
+    "era": "mesopotamia-rediscovery",
+    "region": "mesopotamia",
+    "place": "Nimrud and Nineveh",
+    "locations": [
+      {
+        "place": "nimrud",
+        "certainty": "known"
+      },
+      {
+        "place": "nineveh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "layard",
+        "ref": "whole book"
+      }
+    ]
+  },
+  {
+    "id": "cuneiform-read",
+    "title": "Cuneiform is read again",
+    "summary": "Four scholars, working apart, translate the same Assyrian text and send in sealed answers. They agree so well that the script is declared deciphered.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1857,
+      "end": 1857
+    },
+    "sequence": 28572,
+    "era": "mesopotamia-rediscovery",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "royal-asiatic-society",
+        "ref": "Inscription of Tiglath Pileser I (1857)"
+      }
+    ]
+  },
+  {
+    "id": "george-smith-flood-tablet",
+    "title": "The flood tablet is read in London",
+    "summary": "George Smith tells a packed meeting that he has found a story of the Flood on a tablet from Nineveh. It starts a long debate about where the Bible’s stories come from.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1872,
+      "end": 1872
+    },
+    "sequence": 28721,
+    "era": "mesopotamia-rediscovery",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "george-smith-paper",
+        "ref": "3 December 1872"
+      }
+    ]
+  },
+  {
+    "id": "woolley-at-ur",
+    "title": "Leonard Woolley digs at Ur",
+    "summary": "The ziggurat and royal tombs are uncovered. Woolley links the city with Abraham, and a deep layer of silt with Noah’s Flood.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1922,
+      "end": 1934
+    },
+    "sequence": 29224,
+    "era": "mesopotamia-rediscovery",
+    "region": "mesopotamia",
+    "place": "Ur",
+    "locations": [
+      {
+        "place": "ur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Reports of the Ur expedition"
+      }
+    ],
+    "note": "Neither link is accepted today. The silt came from a local flood."
+  },
+  {
+    "id": "iraq-museum-looted",
+    "title": "The Iraq Museum is looted",
+    "summary": "About 15,000 objects are stolen during the American-led invasion, including the Uruk Vase, which is later returned in pieces.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2003,
+      "end": 2003
+    },
+    "sequence": 30031,
+    "era": "mesopotamia-rediscovery",
+    "region": "mesopotamia",
+    "place": "Baghdad",
+    "locations": [
+      {
+        "place": "baghdad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Iraq Museum"
+      }
+    ]
+  },
+  {
+    "id": "islamic-state-destroys-temples",
+    "title": "Islamic State blows up ancient temples",
+    "summary": "The group destroys palaces at Nimrud and the temple of Bel at Palmyra, and kills Khaled al-Asaad, the scholar who had cared for Palmyra.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2015,
+      "end": 2015
+    },
+    "sequence": 30152,
+    "era": "mesopotamia-rediscovery",
+    "region": "mesopotamia",
+    "place": "Nimrud and Palmyra",
+    "locations": [
+      {
+        "place": "nimrud",
+        "certainty": "known"
+      },
+      {
+        "place": "palmyra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Statements of March and August 2015"
+      }
+    ]
+  },
+  {
+    "id": "babylon-world-heritage",
+    "title": "Babylon is named a World Heritage Site",
+    "summary": "The ruined city of Marduk is added to the UNESCO list after decades of requests by Iraq.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2019,
+      "end": 2019
+    },
+    "sequence": 30192,
+    "era": "mesopotamia-rediscovery",
+    "region": "mesopotamia",
+    "place": "Babylon",
+    "locations": [
+      {
+        "place": "babylon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Babylon"
+      }
+    ]
+  }
+]

@@ -1766,7 +1766,9 @@
     "group": "greek-people",
     "sequence": 60,
     "traditions": [
-      "greek"
+      "greek",
+      "egypt",
+      "mesopotamia"
     ],
     "summary": "King of Macedon who honoured Greek and foreign gods on his way across Asia, and was worshipped as a god himself."
   },
@@ -2924,5 +2926,245 @@
       "hinduism"
     ],
     "summary": "Teacher of Transcendental Meditation."
+  },
+  {
+    "id": "harkhuf",
+    "name": "Harkhuf",
+    "group": "egypt-travellers",
+    "sequence": 9010,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "Governor from Elephantine who led four trading journeys into Nubia for his king and the gods."
+  },
+  {
+    "id": "sinuhe",
+    "name": "Sinuhe",
+    "group": "egypt-travellers",
+    "sequence": 9020,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "Hero of Egypt’s best-loved story, who flees abroad and comes home to be buried among his own people."
+  },
+  {
+    "id": "thutmose-iii",
+    "name": "Thutmose III",
+    "group": "egypt-kings",
+    "sequence": 9030,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "King who built Egypt’s empire in Canaan and Syria and gave its spoils to Amun."
+  },
+  {
+    "id": "akhenaten",
+    "name": "Akhenaten",
+    "group": "egypt-kings",
+    "sequence": 9040,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "King who gave all worship to the Aten, the disc of the sun, and built it a new city."
+  },
+  {
+    "id": "tutankhamun",
+    "name": "Tutankhamun",
+    "group": "egypt-kings",
+    "sequence": 9050,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "Boy king who brought back the old gods. His tomb was found almost complete in 1922."
+  },
+  {
+    "id": "ramesses-ii",
+    "name": "Ramesses II",
+    "group": "egypt-kings",
+    "sequence": 9060,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "King for 66 years and builder of temples across Egypt and Nubia. He is often suggested as the pharaoh of the Exodus."
+  },
+  {
+    "id": "wenamun",
+    "name": "Wenamun",
+    "group": "egypt-travellers",
+    "sequence": 9070,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "Priest of Amun whose story tells of a hard journey to buy cedar for the god’s sacred boat."
+  },
+  {
+    "id": "piye",
+    "name": "Piye",
+    "group": "egypt-kings",
+    "sequence": 9080,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "King of Kush who conquered Egypt in the name of Amun."
+  },
+  {
+    "id": "taharqa",
+    "name": "Taharqa",
+    "group": "egypt-kings",
+    "sequence": 9090,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "Kushite king of Egypt, called Tirhakah in the Bible, who lost Memphis to the Assyrians."
+  },
+  {
+    "id": "udjahorresnet-person",
+    "name": "Udjahorresnet",
+    "group": "egypt-travellers",
+    "sequence": 9100,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "Priest and doctor who served the Persian kings and restored the temple of Neith at Sais."
+  },
+  {
+    "id": "cleopatra",
+    "name": "Cleopatra VII",
+    "group": "egypt-greeks",
+    "sequence": 9110,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "Last queen of the Ptolemies, who presented herself as the goddess Isis."
+  },
+  {
+    "id": "champollion",
+    "name": "Jean-François Champollion",
+    "group": "egypt-greeks",
+    "sequence": 9120,
+    "traditions": [
+      "egypt"
+    ],
+    "summary": "French scholar who worked out how to read hieroglyphs in 1822."
+  },
+  {
+    "id": "gilgamesh-person",
+    "name": "Gilgamesh",
+    "group": "mesopotamia-sumer",
+    "sequence": 9510,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "Hero-king of Uruk, whose epic is one of the oldest long stories in the world. Whether he was a real king is not certain."
+  },
+  {
+    "id": "sargon-of-akkad",
+    "name": "Sargon of Akkad",
+    "group": "mesopotamia-sumer",
+    "sequence": 9520,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "Founder of the Akkadian Empire, remembered in legend as a child found in a basket on the river."
+  },
+  {
+    "id": "enheduanna",
+    "name": "Enheduanna",
+    "group": "mesopotamia-sumer",
+    "sequence": 9530,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "High priestess of the moon god at Ur and the first author in the world known by name."
+  },
+  {
+    "id": "hammurabi",
+    "name": "Hammurabi",
+    "group": "mesopotamia-empires",
+    "sequence": 9540,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "King of Babylon whose laws stand under the eye of the sun god Shamash."
+  },
+  {
+    "id": "tukulti-ninurta",
+    "name": "Tukulti-Ninurta I",
+    "group": "mesopotamia-empires",
+    "sequence": 9550,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "Assyrian king who carried off the statue of Marduk from Babylon."
+  },
+  {
+    "id": "shalmaneser-iii",
+    "name": "Shalmaneser III",
+    "group": "mesopotamia-empires",
+    "sequence": 9560,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "Assyrian king whose records name Ahab and Jehu of Israel."
+  },
+  {
+    "id": "sennacherib",
+    "name": "Sennacherib",
+    "group": "mesopotamia-empires",
+    "sequence": 9570,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "Assyrian king who attacked Hezekiah’s Judah and destroyed Babylon."
+  },
+  {
+    "id": "esarhaddon",
+    "name": "Esarhaddon",
+    "group": "mesopotamia-empires",
+    "sequence": 9580,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "Assyrian king who rebuilt Babylon, conquered Memphis and trusted in omens and prophets."
+  },
+  {
+    "id": "nebuchadnezzar-ii",
+    "name": "Nebuchadnezzar II",
+    "group": "mesopotamia-empires",
+    "sequence": 9590,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "King who rebuilt Babylon for Marduk and destroyed the Temple in Jerusalem."
+  },
+  {
+    "id": "nabonidus",
+    "name": "Nabonidus",
+    "group": "mesopotamia-empires",
+    "sequence": 9600,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "Last king of Babylon, devoted to the moon god Sin."
+  },
+  {
+    "id": "berossus-person",
+    "name": "Berossus",
+    "group": "mesopotamia-later",
+    "sequence": 9610,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "Priest of Marduk who told Greek readers of Babylon’s gods, Flood and stars."
+  },
+  {
+    "id": "george-smith",
+    "name": "George Smith",
+    "group": "mesopotamia-later",
+    "sequence": 9620,
+    "traditions": [
+      "mesopotamia"
+    ],
+    "summary": "Banknote engraver who taught himself cuneiform and found the flood story on a tablet from Nineveh."
   }
 ]
