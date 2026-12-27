@@ -156,3 +156,30 @@ export function stackSpans<T extends Range>(spans: T[]): T[][] {
   }
   return rows;
 }
+
+/** Puts spans into a set number of rows, most important first. One that would overlap in every row is left out. */
+export function fitSpans<T extends Range>(spans: T[], rank: (span: T) => number, rows: number): { span: T; row: number }[] {
+  const placed: { span: T; row: number }[] = [];
+  const byRank = [...spans].sort((a, b) => (rank(a) === rank(b) ? 0 : rank(a) - rank(b)));
+  for (const span of byRank) {
+    for (let row = 0; row < rows; row++) {
+      if (placed.some((other) => other.row === row && other.span.start < span.end && span.start < other.span.end)) continue;
+      placed.push({ span, row });
+      break;
+    }
+  }
+  return placed;
+}
+
+/** Moves from showing `from` to showing `to`, unless the view is already a closer look at part of both. */
+export function carryView(view: Range, from: Range, to: Range): Range {
+  const closeUp = (whole: Range) =>
+    view.end - view.start < (whole.end - whole.start) * 0.98 && view.start >= whole.start && view.end <= whole.end;
+  return closeUp(from) && closeUp(to) ? view : to;
+}
+
+/** Opens or closes one tradition. Opening closes the others, unless it is to sit alongside them. */
+export function toggleOpen(open: string[], id: string, alongside: boolean): string[] {
+  if (open.includes(id)) return open.filter((other) => other !== id);
+  return alongside ? [...open, id] : [id];
+}
