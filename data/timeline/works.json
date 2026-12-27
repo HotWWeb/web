@@ -578,5 +578,1385 @@
     "id": "xu-fu-tradition",
     "name": "Tradition of Xu Fu in Shingu",
     "kind": "local tradition"
+  },
+  {
+    "id": "ignatius-letters",
+    "name": "Ignatius of Antioch, Letters",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "polycarp-philippians",
+    "name": "Polycarp, Letter to the Philippians",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "pliny-letters",
+    "name": "Pliny the Younger, Letters",
+    "kind": "ancient text"
+  },
+  {
+    "id": "against-marcion",
+    "name": "Tertullian, Against Marcion",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "martyrdom-of-polycarp",
+    "name": "Martyrdom of Polycarp",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "justin-first-apology",
+    "name": "Justin Martyr, First Apology",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "passion-of-perpetua",
+    "name": "Passion of Perpetua and Felicity",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "cyprian-on-the-lapsed",
+    "name": "Cyprian, On the Lapsed",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "acts-of-cyprian",
+    "name": "Acts of Cyprian",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "life-of-antony",
+    "name": "Athanasius, Life of Antony",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "on-the-deaths-of-the-persecutors",
+    "name": "Lactantius, On the Deaths of the Persecutors",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "agathangelos",
+    "name": "Agathangelos, History of the Armenians",
+    "kind": "ancient history"
+  },
+  {
+    "id": "life-of-constantine",
+    "name": "Eusebius, Life of Constantine",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "liber-pontificalis",
+    "name": "Book of the Popes (Liber Pontificalis)",
+    "kind": "medieval text"
+  },
+  {
+    "id": "councils",
+    "name": "Decrees of the Church councils",
+    "kind": "Church document"
+  },
+  {
+    "id": "papal-documents",
+    "name": "Papal documents",
+    "kind": "Church document"
+  },
+  {
+    "id": "rufinus-church-history",
+    "name": "Rufinus, Church History",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "athanasius-history-of-the-arians",
+    "name": "Athanasius, History of the Arians",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "athanasius-apology",
+    "name": "Athanasius, Defence against the Arians",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "life-of-martin",
+    "name": "Sulpicius Severus, Life of Martin",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "theodosian-code",
+    "name": "Theodosian Code",
+    "kind": "Roman law"
+  },
+  {
+    "id": "jerome-prefaces",
+    "name": "Jerome, Prefaces to the books of the Bible",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "jerome-on-illustrious-men",
+    "name": "Jerome, On Illustrious Men",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "jerome-letters",
+    "name": "Jerome, Letters",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "confessions",
+    "name": "Augustine, Confessions",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "ambrose-letters",
+    "name": "Ambrose, Letters",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "theodoret-church-history",
+    "name": "Theodoret, Church History",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "city-of-god",
+    "name": "Augustine, The City of God",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "augustine-retractations",
+    "name": "Augustine, Retractations",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "life-of-augustine",
+    "name": "Possidius, Life of Augustine",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "patrick-confession",
+    "name": "Patrick, Confession",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "muirchu",
+    "name": "Muirchú, Life of Patrick",
+    "kind": "medieval text"
+  },
+  {
+    "id": "annals-of-ulster",
+    "name": "Annals of Ulster",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "leo-letters",
+    "name": "Leo the Great, Letters",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "prosper-chronicle",
+    "name": "Prosper of Aquitaine, Chronicle",
+    "kind": "ancient history"
+  },
+  {
+    "id": "getica",
+    "name": "Jordanes, The Origin and Deeds of the Goths",
+    "kind": "ancient history"
+  },
+  {
+    "id": "gregory-of-tours-histories",
+    "name": "Gregory of Tours, Histories",
+    "kind": "medieval text"
+  },
+  {
+    "id": "gregory-dialogues",
+    "name": "Gregory the Great, Dialogues",
+    "kind": "medieval text"
+  },
+  {
+    "id": "rule-of-benedict",
+    "name": "Rule of Saint Benedict",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "procopius-buildings",
+    "name": "Procopius, Buildings",
+    "kind": "ancient history"
+  },
+  {
+    "id": "jonas-columbanus",
+    "name": "Jonas of Bobbio, Life of Columbanus",
+    "kind": "medieval text"
+  },
+  {
+    "id": "bede",
+    "name": "Bede, Ecclesiastical History of the English People",
+    "kind": "medieval text"
+  },
+  {
+    "id": "strategos",
+    "name": "Antiochus Strategos, The Capture of Jerusalem",
+    "kind": "medieval text"
+  },
+  {
+    "id": "theophanes",
+    "name": "Theophanes, Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "life-of-boniface",
+    "name": "Willibald, Life of Boniface",
+    "kind": "medieval text"
+  },
+  {
+    "id": "royal-frankish-annals",
+    "name": "Royal Frankish Annals",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "annals-of-st-bertin",
+    "name": "Annals of Saint-Bertin",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "einhard",
+    "name": "Einhard, Life of Charlemagne",
+    "kind": "medieval text"
+  },
+  {
+    "id": "life-of-ansgar",
+    "name": "Rimbert, Life of Ansgar",
+    "kind": "medieval text"
+  },
+  {
+    "id": "life-of-constantine-cyril",
+    "name": "Life of Constantine-Cyril",
+    "kind": "medieval text"
+  },
+  {
+    "id": "life-of-methodius",
+    "name": "Life of Methodius",
+    "kind": "medieval text"
+  },
+  {
+    "id": "photius-encyclical",
+    "name": "Photius, Letters",
+    "kind": "medieval text"
+  },
+  {
+    "id": "nicholas-i-responses",
+    "name": "Nicholas I, Responses to the Bulgars",
+    "kind": "Church document"
+  },
+  {
+    "id": "cluny-charter",
+    "name": "Charter of Cluny",
+    "kind": "medieval document"
+  },
+  {
+    "id": "liutprand-king-otto",
+    "name": "Liutprand of Cremona, King Otto",
+    "kind": "medieval text"
+  },
+  {
+    "id": "thietmar",
+    "name": "Thietmar of Merseburg, Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "humbert-commemoratio",
+    "name": "Humbert of Silva Candida, records of 1054",
+    "kind": "Church document"
+  },
+  {
+    "id": "cerularius-edict",
+    "name": "Michael Cerularius, records of 1054",
+    "kind": "Church document"
+  },
+  {
+    "id": "gregory-vii-register",
+    "name": "Register of Gregory VII",
+    "kind": "Church document"
+  },
+  {
+    "id": "lambert-annals",
+    "name": "Lambert of Hersfeld, Annals",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "guigo-life-of-hugh",
+    "name": "Guigo, Life of Saint Hugh of Grenoble",
+    "kind": "medieval text"
+  },
+  {
+    "id": "rodrigo-de-rebus-hispaniae",
+    "name": "Rodrigo Jiménez de Rada, History of Spain",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "bernold-chronicle",
+    "name": "Bernold of St Blasien, Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "fulcher",
+    "name": "Fulcher of Chartres, History of the Expedition to Jerusalem",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "robert-the-monk",
+    "name": "Robert the Monk, History of the First Crusade",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "albert-of-aachen",
+    "name": "Albert of Aachen, History of the Journey to Jerusalem",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "gesta-francorum",
+    "name": "Deeds of the Franks (Gesta Francorum)",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "raymond-of-aguilers",
+    "name": "Raymond of Aguilers, History of the Franks Who Captured Jerusalem",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "alexiad",
+    "name": "Anna Komnene, Alexiad",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "ibn-al-qalanisi",
+    "name": "Ibn al-Qalanisi, Damascus Chronicle",
+    "kind": "Muslim chronicle"
+  },
+  {
+    "id": "ibn-al-athir",
+    "name": "Ibn al-Athir, The Complete History",
+    "kind": "Muslim chronicle"
+  },
+  {
+    "id": "baha-al-din",
+    "name": "Baha al-Din Ibn Shaddad, History of Saladin",
+    "kind": "Muslim chronicle"
+  },
+  {
+    "id": "imad-al-din",
+    "name": "Imad al-Din al-Isfahani, The Conquest of Jerusalem",
+    "kind": "Muslim chronicle"
+  },
+  {
+    "id": "ibn-wasil",
+    "name": "Ibn Wasil, The Dissipater of Anxieties (Mufarrij al-kurub)",
+    "kind": "Muslim chronicle"
+  },
+  {
+    "id": "abu-l-fida",
+    "name": "Abu al-Fida, Concise History of Humanity",
+    "kind": "Muslim chronicle"
+  },
+  {
+    "id": "ibn-abd-al-zahir",
+    "name": "Ibn Abd al-Zahir, Life of Baybars",
+    "kind": "Muslim chronicle"
+  },
+  {
+    "id": "ibn-jubayr",
+    "name": "Ibn Jubayr, Travels",
+    "kind": "travel account"
+  },
+  {
+    "id": "cairo-geniza",
+    "name": "Cairo Geniza documents",
+    "kind": "Jewish letters"
+  },
+  {
+    "id": "ephraim-of-bonn",
+    "name": "Ephraim of Bonn, Book of Remembrance",
+    "kind": "Hebrew chronicle"
+  },
+  {
+    "id": "matthew-of-edessa",
+    "name": "Matthew of Edessa, Chronicle",
+    "kind": "Armenian chronicle"
+  },
+  {
+    "id": "exordium-parvum",
+    "name": "Exordium Parvum of the Cistercians",
+    "kind": "medieval text"
+  },
+  {
+    "id": "urban-ii-itinerary",
+    "name": "Letters and records of Urban II's journey through France",
+    "kind": "Church document"
+  },
+  {
+    "id": "orderic",
+    "name": "Orderic Vitalis, Ecclesiastical History",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "william-of-tyre",
+    "name": "William of Tyre, History of Deeds Done Beyond the Sea",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "saxo",
+    "name": "Saxo Grammaticus, Deeds of the Danes",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "heimskringla",
+    "name": "Snorri Sturluson, Heimskringla",
+    "kind": "Norse saga"
+  },
+  {
+    "id": "walter-the-chancellor",
+    "name": "Walter the Chancellor, The Antiochene Wars",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "templar-rule",
+    "name": "Rule of the Templars",
+    "kind": "Church document"
+  },
+  {
+    "id": "suger",
+    "name": "Suger, Writings on Saint-Denis",
+    "kind": "medieval text"
+  },
+  {
+    "id": "odo-of-deuil",
+    "name": "Odo of Deuil, The Journey of Louis VII to the East",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "otto-of-freising",
+    "name": "Otto of Freising, The Deeds of Frederick Barbarossa",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "bernard-letters",
+    "name": "Bernard of Clairvaux, Letters",
+    "kind": "medieval text"
+  },
+  {
+    "id": "conquest-of-lisbon",
+    "name": "The Conquest of Lisbon",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "helmold",
+    "name": "Helmold of Bosau, Chronicle of the Slavs",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "edward-grim",
+    "name": "Edward Grim, Life of Saint Thomas",
+    "kind": "medieval text"
+  },
+  {
+    "id": "old-french-continuation",
+    "name": "Old French Continuation of William of Tyre",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "itinerarium",
+    "name": "Itinerarium Peregrinorum (Journey of the Pilgrims and Deeds of King Richard)",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "expedition-of-frederick",
+    "name": "History of the Expedition of the Emperor Frederick",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "narratio-teutonic-order",
+    "name": "Account of the Beginnings of the Teutonic Order",
+    "kind": "medieval text"
+  },
+  {
+    "id": "ralph-of-coggeshall",
+    "name": "Ralph of Coggeshall, English Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "roger-of-howden",
+    "name": "Roger of Howden, Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "gesta-innocentii",
+    "name": "The Deeds of Pope Innocent III",
+    "kind": "medieval text"
+  },
+  {
+    "id": "villehardouin",
+    "name": "Geoffrey of Villehardouin, memoir",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "robert-of-clari",
+    "name": "Robert of Clari, memoir",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "choniates",
+    "name": "Niketas Choniates, History",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "celano-first-life",
+    "name": "Thomas of Celano, First Life of Saint Francis",
+    "kind": "medieval text"
+  },
+  {
+    "id": "bonaventure-life-of-francis",
+    "name": "Bonaventure, Major Life of Saint Francis",
+    "kind": "medieval text"
+  },
+  {
+    "id": "jordan-of-giano",
+    "name": "Jordan of Giano, Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "jacques-de-vitry",
+    "name": "Jacques de Vitry, Letters",
+    "kind": "medieval text"
+  },
+  {
+    "id": "peter-of-les-vaux-de-cernay",
+    "name": "Peter of les Vaux-de-Cernay, History of the Albigensian Crusade",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "royal-chronicle-of-cologne",
+    "name": "Royal Chronicle of Cologne",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "oliver-of-paderborn",
+    "name": "Oliver of Paderborn, chronicle of the Fifth Crusade",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "roger-of-wendover",
+    "name": "Roger of Wendover, Flowers of History",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "matthew-paris",
+    "name": "Matthew Paris, Greater Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "philip-of-novara",
+    "name": "Philip of Novara, memoir",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "peter-of-dusburg",
+    "name": "Peter of Dusburg, Chronicle of the Prussian Land",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "rothelin-continuation",
+    "name": "Rothelin Continuation of William of Tyre",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "joinville",
+    "name": "John of Joinville, Life of Saint Louis",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "primat",
+    "name": "Primat, Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "summa-theologiae",
+    "name": "Thomas Aquinas, Summa Theologiae",
+    "kind": "medieval text"
+  },
+  {
+    "id": "templar-of-tyre",
+    "name": "The Templar of Tyre",
+    "kind": "crusade chronicle"
+  },
+  {
+    "id": "walter-of-guisborough",
+    "name": "Walter of Guisborough, Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "rubruck",
+    "name": "William of Rubruck, Journey to the Eastern Parts of the World",
+    "kind": "travel account"
+  },
+  {
+    "id": "templar-trial",
+    "name": "Records of the trial of the Templars",
+    "kind": "court record"
+  },
+  {
+    "id": "petrarch-sine-nomine",
+    "name": "Petrarch, Letters without a Name",
+    "kind": "medieval text"
+  },
+  {
+    "id": "divine-comedy",
+    "name": "Dante, Divine Comedy",
+    "kind": "poem"
+  },
+  {
+    "id": "decameron",
+    "name": "Boccaccio, Decameron",
+    "kind": "literary work"
+  },
+  {
+    "id": "catherine-letters",
+    "name": "Catherine of Siena, Letters",
+    "kind": "medieval text"
+  },
+  {
+    "id": "raymond-of-capua",
+    "name": "Raymond of Capua, Life of Catherine of Siena",
+    "kind": "medieval text"
+  },
+  {
+    "id": "dlugosz",
+    "name": "Jan Długosz, Annals of Poland",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "froissart",
+    "name": "Jean Froissart, Chronicles",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "schiltberger",
+    "name": "Johann Schiltberger, Travels",
+    "kind": "travel account"
+  },
+  {
+    "id": "peter-of-mladonovice",
+    "name": "Peter of Mladonovice, account of Jan Hus",
+    "kind": "medieval text"
+  },
+  {
+    "id": "joan-trial",
+    "name": "Records of the trials of Joan of Arc",
+    "kind": "court record"
+  },
+  {
+    "id": "gutenberg-bible-evidence",
+    "name": "Early evidence of Gutenberg's Bible",
+    "kind": "letter"
+  },
+  {
+    "id": "rui-de-pina",
+    "name": "Rui de Pina, chronicles",
+    "kind": "chronicle"
+  },
+  {
+    "id": "columbus-journal",
+    "name": "Columbus, Journal of the first voyage",
+    "kind": "travel account"
+  },
+  {
+    "id": "vasari",
+    "name": "Giorgio Vasari, Lives of the Artists",
+    "kind": "biography"
+  },
+  {
+    "id": "las-casas-history",
+    "name": "Bartolomé de las Casas, History of the Indies",
+    "kind": "history"
+  },
+  {
+    "id": "las-casas-valladolid",
+    "name": "Records of the Valladolid debate",
+    "kind": "record"
+  },
+  {
+    "id": "remesal",
+    "name": "Antonio de Remesal, History of Chiapas and Guatemala",
+    "kind": "history"
+  },
+  {
+    "id": "luther-theses",
+    "name": "Martin Luther, Ninety-five Theses",
+    "kind": "Reformation text"
+  },
+  {
+    "id": "nican-mopohua",
+    "name": "Nican Mopohua",
+    "kind": "Nahuatl text"
+  },
+  {
+    "id": "english-statutes",
+    "name": "Statutes of the English and British Parliaments",
+    "kind": "law"
+  },
+  {
+    "id": "ignatius-autobiography",
+    "name": "Ignatius of Loyola, Autobiography",
+    "kind": "autobiography"
+  },
+  {
+    "id": "xavier-letters",
+    "name": "Francis Xavier, Letters",
+    "kind": "letters"
+  },
+  {
+    "id": "teresa-life",
+    "name": "Teresa of Avila, Life",
+    "kind": "autobiography"
+  },
+  {
+    "id": "balbi",
+    "name": "Francesco Balbi di Correggio, The Siege of Malta",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "legazpi-documents",
+    "name": "Letters and reports of the Legazpi expedition",
+    "kind": "record"
+  },
+  {
+    "id": "lepanto-relations",
+    "name": "Contemporary reports of the Battle of Lepanto",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "de-thou",
+    "name": "Jacques-Auguste de Thou, History of His Own Time",
+    "kind": "history"
+  },
+  {
+    "id": "frois-martyrs",
+    "name": "Luís Fróis, reports from Japan",
+    "kind": "letters"
+  },
+  {
+    "id": "montoya",
+    "name": "Antonio Ruiz de Montoya, writings on the Paraguay missions",
+    "kind": "history"
+  },
+  {
+    "id": "tokugawa-edict",
+    "name": "Edicts of the Tokugawa shogunate",
+    "kind": "state record"
+  },
+  {
+    "id": "treaty-texts",
+    "name": "Texts of treaties and concordats",
+    "kind": "treaty"
+  },
+  {
+    "id": "galileo-trial",
+    "name": "Records of the trial of Galileo",
+    "kind": "court record"
+  },
+  {
+    "id": "vincent-de-paul",
+    "name": "Vincent de Paul, writings",
+    "kind": "letters and talks"
+  },
+  {
+    "id": "dallet",
+    "name": "Charles Dallet, History of the Church in Korea (1874)",
+    "kind": "history"
+  },
+  {
+    "id": "french-laws",
+    "name": "Laws of the French Revolution",
+    "kind": "law"
+  },
+  {
+    "id": "lourdes-documents",
+    "name": "Documents on the apparitions at Lourdes",
+    "kind": "Church document"
+  },
+  {
+    "id": "uganda-martyrs-canonization",
+    "name": "Canonization of the Uganda martyrs",
+    "kind": "Church document"
+  },
+  {
+    "id": "fatima-documents",
+    "name": "Documents on the apparitions at Fatima",
+    "kind": "Church document"
+  },
+  {
+    "id": "kolbe-canonization",
+    "name": "Canonization of Maximilian Kolbe",
+    "kind": "Church document"
+  },
+  {
+    "id": "teresa-canonization",
+    "name": "Canonization of Teresa of Calcutta",
+    "kind": "Church document"
+  },
+  {
+    "id": "medellin-documents",
+    "name": "Documents of the Medellin Conference (1968)",
+    "kind": "Church document"
+  },
+  {
+    "id": "romero-homilies",
+    "name": "Oscar Romero, Homilies",
+    "kind": "Church document"
+  },
+  {
+    "id": "boston-globe",
+    "name": "The Boston Globe",
+    "kind": "newspaper"
+  },
+  {
+    "id": "john-jay-report",
+    "name": "John Jay College, study of the abuse of minors by priests",
+    "kind": "report"
+  },
+  {
+    "id": "digha-nikaya",
+    "name": "Long Discourses of the Buddha (Digha Nikaya)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "majjhima-nikaya",
+    "name": "Middle-Length Discourses of the Buddha (Majjhima Nikaya)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "samyutta-nikaya",
+    "name": "Connected Discourses of the Buddha (Samyutta Nikaya)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "anguttara-nikaya",
+    "name": "Numerical Discourses of the Buddha (Anguttara Nikaya)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "sutta-nipata",
+    "name": "Sutta Nipata",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "vinaya-pali",
+    "name": "Book of Discipline (Vinaya Pitaka)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "buddhavamsa",
+    "name": "Chronicle of Buddhas (Buddhavamsa)",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "lotus-sutra",
+    "name": "Lotus Sutra",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "ashtasahasrika",
+    "name": "Perfection of Wisdom in Eight Thousand Lines",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "jataka-nidana",
+    "name": "Story of the Beginnings (Jataka Nidanakatha)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "mahavamsa",
+    "name": "Great Chronicle of Sri Lanka (Mahavamsa)",
+    "kind": "Buddhist chronicle"
+  },
+  {
+    "id": "dipavamsa",
+    "name": "Chronicle of the Island (Dipavamsa)",
+    "kind": "Buddhist chronicle"
+  },
+  {
+    "id": "culavamsa",
+    "name": "Lesser Chronicle of Sri Lanka (Culavamsa)",
+    "kind": "Buddhist chronicle"
+  },
+  {
+    "id": "dathavamsa",
+    "name": "Chronicle of the Tooth Relic (Dathavamsa)",
+    "kind": "Buddhist chronicle"
+  },
+  {
+    "id": "ashokavadana",
+    "name": "Legend of Ashoka (Ashokavadana)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "ashoka-edicts",
+    "name": "Edicts of Ashoka",
+    "kind": "inscription"
+  },
+  {
+    "id": "samayabhedoparacanacakra",
+    "name": "Vasumitra, Treatise on the Different Schools",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "milindapanha",
+    "name": "Questions of King Milinda (Milindapanha)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "buswell-lopez",
+    "name": "Buswell and Lopez, Princeton Dictionary of Buddhism",
+    "kind": "reference work"
+  },
+  {
+    "id": "wikipedia",
+    "name": "Wikipedia",
+    "kind": "reference work"
+  },
+  {
+    "id": "gandharan-scrolls",
+    "name": "Gandharan birch-bark scrolls",
+    "kind": "manuscript"
+  },
+  {
+    "id": "mulamadhyamakakarika",
+    "name": "Nagarjuna, Root Verses on the Middle Way",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "vasubandhu-life",
+    "name": "Paramartha, Life of Vasubandhu",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "abhidharmakosha",
+    "name": "Vasubandhu, Treasury of Abhidharma",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "visuddhimagga",
+    "name": "Buddhaghosa, Path of Purification",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "samguk-sagi",
+    "name": "Kim Busik, History of the Three Kingdoms (Samguk sagi)",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "samguk-yusa",
+    "name": "Iryeon, Memorabilia of the Three Kingdoms (Samguk yusa)",
+    "kind": "Buddhist chronicle"
+  },
+  {
+    "id": "nihon-shoki",
+    "name": "Chronicles of Japan (Nihon shoki)",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "gangoji-engi",
+    "name": "Origins of Gango-ji",
+    "kind": "temple record"
+  },
+  {
+    "id": "shoku-nihongi",
+    "name": "Chronicles of Japan, Continued (Shoku Nihongi)",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "shoku-nihon-koki",
+    "name": "Later Chronicles of Japan, Continued (Shoku Nihon koki)",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "song-yun",
+    "name": "Travels of Song Yun and Huisheng",
+    "kind": "travel account"
+  },
+  {
+    "id": "testament-of-ba",
+    "name": "Testament of Ba",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "buton-history",
+    "name": "Buton, History of Buddhism",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "blue-annals",
+    "name": "Go Lotsawa, Blue Annals",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "taranatha",
+    "name": "Taranatha, History of Buddhism in India",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "eizan-daishiden",
+    "name": "Life of the Great Master of Mount Hiei (Eizan Daishiden)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "goshorai-mokuroku",
+    "name": "Kukai, List of Items Brought from China",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "seireishu",
+    "name": "Kukai, Collected Prose and Poetry (Seireishu)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "barlaam-and-josaphat",
+    "name": "Barlaam and Josaphat",
+    "kind": "medieval text"
+  },
+  {
+    "id": "goryeosa",
+    "name": "History of Goryeo",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "bodhipathapradipa",
+    "name": "Atisha, Lamp for the Path to Awakening",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "atisha-biography",
+    "name": "Tibetan lives of Atisha",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "glass-palace-chronicle",
+    "name": "Glass Palace Chronicle",
+    "kind": "royal chronicle"
+  },
+  {
+    "id": "tabaqat-i-nasiri",
+    "name": "Minhaj-i Siraj Juzjani, Tabaqat-i Nasiri",
+    "kind": "medieval text"
+  },
+  {
+    "id": "dharmasvamin",
+    "name": "Life of Dharmasvamin",
+    "kind": "travel account"
+  },
+  {
+    "id": "senchakushu",
+    "name": "Honen, Passages on the Selection of the Nembutsu",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "kozen-gokokuron",
+    "name": "Eisai, Promoting Zen to Protect the Country",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "genko-shakusho",
+    "name": "Kokan Shiren, Genko Era Account of Buddhism",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "azuma-kagami",
+    "name": "Mirror of the East (Azuma kagami)",
+    "kind": "medieval text"
+  },
+  {
+    "id": "jinul-works",
+    "name": "Jinul, Collected Works",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "kyogyoshinsho",
+    "name": "Shinran, Teaching, Practice, Faith and Realisation",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "godensho",
+    "name": "Kakunyo, Life of Shinran (Godensho)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "shobogenzo",
+    "name": "Dogen, Treasury of the True Dharma Eye",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "hokyoki",
+    "name": "Dogen, Record of the Hokyo Era",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "tenzo-kyokun",
+    "name": "Dogen, Instructions to the Cook",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "eihei-koroku",
+    "name": "Dogen, Extensive Record",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "sanso-gyogoki",
+    "name": "Record of the First Three Abbots of Eihei-ji",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "rissho-ankokuron",
+    "name": "Nichiren, On Establishing the Right Teaching for the Peace of the Land",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "nichiren-writings",
+    "name": "Nichiren, Letters and treatises",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "ramkhamhaeng-inscription",
+    "name": "Ramkhamhaeng Inscription",
+    "kind": "inscription"
+  },
+  {
+    "id": "tran-buddhist-texts",
+    "name": "Records of the Truc Lam school",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "lao-chronicles",
+    "name": "Lao royal chronicles",
+    "kind": "royal chronicle"
+  },
+  {
+    "id": "joseon-annals",
+    "name": "Veritable Records of the Joseon Dynasty",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "tsongkhapa-works",
+    "name": "Tsongkhapa, Collected Works",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "tsongkhapa-biography",
+    "name": "Khedrup Je, Life of Tsongkhapa",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "kalyani-inscriptions",
+    "name": "Kalyani Inscriptions, Bago",
+    "kind": "inscription"
+  },
+  {
+    "id": "shincho-koki",
+    "name": "Ota Gyuichi, Chronicle of Lord Nobunaga",
+    "kind": "medieval text"
+  },
+  {
+    "id": "mongol-chronicles",
+    "name": "Mongol chronicles",
+    "kind": "royal chronicle"
+  },
+  {
+    "id": "bhutan-chronicles",
+    "name": "Bhutanese chronicles",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "tokugawa-edicts",
+    "name": "Edicts of the Tokugawa shogunate",
+    "kind": "state record"
+  },
+  {
+    "id": "fifth-dalai-lama-works",
+    "name": "Fifth Dalai Lama, Autobiography and histories",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "obaku-shingi",
+    "name": "Obaku Monastic Code",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "ingen-chronicle",
+    "name": "Yearly chronicle of Ingen's life",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "hakuin-works",
+    "name": "Hakuin, Letters and talks",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "siamese-embassy",
+    "name": "Siamese and Kandyan accounts of the embassies of the 1750s",
+    "kind": "travel account"
+  },
+  {
+    "id": "royal-chronicles-bangkok",
+    "name": "Royal Chronicles of the Bangkok Era",
+    "kind": "royal chronicle"
+  },
+  {
+    "id": "hyecho-memoir",
+    "name": "Hyecho, Memoir of a Pilgrimage to the Five Regions of India",
+    "kind": "travel account"
+  },
+  {
+    "id": "ennin-diary",
+    "name": "Ennin, Record of a Pilgrimage to China in Search of the Law",
+    "kind": "travel account"
+  },
+  {
+    "id": "zanglingma",
+    "name": "Nyangrel Nyima Ozer, Life of Padmasambhava",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "padma-kathang",
+    "name": "Orgyen Lingpa, Chronicle of Padma",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "paro-taktsang-tradition",
+    "name": "Tradition of Paro Taktsang, Bhutan",
+    "kind": "local tradition"
+  },
+  {
+    "id": "asiatic-society-journal",
+    "name": "Journal of the Asiatic Society of Bengal",
+    "kind": "modern publication"
+  },
+  {
+    "id": "meiji-edicts",
+    "name": "Edicts of the Meiji government",
+    "kind": "state record"
+  },
+  {
+    "id": "kuthodaw-inscriptions",
+    "name": "Marble canon of the Kuthodaw Pagoda",
+    "kind": "inscription"
+  },
+  {
+    "id": "panadura-report",
+    "name": "Reports of the Panadura debate",
+    "kind": "modern publication"
+  },
+  {
+    "id": "light-of-asia-book",
+    "name": "Edwin Arnold, The Light of Asia",
+    "kind": "modern publication"
+  },
+  {
+    "id": "olcott-diary",
+    "name": "Henry Steel Olcott, Old Diary Leaves",
+    "kind": "modern publication"
+  },
+  {
+    "id": "pali-text-society-journal",
+    "name": "Journal of the Pali Text Society",
+    "kind": "modern publication"
+  },
+  {
+    "id": "maha-bodhi-journal",
+    "name": "Journal of the Maha Bodhi Society",
+    "kind": "modern publication"
+  },
+  {
+    "id": "dharmapala-diaries",
+    "name": "Anagarika Dharmapala, Diaries",
+    "kind": "modern publication"
+  },
+  {
+    "id": "parliament-1893",
+    "name": "The World's Parliament of Religions (1893)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "suzuki-writings",
+    "name": "D. T. Suzuki, Essays and lectures",
+    "kind": "modern publication"
+  },
+  {
+    "id": "soka-kyoikugaku",
+    "name": "Tsunesaburo Makiguchi, The System of Value-Creating Pedagogy",
+    "kind": "modern publication"
+  },
+  {
+    "id": "mongolian-records",
+    "name": "Records of the Mongolian repressions",
+    "kind": "state record"
+  },
+  {
+    "id": "mahasi-works",
+    "name": "Mahasi Sayadaw, Meditation manuals",
+    "kind": "modern publication"
+  },
+  {
+    "id": "sixth-council-edition",
+    "name": "Sixth Council edition of the Pali Canon",
+    "kind": "modern publication"
+  },
+  {
+    "id": "ambedkar-works",
+    "name": "B. R. Ambedkar, Writings",
+    "kind": "modern publication"
+  },
+  {
+    "id": "dalai-lama-autobiography",
+    "name": "The 14th Dalai Lama, Autobiography",
+    "kind": "modern publication"
+  },
+  {
+    "id": "press-1963",
+    "name": "Press reports, 1963",
+    "kind": "modern publication"
+  },
+  {
+    "id": "zen-mind",
+    "name": "Shunryu Suzuki, Zen Mind, Beginner's Mind",
+    "kind": "modern publication"
+  },
+  {
+    "id": "panchen-petition",
+    "name": "The 10th Panchen Lama, Petition",
+    "kind": "state record"
+  },
+  {
+    "id": "khmer-rouge-tribunal",
+    "name": "Extraordinary Chambers in the Courts of Cambodia",
+    "kind": "court record"
+  },
+  {
+    "id": "thich-nhat-hanh-works",
+    "name": "Thich Nhat Hanh, Books and biography",
+    "kind": "modern publication"
+  },
+  {
+    "id": "nobel-prize",
+    "name": "Nobel Prize records",
+    "kind": "modern publication"
+  },
+  {
+    "id": "un-myanmar-report",
+    "name": "UN Fact-Finding Mission on Myanmar",
+    "kind": "modern publication"
+  },
+  {
+    "id": "dalai-lama-office",
+    "name": "Office of the Dalai Lama",
+    "kind": "modern publication"
+  },
+  {
+    "id": "pew-buddhists",
+    "name": "Pew Research Center, Buddhist population change (2025)",
+    "kind": "modern publication"
   }
 ]

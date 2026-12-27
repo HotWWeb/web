@@ -74,5 +74,65 @@
   {
     "id": "japan",
     "name": "Japan"
+  },
+  {
+    "id": "western-europe",
+    "name": "Western Europe"
+  },
+  {
+    "id": "eastern-europe",
+    "name": "Central and eastern Europe"
+  },
+  {
+    "id": "scandinavia",
+    "name": "Scandinavia"
+  },
+  {
+    "id": "balkans",
+    "name": "The Balkans"
+  },
+  {
+    "id": "iberia",
+    "name": "Spain and Portugal"
+  },
+  {
+    "id": "north-africa",
+    "name": "North Africa"
+  },
+  {
+    "id": "sub-saharan-africa",
+    "name": "Africa south of the Sahara"
+  },
+  {
+    "id": "caucasus",
+    "name": "Armenia and the Caucasus"
+  },
+  {
+    "id": "arabia",
+    "name": "Arabia"
+  },
+  {
+    "id": "americas",
+    "name": "The Americas"
+  },
+  {
+    "id": "southeast-asia",
+    "name": "Southeast Asia"
+  },
+  {
+    "id": "east-asia",
+    "name": "Korea"
+  },
+  {
+    "id": "korea",
+    "name": "Korea"
+  },
+  {
+    "id": "himalayas",
+    "name": "Bhutan and the Himalayas"
+  },
+  {
+    "id": "europe",
+    "name": "Western and northern Europe"
   }
 ]

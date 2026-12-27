@@ -1,0 +1,3244 @@
+[
+  {
+    "id": "buddha-seeks-awakening",
+    "title": "From home to awakening",
+    "summary": "Siddhartha leaves the Shakya country, studies in Magadha and wakes to the truth under the Bodhi tree.",
+    "people": [
+      "gautama-buddha"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -595,
+      "end": -445
+    },
+    "sequence": 10,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "awakening-of-the-buddha",
+    "stops": [
+      {
+        "place": "kapilavastu",
+        "certainty": "traditional",
+        "summary": "He sets out from the land of the Shakyas.",
+        "event": "great-renunciation",
+        "assumed": true
+      },
+      {
+        "place": "rajagriha",
+        "certainty": "known",
+        "summary": "King Bimbisara offers him wealth. He says that he has given up such things.",
+        "sources": [
+          {
+            "work": "sutta-nipata",
+            "ref": "Snp 3.1"
+          }
+        ]
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "summary": "He fasts near Uruvela, then takes food, sits in meditation and becomes the Buddha.",
+        "event": "awakening-of-the-buddha",
+        "sources": [
+          {
+            "work": "majjhima-nikaya",
+            "ref": "MN 26 and MN 36"
+          }
+        ]
+      }
+    ],
+    "note": "The early texts do not describe a route."
+  },
+  {
+    "id": "buddha-first-teaching",
+    "title": "The first year of teaching",
+    "summary": "The Buddha walks to Sarnath to find his old companions, returns to Uruvela, and goes on to the capital of Magadha and to his home.",
+    "people": [
+      "gautama-buddha"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -589,
+      "end": -443
+    },
+    "sequence": 20,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "first-sermon",
+    "stops": [
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "summary": "He stays some weeks near the Bodhi tree and decides to teach.",
+        "sources": [
+          {
+            "work": "vinaya-pali",
+            "ref": "Mahavagga 1"
+          }
+        ]
+      },
+      {
+        "place": "sarnath",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He gives his first sermon and sends out the first 60 monks to teach.",
+        "event": "first-sermon",
+        "sources": [
+          {
+            "work": "samyutta-nikaya",
+            "ref": "SN 56.11"
+          },
+          {
+            "work": "vinaya-pali",
+            "ref": "Mahavagga 1"
+          }
+        ]
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "by": "land",
+        "summary": "At Uruvela he wins over three brothers named Kassapa and their fire-worshipping followers. The Fire Sermon follows at nearby Gaya.",
+        "sources": [
+          {
+            "work": "vinaya-pali",
+            "ref": "Mahavagga 1"
+          }
+        ]
+      },
+      {
+        "place": "rajagriha",
+        "certainty": "known",
+        "by": "land",
+        "summary": "King Bimbisara gives him the Bamboo Grove.",
+        "event": "bamboo-grove",
+        "sources": [
+          {
+            "work": "vinaya-pali",
+            "ref": "Mahavagga 1"
+          }
+        ]
+      },
+      {
+        "place": "kapilavastu",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "He visits his family, and his son Rahula becomes a novice.",
+        "event": "buddha-returns-home",
+        "sources": [
+          {
+            "work": "vinaya-pali",
+            "ref": "Mahavagga 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "buddha-years-of-teaching",
+    "title": "Forty-five years on the road",
+    "summary": "The Buddha walks from town to town across the Ganges plain, stopping for each rainy season. These are the places named most often.",
+    "people": [
+      "gautama-buddha"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -588,
+      "end": -401
+    },
+    "sequence": 30,
+    "traditions": [
+      "buddhism"
+    ],
+    "stops": [
+      {
+        "place": "shravasti",
+        "certainty": "known",
+        "summary": "He is given the Jetavana monastery and gives more recorded talks here than anywhere else.",
+        "event": "jetavana-monastery",
+        "sources": [
+          {
+            "work": "vinaya-pali",
+            "ref": "Cullavagga 6"
+          }
+        ]
+      },
+      {
+        "place": "vaishali",
+        "certainty": "known",
+        "summary": "He agrees to ordain women.",
+        "event": "order-of-nuns",
+        "sources": [
+          {
+            "work": "vinaya-pali",
+            "ref": "Cullavagga 10"
+          }
+        ]
+      },
+      {
+        "place": "kosambi",
+        "certainty": "known",
+        "summary": "The monks quarrel over a small rule. When they will not listen, he leaves them and lives alone in the forest.",
+        "sources": [
+          {
+            "work": "vinaya-pali",
+            "ref": "Mahavagga 10"
+          }
+        ]
+      },
+      {
+        "place": "rajagriha",
+        "certainty": "known",
+        "summary": "Devadatta tries to take over the order and to kill him.",
+        "event": "devadatta-schism",
+        "sources": [
+          {
+            "work": "vinaya-pali",
+            "ref": "Cullavagga 7"
+          }
+        ]
+      }
+    ],
+    "note": "The texts give no firm order, so the line between these stops is only one possible order."
+  },
+  {
+    "id": "buddha-last-journey",
+    "title": "The Buddha's last journey",
+    "summary": "In his last year, old and ill, the Buddha walks north with Ananda from Rajagriha to Kushinagar.",
+    "people": [
+      "gautama-buddha"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -545,
+      "end": -400
+    },
+    "sequence": 40,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "death-of-the-buddha",
+    "stops": [
+      {
+        "place": "rajagriha",
+        "certainty": "known",
+        "summary": "He talks on Vulture Peak about what keeps a community strong.",
+        "sources": [
+          {
+            "work": "digha-nikaya",
+            "ref": "DN 16"
+          }
+        ]
+      },
+      {
+        "place": "nalanda",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He stays in a mango grove.",
+        "sources": [
+          {
+            "work": "digha-nikaya",
+            "ref": "DN 16"
+          }
+        ]
+      },
+      {
+        "place": "pataliputra",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He crosses the Ganges at the village of Pataligama and foretells that it will be a great city.",
+        "sources": [
+          {
+            "work": "digha-nikaya",
+            "ref": "DN 16"
+          }
+        ]
+      },
+      {
+        "place": "vaishali",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The courtesan Ambapali gives him a meal and her park. He falls ill nearby and tells his monks to be their own lamps.",
+        "sources": [
+          {
+            "work": "digha-nikaya",
+            "ref": "DN 16"
+          }
+        ]
+      },
+      {
+        "place": "pava",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "The smith Cunda gives him his last meal, and he becomes very ill.",
+        "sources": [
+          {
+            "work": "digha-nikaya",
+            "ref": "DN 16"
+          }
+        ]
+      },
+      {
+        "place": "kushinagar",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He lies down between two sal trees and dies.",
+        "event": "death-of-the-buddha",
+        "sources": [
+          {
+            "work": "digha-nikaya",
+            "ref": "DN 16"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "buddha-in-sri-lanka",
+    "title": "The Buddha's visits to Sri Lanka",
+    "summary": "The chronicles of Sri Lanka say that the Buddha came to the island three times through the air to prepare it for his teaching.",
+    "people": [
+      "gautama-buddha"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -588,
+      "end": -437
+    },
+    "sequence": 50,
+    "traditions": [
+      "buddhism"
+    ],
+    "stops": [
+      {
+        "place": "mahiyangana",
+        "certainty": "known",
+        "summary": "On his first visit he drives the yakkhas, or demons, from the island.",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "nagadipa",
+        "certainty": "traditional",
+        "summary": "On his second he makes peace between two naga kings who are fighting over a throne.",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "kelaniya",
+        "certainty": "known",
+        "summary": "On his third he is the guest of a naga king.",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "adams-peak",
+        "certainty": "known",
+        "summary": "He leaves his footprint on the mountain.",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapter 1"
+          }
+        ]
+      }
+    ],
+    "note": "First told about 700 years or more after his time. Historians do not think that he left north India."
+  },
+  {
+    "id": "mahapajapati-to-vaishali",
+    "title": "Mahapajapati walks to Vaishali",
+    "summary": "Refused ordination at home, Mahapajapati cuts off her hair, puts on yellow robes and follows the Buddha on foot with many Shakya women.",
+    "people": [
+      "mahapajapati"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -585,
+      "end": -420
+    },
+    "sequence": 60,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "order-of-nuns",
+    "stops": [
+      {
+        "place": "kapilavastu",
+        "certainty": "traditional",
+        "summary": "She asks three times and is refused.",
+        "sources": [
+          {
+            "work": "vinaya-pali",
+            "ref": "Cullavagga 10"
+          }
+        ]
+      },
+      {
+        "place": "vaishali",
+        "certainty": "known",
+        "by": "land",
+        "summary": "She stands at the gate with swollen feet, covered in dust. Ananda speaks for her, and she is ordained.",
+        "event": "order-of-nuns",
+        "sources": [
+          {
+            "work": "vinaya-pali",
+            "ref": "Cullavagga 10"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ashoka-pilgrimages",
+    "title": "Ashoka's own record of his pilgrimages",
+    "summary": "Ashoka gives up hunting trips for tours of dharma and records two holy places that he visited.",
+    "people": [
+      "ashoka"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -260,
+      "end": -248
+    },
+    "sequence": 70,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "ashoka-at-lumbini",
+    "stops": [
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -260,
+          "end": -257
+        },
+        "summary": "Ten years after his crowning he goes to the place of the awakening.",
+        "sources": [
+          {
+            "work": "ashoka-edicts",
+            "ref": "Major Rock Edict 8"
+          }
+        ]
+      },
+      {
+        "place": "lumbini",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -250,
+          "end": -248
+        },
+        "summary": "Ten years later he worships at the birthplace and sets up a pillar.",
+        "event": "ashoka-at-lumbini",
+        "sources": [
+          {
+            "work": "ashoka-edicts",
+            "ref": "Rummindei Pillar"
+          }
+        ]
+      }
+    ],
+    "note": "He dates the visits by years since his crowning, the tenth and the twentieth."
+  },
+  {
+    "id": "ashoka-with-upagupta",
+    "title": "Ashoka's tour with Upagupta",
+    "summary": "In legend, the monk Upagupta leads Ashoka to the scenes of the Buddha's life, and he gives gold at each.",
+    "people": [
+      "ashoka"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -260,
+      "end": -232
+    },
+    "sequence": 80,
+    "traditions": [
+      "buddhism"
+    ],
+    "stops": [
+      {
+        "place": "pataliputra",
+        "certainty": "known",
+        "summary": "Upagupta comes to the capital by boat.",
+        "sources": [
+          {
+            "work": "ashokavadana",
+            "ref": "Story of the pilgrimage"
+          }
+        ]
+      },
+      {
+        "place": "lumbini",
+        "certainty": "known",
+        "summary": "He shows the king the tree under which the Buddha was born.",
+        "sources": [
+          {
+            "work": "ashokavadana",
+            "ref": "Story of the pilgrimage"
+          }
+        ]
+      },
+      {
+        "place": "kapilavastu",
+        "certainty": "traditional",
+        "summary": "They visit the Buddha's childhood home.",
+        "sources": [
+          {
+            "work": "ashokavadana",
+            "ref": "Story of the pilgrimage"
+          }
+        ]
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "summary": "Ashoka gives a hundred thousand gold pieces at the Bodhi tree.",
+        "sources": [
+          {
+            "work": "ashokavadana",
+            "ref": "Story of the pilgrimage"
+          }
+        ]
+      },
+      {
+        "place": "sarnath",
+        "certainty": "known",
+        "summary": "They visit the place of the first sermon.",
+        "sources": [
+          {
+            "work": "ashokavadana",
+            "ref": "Story of the pilgrimage"
+          }
+        ]
+      },
+      {
+        "place": "kushinagar",
+        "certainty": "known",
+        "summary": "Ashoka faints with grief at the place of the Buddha's death.",
+        "sources": [
+          {
+            "work": "ashokavadana",
+            "ref": "Story of the pilgrimage"
+          }
+        ]
+      }
+    ],
+    "note": "From the Legend of Ashoka, put together some four centuries later."
+  },
+  {
+    "id": "mahinda-to-sri-lanka",
+    "title": "Mahinda goes to Sri Lanka",
+    "summary": "Mahinda is sent from the Mauryan capital, stays with his mother, and arrives in Sri Lanka on the full moon of June.",
+    "people": [
+      "mahinda"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -252,
+      "end": -247
+    },
+    "sequence": 90,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "mahinda-in-sri-lanka",
+    "stops": [
+      {
+        "place": "pataliputra",
+        "certainty": "known",
+        "summary": "He is ordained at 20 and sent out after the third council.",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapters 5 and 13"
+          }
+        ]
+      },
+      {
+        "place": "vidisha",
+        "certainty": "known",
+        "summary": "He visits his mother at Vedisa, near Sanchi.",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapter 13"
+          }
+        ]
+      },
+      {
+        "place": "mihintale",
+        "certainty": "known",
+        "summary": "He calls to the king, who is hunting deer, and tests him with a riddle about a mango tree.",
+        "event": "mahinda-in-sri-lanka",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapters 13–14"
+          }
+        ]
+      },
+      {
+        "place": "anuradhapura",
+        "certainty": "known",
+        "summary": "The king gives him a royal park, which becomes the Great Monastery.",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapters 14–15"
+          }
+        ]
+      }
+    ],
+    "note": "The chronicles date from the 4th and 5th centuries AD. They say that he flew."
+  },
+  {
+    "id": "sanghamitta-brings-the-bodhi-tree",
+    "title": "Sanghamitta brings the Bodhi tree",
+    "summary": "Sanghamitta sails to Sri Lanka with eleven nuns and a branch of the Bodhi tree in a golden vase.",
+    "people": [
+      "sanghamitta"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -249,
+      "end": -236
+    },
+    "sequence": 100,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "bodhi-tree-in-sri-lanka",
+    "stops": [
+      {
+        "place": "pataliputra",
+        "certainty": "known",
+        "summary": "Ashoka sees her off with the branch, which goes down the Ganges by ship.",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapters 18–19"
+          }
+        ]
+      },
+      {
+        "place": "tamralipti",
+        "certainty": "known",
+        "summary": "Ashoka wades into the water up to his neck to lift the tree on board.",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapter 19"
+          }
+        ]
+      },
+      {
+        "place": "jambukola",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "King Devanampiya Tissa walks into the sea to receive it.",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapter 19"
+          }
+        ]
+      },
+      {
+        "place": "anuradhapura",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The tree is planted, and she founds the order of nuns.",
+        "event": "bodhi-tree-in-sri-lanka",
+        "sources": [
+          {
+            "work": "mahavamsa",
+            "ref": "Chapter 19"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "buddhaghosa-to-sri-lanka",
+    "title": "Buddhaghosa goes to Sri Lanka",
+    "summary": "Told that the old commentaries survive only in Sri Lanka, Buddhaghosa goes there to translate them.",
+    "people": [
+      "buddhaghosa"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 400,
+      "end": 450
+    },
+    "sequence": 14000,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "buddhaghosa",
+    "stops": [
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "summary": "He is born into a Brahmin family near the Bodhi tree and becomes a monk after losing a debate.",
+        "sources": [
+          {
+            "work": "culavamsa",
+            "ref": "Chapter 37"
+          }
+        ]
+      },
+      {
+        "place": "anuradhapura",
+        "certainty": "known",
+        "summary": "The monks test him with two verses. He answers with the Path of Purification.",
+        "event": "buddhaghosa",
+        "sources": [
+          {
+            "work": "culavamsa",
+            "ref": "Chapter 37"
+          }
+        ]
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "summary": "His work done, he goes home to worship the Bodhi tree.",
+        "sources": [
+          {
+            "work": "culavamsa",
+            "ref": "Chapter 37"
+          }
+        ]
+      }
+    ],
+    "note": "This account dates from about the 13th century. His own works confirm only that he worked at Anuradhapura."
+  },
+  {
+    "id": "upali-to-kandy",
+    "title": "Upali sails to Sri Lanka",
+    "summary": "A mission from Kandy, carried by the Dutch, brings Upali and other Siamese monks back with it.",
+    "people": [
+      "upali-of-siam"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1752,
+      "end": 1753
+    },
+    "sequence": 27520,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "siyam-nikaya",
+    "stops": [
+      {
+        "place": "ayutthaya",
+        "certainty": "known",
+        "summary": "King Borommakot of Siam sends a group of monks.",
+        "sources": [
+          {
+            "work": "culavamsa",
+            "ref": "Chapter 100"
+          }
+        ]
+      },
+      {
+        "place": "trincomalee",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1753,
+          "end": 1753
+        },
+        "summary": "They land on the east coast.",
+        "sources": [
+          {
+            "work": "siamese-embassy",
+            "ref": "Account of the voyage"
+          }
+        ]
+      },
+      {
+        "place": "kandy",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1753,
+          "end": 1753
+        },
+        "summary": "He ordains Saranankara and other novices, and the Siyam Nikaya begins.",
+        "event": "siyam-nikaya",
+        "sources": [
+          {
+            "work": "culavamsa",
+            "ref": "Chapter 100"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hyecho-to-india",
+    "title": "Hyecho's journey through India",
+    "summary": "The young Korean monk Hyecho goes to India by sea and comes back by land through Central Asia.",
+    "people": [
+      "hyecho"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 723,
+      "end": 727
+    },
+    "sequence": 17230,
+    "traditions": [
+      "buddhism"
+    ],
+    "stops": [
+      {
+        "place": "guangzhou",
+        "certainty": "approximate",
+        "summary": "He probably leaves from the south coast of China.",
+        "assumed": true
+      },
+      {
+        "place": "kushinagar",
+        "certainty": "known",
+        "summary": "He finds the place of the Buddha's death lonely and overgrown.",
+        "sources": [
+          {
+            "work": "hyecho-memoir",
+            "ref": "India section"
+          }
+        ]
+      },
+      {
+        "place": "sarnath",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He sees Ashoka's lion pillar.",
+        "sources": [
+          {
+            "work": "hyecho-memoir",
+            "ref": "India section"
+          }
+        ]
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He writes a poem of joy at reaching the Mahabodhi temple.",
+        "sources": [
+          {
+            "work": "hyecho-memoir",
+            "ref": "India section"
+          }
+        ]
+      },
+      {
+        "place": "kannauj",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He describes the king of central India and his elephants.",
+        "sources": [
+          {
+            "work": "hyecho-memoir",
+            "ref": "India section"
+          }
+        ]
+      },
+      {
+        "place": "kashmir",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He finds many monasteries under a Buddhist king.",
+        "sources": [
+          {
+            "work": "hyecho-memoir",
+            "ref": "North India section"
+          }
+        ]
+      },
+      {
+        "place": "peshawar",
+        "certainty": "known",
+        "by": "land",
+        "summary": "In Gandhara he finds Turkic rulers who honour the Buddha.",
+        "sources": [
+          {
+            "work": "hyecho-memoir",
+            "ref": "Gandhara section"
+          }
+        ]
+      },
+      {
+        "place": "bamiyan",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He finds an independent Buddhist kingdom.",
+        "sources": [
+          {
+            "work": "hyecho-memoir",
+            "ref": "Central Asia section"
+          }
+        ]
+      },
+      {
+        "place": "kashgar",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He crosses the Pamirs in snow.",
+        "sources": [
+          {
+            "work": "hyecho-memoir",
+            "ref": "Central Asia section"
+          }
+        ]
+      },
+      {
+        "place": "kucha",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 727,
+          "end": 727
+        },
+        "summary": "He reaches the Chinese garrison late in 727.",
+        "sources": [
+          {
+            "work": "hyecho-memoir",
+            "ref": "Closing section"
+          }
+        ]
+      }
+    ],
+    "note": "Only part of his record survives, and its beginning is lost. He also describes Persia and Arab lands, but may not have gone there."
+  },
+  {
+    "id": "uisang-to-china",
+    "title": "Uisang studies in China",
+    "summary": "Uisang goes on alone after his friend Wonhyo turns back. A decade later he brings home the Huayan teaching.",
+    "people": [
+      "uisang"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 661,
+      "end": 676
+    },
+    "sequence": 16610,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "wonhyo",
+    "stops": [
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 661,
+          "end": 661
+        },
+        "summary": "He sets out from the Silla capital.",
+        "sources": [
+          {
+            "work": "samguk-yusa",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "changan",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": 662,
+          "end": 670
+        },
+        "summary": "He studies on Mount Zhongnan, south of the capital, under the Huayan master Zhiyan.",
+        "sources": [
+          {
+            "work": "samguk-yusa",
+            "ref": "Book 4"
+          },
+          {
+            "work": "song-gaoseng-zhuan",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 670,
+          "end": 671
+        },
+        "summary": "He is said to hurry home to warn of a Tang attack.",
+        "sources": [
+          {
+            "work": "samguk-yusa",
+            "ref": "Books 2 and 4"
+          }
+        ]
+      },
+      {
+        "place": "buseoksa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 676,
+          "end": 676
+        },
+        "summary": "He founds the \"Temple of the Floating Rock\".",
+        "sources": [
+          {
+            "work": "samguk-yusa",
+            "ref": "Book 4"
+          }
+        ]
+      }
+    ],
+    "note": "Sources disagree on where he landed in China, and give 670 or 671 for his return."
+  },
+  {
+    "id": "saicho-to-china",
+    "title": "Saicho studies in China",
+    "summary": "Sent by the emperor, Saicho spends about eight months in China copying texts and receiving teachings.",
+    "people": [
+      "saicho"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 804,
+      "end": 805
+    },
+    "sequence": 18040,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "tendai-saicho",
+    "stops": [
+      {
+        "place": "dazaifu",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 804,
+          "end": 804
+        },
+        "summary": "The embassy's ships leave Kyushu.",
+        "sources": [
+          {
+            "work": "eizan-daishiden",
+            "ref": "Voyage to China"
+          }
+        ]
+      },
+      {
+        "place": "ningbo",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 804,
+          "end": 804
+        },
+        "summary": "He lands at Mingzhou, ill after a rough crossing.",
+        "sources": [
+          {
+            "work": "eizan-daishiden",
+            "ref": "Voyage to China"
+          }
+        ]
+      },
+      {
+        "place": "mount-tiantai",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 804,
+          "end": 805
+        },
+        "summary": "He studies the Lotus teaching and receives the bodhisattva precepts.",
+        "sources": [
+          {
+            "work": "eizan-daishiden",
+            "ref": "Voyage to China"
+          }
+        ]
+      },
+      {
+        "place": "shaoxing",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 805,
+          "end": 805
+        },
+        "summary": "He receives an esoteric initiation at Yuezhou.",
+        "sources": [
+          {
+            "work": "eizan-daishiden",
+            "ref": "Voyage to China"
+          }
+        ]
+      },
+      {
+        "place": "mount-hiei",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 805,
+          "end": 805
+        },
+        "summary": "Home again, he wins official places for Tendai monks.",
+        "event": "tendai-saicho",
+        "sources": [
+          {
+            "work": "eizan-daishiden",
+            "ref": "Return to Japan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kukai-to-china",
+    "title": "Kukai studies in Chang'an",
+    "summary": "Kukai sails in the same embassy as Saicho, on another ship. In Chang'an he becomes heir to the esoteric master Huiguo.",
+    "people": [
+      "kukai"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 804,
+      "end": 806
+    },
+    "sequence": 18040,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "shingon-kukai",
+    "stops": [
+      {
+        "place": "dazaifu",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 804,
+          "end": 804
+        },
+        "summary": "He leaves Kyushu as an unknown monk.",
+        "sources": [
+          {
+            "work": "shoku-nihon-koki",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "fuzhou",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 804,
+          "end": 804
+        },
+        "summary": "His ship is blown far south. The governor lets it land after reading a letter by Kukai.",
+        "sources": [
+          {
+            "work": "seireishu",
+            "ref": "Letter to the governor of Fuzhou"
+          }
+        ]
+      },
+      {
+        "place": "changan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 804,
+          "end": 806
+        },
+        "summary": "Huiguo passes on all his teaching in a few months, then dies.",
+        "sources": [
+          {
+            "work": "goshorai-mokuroku",
+            "ref": "Report to the emperor"
+          }
+        ]
+      },
+      {
+        "place": "dazaifu",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 806,
+          "end": 806
+        },
+        "summary": "He lands with texts, mandalas and ritual objects and sends the court a list.",
+        "sources": [
+          {
+            "work": "goshorai-mokuroku",
+            "ref": "Report to the emperor"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kukai-to-mount-koya",
+    "title": "Kukai in Kyoto and on Mount Koya",
+    "summary": "Kukai wins the favour of the court and founds a mountain centre for Shingon.",
+    "people": [
+      "kukai"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 809,
+      "end": 835
+    },
+    "sequence": 18090,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "shingon-kukai",
+    "stops": [
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 809,
+          "end": 823
+        },
+        "summary": "He lives at Takao-san temple and in 823 is given To-ji.",
+        "sources": [
+          {
+            "work": "seireishu",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "mount-koya",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 816,
+          "end": 835
+        },
+        "summary": "The emperor grants him the mountain in 816. He dies there in 835.",
+        "event": "shingon-kukai",
+        "sources": [
+          {
+            "work": "seireishu",
+            "ref": "Request for Mount Koya"
+          },
+          {
+            "work": "shoku-nihon-koki",
+            "ref": "Book 4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ennin-to-china",
+    "title": "Ennin's nine years in China",
+    "summary": "Ennin joins the last Japanese embassy to the Tang and stays on without permission to find teachers. His diary is one of the best records of daily life in Tang China.",
+    "people": [
+      "ennin"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 838,
+      "end": 847
+    },
+    "sequence": 18380,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "huichang-persecution",
+    "stops": [
+      {
+        "place": "dazaifu",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 838,
+          "end": 838
+        },
+        "summary": "He sails from Hakata.",
+        "sources": [
+          {
+            "work": "ennin-diary",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "yangzhou",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 838,
+          "end": 839
+        },
+        "summary": "He is refused leave to go to Mount Tiantai.",
+        "sources": [
+          {
+            "work": "ennin-diary",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "chishan",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 839,
+          "end": 840
+        },
+        "summary": "He slips away from the embassy and winters at a Korean monastery on the Shandong coast.",
+        "sources": [
+          {
+            "work": "ennin-diary",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "mount-wutai",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 840,
+          "end": 840
+        },
+        "summary": "He sees strange lights on the holy mountain of Manjushri.",
+        "sources": [
+          {
+            "work": "ennin-diary",
+            "ref": "Books 2 and 3"
+          }
+        ]
+      },
+      {
+        "place": "changan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 840,
+          "end": 845
+        },
+        "summary": "He studies esoteric Buddhism, then watches the persecution close in. He is expelled in lay clothes.",
+        "event": "huichang-persecution",
+        "sources": [
+          {
+            "work": "ennin-diary",
+            "ref": "Books 3 and 4"
+          }
+        ]
+      },
+      {
+        "place": "chishan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 845,
+          "end": 847
+        },
+        "summary": "He finds the monastery destroyed and waits for a ship.",
+        "sources": [
+          {
+            "work": "ennin-diary",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "dazaifu",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 847,
+          "end": 847
+        },
+        "summary": "He comes home and later leads the Tendai school.",
+        "sources": [
+          {
+            "work": "ennin-diary",
+            "ref": "Book 4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eisai-second-voyage",
+    "title": "Eisai brings Zen from China",
+    "summary": "On his second visit to China, Eisai hopes to go on to India. Refused, he studies Zen instead.",
+    "people": [
+      "eisai"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1187,
+      "end": 1202
+    },
+    "sequence": 21870,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "eisai-zen",
+    "stops": [
+      {
+        "place": "hakata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1187,
+          "end": 1187
+        },
+        "summary": "He sails for China.",
+        "sources": [
+          {
+            "work": "genko-shakusho",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "hangzhou",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1187,
+          "end": 1187
+        },
+        "summary": "Officials will not let him travel west to India.",
+        "sources": [
+          {
+            "work": "kozen-gokokuron",
+            "ref": "Section 5"
+          },
+          {
+            "work": "genko-shakusho",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "mount-tiantai",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1187,
+          "end": 1189
+        },
+        "summary": "He studies under the Linji master Xu'an Huaichang.",
+        "sources": [
+          {
+            "work": "kozen-gokokuron",
+            "ref": "Section 5"
+          }
+        ]
+      },
+      {
+        "place": "tiantong",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1189,
+          "end": 1191
+        },
+        "summary": "He follows his teacher here and receives his seal.",
+        "sources": [
+          {
+            "work": "kozen-gokokuron",
+            "ref": "Section 5"
+          }
+        ]
+      },
+      {
+        "place": "hirado",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1191,
+          "end": 1191
+        },
+        "summary": "He lands in Japan and leads what is said to be its first Zen practice.",
+        "sources": [
+          {
+            "work": "genko-shakusho",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "hakata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1195,
+          "end": 1195
+        },
+        "summary": "He founds Shofuku-ji.",
+        "event": "eisai-zen",
+        "sources": [
+          {
+            "work": "genko-shakusho",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "kamakura",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1199,
+          "end": 1200
+        },
+        "summary": "The shogun's family supports him.",
+        "sources": [
+          {
+            "work": "azuma-kagami",
+            "ref": "Years 1199–1200"
+          }
+        ]
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1202,
+          "end": 1202
+        },
+        "summary": "He becomes the first abbot of Kennin-ji.",
+        "event": "eisai-zen",
+        "sources": [
+          {
+            "work": "genko-shakusho",
+            "ref": "Book 2"
+          }
+        ]
+      }
+    ],
+    "note": "He had made a first visit, of about six months, in 1168."
+  },
+  {
+    "id": "shinran-exile",
+    "title": "Shinran's exile and return",
+    "summary": "Shinran spends five years in exile and twenty more among the farmers of the east before going home.",
+    "people": [
+      "shinran"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1207,
+      "end": 1263
+    },
+    "sequence": 22070,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "shinran",
+    "stops": [
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1207,
+          "end": 1207
+        },
+        "summary": "He is stripped of his monk's name and banished.",
+        "sources": [
+          {
+            "work": "godensho",
+            "ref": "Exile"
+          }
+        ]
+      },
+      {
+        "place": "joetsu",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1207,
+          "end": 1214
+        },
+        "summary": "He lives in Echigo, on the snowy north coast, with his wife Eshinni.",
+        "event": "shinran",
+        "sources": [
+          {
+            "work": "godensho",
+            "ref": "Exile"
+          }
+        ]
+      },
+      {
+        "place": "inada",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1214,
+          "end": 1235
+        },
+        "summary": "He gathers followers in the Kanto and works on his main book.",
+        "event": "shinran",
+        "sources": [
+          {
+            "work": "godensho",
+            "ref": "Inada"
+          }
+        ]
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1234,
+          "end": 1263
+        },
+        "summary": "He writes until he dies at about 90.",
+        "sources": [
+          {
+            "work": "godensho",
+            "ref": "Return to Kyoto"
+          }
+        ]
+      }
+    ],
+    "note": "The dates between 1214 and his return to Kyoto are approximate."
+  },
+  {
+    "id": "dogen-to-china",
+    "title": "Dogen finds his teacher in China",
+    "summary": "Asking why people must practise if they are Buddhas already, Dogen goes to China for an answer.",
+    "people": [
+      "dogen"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1223,
+      "end": 1227
+    },
+    "sequence": 22230,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "dogen-soto-zen",
+    "stops": [
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1223,
+          "end": 1223
+        },
+        "summary": "He leaves Kennin-ji with his teacher Myozen.",
+        "sources": [
+          {
+            "work": "sanso-gyogoki",
+            "ref": "Life of Dogen"
+          }
+        ]
+      },
+      {
+        "place": "ningbo",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1223,
+          "end": 1223
+        },
+        "summary": "Still on board ship, he meets an old monastery cook who teaches him that work is practice.",
+        "sources": [
+          {
+            "work": "tenzo-kyokun",
+            "ref": "Story of the old cook"
+          }
+        ]
+      },
+      {
+        "place": "tiantong",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1225,
+          "end": 1227
+        },
+        "summary": "Under the master Rujing, he \"drops off body and mind\".",
+        "sources": [
+          {
+            "work": "hokyoki",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "kumamoto",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1227,
+          "end": 1227
+        },
+        "summary": "He lands at Kawajiri.",
+        "sources": [
+          {
+            "work": "sanso-gyogoki",
+            "ref": "Life of Dogen"
+          }
+        ]
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1227,
+          "end": 1227
+        },
+        "summary": "He returns to Kennin-ji and writes instructions for sitting meditation.",
+        "event": "dogen-soto-zen",
+        "sources": [
+          {
+            "work": "sanso-gyogoki",
+            "ref": "Life of Dogen"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dogen-to-eiheiji",
+    "title": "Dogen moves to the mountains",
+    "summary": "Under pressure in the capital, Dogen leaves for the mountains of Echizen.",
+    "people": [
+      "dogen"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1233,
+      "end": 1253
+    },
+    "sequence": 22330,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "dogen-soto-zen",
+    "stops": [
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1233,
+          "end": 1243
+        },
+        "summary": "He teaches at Kosho-ji, just south of the city.",
+        "sources": [
+          {
+            "work": "sanso-gyogoki",
+            "ref": "Life of Dogen"
+          }
+        ]
+      },
+      {
+        "place": "eiheiji",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1243,
+          "end": 1253
+        },
+        "summary": "He founds his monastery in 1244.",
+        "event": "dogen-soto-zen",
+        "sources": [
+          {
+            "work": "sanso-gyogoki",
+            "ref": "Life of Dogen"
+          }
+        ]
+      },
+      {
+        "place": "kamakura",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1247,
+          "end": 1248
+        },
+        "summary": "He visits the regent for some months, then goes back to Eihei-ji.",
+        "sources": [
+          {
+            "work": "eihei-koroku",
+            "ref": "Volume 3"
+          }
+        ]
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1253,
+          "end": 1253
+        },
+        "summary": "He goes to the city for treatment and dies there.",
+        "sources": [
+          {
+            "work": "sanso-gyogoki",
+            "ref": "Life of Dogen"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nichiren-exiles",
+    "title": "Nichiren's exiles",
+    "summary": "Nichiren's attacks on other schools and on the government bring him two exiles and, by his own account, a narrow escape from execution.",
+    "people": [
+      "nichiren"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1253,
+      "end": 1282
+    },
+    "sequence": 22530,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "nichiren",
+    "stops": [
+      {
+        "place": "kiyosumi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1253,
+          "end": 1253
+        },
+        "summary": "He first chants the title of the Lotus Sutra in public.",
+        "event": "nichiren",
+        "sources": [
+          {
+            "work": "nichiren-writings",
+            "ref": "Letters on his early life"
+          }
+        ]
+      },
+      {
+        "place": "kamakura",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1254,
+          "end": 1261
+        },
+        "summary": "He preaches in the streets and presents his warning to the former regent in 1260.",
+        "event": "nichiren",
+        "sources": [
+          {
+            "work": "rissho-ankokuron",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "ito",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1261,
+          "end": 1263
+        },
+        "summary": "He is exiled to the Izu peninsula.",
+        "sources": [
+          {
+            "work": "nichiren-writings",
+            "ref": "Letters from Izu"
+          }
+        ]
+      },
+      {
+        "place": "kamakura",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1263,
+          "end": 1271
+        },
+        "summary": "He is arrested and led out to be beheaded at Tatsunokuchi, but is spared.",
+        "sources": [
+          {
+            "work": "nichiren-writings",
+            "ref": "Letter on the events of 1271"
+          }
+        ]
+      },
+      {
+        "place": "sado",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1271,
+          "end": 1274
+        },
+        "summary": "Exiled to a cold island, he writes some of his main works.",
+        "sources": [
+          {
+            "work": "nichiren-writings",
+            "ref": "The Opening of the Eyes"
+          }
+        ]
+      },
+      {
+        "place": "minobu",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1274,
+          "end": 1282
+        },
+        "summary": "Pardoned but still not heeded, he retires to the mountains.",
+        "sources": [
+          {
+            "work": "nichiren-writings",
+            "ref": "Letters from Minobu"
+          }
+        ]
+      },
+      {
+        "place": "ikegami",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1282,
+          "end": 1282
+        },
+        "summary": "Ill and on his way to hot springs, he dies here.",
+        "sources": [
+          {
+            "work": "nichiren-writings",
+            "ref": "Last letter, 1282"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ingen-to-japan",
+    "title": "Ingen sails to Japan",
+    "summary": "As the Ming dynasty falls, the abbot of Mount Huangbo accepts an invitation from the Chinese of Nagasaki. He means to stay three years and never goes home.",
+    "people": [
+      "ingen"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1654,
+      "end": 1661
+    },
+    "sequence": 26540,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "obaku-zen",
+    "stops": [
+      {
+        "place": "huangbo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1654,
+          "end": 1654
+        },
+        "summary": "He leaves his monastery in Fujian.",
+        "sources": [
+          {
+            "work": "ingen-chronicle",
+            "ref": "Year 1654"
+          }
+        ]
+      },
+      {
+        "place": "nagasaki",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1654,
+          "end": 1655
+        },
+        "summary": "He arrives with about 30 monks and craftsmen.",
+        "sources": [
+          {
+            "work": "ingen-chronicle",
+            "ref": "Years 1654–1655"
+          }
+        ]
+      },
+      {
+        "place": "edo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1658,
+          "end": 1658
+        },
+        "summary": "He is received by the shogun Tokugawa Ietsuna.",
+        "sources": [
+          {
+            "work": "ingen-chronicle",
+            "ref": "Year 1658"
+          }
+        ]
+      },
+      {
+        "place": "uji",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1661,
+          "end": 1661
+        },
+        "summary": "He founds Manpuku-ji, named after his old monastery.",
+        "event": "obaku-zen",
+        "sources": [
+          {
+            "work": "ingen-chronicle",
+            "ref": "Year 1661"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shantarakshita-to-tibet",
+    "title": "Shantarakshita comes to Tibet",
+    "summary": "Shantarakshita is invited to Tibet, sent away when disasters are blamed on him, and invited back.",
+    "people": [
+      "shantarakshita"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 763,
+      "end": 788
+    },
+    "sequence": 17630,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "samye-monastery",
+    "stops": [
+      {
+        "place": "nalanda",
+        "certainty": "traditional",
+        "summary": "He is a scholar of the great monastery.",
+        "sources": [
+          {
+            "work": "buton-history",
+            "ref": "Part 2"
+          }
+        ]
+      },
+      {
+        "place": "kathmandu",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "A Tibetan minister meets him in Nepal.",
+        "sources": [
+          {
+            "work": "testament-of-ba",
+            "ref": "Invitation of Shantarakshita"
+          }
+        ]
+      },
+      {
+        "place": "lhasa",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He teaches the king for some months. Storm and sickness follow, and he goes back to Nepal.",
+        "sources": [
+          {
+            "work": "testament-of-ba",
+            "ref": "Invitation of Shantarakshita"
+          }
+        ]
+      },
+      {
+        "place": "samye",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Back in Tibet, he plans the monastery and ordains the first monks.",
+        "event": "samye-monastery",
+        "sources": [
+          {
+            "work": "testament-of-ba",
+            "ref": "Account of the founding of Samye"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "padmasambhava-at-samye",
+    "title": "Padmasambhava at Samye",
+    "summary": "In the oldest account, Padmasambhava is a powerful master who comes to calm the spirits and leaves again soon after.",
+    "people": [
+      "padmasambhava"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 763,
+      "end": 779
+    },
+    "sequence": 17630,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "samye-monastery",
+    "stops": [
+      {
+        "place": "kathmandu",
+        "certainty": "approximate",
+        "summary": "He is called from the direction of Nepal.",
+        "sources": [
+          {
+            "work": "testament-of-ba",
+            "ref": "Invitation of Padmasambhava"
+          }
+        ]
+      },
+      {
+        "place": "samye",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He tames the local gods and helps to choose the ground. The king's ministers grow afraid of him.",
+        "event": "samye-monastery",
+        "sources": [
+          {
+            "work": "testament-of-ba",
+            "ref": "Account of the founding of Samye"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "padmasambhava-legend",
+    "title": "The legend of Guru Rinpoche",
+    "summary": "Later lives tell of a master born from a lotus who carries the teaching across the Himalayas.",
+    "people": [
+      "padmasambhava"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 740,
+      "end": 800
+    },
+    "sequence": 17400,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "samye-monastery",
+    "stops": [
+      {
+        "place": "swat",
+        "certainty": "traditional",
+        "summary": "He appears as a child of eight on a lotus in the lake of Oddiyana.",
+        "sources": [
+          {
+            "work": "zanglingma",
+            "ref": "Birth in Oddiyana"
+          }
+        ]
+      },
+      {
+        "place": "rewalsar",
+        "certainty": "traditional",
+        "summary": "A king tries to burn him with Princess Mandarava, and the pyre turns into a lake.",
+        "sources": [
+          {
+            "work": "padma-kathang",
+            "ref": "Story of Mandarava"
+          }
+        ]
+      },
+      {
+        "place": "pharping",
+        "certainty": "traditional",
+        "summary": "He meditates in a cave in Nepal.",
+        "sources": [
+          {
+            "work": "zanglingma",
+            "ref": "Practice at Yanglesho"
+          }
+        ]
+      },
+      {
+        "place": "samye",
+        "certainty": "known",
+        "summary": "He binds the spirits of Tibet by oath to protect the teaching.",
+        "event": "samye-monastery",
+        "sources": [
+          {
+            "work": "zanglingma",
+            "ref": "Founding of Samye"
+          }
+        ]
+      },
+      {
+        "place": "paro-taktsang",
+        "certainty": "traditional",
+        "summary": "He flies to Bhutan on the back of a tigress and meditates in the cave known as the Tiger's Nest.",
+        "sources": [
+          {
+            "work": "paro-taktsang-tradition",
+            "ref": "Local tradition"
+          }
+        ]
+      }
+    ],
+    "note": "These stories come from the 12th century on."
+  },
+  {
+    "id": "atisha-to-sumatra",
+    "title": "Atisha studies in Sumatra",
+    "summary": "Atisha sails for months to learn from Dharmakirti of Suvarnadvipa, the \"Golden Isle\", how to raise compassion for all beings.",
+    "people": [
+      "atisha"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1012,
+      "end": 1025
+    },
+    "sequence": 20120,
+    "traditions": [
+      "buddhism"
+    ],
+    "stops": [
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "summary": "He decides to seek the mind of awakening.",
+        "sources": [
+          {
+            "work": "atisha-biography",
+            "ref": "Voyage to Suvarnadvipa"
+          }
+        ]
+      },
+      {
+        "place": "palembang",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He studies for twelve years.",
+        "sources": [
+          {
+            "work": "atisha-biography",
+            "ref": "Voyage to Suvarnadvipa"
+          }
+        ]
+      },
+      {
+        "place": "vikramashila",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1025,
+          "end": 1025
+        },
+        "summary": "He returns and becomes one of the leading teachers there.",
+        "sources": [
+          {
+            "work": "atisha-biography",
+            "ref": "Return to India"
+          }
+        ]
+      }
+    ],
+    "note": "The exact place on Sumatra is not known."
+  },
+  {
+    "id": "atisha-to-tibet",
+    "title": "Atisha goes to Tibet",
+    "summary": "The kings of Guge spend a fortune in gold to bring Atisha to Tibet. He promises to return in three years and never does.",
+    "people": [
+      "atisha"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1040,
+      "end": 1054
+    },
+    "sequence": 20400,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "atisha-in-tibet",
+    "stops": [
+      {
+        "place": "vikramashila",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1040,
+          "end": 1040
+        },
+        "summary": "He leaves with the translator Nagtso.",
+        "sources": [
+          {
+            "work": "atisha-biography",
+            "ref": "Departure for Tibet"
+          },
+          {
+            "work": "blue-annals",
+            "ref": "Book 5"
+          }
+        ]
+      },
+      {
+        "place": "kathmandu",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1041,
+          "end": 1041
+        },
+        "summary": "He spends a year in Nepal.",
+        "sources": [
+          {
+            "work": "atisha-biography",
+            "ref": "Stay in Nepal"
+          }
+        ]
+      },
+      {
+        "place": "toling",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1042,
+          "end": 1045
+        },
+        "summary": "He writes the Lamp for the Path for the king of Guge.",
+        "event": "atisha-in-tibet",
+        "sources": [
+          {
+            "work": "blue-annals",
+            "ref": "Book 5"
+          },
+          {
+            "work": "bodhipathapradipa",
+            "ref": "Closing verses"
+          }
+        ]
+      },
+      {
+        "place": "samye",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1046,
+          "end": 1048
+        },
+        "summary": "He is amazed by the Sanskrit books in the library.",
+        "sources": [
+          {
+            "work": "blue-annals",
+            "ref": "Book 5"
+          }
+        ]
+      },
+      {
+        "place": "nyethang",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1050,
+          "end": 1054
+        },
+        "summary": "He teaches near Lhasa and dies here.",
+        "event": "atisha-in-tibet",
+        "sources": [
+          {
+            "work": "blue-annals",
+            "ref": "Book 5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tsongkhapa-life",
+    "title": "Tsongkhapa's road to Ganden",
+    "summary": "As a teenager, Tsongkhapa leaves the north-east for central Tibet and studies with masters of every school.",
+    "people": [
+      "tsongkhapa"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1372,
+      "end": 1419
+    },
+    "sequence": 23720,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "ganden-tsongkhapa",
+    "stops": [
+      {
+        "place": "kumbum",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1372,
+          "end": 1373
+        },
+        "summary": "He leaves home at about 16. Kumbum monastery is later built at his birthplace.",
+        "sources": [
+          {
+            "work": "tsongkhapa-biography",
+            "ref": "Early life"
+          }
+        ]
+      },
+      {
+        "place": "sakya",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1375,
+          "end": 1380
+        },
+        "summary": "He studies with the Sakya master Rendawa.",
+        "sources": [
+          {
+            "work": "tsongkhapa-biography",
+            "ref": "Years of study"
+          }
+        ]
+      },
+      {
+        "place": "reting",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1400,
+          "end": 1402
+        },
+        "summary": "He writes his Great Treatise on the Stages of the Path.",
+        "sources": [
+          {
+            "work": "tsongkhapa-works",
+            "ref": "Great Treatise on the Stages of the Path"
+          }
+        ]
+      },
+      {
+        "place": "lhasa",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1409,
+          "end": 1409
+        },
+        "summary": "He restores the Jokhang and holds the first Great Prayer Festival.",
+        "event": "ganden-tsongkhapa",
+        "sources": [
+          {
+            "work": "tsongkhapa-biography",
+            "ref": "Great Prayer Festival"
+          }
+        ]
+      },
+      {
+        "place": "ganden",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1409,
+          "end": 1419
+        },
+        "summary": "He founds his monastery and dies there in 1419.",
+        "event": "ganden-tsongkhapa",
+        "sources": [
+          {
+            "work": "tsongkhapa-biography",
+            "ref": "Founding of Ganden"
+          }
+        ]
+      }
+    ],
+    "note": "The dates of the middle stops are approximate."
+  },
+  {
+    "id": "zhabdrung-to-bhutan",
+    "title": "The Zhabdrung goes to Bhutan",
+    "summary": "A dream of a raven flying south leads Ngawang Namgyal out of Tibet, where his enemy rules.",
+    "people": [
+      "zhabdrung"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1616,
+      "end": 1637
+    },
+    "sequence": 26160,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "bhutan-founded",
+    "stops": [
+      {
+        "place": "ralung",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1616,
+          "end": 1616
+        },
+        "summary": "He leaves his family's monastery at about 23.",
+        "sources": [
+          {
+            "work": "bhutan-chronicles",
+            "ref": "Life of the Zhabdrung"
+          }
+        ]
+      },
+      {
+        "place": "cheri",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1619,
+          "end": 1620
+        },
+        "summary": "He founds his first monastery, at the head of the Thimphu valley.",
+        "sources": [
+          {
+            "work": "bhutan-chronicles",
+            "ref": "Life of the Zhabdrung"
+          }
+        ]
+      },
+      {
+        "place": "simtokha",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1629,
+          "end": 1629
+        },
+        "summary": "He builds his first dzong, part fortress and part monastery.",
+        "sources": [
+          {
+            "work": "bhutan-chronicles",
+            "ref": "Life of the Zhabdrung"
+          }
+        ]
+      },
+      {
+        "place": "punakha",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1637,
+          "end": 1637
+        },
+        "summary": "He builds the dzong that becomes the capital.",
+        "event": "bhutan-founded",
+        "sources": [
+          {
+            "work": "bhutan-chronicles",
+            "ref": "Life of the Zhabdrung"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dharmapala-to-bodh-gaya",
+    "title": "Dharmapala at Bodh Gaya",
+    "summary": "A pilgrimage turns into a lifelong campaign.",
+    "people": [
+      "dharmapala"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1891,
+      "end": 1892
+    },
+    "sequence": 28910,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "maha-bodhi-society",
+    "stops": [
+      {
+        "place": "sarnath",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1891,
+          "end": 1891
+        },
+        "summary": "He is saddened by the ruins of the deer park.",
+        "sources": [
+          {
+            "work": "dharmapala-diaries",
+            "ref": "January 1891"
+          }
+        ]
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1891,
+          "end": 1891
+        },
+        "summary": "He touches his forehead to the stone seat under the tree and vows to stay until monks come.",
+        "event": "maha-bodhi-society",
+        "sources": [
+          {
+            "work": "dharmapala-diaries",
+            "ref": "January 1891"
+          }
+        ]
+      },
+      {
+        "place": "colombo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1891,
+          "end": 1891
+        },
+        "summary": "He founds the Maha Bodhi Society.",
+        "event": "maha-bodhi-society",
+        "sources": [
+          {
+            "work": "maha-bodhi-journal",
+            "ref": "Volume 1 (1892)"
+          }
+        ]
+      },
+      {
+        "place": "kolkata",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1892,
+          "end": 1892
+        },
+        "summary": "He moves its office here and starts its journal.",
+        "sources": [
+          {
+            "work": "maha-bodhi-journal",
+            "ref": "Volume 1 (1892)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dharmapala-to-chicago",
+    "title": "Dharmapala goes round the world",
+    "summary": "Invited to Chicago to speak for the Buddhists of the south, Dharmapala goes home by the Pacific.",
+    "people": [
+      "dharmapala"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1893,
+      "end": 1894
+    },
+    "sequence": 28930,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "parliament-of-religions",
+    "stops": [
+      {
+        "place": "colombo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1893,
+          "end": 1893
+        },
+        "summary": "He sails west.",
+        "sources": [
+          {
+            "work": "dharmapala-diaries",
+            "ref": "1893"
+          }
+        ]
+      },
+      {
+        "place": "britain",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1893,
+          "end": 1893
+        },
+        "summary": "He meets Edwin Arnold and T. W. Rhys Davids in London.",
+        "sources": [
+          {
+            "work": "dharmapala-diaries",
+            "ref": "1893"
+          }
+        ]
+      },
+      {
+        "place": "chicago",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1893,
+          "end": 1893
+        },
+        "summary": "He is one of the best-liked speakers at the Parliament of Religions.",
+        "event": "parliament-of-religions",
+        "sources": [
+          {
+            "work": "parliament-1893",
+            "ref": "Proceedings"
+          }
+        ]
+      },
+      {
+        "place": "honolulu",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1893,
+          "end": 1893
+        },
+        "summary": "He meets Mary Foster, who later pays for much of his work.",
+        "sources": [
+          {
+            "work": "dharmapala-diaries",
+            "ref": "October 1893"
+          }
+        ]
+      },
+      {
+        "place": "edo",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1893,
+          "end": 1893
+        },
+        "summary": "He seeks support in Japan for Bodh Gaya.",
+        "sources": [
+          {
+            "work": "dharmapala-diaries",
+            "ref": "1893"
+          }
+        ]
+      },
+      {
+        "place": "colombo",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1894,
+          "end": 1894
+        },
+        "summary": "He comes home.",
+        "sources": [
+          {
+            "work": "dharmapala-diaries",
+            "ref": "1894"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "suzuki-to-the-west",
+    "title": "D. T. Suzuki takes Zen to the West",
+    "summary": "On the advice of his teacher Soyen Shaku, Suzuki goes to America to translate. Fifty years later he returns as its best-known teacher of Zen.",
+    "people": [
+      "dt-suzuki"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1897,
+      "end": 1966
+    },
+    "sequence": 28970,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "parliament-of-religions",
+    "stops": [
+      {
+        "place": "kamakura",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1897,
+          "end": 1897
+        },
+        "summary": "He trains at Engaku-ji.",
+        "sources": [
+          {
+            "work": "suzuki-writings",
+            "ref": "Autobiographical essays"
+          }
+        ]
+      },
+      {
+        "place": "lasalle",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1897,
+          "end": 1908
+        },
+        "summary": "He works for the publisher Paul Carus in a small Illinois town.",
+        "sources": [
+          {
+            "work": "suzuki-writings",
+            "ref": "Autobiographical essays"
+          }
+        ]
+      },
+      {
+        "place": "edo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1909,
+          "end": 1921
+        },
+        "summary": "He comes home by way of Europe and teaches in Tokyo.",
+        "sources": [
+          {
+            "work": "suzuki-writings",
+            "ref": "Autobiographical essays"
+          }
+        ]
+      },
+      {
+        "place": "honolulu",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1949,
+          "end": 1949
+        },
+        "summary": "He attends a philosophers' conference in Hawaii.",
+        "sources": [
+          {
+            "work": "suzuki-writings",
+            "ref": "Lectures"
+          }
+        ]
+      },
+      {
+        "place": "new-york",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1952,
+          "end": 1957
+        },
+        "summary": "Artists, writers and psychologists come to his classes at Columbia University.",
+        "sources": [
+          {
+            "work": "suzuki-writings",
+            "ref": "Lectures at Columbia University"
+          }
+        ]
+      },
+      {
+        "place": "kamakura",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1958,
+          "end": 1966
+        },
+        "summary": "He spends his last years here.",
+        "sources": [
+          {
+            "work": "suzuki-writings",
+            "ref": "Late works"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dalai-lama-to-lhasa",
+    "title": "A child is brought to Lhasa",
+    "summary": "A boy of four from a farming village is recognised as the 14th Dalai Lama and carried across Tibet.",
+    "people": [
+      "dalai-lama-14"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1939,
+      "end": 1940
+    },
+    "sequence": 29390,
+    "traditions": [
+      "buddhism"
+    ],
+    "stops": [
+      {
+        "place": "taktser",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1939,
+          "end": 1939
+        },
+        "summary": "He is said to have picked out objects that had belonged to the 13th Dalai Lama.",
+        "sources": [
+          {
+            "work": "dalai-lama-autobiography",
+            "ref": "Freedom in Exile, Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "lhasa",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1939,
+          "end": 1940
+        },
+        "summary": "He arrives after a journey of three months and is enthroned in February 1940.",
+        "sources": [
+          {
+            "work": "dalai-lama-autobiography",
+            "ref": "Freedom in Exile, Chapter 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "dalai-lama-flight",
+    "title": "The Dalai Lama's flight into exile",
+    "summary": "Disguised as a soldier, the Dalai Lama slips out of his palace at night on 17 March 1959 and rides for two weeks to India.",
+    "people": [
+      "dalai-lama-14"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1959,
+      "end": 1960
+    },
+    "sequence": 29590,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "tibet-uprising",
+    "stops": [
+      {
+        "place": "lhasa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1959,
+          "end": 1959
+        },
+        "summary": "Crowds surround his summer palace to protect him, and shells land nearby.",
+        "event": "tibet-uprising",
+        "sources": [
+          {
+            "work": "dalai-lama-autobiography",
+            "ref": "Freedom in Exile, Chapter 7"
+          }
+        ]
+      },
+      {
+        "place": "tawang",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1959,
+          "end": 1959
+        },
+        "summary": "He crosses the border on 31 March, ill with dysentery, and rests at the monastery.",
+        "event": "tibet-uprising",
+        "sources": [
+          {
+            "work": "dalai-lama-autobiography",
+            "ref": "Freedom in Exile, Chapters 7–8"
+          }
+        ]
+      },
+      {
+        "place": "tezpur",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1959,
+          "end": 1959
+        },
+        "summary": "The world's reporters are waiting.",
+        "sources": [
+          {
+            "work": "dalai-lama-autobiography",
+            "ref": "Freedom in Exile, Chapter 8"
+          }
+        ]
+      },
+      {
+        "place": "mussoorie",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1959,
+          "end": 1960
+        },
+        "summary": "He meets Prime Minister Nehru and sets up a government in exile.",
+        "sources": [
+          {
+            "work": "dalai-lama-autobiography",
+            "ref": "Freedom in Exile, Chapter 8"
+          }
+        ]
+      },
+      {
+        "place": "dharamshala",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1960,
+          "end": 1960
+        },
+        "summary": "He moves to the hill town that is still his home.",
+        "event": "tibet-uprising",
+        "sources": [
+          {
+            "work": "dalai-lama-autobiography",
+            "ref": "Freedom in Exile, Chapter 9"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "thich-nhat-hanh-exile",
+    "title": "Thich Nhat Hanh's long exile",
+    "summary": "Thich Nhat Hanh leaves to ask America to end the war, and neither side in Vietnam will let him return.",
+    "people": [
+      "thich-nhat-hanh"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1966,
+      "end": 2022
+    },
+    "sequence": 29660,
+    "traditions": [
+      "buddhism"
+    ],
+    "event": "plum-village",
+    "stops": [
+      {
+        "place": "saigon",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1966,
+          "end": 1966
+        },
+        "summary": "He founds the Order of Interbeing, then leaves on a speaking tour.",
+        "sources": [
+          {
+            "work": "thich-nhat-hanh-works",
+            "ref": "Fragrant Palm Leaves"
+          }
+        ]
+      },
+      {
+        "place": "paris",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1969,
+          "end": 1982
+        },
+        "summary": "He leads the Buddhist peace delegation to the peace talks.",
+        "sources": [
+          {
+            "work": "thich-nhat-hanh-works",
+            "ref": "Biographical notes"
+          }
+        ]
+      },
+      {
+        "place": "plum-village",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1982,
+          "end": 2014
+        },
+        "summary": "He founds Plum Village, which grows into the largest Buddhist monastery in Europe.",
+        "event": "plum-village",
+        "sources": [
+          {
+            "work": "thich-nhat-hanh-works",
+            "ref": "Biographical notes"
+          }
+        ]
+      },
+      {
+        "place": "hue",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 2018,
+          "end": 2022
+        },
+        "summary": "After a stroke, he goes home to his first temple and dies there at 95.",
+        "sources": [
+          {
+            "work": "thich-nhat-hanh-works",
+            "ref": "Biographical notes"
+          }
+        ]
+      }
+    ]
+  }
+]

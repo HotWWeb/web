@@ -53,5 +53,70 @@
     "id": "china-other-faiths",
     "name": "Christians in China",
     "tradition": "china"
+  },
+  {
+    "id": "martyrs-and-fathers",
+    "name": "Martyrs and Church Fathers",
+    "tradition": "catholicism"
+  },
+  {
+    "id": "missionaries-to-europe",
+    "name": "Missionaries to Europe",
+    "tradition": "catholicism"
+  },
+  {
+    "id": "crusaders",
+    "name": "Crusaders and their preachers",
+    "tradition": "catholicism"
+  },
+  {
+    "id": "saints-and-reformers",
+    "name": "Friars, saints and reformers",
+    "tradition": "catholicism"
+  },
+  {
+    "id": "missionaries-to-the-world",
+    "name": "Missionaries beyond Europe",
+    "tradition": "catholicism"
+  },
+  {
+    "id": "modern-popes",
+    "name": "Modern popes",
+    "tradition": "catholicism"
+  },
+  {
+    "id": "buddhism-first-followers",
+    "name": "The Buddha and his first followers",
+    "tradition": "buddhism"
+  },
+  {
+    "id": "buddhism-missions",
+    "name": "Kings, missionaries and translators",
+    "tradition": "buddhism"
+  },
+  {
+    "id": "buddhism-pilgrims",
+    "name": "Pilgrims to India",
+    "tradition": "buddhism"
+  },
+  {
+    "id": "buddhism-china-founders",
+    "name": "Founders of schools in China",
+    "tradition": "buddhism"
+  },
+  {
+    "id": "buddhism-korea-japan",
+    "name": "Teachers of Korea and Japan",
+    "tradition": "buddhism"
+  },
+  {
+    "id": "buddhism-tibet-himalayas",
+    "name": "Teachers of Tibet and the Himalayas",
+    "tradition": "buddhism"
+  },
+  {
+    "id": "buddhism-modern-teachers",
+    "name": "Modern teachers",
+    "tradition": "buddhism"
   }
 ]
