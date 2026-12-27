@@ -1,0 +1,27 @@
+[
+  {
+    "id": "patriarchs-and-exodus",
+    "name": "Patriarchs and the Exodus",
+    "tradition": "catholicism"
+  },
+  {
+    "id": "judges-kings-and-prophets",
+    "name": "Judges, kings and prophets",
+    "tradition": "catholicism"
+  },
+  {
+    "id": "exile-and-return",
+    "name": "Exile and return",
+    "tradition": "catholicism"
+  },
+  {
+    "id": "the-twelve",
+    "name": "The Twelve Apostles",
+    "tradition": "catholicism"
+  },
+  {
+    "id": "early-church-figures",
+    "name": "Other early followers of Jesus",
+    "tradition": "catholicism"
+  }
+]

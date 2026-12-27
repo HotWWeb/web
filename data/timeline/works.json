@@ -43,5 +43,125 @@
     "id": "munificentissimus-deus",
     "name": "Pius XII, Munificentissimus Deus (1950)",
     "kind": "Church document"
+  },
+  {
+    "id": "first-clement",
+    "name": "First Letter of Clement",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "muratorian-fragment",
+    "name": "Muratorian Fragment",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "prescription-against-heretics",
+    "name": "Tertullian, Prescription Against Heretics",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "acts-of-andrew",
+    "name": "Acts of Andrew",
+    "kind": "apocryphal text"
+  },
+  {
+    "id": "acts-of-thomas",
+    "name": "Acts of Thomas",
+    "kind": "apocryphal text"
+  },
+  {
+    "id": "acts-of-philip",
+    "name": "Acts of Philip",
+    "kind": "apocryphal text"
+  },
+  {
+    "id": "acts-of-barnabas",
+    "name": "Acts of Barnabas",
+    "kind": "apocryphal text"
+  },
+  {
+    "id": "acts-of-mark",
+    "name": "Martyrdom of Mark",
+    "kind": "apocryphal text"
+  },
+  {
+    "id": "passion-of-simon-and-jude",
+    "name": "Passion of Simon and Jude",
+    "kind": "apocryphal text"
+  },
+  {
+    "id": "dormition-of-mary",
+    "name": "Early accounts of the Dormition of Mary",
+    "kind": "apocryphal text"
+  },
+  {
+    "id": "ephrem-nisibene-hymns",
+    "name": "Ephrem the Syrian, Nisibene Hymns",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "socrates-church-history",
+    "name": "Socrates Scholasticus, Church History",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "pseudo-hippolytus",
+    "name": "Pseudo-Hippolytus, On the Twelve Apostles",
+    "kind": "list of the apostles"
+  },
+  {
+    "id": "breviary-of-the-apostles",
+    "name": "Breviary of the Apostles",
+    "kind": "list of the apostles"
+  },
+  {
+    "id": "glory-of-the-martyrs",
+    "name": "Gregory of Tours, Glory of the Martyrs",
+    "kind": "medieval text"
+  },
+  {
+    "id": "history-of-the-armenians",
+    "name": "Movses Khorenatsi, History of the Armenians",
+    "kind": "medieval text"
+  },
+  {
+    "id": "primary-chronicle",
+    "name": "Primary Chronicle (Tale of Bygone Years)",
+    "kind": "medieval text"
+  },
+  {
+    "id": "historia-compostelana",
+    "name": "Historia Compostelana",
+    "kind": "medieval text"
+  },
+  {
+    "id": "golden-legend",
+    "name": "Jacobus de Voragine, The Golden Legend",
+    "kind": "medieval text"
+  },
+  {
+    "id": "nicephorus-church-history",
+    "name": "Nicephorus Callistus, Church History",
+    "kind": "medieval text"
+  },
+  {
+    "id": "roman-martyrology",
+    "name": "Roman Martyrology",
+    "kind": "Church document"
+  },
+  {
+    "id": "our-lady-of-the-pillar",
+    "name": "Tradition of Our Lady of the Pillar, Zaragoza",
+    "kind": "local tradition"
+  },
+  {
+    "id": "saint-thomas-christians",
+    "name": "Tradition of the Saint Thomas Christians of Kerala",
+    "kind": "local tradition"
+  },
+  {
+    "id": "house-of-mary",
+    "name": "Tradition of the House of the Virgin Mary, Ephesus",
+    "kind": "local tradition"
   }
 ]
