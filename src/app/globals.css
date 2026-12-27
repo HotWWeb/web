@@ -41,6 +41,10 @@
   --tone: light-dark(#242994, #f8c20d);
 }
 
+[data-tradition="india"] {
+  --tone: light-dark(#d83464, #e94937);
+}
+
 [data-tradition="hinduism"] {
   --tone: light-dark(#ad4eac, #f2c5fd);
 }
