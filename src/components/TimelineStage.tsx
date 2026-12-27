@@ -1,9 +1,10 @@
 import { useEffect, useMemo, useRef, useState, type MouseEvent, type SyntheticEvent } from "react";
-import { formatYear, positionToYear } from "@/timeline/dates";
+import { formatYear, positionToYear, SQUEEZED_BEFORE, yearToPosition } from "@/timeline/dates";
 import { mergeBands } from "@/timeline/merge";
 import { buildTicks, padRange, toPixel } from "@/timeline/layout";
 import type { Lane, Range } from "@/timeline/placement";
 import type { Journey, Link, TimelineEvent } from "@/timeline/types";
+import { rangeBox } from "./laneGeometry";
 import { MergedLines } from "./MergedLines";
 import { PeopleTracks, tracksHeight, type Track } from "./PeopleTracks";
 import { BAND_LINE, bandHeight, TimelineBand } from "./TimelineBand";
@@ -77,6 +78,8 @@ export function TimelineStage(props: Props) {
   const dawnAt = opened ? undefined : lanes.find((lane) => lane.dawn)?.dawn?.position;
   const dawnX = dawnAt === undefined ? -Infinity : toPixel(scale, dawnAt);
   const ticks = buildTicks(scale, 84).filter(({ position }) => position >= firstDated && toPixel(scale, position) > dawnX + DAWN_LABEL);
+  const squeezed = { start: firstDated, end: yearToPosition(SQUEEZED_BEFORE) };
+  const squeezedBox = rangeBox(scale, squeezed);
   // Names the left edge when no tick is near it, so a close view still says when it is.
   const needsStart = !(dawnX >= 0) && !ticks.some(({ position }) => toPixel(scale, position) >= 0 && toPixel(scale, position) < 84);
   const startLabel = view.start < firstDated ? "Undated" : formatYear(positionToYear(view.start));
@@ -160,6 +163,7 @@ export function TimelineStage(props: Props) {
       </div>
 
       <div className={styles.axis} aria-hidden="true">
+        {squeezedBox.to > squeezedBox.from && <i style={{ left: squeezedBox.from, width: squeezedBox.to - squeezedBox.from }} />}
         {needsStart && <em>{startLabel}</em>}
         {dawnX >= 0 && <span style={{ left: dawnX }}>Dawn of time</span>}
         {ticks.filter(({ position }) => !needsStart || toPixel(scale, position) >= 0).map(({ position, label }) => (

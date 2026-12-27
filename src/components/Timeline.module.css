@@ -395,6 +395,13 @@
   border-bottom: 1px solid var(--line);
 }
 
+.axis i {
+  position: absolute;
+  bottom: 0;
+  height: 5px;
+  background: repeating-linear-gradient(90deg, var(--ink-soft) 0 1px, transparent 1px 4px);
+}
+
 .axis span {
   position: absolute;
   top: 0;

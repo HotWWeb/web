@@ -1,4 +1,4 @@
-import { yearToPosition } from "./dates.ts";
+import { yearEndToPosition, yearToPosition } from "./dates.ts";
 import type { Era, TimelineEvent } from "./types.ts";
 
 export interface Range {
@@ -45,7 +45,7 @@ const byStoryOrder = (a: TimelineEvent, b: TimelineEvent) => a.sequence - b.sequ
 
 function datedRange(event: TimelineEvent): Range | null {
   if (event.date.precision === "undated") return null;
-  return { start: yearToPosition(event.date.start), end: yearToPosition(event.date.end) + 1 };
+  return { start: yearToPosition(event.date.start), end: yearEndToPosition(event.date.end) };
 }
 
 /** The stretch for undated openings, just before the earliest date in any tradition. */
