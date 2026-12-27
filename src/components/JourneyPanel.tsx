@@ -1,5 +1,6 @@
 import { useEffect, useRef } from "react";
 import { formatDate } from "@/timeline/dates";
+import type { Telling } from "@/timeline/readings";
 import type { Journey, JourneyStop, TimelineEvent } from "@/timeline/types";
 import { BasisLine } from "./BasisLine";
 import { BASIS_NOTES, CERTAINTY_NOTES } from "./notes";
@@ -8,8 +9,9 @@ import styles from "./EventPanel.module.css";
 interface Props {
   journey: Journey;
   slot: number;
-  names: { people: ReadonlyMap<string, string>; places: ReadonlyMap<string, string>; works: ReadonlyMap<string, string> };
-  eventById: ReadonlyMap<string, TimelineEvent>;
+  names: { places: ReadonlyMap<string, string>; works: ReadonlyMap<string, string> };
+  /** The tradition whose telling this is. */
+  telling: Telling;
   /** Other accounts of the same years. */
   conflicts: Journey[];
   onSelectEvent: (event: TimelineEvent) => void;
@@ -26,14 +28,14 @@ function describeStop({ by, certainty, date }: JourneyStop) {
 }
 
 export function JourneyPanel(props: Props) {
-  const { journey, slot, names, eventById, conflicts, onSelectEvent, onSelectJourney, onPrevious, onNext, onClose, onShowMap } = props;
+  const { journey, slot, names, telling, conflicts, onSelectEvent, onSelectJourney, onPrevious, onNext, onClose, onShowMap } = props;
   const body = useRef<HTMLDivElement>(null);
   useEffect(() => {
     if (body.current) body.current.scrollTop = 0;
   }, [journey.id]);
 
   const eventLink = (id?: string) => {
-    const event = id ? eventById.get(id) : undefined;
+    const event = id ? telling.events.get(id) : undefined;
     return event && <button type="button" className={styles.textLink} onClick={() => onSelectEvent(event)}>Event: {event.title}</button>;
   };
 
@@ -54,7 +56,7 @@ export function JourneyPanel(props: Props) {
         {onShowMap && <button type="button" className={styles.mapLink} onClick={onShowMap}>Show on map</button>}
         <dl>
           <dt>{journey.people.length > 1 ? "People" : "Person"}</dt>
-          <dd>{journey.people.map((id) => names.people.get(id) ?? id).join(", ")}</dd>
+          <dd>{journey.people.map((id) => telling.people.get(id)?.name ?? id).join(", ")}</dd>
           {conflicts.length > 0 && <dt>Different accounts of the same years</dt>}
           {conflicts.map((other) => (
             <dd key={other.id}><button type="button" className={styles.textLink} onClick={() => onSelectJourney(other)}>{other.title}</button></dd>
