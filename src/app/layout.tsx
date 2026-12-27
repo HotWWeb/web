@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Alegreya, Alegreya_Sans } from "next/font/google";
 import type { ReactNode } from "react";
+import { SiteFooter } from "@/components/SiteFooter";
 import "./globals.css";
 
 // Both faces cover the accented letters needed for Sanskrit, Pali and pinyin names.
@@ -15,7 +16,10 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en-GB" className={`${display.variable} ${text.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <SiteFooter />
+      </body>
     </html>
   );
 }

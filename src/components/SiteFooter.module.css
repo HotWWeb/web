@@ -1,0 +1,19 @@
+.footer {
+  flex: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  padding: 0 12px;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+}
+
+.footer a {
+  padding: 6px 8px;
+  color: var(--ink-soft);
+  text-underline-offset: 3px;
+}
+
+.footer a:hover {
+  color: var(--ink);
+}

@@ -29,7 +29,7 @@ The map needs a Mapbox public token. Copy `.env.example` to `.env.local` and add
 | `data/timeline/` | All content. Its [README](data/timeline/README.md) explains the format |
 | `src/timeline/` | Dates, placement, layout and filtering, with no React |
 | `src/components/` | The interface |
-| `src/app/` | The page and global styles |
+| `src/app/` | The pages and global styles |
 
 `src/timeline/placement.ts` decides where each event sits on the shared scale. `src/timeline/layout.ts` decides what fits on screen at the current zoom. `src/timeline/journeys.ts` works out whose journeys to show, and `src/components/journeyLayers.ts` draws them on the map.
 
@@ -41,3 +41,11 @@ The map needs a Mapbox public token. Copy `.env.example` to `.env.local` and add
 2. Add the ids of its main events to `data/timeline/highlights.json`, most important first. These are named first when space is short.
 3. Give it a colour in `src/app/globals.css`, next to `catholicism`. Without one it is grey.
 4. Run `npm run data` and `npm test`.
+
+## Before the site goes public
+
+- Name the hosting company in the privacy section of `src/app/about/page.tsx`, where the text is highlighted.
+- Have someone qualified check the terms and privacy text.
+- Add `NEXT_PUBLIC_MAPBOX_ACCESS_TOKEN` to the host's settings, and limit the token to the site's address in Mapbox.
+
+Keep the credits on that page up to date when the data uses a new source.
