@@ -13,6 +13,10 @@
   --tone: light-dark(#6b3fa8, #b794f0);
 }
 
+[data-tradition="korea"] {
+  --tone: light-dark(#a3268a, #ee8fd8);
+}
+
 [data-tradition="catholicism"] {
   --tone: light-dark(#a3153c, #f07f98);
 }

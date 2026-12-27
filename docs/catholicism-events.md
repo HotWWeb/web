@@ -498,7 +498,7 @@
 | Event | Date | Place | On the map | Summary | Source |
 | --- | --- | --- | --- | --- | --- |
 | **The Jesuits are suppressed** | AD 1773 | Rome | Rome | Under pressure from Catholic kings, Clement XIV dissolves the order. Pius VII restores it in 1814. | Papal documents, Dominus ac Redemptor (1773) |
-| **Lay people start a church in Korea** | AD 1784 | Seoul | Seoul | Yi Seung-hun is baptised in Beijing and goes home to baptise others, long before any priest arrives. Thousands die in the persecutions that follow. | Charles Dallet, History of the Church in Korea (1874), Book 1 |
+| **Lay people start a church in Korea** | AD 1784 | Seoul | Seoul | Yi Seung-hun is baptised in Beijing and goes home to baptise others, long before any priest arrives. Thousands die in the persecutions that follow. | Charles Dallet, History of the Church of Korea, Book 1 |
 | **The French Revolution turns on the Church** | AD 1789–1801 (span) | Paris | Paris | Church land is seized, priests must swear loyalty to the state, and many are killed or exiled. Napoleon and Pius VII make peace in the Concordat of 1801. | Laws of the French Revolution, Civil Constitution of the Clergy (1790); Texts of treaties and concordats, Concordat of 1801 |
 | **British and Irish Catholics gain rights** | AD 1829 | London | Westminster | After Daniel O'Connell's campaign, Catholics may sit in the British Parliament. | Statutes of the English and British Parliaments, Roman Catholic Relief Act 1829 |
 | **The pope condemns the slave trade** | AD 1839 | Rome | Rome | Gregory XVI forbids Catholics to take part in or defend the trade in Africans. | Papal documents, In supremo apostolatus (1839) |

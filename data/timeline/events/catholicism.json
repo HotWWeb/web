@@ -12936,7 +12936,7 @@
     },
     "sequence": 27841,
     "era": "revolutions",
-    "region": "east-asia",
+    "region": "korea",
     "place": "Seoul",
     "locations": [
       {
@@ -12945,7 +12945,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "korea"
     ],
     "sources": [
       {

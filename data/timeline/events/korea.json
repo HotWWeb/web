@@ -1,0 +1,2832 @@
+[
+  {
+    "id": "dangun",
+    "title": "Dangun founds the first kingdom",
+    "summary": "Hwanung, son of the god of heaven, comes down to a holy mountain. A bear becomes a woman after living on garlic and mugwort in a cave, and bears him Dangun, who founds Joseon. Koreans still mark National Foundation Day on 3 October.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2333,
+      "end": -2333
+    },
+    "sequence": 10,
+    "era": "korea-legendary",
+    "region": "korea",
+    "place": "Mount Taebaek",
+    "locations": [
+      {
+        "place": "mount-myohyang",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 1"
+      }
+    ],
+    "note": "The story was first written down in the 13th century. Some tellings place it on Mount Paektu."
+  },
+  {
+    "id": "gija-legend",
+    "title": "Gija brings Chinese learning",
+    "summary": "A Shang prince, Gija (Jizi in Chinese), is said to leave for Joseon when his dynasty falls and to teach its people rites and farming. Later Confucians in Korea honoured him as a founder.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1122,
+      "end": -1046
+    },
+    "sequence": 20,
+    "era": "korea-legendary",
+    "region": "korea",
+    "place": "Pyongyang",
+    "locations": [
+      {
+        "place": "pyongyang",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 38"
+      },
+      {
+        "work": "hanshu",
+        "ref": "Chapter 28"
+      }
+    ],
+    "note": "Most historians today doubt that he came to Korea."
+  },
+  {
+    "id": "dolmens-of-korea",
+    "title": "The great age of dolmens",
+    "summary": "People raise tens of thousands of stone tombs, more than in any other country, for leaders and for rites to the dead.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1000,
+      "end": -300
+    },
+    "sequence": 30,
+    "era": "korea-legendary",
+    "region": "korea",
+    "place": "Gochang, Hwasun and Ganghwa",
+    "locations": [
+      {
+        "place": "gochang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Gochang, Hwasun and Ganghwa Dolmen Sites (site 977)"
+      }
+    ]
+  },
+  {
+    "id": "gojoseon",
+    "title": "Gojoseon",
+    "summary": "The first Korean kingdom known to history, later linked with the legend of Dangun.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -400,
+      "end": -108
+    },
+    "sequence": 40,
+    "era": "korea-legendary",
+    "region": "korea",
+    "place": "North-western Korea",
+    "locations": [
+      {
+        "place": "pyongyang",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 115"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 1"
+      }
+    ],
+    "note": "Tradition puts its founding in 2333 BC. The start given here is when it appears clearly in Chinese records, and some scholars place it earlier."
+  },
+  {
+    "id": "wiman-takes-the-throne",
+    "title": "Wiman takes the throne of Gojoseon",
+    "summary": "Wiman, a refugee from the Chinese state of Yan, drives out King Jun and rules in his place. Trade and iron make the kingdom strong.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -194,
+      "end": -194
+    },
+    "sequence": 50,
+    "era": "korea-legendary",
+    "region": "korea",
+    "place": "Pyongyang",
+    "locations": [
+      {
+        "place": "pyongyang",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 115"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-gojoseon",
+    "title": "The Han conquer Gojoseon",
+    "summary": "Emperor Wu of Han destroys the kingdom and sets up four commanderies. The last, Lelang, brings Chinese writing and learning to the north until Goguryeo takes it in AD 313.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -109,
+      "end": -108
+    },
+    "sequence": 60,
+    "era": "korea-legendary",
+    "region": "korea",
+    "place": "Pyongyang",
+    "locations": [
+      {
+        "place": "pyongyang",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 115"
+      },
+      {
+        "work": "hanshu",
+        "ref": "Chapter 95"
+      }
+    ]
+  },
+  {
+    "id": "silla",
+    "title": "Silla",
+    "summary": "The kingdom of the south-east, which in the end unites most of Korea. Its early rulers bear titles linked with shamans, and it becomes a land of Buddhist temples.",
+    "kind": "span",
+    "date": {
+      "precision": "traditional",
+      "start": -57,
+      "end": 935
+    },
+    "sequence": 70,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Gyeongju",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Books 1–12"
+      }
+    ],
+    "note": "The founding date is traditional. Archaeology suggests that Silla became a kingdom later, by about the 4th century."
+  },
+  {
+    "id": "founding-of-silla",
+    "title": "A king is born from an egg",
+    "summary": "Six village chiefs see a white horse kneeling by a well. It leaves behind a shining egg, and from it comes Hyeokgeose, first king of Silla.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -57,
+      "end": -57
+    },
+    "sequence": 80,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Gyeongju",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 1"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "goguryeo",
+    "title": "Goguryeo",
+    "summary": "A warlike northern kingdom that holds much of Manchuria and northern Korea. It is the first of the three to accept Buddhism.",
+    "kind": "span",
+    "date": {
+      "precision": "traditional",
+      "start": -37,
+      "end": 668
+    },
+    "sequence": 90,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Ji'an, then Pyongyang",
+    "locations": [
+      {
+        "place": "gungnae",
+        "certainty": "known"
+      },
+      {
+        "place": "pyongyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Books 13–22"
+      }
+    ],
+    "note": "The founding date is traditional."
+  },
+  {
+    "id": "jumong-founds-goguryeo",
+    "title": "Jumong founds Goguryeo",
+    "summary": "Born from an egg to the daughter of a river god, the archer Jumong escapes his enemies when fish and turtles make a bridge for him, and founds a kingdom.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -37,
+      "end": -37
+    },
+    "sequence": 100,
+    "era": "korea-three-kingdoms",
+    "region": "mongolia-manchuria",
+    "place": "Jolbon",
+    "locations": [
+      {
+        "place": "jolbon",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "gwanggaeto-stele",
+        "ref": "Opening lines"
+      },
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 13"
+      }
+    ]
+  },
+  {
+    "id": "baekje",
+    "title": "Baekje",
+    "summary": "The kingdom of the south-west. Its monks, scholars and craftsmen carry Buddhism and Chinese learning to Japan.",
+    "kind": "span",
+    "date": {
+      "precision": "traditional",
+      "start": -18,
+      "end": 660
+    },
+    "sequence": 110,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Seoul, Gongju and Buyeo",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      },
+      {
+        "place": "gongju",
+        "certainty": "known"
+      },
+      {
+        "place": "buyeo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Books 23–28"
+      }
+    ],
+    "note": "The founding date is traditional."
+  },
+  {
+    "id": "gaya",
+    "title": "The Gaya states",
+    "summary": "A league of small states rich in iron, between Silla and Baekje, in the end absorbed by Silla.",
+    "kind": "span",
+    "date": {
+      "precision": "traditional",
+      "start": 42,
+      "end": 562
+    },
+    "sequence": 120,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Gimhae and the Nakdong River",
+    "locations": [
+      {
+        "place": "gimhae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 2"
+      },
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 4"
+      }
+    ]
+  },
+  {
+    "id": "king-suro",
+    "title": "Six golden eggs",
+    "summary": "People gather on a hill and sing to the spirits, and a golden bowl with six eggs comes down from heaven. The first to hatch is Suro, king of Gaya.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 42,
+      "end": 42
+    },
+    "sequence": 130,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Gimhae",
+    "locations": [
+      {
+        "place": "gimhae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 2"
+      }
+    ]
+  },
+  {
+    "id": "queen-heo",
+    "title": "A princess from across the sea",
+    "summary": "Queen Heo Hwang-ok is said to come by ship from a land called Ayuta to marry King Suro. Many families still claim descent from the couple.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 48,
+      "end": 48
+    },
+    "sequence": 140,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Gimhae",
+    "locations": [
+      {
+        "place": "gimhae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 2"
+      }
+    ],
+    "note": "Ayuta is often taken to be Ayodhya in India, but there is no firm evidence for it."
+  },
+  {
+    "id": "harvest-festivals",
+    "title": "Festivals for heaven and the harvest",
+    "summary": "A Chinese historian describes yearly gatherings where whole peoples sacrifice to heaven, drink, sing and dance for days, and tells of priests who serve the spirits in holy places. Many see here the roots of Korean shamanism.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 285
+    },
+    "sequence": 12000,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Goguryeo, Buyeo and Ye",
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "sanguozhi",
+        "ref": "Chapter 30"
+      }
+    ]
+  },
+  {
+    "id": "goguryeo-tomb-murals",
+    "title": "Painted tombs of Goguryeo",
+    "summary": "Nobles are buried in stone rooms painted with feasts, hunts, heavenly beings, Buddhist lotuses and the four guardian animals of the sky.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 357,
+      "end": 668
+    },
+    "sequence": 13570,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Near Pyongyang and Ji'an",
+    "locations": [
+      {
+        "place": "pyongyang",
+        "certainty": "known"
+      },
+      {
+        "place": "gungnae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Complex of Koguryo Tombs (site 1091)"
+      }
+    ]
+  },
+  {
+    "id": "goguryeo-confucian-academy",
+    "title": "A Confucian academy in Goguryeo",
+    "summary": "In the same year that Buddhism arrives, King Sosurim opens the Taehak, the first Confucian academy recorded in Korea, to train officials.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 372,
+      "end": 372
+    },
+    "sequence": 13721,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Gungnae, now Ji'an",
+    "locations": [
+      {
+        "place": "gungnae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 18"
+      }
+    ]
+  },
+  {
+    "id": "wang-in-to-japan",
+    "title": "A Baekje scholar brings the classics to Japan",
+    "summary": "The scholar Wang In (Wani) is said to bring the Analects of Confucius and Chinese writing to the Japanese court as a gift from Baekje.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 405,
+      "end": 405
+    },
+    "sequence": 14050,
+    "era": "korea-three-kingdoms",
+    "region": "japan",
+    "place": "Japanese court",
+    "locations": [
+      {
+        "place": "asuka",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "kojiki",
+        "ref": "Reign of Emperor Ojin"
+      },
+      {
+        "work": "nihon-shoki",
+        "ref": "Book 10"
+      }
+    ],
+    "note": "The date is worked out from chronicles that disagree. The Thousand Character Classic, also said to be among his books, was not written until a century later."
+  },
+  {
+    "id": "gwanggaeto-stele-raised",
+    "title": "The stone of King Gwanggaeto",
+    "summary": "A stone more than six metres high tells of the divine birth of Goguryeo's founder and the conquests of King Gwanggaeto.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 414,
+      "end": 414
+    },
+    "sequence": 14140,
+    "era": "korea-three-kingdoms",
+    "region": "mongolia-manchuria",
+    "place": "Ji'an",
+    "locations": [
+      {
+        "place": "gwanggaeto-tomb",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "gwanggaeto-stele",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "baekje-incense-burner",
+    "title": "The incense burner of Baekje",
+    "summary": "A gilt-bronze burner shows a phoenix over a mountain of immortals, held up by a dragon rising from a lotus. Daoist and Buddhist images meet in one work.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 538,
+      "end": 660
+    },
+    "sequence": 15381,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Buyeo",
+    "locations": [
+      {
+        "place": "buyeo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temple site at Neungsan-ri, Buyeo, dug in 1993"
+      }
+    ]
+  },
+  {
+    "id": "hwarang",
+    "title": "The Flower Knights of Silla",
+    "summary": "Silla trains young nobles, the hwarang, in virtue, music, travel to holy mountains and war. They are linked with Maitreya, the Buddha to come.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 576,
+      "end": 576
+    },
+    "sequence": 15760,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Gyeongju",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 4"
+      }
+    ],
+    "note": "Some sources place the start earlier."
+  },
+  {
+    "id": "won-gwang-five-commandments",
+    "title": "Five rules for life in the world",
+    "summary": "The monk Won Gwang gives two young men rules to live by: serve the king loyally, honour parents, keep faith with friends, do not retreat in battle and do not kill without need.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 600,
+      "end": 602
+    },
+    "sequence": 16000,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Silla",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 45"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 4"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-salsu",
+    "title": "Goguryeo destroys a Sui army",
+    "summary": "General Eulji Mundeok defeats a vast invasion from China. The failed wars help to bring down the Sui dynasty.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 612,
+      "end": 612
+    },
+    "sequence": 16120,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Salsu, usually taken as the Chongchon River",
+    "locations": [
+      {
+        "place": "salsu",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Books 20 and 44"
+      }
+    ]
+  },
+  {
+    "id": "daoism-in-goguryeo",
+    "title": "Daoism comes to Goguryeo",
+    "summary": "The Tang emperor sends a priest with an image of a Daoist god, who lectures on the Daodejing. In 643 Yeon Gaesomun asks for more priests, and a Buddhist monk leaves for Baekje in protest.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 624,
+      "end": 643
+    },
+    "sequence": 16240,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Pyongyang",
+    "locations": [
+      {
+        "place": "pyongyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Books 20–21"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 3"
+      }
+    ]
+  },
+  {
+    "id": "mireuksa-pagoda",
+    "title": "A queen's gift at Mireuksa",
+    "summary": "A gold plate records that a queen of Baekje had relics of the Buddha placed in the stone pagoda of Mireuksa, the largest temple of the kingdom.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 639,
+      "end": 639
+    },
+    "sequence": 16390,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Mireuksa, Iksan",
+    "locations": [
+      {
+        "place": "mireuksa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "mireuksa-inscription",
+        "ref": "Gold plate dated 639"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 2"
+      }
+    ],
+    "note": "Legend credits a different queen, Princess Seonhwa of Silla. The plate was found in 2009."
+  },
+  {
+    "id": "hwangnyongsa-pagoda",
+    "title": "The nine-storey pagoda of Silla",
+    "summary": "At the urging of the monk Jajang, Queen Seondeok builds a huge wooden pagoda to win the Buddha's protection against nine enemies. The Mongols burn it in 1238.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 645,
+      "end": 645
+    },
+    "sequence": 16450,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Hwangnyongsa, Gyeongju",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 5"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 3"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-baekje",
+    "title": "Baekje falls",
+    "summary": "Silla and Tang China crush Baekje. Many of its nobles and monks flee to Japan.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 660,
+      "end": 660
+    },
+    "sequence": 16600,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Sabi, now Buyeo",
+    "locations": [
+      {
+        "place": "buyeo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 28"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-goguryeo",
+    "title": "Goguryeo falls",
+    "summary": "Tang and Silla armies take Pyongyang after years of war.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 668,
+      "end": 668
+    },
+    "sequence": 16680,
+    "era": "korea-three-kingdoms",
+    "region": "korea",
+    "place": "Pyongyang",
+    "locations": [
+      {
+        "place": "pyongyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 22"
+      }
+    ]
+  },
+  {
+    "id": "silla-unites-korea",
+    "title": "Silla unites most of Korea",
+    "summary": "Silla drives out the Tang armies and holds the land south of the Taedong River. The peace brings a flowering of Buddhist art.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 676,
+      "end": 676
+    },
+    "sequence": 16760,
+    "era": "korea-unified-silla",
+    "region": "korea",
+    "place": "Gyeongju",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 7"
+      }
+    ]
+  },
+  {
+    "id": "buseoksa-founded",
+    "title": "Uisang founds Buseoksa",
+    "summary": "Back from China, the monk Uisang founds the first temple of the Hwaeom (Huayan) school. In legend a woman who loved him becomes a dragon and lifts a great rock to clear the site.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 676,
+      "end": 676
+    },
+    "sequence": 16761,
+    "era": "korea-unified-silla",
+    "region": "korea",
+    "place": "Buseoksa, Yeongju",
+    "locations": [
+      {
+        "place": "buseoksa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 7"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 4"
+      }
+    ]
+  },
+  {
+    "id": "king-munmu-sea-tomb",
+    "title": "A king becomes a dragon of the sea",
+    "summary": "King Munmu is laid to rest at a rock in the sea. The story says that he wished to become a dragon and guard his country.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 681,
+      "end": 681
+    },
+    "sequence": 16810,
+    "era": "korea-unified-silla",
+    "region": "korea",
+    "place": "Off the coast near Gyeongju",
+    "locations": [
+      {
+        "place": "munmu-tomb",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 7"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 2"
+      }
+    ]
+  },
+  {
+    "id": "silla-national-academy",
+    "title": "A national Confucian school in Silla",
+    "summary": "King Sinmun founds the Gukhak to teach the Confucian classics to future officials. From 788 students are ranked by how many of them they can read.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 682,
+      "end": 682
+    },
+    "sequence": 16820,
+    "era": "korea-unified-silla",
+    "region": "korea",
+    "place": "Gyeongju",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 8"
+      }
+    ]
+  },
+  {
+    "id": "balhae",
+    "title": "Balhae",
+    "summary": "A northern kingdom founded by Dae Joyeong with people of fallen Goguryeo and the Mohe. Remains of many Buddhist temples have been found there. The Khitan destroy it.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 698,
+      "end": 926
+    },
+    "sequence": 16980,
+    "era": "korea-unified-silla",
+    "region": "mongolia-manchuria",
+    "place": "Shangjing, Manchuria",
+    "locations": [
+      {
+        "place": "balhae-shangjing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 199"
+      },
+      {
+        "work": "xin-tangshu",
+        "ref": "Chapter 219"
+      }
+    ]
+  },
+  {
+    "id": "printed-dharani",
+    "title": "A printed charm in a pagoda",
+    "summary": "A small scroll of Buddhist spells is sealed in a pagoda at Bulguksa. It is among the oldest printed texts in the world.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 704,
+      "end": 751
+    },
+    "sequence": 17040,
+    "era": "korea-unified-silla",
+    "region": "korea",
+    "place": "Bulguksa, Gyeongju",
+    "locations": [
+      {
+        "place": "bulguksa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Seokgatap pagoda, Bulguksa, opened in 1966"
+      }
+    ],
+    "note": "Where and when it was printed is debated."
+  },
+  {
+    "id": "bell-of-king-seongdeok",
+    "title": "The bell of King Seongdeok",
+    "summary": "A bronze bell of nearly 19 tonnes is cast in memory of a king, so that its sound may carry the voice of the Buddha.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 771,
+      "end": 771
+    },
+    "sequence": 17710,
+    "era": "korea-unified-silla",
+    "region": "korea",
+    "place": "Gyeongju",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "seongdeok-bell",
+        "ref": "Whole inscription"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 3"
+      }
+    ],
+    "note": "A late and well-known tale says that a child was thrown into the metal. Tests have found no sign of it."
+  },
+  {
+    "id": "seon-reaches-korea",
+    "title": "Seon meditation reaches Korea",
+    "summary": "The monk Doui returns from China with the Chan (Seon) teaching. At first it is rejected, but nine mountain schools grow up in the next century.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 821,
+      "end": 821
+    },
+    "sequence": 18210,
+    "era": "korea-unified-silla",
+    "region": "korea",
+    "place": "Mount Seorak",
+    "locations": [
+      {
+        "place": "seoraksan",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "four-mountain-steles",
+        "ref": "Stele of Jijeung, Bongamsa"
+      }
+    ]
+  },
+  {
+    "id": "jang-bogo-cheonghaejin",
+    "title": "Jang Bogo rules the sea lanes",
+    "summary": "A general from a humble family sets up a base against pirates and slave traders. Koreans in China worship at the temple that he founded there, where the Japanese monk Ennin stays.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 828,
+      "end": 828
+    },
+    "sequence": 18280,
+    "era": "korea-unified-silla",
+    "region": "korea",
+    "place": "Cheonghaejin, Wando",
+    "locations": [
+      {
+        "place": "wando",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Books 10 and 44"
+      },
+      {
+        "work": "ennin-diary",
+        "ref": "Entries of 839 and 845"
+      }
+    ]
+  },
+  {
+    "id": "choe-chiwon-three-teachings",
+    "title": "Choe Chiwon and the three teachings",
+    "summary": "A scholar who passed the examinations in China sends the queen a plan for reform, in vain. He writes that Korea has its own deep Way, which holds within it the teachings of Confucius, Laozi and the Buddha.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 887,
+      "end": 894
+    },
+    "sequence": 18870,
+    "era": "korea-unified-silla",
+    "region": "korea",
+    "place": "Gyeongju",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Books 4, 11 and 46"
+      }
+    ]
+  },
+  {
+    "id": "later-three-kingdoms",
+    "title": "Later Three Kingdoms",
+    "summary": "Rebels set up new states called Baekje and Goguryeo. Gung Ye, a former monk, claims to be the Buddha Maitreya before his own men overthrow him.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 900,
+      "end": 936
+    },
+    "sequence": 19000,
+    "era": "korea-unified-silla",
+    "region": "korea",
+    "place": "Cheorwon, Jeonju and Gyeongju",
+    "locations": [
+      {
+        "place": "cheorwon",
+        "certainty": "known"
+      },
+      {
+        "place": "jeonju",
+        "certainty": "known"
+      },
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Book 50"
+      },
+      {
+        "work": "samguk-yusa",
+        "ref": "Book 2"
+      }
+    ],
+    "note": "Some count the period from 892."
+  },
+  {
+    "id": "goryeo-dynasty",
+    "title": "Goryeo dynasty",
+    "summary": "Founded by Wang Geon, Goryeo gives Korea its English name. Buddhism is the faith of the court, while Confucians run the government.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 918,
+      "end": 1392
+    },
+    "sequence": 19180,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Books 1–46"
+      }
+    ]
+  },
+  {
+    "id": "festival-of-eight-vows",
+    "title": "The Festival of the Eight Vows",
+    "summary": "Taejo makes the winter Palgwanhoe a yearly state festival. Named after Buddhist vows, it also honours the spirits of heaven, mountains, rivers and the dragon god.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 918,
+      "end": 918
+    },
+    "sequence": 19181,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Book 69"
+      }
+    ],
+    "note": "It had been held in Silla from the 6th century."
+  },
+  {
+    "id": "ten-injunctions",
+    "title": "The founder's ten rules",
+    "summary": "Before he dies, Taejo tells his heirs to protect Buddhism, build temples only where the lie of the land allows it, and learn from China without copying it in everything.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 943,
+      "end": 943
+    },
+    "sequence": 19430,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Book 2"
+      }
+    ],
+    "note": "Some scholars question whether all of the text is original."
+  },
+  {
+    "id": "goryeo-examinations",
+    "title": "Examinations in the Confucian classics",
+    "summary": "King Gwangjong chooses officials by examination, on the advice of the Chinese scholar Shuang Ji. There are examinations for monks too.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 958,
+      "end": 958
+    },
+    "sequence": 19580,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Books 2 and 73"
+      }
+    ]
+  },
+  {
+    "id": "choe-seungno-memorial",
+    "title": "Buddhism for the self, Confucianism for the state",
+    "summary": "Choe Seungno gives King Seongjong 28 proposals. He says that Buddhism prepares a person for the next life, while Confucianism is for governing in this one.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 982,
+      "end": 982
+    },
+    "sequence": 19820,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Book 93"
+      }
+    ]
+  },
+  {
+    "id": "first-goryeo-canon",
+    "title": "The first Korean Buddhist canon",
+    "summary": "As the Khitan invade, Goryeo begins to carve the Buddhist scriptures on wood. The Mongols burn the blocks in 1232.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1011,
+      "end": 1087
+    },
+    "sequence": 20110,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Book 10"
+      }
+    ]
+  },
+  {
+    "id": "choe-chung-academy",
+    "title": "Private academies open",
+    "summary": "The retired minister Choe Chung, called \"the Confucius of the East\", opens a school with nine halls. Eleven others follow it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1055,
+      "end": 1055
+    },
+    "sequence": 20550,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Books 74 and 95"
+      }
+    ]
+  },
+  {
+    "id": "uicheon-cheontae",
+    "title": "Uicheon founds the Cheontae school",
+    "summary": "A king's son who became a monk, Uicheon studies in Song China, collects thousands of Buddhist books and founds the Korean Tiantai school to join study with meditation.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1097,
+      "end": 1097
+    },
+    "sequence": 20970,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Gukcheongsa, Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Book 90"
+      }
+    ]
+  },
+  {
+    "id": "daoist-temple-in-goryeo",
+    "title": "A Daoist temple for the court",
+    "summary": "King Yejong builds the Bogwon temple for Daoist rites, with priests from Song China. A Chinese visitor describes it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1105,
+      "end": 1122
+    },
+    "sequence": 21050,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeo-dogyeong",
+        "ref": "Chapters 17–18"
+      }
+    ]
+  },
+  {
+    "id": "myocheong-rebellion",
+    "title": "A monk's rebellion",
+    "summary": "The monk Myocheong claims by the lore of land and wind (pungsu) that the capital should move to Pyongyang. When he is refused he rebels, and the Confucian Kim Busik defeats him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1135,
+      "end": 1136
+    },
+    "sequence": 21350,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Pyongyang",
+    "locations": [
+      {
+        "place": "pyongyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Book 127"
+      }
+    ]
+  },
+  {
+    "id": "samguk-sagi-written",
+    "title": "The History of the Three Kingdoms",
+    "summary": "Kim Busik completes the oldest surviving Korean history, written from a Confucian point of view.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1145,
+      "end": 1145
+    },
+    "sequence": 21450,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-sagi",
+        "ref": "Preface"
+      },
+      {
+        "work": "goryeosa",
+        "ref": "Book 98"
+      }
+    ]
+  },
+  {
+    "id": "mongol-invasions-of-korea",
+    "title": "The Mongol invasions",
+    "summary": "For nearly 30 years the Mongols ravage Korea while the court shelters on Ganghwa Island. The country then comes under Mongol power.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1231,
+      "end": 1259
+    },
+    "sequence": 22310,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong and Ganghwa Island",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      },
+      {
+        "place": "ganghwa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Books 23–24"
+      }
+    ]
+  },
+  {
+    "id": "samguk-yusa-written",
+    "title": "Iryeon gathers the old stories",
+    "summary": "The monk Iryeon collects legends, songs and tales of miracles in the Memorabilia of the Three Kingdoms. It holds the oldest surviving version of the story of Dangun.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1281,
+      "end": 1289
+    },
+    "sequence": 22810,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Ingaksa, Gunwi",
+    "locations": [
+      {
+        "place": "gunwi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "samguk-yusa",
+        "ref": "Books 1–5"
+      }
+    ]
+  },
+  {
+    "id": "an-hyang-neo-confucianism",
+    "title": "Zhu Xi's teaching reaches Korea",
+    "summary": "The scholar An Hyang goes to the Yuan capital and brings back copies of Zhu Xi's works. Neo-Confucianism wins over a new class of officials.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1289,
+      "end": 1290
+    },
+    "sequence": 22890,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Book 105"
+      }
+    ]
+  },
+  {
+    "id": "jikji",
+    "title": "The oldest book printed with metal type",
+    "summary": "Monks at Heungdeoksa print the Jikji, a collection of Seon teachings, with movable metal type, 78 years before Gutenberg's Bible.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1377,
+      "end": 1377
+    },
+    "sequence": 23770,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Heungdeoksa, Cheongju",
+    "locations": [
+      {
+        "place": "cheongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "jikji-colophon",
+        "ref": "Colophon"
+      }
+    ]
+  },
+  {
+    "id": "joseon-dynasty",
+    "title": "Joseon dynasty",
+    "summary": "Yi Seong-gye takes the throne and founds a state on Neo-Confucian lines. The dynasty shapes Korean family life and rites to this day.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1392,
+      "end": 1897
+    },
+    "sequence": 23922,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Hanyang, now Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Taejo to Gojong"
+      }
+    ]
+  },
+  {
+    "id": "death-of-jeong-mongju",
+    "title": "Jeong Mongju dies for his king",
+    "summary": "The Confucian scholar Jeong Mongju refuses to betray Goryeo and is killed, by tradition on the Seonjuk Bridge. Joseon scholars later honour him as a model of loyalty.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1392,
+      "end": 1392
+    },
+    "sequence": 23921,
+    "era": "korea-goryeo",
+    "region": "korea",
+    "place": "Kaesong",
+    "locations": [
+      {
+        "place": "kaesong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "goryeosa",
+        "ref": "Book 117"
+      }
+    ]
+  },
+  {
+    "id": "jongmyo-shrine",
+    "title": "The royal ancestral shrine",
+    "summary": "The new capital is laid out with a shrine to the royal ancestors on one side of the palace and an altar to earth and grain on the other. The rites at Jongmyo are still held.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1395,
+      "end": 1395
+    },
+    "sequence": 23950,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Jongmyo, Seoul",
+    "locations": [
+      {
+        "place": "jongmyo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Taejo, 4th year (1395)"
+      },
+      {
+        "work": "unesco",
+        "ref": "Jongmyo Shrine (site 738)"
+      }
+    ]
+  },
+  {
+    "id": "jeong-dojeon-against-buddhism",
+    "title": "Jeong Dojeon's case against Buddhism",
+    "summary": "The chief planner of the new state argues that Buddhism destroys family duty and that karma and rebirth are false. He is killed the same year in a struggle over the throne.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1398,
+      "end": 1398
+    },
+    "sequence": 23980,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Hanyang, now Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "bulssi-japbyeon",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "seonggyungwan",
+    "title": "The Confucian academy at Seoul",
+    "summary": "The state academy and shrine of Confucius move to the new capital. Offerings to Confucius are still made here twice a year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1398,
+      "end": 1398
+    },
+    "sequence": 23981,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Seonggyungwan, Seoul",
+    "locations": [
+      {
+        "place": "seonggyungwan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Taejo, 7th year (1398)"
+      }
+    ]
+  },
+  {
+    "id": "three-bonds-illustrated",
+    "title": "Pictures of loyalty and family duty",
+    "summary": "King Sejong has a picture book of loyal subjects, devoted children and faithful wives printed and sent out, to teach Confucian virtue to people who cannot read.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1434,
+      "end": 1434
+    },
+    "sequence": 24340,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Hanyang, now Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Sejong, 16th year (1434)"
+      }
+    ]
+  },
+  {
+    "id": "hangul",
+    "title": "Sejong gives Korea its alphabet",
+    "summary": "King Sejong creates a simple alphabet, now called Hangul, so that ordinary people can write. Some Confucian scholars protest that it breaks with China.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1443,
+      "end": 1446
+    },
+    "sequence": 24430,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Hanyang, now Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "hunminjeongeum",
+        "ref": "Preface"
+      },
+      {
+        "work": "joseon-annals",
+        "ref": "Sejong, 25th and 28th years (1443, 1446)"
+      }
+    ]
+  },
+  {
+    "id": "buddhist-books-in-hangul",
+    "title": "The Buddha's life in Korean",
+    "summary": "In memory of Queen Soheon, King Sejong and his son, later King Sejo, write the life of the Buddha in the new alphabet. The court that limits Buddhism in public turns to it in grief.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1447,
+      "end": 1459
+    },
+    "sequence": 24470,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Hanyang, now Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "worin-seokbo",
+        "ref": "Preface of 1459"
+      }
+    ]
+  },
+  {
+    "id": "limits-on-shamans-and-monks",
+    "title": "The law code limits shamans and monks",
+    "summary": "The great law code sets the four ancestral rites for families, forbids shaman rites in the capital and restricts who may become a monk. Shamans go on serving villagers, and even the palace.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1485,
+      "end": 1485
+    },
+    "sequence": 24850,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Hanyang, now Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "gyeongguk-daejeon",
+        "ref": "Penal and rites codes"
+      }
+    ]
+  },
+  {
+    "id": "literati-purges",
+    "title": "Purges of the scholars",
+    "summary": "In four purges, strict Confucian scholars who criticise the powerful are killed or banished. Their followers withdraw to the country and teach.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1498,
+      "end": 1545
+    },
+    "sequence": 24980,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Hanyang, now Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Yeonsangun, 4th year (1498), to Myeongjong, 1st year (1545)"
+      }
+    ]
+  },
+  {
+    "id": "jo-gwangjo",
+    "title": "Jo Gwangjo's reforms fail",
+    "summary": "Jo Gwangjo tries to build a perfect Confucian state, closes the court's Daoist temple and promotes village codes of conduct. His enemies turn the king against him and he is made to drink poison.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1519,
+      "end": 1519
+    },
+    "sequence": 25190,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Hanyang, now Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Jungjong, 13th and 14th years (1518–1519)"
+      }
+    ],
+    "note": "The temple was later restored for a time."
+  },
+  {
+    "id": "sosu-seowon",
+    "title": "The first Confucian private academy",
+    "summary": "A county head founds an academy and shrine for An Hyang. In 1550, at the request of Yi Hwang, the king gives it a name plaque, and hundreds of others follow.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1543,
+      "end": 1550
+    },
+    "sequence": 25430,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Sosu Seowon, Yeongju",
+    "locations": [
+      {
+        "place": "sosu-seowon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Seowon, Korean Neo-Confucian Academies (site 1498)"
+      },
+      {
+        "work": "joseon-annals",
+        "ref": "Myeongjong, 5th year (1550)"
+      }
+    ]
+  },
+  {
+    "id": "toegye",
+    "title": "Yi Hwang and the learning of the sages",
+    "summary": "The great Neo-Confucian Yi Hwang (Toegye) debates with Gi Daeseung by letter on how goodness and feeling arise. In 1568 he gives the young king ten diagrams on becoming a sage.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1559,
+      "end": 1568
+    },
+    "sequence": 25590,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Dosan, Andong",
+    "locations": [
+      {
+        "place": "dosan-seowon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "ten-diagrams",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "yulgok",
+    "title": "Yi I's guide for a king",
+    "summary": "Yi I (Yulgok) gives King Seonjo a handbook of Confucian learning. He stresses vital force more than Yi Hwang does, and calls for practical reform.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1575,
+      "end": 1575
+    },
+    "sequence": 25750,
+    "era": "korea-early-joseon",
+    "region": "korea",
+    "place": "Hanyang, now Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "seonghak-jibyo",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "imjin-war",
+    "title": "The Japanese invasions",
+    "summary": "Toyotomi Hideyoshi's armies land at Busan and overrun the country, burning temples, shrines and books. Admiral Yi Sun-sin, volunteers and Ming China help to drive them out.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1592,
+      "end": 1598
+    },
+    "sequence": 25920,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Busan to Pyongyang",
+    "locations": [
+      {
+        "place": "busan",
+        "certainty": "known"
+      },
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      },
+      {
+        "place": "pyongyang",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Seonjo, 25th to 31st years (1592–1598)"
+      }
+    ]
+  },
+  {
+    "id": "monk-armies",
+    "title": "Monks take up arms",
+    "summary": "At the king's call the old Seon master Hyujeong raises an army of monks. They help to retake Pyongyang, and Buddhism wins back some respect.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1592,
+      "end": 1593
+    },
+    "sequence": 25921,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Mount Myohyang and Pyongyang",
+    "locations": [
+      {
+        "place": "mount-myohyang",
+        "certainty": "known"
+      },
+      {
+        "place": "pyongyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Seonjo, 25th and 26th years (1592–1593)"
+      }
+    ]
+  },
+  {
+    "id": "manchu-invasion",
+    "title": "The king bows to the Manchus",
+    "summary": "King Injo gives in after a siege. Many Koreans see the Manchus as barbarians, and come to think of Joseon as the last true home of Confucian civilisation.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1636,
+      "end": 1637
+    },
+    "sequence": 26360,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Namhansanseong and Samjeondo",
+    "locations": [
+      {
+        "place": "namhansanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Injo, 14th and 15th years (1636–1637)"
+      }
+    ]
+  },
+  {
+    "id": "rites-dispute",
+    "title": "A quarrel over mourning clothes",
+    "summary": "Court parties fight over how long a queen should wear mourning for a king. In a Confucian state, rites are politics, and the losers are driven from office.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1659,
+      "end": 1674
+    },
+    "sequence": 26590,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Hanyang, now Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Hyeonjong, accession year to 15th year (1659–1674)"
+      }
+    ]
+  },
+  {
+    "id": "altar-for-the-ming",
+    "title": "An altar for the fallen Ming",
+    "summary": "Sixty years after the Ming fell, King Sukjong builds a secret altar in the palace to thank the Ming emperor who had sent help against Japan.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1704,
+      "end": 1704
+    },
+    "sequence": 27040,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Daebodan, Seoul",
+    "locations": [
+      {
+        "place": "hanseong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Sukjong, 30th year (1704)"
+      }
+    ]
+  },
+  {
+    "id": "jinsan-incident",
+    "title": "Catholics burn their ancestor tablets",
+    "summary": "After Rome's ban on ancestor rites becomes known, Yun Ji-chung refuses to hold them for his mother and burns the tablets. He and his cousin are beheaded, the first Korean Catholics put to death by the state.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1791,
+      "end": 1791
+    },
+    "sequence": 27910,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Jinsan and Jeonju",
+    "locations": [
+      {
+        "place": "jeonju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Jeongjo, 15th year (1791)"
+      },
+      {
+        "work": "dallet",
+        "ref": "Part 1"
+      }
+    ]
+  },
+  {
+    "id": "persecution-of-1801",
+    "title": "The first great persecution",
+    "summary": "About 300 Catholics are killed, among them the priest Zhou Wenmo and Yi Seung-hun. A letter on silk that asks for foreign ships makes matters worse.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1801,
+      "end": 1801
+    },
+    "sequence": 28010,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Sunjo, 1st year (1801)"
+      },
+      {
+        "work": "dallet",
+        "ref": "Part 1"
+      }
+    ]
+  },
+  {
+    "id": "jeong-yagyong",
+    "title": "Practical learning in exile",
+    "summary": "Banished in the persecution, Jeong Yagyong (Dasan) writes hundreds of volumes on the classics, government and farming. His Practical Learning turns Confucian study to the needs of the people.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1801,
+      "end": 1818
+    },
+    "sequence": 28011,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Gangjin",
+    "locations": [
+      {
+        "place": "gangjin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "tasan-works",
+        "ref": "Mongmin simseo, preface"
+      }
+    ]
+  },
+  {
+    "id": "andrew-kim",
+    "title": "The first Korean priest is killed",
+    "summary": "Andrew Kim Taegon, ordained near Shanghai the year before, is caught and beheaded at the age of 25. He is now the patron saint of Korean clergy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1846,
+      "end": 1846
+    },
+    "sequence": 28460,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Saenamteo, Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "andrew-kim-letters",
+        "ref": "Last letters, 1846"
+      },
+      {
+        "work": "dallet",
+        "ref": "Part 2"
+      }
+    ]
+  },
+  {
+    "id": "donghak",
+    "title": "Choe Je-u founds Donghak",
+    "summary": "After years of wandering, Choe Je-u hears the Lord of Heaven speak. He teaches that all people carry heaven within them, and calls his faith Eastern Learning, against the Western Learning of the Catholics.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1860,
+      "end": 1860
+    },
+    "sequence": 28600,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Yongdam, Gyeongju",
+    "locations": [
+      {
+        "place": "gyeongju",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "donggyeong-daejeon",
+        "ref": "Podeokmun"
+      }
+    ]
+  },
+  {
+    "id": "death-of-choe-je-u",
+    "title": "Choe Je-u is put to death",
+    "summary": "The state executes the founder of Donghak for misleading the people. His successor Choe Si-hyeong spreads the faith in secret and prints its scriptures.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1864,
+      "end": 1864
+    },
+    "sequence": 28640,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Daegu",
+    "locations": [
+      {
+        "place": "daegu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Gojong, 1st year (1864)"
+      }
+    ]
+  },
+  {
+    "id": "persecution-of-1866",
+    "title": "The last great persecution of Catholics",
+    "summary": "The regent, the Daewongun, has nine French priests and some 8,000 Korean Catholics killed. A French naval raid on Ganghwa Island only hardens him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1866,
+      "end": 1872
+    },
+    "sequence": 28660,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Gojong, 3rd year (1866)"
+      },
+      {
+        "work": "dallet",
+        "ref": "Part 2"
+      }
+    ]
+  },
+  {
+    "id": "seowon-closed",
+    "title": "The academies are closed",
+    "summary": "The Daewongun shuts all but 47 of the Confucian academies and shrines, which had grown rich and paid no tax. Scholars protest in vain.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1871,
+      "end": 1871
+    },
+    "sequence": 28710,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Gojong, 8th year (1871)"
+      }
+    ]
+  },
+  {
+    "id": "protestants-arrive",
+    "title": "Protestant missions begin",
+    "summary": "The doctor Horace Allen comes in 1884, and Horace Underwood and Henry Appenzeller in 1885. They found hospitals and schools and spread the Bible in Hangul.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1884,
+      "end": 1886
+    },
+    "sequence": 28840,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "korea-missions",
+        "ref": "Reports of 1884–1886"
+      }
+    ]
+  },
+  {
+    "id": "donghak-peasant-war",
+    "title": "The Donghak peasant war",
+    "summary": "Peasants led by the Donghak follower Jeon Bong-jun rise against corrupt officials and foreigners. China and Japan both send troops and go to war, and Japanese guns crush the rising.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1894,
+      "end": 1895
+    },
+    "sequence": 28940,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Gobu, Jeonju and Gongju",
+    "locations": [
+      {
+        "place": "gobu",
+        "certainty": "known"
+      },
+      {
+        "place": "jeonju",
+        "certainty": "known"
+      },
+      {
+        "place": "gongju",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Gojong, 31st year (1894)"
+      }
+    ]
+  },
+  {
+    "id": "monks-return-to-seoul",
+    "title": "Monks may enter the capital again",
+    "summary": "A ban that had long kept Buddhist monks out of the walls of Seoul is lifted, after a request from a Japanese monk.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1895,
+      "end": 1895
+    },
+    "sequence": 28950,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Gojong, 32nd year (1895)"
+      }
+    ]
+  },
+  {
+    "id": "korean-empire",
+    "title": "Korean Empire",
+    "summary": "King Gojong becomes emperor and sacrifices to Heaven at a new round altar, a rite that only the emperor of China had claimed.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1897,
+      "end": 1910
+    },
+    "sequence": 28970,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "joseon-annals",
+        "ref": "Gojong, 34th year (1897)"
+      }
+    ]
+  },
+  {
+    "id": "cheondogyo",
+    "title": "Donghak becomes Cheondogyo",
+    "summary": "Son Byong-hi reforms Donghak as Cheondogyo, the Religion of the Heavenly Way. Its members later take a leading part in the independence movement of 1919.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1905,
+      "end": 1905
+    },
+    "sequence": 29050,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "donggyeong-daejeon",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "pyongyang-revival",
+    "title": "The Pyongyang revival",
+    "summary": "At a Bible meeting hundreds pray aloud together and confess their sins in tears. The revival spreads across Korea, and prayer in one loud voice becomes a mark of Korean churches.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1907,
+      "end": 1907
+    },
+    "sequence": 29070,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Jangdaehyeon Church, Pyongyang",
+    "locations": [
+      {
+        "place": "pyongyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "korea-missions",
+        "ref": "Reports of 1907"
+      }
+    ]
+  },
+  {
+    "id": "daejonggyo",
+    "title": "A new faith in Dangun",
+    "summary": "As Korea loses its freedom, Na Cheol founds a religion that worships Hwanin, Hwanung and Dangun. Many of its members join the fight against Japanese rule.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1909,
+      "end": 1909
+    },
+    "sequence": 29090,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "daejonggyo-tradition",
+        "ref": "Founding account"
+      }
+    ]
+  },
+  {
+    "id": "annexation-of-korea",
+    "title": "Japan annexes Korea",
+    "summary": "Korea's last dynasty ends. Under Japanese rule, which lasts until 1945, temples and churches come under control, and Koreans are later forced to bow at Shinto shrines.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1910,
+      "end": 1910
+    },
+    "sequence": 29100,
+    "era": "korea-late-joseon",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "korea"
+    ],
+    "sources": [
+      {
+        "work": "annexation-treaty",
+        "ref": "Whole text"
+      }
+    ]
+  }
+]

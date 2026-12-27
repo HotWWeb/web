@@ -1,0 +1,1327 @@
+[
+  {
+    "id": "jumong-flees-buyeo",
+    "title": "Jumong escapes to the south",
+    "summary": "Jumong flees the jealous princes of Buyeo and founds his own kingdom.",
+    "people": [
+      "jumong"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -58,
+      "end": -37
+    },
+    "sequence": 10,
+    "traditions": [
+      "korea"
+    ],
+    "event": "jumong-founds-goguryeo",
+    "stops": [
+      {
+        "place": "buyeo-state",
+        "certainty": "approximate",
+        "summary": "He grows up in the north, the best archer in the land.",
+        "sources": [
+          {
+            "work": "gwanggaeto-stele",
+            "ref": "Opening lines"
+          },
+          {
+            "work": "samguk-sagi",
+            "ref": "Book 13"
+          }
+        ]
+      },
+      {
+        "place": "jolbon",
+        "certainty": "traditional",
+        "summary": "Fish and turtles carry him over a river, and he builds his capital here.",
+        "event": "jumong-founds-goguryeo",
+        "sources": [
+          {
+            "work": "gwanggaeto-stele",
+            "ref": "Opening lines"
+          },
+          {
+            "work": "samguk-sagi",
+            "ref": "Book 13"
+          }
+        ]
+      }
+    ],
+    "note": "The oldest record is the stone of 414, some four centuries later."
+  },
+  {
+    "id": "heo-hwang-ok-to-gaya",
+    "title": "The voyage of Queen Heo",
+    "summary": "A princess of 16 crosses the sea to marry a king chosen for her in a dream.",
+    "people": [
+      "heo-hwang-ok"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 48,
+      "end": 48
+    },
+    "sequence": 20,
+    "traditions": [
+      "korea"
+    ],
+    "event": "queen-heo",
+    "stops": [
+      {
+        "place": "ayodhya",
+        "certainty": "traditional",
+        "summary": "Her parents dream that heaven has sent King Suro a kingdom but no queen.",
+        "sources": [
+          {
+            "work": "samguk-yusa",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "gimhae",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "She lands with a red sail, gives her silk trousers to the mountain spirit and marries the king.",
+        "event": "queen-heo",
+        "sources": [
+          {
+            "work": "samguk-yusa",
+            "ref": "Book 2"
+          }
+        ]
+      }
+    ],
+    "note": "Told in the 13th century from an older local record. Ayuta may not be Ayodhya, so its place on the map is only a guess."
+  },
+  {
+    "id": "wang-in-to-the-japanese-court",
+    "title": "Wang In goes to Japan",
+    "summary": "Wang In sails from Baekje to teach a Japanese prince.",
+    "people": [
+      "wang-in"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 405,
+      "end": 405
+    },
+    "sequence": 14050,
+    "traditions": [
+      "korea"
+    ],
+    "event": "wang-in-to-japan",
+    "stops": [
+      {
+        "place": "yeongam",
+        "certainty": "traditional",
+        "summary": "Local tradition says that he was born here and sailed from this coast.",
+        "sources": [
+          {
+            "work": "local-tradition-yeongam",
+            "ref": "Birthplace of Wang In"
+          }
+        ]
+      },
+      {
+        "place": "asuka",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He becomes tutor to the crown prince. His descendants serve as scribes.",
+        "event": "wang-in-to-japan",
+        "sources": [
+          {
+            "work": "kojiki",
+            "ref": "Reign of Emperor Ojin"
+          },
+          {
+            "work": "nihon-shoki",
+            "ref": "Book 10"
+          }
+        ]
+      }
+    ],
+    "note": "Only Japanese chronicles of the 8th century tell of him."
+  },
+  {
+    "id": "jajang-to-china",
+    "title": "Jajang in Tang China",
+    "summary": "Jajang studies in China and returns to put the monks of Silla in order.",
+    "people": [
+      "jajang"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 636,
+      "end": 646
+    },
+    "sequence": 16360,
+    "traditions": [
+      "korea"
+    ],
+    "event": "hwangnyongsa-pagoda",
+    "stops": [
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 636,
+          "end": 638
+        },
+        "summary": "He refuses high office, though the king threatens him with death.",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 24"
+          }
+        ]
+      },
+      {
+        "place": "changan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 638,
+          "end": 643
+        },
+        "summary": "Emperor Taizong honours him, and he lives for a time in the mountains near the capital.",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 24"
+          }
+        ]
+      },
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 643,
+          "end": 645
+        },
+        "summary": "He returns with scriptures and is put in charge of all monks and nuns.",
+        "event": "hwangnyongsa-pagoda",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 24"
+          },
+          {
+            "work": "samguk-sagi",
+            "ref": "Book 5"
+          }
+        ]
+      },
+      {
+        "place": "tongdosa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 646,
+          "end": 646
+        },
+        "summary": "He founds Tongdosa to hold relics of the Buddha, with a platform for ordinations.",
+        "sources": [
+          {
+            "work": "samguk-yusa",
+            "ref": "Book 3"
+          }
+        ]
+      }
+    ],
+    "note": "The oldest account is Chinese and was written in his own lifetime. The vision on Mount Wutai is found only in Korean sources."
+  },
+  {
+    "id": "wonhyo-turns-back",
+    "title": "Wonhyo sets out for China",
+    "summary": "Wonhyo and his friend Uisang leave for China, but only Uisang goes.",
+    "people": [
+      "wonhyo"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "exact",
+      "start": 661,
+      "end": 661
+    },
+    "sequence": 16610,
+    "traditions": [
+      "korea"
+    ],
+    "event": "wonhyo",
+    "stops": [
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "summary": "The two friends set out together.",
+        "sources": [
+          {
+            "work": "song-gaoseng-zhuan",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "hwaseong",
+        "certainty": "traditional",
+        "summary": "Sheltering from a storm, he finds that he has slept in a tomb. He sees that all depends on the mind and turns back.",
+        "event": "wonhyo",
+        "sources": [
+          {
+            "work": "song-gaoseng-zhuan",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "summary": "He gives up his robes, and sings and dances through the villages to teach people to call on the Buddha.",
+        "sources": [
+          {
+            "work": "song-gaoseng-zhuan",
+            "ref": "Book 4"
+          },
+          {
+            "work": "samguk-yusa",
+            "ref": "Book 4"
+          }
+        ]
+      }
+    ],
+    "note": "The skull appears in Chinese works of the 10th century and later. They do not say where it happened."
+  },
+  {
+    "id": "jang-bogo-china-and-home",
+    "title": "Jang Bogo comes home from China",
+    "summary": "Jang Bogo serves as a soldier in China, returns to fight the slave traders and is murdered after meddling in royal politics.",
+    "people": [
+      "jang-bogo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 807,
+      "end": 841
+    },
+    "sequence": 18070,
+    "traditions": [
+      "korea"
+    ],
+    "event": "jang-bogo-cheonghaejin",
+    "stops": [
+      {
+        "place": "pengcheng",
+        "certainty": "known",
+        "summary": "He becomes an officer in the army at Xuzhou.",
+        "sources": [
+          {
+            "work": "samguk-sagi",
+            "ref": "Book 44"
+          }
+        ]
+      },
+      {
+        "place": "chishan",
+        "certainty": "approximate",
+        "summary": "He founds a temple on the Shandong coast for Koreans living in China.",
+        "sources": [
+          {
+            "work": "ennin-diary",
+            "ref": "Entry for 839"
+          }
+        ]
+      },
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 828,
+          "end": 828
+        },
+        "summary": "He tells the king that Koreans are being sold as slaves and is given 10,000 men.",
+        "sources": [
+          {
+            "work": "samguk-sagi",
+            "ref": "Books 10 and 44"
+          }
+        ]
+      },
+      {
+        "place": "wando",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 828,
+          "end": 841
+        },
+        "summary": "He rules the sea from this island until an assassin kills him.",
+        "event": "jang-bogo-cheonghaejin",
+        "sources": [
+          {
+            "work": "samguk-sagi",
+            "ref": "Books 10 and 44"
+          }
+        ]
+      }
+    ],
+    "note": "Sources give 841 or 846 for his death."
+  },
+  {
+    "id": "choe-chiwon-in-china",
+    "title": "Choe Chiwon in Tang China",
+    "summary": "Sent to China at 12, Choe Chiwon passes the examinations and serves a Tang general.",
+    "people": [
+      "choe-chiwon"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 868,
+      "end": 885
+    },
+    "sequence": 18680,
+    "traditions": [
+      "korea"
+    ],
+    "stops": [
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 868,
+          "end": 868
+        },
+        "summary": "His father tells him to pass within ten years or not call himself his son.",
+        "sources": [
+          {
+            "work": "samguk-sagi",
+            "ref": "Book 46"
+          }
+        ]
+      },
+      {
+        "place": "changan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 868,
+          "end": 876
+        },
+        "summary": "He passes in 874, at 18.",
+        "sources": [
+          {
+            "work": "samguk-sagi",
+            "ref": "Book 46"
+          }
+        ]
+      },
+      {
+        "place": "yangzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 879,
+          "end": 884
+        },
+        "summary": "As secretary to Gao Pian he writes a famous letter against the rebel Huang Chao.",
+        "sources": [
+          {
+            "work": "samguk-sagi",
+            "ref": "Book 46"
+          }
+        ]
+      },
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 885,
+          "end": 885
+        },
+        "summary": "He comes home to a kingdom in decline.",
+        "sources": [
+          {
+            "work": "samguk-sagi",
+            "ref": "Book 46"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "choe-chiwon-withdraws",
+    "title": "Choe Chiwon leaves the world",
+    "summary": "Unable to save Silla, Choe Chiwon wanders among mountains and temples.",
+    "people": [
+      "choe-chiwon"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 898,
+      "end": 908
+    },
+    "sequence": 18980,
+    "traditions": [
+      "korea"
+    ],
+    "stops": [
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "summary": "He gives up hope of office.",
+        "sources": [
+          {
+            "work": "samguk-sagi",
+            "ref": "Book 46"
+          }
+        ]
+      },
+      {
+        "place": "haeinsa",
+        "certainty": "known",
+        "summary": "He settles with his family at Haeinsa on Mount Gaya, where his brother was a monk.",
+        "sources": [
+          {
+            "work": "samguk-sagi",
+            "ref": "Book 46"
+          }
+        ]
+      }
+    ],
+    "note": "No one knows when or how he died. Legend made him an immortal."
+  },
+  {
+    "id": "uicheon-to-song",
+    "title": "Uicheon slips away to China",
+    "summary": "Forbidden to go by his brother the king, Uicheon leaves in secret on a merchant ship.",
+    "people": [
+      "uicheon"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1085,
+      "end": 1086
+    },
+    "sequence": 20850,
+    "traditions": [
+      "korea"
+    ],
+    "event": "uicheon-cheontae",
+    "stops": [
+      {
+        "place": "kaesong",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1085,
+          "end": 1085
+        },
+        "summary": "He sets out by night with two pupils.",
+        "sources": [
+          {
+            "work": "goryeosa",
+            "ref": "Book 90"
+          }
+        ]
+      },
+      {
+        "place": "kaifeng",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1085,
+          "end": 1085
+        },
+        "summary": "The Song emperor receives him.",
+        "sources": [
+          {
+            "work": "goryeosa",
+            "ref": "Book 90"
+          }
+        ]
+      },
+      {
+        "place": "hangzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1085,
+          "end": 1086
+        },
+        "summary": "He studies Huayan with the master Jingyuan, and later sends the temple gifts of books.",
+        "sources": [
+          {
+            "work": "goryeosa",
+            "ref": "Book 90"
+          }
+        ]
+      },
+      {
+        "place": "mount-tiantai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1086,
+          "end": 1086
+        },
+        "summary": "At the tomb of Zhiyi he vows to spread Tiantai in his own country.",
+        "sources": [
+          {
+            "work": "goryeosa",
+            "ref": "Book 90"
+          }
+        ]
+      },
+      {
+        "place": "kaesong",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1086,
+          "end": 1086
+        },
+        "summary": "He returns with some 3,000 books, and asks his mother and the king to forgive him.",
+        "sources": [
+          {
+            "work": "goryeosa",
+            "ref": "Book 90"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jinul-path",
+    "title": "Jinul's three awakenings",
+    "summary": "Jinul leaves the examinations behind and finds his way through reading as much as meditation.",
+    "people": [
+      "jinul"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1182,
+      "end": 1210
+    },
+    "sequence": 21820,
+    "traditions": [
+      "korea"
+    ],
+    "event": "jinul-korea",
+    "stops": [
+      {
+        "place": "kaesong",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1182,
+          "end": 1182
+        },
+        "summary": "He passes the monks' examination and agrees with friends to give up fame.",
+        "sources": [
+          {
+            "work": "bojo-stele",
+            "ref": "Stele of Jinul, 1213"
+          }
+        ]
+      },
+      {
+        "place": "naju",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": 1182,
+          "end": 1185
+        },
+        "summary": "His first insight comes here, on reading the Platform Sutra.",
+        "sources": [
+          {
+            "work": "bojo-stele",
+            "ref": "Stele of Jinul, 1213"
+          }
+        ]
+      },
+      {
+        "place": "yeongcheon",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1190,
+          "end": 1197
+        },
+        "summary": "He founds a community for meditation and wisdom at Geojosa.",
+        "sources": [
+          {
+            "work": "bojo-stele",
+            "ref": "Stele of Jinul, 1213"
+          }
+        ]
+      },
+      {
+        "place": "jirisan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1197,
+          "end": 1200
+        },
+        "summary": "At a hermitage on Mount Jiri, the words of a Chinese master set him free.",
+        "sources": [
+          {
+            "work": "bojo-stele",
+            "ref": "Stele of Jinul, 1213"
+          }
+        ]
+      },
+      {
+        "place": "songgwangsa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1200,
+          "end": 1210
+        },
+        "summary": "He leads the community here, and dies while answering his pupils' questions.",
+        "event": "jinul-korea",
+        "sources": [
+          {
+            "work": "bojo-stele",
+            "ref": "Stele of Jinul, 1213"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "an-hyang-to-the-yuan-capital",
+    "title": "An Hyang goes to the Yuan capital",
+    "summary": "An Hyang travels with the Korean king and finds the books of Zhu Xi.",
+    "people": [
+      "an-hyang"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1289,
+      "end": 1290
+    },
+    "sequence": 22890,
+    "traditions": [
+      "korea"
+    ],
+    "event": "an-hyang-neo-confucianism",
+    "stops": [
+      {
+        "place": "kaesong",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1289,
+          "end": 1289
+        },
+        "summary": "He leaves in the king's party.",
+        "sources": [
+          {
+            "work": "goryeosa",
+            "ref": "Book 105"
+          }
+        ]
+      },
+      {
+        "place": "beijing",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1289,
+          "end": 1290
+        },
+        "summary": "He copies the works of Zhu Xi by hand, with pictures of Confucius and Zhu Xi.",
+        "sources": [
+          {
+            "work": "goryeosa",
+            "ref": "Book 105"
+          }
+        ]
+      },
+      {
+        "place": "kaesong",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1290,
+          "end": 1290
+        },
+        "summary": "He teaches the new learning, and later raises money for the state academy.",
+        "event": "an-hyang-neo-confucianism",
+        "sources": [
+          {
+            "work": "goryeosa",
+            "ref": "Book 105"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yi-hwang-retires",
+    "title": "Yi Hwang between court and mountain",
+    "summary": "Again and again Yi Hwang gives up office to teach and write at home.",
+    "people": [
+      "yi-hwang"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1549,
+      "end": 1570
+    },
+    "sequence": 25490,
+    "traditions": [
+      "korea"
+    ],
+    "event": "toegye",
+    "stops": [
+      {
+        "place": "sosu-seowon",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1549,
+          "end": 1549
+        },
+        "summary": "As county head he asks the king to support the academy.",
+        "event": "sosu-seowon",
+        "sources": [
+          {
+            "work": "joseon-annals",
+            "ref": "Myeongjong, 5th year (1550)"
+          }
+        ]
+      },
+      {
+        "place": "dosan-seowon",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1560,
+          "end": 1568
+        },
+        "summary": "He builds a small study hall by the river and teaches pupils from all over the country.",
+        "sources": [
+          {
+            "work": "joseon-annals",
+            "ref": "Seonjo, 3rd year (1570)"
+          }
+        ]
+      },
+      {
+        "place": "hanseong",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1568,
+          "end": 1569
+        },
+        "summary": "He lectures to the young King Seonjo and gives him the Ten Diagrams.",
+        "event": "toegye",
+        "sources": [
+          {
+            "work": "joseon-annals",
+            "ref": "Seonjo, 1st year (1568)"
+          }
+        ]
+      },
+      {
+        "place": "dosan-seowon",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1569,
+          "end": 1570
+        },
+        "summary": "He goes home, and dies after asking for his plum tree to be watered.",
+        "sources": [
+          {
+            "work": "joseon-annals",
+            "ref": "Seonjo, 3rd year (1570)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yujeong-to-japan",
+    "title": "A monk makes peace with Japan",
+    "summary": "Yujeong is sent to Japan and meets Tokugawa Ieyasu, opening the way to peace.",
+    "people": [
+      "yujeong"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1604,
+      "end": 1605
+    },
+    "sequence": 26040,
+    "traditions": [
+      "korea"
+    ],
+    "stops": [
+      {
+        "place": "hanseong",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1604,
+          "end": 1604
+        },
+        "summary": "The king sends him with a letter.",
+        "sources": [
+          {
+            "work": "joseon-annals",
+            "ref": "Seonjo, 37th year (1604)"
+          }
+        ]
+      },
+      {
+        "place": "tsushima",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1604,
+          "end": 1604
+        },
+        "summary": "He talks with the lord of Tsushima.",
+        "sources": [
+          {
+            "work": "buncheung-seorok",
+            "ref": "Record of the embassy"
+          }
+        ]
+      },
+      {
+        "place": "kyoto",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1604,
+          "end": 1605
+        },
+        "summary": "He meets Ieyasu at Fushimi and writes verses for Japanese monks.",
+        "sources": [
+          {
+            "work": "buncheung-seorok",
+            "ref": "Record of the embassy"
+          }
+        ]
+      },
+      {
+        "place": "hanseong",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1605,
+          "end": 1605
+        },
+        "summary": "He comes home with freed prisoners of war.",
+        "sources": [
+          {
+            "work": "joseon-annals",
+            "ref": "Seonjo, 38th year (1605)"
+          }
+        ]
+      }
+    ],
+    "note": "The number of prisoners whom he brought home is given differently, from about 1,400 to more than 3,000."
+  },
+  {
+    "id": "yi-seung-hun-to-beijing",
+    "title": "Yi Seung-hun is baptised in Beijing",
+    "summary": "Yi Seung-hun goes with his father's embassy and seeks out the Catholic priests.",
+    "people": [
+      "yi-seung-hun"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1783,
+      "end": 1784
+    },
+    "sequence": 27830,
+    "traditions": [
+      "korea"
+    ],
+    "event": "church-in-korea",
+    "stops": [
+      {
+        "place": "seoul",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1783,
+          "end": 1783
+        },
+        "summary": "His friend Yi Byeok asks him to find out more about the faith.",
+        "sources": [
+          {
+            "work": "dallet",
+            "ref": "Part 1"
+          }
+        ]
+      },
+      {
+        "place": "beijing",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1783,
+          "end": 1784
+        },
+        "summary": "The Jesuit Jean-Joseph de Grammont baptises him Peter.",
+        "sources": [
+          {
+            "work": "dallet",
+            "ref": "Part 1"
+          }
+        ]
+      },
+      {
+        "place": "seoul",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1784,
+          "end": 1784
+        },
+        "summary": "He brings home books, crosses and pictures and baptises his friends.",
+        "event": "church-in-korea",
+        "sources": [
+          {
+            "work": "dallet",
+            "ref": "Part 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jeong-yagyong-exile",
+    "title": "Jeong Yagyong's 18 years of exile",
+    "summary": "His brother is killed as a Catholic, and Jeong Yagyong is sent to the far south.",
+    "people": [
+      "jeong-yagyong"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1801,
+      "end": 1836
+    },
+    "sequence": 28010,
+    "traditions": [
+      "korea"
+    ],
+    "event": "jeong-yagyong",
+    "stops": [
+      {
+        "place": "seoul",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1801,
+          "end": 1801
+        },
+        "summary": "He is questioned in the persecution and banished.",
+        "sources": [
+          {
+            "work": "joseon-annals",
+            "ref": "Sunjo, 1st year (1801)"
+          }
+        ]
+      },
+      {
+        "place": "gangjin",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1801,
+          "end": 1818
+        },
+        "summary": "He lives in an inn, then in a cottage near the temple Baengnyeonsa, and befriends its monks.",
+        "event": "jeong-yagyong",
+        "sources": [
+          {
+            "work": "tasan-works",
+            "ref": "Self-written epitaph"
+          }
+        ]
+      },
+      {
+        "place": "namyangju",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1818,
+          "end": 1836
+        },
+        "summary": "He goes home, and writes until his death.",
+        "sources": [
+          {
+            "work": "tasan-works",
+            "ref": "Self-written epitaph"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "andrew-kim-studies",
+    "title": "Andrew Kim becomes a priest",
+    "summary": "Chosen at 15, Andrew Kim crosses Asia to study and comes home in secret.",
+    "people": [
+      "andrew-kim-taegon"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1836,
+      "end": 1846
+    },
+    "sequence": 28360,
+    "traditions": [
+      "korea"
+    ],
+    "event": "andrew-kim",
+    "stops": [
+      {
+        "place": "seoul",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1836,
+          "end": 1836
+        },
+        "summary": "He leaves with two other boys.",
+        "sources": [
+          {
+            "work": "dallet",
+            "ref": "Part 2"
+          }
+        ]
+      },
+      {
+        "place": "macau",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1837,
+          "end": 1842
+        },
+        "summary": "He studies with French missionaries after a journey of eight months on foot.",
+        "sources": [
+          {
+            "work": "dallet",
+            "ref": "Part 2"
+          }
+        ]
+      },
+      {
+        "place": "seoul",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1845,
+          "end": 1845
+        },
+        "summary": "He slips past the frontier and prepares a boat.",
+        "sources": [
+          {
+            "work": "andrew-kim-letters",
+            "ref": "Letters of 1845"
+          }
+        ]
+      },
+      {
+        "place": "shanghai",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1845,
+          "end": 1845
+        },
+        "summary": "Bishop Ferréol ordains him nearby on 17 August.",
+        "sources": [
+          {
+            "work": "andrew-kim-letters",
+            "ref": "Letters of 1845"
+          }
+        ]
+      },
+      {
+        "place": "ganggyeong",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1845,
+          "end": 1845
+        },
+        "summary": "After a storm he lands on the west coast with the bishop.",
+        "sources": [
+          {
+            "work": "andrew-kim-letters",
+            "ref": "Letters of 1845"
+          }
+        ]
+      },
+      {
+        "place": "yeonpyeong",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1846,
+          "end": 1846
+        },
+        "summary": "He is caught near here while meeting Chinese boats.",
+        "sources": [
+          {
+            "work": "andrew-kim-letters",
+            "ref": "Letters of 1846"
+          }
+        ]
+      },
+      {
+        "place": "seoul",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1846,
+          "end": 1846
+        },
+        "summary": "He writes a last letter to his people from prison and is beheaded.",
+        "event": "andrew-kim",
+        "sources": [
+          {
+            "work": "andrew-kim-letters",
+            "ref": "Last letter, August 1846"
+          }
+        ]
+      }
+    ],
+    "note": "His stays in the Philippines and Mongolia are not all shown."
+  },
+  {
+    "id": "choe-je-u-mission",
+    "title": "Choe Je-u teaches and is killed",
+    "summary": "Choe Je-u's faith spreads so fast that the state takes fright.",
+    "people": [
+      "choe-je-u"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1860,
+      "end": 1864
+    },
+    "sequence": 28600,
+    "traditions": [
+      "korea"
+    ],
+    "event": "donghak",
+    "stops": [
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1860,
+          "end": 1861
+        },
+        "summary": "God speaks to him at Yongdam, the family's mountain retreat.",
+        "event": "donghak",
+        "sources": [
+          {
+            "work": "donggyeong-daejeon",
+            "ref": "Podeokmun"
+          }
+        ]
+      },
+      {
+        "place": "namwon",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1861,
+          "end": 1862
+        },
+        "summary": "Under threat, he hides in a hermitage and writes some of his scriptures.",
+        "sources": [
+          {
+            "work": "donggyeong-daejeon",
+            "ref": "Nonhangmun"
+          }
+        ]
+      },
+      {
+        "place": "gyeongju",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1862,
+          "end": 1863
+        },
+        "summary": "He returns and organises his followers into local groups.",
+        "sources": [
+          {
+            "work": "donggyeong-daejeon",
+            "ref": "Sudeongmun"
+          }
+        ]
+      },
+      {
+        "place": "daegu",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1864,
+          "end": 1864
+        },
+        "summary": "He is beheaded as a leader of false teaching.",
+        "event": "death-of-choe-je-u",
+        "sources": [
+          {
+            "work": "joseon-annals",
+            "ref": "Gojong, 1st year (1864)"
+          }
+        ]
+      }
+    ]
+  }
+]

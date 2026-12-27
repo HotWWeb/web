@@ -34,13 +34,13 @@ const PLACE_CREDITS: Credit[] = [
     name: "Wikipedia",
     url: "https://en.wikipedia.org/",
     licence: CC_BY_SA,
-    use: "Some map points come from its articles, rounded. It was also used to research later traditions about the journeys, and to check key dates in the history of China. None of its text is copied.",
+    use: "Some map points come from its articles, rounded. It was also used to research later traditions about the journeys, and to check key dates in the history of China and Korea. None of its text is copied.",
   },
   {
     name: "Wikidata",
     url: "https://www.wikidata.org/",
     licence: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>,
-    use: "Many map points in China come from this data, rounded, and most others there were compared with it.",
+    use: "Many map points in China come from this data, rounded, and most others in China and Korea were compared with it.",
   },
   {
     name: "GeoNames",

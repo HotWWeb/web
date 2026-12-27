@@ -198,5 +198,35 @@
     "id": "buddhism-modern",
     "tradition": "buddhism",
     "name": "Revival, loss and the wider world"
+  },
+  {
+    "id": "korea-legendary",
+    "tradition": "korea",
+    "name": "Gojoseon and the first kingdoms"
+  },
+  {
+    "id": "korea-three-kingdoms",
+    "tradition": "korea",
+    "name": "The Three Kingdoms and Gaya"
+  },
+  {
+    "id": "korea-unified-silla",
+    "tradition": "korea",
+    "name": "Unified Silla and Balhae"
+  },
+  {
+    "id": "korea-goryeo",
+    "tradition": "korea",
+    "name": "Goryeo"
+  },
+  {
+    "id": "korea-early-joseon",
+    "tradition": "korea",
+    "name": "Early Joseon"
+  },
+  {
+    "id": "korea-late-joseon",
+    "tradition": "korea",
+    "name": "Later Joseon and the Korean Empire"
   }
 ]

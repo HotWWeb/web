@@ -1099,7 +1099,8 @@
     "summary": "Korean monk whose record of his travels in India was found at Dunhuang in 1908.",
     "sequence": 2140,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "korea"
     ]
   },
   {
@@ -1109,7 +1110,8 @@
     "summary": "Korean monk who founded the Hwaeom (Huayan) school in Silla.",
     "sequence": 2190,
     "traditions": [
-      "buddhism"
+      "buddhism",
+      "korea"
     ]
   },
   {
@@ -1281,5 +1283,165 @@
     "traditions": [
       "buddhism"
     ]
+  },
+  {
+    "id": "jumong",
+    "name": "Jumong",
+    "group": "korea-founders",
+    "sequence": 5010,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Legendary archer, born from an egg, who founded Goguryeo."
+  },
+  {
+    "id": "heo-hwang-ok",
+    "name": "Heo Hwang-ok",
+    "group": "korea-founders",
+    "sequence": 5020,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Legendary queen of Gaya, said to have come by sea from a land called Ayuta."
+  },
+  {
+    "id": "wang-in",
+    "name": "Wang In (Wani)",
+    "group": "korea-founders",
+    "sequence": 5030,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Baekje scholar said to have brought the Confucian classics to Japan."
+  },
+  {
+    "id": "wonhyo",
+    "name": "Wonhyo",
+    "group": "korea-monks",
+    "sequence": 5040,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Monk of Silla who took Buddhism to ordinary people and wrote commentaries read across East Asia."
+  },
+  {
+    "id": "jajang",
+    "name": "Jajang",
+    "group": "korea-monks",
+    "sequence": 5050,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Monk of noble birth who brought the monastic rules and relics of the Buddha from Tang China to Silla."
+  },
+  {
+    "id": "uicheon",
+    "name": "Uicheon",
+    "group": "korea-monks",
+    "sequence": 5060,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Son of a Goryeo king who studied in Song China and founded the Korean Cheontae school."
+  },
+  {
+    "id": "jinul",
+    "name": "Jinul",
+    "group": "korea-monks",
+    "sequence": 5070,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Seon master whose joining of meditation and study still shapes Korean Buddhism."
+  },
+  {
+    "id": "yujeong",
+    "name": "Yujeong (Samyeongdang)",
+    "group": "korea-monks",
+    "sequence": 5080,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Monk who fought the Japanese invasion and then went to Japan to make peace."
+  },
+  {
+    "id": "jang-bogo",
+    "name": "Jang Bogo",
+    "group": "korea-scholars",
+    "sequence": 5090,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Silla general and merchant who controlled the sea lanes between Korea, China and Japan."
+  },
+  {
+    "id": "choe-chiwon",
+    "name": "Choe Chiwon",
+    "group": "korea-scholars",
+    "sequence": 5100,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Silla scholar who made his name in Tang China and wrote of the harmony of the three teachings."
+  },
+  {
+    "id": "an-hyang",
+    "name": "An Hyang",
+    "group": "korea-scholars",
+    "sequence": 5110,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Goryeo scholar who brought Zhu Xi's Neo-Confucianism to Korea."
+  },
+  {
+    "id": "yi-hwang",
+    "name": "Yi Hwang (Toegye)",
+    "group": "korea-scholars",
+    "sequence": 5120,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "The most honoured Confucian thinker of Joseon."
+  },
+  {
+    "id": "jeong-yagyong",
+    "name": "Jeong Yagyong (Dasan)",
+    "group": "korea-scholars",
+    "sequence": 5130,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Scholar of Practical Learning who did his greatest work in exile."
+  },
+  {
+    "id": "yi-seung-hun",
+    "name": "Yi Seung-hun",
+    "group": "korea-new-faiths",
+    "sequence": 5140,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "First Korean known to be baptised in China who brought the Catholic faith home."
+  },
+  {
+    "id": "andrew-kim-taegon",
+    "name": "Andrew Kim Taegon",
+    "group": "korea-new-faiths",
+    "sequence": 5150,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "First Korean Catholic priest, killed in 1846 and now a saint."
+  },
+  {
+    "id": "choe-je-u",
+    "name": "Choe Je-u",
+    "group": "korea-new-faiths",
+    "sequence": 5160,
+    "traditions": [
+      "korea"
+    ],
+    "summary": "Founder of Donghak, the first of Korea's modern religions."
   }
 ]

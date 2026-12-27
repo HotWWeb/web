@@ -1,0 +1,57 @@
+{
+  "events": [
+    {
+      "event": "buddhism-reaches-korea",
+      "era": "korea-three-kingdoms"
+    },
+    {
+      "event": "baekje-buddhism",
+      "era": "korea-three-kingdoms"
+    },
+    {
+      "event": "silla-accepts-buddhism",
+      "era": "korea-three-kingdoms"
+    },
+    {
+      "event": "buddhism-reaches-japan",
+      "era": "korea-three-kingdoms",
+      "title": "Baekje sends Buddhism to Japan",
+      "summary": "King Seong of Baekje sends a gilt image of the Buddha and scriptures to the Japanese court. Monks and temple builders from Baekje and Goguryeo follow."
+    },
+    {
+      "event": "wonhyo",
+      "era": "korea-three-kingdoms"
+    },
+    {
+      "event": "seokguram",
+      "era": "korea-unified-silla"
+    },
+    {
+      "event": "jinul-korea",
+      "era": "korea-goryeo"
+    },
+    {
+      "event": "goryeo-canon",
+      "era": "korea-goryeo"
+    },
+    {
+      "event": "joseon-restricts-buddhism",
+      "era": "korea-early-joseon",
+      "sequence": 23923
+    },
+    {
+      "event": "church-in-korea",
+      "era": "korea-late-joseon"
+    }
+  ],
+  "people": [
+    {
+      "person": "uisang",
+      "group": "korea-monks"
+    },
+    {
+      "person": "hyecho",
+      "group": "korea-monks"
+    }
+  ]
+}

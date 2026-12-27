@@ -118,5 +118,25 @@
     "id": "buddhism-modern-teachers",
     "name": "Modern teachers",
     "tradition": "buddhism"
+  },
+  {
+    "id": "korea-founders",
+    "name": "Founders and legends",
+    "tradition": "korea"
+  },
+  {
+    "id": "korea-monks",
+    "name": "Buddhist monks",
+    "tradition": "korea"
+  },
+  {
+    "id": "korea-scholars",
+    "name": "Scholars and statesmen",
+    "tradition": "korea"
+  },
+  {
+    "id": "korea-new-faiths",
+    "name": "Catholics and new religions",
+    "tradition": "korea"
   }
 ]
