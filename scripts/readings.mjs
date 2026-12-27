@@ -14,18 +14,27 @@ export function loadReadings(folder) {
   return new Map(files.map((file) => [file.slice(0, -5), JSON.parse(readFileSync(new URL(file, folder), "utf8"))]));
 }
 
-/** The items as one tradition tells them. */
+/** The items as one tradition tells them. `works` swaps a cited work for this tradition's own, such as its own Bible. */
 export function applyReadings(readings, items) {
+  const cite = (sources) => sources?.map(({ work, ref }) => ({ work: readings?.works?.[work] ?? work, ref }));
   const applyKind = ([kind, list]) => {
     const { key } = KINDS[kind];
     const byItem = new Map((readings?.[kind] ?? []).map(({ [key]: id, ...changes }) => [id, changes]));
-    return [kind, list.map((item) => ({ ...item, ...byItem.get(item.id) }))];
+    return [kind, list.map((item) => {
+      const told = { ...item, ...byItem.get(item.id) };
+      if (told.sources) told.sources = cite(told.sources);
+      if (told.stops) told.stops = told.stops.map((stop) => ({ ...stop, sources: cite(stop.sources) }));
+      return told;
+    })];
   };
   return Object.fromEntries(Object.entries(items).map(applyKind));
 }
 
 export function validateReadings(readings, items, { lookup, errors, validateSources }) {
   for (const id of readings.keys()) if (!lookup.tradition.has(id)) errors.push(`readings/${id}.json: unknown tradition`);
+  for (const [tradition, { works = {} }] of readings) {
+    for (const id of Object.entries(works).flat()) if (!lookup.work.has(id)) errors.push(`readings/${tradition}.json: unknown work "${id}"`);
+  }
 
   for (const [kind, { key, home, replaces }] of Object.entries(KINDS)) {
     const byId = new Map(items[kind].map((item) => [item.id, item]));
