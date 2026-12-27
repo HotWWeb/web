@@ -1,0 +1,5919 @@
+[
+  {
+    "id": "pangu",
+    "title": "Pangu and the beginning of the world",
+    "summary": "In the best-known Chinese creation story, the giant Pangu grows inside an egg of chaos and pushes heaven and earth apart.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "china-legendary",
+    "region": "world",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "sanwu-liji",
+        "ref": "Fragment quoted in the Yiwen leiju, book 1"
+      }
+    ],
+    "note": "The story is first known from a text of the 3rd century AD, long after the other legends here."
+  },
+  {
+    "id": "nuwa-mends-the-sky",
+    "title": "Nüwa mends the sky",
+    "summary": "The goddess Nüwa repairs the broken sky with coloured stones, props it up on the legs of a turtle and stops a great flood. Other stories say she made people from clay.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "china-legendary",
+    "region": "world",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "huainanzi",
+        "ref": "Chapter 6"
+      }
+    ]
+  },
+  {
+    "id": "fuxi-and-the-trigrams",
+    "title": "Fuxi draws the eight trigrams",
+    "summary": "The sage Fuxi studies the patterns of heaven and earth and draws the eight trigrams, the basis of the Book of Changes.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "china-legendary",
+    "region": "north-china",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "yijing",
+        "ref": "Great Treatise, part 2, section 2"
+      }
+    ]
+  },
+  {
+    "id": "shennong-teaches-farming",
+    "title": "Shennong teaches farming",
+    "summary": "Shennong, the Divine Farmer, makes the first plough and teaches people to grow food and trade. He is also honoured as the founder of herbal medicine.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "china-legendary",
+    "region": "north-china",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "yijing",
+        "ref": "Great Treatise, part 2, section 2"
+      }
+    ]
+  },
+  {
+    "id": "yao-chooses-shun",
+    "title": "Yao gives the throne to Shun",
+    "summary": "Emperor Yao passes over his own son and gives the throne to Shun, a humble man known for devotion to his parents. Confucians hold this up as ideal rule.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "china-legendary",
+    "region": "north-china",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shujing",
+        "ref": "Canon of Yao"
+      },
+      {
+        "work": "mencius",
+        "ref": "5A.5"
+      }
+    ]
+  },
+  {
+    "id": "yellow-emperor",
+    "title": "The Yellow Emperor",
+    "summary": "Huangdi, the Yellow Emperor, defeats his rivals and brings order. Chinese people honour him as an ancestor, and Daoists as a master of long life.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2697,
+      "end": -2597
+    },
+    "sequence": 60,
+    "era": "china-legendary",
+    "region": "north-china",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 1"
+      }
+    ],
+    "note": "There is no evidence that he was a real person. The dates come from a later traditional count, and others are given."
+  },
+  {
+    "id": "yu-tames-the-flood",
+    "title": "Yu the Great tames the flood",
+    "summary": "Yu spends years digging channels to drain a great flood, passing his own door three times without going in. Shun makes him his heir.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2200,
+      "end": -2000
+    },
+    "sequence": 70,
+    "era": "china-legendary",
+    "region": "north-china",
+    "place": "Yellow River valley",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shujing",
+        "ref": "Tribute of Yu"
+      },
+      {
+        "work": "mencius",
+        "ref": "3A.4"
+      }
+    ],
+    "note": "The date is only a rough traditional setting."
+  },
+  {
+    "id": "xia-dynasty",
+    "title": "Xia dynasty",
+    "summary": "By tradition China's first dynasty, founded by Yu the Great.",
+    "kind": "span",
+    "date": {
+      "precision": "traditional",
+      "start": -2070,
+      "end": -1600
+    },
+    "sequence": 80,
+    "era": "china-legendary",
+    "region": "north-china",
+    "place": "Central Yellow River valley",
+    "locations": [
+      {
+        "place": "erlitou",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 2"
+      }
+    ],
+    "note": "No writing from the time survives, and scholars disagree about whether the Xia existed as later books describe. The dates are those of China's Xia–Shang–Zhou Chronology Project."
+  },
+  {
+    "id": "erlitou-palaces",
+    "title": "Palaces and ritual bronzes at Erlitou",
+    "summary": "A large town with palaces and some of China's first bronze ritual vessels grows up here. Many Chinese archaeologists link it with the Xia.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1750,
+      "end": -1530
+    },
+    "sequence": 90,
+    "era": "china-legendary",
+    "region": "north-china",
+    "place": "Erlitou, near Luoyang",
+    "locations": [
+      {
+        "place": "erlitou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Erlitou, Yanshi, Henan, dug since 1959"
+      }
+    ],
+    "note": "Nothing written has been found to confirm the link."
+  },
+  {
+    "id": "shang-dynasty",
+    "title": "Shang dynasty",
+    "summary": "The first Chinese dynasty known from its own writing. Its kings rule through war, sacrifice and divination.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1600,
+      "end": -1046
+    },
+    "sequence": 100,
+    "era": "china-shang",
+    "region": "north-china",
+    "place": "Yellow River valley",
+    "locations": [
+      {
+        "place": "yinxu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 3"
+      },
+      {
+        "work": "oracle-bones",
+        "ref": "Royal inscriptions from Yinxu"
+      }
+    ],
+    "note": "The start date is an estimate. The written record begins around 1250 BC."
+  },
+  {
+    "id": "fall-of-the-xia",
+    "title": "Tang overthrows the Xia",
+    "summary": "Tang of Shang defeats Jie, the last Xia king, saying that Heaven has ordered him to punish a cruel ruler.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1600,
+      "end": -1600
+    },
+    "sequence": 110,
+    "era": "china-legendary",
+    "region": "north-china",
+    "place": "Mingtiao",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shujing",
+        "ref": "Speech of Tang"
+      },
+      {
+        "work": "shiji",
+        "ref": "Chapter 3"
+      }
+    ],
+    "note": "The Speech of Tang was probably written centuries later."
+  },
+  {
+    "id": "tang-prays-for-rain",
+    "title": "Tang offers himself for rain",
+    "summary": "During a long drought King Tang prays at the Mulberry Grove and offers his own body as the sacrifice. Rain falls before he is harmed.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1600,
+      "end": -1550
+    },
+    "sequence": 120,
+    "era": "china-shang",
+    "region": "north-china",
+    "place": "The Mulberry Grove",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "lushi-chunqiu",
+        "ref": "Book 9, chapter 2"
+      }
+    ]
+  },
+  {
+    "id": "walled-city-at-zhengzhou",
+    "title": "A walled city at Zhengzhou",
+    "summary": "An early Shang capital rises behind huge earth walls. Workshops here cast large bronze vessels for offerings.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1600,
+      "end": -1400
+    },
+    "sequence": 130,
+    "era": "china-shang",
+    "region": "north-china",
+    "place": "Zhengzhou",
+    "locations": [
+      {
+        "place": "zhengzhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Shang city at Zhengzhou, Henan, dug since the 1950s"
+      }
+    ]
+  },
+  {
+    "id": "capital-moves-to-yin",
+    "title": "The Shang move their capital to Yin",
+    "summary": "King Pan Geng persuades his people to move, appealing to the royal ancestors. The city near modern Anyang remains the capital until the dynasty falls.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1300,
+      "end": -1250
+    },
+    "sequence": 140,
+    "era": "china-shang",
+    "region": "north-china",
+    "place": "Yin, now Anyang",
+    "locations": [
+      {
+        "place": "yinxu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shujing",
+        "ref": "Pan Geng"
+      }
+    ],
+    "note": "Some scholars think a later king made the move."
+  },
+  {
+    "id": "oracle-bones",
+    "title": "Kings question their ancestors on oracle bones",
+    "summary": "Diviners heat ox bones and turtle shells and read the cracks as answers from the ancestors. The questions carved on them are the earliest surviving body of Chinese writing.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1250,
+      "end": -1200
+    },
+    "sequence": 150,
+    "era": "china-shang",
+    "region": "north-china",
+    "place": "Yin, now Anyang",
+    "locations": [
+      {
+        "place": "yinxu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "oracle-bones",
+        "ref": "Inscriptions of King Wu Ding's reign"
+      }
+    ]
+  },
+  {
+    "id": "offerings-to-di",
+    "title": "Offerings to Di and the royal ancestors",
+    "summary": "The Shang honour a high god, Di, along with powers of nature and their own dead kings. Offerings include wine, animals and human captives.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1250,
+      "end": -1046
+    },
+    "sequence": 160,
+    "era": "china-shang",
+    "region": "north-china",
+    "place": "Yin, now Anyang",
+    "locations": [
+      {
+        "place": "yinxu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "oracle-bones",
+        "ref": "Royal inscriptions from Yinxu"
+      },
+      {
+        "work": "excavations",
+        "ref": "Royal tombs at Xibeigang, Anyang"
+      }
+    ]
+  },
+  {
+    "id": "tomb-of-fu-hao",
+    "title": "Burial of Fu Hao",
+    "summary": "Fu Hao, a wife of King Wu Ding who led armies and sacrifices, is buried with hundreds of bronzes and jades and at least 16 people.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -1200
+    },
+    "sequence": 170,
+    "era": "china-shang",
+    "region": "north-china",
+    "place": "Yin, now Anyang",
+    "locations": [
+      {
+        "place": "yinxu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Tomb 5 at Yinxu, Anyang, found in 1976"
+      }
+    ]
+  },
+  {
+    "id": "sanxingdui",
+    "title": "The bronze masks of Sanxingdui",
+    "summary": "A separate culture in Sichuan buries giant bronze masks, figures and sacred trees in pits, evidence of a religion unlike that of the Shang.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -1000
+    },
+    "sequence": 180,
+    "era": "china-shang",
+    "region": "south-china",
+    "place": "Sichuan",
+    "locations": [
+      {
+        "place": "sanxingdui",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Sacrificial pits at Sanxingdui, Guanghan, Sichuan, found in 1986 and 2019–2020"
+      }
+    ]
+  },
+  {
+    "id": "king-wen-and-the-changes",
+    "title": "King Wen and the Book of Changes",
+    "summary": "Imprisoned by the last Shang king, the Zhou leader King Wen is said to have worked out the 64 hexagrams of the Book of Changes.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1100,
+      "end": -1050
+    },
+    "sequence": 190,
+    "era": "china-shang",
+    "region": "north-china",
+    "place": "Youli",
+    "locations": [
+      {
+        "place": "youli",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 4"
+      }
+    ],
+    "note": "Scholars date the oldest part of the book to the Western Zhou, without a known author."
+  },
+  {
+    "id": "western-zhou-dynasty",
+    "title": "Western Zhou dynasty",
+    "summary": "Zhou kings rule from the Wei River valley and give lands to relatives and allies, held together by shared ancestor rites.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1046,
+      "end": -771
+    },
+    "sequence": 200,
+    "era": "china-western-zhou",
+    "region": "north-china",
+    "place": "Feng and Hao, near Xi'an",
+    "locations": [
+      {
+        "place": "fenghao",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 4"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-muye",
+    "title": "The Zhou defeat the Shang at Muye",
+    "summary": "King Wu of Zhou defeats the last Shang king, who dies in his burning palace.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1046,
+      "end": -1046
+    },
+    "sequence": 210,
+    "era": "china-western-zhou",
+    "region": "north-china",
+    "place": "Muye",
+    "locations": [
+      {
+        "place": "muye",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shujing",
+        "ref": "Speech at Mu"
+      },
+      {
+        "work": "bronzes",
+        "ref": "Li gui, found in 1976"
+      }
+    ],
+    "note": "1046 BC is the date most used today. Scholars have proposed many others between 1130 and 1018 BC."
+  },
+  {
+    "id": "mandate-of-heaven",
+    "title": "The Mandate of Heaven",
+    "summary": "The Zhou teach that Heaven gives the right to rule to the virtuous and takes it from the cruel. Every later dynasty uses this idea.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1046,
+      "end": -1035
+    },
+    "sequence": 220,
+    "era": "china-western-zhou",
+    "region": "north-china",
+    "place": "Zhou capitals",
+    "locations": [
+      {
+        "place": "fenghao",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shujing",
+        "ref": "Announcement of Shao"
+      },
+      {
+        "work": "shijing",
+        "ref": "Ode 235, King Wen"
+      }
+    ]
+  },
+  {
+    "id": "duke-of-zhou",
+    "title": "The Duke of Zhou rules for the young king",
+    "summary": "The Duke of Zhou governs for his nephew King Cheng, puts down a revolt and then hands back power. Confucius later takes him as his model.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1042,
+      "end": -1035
+    },
+    "sequence": 230,
+    "era": "china-western-zhou",
+    "region": "north-china",
+    "place": "Zhou capitals",
+    "locations": [
+      {
+        "place": "fenghao",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shujing",
+        "ref": "The Metal-Bound Coffer"
+      },
+      {
+        "work": "shiji",
+        "ref": "Chapter 33"
+      }
+    ]
+  },
+  {
+    "id": "founding-of-chengzhou",
+    "title": "A second capital in the centre of the world",
+    "summary": "The Zhou build an eastern capital at Luoyang. A bronze vessel made to mark it has the earliest known use of the words for \"China\", meaning the central lands.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1038,
+      "end": -1030
+    },
+    "sequence": 240,
+    "era": "china-western-zhou",
+    "region": "north-china",
+    "place": "Chengzhou, now Luoyang",
+    "locations": [
+      {
+        "place": "luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "bronzes",
+        "ref": "He zun"
+      },
+      {
+        "work": "shujing",
+        "ref": "Announcement concerning Luo"
+      }
+    ]
+  },
+  {
+    "id": "book-of-odes",
+    "title": "Hymns and songs of the Zhou",
+    "summary": "Temple hymns, court songs and folk songs are made that later form the Book of Odes, one of the Confucian classics.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1000,
+      "end": -600
+    },
+    "sequence": 250,
+    "era": "china-western-zhou",
+    "region": "north-china",
+    "place": "Zhou lands",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shijing",
+        "ref": "Hymns of Zhou"
+      }
+    ],
+    "note": "Tradition says that Confucius chose the 305 poems. Most scholars doubt it."
+  },
+  {
+    "id": "western-zhou-ritual-reform",
+    "title": "New rules for ancestor rites",
+    "summary": "Sets of bronze vessels become standard, with their number fixed by rank, and wine vessels give way to food vessels. Later Confucians look back to this order as \"the rites of Zhou\".",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -900,
+      "end": -850
+    },
+    "sequence": 260,
+    "era": "china-western-zhou",
+    "region": "north-china",
+    "place": "Zhou heartland",
+    "locations": [
+      {
+        "place": "zhouyuan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Bronze hoards of the Zhouyuan, Shaanxi"
+      }
+    ],
+    "note": "This change is known from finds of bronzes. No written source describes it."
+  },
+  {
+    "id": "gonghe-regency",
+    "title": "The first firm date in Chinese history",
+    "summary": "An uprising drives out King Li, and others govern in his place. From this year on, Chinese records can be dated year by year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -841,
+      "end": -841
+    },
+    "sequence": 270,
+    "era": "china-western-zhou",
+    "region": "north-china",
+    "place": "Hao",
+    "locations": [
+      {
+        "place": "fenghao",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 14"
+      },
+      {
+        "work": "shiji",
+        "ref": "Chapter 4"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-the-western-zhou",
+    "title": "The Zhou capital falls",
+    "summary": "Rebels and Quanrong warriors kill King You. His son moves the court east to Luoyang, and royal power never recovers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -771,
+      "end": -771
+    },
+    "sequence": 280,
+    "era": "china-western-zhou",
+    "region": "north-china",
+    "place": "Hao",
+    "locations": [
+      {
+        "place": "fenghao",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 4"
+      }
+    ]
+  },
+  {
+    "id": "spring-and-autumn-period",
+    "title": "Spring and Autumn period",
+    "summary": "Rival states fight and make sworn alliances under the Zhou kings. The period is named after the chronicle of Confucius's home state, Lu.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -770,
+      "end": -476
+    },
+    "sequence": 290,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "The Zhou states",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "zuozhuan",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Historians end the period in different years between 481 and 403 BC."
+  },
+  {
+    "id": "eastern-zhou-dynasty",
+    "title": "Eastern Zhou dynasty",
+    "summary": "Zhou kings keep their sacred role at Luoyang while the lords of the states hold the real power. China's great schools of thought begin in this age.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -770,
+      "end": -256
+    },
+    "sequence": 300,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 4"
+      }
+    ]
+  },
+  {
+    "id": "laozi-and-the-daodejing",
+    "title": "Laozi and the Daodejing",
+    "summary": "Laozi, keeper of the Zhou archives, is said to leave for the west and write down his teaching on the Dao, the Way, for the guard at the pass.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -600,
+      "end": -500
+    },
+    "sequence": 310,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Luoyang and the western pass",
+    "locations": [
+      {
+        "place": "luoyang",
+        "certainty": "traditional"
+      },
+      {
+        "place": "hangu-pass",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 63"
+      },
+      {
+        "work": "daodejing",
+        "ref": "Chapters 1–81"
+      }
+    ],
+    "note": "Whether Laozi was a real person is debated. Most scholars date the book to the 4th or 3rd century BC, with several authors."
+  },
+  {
+    "id": "birth-of-confucius",
+    "title": "Birth of Confucius",
+    "summary": "Kong Qiu, known in the West as Confucius, is born in the state of Lu.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -551,
+      "end": -551
+    },
+    "sequence": 320,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Zou, near Qufu",
+    "locations": [
+      {
+        "place": "qufu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 47"
+      }
+    ],
+    "note": "Other early sources give 552 BC."
+  },
+  {
+    "id": "confucius-leaves-lu",
+    "title": "Confucius leaves home to seek a wise ruler",
+    "summary": "Disappointed with the rulers of Lu, Confucius sets out with his students. They travel from state to state for about 14 years, but no ruler puts his ideas into practice.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -497,
+      "end": -497
+    },
+    "sequence": 330,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Qufu, capital of Lu",
+    "locations": [
+      {
+        "place": "qufu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "analects",
+        "ref": "18.4"
+      },
+      {
+        "work": "shiji",
+        "ref": "Chapter 47"
+      }
+    ]
+  },
+  {
+    "id": "confucius-returns-to-lu",
+    "title": "Confucius returns home to teach",
+    "summary": "Confucius spends his last years teaching. Tradition says that he edited the classics in these years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -484,
+      "end": -484
+    },
+    "sequence": 340,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Qufu, capital of Lu",
+    "locations": [
+      {
+        "place": "qufu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "analects",
+        "ref": "9.15"
+      },
+      {
+        "work": "zuozhuan",
+        "ref": "Duke Ai, year 11"
+      }
+    ]
+  },
+  {
+    "id": "death-of-confucius",
+    "title": "Death of Confucius",
+    "summary": "Confucius dies and is buried by the Si River. His students mourn for three years, and their record of his sayings grows into the Analects.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -479,
+      "end": -479
+    },
+    "sequence": 350,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Qufu, capital of Lu",
+    "locations": [
+      {
+        "place": "qufu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "zuozhuan",
+        "ref": "Duke Ai, year 16"
+      },
+      {
+        "work": "shiji",
+        "ref": "Chapter 47"
+      }
+    ]
+  },
+  {
+    "id": "warring-states-period",
+    "title": "Warring States period",
+    "summary": "Seven large states fight for control. Their rulers compete for advisers, and many schools of thought flourish.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -475,
+      "end": -221
+    },
+    "sequence": 360,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "The Zhou states",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 15"
+      }
+    ],
+    "note": "Historians begin the period in different years between 481 and 403 BC."
+  },
+  {
+    "id": "bells-of-marquis-yi",
+    "title": "The bells of Marquis Yi of Zeng",
+    "summary": "A ruler is buried with a set of 65 bronze bells that still play, showing the central place of music in the rites of the age.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -433,
+      "end": -433
+    },
+    "sequence": 370,
+    "era": "china-eastern-zhou",
+    "region": "south-china",
+    "place": "Suizhou",
+    "locations": [
+      {
+        "place": "suizhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Tomb of Marquis Yi of Zeng, Leigudun, found in 1977"
+      }
+    ]
+  },
+  {
+    "id": "mozi-universal-love",
+    "title": "Mozi teaches care for everyone",
+    "summary": "Mozi argues that people should care for all others equally, obey the will of Heaven, end wars of attack and give up costly funerals. His followers rival the Confucians for two centuries.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -430,
+      "end": -390
+    },
+    "sequence": 380,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "State of Lu",
+    "locations": [
+      {
+        "place": "qufu",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mozi",
+        "ref": "Chapters 14–16 and 26–28"
+      }
+    ],
+    "note": "His home state and exact years are uncertain."
+  },
+  {
+    "id": "shang-yang-reforms",
+    "title": "Shang Yang remakes Qin by law",
+    "summary": "Minister Shang Yang gives Qin strict laws, rewards for war and farming, and direct royal rule. These ideas, later called Legalism, make Qin the strongest state.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -359,
+      "end": -350
+    },
+    "sequence": 390,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "State of Qin",
+    "locations": [
+      {
+        "place": "xianyang",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 68"
+      }
+    ],
+    "note": "The first reforms were made at Yueyang. The capital moved to Xianyang in 350 BC."
+  },
+  {
+    "id": "zhuangzi",
+    "title": "Zhuangzi and the freedom of the Way",
+    "summary": "Zhuangzi turns down high office and teaches through playful stories, such as his dream of being a butterfly. His book becomes a Daoist classic.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -340,
+      "end": -286
+    },
+    "sequence": 400,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Meng, in the state of Song",
+    "locations": [
+      {
+        "place": "shangqiu",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "zhuangzi",
+        "ref": "Chapters 1–7"
+      },
+      {
+        "work": "shiji",
+        "ref": "Chapter 63"
+      }
+    ],
+    "note": "Most scholars credit only the first seven chapters to him."
+  },
+  {
+    "id": "mencius-and-king-hui",
+    "title": "Mencius debates with King Hui of Liang",
+    "summary": "Mencius tells the king to speak of goodness and right, not of profit. He teaches that human nature is good and that people may remove a cruel ruler.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -320,
+      "end": -319
+    },
+    "sequence": 410,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Daliang, now Kaifeng",
+    "locations": [
+      {
+        "place": "kaifeng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mencius",
+        "ref": "1A.1–5"
+      }
+    ]
+  },
+  {
+    "id": "guodian-texts",
+    "title": "The oldest copies of the Daodejing",
+    "summary": "Bamboo strips with parts of the Daodejing and lost Confucian texts are placed in a tomb in the state of Chu.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -310,
+      "end": -278
+    },
+    "sequence": 420,
+    "era": "china-eastern-zhou",
+    "region": "south-china",
+    "place": "Guodian, near Jingmen",
+    "locations": [
+      {
+        "place": "guodian",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Guodian tomb 1, Hubei, found in 1993"
+      }
+    ]
+  },
+  {
+    "id": "zou-yan-five-phases",
+    "title": "Zou Yan and the five phases",
+    "summary": "Zou Yan explains nature and the rise and fall of dynasties by a cycle of earth, wood, metal, fire and water. The idea shapes Chinese religion, medicine and politics.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -300,
+      "end": -240
+    },
+    "sequence": 430,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Linzi, capital of Qi",
+    "locations": [
+      {
+        "place": "linzi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 74"
+      }
+    ]
+  },
+  {
+    "id": "xunzi",
+    "title": "Xunzi teaches at the Jixia Academy",
+    "summary": "The Confucian teacher Xunzi argues that people are not born good and need ritual and learning. He sees Heaven as nature, not as a god who answers prayers.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -280,
+      "end": -255
+    },
+    "sequence": 440,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Linzi, capital of Qi",
+    "locations": [
+      {
+        "place": "linzi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "xunzi",
+        "ref": "Chapter 23"
+      },
+      {
+        "work": "shiji",
+        "ref": "Chapter 74"
+      }
+    ]
+  },
+  {
+    "id": "qin-ends-the-zhou",
+    "title": "Qin ends the Zhou",
+    "summary": "Qin troops take the last lands of the Zhou king. A line of kings of nearly eight centuries comes to an end.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -256,
+      "end": -256
+    },
+    "sequence": 450,
+    "era": "china-eastern-zhou",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 4"
+      }
+    ]
+  },
+  {
+    "id": "qin-dynasty",
+    "title": "Qin dynasty",
+    "summary": "The first empire to rule all the Chinese states. It lasts only 15 years.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -221,
+      "end": -206
+    },
+    "sequence": 460,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Xianyang",
+    "locations": [
+      {
+        "place": "xianyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 6"
+      }
+    ],
+    "note": "Some books end it in 207 BC."
+  },
+  {
+    "id": "first-emperor-unites-china",
+    "title": "The First Emperor unites China",
+    "summary": "The king of Qin conquers the last rival state and takes a new title, huangdi, which joins two words used for gods and sage-kings.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -221,
+      "end": -221
+    },
+    "sequence": 470,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Xianyang",
+    "locations": [
+      {
+        "place": "xianyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 6"
+      }
+    ]
+  },
+  {
+    "id": "first-emperor-at-mount-tai",
+    "title": "The First Emperor sacrifices on Mount Tai",
+    "summary": "He performs the feng and shan sacrifices to Heaven and Earth, a claim to have received the Mandate of Heaven.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -219,
+      "end": -219
+    },
+    "sequence": 480,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Mount Tai",
+    "locations": [
+      {
+        "place": "mount-tai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 28"
+      }
+    ]
+  },
+  {
+    "id": "search-for-the-immortals",
+    "title": "A voyage to find the immortals",
+    "summary": "Seeking a medicine against death, the First Emperor sends Xu Fu to sea with young men and women to find the islands of the immortals. He never returns.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -219,
+      "end": -219
+    },
+    "sequence": 490,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Langya, on the Yellow Sea",
+    "locations": [
+      {
+        "place": "langya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 6"
+      },
+      {
+        "work": "shiji",
+        "ref": "Chapter 118"
+      }
+    ]
+  },
+  {
+    "id": "burning-of-the-books",
+    "title": "Burning of the books",
+    "summary": "The emperor orders privately owned histories, Odes and Documents to be burned. The next year more than 460 scholars are said to be put to death.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -213,
+      "end": -212
+    },
+    "sequence": 500,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Xianyang",
+    "locations": [
+      {
+        "place": "xianyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 6"
+      }
+    ],
+    "note": "The story comes from a Han historian, and scholars debate how far it is exaggerated."
+  },
+  {
+    "id": "burial-of-the-first-emperor",
+    "title": "The First Emperor and his clay army",
+    "summary": "The First Emperor dies on tour and is buried under a great mound, guarded by thousands of clay soldiers made to serve him after death.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -210,
+      "end": -210
+    },
+    "sequence": 510,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Lintong, near Xi'an",
+    "locations": [
+      {
+        "place": "qin-mausoleum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 6"
+      },
+      {
+        "work": "excavations",
+        "ref": "Pits of the Terracotta Army, found in 1974"
+      }
+    ]
+  },
+  {
+    "id": "western-han-dynasty",
+    "title": "Western Han dynasty",
+    "summary": "Founded by Liu Bang, a commoner. The Han make Confucian learning the basis of government, and most Chinese people still call themselves Han.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -202,
+      "end": 9
+    },
+    "sequence": 520,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 8"
+      },
+      {
+        "work": "hanshu",
+        "ref": "Chapters 1–12"
+      }
+    ],
+    "note": "Some books count it from 206 BC, when Liu Bang became king of Han."
+  },
+  {
+    "id": "huang-lao-at-the-han-court",
+    "title": "The Han court follows the Yellow Emperor and Laozi",
+    "summary": "Empress Dou and other leaders favour the Huang-Lao teaching, which prizes light government and leaving people in peace.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -180,
+      "end": -135
+    },
+    "sequence": 530,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 49"
+      },
+      {
+        "work": "shiji",
+        "ref": "Chapter 121"
+      }
+    ]
+  },
+  {
+    "id": "mawangdui-burials",
+    "title": "Silk books in the Mawangdui tombs",
+    "summary": "Two copies of the Daodejing and other lost texts are buried with a nobleman. A silk banner in a neighbouring tomb shows the soul's way to heaven.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -168,
+      "end": -168
+    },
+    "sequence": 540,
+    "era": "china-qin-han",
+    "region": "south-china",
+    "place": "Changsha",
+    "locations": [
+      {
+        "place": "changsha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Mawangdui tomb 3, Changsha, found in 1973"
+      }
+    ]
+  },
+  {
+    "id": "zhang-qian-opens-the-west",
+    "title": "Zhang Qian opens the way west",
+    "summary": "Sent to find allies, Zhang Qian brings back the first reports of Central Asia. Trade grows along the Silk Roads, which later carry Buddhism to China.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -138,
+      "end": -126
+    },
+    "sequence": 550,
+    "era": "china-qin-han",
+    "region": "western-regions",
+    "place": "Central Asia",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      },
+      {
+        "place": "fergana",
+        "certainty": "approximate"
+      },
+      {
+        "place": "bactra",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 123"
+      }
+    ]
+  },
+  {
+    "id": "five-classics-made-official",
+    "title": "The Confucian classics become official learning",
+    "summary": "Emperor Wu appoints teachers for the Five Classics, and an imperial academy follows in 124 BC. Dong Zhongshu links Confucian ethics with the signs of Heaven.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -136,
+      "end": -136
+    },
+    "sequence": 560,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "hanshu",
+        "ref": "Chapter 6"
+      },
+      {
+        "work": "hanshu",
+        "ref": "Chapter 56"
+      }
+    ],
+    "note": "How far Dong Zhongshu brought about the change is debated."
+  },
+  {
+    "id": "worship-of-taiyi-and-houtu",
+    "title": "Emperor Wu's great altars",
+    "summary": "Emperor Wu sets up state sacrifices to Taiyi, the Great One, and to Houtu, the Earth.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -113,
+      "end": -112
+    },
+    "sequence": 570,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Ganquan and Fenyin",
+    "locations": [
+      {
+        "place": "ganquan",
+        "certainty": "known"
+      },
+      {
+        "place": "fenyin",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 28"
+      }
+    ]
+  },
+  {
+    "id": "emperor-wu-at-mount-tai",
+    "title": "Emperor Wu sacrifices on Mount Tai",
+    "summary": "Emperor Wu performs the feng and shan sacrifices, hoping like the Yellow Emperor to become immortal.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -110,
+      "end": -110
+    },
+    "sequence": 580,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Mount Tai",
+    "locations": [
+      {
+        "place": "mount-tai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 28"
+      }
+    ]
+  },
+  {
+    "id": "records-of-the-historian",
+    "title": "Sima Qian writes the Records of the Historian",
+    "summary": "Sima Qian finishes a history of China from the Yellow Emperor to his own day. Much of this timeline before the Han depends on it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -94,
+      "end": -86
+    },
+    "sequence": 590,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "shiji",
+        "ref": "Chapter 130"
+      },
+      {
+        "work": "hanshu",
+        "ref": "Chapter 62"
+      }
+    ]
+  },
+  {
+    "id": "shiqu-pavilion",
+    "title": "Scholars settle the meaning of the classics",
+    "summary": "Emperor Xuan calls Confucian scholars to the Shiqu Pavilion to debate the classics, and judges the results himself.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -51,
+      "end": -51
+    },
+    "sequence": 600,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "hanshu",
+        "ref": "Chapter 8"
+      },
+      {
+        "work": "hanshu",
+        "ref": "Chapter 88"
+      }
+    ]
+  },
+  {
+    "id": "queen-mother-of-the-west",
+    "title": "Crowds await the Queen Mother of the West",
+    "summary": "In a time of drought, crowds cross the land passing on tokens of the Queen Mother of the West, a goddess who gives long life. They sing and dance in the capital.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -3,
+      "end": -3
+    },
+    "sequence": 610,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "hanshu",
+        "ref": "Chapter 27"
+      }
+    ]
+  },
+  {
+    "id": "first-report-of-buddhism",
+    "title": "A first report of Buddhist teaching",
+    "summary": "An envoy of the Yuezhi, a people of Central Asia, is said to teach a Buddhist scripture by word of mouth to a Chinese student at court.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -2,
+      "end": -2
+    },
+    "sequence": 620,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "weilue",
+        "ref": "Quoted in Records of the Three Kingdoms, chapter 30"
+      }
+    ],
+    "note": "Known only from a later text. Many scholars accept it, while others doubt it."
+  },
+  {
+    "id": "altars-of-heaven-and-earth",
+    "title": "Altars to Heaven and Earth at the capital",
+    "summary": "Wang Mang fixes the worship of Heaven south of the capital and of Earth to the north. Later dynasties follow this pattern.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 5,
+      "end": 5
+    },
+    "sequence": 630,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "hanshu",
+        "ref": "Chapter 25"
+      }
+    ]
+  },
+  {
+    "id": "xin-dynasty",
+    "title": "Xin dynasty",
+    "summary": "Wang Mang takes the throne, claiming signs from Heaven, and tries to revive the order of the early Zhou. Floods and revolts bring him down.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 9,
+      "end": 23
+    },
+    "sequence": 640,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "hanshu",
+        "ref": "Chapter 99"
+      }
+    ]
+  },
+  {
+    "id": "eastern-han-dynasty",
+    "title": "Eastern Han dynasty",
+    "summary": "The Han are restored at Luoyang. Buddhism arrives and the first organised Daoist movements appear.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 25,
+      "end": 220
+    },
+    "sequence": 650,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "houhanshu",
+        "ref": "Chapters 1–9"
+      }
+    ]
+  },
+  {
+    "id": "prince-ying-of-chu",
+    "title": "A Han prince honours the Buddha",
+    "summary": "An imperial edict praises Prince Ying of Chu for honouring both Huang-Lao and the Buddha and for feeding monks. This is the first firm evidence of Buddhists in China.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 65,
+      "end": 65
+    },
+    "sequence": 660,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Pengcheng, now Xuzhou",
+    "locations": [
+      {
+        "place": "pengcheng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "houhanshu",
+        "ref": "Chapter 42"
+      }
+    ]
+  },
+  {
+    "id": "white-horse-temple",
+    "title": "White Horse Temple",
+    "summary": "Emperor Ming dreams of a golden figure and sends envoys west. They return with two monks and scriptures on a white horse, and China's first Buddhist temple is built for them.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 67,
+      "end": 68
+    },
+    "sequence": 670,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "white-horse-temple",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "houhanshu",
+        "ref": "Chapter 88"
+      },
+      {
+        "work": "gaoseng-zhuan",
+        "ref": "Book 1"
+      }
+    ],
+    "note": "The dream is told in early sources. The monks, the horse and the temple appear in later versions."
+  },
+  {
+    "id": "white-tiger-hall",
+    "title": "Debates in the White Tiger Hall",
+    "summary": "Emperor Zhang gathers scholars to agree the meaning of the classics. The record sets out the bonds between ruler and minister, father and son, and husband and wife.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 79,
+      "end": 79
+    },
+    "sequence": 680,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "houhanshu",
+        "ref": "Chapter 3"
+      }
+    ]
+  },
+  {
+    "id": "celestial-masters",
+    "title": "Laozi appears to Zhang Daoling",
+    "summary": "Zhang Daoling is said to receive a covenant from Laozi, now worshipped as a god. He founds the Way of the Celestial Masters, the first lasting Daoist church.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 142,
+      "end": 142
+    },
+    "sequence": 690,
+    "era": "china-qin-han",
+    "region": "south-china",
+    "place": "Mount Heming, Sichuan",
+    "locations": [
+      {
+        "place": "mount-heming",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "sanguozhi",
+        "ref": "Chapter 8"
+      },
+      {
+        "work": "shenxian-zhuan",
+        "ref": "Book 5"
+      }
+    ]
+  },
+  {
+    "id": "an-shigao",
+    "title": "An Shigao translates Buddhist texts",
+    "summary": "A Parthian monk settles at Luoyang and makes the first Chinese translations of Buddhist texts known to survive, many of them on meditation.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 148,
+      "end": 170
+    },
+    "sequence": 700,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "gaoseng-zhuan",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "emperor-huan-worships-laozi",
+    "title": "The emperor sacrifices to Laozi and the Buddha",
+    "summary": "Emperor Huan sends officials to sacrifice at Laozi's birthplace, then worships Laozi in the palace, where the Buddha is honoured too.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 165,
+      "end": 166
+    },
+    "sequence": 710,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Laozi's birthplace and Luoyang",
+    "locations": [
+      {
+        "place": "luyi",
+        "certainty": "traditional"
+      },
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "houhanshu",
+        "ref": "Chapter 7"
+      }
+    ]
+  },
+  {
+    "id": "xiping-stone-classics",
+    "title": "The classics are carved in stone",
+    "summary": "The approved text of the Confucian classics is carved on stone slabs outside the Imperial Academy for all to copy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 175,
+      "end": 183
+    },
+    "sequence": 720,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "houhanshu",
+        "ref": "Chapter 60"
+      }
+    ]
+  },
+  {
+    "id": "lokaksema",
+    "title": "Mahayana texts reach China",
+    "summary": "The monk Lokaksema translates the first Mahayana scriptures into Chinese, including one on the perfection of wisdom.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 178,
+      "end": 189
+    },
+    "sequence": 730,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "chu-sanzang-jiji",
+        "ref": "Book 13"
+      }
+    ]
+  },
+  {
+    "id": "yellow-turban-rebellion",
+    "title": "The Yellow Turban rebellion",
+    "summary": "Zhang Jue, a healer who preaches a coming age of Great Peace, leads hundreds of thousands of followers against the Han. The revolt is crushed, but the dynasty never recovers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 184,
+      "end": 184
+    },
+    "sequence": 740,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Julu",
+    "locations": [
+      {
+        "place": "julu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "houhanshu",
+        "ref": "Chapter 71"
+      }
+    ]
+  },
+  {
+    "id": "zhang-lu-surrenders",
+    "title": "The Celestial Masters lose their state",
+    "summary": "Zhang Lu, grandson of Zhang Daoling, has governed the Hanzhong valley as a Daoist state for a generation. He surrenders to Cao Cao, and his followers carry their faith across the north.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 215,
+      "end": 215
+    },
+    "sequence": 750,
+    "era": "china-qin-han",
+    "region": "north-china",
+    "place": "Hanzhong",
+    "locations": [
+      {
+        "place": "hanzhong",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "sanguozhi",
+        "ref": "Chapter 8"
+      }
+    ]
+  },
+  {
+    "id": "three-kingdoms",
+    "title": "Three Kingdoms",
+    "summary": "The Han empire splits into Wei, Shu and Wu. Its wars become the subject of famous stories, and the general Guan Yu is later worshipped as a god.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 220,
+      "end": 280
+    },
+    "sequence": 760,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Luoyang, Chengdu and Nanjing",
+    "locations": [
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      },
+      {
+        "place": "chengdu",
+        "certainty": "known"
+      },
+      {
+        "place": "jiankang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "sanguozhi",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "wang-bi",
+    "title": "Wang Bi rereads the Daodejing",
+    "summary": "The young scholar Wang Bi writes commentaries on the Daodejing and the Book of Changes. His \"dark learning\" later helps Chinese readers to approach Buddhism.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 240,
+      "end": 249
+    },
+    "sequence": 770,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "sanguozhi",
+        "ref": "Chapter 28"
+      }
+    ]
+  },
+  {
+    "id": "buddhism-reaches-nanjing",
+    "title": "Buddhism reaches Nanjing",
+    "summary": "The monk Kang Senghui comes to the capital of Wu. He is said to win over its ruler when a relic of the Buddha appears, and the first temple in the city is built.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 247,
+      "end": 247
+    },
+    "sequence": 780,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Jianye, now Nanjing",
+    "locations": [
+      {
+        "place": "jiankang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "gaoseng-zhuan",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "zhu-shixing",
+    "title": "The first Chinese pilgrim goes west",
+    "summary": "Unhappy with poor translations, Zhu Shixing travels to Khotan to find a better text of the perfection of wisdom. He sends it back and stays there until he dies.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 260,
+      "end": 260
+    },
+    "sequence": 790,
+    "era": "china-division",
+    "region": "western-regions",
+    "place": "Khotan",
+    "locations": [
+      {
+        "place": "khotan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "chu-sanzang-jiji",
+        "ref": "Book 13"
+      },
+      {
+        "work": "gaoseng-zhuan",
+        "ref": "Book 4"
+      }
+    ]
+  },
+  {
+    "id": "western-jin-dynasty",
+    "title": "Western Jin dynasty",
+    "summary": "The Jin briefly reunite China before civil war and invasion destroy their rule in the north.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 266,
+      "end": 316
+    },
+    "sequence": 800,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jinshu",
+        "ref": "Chapters 3–5"
+      }
+    ],
+    "note": "Some books give 265, because the change came in the last weeks of the Chinese year."
+  },
+  {
+    "id": "dharmaraksha-lotus-sutra",
+    "title": "The Lotus Sutra in Chinese",
+    "summary": "Dharmaraksha, a monk from Dunhuang, makes the first full Chinese translation of the Lotus Sutra to survive.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 286,
+      "end": 286
+    },
+    "sequence": 810,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "chu-sanzang-jiji",
+        "ref": "Books 8 and 13"
+      }
+    ]
+  },
+  {
+    "id": "sixteen-kingdoms",
+    "title": "Sixteen Kingdoms",
+    "summary": "Short-lived states, many founded by peoples from the steppe, divide the north. Several of their rulers support Buddhism.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 304,
+      "end": 439
+    },
+    "sequence": 820,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "North China",
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jinshu",
+        "ref": "Chapters 101–130"
+      }
+    ]
+  },
+  {
+    "id": "fotucheng",
+    "title": "Fotucheng wins over a warlord",
+    "summary": "The monk Fotucheng impresses the warlord Shi Le with wonders and urges him to spare lives. Under his kingdom, Later Zhao, Buddhism spreads widely in the north.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 311,
+      "end": 312
+    },
+    "sequence": 830,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Xiangguo, now Xingtai",
+    "locations": [
+      {
+        "place": "xiangguo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "gaoseng-zhuan",
+        "ref": "Book 9"
+      }
+    ]
+  },
+  {
+    "id": "eastern-jin-dynasty",
+    "title": "Eastern Jin dynasty",
+    "summary": "The Jin court flees south of the Yangtze. Buddhist and Daoist ideas spread among the great families there.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 317,
+      "end": 420
+    },
+    "sequence": 840,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Jiankang, now Nanjing",
+    "locations": [
+      {
+        "place": "jiankang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jinshu",
+        "ref": "Chapters 6–10"
+      }
+    ]
+  },
+  {
+    "id": "ge-hong-baopuzi",
+    "title": "Ge Hong's search for immortality",
+    "summary": "Ge Hong finishes The Master Who Embraces Simplicity, a guide to elixirs, breathing and the life of the immortals.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 317,
+      "end": 330
+    },
+    "sequence": 850,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Jurong, near Nanjing",
+    "locations": [
+      {
+        "place": "mount-mao",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "baopuzi",
+        "ref": "Inner chapters 1–20"
+      }
+    ]
+  },
+  {
+    "id": "shangqing-revelations",
+    "title": "Visions on Mount Mao",
+    "summary": "Yang Xi receives night visits from Daoist immortals and writes down their words. They become the scriptures of the Shangqing, or Highest Clarity, school.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 364,
+      "end": 370
+    },
+    "sequence": 860,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Mount Mao",
+    "locations": [
+      {
+        "place": "mount-mao",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "zhengao",
+        "ref": "Books 19–20"
+      }
+    ]
+  },
+  {
+    "id": "mogao-caves",
+    "title": "First cave at Dunhuang",
+    "summary": "The monk Yuezun sees a vision of golden light and carves the first of the Mogao Caves. Hundreds more follow over the next thousand years.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 366,
+      "end": 366
+    },
+    "sequence": 870,
+    "era": "china-division",
+    "region": "western-regions",
+    "place": "Mogao Caves, Dunhuang",
+    "locations": [
+      {
+        "place": "mogao-caves",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mogao-stele",
+        "ref": "Stele of Li Junxiu, AD 698"
+      },
+      {
+        "work": "unesco",
+        "ref": "Mogao Caves (site 440)"
+      }
+    ]
+  },
+  {
+    "id": "northern-dynasties",
+    "title": "Northern dynasties",
+    "summary": "The Northern Wei, founded by the Xianbei people, unites the north and later splits. Its rulers pay for great Buddhist cave temples.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 386,
+      "end": 581
+    },
+    "sequence": 880,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Datong, Luoyang and other capitals",
+    "locations": [
+      {
+        "place": "pingcheng",
+        "certainty": "known"
+      },
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "weishu",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "The Northern Wei was founded in 386 and united the north in 439."
+  },
+  {
+    "id": "lingbao-scriptures",
+    "title": "The Lingbao scriptures",
+    "summary": "Ge Chaofu brings out the Lingbao, or Numinous Treasure, scriptures. They join Daoist ritual with Buddhist ideas such as rebirth and the saving of all beings.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 397,
+      "end": 402
+    },
+    "sequence": 890,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Near Nanjing",
+    "locations": [
+      {
+        "place": "jiankang",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "zhengao",
+        "ref": "Book 19"
+      }
+    ]
+  },
+  {
+    "id": "faxian-pilgrimage",
+    "title": "Faxian's journey to India",
+    "summary": "The monk Faxian, already about 60, walks to India for monastic rules and sails home by Sri Lanka. He writes the earliest surviving account of such a journey by a Chinese pilgrim.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 399,
+      "end": 412
+    },
+    "sequence": 900,
+    "era": "china-division",
+    "region": "india",
+    "place": "India and Sri Lanka",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      },
+      {
+        "place": "dunhuang",
+        "certainty": "known"
+      },
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      },
+      {
+        "place": "anuradhapura",
+        "certainty": "known"
+      },
+      {
+        "place": "mount-lao",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "foguoji",
+        "ref": "Chapters 1–40"
+      }
+    ],
+    "note": "Some date his return to 413 or 414."
+  },
+  {
+    "id": "kumarajiva-in-changan",
+    "title": "Kumarajiva comes to Chang'an",
+    "summary": "The Kuchean monk Kumarajiva leads a large team that puts major Mahayana texts into clear Chinese. His Lotus Sutra and Diamond Sutra are still chanted today.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 401,
+      "end": 402
+    },
+    "sequence": 910,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "gaoseng-zhuan",
+        "ref": "Book 2"
+      }
+    ],
+    "note": "He arrived at the end of the Chinese year 401, which was early 402 in the Western calendar."
+  },
+  {
+    "id": "huiyuan-pure-land-vow",
+    "title": "A vow to be reborn in the Pure Land",
+    "summary": "Huiyuan and 123 followers vow before an image of Amitabha Buddha to be reborn in his Western Paradise. Pure Land Buddhists later count Huiyuan as their founder in China.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 402,
+      "end": 402
+    },
+    "sequence": 920,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Donglin Temple, Mount Lu",
+    "locations": [
+      {
+        "place": "mount-lu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "gaoseng-zhuan",
+        "ref": "Book 6"
+      }
+    ]
+  },
+  {
+    "id": "monks-do-not-bow",
+    "title": "Monks need not bow to kings",
+    "summary": "Huiyuan argues that monks stand outside ordinary society and owe rulers no bow. The Jin court accepts this.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 404,
+      "end": 404
+    },
+    "sequence": 930,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Mount Lu",
+    "locations": [
+      {
+        "place": "mount-lu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "hongming-ji",
+        "ref": "Book 5"
+      }
+    ]
+  },
+  {
+    "id": "southern-dynasties",
+    "title": "Southern dynasties",
+    "summary": "The Song, Qi, Liang and Chen rule the south in turn from Nanjing, a city of hundreds of Buddhist temples.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 420,
+      "end": 589
+    },
+    "sequence": 940,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Jiankang, now Nanjing",
+    "locations": [
+      {
+        "place": "jiankang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "liangshu",
+        "ref": "Chapters 1–6"
+      }
+    ]
+  },
+  {
+    "id": "kou-qianzhi",
+    "title": "Daoism becomes a state religion in the north",
+    "summary": "Kou Qianzhi brings reformed Celestial Master teachings to the Northern Wei court. In 442 the emperor receives Daoist registers at the altar.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 424,
+      "end": 442
+    },
+    "sequence": 950,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Pingcheng, now Datong",
+    "locations": [
+      {
+        "place": "pingcheng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "weishu",
+        "ref": "Chapter 114"
+      }
+    ]
+  },
+  {
+    "id": "northern-wei-persecution",
+    "title": "First great persecution of Buddhism",
+    "summary": "After weapons are found in a Chang'an monastery, Emperor Taiwu orders temples and images destroyed and monks killed. The ban ends after his death in 452.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 446,
+      "end": 446
+    },
+    "sequence": 960,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Northern Wei lands",
+    "locations": [
+      {
+        "place": "pingcheng",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "weishu",
+        "ref": "Chapter 114"
+      }
+    ]
+  },
+  {
+    "id": "yungang-caves",
+    "title": "The Yungang caves",
+    "summary": "To make amends for the persecution, the monk Tanyao has five huge Buddhas carved in the cliffs. They are often said to honour Northern Wei emperors.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 460,
+      "end": 465
+    },
+    "sequence": 970,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Yungang, near Datong",
+    "locations": [
+      {
+        "place": "yungang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "weishu",
+        "ref": "Chapter 114"
+      },
+      {
+        "work": "unesco",
+        "ref": "Yungang Grottoes (site 1039)"
+      }
+    ]
+  },
+  {
+    "id": "lu-xiujing-canon",
+    "title": "The first Daoist canon",
+    "summary": "Lu Xiujing presents a list of Daoist scriptures to the throne. His three divisions still shape the Daoist canon.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 471,
+      "end": 471
+    },
+    "sequence": 980,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Jiankang, now Nanjing",
+    "locations": [
+      {
+        "place": "jiankang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "guang-hongming-ji",
+        "ref": "Book 9"
+      }
+    ]
+  },
+  {
+    "id": "tao-hongjing",
+    "title": "Tao Hongjing retires to Mount Mao",
+    "summary": "The scholar Tao Hongjing leaves the court and gathers the Shangqing revelations. Emperors still send to ask his advice, and he is called \"the minister in the mountains\".",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 492,
+      "end": 492
+    },
+    "sequence": 990,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Mount Mao",
+    "locations": [
+      {
+        "place": "mount-mao",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "liangshu",
+        "ref": "Chapter 51"
+      }
+    ]
+  },
+  {
+    "id": "longmen-caves",
+    "title": "The Longmen caves",
+    "summary": "When the Northern Wei move to Luoyang, believers begin carving Buddhas in the cliffs nearby. Work goes on for some 400 years.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 493,
+      "end": 495
+    },
+    "sequence": 1000,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Longmen, near Luoyang",
+    "locations": [
+      {
+        "place": "longmen",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "weishu",
+        "ref": "Chapter 114"
+      },
+      {
+        "work": "unesco",
+        "ref": "Longmen Grottoes (site 1003)"
+      }
+    ]
+  },
+  {
+    "id": "shaolin-temple",
+    "title": "Shaolin Temple is founded",
+    "summary": "Emperor Xiaowen builds the temple for the Indian monk Batuo. It is later linked with Chan Buddhism and martial arts.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 495,
+      "end": 496
+    },
+    "sequence": 1010,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Mount Song",
+    "locations": [
+      {
+        "place": "shaolin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "weishu",
+        "ref": "Chapter 114"
+      }
+    ]
+  },
+  {
+    "id": "yongning-pagoda",
+    "title": "The great pagoda of Luoyang",
+    "summary": "Empress Dowager Hu builds a towering wooden pagoda, among the tallest buildings of its age. Lightning destroys it in 534.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 516,
+      "end": 516
+    },
+    "sequence": 1020,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Yongning Temple, Luoyang",
+    "locations": [
+      {
+        "place": "han-luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "luoyang-qielan-ji",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "bodhidharma",
+    "title": "Bodhidharma brings Chan to China",
+    "summary": "The Indian monk Bodhidharma teaches meditation, or Chan, known in Japan as Zen. Legend says that he faced a wall for nine years at Shaolin.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 520,
+      "end": 527
+    },
+    "sequence": 1030,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Shaolin Temple",
+    "locations": [
+      {
+        "place": "shaolin",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "xu-gaoseng-zhuan",
+        "ref": "Book 16"
+      },
+      {
+        "work": "jingde-chuandeng-lu",
+        "ref": "Book 3"
+      }
+    ],
+    "note": "The earliest sources say little about him and do not mention Shaolin. Dates for his arrival range from before 479 to 527."
+  },
+  {
+    "id": "emperor-wu-of-liang",
+    "title": "An emperor gives himself to a temple",
+    "summary": "Emperor Wu of Liang, who has given up meat and forbidden it to monks, enters Tongtai Temple as a servant. On later occasions his ministers pay large sums to have him back.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 527,
+      "end": 527
+    },
+    "sequence": 1040,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Tongtai Temple, Nanjing",
+    "locations": [
+      {
+        "place": "jiankang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "liangshu",
+        "ref": "Chapter 3"
+      }
+    ]
+  },
+  {
+    "id": "northern-zhou-persecution",
+    "title": "Buddhism and Daoism are banned in the north",
+    "summary": "After years of court debates, Emperor Wu of Northern Zhou bans both religions and returns monks to ordinary life. In 577 he extends the ban to conquered Northern Qi.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 574,
+      "end": 577
+    },
+    "sequence": 1050,
+    "era": "china-division",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "han-changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "zhoushu",
+        "ref": "Chapter 5"
+      },
+      {
+        "work": "guang-hongming-ji",
+        "ref": "Book 10"
+      }
+    ]
+  },
+  {
+    "id": "zhiyi-at-tiantai",
+    "title": "Zhiyi founds the Tiantai school",
+    "summary": "The monk Zhiyi settles on Mount Tiantai. He arranges all Buddhist teaching into one system with the Lotus Sutra at its head.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 575,
+      "end": 575
+    },
+    "sequence": 1060,
+    "era": "china-division",
+    "region": "south-china",
+    "place": "Mount Tiantai",
+    "locations": [
+      {
+        "place": "mount-tiantai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "xu-gaoseng-zhuan",
+        "ref": "Book 17"
+      }
+    ]
+  },
+  {
+    "id": "sui-dynasty",
+    "title": "Sui dynasty",
+    "summary": "The Sui reunite China, revive Buddhism and dig the Grand Canal, but fall after costly wars.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 581,
+      "end": 618
+    },
+    "sequence": 1070,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Daxing, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "suishu",
+        "ref": "Chapters 1–5"
+      }
+    ]
+  },
+  {
+    "id": "sui-relic-pagodas",
+    "title": "Relics of the Buddha are sent across China",
+    "summary": "Emperor Wen has pagodas built for relics of the Buddha in more than 100 places, following the example of the Indian king Ashoka.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 601,
+      "end": 604
+    },
+    "sequence": 1080,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Daxing, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "guang-hongming-ji",
+        "ref": "Book 17"
+      }
+    ]
+  },
+  {
+    "id": "tang-dynasty",
+    "title": "Tang dynasty",
+    "summary": "A golden age in which Buddhism reaches its height, the ruling family claims descent from Laozi, and new faiths arrive along the Silk Roads.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 618,
+      "end": 907
+    },
+    "sequence": 1090,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapters 1–20"
+      }
+    ],
+    "note": "Wu Zetian's Zhou dynasty interrupts it from 690 to 705."
+  },
+  {
+    "id": "xuanzang-pilgrimage",
+    "title": "Xuanzang's journey to India",
+    "summary": "Leaving without permission, the monk Xuanzang travels to India, studies at Nalanda and returns with 657 texts. His story later inspires the novel Journey to the West.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 629,
+      "end": 645
+    },
+    "sequence": 1100,
+    "era": "china-sui-tang",
+    "region": "india",
+    "place": "Central Asia and India",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      },
+      {
+        "place": "gaochang",
+        "certainty": "known"
+      },
+      {
+        "place": "bactra",
+        "certainty": "known"
+      },
+      {
+        "place": "nalanda",
+        "certainty": "known"
+      },
+      {
+        "place": "khotan",
+        "certainty": "known"
+      },
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "datang-xiyuji",
+        "ref": "Books 1–12"
+      },
+      {
+        "work": "life-of-xuanzang",
+        "ref": "Books 1–6"
+      }
+    ],
+    "note": "Some scholars date his departure to 627."
+  },
+  {
+    "id": "church-of-the-east-arrives",
+    "title": "Christianity reaches China",
+    "summary": "Alopen, a missionary of the Church of the East, is welcomed at Chang'an. Three years later Emperor Taizong allows his teaching and a monastery.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 635,
+      "end": 635
+    },
+    "sequence": 1110,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "xian-stele",
+        "ref": "Account of Alopen"
+      }
+    ]
+  },
+  {
+    "id": "princess-wencheng",
+    "title": "Princess Wencheng goes to Tibet",
+    "summary": "The Tang send Princess Wencheng to marry the Tibetan king Songtsen Gampo. Tibetan tradition says that she brought the statue of the Buddha now in the Jokhang Temple.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 641,
+      "end": 641
+    },
+    "sequence": 1120,
+    "era": "china-sui-tang",
+    "region": "tibet",
+    "place": "Lhasa",
+    "locations": [
+      {
+        "place": "lhasa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 196"
+      }
+    ]
+  },
+  {
+    "id": "shandao-pure-land",
+    "title": "Shandao spreads Pure Land Buddhism",
+    "summary": "Shandao teaches ordinary people to call on the name of Amitabha Buddha. The practice becomes the most widespread form of Buddhism in East Asia.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 645,
+      "end": 681
+    },
+    "sequence": 1130,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "xu-gaoseng-zhuan",
+        "ref": "Book 27"
+      }
+    ]
+  },
+  {
+    "id": "islam-reaches-china",
+    "title": "An embassy from the caliph",
+    "summary": "Envoys of the Arab caliph reach the Tang court. Chinese Muslims later take this year as the arrival of Islam in China.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 651,
+      "end": 651
+    },
+    "sequence": 1140,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 198"
+      }
+    ],
+    "note": "A popular tradition says that Muhammad's uncle Sa'd ibn Abi Waqqas brought Islam, but historians do not accept it."
+  },
+  {
+    "id": "five-classics-commentary",
+    "title": "One official reading of the classics",
+    "summary": "The Correct Meaning of the Five Classics, begun under Kong Yingda, is issued as the standard for the state examinations.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 653,
+      "end": 653
+    },
+    "sequence": 1150,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 4"
+      }
+    ]
+  },
+  {
+    "id": "huineng-sixth-patriarch",
+    "title": "Huineng becomes the Sixth Patriarch of Chan",
+    "summary": "In the Platform Sutra, Huineng, a poor man who cannot read, shows deeper understanding than the head monk. He secretly receives the robe of Chan and teaches in the south.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 661,
+      "end": 677
+    },
+    "sequence": 1160,
+    "era": "china-sui-tang",
+    "region": "south-china",
+    "place": "Huangmei and Caoxi",
+    "locations": [
+      {
+        "place": "huangmei",
+        "certainty": "known"
+      },
+      {
+        "place": "caoxi",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "platform-sutra",
+        "ref": "Dunhuang text, sections 2–11"
+      }
+    ],
+    "note": "Historians think that the story was shaped by his followers in the 8th century."
+  },
+  {
+    "id": "gaozong-honours-laozi",
+    "title": "Mount Tai sacrifices and a title for Laozi",
+    "summary": "Emperor Gaozong and Empress Wu sacrifice on Mount Tai. On the way home he stops at Laozi's birthplace and gives him an imperial title.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 666,
+      "end": 666
+    },
+    "sequence": 1170,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Mount Tai and Laozi's birthplace",
+    "locations": [
+      {
+        "place": "mount-tai",
+        "certainty": "known"
+      },
+      {
+        "place": "luyi",
+        "certainty": "traditional"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 5"
+      }
+    ]
+  },
+  {
+    "id": "wu-zetian",
+    "title": "Wu Zetian and the Zhou dynasty",
+    "summary": "Wu Zetian becomes the only woman to rule China as emperor. She supports her claim with a Buddhist scripture, the Great Cloud Sutra, and ranks Buddhism above Daoism.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 690,
+      "end": 705
+    },
+    "sequence": 1180,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 6"
+      }
+    ]
+  },
+  {
+    "id": "fazang-huayan",
+    "title": "Fazang and the Huayan school",
+    "summary": "Fazang teaches that all things contain and depend on one another. He is said to have explained it to Wu Zetian with the statue of a golden lion.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 690,
+      "end": 712
+    },
+    "sequence": 1190,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Luoyang and Chang'an",
+    "locations": [
+      {
+        "place": "luoyang",
+        "certainty": "known"
+      },
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "song-gaoseng-zhuan",
+        "ref": "Book 5"
+      }
+    ]
+  },
+  {
+    "id": "yijing-returns",
+    "title": "Yijing brings back the monastic rules",
+    "summary": "After 25 years in India and Southeast Asia, the monk Yijing returns with about 400 texts. Wu Zetian meets him in person.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 695,
+      "end": 695
+    },
+    "sequence": 1200,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "song-gaoseng-zhuan",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "esoteric-masters",
+    "title": "Esoteric Buddhism reaches the Tang court",
+    "summary": "The Indian masters Shubhakarasimha and Vajrabodhi arrive with secret rites, mantras and mandalas. Their teaching later forms Shingon Buddhism in Japan.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 716,
+      "end": 720
+    },
+    "sequence": 1210,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Chang'an and Luoyang",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      },
+      {
+        "place": "luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "song-gaoseng-zhuan",
+        "ref": "Books 1–2"
+      }
+    ]
+  },
+  {
+    "id": "xuanzong-daoist-schools",
+    "title": "Daoist schools and examinations",
+    "summary": "Emperor Xuanzong, who writes his own commentary on the Daodejing, opens schools and state examinations in the Daoist classics.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 741,
+      "end": 741
+    },
+    "sequence": 1220,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 9"
+      }
+    ]
+  },
+  {
+    "id": "jianzhen-reaches-japan",
+    "title": "Jianzhen reaches Japan",
+    "summary": "At his sixth attempt, and now blind, the monk Jianzhen (Ganjin) reaches Japan. He sets up proper ordination for monks and founds Toshodai-ji in Nara.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 753,
+      "end": 754
+    },
+    "sequence": 1230,
+    "era": "china-sui-tang",
+    "region": "japan",
+    "place": "Nara",
+    "locations": [
+      {
+        "place": "yangzhou",
+        "certainty": "known"
+      },
+      {
+        "place": "nara",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "toseiden",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "an-lushan-rebellion",
+    "title": "The An Lushan rebellion",
+    "summary": "A general's revolt drives the emperor from Chang'an and kills vast numbers. The Tang survive but turn against foreign ways, and many great monasteries are ruined.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 755,
+      "end": 763
+    },
+    "sequence": 1240,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Fanyang to Chang'an",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      },
+      {
+        "place": "luoyang",
+        "certainty": "known"
+      },
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 200"
+      }
+    ]
+  },
+  {
+    "id": "manichaean-temples",
+    "title": "Manichaean temples open in China",
+    "summary": "At the wish of the Uyghurs, whose ruler has become a Manichaean, the Tang allow temples of this Persian faith, which teaches a struggle between light and darkness.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 768,
+      "end": 771
+    },
+    "sequence": 1250,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "fozu-tongji",
+        "ref": "Book 41"
+      }
+    ]
+  },
+  {
+    "id": "baizhang-rule",
+    "title": "Baizhang's rule for Chan monks",
+    "summary": "The master Baizhang Huaihai is credited with the first code for Chan monasteries, in which all monks must work: \"A day without work is a day without food.\"",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 780,
+      "end": 814
+    },
+    "sequence": 1260,
+    "era": "china-sui-tang",
+    "region": "south-china",
+    "place": "Mount Baizhang, Jiangxi",
+    "locations": [
+      {
+        "place": "mount-baizhang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "song-gaoseng-zhuan",
+        "ref": "Book 10"
+      }
+    ],
+    "note": "Scholars doubt that he wrote a formal code."
+  },
+  {
+    "id": "xian-stele-erected",
+    "title": "A stone records Chinese Christianity",
+    "summary": "Christians of the Church of the East set up a stone telling their story in Chinese and Syriac. It is lost for centuries and found again in the 1620s.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 781,
+      "end": 781
+    },
+    "sequence": 1270,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "xian-stele",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "han-yu-memorial",
+    "title": "Han Yu attacks the Buddha's finger bone",
+    "summary": "When the emperor welcomes a relic of the Buddha into the palace, the official Han Yu protests that it is foreign and unclean. He is banished to the far south.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 819,
+      "end": 819
+    },
+    "sequence": 1280,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Famen Temple and Chang'an",
+    "locations": [
+      {
+        "place": "famen-temple",
+        "certainty": "known"
+      },
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 160"
+      }
+    ]
+  },
+  {
+    "id": "huichang-persecution",
+    "title": "The great suppression of Buddhism",
+    "summary": "Emperor Wuzong closes more than 4,600 monasteries and returns over 260,000 monks and nuns to lay life. Christians, Manichaeans and Zoroastrians are banned too. The next emperor ends the campaign.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 845,
+      "end": 845
+    },
+    "sequence": 1290,
+    "era": "china-sui-tang",
+    "region": "north-china",
+    "place": "Chang'an, now Xi'an",
+    "locations": [
+      {
+        "place": "changan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-tangshu",
+        "ref": "Chapter 18"
+      }
+    ]
+  },
+  {
+    "id": "diamond-sutra-printed",
+    "title": "The Diamond Sutra is printed",
+    "summary": "Wang Jie has a copy of the Diamond Sutra printed to honour his parents. It is the oldest complete printed book that carries a date.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 868,
+      "end": 868
+    },
+    "sequence": 1300,
+    "era": "china-sui-tang",
+    "region": "western-regions",
+    "place": "Found at Dunhuang",
+    "locations": [
+      {
+        "place": "mogao-caves",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "diamond-sutra-colophon",
+        "ref": "Colophon dated 11 May 868"
+      }
+    ],
+    "note": "It was found at Dunhuang. Where it was printed is not known."
+  },
+  {
+    "id": "guangzhou-massacre",
+    "title": "Foreign believers are killed at Guangzhou",
+    "summary": "The rebel Huang Chao takes the port and kills many foreign merchants. An Arab writer lists Muslims, Jews, Christians and Zoroastrians among the dead.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 878,
+      "end": 879
+    },
+    "sequence": 1310,
+    "era": "china-sui-tang",
+    "region": "south-china",
+    "place": "Guangzhou",
+    "locations": [
+      {
+        "place": "guangzhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "abu-zayd",
+        "ref": "Account of the revolt of Huang Chao"
+      }
+    ],
+    "note": "He gives 120,000 dead, which is probably far too high."
+  },
+  {
+    "id": "five-dynasties-ten-kingdoms",
+    "title": "Five Dynasties and Ten Kingdoms",
+    "summary": "Five short dynasties follow one another in the north while other kingdoms share the south, where Chan Buddhism flourishes.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 907,
+      "end": 960
+    },
+    "sequence": 1320,
+    "era": "china-song",
+    "region": "north-china",
+    "place": "Kaifeng and regional courts",
+    "locations": [
+      {
+        "place": "kaifeng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-wudaishi",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "The last of the kingdoms fell in 979."
+  },
+  {
+    "id": "liao-dynasty",
+    "title": "Liao dynasty",
+    "summary": "The Khitan rule the northern grasslands and part of north China. They keep their own rites for heaven and the sun and become great builders of Buddhist pagodas.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 916,
+      "end": 1125
+    },
+    "sequence": 1330,
+    "era": "china-song",
+    "region": "mongolia-manchuria",
+    "place": "Shangjing, Inner Mongolia",
+    "locations": [
+      {
+        "place": "liao-shangjing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "liaoshi",
+        "ref": "Chapters 1–30"
+      }
+    ],
+    "note": "The Khitan ruler took the title of emperor in 907 by some accounts."
+  },
+  {
+    "id": "later-zhou-suppression",
+    "title": "Later Zhou closes monasteries",
+    "summary": "Emperor Shizong closes more than 30,000 temples without official approval and melts bronze images to make coins.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 955,
+      "end": 955
+    },
+    "sequence": 1340,
+    "era": "china-song",
+    "region": "north-china",
+    "place": "Kaifeng",
+    "locations": [
+      {
+        "place": "kaifeng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jiu-wudaishi",
+        "ref": "Chapter 115"
+      }
+    ]
+  },
+  {
+    "id": "northern-song-dynasty",
+    "title": "Northern Song dynasty",
+    "summary": "The Song reunite most of China and rule through officials chosen by examinations in the Confucian classics.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 960,
+      "end": 1127
+    },
+    "sequence": 1350,
+    "era": "china-song",
+    "region": "north-china",
+    "place": "Kaifeng",
+    "locations": [
+      {
+        "place": "kaifeng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "songshi",
+        "ref": "Chapters 1–23"
+      }
+    ]
+  },
+  {
+    "id": "kaibao-canon",
+    "title": "The Buddhist canon is printed",
+    "summary": "The whole Buddhist canon is carved on about 130,000 wood blocks at Chengdu. Copies are sent to Korea, Japan and Vietnam.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 971,
+      "end": 983
+    },
+    "sequence": 1360,
+    "era": "china-song",
+    "region": "south-china",
+    "place": "Chengdu",
+    "locations": [
+      {
+        "place": "chengdu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "fozu-tongji",
+        "ref": "Book 43"
+      }
+    ]
+  },
+  {
+    "id": "zhenzong-heavenly-texts",
+    "title": "Letters from Heaven",
+    "summary": "Emperor Zhenzong announces that texts have come down from Heaven and performs the feng and shan sacrifices on Mount Tai, the last emperor to do so.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1008,
+      "end": 1008
+    },
+    "sequence": 1370,
+    "era": "china-song",
+    "region": "north-china",
+    "place": "Kaifeng and Mount Tai",
+    "locations": [
+      {
+        "place": "kaifeng",
+        "certainty": "known"
+      },
+      {
+        "place": "mount-tai",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "songshi",
+        "ref": "Chapter 7"
+      }
+    ],
+    "note": "Many at the time and since have thought that the texts were forged at court."
+  },
+  {
+    "id": "quanzhou-mosque",
+    "title": "A mosque at Quanzhou",
+    "summary": "Muslim merchants build a stone mosque in this great port. The present Qingjing Mosque is among the oldest in China.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1009,
+      "end": 1010
+    },
+    "sequence": 1380,
+    "era": "china-song",
+    "region": "south-china",
+    "place": "Quanzhou",
+    "locations": [
+      {
+        "place": "quanzhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "quanzhou-mosque-inscription",
+        "ref": "Arabic inscription of 1310–1311"
+      }
+    ]
+  },
+  {
+    "id": "song-daoist-canon",
+    "title": "A Daoist canon for the Song",
+    "summary": "Zhang Junfang completes a Daoist canon of 4,565 scrolls for the emperor, then gathers its best parts in the Seven Slips from the Cloudy Satchel.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1019,
+      "end": 1019
+    },
+    "sequence": 1390,
+    "era": "china-song",
+    "region": "north-china",
+    "place": "Kaifeng",
+    "locations": [
+      {
+        "place": "kaifeng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "yunji-qiqian",
+        "ref": "Preface"
+      }
+    ]
+  },
+  {
+    "id": "western-xia-dynasty",
+    "title": "Western Xia dynasty",
+    "summary": "The Tangut kingdom in the north-west makes Buddhism its state religion and prints the scriptures in its own script. The Mongols destroy it.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1038,
+      "end": 1227
+    },
+    "sequence": 1400,
+    "era": "china-song",
+    "region": "western-regions",
+    "place": "Yinchuan",
+    "locations": [
+      {
+        "place": "yinchuan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "songshi",
+        "ref": "Chapters 485–486"
+      }
+    ]
+  },
+  {
+    "id": "rise-of-neo-confucianism",
+    "title": "A new Confucianism",
+    "summary": "Zhou Dunyi, Zhang Zai and the brothers Cheng Hao and Cheng Yi answer Buddhism and Daoism with a Confucian account of the universe, built on principle (li) and vital force (qi).",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1060,
+      "end": 1107
+    },
+    "sequence": 1410,
+    "era": "china-song",
+    "region": "north-china",
+    "place": "Luoyang",
+    "locations": [
+      {
+        "place": "luoyang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "songshi",
+        "ref": "Chapter 427"
+      }
+    ]
+  },
+  {
+    "id": "jin-dynasty",
+    "title": "Jin dynasty of the Jurchen",
+    "summary": "The Jurchen of Manchuria destroy the Liao and take north China from the Song. New Daoist movements grow under their rule.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1115,
+      "end": 1234
+    },
+    "sequence": 1420,
+    "era": "china-song",
+    "region": "mongolia-manchuria",
+    "place": "Shangjing, then Beijing",
+    "locations": [
+      {
+        "place": "jin-shangjing",
+        "certainty": "known"
+      },
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "jinshi",
+        "ref": "Chapters 1–18"
+      }
+    ]
+  },
+  {
+    "id": "huizong-and-shenxiao",
+    "title": "A Daoist god on the throne",
+    "summary": "The Daoist Lin Lingsu declares that Emperor Huizong is a god of the Divine Empyrean come to earth. In 1119 Buddhists are ordered to take Daoist names and dress, but only for about a year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1117,
+      "end": 1119
+    },
+    "sequence": 1430,
+    "era": "china-song",
+    "region": "north-china",
+    "place": "Kaifeng",
+    "locations": [
+      {
+        "place": "kaifeng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "songshi",
+        "ref": "Chapter 462"
+      },
+      {
+        "work": "songshi",
+        "ref": "Chapters 21–22"
+      }
+    ]
+  },
+  {
+    "id": "mazu-recognised",
+    "title": "The sea goddess Mazu is recognised",
+    "summary": "A temple to a Fujian woman who saves sailors receives an imperial name plaque after an embassy survives a storm. Mazu becomes the most loved goddess of China's coast.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1123,
+      "end": 1123
+    },
+    "sequence": 1440,
+    "era": "china-song",
+    "region": "south-china",
+    "place": "Meizhou Island, Fujian",
+    "locations": [
+      {
+        "place": "meizhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "song-huiyao",
+        "ref": "Section on rites, 20"
+      }
+    ],
+    "note": "By tradition she was Lin Moniang, who lived from 960 to 987."
+  },
+  {
+    "id": "southern-song-dynasty",
+    "title": "Southern Song dynasty",
+    "summary": "The Song hold the south from Hangzhou. Zhu Xi gives Confucian thought the form it keeps for 700 years.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1127,
+      "end": 1279
+    },
+    "sequence": 1450,
+    "era": "china-song",
+    "region": "south-china",
+    "place": "Lin'an, now Hangzhou",
+    "locations": [
+      {
+        "place": "hangzhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "songshi",
+        "ref": "Chapters 24–47"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-kaifeng",
+    "title": "The Jurchen take Kaifeng",
+    "summary": "The Jurchen carry off two Song emperors and thousands of the court. A surviving prince sets up a new court in the south.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1127,
+      "end": 1127
+    },
+    "sequence": 1460,
+    "era": "china-song",
+    "region": "north-china",
+    "place": "Kaifeng",
+    "locations": [
+      {
+        "place": "kaifeng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "songshi",
+        "ref": "Chapter 23"
+      }
+    ]
+  },
+  {
+    "id": "kaifeng-synagogue",
+    "title": "A synagogue at Kaifeng",
+    "summary": "Jews who came along the trade routes build a synagogue in Kaifeng, then under Jin rule. Their community lasts into the 19th century.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1163,
+      "end": 1163
+    },
+    "sequence": 1470,
+    "era": "china-song",
+    "region": "north-china",
+    "place": "Kaifeng",
+    "locations": [
+      {
+        "place": "kaifeng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "kaifeng-stele",
+        "ref": "Inscription of 1489"
+      }
+    ],
+    "note": "The date comes from a stone set up in 1489."
+  },
+  {
+    "id": "quanzhen-daoism",
+    "title": "Wang Chongyang founds Quanzhen Daoism",
+    "summary": "Wang Chongyang gathers seven disciples and teaches celibacy, meditation and the unity of the Three Teachings. Quanzhen, or Complete Perfection, remains one of the two main schools of Daoism.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1167,
+      "end": 1170
+    },
+    "sequence": 1480,
+    "era": "china-song",
+    "region": "north-china",
+    "place": "Ninghai, Shandong",
+    "locations": [
+      {
+        "place": "ninghai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "quanzhen-records",
+        "ref": "Life of Wang Chongyang"
+      }
+    ]
+  },
+  {
+    "id": "dazu-carvings",
+    "title": "The carvings of Baodingshan",
+    "summary": "The monk Zhao Zhifeng has a valley carved with scenes of the Buddha, hell and family duty. Other cliffs at Dazu show Buddhist, Daoist and Confucian figures side by side.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1174,
+      "end": 1252
+    },
+    "sequence": 1490,
+    "era": "china-song",
+    "region": "south-china",
+    "place": "Dazu, near Chongqing",
+    "locations": [
+      {
+        "place": "dazu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Dazu Rock Carvings (site 912)"
+      }
+    ]
+  },
+  {
+    "id": "goose-lake-debate",
+    "title": "The debate at Goose Lake",
+    "summary": "Zhu Xi and Lu Jiuyuan argue over whether to begin with wide study or with one's own mind. The two paths divide Confucians for centuries.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1175,
+      "end": 1175
+    },
+    "sequence": 1500,
+    "era": "china-song",
+    "region": "south-china",
+    "place": "Goose Lake Temple, Jiangxi",
+    "locations": [
+      {
+        "place": "goose-lake",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "xiangshan-quanji",
+        "ref": "Chronological biography, 1175"
+      }
+    ]
+  },
+  {
+    "id": "four-books",
+    "title": "Zhu Xi publishes the Four Books",
+    "summary": "Zhu Xi prints the Analects, Mencius, Great Learning and Doctrine of the Mean together. With his notes they become the core of Chinese education.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1190,
+      "end": 1190
+    },
+    "sequence": 1510,
+    "era": "china-song",
+    "region": "south-china",
+    "place": "Zhangzhou",
+    "locations": [
+      {
+        "place": "zhangzhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "songshi",
+        "ref": "Chapter 429"
+      }
+    ]
+  },
+  {
+    "id": "zhu-xi-banned",
+    "title": "Zhu Xi's teaching is banned",
+    "summary": "Rivals at court condemn Zhu Xi's school as \"false learning\". He dies in disgrace in 1200, and thousands still come to mourn him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1196,
+      "end": 1202
+    },
+    "sequence": 1520,
+    "era": "china-song",
+    "region": "south-china",
+    "place": "Lin'an, now Hangzhou",
+    "locations": [
+      {
+        "place": "hangzhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "songshi",
+        "ref": "Chapter 429"
+      }
+    ]
+  },
+  {
+    "id": "qiu-chuji-meets-genghis",
+    "title": "Qiu Chuji meets Genghis Khan",
+    "summary": "Genghis Khan calls the old Daoist master from China to ask for a medicine of long life. Qiu Chuji tells him there is none, and advises a pure life and less killing.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1222,
+      "end": 1222
+    },
+    "sequence": 1530,
+    "era": "china-song",
+    "region": "western-regions",
+    "place": "Hindu Kush, Afghanistan",
+    "locations": [
+      {
+        "place": "hindu-kush-camp",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "xiyou-ji",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "zhu-xi-in-the-temple",
+    "title": "Zhu Xi is honoured in the Confucian temples",
+    "summary": "The Song court places Zhu Xi and the earlier Neo-Confucian masters in the temples of Confucius, making their teaching orthodox.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1241,
+      "end": 1241
+    },
+    "sequence": 1540,
+    "era": "china-song",
+    "region": "south-china",
+    "place": "Lin'an, now Hangzhou",
+    "locations": [
+      {
+        "place": "hangzhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "songshi",
+        "ref": "Chapter 42"
+      }
+    ]
+  },
+  {
+    "id": "buddhist-daoist-debate",
+    "title": "Buddhists defeat Daoists in debate",
+    "summary": "Before Kublai, Buddhists attack a Daoist book that claims Laozi went west and became the Buddha. The Daoists lose, and texts are ordered to be burned.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1258,
+      "end": 1258
+    },
+    "sequence": 1550,
+    "era": "china-yuan",
+    "region": "mongolia-manchuria",
+    "place": "Kaiping, later Shangdu",
+    "locations": [
+      {
+        "place": "shangdu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "bianwei-lu",
+        "ref": "Books 3–4"
+      }
+    ]
+  },
+  {
+    "id": "phagpa-imperial-preceptor",
+    "title": "Phagpa becomes Kublai's teacher of the state",
+    "summary": "Kublai Khan names the Tibetan lama Phagpa State Preceptor, and Imperial Preceptor in 1270. Tibetan Buddhism becomes the favoured faith of the Mongol court.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1260,
+      "end": 1270
+    },
+    "sequence": 1560,
+    "era": "china-yuan",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "yuanshi",
+        "ref": "Chapter 202"
+      }
+    ]
+  },
+  {
+    "id": "yuan-dynasty",
+    "title": "Yuan dynasty",
+    "summary": "Kublai Khan's Mongol dynasty rules all of China from 1279. It gives tax freedom to clergy of many faiths.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1271,
+      "end": 1368
+    },
+    "sequence": 1570,
+    "era": "china-yuan",
+    "region": "north-china",
+    "place": "Dadu, now Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "yuanshi",
+        "ref": "Chapters 1–47"
+      }
+    ]
+  },
+  {
+    "id": "daoist-books-burned",
+    "title": "Daoist books are burned",
+    "summary": "After another dispute with Buddhists, Kublai orders all Daoist scriptures except the Daodejing to be burned. Much of the older canon is lost.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1281,
+      "end": 1281
+    },
+    "sequence": 1580,
+    "era": "china-yuan",
+    "region": "north-china",
+    "place": "Dadu, now Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "yuanshi",
+        "ref": "Chapter 11"
+      },
+      {
+        "work": "bianwei-lu",
+        "ref": "Book 5"
+      }
+    ],
+    "note": "The order was not carried out everywhere."
+  },
+  {
+    "id": "montecorvino-in-beijing",
+    "title": "A Catholic mission in Beijing",
+    "summary": "The Franciscan John of Montecorvino arrives with a letter from the pope. He builds churches, translates the New Testament and Psalms, and becomes archbishop.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1294,
+      "end": 1294
+    },
+    "sequence": 1590,
+    "era": "china-yuan",
+    "region": "north-china",
+    "place": "Khanbaliq, now Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "montecorvino-letters",
+        "ref": "Letter of January 1305"
+      }
+    ],
+    "note": "The mission faded after the Yuan fell."
+  },
+  {
+    "id": "examinations-on-the-four-books",
+    "title": "Examinations are based on the Four Books",
+    "summary": "The Mongols restore the state examinations with Zhu Xi's notes on the Four Books as the standard. They stay so until 1905.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1313,
+      "end": 1315
+    },
+    "sequence": 1600,
+    "era": "china-yuan",
+    "region": "north-china",
+    "place": "Dadu, now Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "yuanshi",
+        "ref": "Chapter 81"
+      }
+    ]
+  },
+  {
+    "id": "red-turban-rebellion",
+    "title": "The Red Turban rebellion",
+    "summary": "Followers of the White Lotus teaching, awaiting the Buddha Maitreya and a \"King of Light\", rise against the Mongols. A former monk, Zhu Yuanzhang, joins them and later founds the Ming.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1351,
+      "end": 1351
+    },
+    "sequence": 1610,
+    "era": "china-yuan",
+    "region": "north-china",
+    "place": "Yingzhou, now Fuyang",
+    "locations": [
+      {
+        "place": "yingzhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "yuanshi",
+        "ref": "Chapter 42"
+      },
+      {
+        "work": "mingshi",
+        "ref": "Chapter 122"
+      }
+    ]
+  },
+  {
+    "id": "ming-dynasty",
+    "title": "Ming dynasty",
+    "summary": "Founded by the former monk Zhu Yuanzhang. The Ming restore Confucian rites and bring Buddhism and Daoism under state offices.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1368,
+      "end": 1644
+    },
+    "sequence": 1620,
+    "era": "china-ming",
+    "region": "north-china",
+    "place": "Nanjing, then Beijing",
+    "locations": [
+      {
+        "place": "nanjing",
+        "certainty": "known"
+      },
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mingshi",
+        "ref": "Chapters 1–24"
+      }
+    ]
+  },
+  {
+    "id": "ming-religious-offices",
+    "title": "The state takes charge of monks and priests",
+    "summary": "The Hongwu emperor sets up central offices for Buddhist and Daoist clergy, limiting their numbers and testing their knowledge.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1382,
+      "end": 1382
+    },
+    "sequence": 1630,
+    "era": "china-ming",
+    "region": "south-china",
+    "place": "Nanjing",
+    "locations": [
+      {
+        "place": "nanjing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mingshi",
+        "ref": "Chapter 74"
+      }
+    ]
+  },
+  {
+    "id": "karmapa-in-nanjing",
+    "title": "The Karmapa visits the Ming court",
+    "summary": "The Yongle emperor receives the Fifth Karmapa from Tibet, who leads rites for the emperor's parents. Tibetan accounts tell of wonders in the sky.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1407,
+      "end": 1407
+    },
+    "sequence": 1640,
+    "era": "china-ming",
+    "region": "south-china",
+    "place": "Nanjing",
+    "locations": [
+      {
+        "place": "nanjing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mingshi",
+        "ref": "Chapter 331"
+      }
+    ]
+  },
+  {
+    "id": "zheng-he-in-ceylon",
+    "title": "Zheng He's gifts to three faiths",
+    "summary": "Zheng He, a Muslim admiral, brings a stone to Sri Lanka recording Chinese offerings in three languages: to the Buddha in Chinese, to a form of Vishnu in Tamil, and to Allah in Persian.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1409,
+      "end": 1411
+    },
+    "sequence": 1650,
+    "era": "china-ming",
+    "region": "india",
+    "place": "Galle, Sri Lanka",
+    "locations": [
+      {
+        "place": "galle",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "galle-inscription",
+        "ref": "Stone dated 1409"
+      }
+    ]
+  },
+  {
+    "id": "wudang-temples",
+    "title": "Temples for the Dark Warrior on Mount Wudang",
+    "summary": "The Yongle emperor, who credits his victory to the Daoist god Zhenwu, has a vast group of temples built on the god's holy mountain.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1412,
+      "end": 1424
+    },
+    "sequence": 1660,
+    "era": "china-ming",
+    "region": "south-china",
+    "place": "Mount Wudang",
+    "locations": [
+      {
+        "place": "mount-wudang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mingshi",
+        "ref": "Chapter 299"
+      },
+      {
+        "work": "unesco",
+        "ref": "Ancient Building Complex in the Wudang Mountains (site 705)"
+      }
+    ]
+  },
+  {
+    "id": "great-compendia",
+    "title": "Official books of Confucian learning",
+    "summary": "The Great Compendia of the Four Books, the Five Classics and Neo-Confucian thought are completed for use in schools across the empire.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1415,
+      "end": 1415
+    },
+    "sequence": 1670,
+    "era": "china-ming",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mingshi",
+        "ref": "Chapter 7"
+      }
+    ]
+  },
+  {
+    "id": "temple-of-heaven",
+    "title": "The Temple of Heaven",
+    "summary": "The Yongle emperor builds a great altar complex at his new capital, where emperors pray for good harvests and sacrifice to Heaven until the 20th century.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1420,
+      "end": 1420
+    },
+    "sequence": 1680,
+    "era": "china-ming",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "temple-of-heaven",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mingshi",
+        "ref": "Chapter 47"
+      },
+      {
+        "work": "unesco",
+        "ref": "Temple of Heaven (site 881)"
+      }
+    ],
+    "note": "The complex was first used for Heaven and Earth together."
+  },
+  {
+    "id": "ming-daoist-canon",
+    "title": "The Daoist canon is printed",
+    "summary": "The Zhengtong Daoist Canon, with more than 5,000 scrolls, is completed. It is the only great collection of Daoist scriptures to survive.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1445,
+      "end": 1445
+    },
+    "sequence": 1690,
+    "era": "china-ming",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "daozang",
+        "ref": "Zhengtong canon, 1445"
+      }
+    ]
+  },
+  {
+    "id": "wang-yangming-enlightenment",
+    "title": "Wang Yangming's awakening at Longchang",
+    "summary": "In exile, Wang Yangming realises that principle is found in one's own mind. He teaches that knowing and acting are one and that everyone has an inborn sense of the good.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1508,
+      "end": 1508
+    },
+    "sequence": 1700,
+    "era": "china-ming",
+    "region": "south-china",
+    "place": "Longchang, Guizhou",
+    "locations": [
+      {
+        "place": "longchang",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mingshi",
+        "ref": "Chapter 195"
+      },
+      {
+        "work": "chuanxi-lu",
+        "ref": "Part 1"
+      }
+    ]
+  },
+  {
+    "id": "altars-separated",
+    "title": "Separate altars for Heaven, Earth, Sun and Moon",
+    "summary": "The Jiajing emperor returns to separate worship of Heaven and Earth and builds the Circular Mound. He also replaces images of Confucius with tablets.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1530,
+      "end": 1530
+    },
+    "sequence": 1710,
+    "era": "china-ming",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "temple-of-heaven",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mingshi",
+        "ref": "Chapter 48"
+      }
+    ]
+  },
+  {
+    "id": "third-dalai-lama",
+    "title": "The title of Dalai Lama",
+    "summary": "The Mongol ruler Altan Khan meets the Tibetan lama Sonam Gyatso and gives him the title Dalai Lama. The Mongols turn to his Gelug school.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1578,
+      "end": 1578
+    },
+    "sequence": 1720,
+    "era": "china-ming",
+    "region": "tibet",
+    "place": "Near Qinghai Lake",
+    "locations": [
+      {
+        "place": "qinghai-lake",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mingshi",
+        "ref": "Chapter 331"
+      }
+    ],
+    "note": "He is counted as the third, because the title was given to two earlier lamas after their deaths."
+  },
+  {
+    "id": "ricci-enters-china",
+    "title": "Jesuits settle in China",
+    "summary": "Michele Ruggieri and Matteo Ricci are allowed to live in Zhaoqing, dressed at first like Buddhist monks. Ricci shows visitors a map of the world and studies the Confucian classics.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1583,
+      "end": 1583
+    },
+    "sequence": 1730,
+    "era": "china-ming",
+    "region": "south-china",
+    "place": "Zhaoqing",
+    "locations": [
+      {
+        "place": "zhaoqing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "ricci-journals",
+        "ref": "Book 2"
+      }
+    ]
+  },
+  {
+    "id": "journey-to-the-west",
+    "title": "Journey to the West is published",
+    "summary": "The novel sends the monk Xuanzang to India with the Monkey King. Buddhas, Daoist immortals and gods share one lively world, as in popular religion.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1592,
+      "end": 1592
+    },
+    "sequence": 1740,
+    "era": "china-ming",
+    "region": "south-china",
+    "place": "Nanjing",
+    "locations": [
+      {
+        "place": "nanjing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "xiyouji-novel",
+        "ref": "Shidetang edition, 1592"
+      }
+    ],
+    "note": "It is usually credited to Wu Cheng'en, though the first edition does not name an author."
+  },
+  {
+    "id": "ricci-in-beijing",
+    "title": "Matteo Ricci comes to Beijing",
+    "summary": "Ricci is allowed to stay in the capital and presents Christianity as fitting with early Confucian belief. Scholars such as Xu Guangqi are baptised.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1601,
+      "end": 1601
+    },
+    "sequence": 1750,
+    "era": "china-ming",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "mingshi",
+        "ref": "Chapter 326"
+      },
+      {
+        "work": "ricci-journals",
+        "ref": "Book 4"
+      }
+    ]
+  },
+  {
+    "id": "qing-dynasty",
+    "title": "Qing dynasty",
+    "summary": "The Manchus rule as Confucian emperors in China, as patrons of Tibetan Buddhism, and with shaman rites of their own at court.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1644,
+      "end": 1912
+    },
+    "sequence": 1760,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "qingshigao",
+        "ref": "Chapters 1–25"
+      }
+    ],
+    "note": "The dynasty was declared at Shenyang in 1636 and took Beijing in 1644."
+  },
+  {
+    "id": "fifth-dalai-lama-in-beijing",
+    "title": "The Dalai Lama visits Beijing",
+    "summary": "The Shunzhi emperor receives the Fifth Dalai Lama and exchanges titles with him, tying Tibet and Mongolia closer to the dynasty.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1653,
+      "end": 1653
+    },
+    "sequence": 1770,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "qingshigao",
+        "ref": "Chapter 525"
+      }
+    ],
+    "note": "The meeting took place in January 1653."
+  },
+  {
+    "id": "sacred-edict",
+    "title": "The Sacred Edict",
+    "summary": "The Kangxi emperor issues 16 rules on family duty, peace and hard work, and on rejecting false teachings. They are read aloud in towns and villages across the empire.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1670,
+      "end": 1670
+    },
+    "sequence": 1780,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "sacred-edict",
+        "ref": "Sixteen maxims"
+      }
+    ]
+  },
+  {
+    "id": "edict-of-toleration",
+    "title": "Christianity is allowed",
+    "summary": "In thanks for the service of Jesuit scholars, the Kangxi emperor allows Christian worship in China.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1692,
+      "end": 1692
+    },
+    "sequence": 1790,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "toleration-edict",
+        "ref": "Edict of 22 March 1692"
+      }
+    ]
+  },
+  {
+    "id": "rites-controversy",
+    "title": "The pope forbids the Chinese rites",
+    "summary": "Pope Clement XI forbids Catholics to join in rites for Confucius and ancestors. The Kangxi emperor objects, and in 1724 the Yongzheng emperor bans Christianity.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1715,
+      "end": 1724
+    },
+    "sequence": 1800,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "ex-illa-die",
+        "ref": "Whole text"
+      },
+      {
+        "work": "qingshigao",
+        "ref": "Chapter 9"
+      }
+    ],
+    "note": "Rome allowed the rites again in 1939."
+  },
+  {
+    "id": "yonghe-temple",
+    "title": "The Lama Temple in Beijing",
+    "summary": "The Qianlong emperor turns the palace where he is said to have been born into a Tibetan Buddhist monastery.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1744,
+      "end": 1744
+    },
+    "sequence": 1810,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Yonghe Temple, Beijing",
+    "locations": [
+      {
+        "place": "yonghe-temple",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "yonghe-inscription",
+        "ref": "Inscription of the Qianlong emperor, 1744"
+      }
+    ]
+  },
+  {
+    "id": "putuo-zongcheng-temple",
+    "title": "A Potala at Chengde",
+    "summary": "The Qianlong emperor completes a temple modelled on the Potala Palace in Lhasa to mark his own and his mother's birthdays and to win Mongol and Tibetan loyalty.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1771,
+      "end": 1771
+    },
+    "sequence": 1820,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Chengde",
+    "locations": [
+      {
+        "place": "putuo-zongcheng",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Mountain Resort and its Outlying Temples, Chengde (site 703)"
+      }
+    ]
+  },
+  {
+    "id": "siku-quanshu",
+    "title": "The emperor's library",
+    "summary": "Hundreds of scholars copy some 3,500 works, with the Confucian classics first. Thousands of books judged hostile to the Manchus are destroyed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1773,
+      "end": 1782
+    },
+    "sequence": 1830,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "siku-quanshu",
+        "ref": "Annotated catalogue"
+      }
+    ]
+  },
+  {
+    "id": "white-lotus-rebellion",
+    "title": "The White Lotus rebellion",
+    "summary": "Believers who await the Buddha Maitreya and worship the Eternal Mother rise against the Qing. The war takes years to end and weakens the dynasty.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1796,
+      "end": 1804
+    },
+    "sequence": 1840,
+    "era": "china-qing",
+    "region": "south-china",
+    "place": "Hubei, Sichuan and Shaanxi",
+    "locations": [
+      {
+        "place": "xiangyang",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "qingshigao",
+        "ref": "Chapter 344"
+      }
+    ]
+  },
+  {
+    "id": "taiping-rebellion",
+    "title": "The Taiping Heavenly Kingdom",
+    "summary": "Hong Xiuquan, who believes he is the younger brother of Jesus, founds a kingdom with its own form of Christianity. Tens of millions die in the war.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1851,
+      "end": 1864
+    },
+    "sequence": 1850,
+    "era": "china-qing",
+    "region": "south-china",
+    "place": "Jintian to Nanjing",
+    "locations": [
+      {
+        "place": "jintian",
+        "certainty": "known"
+      },
+      {
+        "place": "nanjing",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "taiping-documents",
+        "ref": "Heavenly Commandments and royal edicts"
+      },
+      {
+        "work": "qingshigao",
+        "ref": "Chapter 475"
+      }
+    ]
+  },
+  {
+    "id": "boxer-uprising",
+    "title": "The Boxer Uprising",
+    "summary": "The Boxers, who believe that rites and spirits make them safe from bullets, attack missionaries and Chinese Christians and besiege the foreign legations. Eight powers send troops.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1899,
+      "end": 1901
+    },
+    "sequence": 1860,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Shandong and Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "qingshigao",
+        "ref": "Chapter 24"
+      }
+    ]
+  },
+  {
+    "id": "dunhuang-library-cave",
+    "title": "The hidden library of Dunhuang",
+    "summary": "The Daoist caretaker Wang Yuanlu finds a sealed cave with tens of thousands of manuscripts, closed since the 11th century. Many are later taken abroad.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1900,
+      "end": 1900
+    },
+    "sequence": 1870,
+    "era": "china-qing",
+    "region": "western-regions",
+    "place": "Mogao Caves, Dunhuang",
+    "locations": [
+      {
+        "place": "mogao-caves",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Mogao Caves (site 440)"
+      }
+    ]
+  },
+  {
+    "id": "end-of-the-examinations",
+    "title": "The Confucian examinations end",
+    "summary": "The Qing abolish the state examinations after some 1,300 years. The Confucian classics lose their place as the way into government.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1905,
+      "end": 1905
+    },
+    "sequence": 1880,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "qingshigao",
+        "ref": "Chapters 107–108"
+      }
+    ]
+  },
+  {
+    "id": "end-of-the-empire",
+    "title": "The last emperor gives up the throne",
+    "summary": "The six-year-old emperor Puyi abdicates on 12 February. More than two thousand years of empire end, and with them the ruler's sacrifices to Heaven.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1912,
+      "end": 1912
+    },
+    "sequence": 1890,
+    "era": "china-qing",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "qingshigao",
+        "ref": "Chapter 25"
+      }
+    ],
+    "note": "Yuan Shikai held one more sacrifice at the Temple of Heaven in 1914."
+  }
+]
