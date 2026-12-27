@@ -1825,7 +1825,7 @@ The first European king to go on crusade in person.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Bergen (traditional) | AD 1107 | He sails from Norway. | Snorri Sturluson, Heimskringla, Saga of the Sons of Magnus 1 |
+| Bergen (traditional) | AD 1107 | He sails from Norway. | Snorri Sturluson, Heimskringla, Saga of the Sons of Magnus 3 |
 | Britain (London) (approximate), by sea | c. AD 1107–1108 | He winters with King Henry I. | Snorri Sturluson, Heimskringla, Saga of the Sons of Magnus 3 |
 | Santiago de Compostela (approximate), by sea | c. AD 1108–1109 | He spends a winter in Galicia. | Snorri Sturluson, Heimskringla, Saga of the Sons of Magnus 4 |
 | Lisbon, by sea | AD 1109 | He fights the city's Muslim rulers on the way south. | Snorri Sturluson, Heimskringla, Saga of the Sons of Magnus 5 |
@@ -1870,7 +1870,7 @@ With Eleanor of Aquitaine.
 | Attalia, by land | AD 1148 | After heavy losses the king sails on and leaves most of the foot soldiers behind. | Odo of Deuil, The Journey of Louis VII to the East, 6–7 |
 | Antioch, by sea | AD 1148 | Eleanor's closeness to her uncle, Prince Raymond, causes a scandal. | William of Tyre, History of Deeds Done Beyond the Sea, 16.27 |
 | Jerusalem, by land | AD 1148 | They visit the holy places. | William of Tyre, History of Deeds Done Beyond the Sea, 16.29 |
-| Damascus, by land | AD 1148 | The king's army takes part in the failed siege. | William of Tyre, History of Deeds Done Beyond the Sea, 17.3–7 |
+| Damascus, by land | AD 1148 | The king's army takes part in the failed siege. | William of Tyre, History of Deeds Done Beyond the Sea, 17.2–7 |
 
 ### Eleanor of Aquitaine
 
@@ -1890,7 +1890,7 @@ With Louis VII of France.
 | Attalia, by land | AD 1148 | After heavy losses the king sails on and leaves most of the foot soldiers behind. | Odo of Deuil, The Journey of Louis VII to the East, 6–7 |
 | Antioch, by sea | AD 1148 | Eleanor's closeness to her uncle, Prince Raymond, causes a scandal. | William of Tyre, History of Deeds Done Beyond the Sea, 16.27 |
 | Jerusalem, by land | AD 1148 | They visit the holy places. | William of Tyre, History of Deeds Done Beyond the Sea, 16.29 |
-| Damascus, by land | AD 1148 | The king's army takes part in the failed siege. | William of Tyre, History of Deeds Done Beyond the Sea, 17.3–7 |
+| Damascus, by land | AD 1148 | The king's army takes part in the failed siege. | William of Tyre, History of Deeds Done Beyond the Sea, 17.2–7 |
 
 ### Conrad III of Germany
 
@@ -1907,7 +1907,7 @@ German king who led an army on the Second Crusade.
 | Dorylaeum (Eskisehir) (approximate), by land | AD 1147 | The Turks destroy most of his army near here. | Odo of Deuil, The Journey of Louis VII to the East, 5; William of Tyre, History of Deeds Done Beyond the Sea, 16.21–22 |
 | Byzantium | c. AD 1147–1148 | He falls ill and recovers under the emperor's care. | William of Tyre, History of Deeds Done Beyond the Sea, 16.23 |
 | Ptolemais (Acre), by sea | AD 1148 | He lands and joins the great council of the crusade. | William of Tyre, History of Deeds Done Beyond the Sea, 16.28, 17.1 |
-| Damascus, by land | AD 1148 | The siege fails after four days. | William of Tyre, History of Deeds Done Beyond the Sea, 17.3–7 |
+| Damascus, by land | AD 1148 | The siege fails after four days. | William of Tyre, History of Deeds Done Beyond the Sea, 17.2–7 |
 
 ### Frederick I Barbarossa
 
