@@ -63,5 +63,60 @@
     "id": "early-church",
     "tradition": "catholicism",
     "name": "The early Church"
+  },
+  {
+    "id": "china-legendary",
+    "tradition": "china",
+    "name": "Legendary rulers and the Xia"
+  },
+  {
+    "id": "china-shang",
+    "tradition": "china",
+    "name": "The Shang kings"
+  },
+  {
+    "id": "china-western-zhou",
+    "tradition": "china",
+    "name": "The Western Zhou"
+  },
+  {
+    "id": "china-eastern-zhou",
+    "tradition": "china",
+    "name": "The Eastern Zhou and the philosophers"
+  },
+  {
+    "id": "china-qin-han",
+    "tradition": "china",
+    "name": "The Qin and Han empires"
+  },
+  {
+    "id": "china-division",
+    "tradition": "china",
+    "name": "Three Kingdoms to the Southern and Northern dynasties"
+  },
+  {
+    "id": "china-sui-tang",
+    "tradition": "china",
+    "name": "The Sui and Tang"
+  },
+  {
+    "id": "china-song",
+    "tradition": "china",
+    "name": "The Song and its northern neighbours"
+  },
+  {
+    "id": "china-yuan",
+    "tradition": "china",
+    "name": "Mongol rule: the Yuan"
+  },
+  {
+    "id": "china-ming",
+    "tradition": "china",
+    "name": "The Ming"
+  },
+  {
+    "id": "china-qing",
+    "tradition": "china",
+    "name": "The Qing"
   }
 ]

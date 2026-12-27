@@ -163,5 +163,420 @@
     "id": "house-of-mary",
     "name": "Tradition of the House of the Virgin Mary, Ephesus",
     "kind": "local tradition"
+  },
+  {
+    "id": "shujing",
+    "name": "Book of Documents (Shujing)",
+    "kind": "Confucian classic"
+  },
+  {
+    "id": "shijing",
+    "name": "Book of Odes (Shijing)",
+    "kind": "Confucian classic"
+  },
+  {
+    "id": "yijing",
+    "name": "Book of Changes (Yijing)",
+    "kind": "Confucian classic"
+  },
+  {
+    "id": "analects",
+    "name": "Analects of Confucius",
+    "kind": "Confucian classic"
+  },
+  {
+    "id": "mencius",
+    "name": "Mencius",
+    "kind": "Confucian classic"
+  },
+  {
+    "id": "zuozhuan",
+    "name": "Zuo Commentary on the Spring and Autumn Annals",
+    "kind": "Confucian classic"
+  },
+  {
+    "id": "daodejing",
+    "name": "Daodejing",
+    "kind": "Daoist scripture"
+  },
+  {
+    "id": "zhuangzi",
+    "name": "Zhuangzi",
+    "kind": "Daoist scripture"
+  },
+  {
+    "id": "mozi",
+    "name": "Mozi",
+    "kind": "ancient text"
+  },
+  {
+    "id": "xunzi",
+    "name": "Xunzi",
+    "kind": "ancient text"
+  },
+  {
+    "id": "lushi-chunqiu",
+    "name": "Spring and Autumn of Master Lü (Lüshi chunqiu)",
+    "kind": "ancient text"
+  },
+  {
+    "id": "huainanzi",
+    "name": "Huainanzi",
+    "kind": "ancient text"
+  },
+  {
+    "id": "sanwu-liji",
+    "name": "Xu Zheng, Historical Records of the Three Sovereigns and Five Emperors",
+    "kind": "ancient text"
+  },
+  {
+    "id": "oracle-bones",
+    "name": "Shang oracle-bone inscriptions",
+    "kind": "inscription"
+  },
+  {
+    "id": "bronzes",
+    "name": "Zhou bronze inscriptions",
+    "kind": "inscription"
+  },
+  {
+    "id": "excavations",
+    "name": "Archaeological excavations",
+    "kind": "archaeology"
+  },
+  {
+    "id": "unesco",
+    "name": "UNESCO World Heritage List",
+    "kind": "reference work"
+  },
+  {
+    "id": "shiji",
+    "name": "Sima Qian, Records of the Historian (Shiji)",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "hanshu",
+    "name": "Book of Han",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "houhanshu",
+    "name": "Book of the Later Han",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "weilue",
+    "name": "Yu Huan, Brief History of Wei (Weilüe)",
+    "kind": "ancient history"
+  },
+  {
+    "id": "sanguozhi",
+    "name": "Records of the Three Kingdoms",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "jinshu",
+    "name": "Book of Jin",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "weishu",
+    "name": "Book of Wei",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "liangshu",
+    "name": "Book of Liang",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "zhoushu",
+    "name": "Book of Zhou",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "suishu",
+    "name": "Book of Sui",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "jiu-tangshu",
+    "name": "Old Book of Tang",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "jiu-wudaishi",
+    "name": "Old History of the Five Dynasties",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "liaoshi",
+    "name": "History of Liao",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "songshi",
+    "name": "History of Song",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "jinshi",
+    "name": "History of Jin",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "yuanshi",
+    "name": "History of Yuan",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "mingshi",
+    "name": "History of Ming",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "qingshigao",
+    "name": "Draft History of Qing",
+    "kind": "dynastic history"
+  },
+  {
+    "id": "gaoseng-zhuan",
+    "name": "Huijiao, Biographies of Eminent Monks",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "xu-gaoseng-zhuan",
+    "name": "Daoxuan, Further Biographies of Eminent Monks",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "song-gaoseng-zhuan",
+    "name": "Zanning, Song Biographies of Eminent Monks",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "chu-sanzang-jiji",
+    "name": "Sengyou, Collected Records on the Translation of the Buddhist Canon",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "hongming-ji",
+    "name": "Sengyou, Collection for Spreading the Light",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "guang-hongming-ji",
+    "name": "Daoxuan, Expanded Collection for Spreading the Light",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "foguoji",
+    "name": "Faxian, Record of the Buddhist Kingdoms",
+    "kind": "travel account"
+  },
+  {
+    "id": "luoyang-qielan-ji",
+    "name": "Yang Xuanzhi, Record of the Monasteries of Luoyang",
+    "kind": "ancient text"
+  },
+  {
+    "id": "datang-xiyuji",
+    "name": "Xuanzang, Great Tang Records on the Western Regions",
+    "kind": "travel account"
+  },
+  {
+    "id": "life-of-xuanzang",
+    "name": "Huili and Yancong, Life of Xuanzang",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "nanhai-jigui",
+    "name": "Yijing, Record of the Buddhist Religion Sent Home from the Southern Seas",
+    "kind": "travel account"
+  },
+  {
+    "id": "platform-sutra",
+    "name": "Platform Sutra of the Sixth Patriarch",
+    "kind": "Buddhist scripture"
+  },
+  {
+    "id": "caoxi-dashi-zhuan",
+    "name": "Biography of the Great Master of Caoxi",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "jingde-chuandeng-lu",
+    "name": "Jingde Record of the Transmission of the Lamp",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "toseiden",
+    "name": "Omi no Mifune, The Eastern Journey of the Great Tang Monk (Todaiwajo toseiden)",
+    "kind": "travel account"
+  },
+  {
+    "id": "diamond-sutra-colophon",
+    "name": "Diamond Sutra of 868, British Library",
+    "kind": "printed book"
+  },
+  {
+    "id": "fozu-tongji",
+    "name": "Zhipan, Complete Chronicle of the Buddha and Patriarchs",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "bianwei-lu",
+    "name": "Xiangmai, Record of Disputing Falsehood",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "tibetan-annals",
+    "name": "Tibetan histories of the Sakya school",
+    "kind": "Tibetan text"
+  },
+  {
+    "id": "mogao-stele",
+    "name": "Inscription at the Mogao Caves",
+    "kind": "inscription"
+  },
+  {
+    "id": "shenxian-zhuan",
+    "name": "Ge Hong, Biographies of the Divine Immortals",
+    "kind": "Daoist text"
+  },
+  {
+    "id": "baopuzi",
+    "name": "Ge Hong, The Master Who Embraces Simplicity",
+    "kind": "Daoist text"
+  },
+  {
+    "id": "zhengao",
+    "name": "Tao Hongjing, Declarations of the Perfected",
+    "kind": "Daoist text"
+  },
+  {
+    "id": "yunji-qiqian",
+    "name": "Zhang Junfang, Seven Slips from the Cloudy Satchel",
+    "kind": "Daoist text"
+  },
+  {
+    "id": "quanzhen-records",
+    "name": "Records of the Quanzhen patriarchs",
+    "kind": "Daoist text"
+  },
+  {
+    "id": "xiyou-ji",
+    "name": "Li Zhichang, Journey to the West of the Perfected Changchun",
+    "kind": "travel account"
+  },
+  {
+    "id": "lishi-zhenxian",
+    "name": "Zhao Daoyi, Comprehensive Mirror of Perfected Immortals",
+    "kind": "Daoist text"
+  },
+  {
+    "id": "daozang",
+    "name": "Daoist Canon (Daozang)",
+    "kind": "Daoist scripture"
+  },
+  {
+    "id": "xian-stele",
+    "name": "Church of the East stele, Xi'an (AD 781)",
+    "kind": "inscription"
+  },
+  {
+    "id": "quanzhou-mosque-inscription",
+    "name": "Inscription at the Qingjing Mosque, Quanzhou",
+    "kind": "inscription"
+  },
+  {
+    "id": "kaifeng-stele",
+    "name": "Inscription of the Kaifeng synagogue",
+    "kind": "inscription"
+  },
+  {
+    "id": "abu-zayd",
+    "name": "Abu Zayd al-Sirafi, Accounts of China and India",
+    "kind": "travel account"
+  },
+  {
+    "id": "song-huiyao",
+    "name": "Collected Statutes of the Song",
+    "kind": "state record"
+  },
+  {
+    "id": "xiangshan-quanji",
+    "name": "Lu Jiuyuan, Collected Works",
+    "kind": "Confucian text"
+  },
+  {
+    "id": "chuanxi-lu",
+    "name": "Wang Yangming, Instructions for Practical Living",
+    "kind": "Confucian text"
+  },
+  {
+    "id": "montecorvino-letters",
+    "name": "Letters of John of Montecorvino",
+    "kind": "letter"
+  },
+  {
+    "id": "galle-inscription",
+    "name": "Trilingual inscription of Galle",
+    "kind": "inscription"
+  },
+  {
+    "id": "changle-stele",
+    "name": "Inscription to the Celestial Consort, Changle",
+    "kind": "inscription"
+  },
+  {
+    "id": "yingya-shenglan",
+    "name": "Ma Huan, Overall Survey of the Ocean's Shores",
+    "kind": "travel account"
+  },
+  {
+    "id": "ricci-journals",
+    "name": "Matteo Ricci and Nicolas Trigault, On the Christian Mission among the Chinese",
+    "kind": "travel account"
+  },
+  {
+    "id": "xiyouji-novel",
+    "name": "Journey to the West",
+    "kind": "novel"
+  },
+  {
+    "id": "sacred-edict",
+    "name": "Kangxi emperor, Sacred Edict",
+    "kind": "state record"
+  },
+  {
+    "id": "toleration-edict",
+    "name": "Kangxi emperor, Edict of Toleration",
+    "kind": "state record"
+  },
+  {
+    "id": "ex-illa-die",
+    "name": "Clement XI, Ex illa die (1715)",
+    "kind": "Church document"
+  },
+  {
+    "id": "yonghe-inscription",
+    "name": "Inscription at the Yonghe Temple",
+    "kind": "inscription"
+  },
+  {
+    "id": "siku-quanshu",
+    "name": "Complete Library of the Four Treasuries",
+    "kind": "state record"
+  },
+  {
+    "id": "taiping-documents",
+    "name": "Documents of the Taiping Heavenly Kingdom",
+    "kind": "state record"
+  },
+  {
+    "id": "xu-fu-tradition",
+    "name": "Tradition of Xu Fu in Shingu",
+    "kind": "local tradition"
   }
 ]
