@@ -46,7 +46,7 @@ For events from AD 100 on, `sequence` is 10000 plus 10 times the start year, plu
 A person has an `id`, `name`, `group`, `summary`, `traditions` and a `sequence` that orders the list.
 
 - `people`: ids of everyone who made the journey. List a shared journey once.
-- `basis`: how the journey is known. `scripture` is told in the tradition's scripture, `early` is first recorded within about three centuries of it (for the apostles, up to Eusebius around AD 325), and `later` is first recorded after that. In Islam, `scripture` means the Qur'an, and hadith and the early lives of Muhammad count as `early` or `later`. In China, `scripture` means the classics or sutras of the person's own tradition, such as the Analects for Confucius, and the great histories count as `early` or `later`. In Buddhism, `scripture` means the early discourses and monastic rules, and the chronicles of Sri Lanka count as `later`. Greek and Norse religion had no scripture, so their journeys are only `early` or `later`. Those of legendary heroes, such as Odysseus, are `later` with a `traditional` date and a note that says they are legend. Keep these apart: never mix a stop from later tradition into a `scripture` journey.
+- `basis`: how the journey is known. `scripture` is told in the tradition's scripture, `early` is first recorded within about three centuries of it (for the apostles, up to Eusebius around AD 325), and `later` is first recorded after that. In Islam, `scripture` means the Qur'an, and hadith and the early lives of Muhammad count as `early` or `later`. In China, `scripture` means the classics or sutras of the person's own tradition, such as the Analects for Confucius, and the great histories count as `early` or `later`. In Buddhism, `scripture` means the early discourses and monastic rules, and the chronicles of Sri Lanka count as `later`. Greek and Norse religion had no scripture, so their journeys are only `early` or `later`. The same goes for Egypt and Mesopotamia, where royal inscriptions and temple records count as `early`. Those of legendary heroes, such as Odysseus, are `later` with a `traditional` date and a note that says they are legend. Keep these apart: never mix a stop from later tradition into a `scripture` journey.
 - `date`: as for events, but never `undated`. When the source gives no date it is the widest likely range, and the `note` says so.
 - `sequence`: order in the story, which puts one person's journeys in order.
 - `stops`: places in travel order. A journey with one stop records where someone stayed or died.
@@ -63,6 +63,10 @@ Each stop has a `summary` and `sources`, and:
 - `assumed` (optional): `true` when the source does not state the stop and it only gives the line somewhere to start. It has no sources.
 
 Lines between stops show their order. They are not the roads or sea lanes people took.
+
+## Dates before 1000 BC
+
+Egypt follows the dates in *The Oxford History of Ancient Egypt*, edited by Ian Shaw. Mesopotamia follows the Middle Chronology, in which Hammurabi reigns from 1792 to 1750 BC. Use the same systems for any addition, so that events shared between traditions stay in step.
 
 ## Where map points come from
 
@@ -81,6 +85,8 @@ The points for Islam are taken from [Wikidata](https://www.wikidata.org/) (CC0),
 Points for Greek and Norse religion are taken from Wikidata or Wikipedia, rounded. Sites of legend, such as those of the Odyssey, are the places that later tradition chose. `hofstadir`, `trendgarden`, `taygetus` and `svolder` use a nearby or wider place.
 
 Most points added for Judaism are taken from Wikidata, rounded. `betar`, `usha`, `tudela` and `khmelnytskyi` come from Wikipedia. `tluste` has no reference behind it, and `gaza-border`, `sinai-peninsula` and `golan-heights` stand for wide areas.
+
+Most points for Egypt and Mesopotamia are taken from Wikidata, rounded. `el-bersha` and `sebennytos` come from Wikipedia. `philae`, `dendera`, `arbela`, `bahrain-island` and `akkad` have no reference behind them, and the site of Akkad is unknown. `kerma` stands for the land of Yam, `mount-lebanon` for the Cedar Forest and `bahrain-island` for Dilmun.
 
 These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp`, `sarai`, `hara`, `jambukola`, `chishan`, `hue`, `hudaybiyya` and `sifawa`.
 

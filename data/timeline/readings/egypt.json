@@ -1,0 +1,137 @@
+{
+  "events": [
+    {
+      "event": "joseph-governor",
+      "era": "egypt-middle-kingdom",
+      "title": "The Bible places Joseph in Egypt",
+      "summary": "The Bible tells how a Hebrew slave rises to govern Egypt. People from Canaan did settle in the Delta in these centuries, and some reached high office.",
+      "note": "No Egyptian record names Joseph, and the Bible does not name his pharaoh. The date is traditional.",
+      "sequence": 340
+    },
+    {
+      "event": "slavery-in-egypt",
+      "era": "egypt-middle-kingdom",
+      "title": "The Bible tells of Israelite slaves",
+      "summary": "The Bible says that a pharaoh enslaved the Israelites. Egyptian records do show many captives and migrants from western Asia in Egypt, working on farms, in temples and on building sites.",
+      "note": "No Egyptian text says that Israel as a people was enslaved.",
+      "sequence": 370
+    },
+    {
+      "event": "exodus-and-red-sea",
+      "era": "egypt-new-kingdom",
+      "title": "The Exodus, as the Bible tells it",
+      "summary": "The Bible says that the God of Israel struck Egypt with plagues and led his people out through the sea.",
+      "note": "No Egyptian text mentions it, and no trace of a large crowd in Sinai has been found. Egypt’s kings rarely recorded defeats, so silence alone does not settle the question. The name Moses, words borrowed from Egyptian and the city of Rameses do fit an Egyptian setting. Many scholars think that a smaller escape may lie behind the story, and others doubt any such event.",
+      "sequence": 590
+    },
+    {
+      "event": "merneptah-stele",
+      "era": "egypt-new-kingdom",
+      "title": "Merneptah’s victory stone names Israel",
+      "summary": "A hymn of victory lists peoples whom the pharaoh claims to have crushed in Canaan. One line reads “Israel is wasted, its seed is not”.",
+      "note": "This is the only certain mention of Israel in an Egyptian text. It shows a people of that name in Canaan by about 1208 BC. It says nothing of an Exodus.",
+      "sequence": 600
+    },
+    {
+      "event": "shishak-invades",
+      "era": "egypt-late",
+      "title": "Shoshenq I campaigns in Canaan",
+      "summary": "The pharaoh whom the Bible calls Shishak marches into Canaan. At Karnak he has Amun shown handing him captured towns.",
+      "note": "The Bible says that he took the treasures of the Temple. The surviving list at Karnak names many towns in Israel and the Negev but not Jerusalem, and parts of it are lost.",
+      "sources": [
+        {
+          "work": "karnak-reliefs",
+          "ref": "Bubastite Portal"
+        },
+        {
+          "work": "bible",
+          "ref": "1 Kings 14:25–26"
+        }
+      ],
+      "sequence": 680
+    },
+    {
+      "event": "sennacheribs-siege",
+      "era": "egypt-late",
+      "title": "A Kushite army faces Assyria",
+      "summary": "Egypt and Kush send an army to help Judah against Sennacherib. The two sides fight at Eltekeh. Jerusalem is not taken.",
+      "note": "Sennacherib claims to have won the battle. The Bible names the Kushite leader as Tirhakah, or Taharqa, who became king about ten years later.",
+      "sources": [
+        {
+          "work": "sennacherib-annals",
+          "ref": "third campaign"
+        },
+        {
+          "work": "bible",
+          "ref": "2 Kings 19:9"
+        },
+        {
+          "work": "herodotus",
+          "ref": "2.141"
+        }
+      ],
+      "sequence": 730
+    },
+    {
+      "event": "elephantine-community",
+      "era": "egypt-late",
+      "title": "Jewish soldiers on the island of Khnum",
+      "summary": "Jewish troops in the service of Persia live beside the temple of the ram god Khnum and have a temple of their own.",
+      "note": null,
+      "sequence": 810
+    },
+    {
+      "event": "alexander-the-great",
+      "era": "egypt-late",
+      "title": "Alexander is welcomed as pharaoh",
+      "summary": "Alexander takes Egypt from Persia in 332 BC, sacrifices to the Apis bull at Memphis and visits the oracle of Amun at Siwa, where he is greeted as the god’s son.",
+      "sources": [
+        {
+          "work": "arrian",
+          "ref": "3.1–4"
+        },
+        {
+          "work": "plutarch-lives",
+          "ref": "Alexander 26–27"
+        }
+      ],
+      "sequence": 850
+    },
+    {
+      "event": "alexander-at-siwa",
+      "era": "egypt-late",
+      "title": "Amun greets Alexander as his son",
+      "summary": "Alexander crosses the desert to ask the oracle of Amun, whom the Greeks call Zeus Ammon. The priest greets him as the god’s son, as every pharaoh was.",
+      "note": "What was asked and answered was never made public.",
+      "sequence": 860
+    },
+    {
+      "event": "antinous-made-a-god",
+      "era": "egypt-rome",
+      "title": "Antinous drowns and becomes Osiris-Antinous",
+      "summary": "Hadrian’s young companion drowns in the Nile. He is worshipped as Osiris-Antinous, and a city is founded in his name."
+    },
+    {
+      "event": "cult-of-serapis",
+      "era": "egypt-ptolemies",
+      "title": "Osiris-Apis becomes Serapis",
+      "summary": "Ptolemy I promotes a god made from the dead Apis bull of Memphis, joined with Osiris, in the shape of a bearded Greek god. Serapis and Isis are worshipped together far beyond Egypt.",
+      "sequence": 890
+    },
+    {
+      "event": "serapeum-destroyed",
+      "era": "egypt-last-temples"
+    },
+    {
+      "event": "theodosius-bans-sacrifice",
+      "era": "egypt-last-temples"
+    }
+  ],
+  "people": [
+    {
+      "person": "alexander",
+      "group": "egypt-greeks",
+      "summary": "Macedonian king who took Egypt in 332 BC, was accepted as pharaoh and was greeted as the son of Amun at Siwa."
+    }
+  ]
+}

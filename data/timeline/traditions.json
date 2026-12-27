@@ -26,5 +26,13 @@
   {
     "id": "judaism",
     "name": "Judaism"
+  },
+  {
+    "id": "egypt",
+    "name": "Ancient Egyptian religion"
+  },
+  {
+    "id": "mesopotamia",
+    "name": "Ancient Mesopotamian religion"
   }
 ]

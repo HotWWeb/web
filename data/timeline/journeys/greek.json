@@ -645,7 +645,9 @@
     },
     "sequence": 60,
     "traditions": [
-      "greek"
+      "greek",
+      "egypt",
+      "mesopotamia"
     ],
     "event": "alexander-the-great",
     "stops": [

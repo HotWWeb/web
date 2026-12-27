@@ -1,0 +1,3219 @@
+[
+  {
+    "id": "atum-creates-the-world",
+    "title": "Atum rises from the waters",
+    "summary": "Before the world there is only dark, endless water, called Nun. The god Atum rises from it on the first mound of earth and brings forth Shu, the air, and Tefnut, moisture.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "egypt-myths",
+    "region": "egypt",
+    "place": "Heliopolis",
+    "locations": [
+      {
+        "place": "heliopolis",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "pyramid-texts",
+        "ref": "Utterances 527 and 600"
+      },
+      {
+        "work": "book-of-the-dead",
+        "ref": "Spell 17"
+      }
+    ],
+    "note": "This is the version told at Heliopolis, the oldest one written down. Other cities gave the work of creation to their own gods, and Egyptians did not treat the versions as rivals. Genesis also begins with dark waters."
+  },
+  {
+    "id": "nine-gods-of-heliopolis",
+    "title": "Earth, sky and the Nine Gods",
+    "summary": "Shu lifts the sky goddess Nut away from the earth god Geb. Their children are Osiris, Isis, Seth and Nephthys, who complete the Nine Gods, or Ennead.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "egypt-myths",
+    "region": "egypt",
+    "place": "Heliopolis",
+    "locations": [
+      {
+        "place": "heliopolis",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "pyramid-texts",
+        "ref": "Utterance 600"
+      },
+      {
+        "work": "plutarch-moralia",
+        "ref": "On Isis and Osiris 12"
+      }
+    ]
+  },
+  {
+    "id": "eight-gods-of-hermopolis",
+    "title": "The Eight Gods before the sunrise",
+    "summary": "At Hermopolis four pairs of gods stand for the water, darkness and boundlessness before creation. From them comes the sun.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "egypt-myths",
+    "region": "egypt",
+    "place": "Hermopolis",
+    "locations": [
+      {
+        "place": "hermopolis",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "coffin-texts",
+        "ref": "Spells 76 and 78"
+      }
+    ]
+  },
+  {
+    "id": "ptah-creates-by-speech",
+    "title": "Ptah creates by thought and word",
+    "summary": "At Memphis the god Ptah conceives all things in his heart and makes them by naming them with his tongue.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "egypt-myths",
+    "region": "egypt",
+    "place": "Memphis",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shabaka-stone",
+        "ref": "lines 53–61"
+      }
+    ],
+    "note": "Often compared with creation by God’s word in Genesis 1. The text survives on a stone of about 710 BC."
+  },
+  {
+    "id": "khnum-shapes-people",
+    "title": "Khnum shapes people on a potter’s wheel",
+    "summary": "The ram-headed god of the First Cataract forms each person from clay on his wheel.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "egypt-myths",
+    "region": "egypt",
+    "place": "Elephantine and Esna",
+    "locations": [
+      {
+        "place": "elephantine",
+        "certainty": "traditional"
+      },
+      {
+        "place": "esna",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "esna-texts",
+        "ref": "hymns to Khnum"
+      }
+    ],
+    "note": "Genesis 2:7 also has the first man formed from the ground."
+  },
+  {
+    "id": "murder-of-osiris",
+    "title": "Seth murders Osiris",
+    "summary": "Osiris rules Egypt well until his brother Seth kills him. Isis searches for the body, restores him, and conceives their son Horus. Osiris becomes king of the dead.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "egypt-myths",
+    "region": "egypt",
+    "place": "Abydos",
+    "locations": [
+      {
+        "place": "abydos-egypt",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "pyramid-texts",
+        "ref": "Utterance 477"
+      },
+      {
+        "work": "plutarch-moralia",
+        "ref": "On Isis and Osiris 13–18"
+      }
+    ],
+    "note": "Egyptian texts refer to the murder but avoid telling it outright. The only full account is by the Greek writer Plutarch, about AD 100–120."
+  },
+  {
+    "id": "horus-and-seth",
+    "title": "Horus wins the throne from Seth",
+    "summary": "Horus and Seth struggle for years before a court of the gods. Horus wins his father’s throne, and every living king of Egypt rules as Horus.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "egypt-myths",
+    "region": "egypt",
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "chester-beatty-i",
+        "ref": "The Contendings of Horus and Seth"
+      }
+    ]
+  },
+  {
+    "id": "destruction-of-mankind",
+    "title": "The goddess who nearly destroyed humanity",
+    "summary": "When people plot against the ageing sun god Ra, he sends his Eye as the goddess Hathor to kill them. He then takes pity and tricks her with beer dyed red like blood.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "egypt-myths",
+    "region": "egypt",
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "heavenly-cow",
+        "ref": "lines 1–100"
+      }
+    ],
+    "note": "It is sometimes compared with the flood stories, as an account of gods nearly ending the human race. There is no flood in it."
+  },
+  {
+    "id": "voyage-of-the-sun",
+    "title": "The sun’s journey through the night",
+    "summary": "Each night Ra sails through the underworld, joins with Osiris, defeats the serpent Apophis and is born again at dawn.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 90,
+    "era": "egypt-myths",
+    "region": "egypt",
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "amduat",
+        "ref": "hours 1–12"
+      }
+    ]
+  },
+  {
+    "id": "weighing-of-the-heart",
+    "title": "The weighing of the heart",
+    "summary": "The dead stand before Osiris. The heart is weighed against the feather of Maat, which stands for truth and right order, and a monster eats those who fail.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 100,
+    "era": "egypt-myths",
+    "region": "egypt",
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "book-of-the-dead",
+        "ref": "Spells 30B and 125"
+      }
+    ]
+  },
+  {
+    "id": "hierakonpolis-temple",
+    "title": "A ceremonial centre at Hierakonpolis",
+    "summary": "Wooden pillars, a walled court and the bones of many sacrificed animals mark one of the oldest known places of worship in Egypt. The town’s god is a falcon, later linked with Horus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -3600,
+      "end": -3300
+    },
+    "sequence": 110,
+    "era": "egypt-first-kings",
+    "region": "egypt",
+    "place": "Hierakonpolis",
+    "locations": [
+      {
+        "place": "hierakonpolis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Hierakonpolis, locality HK29A"
+      },
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 3"
+      }
+    ]
+  },
+  {
+    "id": "narmer-palette",
+    "title": "The first kings unite Egypt",
+    "summary": "A carved stone found in the temple shows King Narmer wearing the crowns of both Upper and Lower Egypt and striking an enemy before the falcon Horus. From now on the king links the gods and the people.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -3100,
+      "end": -3000
+    },
+    "sequence": 120,
+    "era": "egypt-first-kings",
+    "region": "egypt",
+    "place": "Hierakonpolis",
+    "locations": [
+      {
+        "place": "hierakonpolis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Narmer Palette, Egyptian Museum, Cairo"
+      }
+    ],
+    "note": "This timeline follows the dates of the Oxford History of Ancient Egypt, edited by Ian Shaw. Dates before 664 BC are approximate. They may be out by a century or more this early, and by one or two decades by 1300 BC."
+  },
+  {
+    "id": "early-dynastic-period",
+    "title": "Early Dynastic Period",
+    "summary": "The first two dynasties rule from Memphis. Kings are buried at Abydos and later at Saqqara, and are named after the god Horus.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -3000,
+      "end": -2686
+    },
+    "sequence": 130,
+    "era": "egypt-first-kings",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "known"
+      },
+      {
+        "place": "abydos-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 4"
+      }
+    ]
+  },
+  {
+    "id": "servants-buried-with-kings",
+    "title": "Servants are buried with their king",
+    "summary": "Hundreds of people are buried around the tombs of the First Dynasty kings, probably killed to serve them after death. The custom soon ends.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -3000,
+      "end": -2890
+    },
+    "sequence": 140,
+    "era": "egypt-first-kings",
+    "region": "egypt",
+    "place": "Abydos",
+    "locations": [
+      {
+        "place": "abydos-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Royal tombs, Umm el-Qa’ab, Abydos"
+      }
+    ]
+  },
+  {
+    "id": "first-apis-bull",
+    "title": "The sacred bulls of Memphis",
+    "summary": "Records of the First Dynasty mention a running of the Apis bull. One living bull at a time is honoured at Memphis as the messenger of Ptah, until Roman times.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -3000,
+      "end": -2890
+    },
+    "sequence": 150,
+    "era": "egypt-first-kings",
+    "region": "egypt",
+    "place": "Memphis",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "palermo-stone",
+        "ref": "reign of Den"
+      },
+      {
+        "work": "herodotus",
+        "ref": "3.27–28"
+      }
+    ]
+  },
+  {
+    "id": "seth-peribsen",
+    "title": "A king chooses Seth",
+    "summary": "King Peribsen puts the animal of Seth above his name in place of the falcon of Horus. A later king, Khasekhemwy, uses both.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2750,
+      "end": -2690
+    },
+    "sequence": 160,
+    "era": "egypt-first-kings",
+    "region": "egypt",
+    "place": "Abydos",
+    "locations": [
+      {
+        "place": "abydos-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Seals of Peribsen and Khasekhemwy, Abydos"
+      }
+    ],
+    "note": "Why this happened is not known."
+  },
+  {
+    "id": "old-kingdom",
+    "title": "Old Kingdom",
+    "summary": "Strong kings rule from Memphis and spend much of the country’s wealth on pyramids and the worship of dead kings.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -2686,
+      "end": -2160
+    },
+    "sequence": 170,
+    "era": "egypt-old-kingdom",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 5"
+      }
+    ]
+  },
+  {
+    "id": "step-pyramid",
+    "title": "Imhotep builds the Step Pyramid",
+    "summary": "King Djoser’s tomb is the first pyramid and the first great building in stone. Its designer Imhotep is worshipped as a god of healing two thousand years later.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2667,
+      "end": -2648
+    },
+    "sequence": 180,
+    "era": "egypt-old-kingdom",
+    "region": "egypt",
+    "place": "Saqqara",
+    "locations": [
+      {
+        "place": "saqqara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Step Pyramid complex of Djoser"
+      },
+      {
+        "work": "manetho",
+        "ref": "fragments 11–12"
+      }
+    ]
+  },
+  {
+    "id": "great-pyramid",
+    "title": "The Great Pyramid of Khufu",
+    "summary": "The largest pyramid is raised as a tomb from which the king can join the gods. A logbook kept by one of the crews who shipped its stone still survives.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2589,
+      "end": -2566
+    },
+    "sequence": 190,
+    "era": "egypt-old-kingdom",
+    "region": "egypt",
+    "place": "Giza",
+    "locations": [
+      {
+        "place": "giza",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Giza, and the papyri of Wadi al-Jarf"
+      },
+      {
+        "work": "herodotus",
+        "ref": "2.124–125"
+      }
+    ],
+    "note": "The builders were Egyptian workers, who were fed and housed beside the site. The Bible does not say that the Israelites built pyramids, which are centuries older than the time given for them in Egypt."
+  },
+  {
+    "id": "sons-of-ra",
+    "title": "Kings call themselves sons of Ra",
+    "summary": "From King Djedefra on, “Son of Ra” becomes a royal title. The sun god of Heliopolis becomes the chief god of the state.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2566,
+      "end": -2494
+    },
+    "sequence": 200,
+    "era": "egypt-old-kingdom",
+    "region": "egypt",
+    "place": "Heliopolis",
+    "locations": [
+      {
+        "place": "heliopolis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 5"
+      },
+      {
+        "work": "papyrus-westcar",
+        "ref": "fourth tale"
+      }
+    ]
+  },
+  {
+    "id": "great-sphinx",
+    "title": "The Great Sphinx",
+    "summary": "A lion with a king’s head is carved from the rock beside the pyramid of Khafra, whose face it probably shows. It is later worshipped as a form of the sun god.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2558,
+      "end": -2532
+    },
+    "sequence": 210,
+    "era": "egypt-old-kingdom",
+    "region": "egypt",
+    "place": "Giza",
+    "locations": [
+      {
+        "place": "giza",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Giza, temples of Khafra"
+      }
+    ]
+  },
+  {
+    "id": "sun-temples",
+    "title": "Temples of the sun",
+    "summary": "Six kings of the Fifth Dynasty build open-air sun temples with a huge obelisk and altar, beside their pyramids.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2494,
+      "end": -2414
+    },
+    "sequence": 220,
+    "era": "egypt-old-kingdom",
+    "region": "egypt",
+    "place": "Abusir and Abu Ghurab",
+    "locations": [
+      {
+        "place": "abusir",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Sun temple of Niuserra, Abu Ghurab"
+      }
+    ],
+    "note": "Only two of the six have been found for certain."
+  },
+  {
+    "id": "maxims-of-ptahhotep",
+    "title": "The Maxims of Ptahhotep",
+    "summary": "A book of advice teaches modesty, fairness and living by Maat, the right order set by the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2414,
+      "end": -2375
+    },
+    "sequence": 230,
+    "era": "egypt-old-kingdom",
+    "region": "egypt",
+    "place": "Memphis",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "ptahhotep",
+        "ref": "prologue and maxims"
+      }
+    ],
+    "note": "It names a vizier of King Djedkara as author. The oldest copies are from the Middle Kingdom, and many scholars think it was written then."
+  },
+  {
+    "id": "pyramid-texts-carved",
+    "title": "The Pyramid Texts",
+    "summary": "Spells to raise the king to the sky are carved inside the pyramid of Unas. They are among the oldest religious writings in the world and the first to name Osiris.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2375,
+      "end": -2345
+    },
+    "sequence": 240,
+    "era": "egypt-old-kingdom",
+    "region": "egypt",
+    "place": "Saqqara",
+    "locations": [
+      {
+        "place": "saqqara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "pyramid-texts",
+        "ref": "pyramid of Unas"
+      }
+    ],
+    "note": "Hymns and spells from Sumer are of similar age or a little older."
+  },
+  {
+    "id": "long-reign-of-pepy-ii",
+    "title": "The Old Kingdom breaks up",
+    "summary": "After the very long reign of Pepy II, royal power fails, and local lords rule their own districts.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2184,
+      "end": -2160
+    },
+    "sequence": 250,
+    "era": "egypt-old-kingdom",
+    "region": "egypt",
+    "place": "Memphis",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapters 5 and 6"
+      },
+      {
+        "work": "manetho",
+        "ref": "fragment 20"
+      }
+    ],
+    "note": "Low Nile floods are often blamed, but historians disagree on how much they mattered."
+  },
+  {
+    "id": "coffin-texts-written",
+    "title": "The afterlife opens to more people",
+    "summary": "Officials and their wives have spells painted inside their coffins. Not only kings but anyone who can afford it may now become “an Osiris” after death.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2160,
+      "end": -2000
+    },
+    "sequence": 260,
+    "era": "egypt-middle-kingdom",
+    "region": "egypt",
+    "place": "Upper Egypt",
+    "locations": [
+      {
+        "place": "asyut",
+        "certainty": "approximate"
+      },
+      {
+        "place": "el-bersha",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "coffin-texts",
+        "ref": "Spells 1–1185"
+      }
+    ]
+  },
+  {
+    "id": "middle-kingdom",
+    "title": "Middle Kingdom",
+    "summary": "Mentuhotep II of Thebes reunites Egypt. Later kings rule from the north, and Amun of Thebes begins his rise.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -2055,
+      "end": -1650
+    },
+    "sequence": 270,
+    "era": "egypt-middle-kingdom",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      },
+      {
+        "place": "lisht",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 7"
+      }
+    ]
+  },
+  {
+    "id": "mentuhotep-temple",
+    "title": "Mentuhotep’s temple at Deir el-Bahari",
+    "summary": "The king who reunited Egypt builds a terraced tomb and temple under the Theban cliffs, for himself and the gods Montu and Amun.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2055,
+      "end": -2004
+    },
+    "sequence": 280,
+    "era": "egypt-middle-kingdom",
+    "region": "egypt",
+    "place": "Thebes",
+    "locations": [
+      {
+        "place": "deir-el-bahari",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temple of Mentuhotep II, Deir el-Bahari"
+      }
+    ]
+  },
+  {
+    "id": "prophecy-of-neferti",
+    "title": "The Prophecy of Neferti",
+    "summary": "A sage foretells chaos, then a saviour king called Ameny. It was written after the event, to support Amenemhat I.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1985,
+      "end": -1956
+    },
+    "sequence": 290,
+    "era": "egypt-middle-kingdom",
+    "region": "egypt",
+    "place": "Lisht",
+    "locations": [
+      {
+        "place": "lisht",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "neferti",
+        "ref": "whole text"
+      }
+    ],
+    "note": "It is often compared with the prophecies of kings in the Bible."
+  },
+  {
+    "id": "karnak-begins",
+    "title": "Senusret I builds for Amun at Karnak",
+    "summary": "The oldest standing parts of the temple of Amun at Karnak belong to this reign. Kings go on enlarging it for almost two thousand years.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1956,
+      "end": -1911
+    },
+    "sequence": 300,
+    "era": "egypt-middle-kingdom",
+    "region": "egypt",
+    "place": "Karnak, Thebes",
+    "locations": [
+      {
+        "place": "karnak",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "White Chapel of Senusret I, Karnak"
+      }
+    ]
+  },
+  {
+    "id": "obelisk-of-heliopolis",
+    "title": "An obelisk for the sun at Heliopolis",
+    "summary": "Senusret I rebuilds the temple of the sun god. One of its obelisks is the oldest still standing.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1956,
+      "end": -1911
+    },
+    "sequence": 310,
+    "era": "egypt-middle-kingdom",
+    "region": "egypt",
+    "place": "Heliopolis",
+    "locations": [
+      {
+        "place": "heliopolis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "berlin-leather-roll",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "asiatics-at-beni-hasan",
+    "title": "Visitors from the Near East",
+    "summary": "A tomb painting shows people from western Asia, part of a group said to number 37, arriving with donkeys, musicians and brightly patterned clothes.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1900,
+      "end": -1870
+    },
+    "sequence": 320,
+    "era": "egypt-middle-kingdom",
+    "region": "egypt",
+    "place": "Beni Hasan",
+    "locations": [
+      {
+        "place": "beni-hasan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Tomb of Khnumhotep II, Beni Hasan"
+      }
+    ],
+    "note": "It shows that such journeys into Egypt took place, as in the stories of Abraham and Jacob. It does not show any person named in the Bible."
+  },
+  {
+    "id": "mysteries-of-osiris",
+    "title": "The Mysteries of Osiris at Abydos",
+    "summary": "Each year the death and triumph of Osiris are acted out in a procession. The official Ikhernofret describes his part in it, and pilgrims set up memorials along the route.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1870,
+      "end": -1831
+    },
+    "sequence": 330,
+    "era": "egypt-middle-kingdom",
+    "region": "egypt",
+    "place": "Abydos",
+    "locations": [
+      {
+        "place": "abydos-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "ikhernofret-stela",
+        "ref": "lines 17–24"
+      }
+    ]
+  },
+  {
+    "id": "second-intermediate-period",
+    "title": "Second Intermediate Period",
+    "summary": "Egypt is divided. The Hyksos rule the north from Avaris, while a line of Egyptian kings holds Thebes.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1650,
+      "end": -1550
+    },
+    "sequence": 350,
+    "era": "egypt-middle-kingdom",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "avaris",
+        "certainty": "known"
+      },
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 8"
+      }
+    ]
+  },
+  {
+    "id": "hyksos-rule",
+    "title": "The Hyksos honour Seth and Baal",
+    "summary": "Kings of Near Eastern origin rule the Nile Delta. They link the Egyptian god Seth with the storm god Baal of Canaan.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1650,
+      "end": -1550
+    },
+    "sequence": 360,
+    "era": "egypt-middle-kingdom",
+    "region": "egypt",
+    "place": "Avaris",
+    "locations": [
+      {
+        "place": "avaris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Tell el-Dab’a"
+      },
+      {
+        "work": "against-apion",
+        "ref": "1.73–92"
+      },
+      {
+        "work": "papyrus-sallier-i",
+        "ref": "Quarrel of Apophis and Seqenenre"
+      }
+    ],
+    "note": "Some readers place Joseph in this period, when rulers from Canaan held power. No Egyptian text mentions him."
+  },
+  {
+    "id": "new-kingdom",
+    "title": "New Kingdom",
+    "summary": "Egypt rules an empire from Nubia to Syria. Much of its wealth goes to Amun-Ra of Thebes and his priests.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1550,
+      "end": -1069
+    },
+    "sequence": 380,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapters 9 and 10"
+      }
+    ]
+  },
+  {
+    "id": "hyksos-expelled",
+    "title": "The Hyksos are driven out",
+    "summary": "Ahmose of Thebes takes Avaris and chases the Hyksos into Canaan. He gives thanks to Amun.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1550,
+      "end": -1525
+    },
+    "sequence": 390,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Avaris",
+    "locations": [
+      {
+        "place": "avaris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "ahmose-son-of-ibana",
+        "ref": "lines 1–24"
+      },
+      {
+        "work": "against-apion",
+        "ref": "1.85–105"
+      }
+    ],
+    "note": "The Jewish historian Josephus thought that this was the Exodus. Most historians today do not, because the Hyksos were rulers rather than slaves, although some think that a memory of the event shaped the story."
+  },
+  {
+    "id": "book-of-the-dead-spreads",
+    "title": "The Book of the Dead",
+    "summary": "Older spells are gathered and written on papyrus rolls to guide the dead past dangers to a life of plenty. The rolls are made for well over a thousand years.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1550,
+      "end": -1450
+    },
+    "sequence": 400,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Thebes",
+    "locations": [
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "book-of-the-dead",
+        "ref": "Spells 1, 17 and 125"
+      }
+    ],
+    "note": "The first examples, on coffins and shrouds, are a little earlier. In Spell 125 the dead swear that they have not killed, stolen or lied, which has been compared with the Ten Commandments."
+  },
+  {
+    "id": "valley-of-the-kings",
+    "title": "Tombs in the Valley of the Kings",
+    "summary": "Kings are buried in tombs cut into the cliffs of western Thebes. Pictures of the sun’s journey through the night cover the walls.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1504,
+      "end": -1099
+    },
+    "sequence": 410,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Thebes",
+    "locations": [
+      {
+        "place": "valley-of-the-kings",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Valley of the Kings"
+      }
+    ]
+  },
+  {
+    "id": "hatshepsut-daughter-of-amun",
+    "title": "Hatshepsut, daughter of Amun",
+    "summary": "A woman rules as king. Her temple shows Amun visiting her mother as her true father, and an expedition bringing incense trees for the god from the land of Punt.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1473,
+      "end": -1458
+    },
+    "sequence": 420,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Deir el-Bahari, Thebes",
+    "locations": [
+      {
+        "place": "deir-el-bahari",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "deir-el-bahari-reliefs",
+        "ref": "Birth and Punt scenes"
+      }
+    ]
+  },
+  {
+    "id": "opet-festival",
+    "title": "The Opet Festival",
+    "summary": "Once a year Amun’s statue travels in a boat-shaped shrine from Karnak to Luxor, where the king’s divine power is renewed.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1473,
+      "end": -1458
+    },
+    "sequence": 430,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Karnak to Luxor",
+    "locations": [
+      {
+        "place": "karnak",
+        "certainty": "known"
+      },
+      {
+        "place": "luxor-temple",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "deir-el-bahari-reliefs",
+        "ref": "Red Chapel, Karnak"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-megiddo-1457",
+    "title": "Thutmose III wins at Megiddo for Amun",
+    "summary": "Thutmose III defeats an alliance of Canaanite kings and records the victory on the walls of Karnak. Spoils and prisoners go to the temple of Amun.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1457,
+      "end": -1457
+    },
+    "sequence": 440,
+    "era": "egypt-new-kingdom",
+    "region": "holy-land",
+    "place": "Megiddo",
+    "locations": [
+      {
+        "place": "megiddo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "annals-of-thutmose-iii",
+        "ref": "year 23"
+      }
+    ],
+    "note": "Canaan is under Egyptian control from this time until about 1150 BC. The Bible’s account of the Exodus and conquest does not mention this."
+  },
+  {
+    "id": "dream-stela",
+    "title": "A prince dreams beside the Sphinx",
+    "summary": "Thutmose IV tells how the Sphinx, as the sun god, promised him the throne if he would clear away the sand.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1400,
+      "end": -1390
+    },
+    "sequence": 450,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Giza",
+    "locations": [
+      {
+        "place": "giza",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "dream-stela",
+        "ref": "lines 5–13"
+      }
+    ]
+  },
+  {
+    "id": "luxor-temple-built",
+    "title": "Amenhotep III builds Luxor Temple",
+    "summary": "The king has his own divine birth shown on its walls and fills Egypt with statues of the gods, including hundreds of the lioness Sekhmet.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1390,
+      "end": -1352
+    },
+    "sequence": 460,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Luxor, Thebes",
+    "locations": [
+      {
+        "place": "luxor-temple",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Luxor Temple"
+      }
+    ]
+  },
+  {
+    "id": "apis-tombs-at-saqqara",
+    "title": "The first tombs of the Apis bulls at Saqqara",
+    "summary": "From this reign the sacred bulls are buried at Saqqara with great ceremony. Burials go on there for some thirteen centuries.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1390,
+      "end": -1352
+    },
+    "sequence": 470,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Saqqara",
+    "locations": [
+      {
+        "place": "saqqara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Serapeum of Saqqara"
+      }
+    ]
+  },
+  {
+    "id": "ishtar-visits-egypt",
+    "title": "Ishtar of Nineveh is sent to Egypt",
+    "summary": "King Tushratta of Mittani sends the statue of the goddess Ishtar of Nineveh to Amenhotep III, and asks for her to be honoured and sent home.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1354,
+      "end": -1352
+    },
+    "sequence": 480,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Nineveh to Thebes",
+    "locations": [
+      {
+        "place": "nineveh",
+        "certainty": "known"
+      },
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "egypt",
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "amarna-letters",
+        "ref": "EA 23"
+      }
+    ],
+    "note": "Why she was sent is debated. Some think that it was to heal the ageing king, others that it was to bless a royal marriage."
+  },
+  {
+    "id": "akhenaten-and-the-aten",
+    "title": "Akhenaten worships only the Aten",
+    "summary": "Akhenaten gives all worship to the Aten, the disc of the sun. He closes temples and has the name of Amun cut out of monuments.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1352,
+      "end": -1336
+    },
+    "sequence": 490,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Thebes and Amarna",
+    "locations": [
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      },
+      {
+        "place": "amarna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "amarna-boundary-stelae",
+        "ref": "earlier and later proclamations"
+      }
+    ],
+    "note": "It is often called the first monotheism, although scholars disagree on whether the king denied that other gods existed. Sigmund Freud and others linked it with Moses, but there is no evidence of a connection."
+  },
+  {
+    "id": "amarna-founded",
+    "title": "A new city for the Aten",
+    "summary": "Akhenaten moves the court to a new city, Akhetaten, on land that no other god had owned. Its temples are open to the sun.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1347,
+      "end": -1345
+    },
+    "sequence": 500,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Amarna",
+    "locations": [
+      {
+        "place": "amarna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "amarna-boundary-stelae",
+        "ref": "earlier proclamation"
+      }
+    ]
+  },
+  {
+    "id": "great-hymn-to-the-aten",
+    "title": "The Great Hymn to the Aten",
+    "summary": "A long poem praises the sun as sole creator, who cares for every people and creature.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1345,
+      "end": -1336
+    },
+    "sequence": 510,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Amarna",
+    "locations": [
+      {
+        "place": "amarna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "great-hymn-to-the-aten",
+        "ref": "tomb of Ay"
+      }
+    ],
+    "note": "Parts resemble Psalm 104. Some scholars think that the psalm drew on the hymn through later writers, and others that both use themes common to the region."
+  },
+  {
+    "id": "tutankhamun-restores-the-gods",
+    "title": "Tutankhamun restores the old gods",
+    "summary": "The boy king moves back from Amarna, changes his name from Tutankhaten and reopens the temples. A decree says that the gods had turned their backs on Egypt.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1336,
+      "end": -1327
+    },
+    "sequence": 520,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Thebes and Memphis",
+    "locations": [
+      {
+        "place": "karnak",
+        "certainty": "known"
+      },
+      {
+        "place": "memphis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "restoration-stela",
+        "ref": "lines 5–20"
+      }
+    ]
+  },
+  {
+    "id": "personal-piety",
+    "title": "Workers pray to gods who forgive",
+    "summary": "Stones set up by the craftsmen of the royal tombs confess sins and thank gods such as Amun and Meretseger for their mercy.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1300,
+      "end": -1200
+    },
+    "sequence": 530,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Deir el-Medina, Thebes",
+    "locations": [
+      {
+        "place": "deir-el-medina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "votive-stelae",
+        "ref": "Stela of Nebra, Berlin 20377"
+      }
+    ]
+  },
+  {
+    "id": "seti-i-abydos",
+    "title": "Seti I builds a temple to seven gods",
+    "summary": "The finest carved temple of the age honours Osiris and six others. A list on its walls names 76 kings and leaves out Hatshepsut and Akhenaten.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1294,
+      "end": -1279
+    },
+    "sequence": 540,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Abydos",
+    "locations": [
+      {
+        "place": "abydos-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temple of Seti I, Abydos"
+      }
+    ]
+  },
+  {
+    "id": "pi-ramesses",
+    "title": "Ramesses II builds Pi-Ramesses",
+    "summary": "A new royal city rises in the eastern Delta, with temples to Amun, Ra, Ptah and Seth and quarters where people from Canaan live.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1279,
+      "end": -1213
+    },
+    "sequence": 550,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Pi-Ramesses",
+    "locations": [
+      {
+        "place": "pi-ramesses",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Qantir"
+      },
+      {
+        "work": "bible",
+        "ref": "Exodus 1:11"
+      }
+    ],
+    "note": "Exodus says that the Israelites built a store city called Rameses. The match is one of the main reasons for placing the Exodus in this century. It shows that the story knows a real place, not that the events happened."
+  },
+  {
+    "id": "battle-of-kadesh",
+    "title": "Ramesses II prays to Amun at Kadesh",
+    "summary": "Caught by the Hittites, the king calls on Amun and claims that the god gave him victory. The battle is really a draw.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1274,
+      "end": -1274
+    },
+    "sequence": 560,
+    "era": "egypt-new-kingdom",
+    "region": "syria",
+    "place": "Kadesh",
+    "locations": [
+      {
+        "place": "kadesh-syria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "kadesh-inscriptions",
+        "ref": "Poem, lines 92–127"
+      }
+    ]
+  },
+  {
+    "id": "abu-simbel",
+    "title": "The temples of Abu Simbel",
+    "summary": "Ramesses II cuts two temples into a cliff in Nubia. Twice a year the rising sun lights his statue, seated among the gods in the innermost room.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1264,
+      "end": -1244
+    },
+    "sequence": 570,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Abu Simbel",
+    "locations": [
+      {
+        "place": "abu-simbel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Abu Simbel"
+      }
+    ]
+  },
+  {
+    "id": "treaty-with-the-hittites",
+    "title": "Gods of two empires witness a peace",
+    "summary": "Egypt and the Hittites make peace. A thousand gods of each land are called as witnesses in one of the oldest treaties to survive from both sides.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1259,
+      "end": -1259
+    },
+    "sequence": 580,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Pi-Ramesses",
+    "locations": [
+      {
+        "place": "pi-ramesses",
+        "certainty": "known"
+      },
+      {
+        "place": "hattusa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "egyptian-hittite-treaty",
+        "ref": "list of gods"
+      }
+    ],
+    "note": "Many scholars compare Near Eastern treaties of this kind with the covenants of the Bible."
+  },
+  {
+    "id": "wisdom-of-amenemope",
+    "title": "The Instruction of Amenemope",
+    "summary": "Thirty chapters teach honesty, calm and care for the poor, and trust in a god who steers human life.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -1000
+    },
+    "sequence": 610,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "amenemope",
+        "ref": "chapters 1–30"
+      },
+      {
+        "work": "bible",
+        "ref": "Proverbs 22:17–24:22"
+      }
+    ],
+    "note": "Proverbs 22:17–24:22 has many close parallels and mentions “thirty” sayings. Most scholars think that Proverbs drew on it."
+  },
+  {
+    "id": "ramesses-iii-sea-peoples",
+    "title": "Ramesses III defends Egypt",
+    "summary": "The king defeats the Sea Peoples and thanks Amun on the walls of his temple. One of the groups, the Peleset, are the Philistines of the Bible.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1177,
+      "end": -1175
+    },
+    "sequence": 620,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Medinet Habu, Thebes",
+    "locations": [
+      {
+        "place": "medinet-habu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "medinet-habu",
+        "ref": "year 8 inscription"
+      }
+    ]
+  },
+  {
+    "id": "wealth-of-amun",
+    "title": "The temples own much of Egypt",
+    "summary": "A papyrus lists the gifts of Ramesses III to the gods. By then temples hold perhaps a third of Egypt’s farmland, most of it under Amun of Thebes.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1153,
+      "end": -1149
+    },
+    "sequence": 630,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Thebes",
+    "locations": [
+      {
+        "place": "karnak",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "papyrus-harris",
+        "ref": "sections on Thebes"
+      }
+    ]
+  },
+  {
+    "id": "royal-tombs-robbed",
+    "title": "Robbers on trial for looting the royal tombs",
+    "summary": "Court papers record confessions of thieves who broke into the tombs of kings and stripped the gold from the mummies.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1111,
+      "end": -1070
+    },
+    "sequence": 640,
+    "era": "egypt-new-kingdom",
+    "region": "egypt",
+    "place": "Thebes",
+    "locations": [
+      {
+        "place": "valley-of-the-kings",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "tomb-robbery-papyri",
+        "ref": "Abbott and Leopold II papyri"
+      }
+    ]
+  },
+  {
+    "id": "priests-of-amun-rule",
+    "title": "High priests of Amun rule the south",
+    "summary": "Herihor and his successors command armies and govern Upper Egypt in the god’s name. Amun himself is said to be king, and gives judgment through oracles.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1080,
+      "end": -945
+    },
+    "sequence": 650,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Thebes",
+    "locations": [
+      {
+        "place": "karnak",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temple of Khonsu, Karnak"
+      }
+    ]
+  },
+  {
+    "id": "third-intermediate-period",
+    "title": "Third Intermediate Period",
+    "summary": "Egypt is split between kings in the Delta and the high priests of Amun at Thebes, then ruled by families from Libya and Kush.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1069,
+      "end": -664
+    },
+    "sequence": 660,
+    "era": "egypt-late",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "tanis",
+        "certainty": "known"
+      },
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 12"
+      }
+    ]
+  },
+  {
+    "id": "royal-mummies-hidden",
+    "title": "Priests hide the royal mummies",
+    "summary": "Priests rewrap the bodies of kings, including Ramesses II, and hide them together in one tomb. They are found in 1881.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1000,
+      "end": -930
+    },
+    "sequence": 670,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Deir el-Bahari",
+    "locations": [
+      {
+        "place": "deir-el-bahari",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Royal cache, tomb TT320"
+      }
+    ]
+  },
+  {
+    "id": "gods-wives-of-amun",
+    "title": "The God’s Wives of Amun",
+    "summary": "Unmarried royal daughters hold the highest religious office at Thebes. Each adopts her successor, and with it come vast estates.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -754,
+      "end": -525
+    },
+    "sequence": 690,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Thebes",
+    "locations": [
+      {
+        "place": "karnak",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "adoption-stela-nitocris",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "kushite-dynasty",
+    "title": "Kushite Dynasty",
+    "summary": "Kings from Kush rule Egypt as devoted servants of Amun. They restore temples and revive old forms of art and writing.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -747,
+      "end": -656
+    },
+    "sequence": 700,
+    "era": "egypt-late",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "jebel-barkal",
+        "certainty": "known"
+      },
+      {
+        "place": "memphis",
+        "certainty": "known"
+      },
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 12"
+      }
+    ]
+  },
+  {
+    "id": "piye-conquers-egypt",
+    "title": "Piye of Kush conquers Egypt in Amun’s name",
+    "summary": "A king from Kush, in today’s Sudan, says that Amun sent him. He orders his men to bathe before entering Karnak, and will not receive princes who eat fish.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -728,
+      "end": -727
+    },
+    "sequence": 710,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Napata to Memphis",
+    "locations": [
+      {
+        "place": "jebel-barkal",
+        "certainty": "known"
+      },
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      },
+      {
+        "place": "hermopolis",
+        "certainty": "known"
+      },
+      {
+        "place": "memphis",
+        "certainty": "known"
+      },
+      {
+        "place": "heliopolis",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "piye-stela",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "shabaka-stone-carved",
+    "title": "Shabaka saves an old text about Ptah",
+    "summary": "The king has the creation story of Ptah copied onto stone from a worm-eaten scroll, or so he says. The stone was later used for grinding.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -716,
+      "end": -702
+    },
+    "sequence": 720,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Memphis",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shabaka-stone",
+        "ref": "lines 1–2"
+      }
+    ],
+    "note": "The language imitates very old Egyptian. Many scholars think that the text was composed not long before it was carved."
+  },
+  {
+    "id": "assyria-invades-egypt",
+    "title": "Assyria takes Memphis",
+    "summary": "Esarhaddon of Assyria drives out King Taharqa, captures Memphis and carries off statues and treasure.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -671,
+      "end": -671
+    },
+    "sequence": 740,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Memphis",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt",
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "esarhaddon-inscriptions",
+        "ref": "Zinjirli Stela"
+      }
+    ],
+    "note": "The Bible knows Taharqa as Tirhakah (2 Kings 19:9)."
+  },
+  {
+    "id": "late-period",
+    "title": "Late Period",
+    "summary": "Kings from Sais free Egypt from Assyria. After 525 BC the country passes between Persian rulers and the last Egyptian dynasties.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -664,
+      "end": -332
+    },
+    "sequence": 750,
+    "era": "egypt-late",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "sais",
+        "certainty": "known"
+      },
+      {
+        "place": "memphis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 13"
+      }
+    ]
+  },
+  {
+    "id": "sacred-animals",
+    "title": "Millions of animal mummies",
+    "summary": "Pilgrims pay for mummies of cats, ibises, falcons and dogs as gifts to the gods. The Greeks find the custom strange.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -664,
+      "end": -30
+    },
+    "sequence": 760,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Saqqara and Bubastis",
+    "locations": [
+      {
+        "place": "saqqara",
+        "certainty": "known"
+      },
+      {
+        "place": "bubastis",
+        "certainty": "known"
+      },
+      {
+        "place": "hermopolis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Animal cemeteries, North Saqqara"
+      },
+      {
+        "work": "herodotus",
+        "ref": "2.65–67"
+      }
+    ]
+  },
+  {
+    "id": "sack-of-thebes",
+    "title": "The Assyrians sack Thebes",
+    "summary": "Ashurbanipal’s army plunders the city of Amun and takes away two obelisks. The prophet Nahum reminds Nineveh of its fall.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -663,
+      "end": -663
+    },
+    "sequence": 770,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Thebes",
+    "locations": [
+      {
+        "place": "thebes-egypt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt",
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "ashurbanipal-inscriptions",
+        "ref": "Rassam Cylinder, column ii"
+      },
+      {
+        "work": "bible",
+        "ref": "Nahum 3:8–10"
+      }
+    ]
+  },
+  {
+    "id": "necho-kills-josiah",
+    "title": "Necho II kills King Josiah at Megiddo",
+    "summary": "The pharaoh marches north to help the last Assyrian army and kills the king of Judah on the way. He then puts his own choice on Judah’s throne.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -609,
+      "end": -609
+    },
+    "sequence": 780,
+    "era": "egypt-late",
+    "region": "holy-land",
+    "place": "Megiddo",
+    "locations": [
+      {
+        "place": "megiddo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt",
+      "mesopotamia"
+    ],
+    "sources": [
+      {
+        "work": "bible",
+        "ref": "2 Kings 23:29–35"
+      },
+      {
+        "work": "babylonian-chronicle",
+        "ref": "ABC 3"
+      },
+      {
+        "work": "herodotus",
+        "ref": "2.159"
+      }
+    ],
+    "note": "A Babylonian chronicle records the Egyptian campaign but does not mention Josiah."
+  },
+  {
+    "id": "cambyses-in-egypt",
+    "title": "Cambyses of Persia takes Egypt",
+    "summary": "The Persians conquer Egypt. The priest Udjahorresnet has Cambyses honour the goddess Neith at Sais and take the titles of a pharaoh.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -525,
+      "end": -522
+    },
+    "sequence": 790,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Memphis and Sais",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "known"
+      },
+      {
+        "place": "sais",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "udjahorresnet",
+        "ref": "lines 11–30"
+      },
+      {
+        "work": "herodotus",
+        "ref": "3.1–38"
+      }
+    ],
+    "note": "Herodotus says that Cambyses mocked the gods and stabbed the Apis bull. An Apis was buried with full honours in his reign, so many historians doubt the story."
+  },
+  {
+    "id": "darius-temple-at-hibis",
+    "title": "Darius decorates a temple to Amun",
+    "summary": "The best-preserved temple of the age stands in the Kharga oasis. The Persian king appears on its walls as a pharaoh, among hundreds of gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -510,
+      "end": -490
+    },
+    "sequence": 800,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Kharga Oasis",
+    "locations": [
+      {
+        "place": "hibis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temple of Hibis"
+      }
+    ]
+  },
+  {
+    "id": "herodotus-in-egypt",
+    "title": "Herodotus describes Egyptian religion",
+    "summary": "The Greek writer calls the Egyptians the most religious of all peoples. He describes their festivals, mummies and priests, and says that the names of most Greek gods came from Egypt.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -450,
+      "end": -440
+    },
+    "sequence": 820,
+    "era": "egypt-late",
+    "region": "egypt",
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "herodotus",
+        "ref": "2.35–99"
+      }
+    ],
+    "note": "He gives useful detail with much that is wrong, and some scholars doubt that he saw all that he claims."
+  },
+  {
+    "id": "temple-at-elephantine-destroyed",
+    "title": "Priests of Khnum destroy the Jewish temple",
+    "summary": "At Elephantine the priests of the ram god bribe the Persian governor and have the temple of the Jewish soldiers pulled down.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -410,
+      "end": -410
+    },
+    "sequence": 830,
+    "era": "egypt-late",
+    "region": "egypt",
+    "place": "Elephantine",
+    "locations": [
+      {
+        "place": "elephantine",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "elephantine-papyri",
+        "ref": "Petition to Bagohi (TAD A4.7)"
+      }
+    ],
+    "note": "The quarrel may have been about land, or about the sacrifice of rams at Passover. The petition survives."
+  },
+  {
+    "id": "last-egyptian-pharaohs",
+    "title": "Last Egyptian Dynasty",
+    "summary": "Nectanebo I and II build temples across the land, including the oldest parts of Philae to have survived. Nectanebo II is the last Egyptian-born pharaoh.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -380,
+      "end": -343
+    },
+    "sequence": 840,
+    "era": "egypt-late",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "philae",
+        "certainty": "known"
+      },
+      {
+        "place": "saqqara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 13"
+      }
+    ]
+  },
+  {
+    "id": "isis-crosses-the-sea",
+    "title": "Isis crosses the sea",
+    "summary": "Egyptians at the port of Athens already have a temple of Isis. Merchants and sailors carry her worship around the Mediterranean.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -333,
+      "end": -200
+    },
+    "sequence": 870,
+    "era": "egypt-ptolemies",
+    "region": "greece",
+    "place": "Piraeus and Delos",
+    "locations": [
+      {
+        "place": "piraeus",
+        "certainty": "known"
+      },
+      {
+        "place": "delos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "greek-inscriptions",
+        "ref": "IG II³ 1 337, Piraeus"
+      }
+    ],
+    "note": "The Athenian decree that mentions it dates from 333 BC."
+  },
+  {
+    "id": "ptolemaic-dynasty",
+    "title": "Ptolemaic Dynasty",
+    "summary": "A Greek family rules as pharaohs. They keep up the Egyptian temples and bring Greek and Egyptian gods together.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -305,
+      "end": -30
+    },
+    "sequence": 880,
+    "era": "egypt-ptolemies",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shaw-egypt",
+        "ref": "chapter 14"
+      }
+    ]
+  },
+  {
+    "id": "manetho-writes",
+    "title": "Manetho writes Egypt’s history in Greek",
+    "summary": "An Egyptian priest groups the kings into thirty dynasties, a system still in use.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -285,
+      "end": -246
+    },
+    "sequence": 900,
+    "era": "egypt-ptolemies",
+    "region": "egypt",
+    "place": "Sebennytos",
+    "locations": [
+      {
+        "place": "sebennytos",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "manetho",
+        "ref": "fragments"
+      },
+      {
+        "work": "against-apion",
+        "ref": "1.73–105"
+      }
+    ],
+    "note": "His book survives only in quotations. Josephus quotes a passage in which he seems to link the Jews with lepers driven from Egypt."
+  },
+  {
+    "id": "canopus-decree",
+    "title": "A little princess becomes a goddess",
+    "summary": "Priests from all Egypt honour Ptolemy III, declare his dead daughter Berenice a goddess and try to add a leap day to the calendar.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -238,
+      "end": -238
+    },
+    "sequence": 910,
+    "era": "egypt-ptolemies",
+    "region": "egypt",
+    "place": "Canopus",
+    "locations": [
+      {
+        "place": "canopus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "canopus-decree-text",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "temple-of-edfu",
+    "title": "The temple of Horus at Edfu",
+    "summary": "The best-preserved temple in Egypt takes 180 years to finish. Its walls record myths, daily rites and the yearly victory of Horus over Seth.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -237,
+      "end": -57
+    },
+    "sequence": 920,
+    "era": "egypt-ptolemies",
+    "region": "egypt",
+    "place": "Edfu",
+    "locations": [
+      {
+        "place": "edfu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "edfu-texts",
+        "ref": "building texts"
+      }
+    ]
+  },
+  {
+    "id": "rosetta-stone-decree",
+    "title": "The decree on the Rosetta Stone",
+    "summary": "Priests meeting at Memphis grant divine honours to Ptolemy V in return for gifts and tax relief. The decree is written in two Egyptian scripts and in Greek.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -196,
+      "end": -196
+    },
+    "sequence": 930,
+    "era": "egypt-ptolemies",
+    "region": "egypt",
+    "place": "Memphis",
+    "locations": [
+      {
+        "place": "memphis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "rosetta-stone",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "temple-of-dendera",
+    "title": "The temple of Hathor at Dendera",
+    "summary": "Chapels on the roof show the death and rising of Osiris, and a carved ceiling holds a zodiac with signs that began in Babylon.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -54,
+      "end": -20
+    },
+    "sequence": 940,
+    "era": "egypt-ptolemies",
+    "region": "egypt",
+    "place": "Dendera",
+    "locations": [
+      {
+        "place": "dendera",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temple of Hathor, Dendera"
+      }
+    ]
+  },
+  {
+    "id": "cleopatra-new-isis",
+    "title": "Cleopatra appears as the New Isis",
+    "summary": "The last Ptolemaic queen dresses as Isis at a great ceremony in Alexandria and is called the New Isis.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -34,
+      "end": -34
+    },
+    "sequence": 950,
+    "era": "egypt-ptolemies",
+    "region": "egypt",
+    "place": "Alexandria",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "plutarch-lives",
+        "ref": "Antony 54"
+      }
+    ]
+  },
+  {
+    "id": "roman-pharaohs",
+    "title": "Roman Emperors as Pharaohs",
+    "summary": "Emperors who mostly never see Egypt are shown on temple walls making offerings to its gods. The state now controls temple land and priests.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -30,
+      "end": 313
+    },
+    "sequence": 960,
+    "era": "egypt-rome",
+    "region": "egypt",
+    "locations": [
+      {
+        "place": "dendera",
+        "certainty": "known"
+      },
+      {
+        "place": "philae",
+        "certainty": "known"
+      },
+      {
+        "place": "esna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temples of Dendera, Kalabsha, Philae and Esna"
+      }
+    ]
+  },
+  {
+    "id": "rome-takes-egypt",
+    "title": "Rome takes Egypt",
+    "summary": "After Cleopatra’s death Octavian refuses to visit the Apis bull, saying that he worships gods, not cattle. Even so, priests carve him on their temples as a pharaoh.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -30,
+      "end": -30
+    },
+    "sequence": 970,
+    "era": "egypt-rome",
+    "region": "egypt",
+    "place": "Alexandria",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "51.16–17"
+      },
+      {
+        "work": "plutarch-lives",
+        "ref": "Antony 76–86"
+      }
+    ]
+  },
+  {
+    "id": "plutarch-on-isis",
+    "title": "Plutarch retells the story of Isis and Osiris",
+    "summary": "A Greek priest of Delphi writes the only complete account of the myth and explains it through Greek philosophy.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 100,
+      "end": 120
+    },
+    "sequence": 980,
+    "era": "egypt-rome",
+    "region": "greece",
+    "place": "Delphi",
+    "locations": [
+      {
+        "place": "delphi",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "plutarch-moralia",
+        "ref": "On Isis and Osiris"
+      }
+    ]
+  },
+  {
+    "id": "hermetic-writings",
+    "title": "The books of Hermes Trismegistus",
+    "summary": "Books in Greek claim to pass on the wisdom of the Egyptian god Thoth under the name of Hermes. They mix Egyptian and Greek ideas about God, the mind and rebirth.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 100,
+      "end": 300
+    },
+    "sequence": 990,
+    "era": "egypt-rome",
+    "region": "egypt",
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "corpus-hermeticum",
+        "ref": "treatises 1–17"
+      },
+      {
+        "work": "clement-stromata",
+        "ref": "6.4"
+      }
+    ]
+  },
+  {
+    "id": "apuleius-golden-ass",
+    "title": "Isis saves a man turned into a donkey",
+    "summary": "In the novel The Golden Ass, by Apuleius, Isis appears as the one goddess behind all others and receives the hero into her mysteries.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 155,
+      "end": 180
+    },
+    "sequence": 11552,
+    "era": "egypt-rome",
+    "region": "north-africa",
+    "place": "Madauros",
+    "locations": [
+      {
+        "place": "madauros",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "apuleius",
+        "ref": "book 11"
+      }
+    ]
+  },
+  {
+    "id": "decius-at-esna",
+    "title": "The last emperor carved at Esna",
+    "summary": "The name of Decius is among the last of an emperor to be carved in hieroglyphs on a temple wall. Money for the temples has almost run out.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 249,
+      "end": 251
+    },
+    "sequence": 12491,
+    "era": "egypt-rome",
+    "region": "egypt",
+    "place": "Esna",
+    "locations": [
+      {
+        "place": "esna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "esna-texts",
+        "ref": "inscription of Decius"
+      }
+    ],
+    "note": "A few later royal names are known from stelae and one or two temples."
+  },
+  {
+    "id": "last-buchis-bull",
+    "title": "The last recorded Buchis bull",
+    "summary": "The last inscribed stone for a sacred bull of the god Montu is set up at Armant. It is dated by the reign of Diocletian, not by the Christian emperor of the day.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 340,
+      "end": 340
+    },
+    "sequence": 13401,
+    "era": "egypt-last-temples",
+    "region": "egypt",
+    "place": "Armant",
+    "locations": [
+      {
+        "place": "armant",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "buchis-stelae",
+        "ref": "stela of AD 340"
+      }
+    ]
+  },
+  {
+    "id": "shenoute-against-idols",
+    "title": "Shenoute raids pagan homes and shrines",
+    "summary": "The abbot of the White Monastery leads attacks on temples and takes statues from the house of a rich landowner.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 390,
+      "end": 420
+    },
+    "sequence": 13902,
+    "era": "egypt-last-temples",
+    "region": "egypt",
+    "place": "Akhmim",
+    "locations": [
+      {
+        "place": "akhmim",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "shenoute",
+        "ref": "writings against Gesios"
+      }
+    ],
+    "note": "His own writings are the main source. Archaeologists think that many temples were already empty or in other use."
+  },
+  {
+    "id": "last-hieroglyphs",
+    "title": "The last hieroglyphs",
+    "summary": "On 24 August the priest Esmet-Akhom carves the god Mandulis and a short text in the temple of Isis at Philae. It is the last hieroglyphic inscription known.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 394,
+      "end": 394
+    },
+    "sequence": 13941,
+    "era": "egypt-last-temples",
+    "region": "egypt",
+    "place": "Philae",
+    "locations": [
+      {
+        "place": "philae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "graffito-esmet-akhom",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "last-demotic",
+    "title": "The last text in Egyptian writing",
+    "summary": "A pilgrim’s note in demotic, the everyday Egyptian script, is cut into the temple roof in December. The peoples of the desert to the south still visit Isis under a treaty with Rome.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 452,
+      "end": 452
+    },
+    "sequence": 14522,
+    "era": "egypt-last-temples",
+    "region": "egypt",
+    "place": "Philae",
+    "locations": [
+      {
+        "place": "philae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "philae-graffiti",
+        "ref": "Philae 365"
+      }
+    ],
+    "note": "Egyptian lived on as Coptic, written mostly with Greek letters and still used in Coptic churches."
+  },
+  {
+    "id": "philae-closed",
+    "title": "Philae is closed",
+    "summary": "The emperor Justinian sends Narses to shut the temple, jail its priests and take the statues to Constantinople. It becomes a church of Saint Stephen.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 535,
+      "end": 537
+    },
+    "sequence": 15351,
+    "era": "egypt-last-temples",
+    "region": "egypt",
+    "place": "Philae",
+    "locations": [
+      {
+        "place": "philae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "procopius-wars",
+        "ref": "1.19.31–37"
+      }
+    ],
+    "note": "This is usually called the end of Egyptian religion. The historian Jitse Dijkstra argues that the organised cult had already faded in the fifth century."
+  },
+  {
+    "id": "ficino-translates-hermes",
+    "title": "Ficino translates the books of Hermes",
+    "summary": "Cosimo de’ Medici has the Hermetic writings turned into Latin before Plato. Scholars of the Renaissance believe that they hold wisdom as old as Moses.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1463,
+      "end": 1463
+    },
+    "sequence": 24631,
+    "era": "egypt-afterlife",
+    "region": "italy",
+    "place": "Florence",
+    "locations": [
+      {
+        "place": "florence",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "corpus-hermeticum",
+        "ref": "Ficino’s Latin Pimander"
+      }
+    ],
+    "note": "In 1614 Isaac Casaubon showed that they were written in Christian times."
+  },
+  {
+    "id": "champollion-reads-hieroglyphs",
+    "title": "Champollion reads the hieroglyphs",
+    "summary": "With the help of the Rosetta Stone and Coptic, Jean-François Champollion works out how the script works. The Egyptians can be read in their own words again.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1822,
+      "end": 1822
+    },
+    "sequence": 28221,
+    "era": "egypt-afterlife",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "lettre-a-dacier",
+        "ref": "whole text"
+      }
+    ]
+  },
+  {
+    "id": "tomb-of-tutankhamun-found",
+    "title": "The tomb of Tutankhamun is found",
+    "summary": "Howard Carter’s Egyptian team finds a royal burial almost complete, with shrines, statues of the gods and texts for the afterlife.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1922,
+      "end": 1922
+    },
+    "sequence": 29223,
+    "era": "egypt-afterlife",
+    "region": "egypt",
+    "place": "Valley of the Kings",
+    "locations": [
+      {
+        "place": "valley-of-the-kings",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "carter-journals",
+        "ref": "4–26 November 1922"
+      }
+    ]
+  },
+  {
+    "id": "nubian-temples-moved",
+    "title": "Abu Simbel and Philae are moved",
+    "summary": "As the Aswan High Dam floods Nubia, engineers from many countries cut up the temples and rebuild them on higher ground.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1964,
+      "end": 1980
+    },
+    "sequence": 29642,
+    "era": "egypt-afterlife",
+    "region": "egypt",
+    "place": "Abu Simbel and Philae",
+    "locations": [
+      {
+        "place": "abu-simbel",
+        "certainty": "known"
+      },
+      {
+        "place": "philae",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Nubian Monuments from Abu Simbel to Philae"
+      }
+    ]
+  },
+  {
+    "id": "kemetic-revival",
+    "title": "New followers of the old gods",
+    "summary": "Tamara Siuda founds Kemetic Orthodoxy in the United States, one of several modern movements that worship the Egyptian gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1988,
+      "end": 1988
+    },
+    "sequence": 29881,
+    "era": "egypt-afterlife",
+    "region": "americas",
+    "place": "Chicago",
+    "locations": [
+      {
+        "place": "chicago",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Kemetic Orthodoxy"
+      }
+    ],
+    "note": "These are revivals. No line of worship links them to the ancient temples."
+  },
+  {
+    "id": "royal-mummies-parade",
+    "title": "The royal mummies cross Cairo",
+    "summary": "Twenty-two kings and queens are driven through Cairo in a televised procession to a new museum, with a hymn to Isis sung in ancient Egyptian.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2021,
+      "end": 2021
+    },
+    "sequence": 30212,
+    "era": "egypt-afterlife",
+    "region": "egypt",
+    "place": "Cairo",
+    "locations": [
+      {
+        "place": "cairo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "egypt"
+    ],
+    "sources": [
+      {
+        "work": "egypt-antiquities-ministry",
+        "ref": "Pharaohs’ Golden Parade, 3 April 2021"
+      }
+    ]
+  }
+]

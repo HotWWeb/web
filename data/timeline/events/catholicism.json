@@ -166,7 +166,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -236,7 +237,8 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -658,7 +660,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "egypt"
     ],
     "sources": [
       {
@@ -724,7 +727,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "egypt"
     ],
     "sources": [
       {
@@ -891,7 +895,8 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "egypt"
     ],
     "sources": [
       {
@@ -2199,7 +2204,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "egypt"
     ],
     "sources": [
       {
@@ -2737,7 +2743,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -2834,7 +2841,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "egypt",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -3031,7 +3040,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -3102,7 +3112,8 @@
     "route": true,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -3165,7 +3176,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -3201,7 +3213,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -3431,7 +3444,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -3493,7 +3507,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "mesopotamia"
     ],
     "sources": [
       {
@@ -3830,7 +3845,9 @@
     "traditions": [
       "catholicism",
       "greek",
-      "judaism"
+      "judaism",
+      "egypt",
+      "mesopotamia"
     ],
     "sources": [
       {

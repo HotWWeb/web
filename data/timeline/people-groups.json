@@ -213,5 +213,35 @@
     "id": "judaism-modern",
     "name": "Modern lives",
     "tradition": "judaism"
+  },
+  {
+    "id": "egypt-kings",
+    "name": "Kings and queens",
+    "tradition": "egypt"
+  },
+  {
+    "id": "egypt-travellers",
+    "name": "Officials, priests and travellers",
+    "tradition": "egypt"
+  },
+  {
+    "id": "egypt-greeks",
+    "name": "Greeks, Romans and later visitors",
+    "tradition": "egypt"
+  },
+  {
+    "id": "mesopotamia-sumer",
+    "name": "Heroes, rulers and priestesses of early Mesopotamia",
+    "tradition": "mesopotamia"
+  },
+  {
+    "id": "mesopotamia-empires",
+    "name": "Kings of Assyria and Babylon",
+    "tradition": "mesopotamia"
+  },
+  {
+    "id": "mesopotamia-later",
+    "name": "Later priests, rulers and scholars",
+    "tradition": "mesopotamia"
   }
 ]
