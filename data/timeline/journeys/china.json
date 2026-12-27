@@ -1,0 +1,3859 @@
+[
+  {
+    "id": "laozi-leaves-by-the-pass",
+    "title": "Laozi leaves for the west",
+    "summary": "Seeing the Zhou in decline, Laozi leaves the capital and disappears beyond the western pass.",
+    "people": [
+      "laozi"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -600,
+      "end": -479
+    },
+    "sequence": 10,
+    "traditions": [
+      "china"
+    ],
+    "event": "laozi-and-the-daodejing",
+    "stops": [
+      {
+        "place": "luoyang",
+        "certainty": "traditional",
+        "summary": "He serves as keeper of the royal archives. Confucius is said to visit him here.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 63"
+          }
+        ]
+      },
+      {
+        "place": "hangu-pass",
+        "certainty": "traditional",
+        "summary": "The keeper of the pass, Yin Xi, asks him to write down his teaching. Sima Qian does not name the pass, and tradition places it here.",
+        "event": "laozi-and-the-daodejing",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 63"
+          }
+        ]
+      },
+      {
+        "place": "louguantai",
+        "certainty": "traditional",
+        "summary": "Daoist tradition says that he taught Yin Xi here, at Louguan.",
+        "sources": [
+          {
+            "work": "shenxian-zhuan",
+            "ref": "Book 1"
+          }
+        ]
+      }
+    ],
+    "note": "Sima Qian wrote this down some four centuries later and was himself unsure who Laozi was. No firm date can be given."
+  },
+  {
+    "id": "confucius-visits-luoyang",
+    "title": "A visit to the royal capital",
+    "summary": "Confucius travels to Luoyang to study the rites and is said to meet Laozi.",
+    "people": [
+      "confucius"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -535,
+      "end": -500
+    },
+    "sequence": 20,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "qufu",
+        "certainty": "known",
+        "summary": "He sets out from Lu with a carriage lent by its ruler.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 47"
+          }
+        ]
+      },
+      {
+        "place": "luoyang",
+        "certainty": "known",
+        "summary": "He asks about the rites, and Laozi warns him against pride.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 47"
+          },
+          {
+            "work": "shiji",
+            "ref": "Chapter 63"
+          }
+        ]
+      },
+      {
+        "place": "qufu",
+        "certainty": "known",
+        "summary": "He returns to Lu, and more students come to him.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 47"
+          }
+        ]
+      }
+    ],
+    "note": "Many historians doubt that the two men met."
+  },
+  {
+    "id": "confucius-in-qi",
+    "title": "Confucius in Qi",
+    "summary": "Unrest in Lu drives Confucius to the neighbouring state of Qi.",
+    "people": [
+      "confucius"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -517,
+      "end": -515
+    },
+    "sequence": 30,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "qufu",
+        "certainty": "known",
+        "summary": "The Analects does not say where he set out from.",
+        "assumed": true
+      },
+      {
+        "place": "linzi",
+        "certainty": "known",
+        "summary": "Music here moves him so much that he does not notice the taste of meat for three months. He tells Duke Jing: \"Let the ruler be a ruler, the father a father.\"",
+        "sources": [
+          {
+            "work": "analects",
+            "ref": "7.14"
+          },
+          {
+            "work": "analects",
+            "ref": "12.11"
+          }
+        ]
+      },
+      {
+        "place": "qufu",
+        "certainty": "known",
+        "summary": "The duke will not employ him, and he leaves.",
+        "sources": [
+          {
+            "work": "analects",
+            "ref": "18.3"
+          }
+        ]
+      }
+    ],
+    "note": "The visit is in the Analects. Its date and cause come from Sima Qian."
+  },
+  {
+    "id": "confucius-travels-the-states",
+    "title": "Fourteen years on the road",
+    "summary": "Confucius and his students travel from state to state looking for a ruler who will follow his advice.",
+    "people": [
+      "confucius"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -497,
+      "end": -484
+    },
+    "sequence": 40,
+    "traditions": [
+      "china"
+    ],
+    "event": "confucius-leaves-lu",
+    "stops": [
+      {
+        "place": "qufu",
+        "certainty": "known",
+        "summary": "He leaves Lu when its ruler neglects his duties for dancing girls.",
+        "event": "confucius-leaves-lu",
+        "sources": [
+          {
+            "work": "analects",
+            "ref": "18.4"
+          }
+        ]
+      },
+      {
+        "place": "puyang",
+        "certainty": "approximate",
+        "summary": "He stays in Wei and leaves when its duke asks him about war.",
+        "sources": [
+          {
+            "work": "analects",
+            "ref": "13.9"
+          },
+          {
+            "work": "analects",
+            "ref": "15.1"
+          }
+        ]
+      },
+      {
+        "place": "kuang",
+        "certainty": "traditional",
+        "summary": "Local people surround him, and he trusts that Heaven will protect him. Its site is disputed.",
+        "sources": [
+          {
+            "work": "analects",
+            "ref": "9.5"
+          },
+          {
+            "work": "analects",
+            "ref": "11.23"
+          }
+        ]
+      },
+      {
+        "place": "shangqiu",
+        "certainty": "approximate",
+        "summary": "In Song, Huan Tui threatens his life.",
+        "sources": [
+          {
+            "work": "analects",
+            "ref": "7.23"
+          }
+        ]
+      },
+      {
+        "place": "chen",
+        "certainty": "approximate",
+        "summary": "He and his students run out of food in Chen, and he keeps calm.",
+        "sources": [
+          {
+            "work": "analects",
+            "ref": "15.2"
+          },
+          {
+            "work": "analects",
+            "ref": "5.22"
+          }
+        ]
+      },
+      {
+        "place": "she",
+        "certainty": "approximate",
+        "summary": "He talks with the Duke of She about good government and loyalty to family.",
+        "sources": [
+          {
+            "work": "analects",
+            "ref": "13.16"
+          },
+          {
+            "work": "analects",
+            "ref": "13.18"
+          }
+        ]
+      },
+      {
+        "place": "puyang",
+        "certainty": "approximate",
+        "summary": "He returns to Wei, and says that he would begin government by putting names right.",
+        "sources": [
+          {
+            "work": "analects",
+            "ref": "13.3"
+          }
+        ]
+      },
+      {
+        "place": "qufu",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": -484,
+          "end": -484
+        },
+        "summary": "He returns to Lu and spends his last years teaching.",
+        "event": "confucius-returns-to-lu",
+        "sources": [
+          {
+            "work": "analects",
+            "ref": "9.15"
+          }
+        ]
+      }
+    ],
+    "note": "The Analects names these places but gives no route. The order follows Sima Qian, and scholars disagree about it."
+  },
+  {
+    "id": "mozi-saves-song",
+    "title": "Mozi stops a war",
+    "summary": "Hearing that Chu will attack the small state of Song, Mozi walks ten days and nights to stop it.",
+    "people": [
+      "mozi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -445,
+      "end": -430
+    },
+    "sequence": 50,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "qufu",
+        "certainty": "approximate",
+        "summary": "He sets out as soon as he hears of the plan.",
+        "sources": [
+          {
+            "work": "mozi",
+            "ref": "Chapter 50"
+          }
+        ]
+      },
+      {
+        "place": "ying",
+        "certainty": "known",
+        "summary": "He defeats the engineer Gongshu Ban in a mock siege before the king, who gives up the attack.",
+        "sources": [
+          {
+            "work": "mozi",
+            "ref": "Chapter 50"
+          }
+        ]
+      },
+      {
+        "place": "shangqiu",
+        "certainty": "known",
+        "summary": "On the way back it rains, and the gatekeeper of Song, not knowing who he is, will not let him shelter.",
+        "sources": [
+          {
+            "work": "mozi",
+            "ref": "Chapter 50"
+          }
+        ]
+      }
+    ],
+    "note": "The story comes from the book of his followers. Another early text has him set out from Lu."
+  },
+  {
+    "id": "mencius-travels",
+    "title": "Mencius among the kings",
+    "summary": "Mencius visits rulers to persuade them to govern with kindness.",
+    "people": [
+      "mencius"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "approximate",
+      "start": -320,
+      "end": -311
+    },
+    "sequence": 60,
+    "traditions": [
+      "china"
+    ],
+    "event": "mencius-and-king-hui",
+    "stops": [
+      {
+        "place": "zoucheng",
+        "certainty": "known",
+        "summary": "He is a native of Zou and advises its duke.",
+        "sources": [
+          {
+            "work": "mencius",
+            "ref": "1B.12"
+          }
+        ]
+      },
+      {
+        "place": "kaifeng",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -320,
+          "end": -319
+        },
+        "summary": "He advises King Hui of Liang, and leaves after the king's son succeeds him.",
+        "event": "mencius-and-king-hui",
+        "sources": [
+          {
+            "work": "mencius",
+            "ref": "1A.1–6"
+          }
+        ]
+      },
+      {
+        "place": "linzi",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -319,
+          "end": -312
+        },
+        "summary": "He becomes a minister to King Xuan of Qi.",
+        "sources": [
+          {
+            "work": "mencius",
+            "ref": "1A.7"
+          },
+          {
+            "work": "mencius",
+            "ref": "2B.5–6"
+          }
+        ]
+      },
+      {
+        "place": "qufu",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": -319,
+          "end": -312
+        },
+        "summary": "He goes home to Lu to bury his mother.",
+        "sources": [
+          {
+            "work": "mencius",
+            "ref": "2B.7"
+          }
+        ]
+      },
+      {
+        "place": "linzi",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -319,
+          "end": -312
+        },
+        "summary": "He returns to Qi, but leaves after it invades the state of Yan.",
+        "sources": [
+          {
+            "work": "mencius",
+            "ref": "2B.8–12"
+          }
+        ]
+      },
+      {
+        "place": "zoucheng",
+        "certainty": "known",
+        "summary": "He goes home. Mencius does not say where he ended his days.",
+        "assumed": true
+      }
+    ],
+    "note": "The order and dates of his travels are debated."
+  },
+  {
+    "id": "xunzi-travels",
+    "title": "Xunzi from state to state",
+    "summary": "Xunzi leaves his home in Zhao to teach and serve in several states.",
+    "people": [
+      "xunzi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": -280,
+      "end": -235
+    },
+    "sequence": 70,
+    "traditions": [
+      "china"
+    ],
+    "event": "xunzi",
+    "stops": [
+      {
+        "place": "handan",
+        "certainty": "approximate",
+        "summary": "He is a native of the state of Zhao.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 74"
+          }
+        ]
+      },
+      {
+        "place": "linzi",
+        "certainty": "known",
+        "summary": "He becomes the senior scholar at the Jixia Academy.",
+        "event": "xunzi",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 74"
+          }
+        ]
+      },
+      {
+        "place": "xianyang",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -266,
+          "end": -255
+        },
+        "summary": "He visits Qin and tells its king that it lacks only Confucian scholars.",
+        "sources": [
+          {
+            "work": "xunzi",
+            "ref": "Chapters 8 and 16"
+          }
+        ]
+      },
+      {
+        "place": "lanling",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": -255,
+          "end": -235
+        },
+        "summary": "He becomes a magistrate in the south, loses the post when his patron is killed, and is buried here.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 74"
+          }
+        ]
+      }
+    ],
+    "note": "His dates are uncertain."
+  },
+  {
+    "id": "first-emperor-eastern-tour",
+    "title": "To Mount Tai and the sea",
+    "summary": "The First Emperor tours his new lands in the east, sets up stones praising his rule and seeks the immortals.",
+    "people": [
+      "first-emperor"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -219,
+      "end": -219
+    },
+    "sequence": 80,
+    "traditions": [
+      "china"
+    ],
+    "event": "first-emperor-at-mount-tai",
+    "stops": [
+      {
+        "place": "xianyang",
+        "certainty": "known",
+        "summary": "He sets out in the third year of the empire.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "mount-tai",
+        "certainty": "known",
+        "summary": "He performs the sacrifices to Heaven and Earth.",
+        "event": "first-emperor-at-mount-tai",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapters 6 and 28"
+          }
+        ]
+      },
+      {
+        "place": "zhifu",
+        "certainty": "known",
+        "summary": "He climbs Mount Zhifu on the north coast.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "langya",
+        "certainty": "known",
+        "summary": "He stays three months and sends Xu Fu to sea.",
+        "event": "search-for-the-immortals",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "pengcheng",
+        "certainty": "known",
+        "summary": "He has a thousand men dive in the Si River for a lost sacred bronze of the Zhou, without success.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "xianyang",
+        "certainty": "known",
+        "summary": "He goes back by the Yangtze and the south.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "first-emperor-last-tour",
+    "title": "The First Emperor's last journey",
+    "summary": "On a last tour, still hoping for the medicine of immortality, the First Emperor falls ill and dies.",
+    "people": [
+      "first-emperor"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -211,
+      "end": -210
+    },
+    "sequence": 90,
+    "traditions": [
+      "china"
+    ],
+    "event": "burial-of-the-first-emperor",
+    "stops": [
+      {
+        "place": "xianyang",
+        "certainty": "known",
+        "summary": "He leaves with his younger son Huhai and the minister Li Si.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "kuaiji",
+        "certainty": "known",
+        "summary": "He sacrifices to Yu the Great and sets up a stone.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "langya",
+        "certainty": "known",
+        "summary": "Xu Fu blames great fish for his failure to reach the immortals.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "zhifu",
+        "certainty": "known",
+        "summary": "The emperor himself shoots a great fish with a crossbow.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "shaqiu",
+        "certainty": "traditional",
+        "date": {
+          "precision": "exact",
+          "start": -210,
+          "end": -210
+        },
+        "summary": "He dies, and his ministers hide his death.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "qin-mausoleum",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": -210,
+          "end": -210
+        },
+        "summary": "He is buried under his great mound.",
+        "event": "burial-of-the-first-emperor",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          }
+        ]
+      }
+    ],
+    "note": "The tour began at the end of 211 BC in the Western calendar."
+  },
+  {
+    "id": "xu-fu-voyage",
+    "title": "Xu Fu puts to sea",
+    "summary": "Xu Fu sails to find the islands of the immortals and does not return.",
+    "people": [
+      "xu-fu"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -219,
+      "end": -210
+    },
+    "sequence": 100,
+    "traditions": [
+      "china"
+    ],
+    "event": "search-for-the-immortals",
+    "stops": [
+      {
+        "place": "langya",
+        "certainty": "known",
+        "summary": "He sets out with thousands of young men and women, seeds and craftsmen.",
+        "event": "search-for-the-immortals",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 6"
+          },
+          {
+            "work": "shiji",
+            "ref": "Chapter 118"
+          }
+        ]
+      }
+    ],
+    "note": "One early account says that he found a wide plain and made himself king there. It does not name the land."
+  },
+  {
+    "id": "xu-fu-in-japan",
+    "title": "Xu Fu in Japan",
+    "summary": "Later tradition says that Xu Fu landed in Japan, where he is honoured at several places.",
+    "people": [
+      "xu-fu"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -219,
+      "end": -200
+    },
+    "sequence": 110,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "langya",
+        "certainty": "known",
+        "summary": "The start is taken from the earlier account.",
+        "assumed": true
+      },
+      {
+        "place": "shingu",
+        "certainty": "traditional",
+        "by": "sea",
+        "summary": "Shingu, one of the places that claim him, has a tomb said to be his.",
+        "sources": [
+          {
+            "work": "xu-fu-tradition",
+            "ref": "Tomb of Xu Fu, Shingu"
+          }
+        ]
+      }
+    ],
+    "note": "Chinese writers link him with Japan from about the 10th century. Many towns in Japan claim him."
+  },
+  {
+    "id": "zhang-qian-to-the-west",
+    "title": "Zhang Qian's mission",
+    "summary": "Zhang Qian is sent to win the Yuezhi as allies against the Xiongnu, and is held prisoner for ten years on the way.",
+    "people": [
+      "zhang-qian"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -138,
+      "end": -126
+    },
+    "sequence": 120,
+    "traditions": [
+      "china"
+    ],
+    "event": "zhang-qian-opens-the-west",
+    "stops": [
+      {
+        "place": "han-changan",
+        "certainty": "known",
+        "summary": "He leaves with about 100 men. The Xiongnu capture him and hold him for ten years.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 123"
+          }
+        ]
+      },
+      {
+        "place": "fergana",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He escapes to Dayuan, famous for its horses.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 123"
+          }
+        ]
+      },
+      {
+        "place": "samarkand",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He passes through Kangju, whose people guide him on.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 123"
+          }
+        ]
+      },
+      {
+        "place": "bactra",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He finds the Yuezhi settled near Bactria and unwilling to fight. In the markets he sees goods from China.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 123"
+          }
+        ]
+      },
+      {
+        "place": "han-changan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": -126,
+          "end": -126
+        },
+        "summary": "After another year of captivity he returns with only one companion.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 123"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "emperor-wu-eastern-tour",
+    "title": "Emperor Wu's tour to Mount Tai",
+    "summary": "Emperor Wu goes east to sacrifice on Mount Tai and to look for the immortals of the sea.",
+    "people": [
+      "emperor-wu-of-han"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": -110,
+      "end": -110
+    },
+    "sequence": 130,
+    "traditions": [
+      "china"
+    ],
+    "event": "emperor-wu-at-mount-tai",
+    "stops": [
+      {
+        "place": "han-changan",
+        "certainty": "known",
+        "summary": "He sets out from the capital.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 28"
+          }
+        ]
+      },
+      {
+        "place": "mount-song",
+        "certainty": "known",
+        "summary": "His officers hear the mountain call \"ten thousand years\" to him.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 28"
+          }
+        ]
+      },
+      {
+        "place": "mount-tai",
+        "certainty": "known",
+        "summary": "He performs the feng and shan sacrifices.",
+        "event": "emperor-wu-at-mount-tai",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 28"
+          }
+        ]
+      },
+      {
+        "place": "jieshi",
+        "certainty": "traditional",
+        "summary": "He follows the coast to Mount Jieshi, still hoping to meet the immortals.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 28"
+          }
+        ]
+      },
+      {
+        "place": "ganquan",
+        "certainty": "known",
+        "summary": "He returns by the northern frontier to his palace at Ganquan.",
+        "sources": [
+          {
+            "work": "shiji",
+            "ref": "Chapter 28"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zheng-he-seventh-voyage",
+    "title": "Zheng He's last voyage",
+    "summary": "On his seventh voyage Zheng He's fleet sails to Arabia's edge, after giving thanks to the sea goddess for her protection.",
+    "people": [
+      "zheng-he"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1431,
+      "end": 1433
+    },
+    "sequence": 140,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "nanjing",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1431,
+          "end": 1431
+        },
+        "summary": "The fleet leaves the southern capital.",
+        "sources": [
+          {
+            "work": "mingshi",
+            "ref": "Chapter 304"
+          }
+        ]
+      },
+      {
+        "place": "changle",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1431,
+          "end": 1431
+        },
+        "summary": "He sets up a stone thanking the Celestial Consort, Mazu, for calming the seas.",
+        "sources": [
+          {
+            "work": "changle-stele",
+            "ref": "Inscription of 1431"
+          }
+        ]
+      },
+      {
+        "place": "malacca",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1432,
+          "end": 1432
+        },
+        "summary": "The fleet uses this port as its store and meeting point.",
+        "sources": [
+          {
+            "work": "yingya-shenglan",
+            "ref": "Malacca"
+          }
+        ]
+      },
+      {
+        "place": "galle",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1432,
+          "end": 1432
+        },
+        "summary": "It calls at Sri Lanka, where Buddhist temples are honoured.",
+        "sources": [
+          {
+            "work": "yingya-shenglan",
+            "ref": "Ceylon"
+          }
+        ]
+      },
+      {
+        "place": "calicut",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1432,
+          "end": 1433
+        },
+        "summary": "It reaches the great pepper port of south India.",
+        "sources": [
+          {
+            "work": "yingya-shenglan",
+            "ref": "Calicut"
+          }
+        ]
+      },
+      {
+        "place": "hormuz",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1432,
+          "end": 1433
+        },
+        "summary": "It reaches the Persian Gulf. Some of the fleet's men also visit Mecca.",
+        "sources": [
+          {
+            "work": "yingya-shenglan",
+            "ref": "Hormuz"
+          }
+        ]
+      }
+    ],
+    "note": "Not every port that the fleet visited is shown. He is usually said to have died on the way home or soon after."
+  },
+  {
+    "id": "zhang-daoling-to-sichuan",
+    "title": "Zhang Daoling goes to Sichuan",
+    "summary": "Zhang Daoling leaves the east to study the Way in the mountains of Sichuan, where his movement begins.",
+    "people": [
+      "zhang-daoling"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 125,
+      "end": 144
+    },
+    "sequence": 150,
+    "traditions": [
+      "china"
+    ],
+    "event": "celestial-masters",
+    "stops": [
+      {
+        "place": "feng-county",
+        "certainty": "approximate",
+        "summary": "He is a native of Feng, in the state of Pei.",
+        "sources": [
+          {
+            "work": "sanguozhi",
+            "ref": "Chapter 8"
+          }
+        ]
+      },
+      {
+        "place": "mount-heming",
+        "certainty": "known",
+        "summary": "He studies on this mountain and writes books. His followers each give five measures of rice.",
+        "event": "celestial-masters",
+        "sources": [
+          {
+            "work": "sanguozhi",
+            "ref": "Chapter 8"
+          },
+          {
+            "work": "houhanshu",
+            "ref": "Chapter 75"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zhang-daoling-at-qingcheng",
+    "title": "Zhang Daoling on Mount Qingcheng",
+    "summary": "Later Daoist tradition says that he fought demons on Mount Qingcheng and rose to heaven from the mountains of Sichuan.",
+    "people": [
+      "zhang-daoling"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 143,
+      "end": 156
+    },
+    "sequence": 160,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "mount-heming",
+        "certainty": "known",
+        "summary": "The start is taken from the earlier account.",
+        "assumed": true
+      },
+      {
+        "place": "mount-qingcheng",
+        "certainty": "traditional",
+        "summary": "He defeats the demon kings and brings order between spirits and people.",
+        "sources": [
+          {
+            "work": "lishi-zhenxian",
+            "ref": "Book 18"
+          }
+        ]
+      }
+    ],
+    "note": "Different texts name different mountains for his ascent."
+  },
+  {
+    "id": "wang-chongyang-goes-east",
+    "title": "Wang Chongyang goes to Shandong",
+    "summary": "After years of solitary practice Wang Chongyang burns his hut and walks east to find disciples.",
+    "people": [
+      "wang-chongyang"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1167,
+      "end": 1170
+    },
+    "sequence": 170,
+    "traditions": [
+      "china"
+    ],
+    "event": "quanzhen-daoism",
+    "stops": [
+      {
+        "place": "chongyang-palace",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1167,
+          "end": 1167
+        },
+        "summary": "He burns his hut at Liujiang and sets out.",
+        "sources": [
+          {
+            "work": "quanzhen-records",
+            "ref": "Life of Wang Chongyang"
+          }
+        ]
+      },
+      {
+        "place": "ninghai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1167,
+          "end": 1169
+        },
+        "summary": "He gathers seven disciples, including Ma Yu and Qiu Chuji.",
+        "event": "quanzhen-daoism",
+        "sources": [
+          {
+            "work": "quanzhen-records",
+            "ref": "Life of Wang Chongyang"
+          }
+        ]
+      },
+      {
+        "place": "kaifeng",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1169,
+          "end": 1170
+        },
+        "summary": "He dies at an inn on the way home.",
+        "sources": [
+          {
+            "work": "quanzhen-records",
+            "ref": "Life of Wang Chongyang"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "qiu-chuji-to-genghis-khan",
+    "title": "Qiu Chuji crosses Asia",
+    "summary": "Called by Genghis Khan, Qiu Chuji travels from the coast of Shandong to Afghanistan and back.",
+    "people": [
+      "qiu-chuji"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1220,
+      "end": 1224
+    },
+    "sequence": 180,
+    "traditions": [
+      "china"
+    ],
+    "event": "qiu-chuji-meets-genghis",
+    "stops": [
+      {
+        "place": "laizhou",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1220,
+          "end": 1220
+        },
+        "summary": "He sets out with 18 disciples at the age of 72.",
+        "sources": [
+          {
+            "work": "xiyou-ji",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "beijing",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1220,
+          "end": 1221
+        },
+        "summary": "He is welcomed at Yanjing.",
+        "sources": [
+          {
+            "work": "xiyou-ji",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "almaliq",
+        "certainty": "traditional",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1221,
+          "end": 1221
+        },
+        "summary": "After crossing Mongolia he reaches this town of orchards, home to many Muslims.",
+        "sources": [
+          {
+            "work": "xiyou-ji",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "samarkand",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1221,
+          "end": 1222
+        },
+        "summary": "He spends the winter here.",
+        "sources": [
+          {
+            "work": "xiyou-ji",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "hindu-kush-camp",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1222,
+          "end": 1222
+        },
+        "summary": "He meets the khan in his summer camp and speaks with him again in the autumn.",
+        "event": "qiu-chuji-meets-genghis",
+        "sources": [
+          {
+            "work": "xiyou-ji",
+            "ref": "Books 1–2"
+          }
+        ]
+      },
+      {
+        "place": "beijing",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1224,
+          "end": 1224
+        },
+        "summary": "He settles at what is now the White Cloud Temple, with power over the clergy and freedom from taxes.",
+        "sources": [
+          {
+            "work": "xiyou-ji",
+            "ref": "Book 2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "an-shigao-to-china",
+    "title": "An Shigao comes to Luoyang",
+    "summary": "A nobleman of Parthia becomes a monk and travels to the Han capital.",
+    "people": [
+      "an-shigao"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 148,
+      "end": 170
+    },
+    "sequence": 190,
+    "traditions": [
+      "china"
+    ],
+    "event": "an-shigao",
+    "stops": [
+      {
+        "place": "parthia",
+        "certainty": "approximate",
+        "summary": "He is said to have been a prince who gave up the throne.",
+        "sources": [
+          {
+            "work": "chu-sanzang-jiji",
+            "ref": "Book 6, preface by Kang Senghui"
+          }
+        ]
+      },
+      {
+        "place": "han-luoyang",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 148,
+          "end": 170
+        },
+        "summary": "He settles here and translates texts on meditation.",
+        "event": "an-shigao",
+        "sources": [
+          {
+            "work": "chu-sanzang-jiji",
+            "ref": "Book 6, preface by Kang Senghui"
+          }
+        ]
+      }
+    ],
+    "note": "His preface-writers of the 3rd century say that he came from Parthia. The road he took is not recorded."
+  },
+  {
+    "id": "an-shigao-in-the-south",
+    "title": "An Shigao in the south",
+    "summary": "When war threatens Luoyang he travels south, and dies in the market of Kuaiji.",
+    "people": [
+      "an-shigao"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 168,
+      "end": 190
+    },
+    "sequence": 200,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "han-luoyang",
+        "certainty": "known",
+        "summary": "He leaves as the Han falls into war.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "mount-lu",
+        "certainty": "known",
+        "summary": "He frees a fellow student from an earlier life, reborn as a giant snake in a lake temple.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "guangzhou",
+        "certainty": "known",
+        "summary": "He forgives the man who had killed him in an earlier life.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "kuaiji",
+        "certainty": "known",
+        "summary": "He is killed by accident in a street fight, the last debt of his past lives.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 1"
+          }
+        ]
+      }
+    ],
+    "note": "This story of past lives and wonders was already doubted by the monk who recorded it in the 6th century."
+  },
+  {
+    "id": "dao-an-to-xiangyang-and-changan",
+    "title": "Dao'an flees south, then to Chang'an",
+    "summary": "War drives Dao'an and his pupils from the north. A northern king later captures the city where he teaches and takes him to Chang'an.",
+    "people": [
+      "dao-an"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 349,
+      "end": 385
+    },
+    "sequence": 210,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "ye",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 349,
+          "end": 349
+        },
+        "summary": "He leaves as the kingdom of Later Zhao collapses.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 5"
+          }
+        ]
+      },
+      {
+        "place": "xiangyang",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 365,
+          "end": 379
+        },
+        "summary": "He teaches here for 15 years and completes his catalogue of scriptures in 374.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 5"
+          }
+        ]
+      },
+      {
+        "place": "han-changan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 379,
+          "end": 385
+        },
+        "summary": "Fu Jian says that he took the city for the sake of one man and a half, and Dao'an was the one. He directs translations here until he dies.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "huiyuan-to-mount-lu",
+    "title": "Huiyuan settles on Mount Lu",
+    "summary": "Sent away for safety by his teacher Dao'an, Huiyuan heads south and stays on Mount Lu for the rest of his life.",
+    "people": [
+      "huiyuan"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 354,
+      "end": 416
+    },
+    "sequence": 220,
+    "traditions": [
+      "china"
+    ],
+    "event": "huiyuan-pure-land-vow",
+    "stops": [
+      {
+        "place": "xiangyang",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 365,
+          "end": 379
+        },
+        "summary": "Dao'an sends his pupils away as an army nears.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 6"
+          }
+        ]
+      },
+      {
+        "place": "jingzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 377,
+          "end": 381
+        },
+        "summary": "He stays at Shangming Temple with some dozens of companions.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 6"
+          }
+        ]
+      },
+      {
+        "place": "mount-lu",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 381,
+          "end": 416
+        },
+        "summary": "He means to go on to Mount Luofu, but stops here. For more than 30 years he does not leave the mountain.",
+        "event": "huiyuan-pure-land-vow",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kumarajiva-studies",
+    "title": "Kumarajiva's studies",
+    "summary": "Kumarajiva's mother, a princess of Kucha who has become a nun, takes him to study in Kashmir.",
+    "people": [
+      "kumarajiva"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 352,
+      "end": 360
+    },
+    "sequence": 230,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "kucha",
+        "certainty": "known",
+        "summary": "He enters the monastic life at seven.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "kashmir",
+        "certainty": "known",
+        "summary": "He studies with the master Bandhudatta.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "kashgar",
+        "certainty": "known",
+        "summary": "He stays a year and turns to the Mahayana.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "kucha",
+        "certainty": "known",
+        "summary": "He returns home, already famous.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kumarajiva-to-changan",
+    "title": "Kumarajiva is brought to China",
+    "summary": "An army sent from Chang'an takes Kucha and carries Kumarajiva off. He spends some 17 years as a captive before he can begin his work.",
+    "people": [
+      "kumarajiva"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 384,
+      "end": 413
+    },
+    "sequence": 240,
+    "traditions": [
+      "china"
+    ],
+    "event": "kumarajiva-in-changan",
+    "stops": [
+      {
+        "place": "kucha",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 384,
+          "end": 385
+        },
+        "summary": "General Lü Guang captures the city and mistreats him.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "wuwei",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 385,
+          "end": 401
+        },
+        "summary": "He is kept at Liangzhou, where he learns Chinese.",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "han-changan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 401,
+          "end": 413
+        },
+        "summary": "Emperor Yao Xing welcomes him as state teacher. He translates here until he dies.",
+        "event": "kumarajiva-in-changan",
+        "sources": [
+          {
+            "work": "gaoseng-zhuan",
+            "ref": "Book 2"
+          }
+        ]
+      }
+    ],
+    "note": "Sources disagree about the year of his death, between 409 and 413."
+  },
+  {
+    "id": "faxian-to-india",
+    "title": "Faxian walks to India",
+    "summary": "Faxian crosses the desert and the mountains to find complete copies of the monastic rules.",
+    "people": [
+      "faxian"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 399,
+      "end": 407
+    },
+    "sequence": 250,
+    "traditions": [
+      "china"
+    ],
+    "event": "faxian-pilgrimage",
+    "stops": [
+      {
+        "place": "han-changan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 399,
+          "end": 399
+        },
+        "summary": "He sets out with four companions.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "dunhuang",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 400,
+          "end": 400
+        },
+        "summary": "The governor supplies him for the desert, where dead men's bones are the only signposts.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "shanshan",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 400,
+          "end": 400
+        },
+        "summary": "He finds more than 4,000 monks.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 2"
+          }
+        ]
+      },
+      {
+        "place": "khotan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 401,
+          "end": 401
+        },
+        "summary": "He watches the procession of images.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 3"
+          }
+        ]
+      },
+      {
+        "place": "peshawar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 402,
+          "end": 403
+        },
+        "summary": "He sees the great stupa of King Kanishka and the Buddha's alms bowl.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 12"
+          }
+        ]
+      },
+      {
+        "place": "mathura",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 404,
+          "end": 404
+        },
+        "summary": "He praises the good government of the \"Middle Kingdom\" of India.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 16"
+          }
+        ]
+      },
+      {
+        "place": "kannauj",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 404,
+          "end": 404
+        },
+        "summary": "He finds two monasteries by the Ganges.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 18"
+          }
+        ]
+      },
+      {
+        "place": "shravasti",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 404,
+          "end": 405
+        },
+        "summary": "He weeps at the Jetavana monastery. Monks tell him that no one from China has come before.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 20"
+          }
+        ]
+      },
+      {
+        "place": "kapilavastu",
+        "certainty": "traditional",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 404,
+          "end": 405
+        },
+        "summary": "The Buddha's home city is almost empty.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 22"
+          }
+        ]
+      },
+      {
+        "place": "lumbini",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 404,
+          "end": 405
+        },
+        "summary": "He visits the garden where the Buddha was born.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 22"
+          }
+        ]
+      },
+      {
+        "place": "kushinagar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 404,
+          "end": 405
+        },
+        "summary": "He visits the place of the Buddha's death.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 24"
+          }
+        ]
+      },
+      {
+        "place": "vaishali",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 404,
+          "end": 405
+        },
+        "summary": "He sees the site of the second Buddhist council nearby.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 25"
+          }
+        ]
+      },
+      {
+        "place": "pataliputra",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 405,
+          "end": 407
+        },
+        "summary": "He finds the rules he came for, and spends three years here learning Sanskrit and copying.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapters 27 and 36"
+          }
+        ]
+      },
+      {
+        "place": "rajagriha",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 405,
+          "end": 407
+        },
+        "summary": "He spends a night on Vulture Peak.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapters 28–30"
+          }
+        ]
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 405,
+          "end": 407
+        },
+        "summary": "He visits the tree of the Buddha's awakening.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 31"
+          }
+        ]
+      },
+      {
+        "place": "sarnath",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 405,
+          "end": 407
+        },
+        "summary": "He visits the deer park of the first sermon.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 34"
+          }
+        ]
+      }
+    ],
+    "note": "The dates of the stops are worked out from the rainy seasons that he counts."
+  },
+  {
+    "id": "faxian-sails-home",
+    "title": "Faxian sails home",
+    "summary": "Faxian's last companion stays in India, and he returns alone by sea.",
+    "people": [
+      "faxian"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 407,
+      "end": 414
+    },
+    "sequence": 260,
+    "traditions": [
+      "china"
+    ],
+    "event": "faxian-pilgrimage",
+    "stops": [
+      {
+        "place": "tamralipti",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 407,
+          "end": 409
+        },
+        "summary": "He copies scriptures at this port for two years.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 37"
+          }
+        ]
+      },
+      {
+        "place": "anuradhapura",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 409,
+          "end": 411
+        },
+        "summary": "He stays two years in Sri Lanka. A Chinese silk fan offered to a Buddha moves him to tears.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapters 38–40"
+          }
+        ]
+      },
+      {
+        "place": "java",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 411,
+          "end": 412
+        },
+        "summary": "A storm drives the ship to Yepoti, usually placed in Java or Sumatra.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 40"
+          }
+        ]
+      },
+      {
+        "place": "mount-lao",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 412,
+          "end": 412
+        },
+        "summary": "Blown far off course, he lands on the coast of Shandong.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 40"
+          }
+        ]
+      },
+      {
+        "place": "jiankang",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 412,
+          "end": 414
+        },
+        "summary": "He goes south to translate the texts that he has brought.",
+        "sources": [
+          {
+            "work": "foguoji",
+            "ref": "Chapter 40"
+          }
+        ]
+      }
+    ],
+    "note": "Some date the end of the journey to 413 or 414."
+  },
+  {
+    "id": "bodhidharma-to-the-north",
+    "title": "Bodhidharma goes north",
+    "summary": "The earliest accounts tell of a monk from the west who reaches south China by sea and teaches meditation in the north.",
+    "people": [
+      "bodhidharma"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 470,
+      "end": 535
+    },
+    "sequence": 270,
+    "traditions": [
+      "china"
+    ],
+    "event": "bodhidharma",
+    "conflictsWith": [
+      "bodhidharma-meets-emperor-wu"
+    ],
+    "stops": [
+      {
+        "place": "kanchipuram",
+        "certainty": "approximate",
+        "summary": "He is said to come from south India. No early source names a city.",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 16"
+          }
+        ]
+      },
+      {
+        "place": "guangzhou",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He first arrives at Nanyue, in the far south, under the Song dynasty.",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 16"
+          }
+        ]
+      },
+      {
+        "place": "han-luoyang",
+        "certainty": "known",
+        "summary": "He sings the praises of the Yongning pagoda and says that he is 150 years old.",
+        "sources": [
+          {
+            "work": "luoyang-qielan-ji",
+            "ref": "Book 1"
+          },
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 16"
+          }
+        ]
+      }
+    ],
+    "note": "One account of 547 calls him a Persian, and one of 645 a Brahmin from south India."
+  },
+  {
+    "id": "bodhidharma-meets-emperor-wu",
+    "title": "Bodhidharma at Shaolin",
+    "summary": "The later Chan story, in which Bodhidharma puzzles an emperor, crosses the Yangtze and faces a wall for nine years.",
+    "people": [
+      "bodhidharma"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 520,
+      "end": 536
+    },
+    "sequence": 280,
+    "traditions": [
+      "china"
+    ],
+    "event": "bodhidharma",
+    "conflictsWith": [
+      "bodhidharma-to-the-north"
+    ],
+    "stops": [
+      {
+        "place": "guangzhou",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He lands after three years at sea.",
+        "sources": [
+          {
+            "work": "jingde-chuandeng-lu",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "jiankang",
+        "certainty": "known",
+        "summary": "He tells Emperor Wu of Liang that building temples has brought him no merit.",
+        "sources": [
+          {
+            "work": "jingde-chuandeng-lu",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "shaolin",
+        "certainty": "traditional",
+        "summary": "He sits facing a wall, and Huike cuts off an arm to prove that he is serious.",
+        "event": "bodhidharma",
+        "sources": [
+          {
+            "work": "jingde-chuandeng-lu",
+            "ref": "Book 3"
+          }
+        ]
+      }
+    ],
+    "note": "The full story appears in the 11th century. Parts of it are found from the 8th."
+  },
+  {
+    "id": "zhiyi-life",
+    "title": "Zhiyi between court and mountain",
+    "summary": "Zhiyi moves between the capital, where rulers want him, and Mount Tiantai.",
+    "people": [
+      "zhiyi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 567,
+      "end": 597
+    },
+    "sequence": 290,
+    "traditions": [
+      "china"
+    ],
+    "event": "zhiyi-at-tiantai",
+    "stops": [
+      {
+        "place": "jiankang",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 567,
+          "end": 575
+        },
+        "summary": "He lectures on the Lotus Sutra to officials and monks.",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 17"
+          }
+        ]
+      },
+      {
+        "place": "mount-tiantai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 575,
+          "end": 585
+        },
+        "summary": "He withdraws to the mountain with a few pupils.",
+        "event": "zhiyi-at-tiantai",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 17"
+          }
+        ]
+      },
+      {
+        "place": "jiankang",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 585,
+          "end": 589
+        },
+        "summary": "The Chen emperor calls him back.",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 17"
+          }
+        ]
+      },
+      {
+        "place": "yangzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 591,
+          "end": 591
+        },
+        "summary": "He gives the bodhisattva vows to the Sui prince who later becomes Emperor Yang.",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 17"
+          }
+        ]
+      },
+      {
+        "place": "yuquan-temple",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 592,
+          "end": 595
+        },
+        "summary": "He founds a temple in his home region and gives his great lectures on meditation.",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 17"
+          }
+        ]
+      },
+      {
+        "place": "mount-tiantai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 595,
+          "end": 597
+        },
+        "summary": "He returns, and dies on the way to meet the prince again.",
+        "sources": [
+          {
+            "work": "xu-gaoseng-zhuan",
+            "ref": "Book 17"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "xuanzang-to-nalanda",
+    "title": "Xuanzang goes to India",
+    "summary": "Forbidden to leave, Xuanzang slips past the frontier and crosses Central Asia to India.",
+    "people": [
+      "xuanzang"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 629,
+      "end": 632
+    },
+    "sequence": 300,
+    "traditions": [
+      "china"
+    ],
+    "event": "xuanzang-pilgrimage",
+    "stops": [
+      {
+        "place": "changan",
+        "certainty": "known",
+        "summary": "He leaves without permission.",
+        "sources": [
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "wuwei",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The governor orders him back, but two monks help him to go on by night.",
+        "sources": [
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "yumen-pass",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He passes the watchtowers alone and almost dies of thirst in the desert.",
+        "sources": [
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "hami",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He reaches the oasis of Yiwu.",
+        "sources": [
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "gaochang",
+        "certainty": "known",
+        "by": "land",
+        "summary": "The king wants to keep him, and gives way when he refuses to eat.",
+        "sources": [
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "kucha",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He finds more than 100 monasteries.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "suyab",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He meets the khan of the Western Turks.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 1"
+          },
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "samarkand",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He finds Zoroastrian fire-worshippers and two empty monasteries.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 1"
+          },
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "bactra",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He finds about 100 monasteries.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "bamiyan",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He describes the giant Buddhas, bright with gold.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "peshawar",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Many monasteries of Gandhara lie in ruins.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "taxila",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He visits its stupas.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "kashmir",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He studies here for two years.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 3"
+          },
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "mathura",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He sees the stupas of the Buddha's disciples.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "kannauj",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He visits the capital of King Harsha.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 5"
+          }
+        ]
+      },
+      {
+        "place": "bodh-gaya",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He weeps at the place of the Buddha's awakening.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 8"
+          }
+        ]
+      },
+      {
+        "place": "nalanda",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He is welcomed at the greatest monastery of India and studies under its head, Shilabhadra.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 9"
+          },
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 3"
+          }
+        ]
+      }
+    ],
+    "note": "Some scholars date the start to 627. Dates on the way are uncertain."
+  },
+  {
+    "id": "xuanzang-returns",
+    "title": "Around India and home",
+    "summary": "After years at Nalanda, Xuanzang tours India, debates before King Harsha and brings his texts home over the Pamirs.",
+    "people": [
+      "xuanzang"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 632,
+      "end": 645
+    },
+    "sequence": 310,
+    "traditions": [
+      "china"
+    ],
+    "event": "xuanzang-pilgrimage",
+    "stops": [
+      {
+        "place": "nalanda",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 632,
+          "end": 642
+        },
+        "summary": "He studies here in all for about five years.",
+        "sources": [
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Books 3–4"
+          }
+        ]
+      },
+      {
+        "place": "tamralipti",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He hears of Sri Lanka across the sea.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 10"
+          }
+        ]
+      },
+      {
+        "place": "kanchipuram",
+        "certainty": "known",
+        "by": "land",
+        "summary": "War in Sri Lanka stops him from crossing.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 10"
+          },
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "nalanda",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He returns by western India.",
+        "sources": [
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "kannauj",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 642,
+          "end": 643
+        },
+        "summary": "King Harsha calls a great assembly, and no one can defeat him in debate.",
+        "sources": [
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 5"
+          }
+        ]
+      },
+      {
+        "place": "prayagraj",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 643,
+          "end": 643
+        },
+        "summary": "He sees Harsha give away all his treasure where the rivers meet.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 5"
+          },
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 5"
+          }
+        ]
+      },
+      {
+        "place": "kashgar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 644,
+          "end": 644
+        },
+        "summary": "He comes down from the Pamirs.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 12"
+          }
+        ]
+      },
+      {
+        "place": "khotan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 644,
+          "end": 644
+        },
+        "summary": "He writes to the emperor to ask leave to come home.",
+        "sources": [
+          {
+            "work": "datang-xiyuji",
+            "ref": "Book 12"
+          },
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 5"
+          }
+        ]
+      },
+      {
+        "place": "dunhuang",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 644,
+          "end": 645
+        },
+        "summary": "Officials meet him here.",
+        "sources": [
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 5"
+          }
+        ]
+      },
+      {
+        "place": "changan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 645,
+          "end": 645
+        },
+        "summary": "Crowds fill the streets. He spends the rest of his life translating.",
+        "event": "xuanzang-pilgrimage",
+        "sources": [
+          {
+            "work": "life-of-xuanzang",
+            "ref": "Book 6"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "huineng-finds-his-teacher",
+    "title": "Huineng and the robe of Chan",
+    "summary": "A poor woodcutter from the south goes to study with the Fifth Patriarch and secretly becomes his heir.",
+    "people": [
+      "huineng"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": 661,
+      "end": 677
+    },
+    "sequence": 320,
+    "traditions": [
+      "china"
+    ],
+    "event": "huineng-sixth-patriarch",
+    "stops": [
+      {
+        "place": "xinxing",
+        "certainty": "known",
+        "summary": "He sells firewood and wakes to the truth when he hears the Diamond Sutra.",
+        "sources": [
+          {
+            "work": "platform-sutra",
+            "ref": "Dunhuang text, section 2"
+          }
+        ]
+      },
+      {
+        "place": "huangmei",
+        "certainty": "known",
+        "summary": "He pounds rice, answers the head monk's verse and is given the robe by night.",
+        "event": "huineng-sixth-patriarch",
+        "sources": [
+          {
+            "work": "platform-sutra",
+            "ref": "Dunhuang text, sections 3–9"
+          }
+        ]
+      },
+      {
+        "place": "dayu-ridge",
+        "certainty": "known",
+        "summary": "Men chase him for the robe, and he teaches the one who catches him.",
+        "sources": [
+          {
+            "work": "platform-sutra",
+            "ref": "Dunhuang text, section 11"
+          }
+        ]
+      },
+      {
+        "place": "caoxi",
+        "certainty": "known",
+        "summary": "He teaches here and at Shaozhou for some 40 years.",
+        "sources": [
+          {
+            "work": "platform-sutra",
+            "ref": "Dunhuang text, sections 38–39"
+          }
+        ]
+      }
+    ],
+    "note": "This follows the oldest copy of the Platform Sutra, from Dunhuang. Later versions add more places."
+  },
+  {
+    "id": "huineng-at-guangzhou",
+    "title": "Huineng and the moving flag",
+    "summary": "At a temple in Guangzhou, Huineng ends an argument between two monks and is ordained.",
+    "people": [
+      "huineng"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "traditional",
+      "start": 676,
+      "end": 677
+    },
+    "sequence": 330,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "guangzhou",
+        "certainty": "known",
+        "summary": "Two monks argue whether the wind or the flag is moving. He tells them that it is their minds.",
+        "sources": [
+          {
+            "work": "caoxi-dashi-zhuan",
+            "ref": "Life of Huineng"
+          }
+        ]
+      },
+      {
+        "place": "caoxi",
+        "certainty": "known",
+        "summary": "He goes on to Caoxi to teach.",
+        "sources": [
+          {
+            "work": "caoxi-dashi-zhuan",
+            "ref": "Life of Huineng"
+          }
+        ]
+      }
+    ],
+    "note": "Not in the oldest Platform Sutra. It appears in a biography of about 781."
+  },
+  {
+    "id": "yijing-to-india",
+    "title": "Yijing sails to India",
+    "summary": "Yijing goes by sea to study monastic life at its source and spends years translating in Southeast Asia.",
+    "people": [
+      "yijing"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 671,
+      "end": 695
+    },
+    "sequence": 340,
+    "traditions": [
+      "china"
+    ],
+    "event": "yijing-returns",
+    "stops": [
+      {
+        "place": "guangzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 671,
+          "end": 671
+        },
+        "summary": "He sails on a Persian ship.",
+        "sources": [
+          {
+            "work": "nanhai-jigui",
+            "ref": "Chapter 40"
+          }
+        ]
+      },
+      {
+        "place": "palembang",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 671,
+          "end": 672
+        },
+        "summary": "He studies Sanskrit grammar for six months in Srivijaya.",
+        "sources": [
+          {
+            "work": "nanhai-jigui",
+            "ref": "Chapter 40"
+          }
+        ]
+      },
+      {
+        "place": "tamralipti",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 673,
+          "end": 674
+        },
+        "summary": "He lands in eastern India and stays about a year.",
+        "sources": [
+          {
+            "work": "nanhai-jigui",
+            "ref": "Chapter 40"
+          }
+        ]
+      },
+      {
+        "place": "nalanda",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 675,
+          "end": 685
+        },
+        "summary": "He studies here for some ten years.",
+        "sources": [
+          {
+            "work": "nanhai-jigui",
+            "ref": "Chapter 40"
+          },
+          {
+            "work": "song-gaoseng-zhuan",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "palembang",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 687,
+          "end": 693
+        },
+        "summary": "He translates, and advises Chinese monks to study here before going to India.",
+        "sources": [
+          {
+            "work": "song-gaoseng-zhuan",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "luoyang",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 695,
+          "end": 695
+        },
+        "summary": "Wu Zetian comes out to welcome him.",
+        "event": "yijing-returns",
+        "sources": [
+          {
+            "work": "song-gaoseng-zhuan",
+            "ref": "Book 1"
+          }
+        ]
+      }
+    ],
+    "note": "He made one short trip back to Guangzhou in 689, which is not shown."
+  },
+  {
+    "id": "jianzhen-fifth-attempt",
+    "title": "Jianzhen is blown to Hainan",
+    "summary": "On his fifth attempt to reach Japan, storms carry Jianzhen to the far south. He loses his sight on the way home.",
+    "people": [
+      "jianzhen"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 748,
+      "end": 751
+    },
+    "sequence": 350,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "yangzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 748,
+          "end": 748
+        },
+        "summary": "He sets sail again after four failures.",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Fifth voyage"
+          }
+        ]
+      },
+      {
+        "place": "sanya",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 748,
+          "end": 749
+        },
+        "summary": "He drifts for two weeks and lands on Hainan, where he repairs a temple.",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Fifth voyage"
+          }
+        ]
+      },
+      {
+        "place": "guilin",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 749,
+          "end": 750
+        },
+        "summary": "He stays about a year.",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Fifth voyage"
+          }
+        ]
+      },
+      {
+        "place": "guangzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 750,
+          "end": 750
+        },
+        "summary": "He sees ships from India, Persia and the southern seas.",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Fifth voyage"
+          }
+        ]
+      },
+      {
+        "place": "shaoguan",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 750,
+          "end": 750
+        },
+        "summary": "His Japanese companion Yoei has died on the road, and his own eyes fail.",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Fifth voyage"
+          }
+        ]
+      },
+      {
+        "place": "yangzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 751,
+          "end": 751
+        },
+        "summary": "He returns home blind.",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Fifth voyage"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jianzhen-to-japan",
+    "title": "Jianzhen reaches Japan",
+    "summary": "At the sixth attempt Jianzhen travels with a returning Japanese embassy.",
+    "people": [
+      "jianzhen"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 753,
+      "end": 763
+    },
+    "sequence": 360,
+    "traditions": [
+      "china"
+    ],
+    "event": "jianzhen-reaches-japan",
+    "stops": [
+      {
+        "place": "yangzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 753,
+          "end": 753
+        },
+        "summary": "He slips out of the city to join the ships.",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Sixth voyage"
+          }
+        ]
+      },
+      {
+        "place": "okinawa",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 753,
+          "end": 753
+        },
+        "summary": "The ships stop at Akonawa, usually taken to be Okinawa.",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Sixth voyage"
+          }
+        ]
+      },
+      {
+        "place": "bonotsu",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 753,
+          "end": 753
+        },
+        "summary": "He lands at Akimeya, on the coast of Kyushu, in the last month of the Chinese year.",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Sixth voyage"
+          }
+        ]
+      },
+      {
+        "place": "dazaifu",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 753,
+          "end": 754
+        },
+        "summary": "He is received at the government seat of Kyushu.",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Sixth voyage"
+          }
+        ]
+      },
+      {
+        "place": "nara",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 754,
+          "end": 763
+        },
+        "summary": "He ordains the retired emperor Shomu at Todai-ji, and later founds Toshodai-ji.",
+        "event": "jianzhen-reaches-japan",
+        "sources": [
+          {
+            "work": "toseiden",
+            "ref": "Sixth voyage"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "phagpa-to-kublai",
+    "title": "Phagpa and the Mongol court",
+    "summary": "As a boy Phagpa goes with his uncle to a Mongol prince. He rises to become Kublai Khan's religious teacher.",
+    "people": [
+      "phagpa"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1244,
+      "end": 1280
+    },
+    "sequence": 370,
+    "traditions": [
+      "china"
+    ],
+    "event": "phagpa-imperial-preceptor",
+    "stops": [
+      {
+        "place": "sakya",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1244,
+          "end": 1244
+        },
+        "summary": "His uncle, Sakya Pandita, is called to the Mongols and takes him along.",
+        "sources": [
+          {
+            "work": "yuanshi",
+            "ref": "Chapter 202"
+          },
+          {
+            "work": "tibetan-annals",
+            "ref": "Account of the Sakya lamas"
+          }
+        ]
+      },
+      {
+        "place": "wuwei",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1246,
+          "end": 1253
+        },
+        "summary": "His uncle meets Prince Köden here in 1247 and dies in 1251.",
+        "sources": [
+          {
+            "work": "tibetan-annals",
+            "ref": "Account of the Sakya lamas"
+          }
+        ]
+      },
+      {
+        "place": "shangdu",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1258,
+          "end": 1258
+        },
+        "summary": "He takes part in the debate against the Daoists.",
+        "event": "buddhist-daoist-debate",
+        "sources": [
+          {
+            "work": "bianwei-lu",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "beijing",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1260,
+          "end": 1274
+        },
+        "summary": "He becomes Imperial Preceptor and designs a new script for the empire.",
+        "event": "phagpa-imperial-preceptor",
+        "sources": [
+          {
+            "work": "yuanshi",
+            "ref": "Chapter 202"
+          }
+        ]
+      },
+      {
+        "place": "sakya",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1276,
+          "end": 1280
+        },
+        "summary": "He returns to Tibet, and dies here in 1280.",
+        "sources": [
+          {
+            "work": "tibetan-annals",
+            "ref": "Account of the Sakya lamas"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zhu-xi-life",
+    "title": "Zhu Xi's working life",
+    "summary": "Zhu Xi serves in a string of local posts, but spends most of his years teaching in the hills of Fujian.",
+    "people": [
+      "zhu-xi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1153,
+      "end": 1200
+    },
+    "sequence": 380,
+    "traditions": [
+      "china"
+    ],
+    "event": "four-books",
+    "stops": [
+      {
+        "place": "tongan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1153,
+          "end": 1156
+        },
+        "summary": "In his first post he reforms the county school.",
+        "sources": [
+          {
+            "work": "songshi",
+            "ref": "Chapter 429"
+          }
+        ]
+      },
+      {
+        "place": "changsha",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1167,
+          "end": 1167
+        },
+        "summary": "He debates with Zhang Shi at the Yuelu Academy.",
+        "sources": [
+          {
+            "work": "songshi",
+            "ref": "Chapter 429"
+          }
+        ]
+      },
+      {
+        "place": "goose-lake",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1175,
+          "end": 1175
+        },
+        "summary": "He argues with Lu Jiuyuan.",
+        "event": "goose-lake-debate",
+        "sources": [
+          {
+            "work": "xiangshan-quanji",
+            "ref": "Chronological biography, 1175"
+          }
+        ]
+      },
+      {
+        "place": "white-deer-grotto",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1179,
+          "end": 1181
+        },
+        "summary": "He revives the White Deer Grotto Academy and writes its rules.",
+        "sources": [
+          {
+            "work": "songshi",
+            "ref": "Chapter 429"
+          }
+        ]
+      },
+      {
+        "place": "mount-wuyi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1183,
+          "end": 1190
+        },
+        "summary": "He builds a study here and teaches.",
+        "sources": [
+          {
+            "work": "songshi",
+            "ref": "Chapter 429"
+          }
+        ]
+      },
+      {
+        "place": "zhangzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1190,
+          "end": 1191
+        },
+        "summary": "He prints the Four Books.",
+        "event": "four-books",
+        "sources": [
+          {
+            "work": "songshi",
+            "ref": "Chapter 429"
+          }
+        ]
+      },
+      {
+        "place": "hangzhou",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1194,
+          "end": 1194
+        },
+        "summary": "He lectures to the emperor for only some 40 days before enemies remove him.",
+        "sources": [
+          {
+            "work": "songshi",
+            "ref": "Chapter 429"
+          }
+        ]
+      },
+      {
+        "place": "jianyang",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1194,
+          "end": 1200
+        },
+        "summary": "He teaches here until he dies, with his work under a ban.",
+        "sources": [
+          {
+            "work": "songshi",
+            "ref": "Chapter 429"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wang-yangming-exile",
+    "title": "Wang Yangming's exile",
+    "summary": "Beaten and banished for defending honest officials, Wang Yangming is sent to a remote post station.",
+    "people": [
+      "wang-yangming"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1506,
+      "end": 1510
+    },
+    "sequence": 390,
+    "traditions": [
+      "china"
+    ],
+    "event": "wang-yangming-enlightenment",
+    "stops": [
+      {
+        "place": "beijing",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1506,
+          "end": 1507
+        },
+        "summary": "He protests against the powerful eunuch Liu Jin and is flogged at court.",
+        "sources": [
+          {
+            "work": "mingshi",
+            "ref": "Chapter 195"
+          }
+        ]
+      },
+      {
+        "place": "longchang",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1508,
+          "end": 1510
+        },
+        "summary": "In great hardship he comes to his central insight, and teaches local people.",
+        "event": "wang-yangming-enlightenment",
+        "sources": [
+          {
+            "work": "mingshi",
+            "ref": "Chapter 195"
+          },
+          {
+            "work": "chuanxi-lu",
+            "ref": "Part 1"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wang-yangming-campaigns",
+    "title": "Wang Yangming's last years",
+    "summary": "Wang Yangming puts down a prince's revolt, teaches at home and dies on the way back from a campaign.",
+    "people": [
+      "wang-yangming"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1519,
+      "end": 1529
+    },
+    "sequence": 400,
+    "traditions": [
+      "china"
+    ],
+    "stops": [
+      {
+        "place": "nanchang",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1519,
+          "end": 1521
+        },
+        "summary": "He captures the rebel Prince of Ning in little over a month.",
+        "sources": [
+          {
+            "work": "mingshi",
+            "ref": "Chapter 195"
+          }
+        ]
+      },
+      {
+        "place": "shaoxing",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1521,
+          "end": 1527
+        },
+        "summary": "He teaches large crowds of students at home.",
+        "sources": [
+          {
+            "work": "mingshi",
+            "ref": "Chapter 195"
+          }
+        ]
+      },
+      {
+        "place": "nanning",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1527,
+          "end": 1528
+        },
+        "summary": "He settles an uprising in Guangxi mostly by talks.",
+        "sources": [
+          {
+            "work": "mingshi",
+            "ref": "Chapter 195"
+          }
+        ]
+      },
+      {
+        "place": "dayu-ridge",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1529,
+          "end": 1529
+        },
+        "summary": "He dies on a boat at Nan'an. By tradition he says, \"This mind is bright. What more is there to say?\"",
+        "sources": [
+          {
+            "work": "mingshi",
+            "ref": "Chapter 195"
+          }
+        ]
+      }
+    ],
+    "note": "He died in January 1529 in the Western calendar."
+  },
+  {
+    "id": "alopen-to-changan",
+    "title": "Alopen comes to Chang'an",
+    "summary": "Alopen brings the scriptures of the Church of the East to the Tang capital.",
+    "people": [
+      "alopen"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 635,
+      "end": 638
+    },
+    "sequence": 410,
+    "traditions": [
+      "china"
+    ],
+    "event": "church-of-the-east-arrives",
+    "stops": [
+      {
+        "place": "ctesiphon",
+        "certainty": "approximate",
+        "summary": "The Church of the East had its centre here.",
+        "assumed": true
+      },
+      {
+        "place": "changan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 635,
+          "end": 638
+        },
+        "summary": "The minister Fang Xuanling meets him with a guard of honour. His scriptures are translated in the palace library.",
+        "event": "church-of-the-east-arrives",
+        "sources": [
+          {
+            "work": "xian-stele",
+            "ref": "Account of Alopen"
+          }
+        ]
+      }
+    ],
+    "note": "The stone says only that he came from Daqin, the Roman or Syrian lands. His road is not recorded."
+  },
+  {
+    "id": "ricci-to-beijing",
+    "title": "Matteo Ricci's road to Beijing",
+    "summary": "Ricci works his way north for almost 20 years, from the coast to the capital.",
+    "people": [
+      "matteo-ricci"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1582,
+      "end": 1610
+    },
+    "sequence": 420,
+    "traditions": [
+      "china"
+    ],
+    "event": "ricci-in-beijing",
+    "stops": [
+      {
+        "place": "macau",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1582,
+          "end": 1583
+        },
+        "summary": "He arrives from India and studies Chinese.",
+        "sources": [
+          {
+            "work": "ricci-journals",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "zhaoqing",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1583,
+          "end": 1589
+        },
+        "summary": "He settles here with Michele Ruggieri and shows a map of the world.",
+        "event": "ricci-enters-china",
+        "sources": [
+          {
+            "work": "ricci-journals",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "shaoguan",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1589,
+          "end": 1595
+        },
+        "summary": "Forced to leave Zhaoqing, he begins to translate the Four Books into Latin.",
+        "sources": [
+          {
+            "work": "ricci-journals",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "nanchang",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1595,
+          "end": 1598
+        },
+        "summary": "Now dressed as a scholar, he writes a book on friendship in Chinese.",
+        "sources": [
+          {
+            "work": "ricci-journals",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "nanjing",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1599,
+          "end": 1600
+        },
+        "summary": "He makes friends with scholars and debates with a Buddhist abbot.",
+        "sources": [
+          {
+            "work": "ricci-journals",
+            "ref": "Book 4"
+          }
+        ]
+      },
+      {
+        "place": "beijing",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1601,
+          "end": 1610
+        },
+        "summary": "He stays until he dies. The emperor grants land for his grave, a rare honour for a foreigner.",
+        "event": "ricci-in-beijing",
+        "sources": [
+          {
+            "work": "mingshi",
+            "ref": "Chapter 326"
+          },
+          {
+            "work": "ricci-journals",
+            "ref": "Books 4–5"
+          }
+        ]
+      }
+    ]
+  }
+]

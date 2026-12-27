@@ -23,5 +23,35 @@
     "id": "early-church-figures",
     "name": "Other early followers of Jesus",
     "tradition": "catholicism"
+  },
+  {
+    "id": "china-philosophers",
+    "name": "Philosophers of early China",
+    "tradition": "china"
+  },
+  {
+    "id": "china-rulers",
+    "name": "Emperors and envoys",
+    "tradition": "china"
+  },
+  {
+    "id": "china-daoists",
+    "name": "Daoist masters",
+    "tradition": "china"
+  },
+  {
+    "id": "china-buddhists",
+    "name": "Buddhist monks and pilgrims",
+    "tradition": "china"
+  },
+  {
+    "id": "china-later-confucians",
+    "name": "Later Confucians",
+    "tradition": "china"
+  },
+  {
+    "id": "china-other-faiths",
+    "name": "Christians in China",
+    "tradition": "china"
   }
 ]
