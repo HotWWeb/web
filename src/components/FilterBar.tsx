@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
-import { isFiltering, NO_FILTERS, type Filters } from "@/timeline/filter";
+import { isFiltering, isTold, NO_FILTERS, type Filters } from "@/timeline/filter";
 import type { Era, Named } from "@/timeline/types";
+import { ReligionFilter } from "./ReligionFilter";
 import styles from "./TimelineExplorer.module.css";
 
 interface Props {
@@ -23,9 +24,10 @@ export function FilterBar({ filters, traditions, eras, regions, onChange, childr
         value={filters.query}
         onChange={(event) => onChange({ ...filters, query: event.target.value })}
       />
+      <ReligionFilter traditions={traditions} chosen={filters.traditions} onChange={(chosen) => onChange({ ...filters, traditions: chosen })} />
       <select id="era-filter" aria-label="Era" value={filters.era} onChange={(event) => onChange({ ...filters, era: event.target.value })}>
         <option value="">All eras</option>
-        {traditions.map((tradition) => (
+        {traditions.filter(({ id }) => isTold([id], filters.traditions)).map((tradition) => (
           <optgroup key={tradition.id} label={tradition.name}>
             {eras.filter((era) => era.tradition === tradition.id).map((era) => <option key={era.id} value={era.id}>{era.name}</option>)}
           </optgroup>
