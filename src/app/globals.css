@@ -13,6 +13,10 @@
   --tone: light-dark(#6b3fa8, #b794f0);
 }
 
+[data-tradition="judaism"] {
+  --tone: light-dark(#1d5c9e, #7db4ee);
+}
+
 [data-tradition="catholicism"] {
   --tone: light-dark(#a3153c, #f07f98);
 }

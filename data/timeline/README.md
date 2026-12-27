@@ -76,6 +76,8 @@ Points added for Catholicism after AD 100 come from Wikidata, rounded. `great-mo
 
 The points for Islam are taken from [Wikidata](https://www.wikidata.org/) (CC0), or from Wikipedia or GeoNames coordinates where Wikidata had none, and rounded. A town is often marked by its main mosque, shrine or monument.
 
+Most points added for Judaism are taken from Wikidata, rounded. `betar`, `usha`, `tudela` and `khmelnytskyi` come from Wikipedia. `tluste` has no reference behind it, and `gaza-border`, `sinai-peninsula` and `golan-heights` stand for wide areas.
+
 These points stand for wide areas or uncertain sites and have no reference behind them: `jericho-road`, `gaza-road`, `desert-of-sin`, `plains-of-moab`, `scythia`, `modein`, `sainte-baume`, `fenyin`, `mount-baizhang`, `chongyang-palace`, `lanling`, `java`, `hindu-kush-camp`, `hudaybiyya` and `sifawa`.
 
 To add a religion, add it to `traditions.json`, add its eras, regions and works, and create its events file. If it shares events with a religion already here, create its readings file too. Its people need a group in `people-groups.json` and a journeys file.

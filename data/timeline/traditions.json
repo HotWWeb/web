@@ -10,5 +10,9 @@
   {
     "id": "islam",
     "name": "Islam"
+  },
+  {
+    "id": "judaism",
+    "name": "Judaism"
   }
 ]

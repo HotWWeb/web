@@ -76,6 +76,46 @@
     {
       "event": "a-common-word",
       "era": "modern-church"
+    },
+    {
+      "event": "rhineland-massacres",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "york-massacre",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "paris-talmud-trial",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "barcelona-disputation",
+      "era": "age-of-crusades"
+    },
+    {
+      "event": "expulsion-from-spain",
+      "era": "late-medieval"
+    },
+    {
+      "event": "roman-ghetto",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "mortara-case",
+      "era": "revolutions"
+    },
+    {
+      "event": "holocaust",
+      "era": "modern-church"
+    },
+    {
+      "event": "nostra-aetate",
+      "era": "modern-church"
+    },
+    {
+      "event": "pope-visits-synagogue",
+      "era": "modern-church"
     }
   ],
   "people": [

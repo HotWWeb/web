@@ -1,0 +1,1073 @@
+{
+  "works": {
+    "bible": "hebrew-bible"
+  },
+  "events": [
+    {
+      "event": "creation",
+      "era": "judaism-beginnings",
+      "note": "The Jewish calendar counts its years from Creation, which it places in 3761 BC. The count goes back to the early rabbinic work Seder Olam Rabbah."
+    },
+    {
+      "event": "adam-and-eve",
+      "era": "judaism-beginnings"
+    },
+    {
+      "event": "the-fall",
+      "era": "judaism-beginnings",
+      "title": "Adam and Eve leave Eden",
+      "summary": "Adam and Eve eat the forbidden fruit and are sent out of Eden to work the land. Most Jewish teaching does not hold that their sin passes to their descendants."
+    },
+    {
+      "event": "cain-and-abel",
+      "era": "judaism-beginnings"
+    },
+    {
+      "event": "the-flood",
+      "era": "judaism-beginnings",
+      "note": "No agreed date. The traditional Jewish count puts it 1,656 years after Creation, in about 2105 BC."
+    },
+    {
+      "event": "covenant-with-noah",
+      "era": "judaism-beginnings",
+      "summary": "God promises never again to destroy the earth by flood, with the rainbow as the sign. The rabbis find here seven laws for all humanity.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Genesis 9:1–17"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Sanhedrin 56a–b"
+        }
+      ]
+    },
+    {
+      "event": "tower-of-babel",
+      "era": "judaism-beginnings"
+    },
+    {
+      "event": "job",
+      "era": "judaism-beginnings",
+      "note": "The book gives no date, and the rabbis of the Talmud disagree about when Job lived. One says that he never existed and that his story is a parable.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Job 1:1–2:13"
+        },
+        {
+          "work": "bible",
+          "ref": "Job 42:1–17"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Bava Batra 15a–b"
+        }
+      ]
+    },
+    {
+      "event": "call-of-abraham",
+      "era": "judaism-patriarchs",
+      "note": "The traditional Jewish count puts Abraham's birth 1,948 years after Creation, in about 1813 BC."
+    },
+    {
+      "event": "melchizedek",
+      "era": "judaism-patriarchs",
+      "summary": "The priest-king of Salem brings out bread and wine and blesses Abram. The rabbis identify him with Shem, the son of Noah.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Genesis 14:17–20"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Nedarim 32b"
+        }
+      ]
+    },
+    {
+      "event": "covenant-with-abraham",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "hagar-and-ishmael",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "sodom-and-gomorrah",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "birth-of-isaac",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "sacrifice-of-isaac",
+      "era": "judaism-patriarchs",
+      "title": "The binding of Isaac",
+      "summary": "Abraham is ready to offer Isaac, but God stops him and provides a ram instead. Jews read this story, the Akedah, at Rosh Hashanah."
+    },
+    {
+      "event": "isaac-and-rebekah",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "jacob-and-esau",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "jacobs-ladder",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "jacob-in-haran",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "jacob-named-israel",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "joseph-sold",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "joseph-governor",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "jacob-family-to-egypt",
+      "era": "judaism-patriarchs"
+    },
+    {
+      "event": "slavery-in-egypt",
+      "era": "judaism-exodus",
+      "note": "The start is only a rough marker. Exodus 12:40 speaks of 430 years, but rabbinic tradition counts 210 years in Egypt itself.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Exodus 1:1–22"
+        },
+        {
+          "work": "seder-olam",
+          "ref": "chapter 3"
+        }
+      ]
+    },
+    {
+      "event": "birth-of-moses",
+      "era": "judaism-exodus",
+      "note": "Worked out from Exodus 7:7, which makes Moses 80 when he confronts Pharaoh. The traditional Jewish count gives about 1393 BC."
+    },
+    {
+      "event": "burning-bush",
+      "era": "judaism-exodus"
+    },
+    {
+      "event": "ten-plagues",
+      "era": "judaism-exodus"
+    },
+    {
+      "event": "first-passover",
+      "era": "judaism-exodus",
+      "summary": "Israelite families eat the Passover lamb and mark their doors with its blood, so that death passes over them. The festival of Passover recalls it every year."
+    },
+    {
+      "event": "exodus-and-red-sea",
+      "era": "judaism-exodus",
+      "note": "Many scholars who accept a historical exodus favour the 13th century BC. The traditional Jewish count puts it 2,448 years after Creation, in about 1313 BC, and reading 1 Kings 6:1 literally gives about 1446 BC. No Egyptian record of it is known."
+    },
+    {
+      "event": "manna-in-the-desert",
+      "era": "judaism-exodus",
+      "title": "Manna in the wilderness",
+      "summary": "God feeds the people with manna and quail. A double portion comes on the sixth day, so that they can rest on the Sabbath."
+    },
+    {
+      "event": "ten-commandments",
+      "era": "judaism-exodus",
+      "title": "The Torah is given at Sinai",
+      "summary": "God gives Moses the Torah, and Israel enters into a covenant with God. The festival of Shavuot celebrates it.",
+      "note": "Rabbinic tradition holds that Moses received an oral Torah at Sinai together with the written one.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Exodus 19:1–20:21"
+        },
+        {
+          "work": "bible",
+          "ref": "Exodus 24:1–18"
+        },
+        {
+          "work": "mishnah",
+          "ref": "Avot 1:1"
+        }
+      ]
+    },
+    {
+      "event": "golden-calf",
+      "era": "judaism-exodus"
+    },
+    {
+      "event": "tabernacle",
+      "era": "judaism-exodus"
+    },
+    {
+      "event": "aaronic-priesthood",
+      "era": "judaism-exodus"
+    },
+    {
+      "event": "twelve-scouts",
+      "era": "judaism-exodus"
+    },
+    {
+      "event": "wilderness-years",
+      "era": "judaism-exodus"
+    },
+    {
+      "event": "bronze-serpent",
+      "era": "judaism-exodus",
+      "summary": "Those bitten by serpents live when they look at a bronze serpent. Centuries later King Hezekiah destroys it, because people have begun to worship it.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Numbers 21:4–9"
+        },
+        {
+          "work": "bible",
+          "ref": "2 Kings 18:4"
+        }
+      ]
+    },
+    {
+      "event": "balaam",
+      "era": "judaism-exodus",
+      "summary": "Hired to curse Israel, Balaam blesses it instead. His words of praise for Israel's tents open the morning service in many synagogues."
+    },
+    {
+      "event": "death-of-moses",
+      "era": "judaism-exodus",
+      "summary": "Moses sees the promised land from Mount Nebo and dies there. Joshua succeeds him. Jews remember him as Moshe Rabbenu, Moses our teacher."
+    },
+    {
+      "event": "crossing-the-jordan",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "fall-of-jericho",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "settlement-of-canaan",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "covenant-at-shechem",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "time-of-the-judges",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "deborah",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "gideon",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "ruth",
+      "era": "judaism-judges",
+      "summary": "Ruth, a Moabite widow, stays loyal to her mother-in-law Naomi and marries Boaz. She becomes King David's great-grandmother, and her book is read at Shavuot."
+    },
+    {
+      "event": "jephthah",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "samson",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "call-of-samuel",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "ark-captured",
+      "era": "judaism-judges"
+    },
+    {
+      "event": "reign-of-saul",
+      "era": "judaism-united-kingdom"
+    },
+    {
+      "event": "david-anointed",
+      "era": "judaism-united-kingdom"
+    },
+    {
+      "event": "david-and-goliath",
+      "era": "judaism-united-kingdom"
+    },
+    {
+      "event": "death-of-saul",
+      "era": "judaism-united-kingdom"
+    },
+    {
+      "event": "reign-of-david",
+      "era": "judaism-united-kingdom"
+    },
+    {
+      "event": "jerusalem-captured",
+      "era": "judaism-united-kingdom"
+    },
+    {
+      "event": "covenant-with-david",
+      "era": "judaism-united-kingdom",
+      "summary": "Through the prophet Nathan, God promises that David's throne will last for ever. Jewish hope for a Messiah from David's family grows from this promise."
+    },
+    {
+      "event": "david-and-bathsheba",
+      "era": "judaism-united-kingdom"
+    },
+    {
+      "event": "absaloms-revolt",
+      "era": "judaism-united-kingdom"
+    },
+    {
+      "event": "reign-of-solomon",
+      "era": "judaism-united-kingdom"
+    },
+    {
+      "event": "first-temple",
+      "era": "judaism-united-kingdom",
+      "note": "The Talmud counts 410 years for the First Temple, which gives a later date than most historians accept.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "1 Kings 6:1–38"
+        },
+        {
+          "work": "bible",
+          "ref": "1 Kings 8:1–66"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Yoma 9a"
+        }
+      ]
+    },
+    {
+      "event": "queen-of-sheba",
+      "era": "judaism-united-kingdom"
+    },
+    {
+      "event": "kingdom-divides",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "kingdom-of-israel",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "kingdom-of-judah",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "jeroboams-golden-calves",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "shishak-invades",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "reign-of-asa",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "omri-founds-samaria",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "reign-of-ahab",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "elijah-at-carmel",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "elijah-at-horeb",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "elijah-taken-up",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "ministry-of-elisha",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "jehus-revolt",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "athaliah-and-joash",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "jonah",
+      "era": "judaism-two-kingdoms",
+      "note": "The date comes from the prophet Jonah in 2 Kings 14:25. Many scholars read the book as a parable written later. It is read in synagogues on the afternoon of Yom Kippur."
+    },
+    {
+      "event": "amos",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "hosea",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "call-of-isaiah",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "immanuel-prophecy",
+      "era": "judaism-two-kingdoms",
+      "title": "Isaiah's sign for King Ahaz",
+      "summary": "With Judah under attack, Isaiah tells King Ahaz that a young woman will have a son named Immanuel, a sign that the danger will pass.",
+      "note": "Medieval commentators such as Rashi understood the child as one born in Isaiah's own time.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Isaiah 7:1–17"
+        },
+        {
+          "work": "rashi-commentary",
+          "ref": "on Isaiah 7:14"
+        }
+      ]
+    },
+    {
+      "event": "micah",
+      "era": "judaism-two-kingdoms",
+      "title": "Micah calls for justice",
+      "summary": "Micah asks Judah for justice, kindness and a humble walk with God, and foretells a ruler from Bethlehem, David's town.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Micah 5:1–4"
+        },
+        {
+          "work": "bible",
+          "ref": "Micah 6:6–8"
+        }
+      ]
+    },
+    {
+      "event": "fall-of-samaria",
+      "era": "judaism-two-kingdoms",
+      "summary": "Samaria falls after a three-year siege, and many Israelites are deported. They are remembered as the ten lost tribes.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "2 Kings 17:1–41"
+        },
+        {
+          "work": "mishnah",
+          "ref": "Sanhedrin 10:3"
+        }
+      ]
+    },
+    {
+      "event": "reign-of-hezekiah",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "sennacheribs-siege",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "reign-of-manasseh",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "reign-of-josiah",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "call-of-jeremiah",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "book-of-the-law-found",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "fall-of-nineveh",
+      "era": "judaism-two-kingdoms"
+    },
+    {
+      "event": "new-covenant-prophecy",
+      "era": "judaism-two-kingdoms",
+      "summary": "Jeremiah foretells a new covenant between God and the people of Israel and Judah, with the Torah written on their hearts.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Jeremiah 31:31–34"
+        }
+      ]
+    },
+    {
+      "event": "first-deportation",
+      "era": "judaism-exile"
+    },
+    {
+      "event": "call-of-ezekiel",
+      "era": "judaism-exile"
+    },
+    {
+      "event": "fall-of-jerusalem",
+      "era": "judaism-exile",
+      "summary": "After a long siege Babylon burns the city and Solomon's Temple. The fast of Tisha B'Av mourns the loss.",
+      "note": "Historians are divided between 587 and 586 BC. The traditional Jewish count gives a date more than 160 years later, because it allows far fewer years for Persian rule.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "2 Kings 25:1–21"
+        },
+        {
+          "work": "bible",
+          "ref": "Jeremiah 52:1–30"
+        },
+        {
+          "work": "mishnah",
+          "ref": "Ta'anit 4:6"
+        }
+      ]
+    },
+    {
+      "event": "babylonian-exile",
+      "era": "judaism-exile"
+    },
+    {
+      "event": "gedaliah-murdered",
+      "era": "judaism-exile",
+      "summary": "The governor left in Judah is assassinated, and many survivors flee to Egypt. The Fast of Gedaliah, just after Rosh Hashanah, recalls it.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "2 Kings 25:22–26"
+        },
+        {
+          "work": "bible",
+          "ref": "Jeremiah 40:7–41:18"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Rosh Hashanah 18b"
+        }
+      ]
+    },
+    {
+      "event": "lamentations",
+      "era": "judaism-exile",
+      "summary": "Poems of grief mourn the ruined city and still hope in God's mercy. They are read in synagogues on Tisha B'Av."
+    },
+    {
+      "event": "valley-of-dry-bones",
+      "era": "judaism-exile"
+    },
+    {
+      "event": "fiery-furnace",
+      "era": "judaism-exile",
+      "title": "Three young men in the furnace",
+      "summary": "Hananiah, Mishael and Azariah refuse to worship a golden statue and are kept safe in the fire.",
+      "note": "This is the setting of the story. Most scholars date the Book of Daniel to about 165 BC. Jewish Bibles place it among the Writings, not the Prophets.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Daniel 3:1–30"
+        }
+      ]
+    },
+    {
+      "event": "jehoiachin-released",
+      "era": "judaism-exile"
+    },
+    {
+      "event": "belshazzars-feast",
+      "era": "judaism-exile"
+    },
+    {
+      "event": "daniel-lions-den",
+      "era": "judaism-exile"
+    },
+    {
+      "event": "edict-of-cyrus",
+      "era": "judaism-return",
+      "summary": "The Persian king Cyrus allows the Jews to return and rebuild the Temple. Most Jewish Bibles end with his words.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Ezra 1:1–11"
+        },
+        {
+          "work": "bible",
+          "ref": "2 Chronicles 36:22–23"
+        }
+      ]
+    },
+    {
+      "event": "first-return",
+      "era": "judaism-return"
+    },
+    {
+      "event": "haggai-and-zechariah",
+      "era": "judaism-return"
+    },
+    {
+      "event": "second-temple",
+      "era": "judaism-return"
+    },
+    {
+      "event": "esther",
+      "era": "judaism-return"
+    },
+    {
+      "event": "ezra-returns",
+      "era": "judaism-return",
+      "summary": "The priest and scribe Ezra leads another group home and teaches the Torah. The Talmud says that he was worthy to have received it, had Moses not come first.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Ezra 7:1–8:36"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Sanhedrin 21b"
+        }
+      ]
+    },
+    {
+      "event": "nehemiah-rebuilds-walls",
+      "era": "judaism-return"
+    },
+    {
+      "event": "reading-of-the-law",
+      "era": "judaism-return",
+      "title": "Ezra reads the Torah to the people",
+      "summary": "Ezra reads the Torah aloud in public while others explain it. The people weep, then celebrate the festival of Sukkot."
+    },
+    {
+      "event": "malachi",
+      "era": "judaism-return",
+      "title": "Malachi, last of the prophets",
+      "summary": "Malachi foretells the return of Elijah before the day of the Lord. Rabbinic tradition holds that prophecy ended with him, Haggai and Zechariah.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Malachi 3:1–24"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Yoma 9b"
+        }
+      ]
+    },
+    {
+      "event": "alexander-the-great",
+      "era": "judaism-hasmoneans",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "1:1–9"
+        },
+        {
+          "work": "antiquities",
+          "ref": "11.8"
+        }
+      ]
+    },
+    {
+      "event": "septuagint",
+      "era": "judaism-hasmoneans",
+      "title": "The Torah translated into Greek",
+      "summary": "Jewish scholars in Alexandria translate the Torah for Greek-speaking Jews. The translation is known as the Septuagint.",
+      "sources": [
+        {
+          "work": "letter-of-aristeas",
+          "ref": "whole work"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Megillah 9a–b"
+        }
+      ]
+    },
+    {
+      "event": "seleucids-take-judea",
+      "era": "judaism-hasmoneans"
+    },
+    {
+      "event": "book-of-sirach",
+      "era": "judaism-hasmoneans",
+      "title": "Ben Sira collects his wisdom",
+      "summary": "A Jerusalem teacher gathers his wisdom sayings. The rabbis quote him, but his book is not part of the Hebrew Bible.",
+      "note": "Parts of the Hebrew text were found in the Cairo Geniza and at Masada.",
+      "sources": [
+        {
+          "work": "ben-sira",
+          "ref": "50:27–29"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Sanhedrin 100b"
+        }
+      ]
+    },
+    {
+      "event": "antiochus-iv",
+      "era": "judaism-hasmoneans",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "1:10–15"
+        },
+        {
+          "work": "first-maccabees",
+          "ref": "6:1–17"
+        }
+      ]
+    },
+    {
+      "event": "temple-desecrated",
+      "era": "judaism-hasmoneans",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "1:41–64"
+        },
+        {
+          "work": "second-maccabees",
+          "ref": "6:1–11"
+        }
+      ]
+    },
+    {
+      "event": "maccabean-martyrs",
+      "era": "judaism-hasmoneans",
+      "title": "Eleazar, and the mother and her seven sons",
+      "summary": "Eleazar, seven brothers and their mother die rather than break the Torah. Later Jewish tradition calls the mother Hannah.",
+      "note": "The Talmud tells a similar story, set in Roman times.",
+      "sources": [
+        {
+          "work": "second-maccabees",
+          "ref": "6:18–7:42"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Gittin 57b"
+        }
+      ]
+    },
+    {
+      "event": "maccabean-revolt",
+      "era": "judaism-hasmoneans",
+      "note": "The books of Maccabees are Jewish histories, but they are not part of the Hebrew Bible.",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "2:1–70"
+        }
+      ]
+    },
+    {
+      "event": "judas-maccabeus",
+      "era": "judaism-hasmoneans",
+      "title": "Judah the Maccabee leads the revolt",
+      "summary": "Judah wins a series of victories against larger Seleucid armies before falling in battle.",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "3:1–4:35"
+        },
+        {
+          "work": "first-maccabees",
+          "ref": "9:1–22"
+        }
+      ]
+    },
+    {
+      "event": "temple-rededicated",
+      "era": "judaism-hasmoneans",
+      "summary": "Judah the Maccabee purifies the Temple and restores its worship. The festival of Hanukkah recalls it.",
+      "note": "The story of one day's oil burning for eight days comes from the Talmud, not the books of Maccabees.",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "4:36–61"
+        },
+        {
+          "work": "second-maccabees",
+          "ref": "10:1–8"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Shabbat 21b"
+        }
+      ]
+    },
+    {
+      "event": "jonathan-high-priest",
+      "era": "judaism-hasmoneans",
+      "summary": "Judah's brother Jonathan, now leader, is appointed high priest.",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "10:1–21"
+        }
+      ]
+    },
+    {
+      "event": "simon-independence",
+      "era": "judaism-hasmoneans",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "13:31–53"
+        },
+        {
+          "work": "first-maccabees",
+          "ref": "14:25–49"
+        }
+      ]
+    },
+    {
+      "event": "death-of-simon",
+      "era": "judaism-hasmoneans",
+      "summary": "Simon is killed by his son-in-law, and his son John Hyrcanus takes over as ruler and high priest.",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "16:11–24"
+        }
+      ]
+    },
+    {
+      "event": "pompey-takes-jerusalem",
+      "era": "judaism-rome"
+    },
+    {
+      "event": "reign-of-herod",
+      "era": "judaism-rome",
+      "summary": "Rome's client king rules Judea. He builds on a grand scale, and has rivals and members of his own family killed.",
+      "sources": [
+        {
+          "work": "antiquities",
+          "ref": "14.16–17.8"
+        }
+      ]
+    },
+    {
+      "event": "herod-rebuilds-temple",
+      "era": "judaism-rome",
+      "summary": "Herod greatly enlarges the Second Temple. The Western Wall in Jerusalem is part of the platform that he built around it.",
+      "sources": [
+        {
+          "work": "antiquities",
+          "ref": "15.11"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Bava Batra 4a"
+        }
+      ]
+    },
+    {
+      "event": "destruction-of-second-temple",
+      "era": "judaism-rome",
+      "summary": "Roman forces under Titus burn the Temple during the Jewish revolt, and the sacrifices end. The fast of Tisha B'Av mourns it together with the First Temple.",
+      "note": "Josephus, who was there, describes the siege. The Talmud tells its own stories about it.",
+      "sources": [
+        {
+          "work": "jewish-war",
+          "ref": "6.4"
+        },
+        {
+          "work": "babylonian-talmud",
+          "ref": "Gittin 55b–57a"
+        }
+      ]
+    },
+    {
+      "event": "persians-take-jerusalem-614",
+      "era": "judaism-rabbis",
+      "title": "Persia takes Jerusalem with Jewish help",
+      "summary": "Persia captures Jerusalem from the Christian empire with the support of Jewish fighters. Byzantium is back by 630, and many Jews are then killed or driven out.",
+      "note": "Christian accounts say that Jews killed many captives. Historians dispute the numbers.",
+      "sources": [
+        {
+          "work": "strategos",
+          "ref": "The capture of Jerusalem"
+        },
+        {
+          "work": "sefer-zerubbabel",
+          "ref": "whole work"
+        }
+      ]
+    },
+    {
+      "event": "first-crusade-takes-jerusalem",
+      "era": "judaism-medieval",
+      "summary": "Crusaders storm the city and massacre many of its Jews and Muslims. Letters from the Cairo Geniza tell how Jews in Egypt raised money to ransom captives and holy books."
+    },
+    {
+      "event": "bernard-preaches-second-crusade",
+      "era": "judaism-medieval",
+      "title": "Bernard halts attacks during the Second Crusade",
+      "summary": "As a new crusade is preached, a monk named Radulph rouses attacks on Jews in the Rhineland. Bernard of Clairvaux comes to stop him, and Ephraim of Bonn records it with thanks."
+    },
+    {
+      "event": "fourth-lateran-council",
+      "era": "judaism-medieval",
+      "title": "The Church orders Jews to wear distinctive dress",
+      "summary": "The Fourth Lateran Council says that Jews and Muslims in Christian lands must dress differently, and bars Jews from public office. Badges and hats follow in many countries.",
+      "sources": [
+        {
+          "work": "councils",
+          "ref": "Lateran IV, constitutions 67–70"
+        }
+      ]
+    },
+    {
+      "event": "spanish-inquisition",
+      "era": "judaism-medieval",
+      "summary": "Ferdinand and Isabella gain the pope's leave to name inquisitors. They mainly pursue conversos, Jews who had become Christians, accused of keeping their old faith in secret."
+    },
+    {
+      "event": "day-of-pardon",
+      "era": "judaism-today",
+      "title": "John Paul II prays at the Western Wall",
+      "summary": "The pope asks God's pardon for wrongs done to Jews by Christians. Two weeks later he visits Jerusalem and leaves a prayer of apology in the Western Wall."
+    },
+    {
+      "event": "constitution-of-medina",
+      "era": "judaism-rabbis",
+      "title": "Jewish clans join the Constitution of Medina"
+    },
+    {
+      "event": "battle-of-the-trench",
+      "era": "judaism-rabbis",
+      "title": "The end of the Qurayza at Medina",
+      "summary": "After a siege of Medina, the Jewish clan of Qurayza is accused of helping the enemy. Its men are killed, and its women and children enslaved. Two other Jewish clans had already been driven out."
+    },
+    {
+      "event": "battle-of-khaybar",
+      "era": "judaism-rabbis",
+      "summary": "Muhammad takes the oasis of Khaybar from its Jewish clans. They may stay on their land in return for half the harvest, until the caliph Umar later sends most of them away."
+    },
+    {
+      "event": "muslim-conquest-of-jerusalem",
+      "era": "judaism-rabbis",
+      "title": "Muslim rule lets Jews back into Jerusalem",
+      "summary": "The city surrenders to the caliph Umar. Under Muslim rule Jews may live in Jerusalem again, after centuries of Roman and Byzantine bans.",
+      "note": "Letters in the Cairo Geniza say that Umar let seventy Jewish families settle, but they were written long after. Umar's written assurance to the Christians survives only in later versions.",
+      "sources": [
+        {
+          "work": "tabari",
+          "ref": "Year 15 AH"
+        },
+        {
+          "work": "cairo-geniza",
+          "ref": "Later account of the settling of seventy families"
+        }
+      ]
+    },
+    {
+      "event": "dome-of-the-rock",
+      "era": "judaism-geonim",
+      "summary": "The caliph Abd al-Malik builds a domed shrine on the Temple Mount, where the Temple had stood. The site is holy to both Jews and Muslims."
+    },
+    {
+      "event": "kaifeng-synagogue",
+      "era": "judaism-medieval",
+      "sequence": 21631
+    }
+  ],
+  "people": [
+    {
+      "person": "abraham",
+      "group": "judaism-patriarchs-and-exodus",
+      "summary": "Called by God to leave his homeland for Canaan, and honoured as the first father of the Jewish people."
+    },
+    {
+      "person": "jacob",
+      "group": "judaism-patriarchs-and-exodus"
+    },
+    {
+      "person": "joseph-son-of-jacob",
+      "group": "judaism-patriarchs-and-exodus"
+    },
+    {
+      "person": "moses",
+      "group": "judaism-patriarchs-and-exodus",
+      "summary": "Led Israel out of Egypt and received the Torah at Mount Sinai. Known as Moshe Rabbenu, Moses our teacher."
+    },
+    {
+      "person": "joshua",
+      "group": "judaism-patriarchs-and-exodus"
+    },
+    {
+      "person": "ruth",
+      "group": "judaism-judges-kings-and-prophets"
+    },
+    {
+      "person": "david",
+      "group": "judaism-judges-kings-and-prophets"
+    },
+    {
+      "person": "elijah",
+      "group": "judaism-judges-kings-and-prophets"
+    },
+    {
+      "person": "elisha",
+      "group": "judaism-judges-kings-and-prophets"
+    },
+    {
+      "person": "jonah",
+      "group": "judaism-judges-kings-and-prophets"
+    },
+    {
+      "person": "jeremiah",
+      "group": "judaism-exile-and-return"
+    },
+    {
+      "person": "ezekiel",
+      "group": "judaism-exile-and-return"
+    },
+    {
+      "person": "daniel",
+      "group": "judaism-exile-and-return"
+    },
+    {
+      "person": "ezra",
+      "group": "judaism-exile-and-return",
+      "summary": "Priest and scribe who led a group home from Babylon and taught the Torah."
+    },
+    {
+      "person": "nehemiah",
+      "group": "judaism-exile-and-return"
+    }
+  ],
+  "journeys": [
+    {
+      "journey": "jonah-goes-to-nineveh",
+      "note": "Tarshish was probably far to the west, perhaps in Spain, but Jonah never arrived. The text does not say where he came ashore. Many scholars read the book as a parable."
+    }
+  ]
+}

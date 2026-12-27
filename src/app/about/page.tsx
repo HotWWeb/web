@@ -34,13 +34,13 @@ const PLACE_CREDITS: Credit[] = [
     name: "Wikipedia",
     url: "https://en.wikipedia.org/",
     licence: CC_BY_SA,
-    use: "Some map points come from its articles, rounded. It was also used to research later traditions about the journeys, and to check key dates in the history of China. None of its text is copied.",
+    use: "Some map points come from its articles, rounded. It was also used to research later traditions about the journeys, and to check key dates in the history of China and of the Jewish people. None of its text is copied.",
   },
   {
     name: "Wikidata",
     url: "https://www.wikidata.org/",
     licence: <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>,
-    use: "Many map points in China come from this data, rounded, and most others there were compared with it.",
+    use: "Many map points in China, and most of those added for Judaism, come from this data, rounded, and most others in China were compared with it.",
   },
   {
     name: "GeoNames",
@@ -68,6 +68,17 @@ const TEXT_CREDITS: Credit[] = [
     url: "https://github.com/openbibleinfo/Bible-Passage-Reference-Parser",
     licence: "MIT licence",
     use: "Used to check that the Bible references for the events exist.",
+  },
+  {
+    name: "Open Scriptures Hebrew Bible",
+    url: "https://github.com/openscriptures/morphhb",
+    licence: CC_BY,
+    use: "Used to check that the Hebrew Bible references for Judaism exist in Jewish chapter and verse numbering. It is not quoted.",
+  },
+  {
+    name: "Sefaria",
+    url: "https://www.sefaria.org/",
+    use: "Its English Talmud was used to check the Talmud references for Judaism. It is not quoted.",
   },
 ];
 
@@ -137,7 +148,10 @@ export default function About() {
           <h3>Places and journeys</h3>
           <Credits items={PLACE_CREDITS} />
           <h3>Bible references</h3>
-          <p>References follow the numbering of the New American Bible, Revised Edition. Its text is not quoted.</p>
+          <p>
+            References follow the numbering of the New American Bible, Revised Edition. Under Judaism they follow Jewish
+            editions of the Hebrew Bible. Neither text is quoted.
+          </p>
           <Credits items={TEXT_CREDITS} />
           <h3>Chinese history</h3>
           <Credits items={HISTORY_CREDITS} />

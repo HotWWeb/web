@@ -1,0 +1,1996 @@
+[
+  {
+    "id": "hillel-to-jerusalem",
+    "title": "From Babylonia to Jerusalem",
+    "summary": "Hillel leaves Babylonia as a poor man to study in Jerusalem and becomes a leader of the sages.",
+    "people": [
+      "hillel"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -70,
+      "end": -30
+    },
+    "sequence": 5010,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "babylon",
+        "certainty": "approximate",
+        "summary": "He comes from the Jewish community of Babylonia.",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Pesachim 66a"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He nearly freezes on a study-house roof, listening because he cannot pay to enter.",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Yoma 35b"
+          }
+        ]
+      }
+    ],
+    "event": "hillel-and-shammai",
+    "note": "The stories were written down centuries after Hillel lived."
+  },
+  {
+    "id": "yohanan-to-yavne",
+    "title": "Out of besieged Jerusalem",
+    "summary": "Yohanan escapes the siege and rebuilds Jewish learning on the coast.",
+    "people": [
+      "yohanan-ben-zakkai"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 68,
+      "end": 80
+    },
+    "sequence": 5020,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "His students carry him out of the city in a coffin, and he meets the Roman general Vespasian.",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Gittin 56a–b"
+          }
+        ]
+      },
+      {
+        "place": "yavne",
+        "certainty": "known",
+        "summary": "He is allowed to teach there, and the sages gather round him.",
+        "event": "yavne",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Gittin 56b"
+          },
+          {
+            "work": "mishnah",
+            "ref": "Rosh Hashanah 4:1"
+          }
+        ]
+      },
+      {
+        "place": "beror-hayil",
+        "certainty": "approximate",
+        "summary": "In later years he has his own school in this village.",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Sanhedrin 32b"
+          }
+        ]
+      }
+    ],
+    "event": "yavne"
+  },
+  {
+    "id": "josephus-to-rome",
+    "title": "From rebel to Roman citizen",
+    "summary": "Josephus commands rebels in Galilee, is captured, and ends his days as a writer in Rome.",
+    "people": [
+      "josephus"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 66,
+      "end": 75
+    },
+    "sequence": 5030,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "The leaders of the revolt send him to command Galilee.",
+        "date": {
+          "precision": "exact",
+          "start": 66,
+          "end": 66
+        },
+        "sources": [
+          {
+            "work": "jewish-war",
+            "ref": "2.20"
+          }
+        ]
+      },
+      {
+        "place": "yodfat",
+        "certainty": "known",
+        "summary": "The town falls after a siege, and he surrenders to Vespasian.",
+        "date": {
+          "precision": "exact",
+          "start": 67,
+          "end": 67
+        },
+        "sources": [
+          {
+            "work": "jewish-war",
+            "ref": "3.7–3.8"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "summary": "He travels there with Vespasian, who is now emperor.",
+        "date": {
+          "precision": "exact",
+          "start": 69,
+          "end": 70
+        },
+        "sources": [
+          {
+            "work": "josephus-life",
+            "ref": "75"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He calls on the defenders to surrender and watches the city fall.",
+        "date": {
+          "precision": "exact",
+          "start": 70,
+          "end": 70
+        },
+        "event": "destruction-of-second-temple",
+        "sources": [
+          {
+            "work": "jewish-war",
+            "ref": "5.9"
+          },
+          {
+            "work": "josephus-life",
+            "ref": "75"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He sails with Titus, becomes a Roman citizen and writes his histories.",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 71,
+          "end": 75
+        },
+        "sources": [
+          {
+            "work": "josephus-life",
+            "ref": "76"
+          }
+        ]
+      }
+    ],
+    "event": "josephus-writes"
+  },
+  {
+    "id": "akiva-last-years",
+    "title": "Teacher and martyr",
+    "summary": "Akiva teaches at Bene Berak and dies at Roman hands.",
+    "people": [
+      "rabbi-akiva"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 90,
+      "end": 136
+    },
+    "sequence": 5040,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "bene-berak",
+        "certainty": "approximate",
+        "summary": "He leads a school there.",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Sanhedrin 32b"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He sails to Rome with other sages. On the way back he laughs at the ruins, sure that Jerusalem will be rebuilt.",
+        "by": "sea",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Makkot 24a"
+          }
+        ]
+      },
+      {
+        "place": "caesarea",
+        "certainty": "traditional",
+        "summary": "He is executed, reciting the Shema.",
+        "event": "death-of-akiva",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Berakhot 61b"
+          }
+        ]
+      }
+    ],
+    "event": "death-of-akiva",
+    "note": "The Talmud does not name the place of his death. Later tradition says Caesarea."
+  },
+  {
+    "id": "judah-the-prince-in-galilee",
+    "title": "Through the towns of Galilee",
+    "summary": "The seat of the sages moves with its leader.",
+    "people": [
+      "judah-the-prince"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 165,
+      "end": 220
+    },
+    "sequence": 5050,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "beit-shearim",
+        "certainty": "known",
+        "summary": "He makes his home and court there.",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Rosh Hashanah 31a–b"
+          }
+        ]
+      },
+      {
+        "place": "sepphoris",
+        "certainty": "known",
+        "summary": "He moves to the hill town for his health and spends his last seventeen years there.",
+        "event": "mishnah-compiled",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Ketubot 103b–104a"
+          },
+          {
+            "work": "jerusalem-talmud",
+            "ref": "Kilayim 9:3"
+          }
+        ]
+      },
+      {
+        "place": "beit-shearim",
+        "certainty": "known",
+        "summary": "He is buried there, in a cemetery that Jews from many lands come to use.",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Ketubot 103b"
+          }
+        ]
+      }
+    ],
+    "event": "mishnah-compiled"
+  },
+  {
+    "id": "rav-returns-to-babylonia",
+    "title": "Back to Babylonia",
+    "summary": "Rav goes home from Galilee and makes Sura a centre of learning.",
+    "people": [
+      "rav"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 219,
+      "end": 247
+    },
+    "sequence": 5060,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "sepphoris",
+        "certainty": "approximate",
+        "summary": "He studies with Judah the Prince.",
+        "sources": [
+          {
+            "work": "babylonian-talmud",
+            "ref": "Sanhedrin 5a–b"
+          }
+        ]
+      },
+      {
+        "place": "nehardea",
+        "certainty": "approximate",
+        "summary": "He first goes to this old centre, where Samuel teaches.",
+        "sources": [
+          {
+            "work": "sherira-letter",
+            "ref": "on Rav and Samuel"
+          }
+        ]
+      },
+      {
+        "place": "sura",
+        "certainty": "approximate",
+        "summary": "He founds his own academy.",
+        "event": "academy-of-sura",
+        "sources": [
+          {
+            "work": "sherira-letter",
+            "ref": "on Rav and Samuel"
+          }
+        ]
+      }
+    ],
+    "event": "academy-of-sura"
+  },
+  {
+    "id": "saadia-to-babylonia",
+    "title": "From Egypt to Babylonia",
+    "summary": "Saadia moves east, joins a dispute over the calendar and is called to lead the academy of Sura.",
+    "people": [
+      "saadia"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 905,
+      "end": 942
+    },
+    "sequence": 5070,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "fayyum",
+        "certainty": "approximate",
+        "summary": "He is born and educated in Egypt.",
+        "sources": [
+          {
+            "work": "sefer-ha-qabbalah",
+            "ref": "on the geonim"
+          }
+        ]
+      },
+      {
+        "place": "tiberias",
+        "certainty": "known",
+        "summary": "He studies there on his way east.",
+        "sources": [
+          {
+            "work": "al-masudi-tanbih",
+            "ref": "on Jewish translators"
+          }
+        ]
+      },
+      {
+        "place": "aleppo",
+        "certainty": "known",
+        "summary": "He learns of the dispute over the calendar while in the city.",
+        "date": {
+          "precision": "approximate",
+          "start": 921,
+          "end": 921
+        },
+        "sources": [
+          {
+            "work": "saadia-letters",
+            "ref": "letter on the calendar dispute"
+          }
+        ]
+      },
+      {
+        "place": "baghdad",
+        "certainty": "known",
+        "summary": "He joins the sages of Babylonia and takes their side.",
+        "date": {
+          "precision": "approximate",
+          "start": 922,
+          "end": 928
+        },
+        "sources": [
+          {
+            "work": "saadia-letters",
+            "ref": "letter on the calendar dispute"
+          }
+        ]
+      },
+      {
+        "place": "sura",
+        "certainty": "approximate",
+        "summary": "He is appointed gaon, head of the academy.",
+        "date": {
+          "precision": "approximate",
+          "start": 928,
+          "end": 942
+        },
+        "event": "saadia-gaon",
+        "sources": [
+          {
+            "work": "sherira-letter",
+            "ref": "on the geonim of Sura"
+          }
+        ]
+      }
+    ],
+    "event": "saadia-gaon"
+  },
+  {
+    "id": "rashi-studies",
+    "title": "Student in the Rhineland",
+    "summary": "Rashi studies with the great teachers of the Rhineland and goes home to teach.",
+    "people": [
+      "rashi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1055,
+      "end": 1105
+    },
+    "sequence": 5080,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "troyes",
+        "certainty": "known",
+        "summary": "He grows up there.",
+        "date": {
+          "precision": "approximate",
+          "start": 1055,
+          "end": 1060
+        },
+        "sources": [
+          {
+            "work": "rashi-responsa",
+            "ref": "collected letters"
+          }
+        ]
+      },
+      {
+        "place": "worms",
+        "certainty": "known",
+        "summary": "He studies in the academy of the town.",
+        "sources": [
+          {
+            "work": "rashi-responsa",
+            "ref": "collected letters"
+          }
+        ]
+      },
+      {
+        "place": "mainz",
+        "certainty": "known",
+        "summary": "He studies with the heirs of Rabbenu Gershom.",
+        "sources": [
+          {
+            "work": "rashi-responsa",
+            "ref": "collected letters"
+          }
+        ]
+      },
+      {
+        "place": "troyes",
+        "certainty": "known",
+        "summary": "He opens a school and writes his commentaries.",
+        "date": {
+          "precision": "approximate",
+          "start": 1065,
+          "end": 1105
+        },
+        "event": "rashi",
+        "sources": [
+          {
+            "work": "rashi-commentary",
+            "ref": "whole work"
+          }
+        ]
+      }
+    ],
+    "event": "rashi",
+    "note": "The order and dates of his studies are not certain."
+  },
+  {
+    "id": "halevi-to-the-east",
+    "title": "To the Land of Israel",
+    "summary": "In old age the poet sails east. Letters found in the Cairo Geniza trace most of the way.",
+    "people": [
+      "judah-halevi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1140,
+      "end": 1141
+    },
+    "sequence": 5090,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "cordoba",
+        "certainty": "approximate",
+        "summary": "He leaves his home in Spain.",
+        "sources": [
+          {
+            "work": "halevi-poems",
+            "ref": "poems of Zion"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "summary": "His ship lands in September, and he is welcomed as a celebrity.",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1140,
+          "end": 1140
+        },
+        "sources": [
+          {
+            "work": "cairo-geniza",
+            "ref": "letters about Halevi"
+          }
+        ]
+      },
+      {
+        "place": "fustat",
+        "certainty": "known",
+        "summary": "He spends the winter with friends in Cairo.",
+        "sources": [
+          {
+            "work": "cairo-geniza",
+            "ref": "letters about Halevi"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "summary": "He sails for the Holy Land in May.",
+        "date": {
+          "precision": "exact",
+          "start": 1141,
+          "end": 1141
+        },
+        "sources": [
+          {
+            "work": "cairo-geniza",
+            "ref": "letters about Halevi"
+          }
+        ]
+      }
+    ],
+    "event": "judah-halevi",
+    "note": "He died in the summer of 1141. Whether he reached Jerusalem is not known."
+  },
+  {
+    "id": "halevi-dies-at-jerusalem",
+    "title": "Death at the gates of Jerusalem",
+    "summary": "A later legend says that the poet reached the city and was killed there.",
+    "people": [
+      "judah-halevi"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1141,
+      "end": 1141
+    },
+    "sequence": 5100,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "A horseman tramples him as he recites his elegy for Zion.",
+        "sources": [
+          {
+            "work": "shalshelet-ha-kabbalah",
+            "ref": "on Judah Halevi"
+          }
+        ]
+      }
+    ],
+    "note": "First recorded in the sixteenth century."
+  },
+  {
+    "id": "maimonides-from-spain-to-egypt",
+    "title": "From Spain to Egypt",
+    "summary": "Maimonides' family flees Almohad rule and at last settles in Egypt.",
+    "people": [
+      "maimonides"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1148,
+      "end": 1204
+    },
+    "sequence": 5110,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "cordoba",
+        "certainty": "known",
+        "summary": "The family leaves after the Almohads take the city.",
+        "date": {
+          "precision": "approximate",
+          "start": 1148,
+          "end": 1148
+        },
+        "event": "almohad-persecution",
+        "sources": [
+          {
+            "work": "sefer-ha-qabbalah",
+            "ref": "on the Almohads"
+          }
+        ]
+      },
+      {
+        "place": "fez",
+        "certainty": "known",
+        "summary": "They live for some years in Morocco.",
+        "date": {
+          "precision": "approximate",
+          "start": 1159,
+          "end": 1165
+        },
+        "sources": [
+          {
+            "work": "epistle-on-martyrdom",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "summary": "They land at Acre after a stormy voyage.",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1165,
+          "end": 1165
+        },
+        "sources": [
+          {
+            "work": "maimonides-letters",
+            "ref": "note on the voyage of 1165"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He prays at the site of the Temple.",
+        "date": {
+          "precision": "approximate",
+          "start": 1165,
+          "end": 1165
+        },
+        "sources": [
+          {
+            "work": "maimonides-letters",
+            "ref": "note on the voyage of 1165"
+          }
+        ]
+      },
+      {
+        "place": "hebron",
+        "certainty": "known",
+        "summary": "He visits the tombs of the patriarchs.",
+        "date": {
+          "precision": "approximate",
+          "start": 1165,
+          "end": 1165
+        },
+        "sources": [
+          {
+            "work": "maimonides-letters",
+            "ref": "note on the voyage of 1165"
+          }
+        ]
+      },
+      {
+        "place": "fustat",
+        "certainty": "known",
+        "summary": "He becomes a leader of Egypt's Jews and a court doctor, and writes his great works.",
+        "date": {
+          "precision": "approximate",
+          "start": 1166,
+          "end": 1204
+        },
+        "event": "mishneh-torah",
+        "sources": [
+          {
+            "work": "maimonides-letters",
+            "ref": "letter to Samuel ibn Tibbon"
+          }
+        ]
+      }
+    ],
+    "event": "mishneh-torah",
+    "note": "His tomb is shown at Tiberias."
+  },
+  {
+    "id": "benjamin-to-the-east",
+    "title": "Across the Mediterranean world",
+    "summary": "Benjamin's own book describes some three hundred places. These are the main ones.",
+    "people": [
+      "benjamin-of-tudela"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1165,
+      "end": 1173
+    },
+    "sequence": 5120,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "tudela",
+        "certainty": "known",
+        "summary": "He sets out from his home town.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "opening"
+          }
+        ]
+      },
+      {
+        "place": "barcelona",
+        "certainty": "known",
+        "summary": "He passes through on the way to France.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "Barcelona"
+          }
+        ]
+      },
+      {
+        "place": "marseille",
+        "certainty": "known",
+        "summary": "He finds two communities of Jews.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "Marseilles"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "summary": "He describes the city's ruins and its respected Jews.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "Rome"
+          }
+        ]
+      },
+      {
+        "place": "thessalonica",
+        "certainty": "known",
+        "summary": "He counts about 500 Jews.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "Salonica"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "summary": "He marvels at the capital, where Jews must live across the water.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "Constantinople"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "summary": "He reaches the lands of the Crusaders.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "Antioch"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He finds a small group of Jewish dyers.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "Jerusalem"
+          }
+        ]
+      },
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "summary": "He admires the great mosque and a large community.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "Damascus"
+          }
+        ]
+      },
+      {
+        "place": "baghdad",
+        "certainty": "known",
+        "summary": "He describes the caliph and the head of the Jewish community.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "Baghdad"
+          }
+        ]
+      },
+      {
+        "place": "fustat",
+        "certainty": "known",
+        "summary": "He visits the synagogues of old Cairo.",
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "Cairo"
+          }
+        ]
+      },
+      {
+        "place": "tudela",
+        "certainty": "approximate",
+        "summary": "He returns to Spain.",
+        "date": {
+          "precision": "approximate",
+          "start": 1172,
+          "end": 1173
+        },
+        "sources": [
+          {
+            "work": "benjamin-itinerary",
+            "ref": "prologue"
+          }
+        ]
+      }
+    ],
+    "event": "benjamin-of-tudela",
+    "note": "The dates are disputed. Some places he describes, such as those beyond Baghdad, he may only have heard about."
+  },
+  {
+    "id": "nahmanides-to-jerusalem",
+    "title": "From Girona to Jerusalem",
+    "summary": "After the disputation of Barcelona, Nahmanides leaves Spain.",
+    "people": [
+      "nahmanides"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1263,
+      "end": 1270
+    },
+    "sequence": 5130,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "girona",
+        "certainty": "known",
+        "summary": "He is the city's leading rabbi.",
+        "date": {
+          "precision": "exact",
+          "start": 1263,
+          "end": 1263
+        },
+        "sources": [
+          {
+            "work": "nahmanides-disputation",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "barcelona",
+        "certainty": "known",
+        "summary": "He debates before the king.",
+        "date": {
+          "precision": "exact",
+          "start": 1263,
+          "end": 1263
+        },
+        "event": "barcelona-disputation",
+        "sources": [
+          {
+            "work": "nahmanides-disputation",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He finds the city in ruins and sets up a synagogue.",
+        "date": {
+          "precision": "exact",
+          "start": 1267,
+          "end": 1267
+        },
+        "event": "nahmanides-in-jerusalem",
+        "sources": [
+          {
+            "work": "nahmanides-letter",
+            "ref": "letter to his son"
+          }
+        ]
+      },
+      {
+        "place": "ptolemais",
+        "certainty": "known",
+        "summary": "He teaches in Acre and finishes his commentary on the Torah.",
+        "date": {
+          "precision": "exact",
+          "start": 1268,
+          "end": 1270
+        },
+        "sources": [
+          {
+            "work": "nahmanides-torah",
+            "ref": "closing additions"
+          }
+        ]
+      }
+    ],
+    "event": "nahmanides-in-jerusalem"
+  },
+  {
+    "id": "abravanel-in-exile",
+    "title": "Exile after exile",
+    "summary": "Abravanel serves kings in Portugal, Spain and Naples, and loses his home each time.",
+    "people": [
+      "isaac-abravanel"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1483,
+      "end": 1508
+    },
+    "sequence": 5140,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "lisbon",
+        "certainty": "known",
+        "summary": "He flees when the king accuses him of joining a plot.",
+        "date": {
+          "precision": "exact",
+          "start": 1483,
+          "end": 1483
+        },
+        "sources": [
+          {
+            "work": "abravanel-commentaries",
+            "ref": "introduction to Joshua"
+          }
+        ]
+      },
+      {
+        "place": "toledo",
+        "certainty": "approximate",
+        "summary": "He works for Ferdinand and Isabella, and tries in vain to stop the expulsion.",
+        "date": {
+          "precision": "exact",
+          "start": 1484,
+          "end": 1492
+        },
+        "event": "expulsion-from-spain",
+        "sources": [
+          {
+            "work": "abravanel-commentaries",
+            "ref": "introduction to Kings"
+          }
+        ]
+      },
+      {
+        "place": "naples",
+        "certainty": "known",
+        "summary": "He finds refuge at the royal court.",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1492,
+          "end": 1494
+        },
+        "sources": [
+          {
+            "work": "abravanel-commentaries",
+            "ref": "introduction to Kings"
+          }
+        ]
+      },
+      {
+        "place": "corfu",
+        "certainty": "known",
+        "summary": "A French invasion drives him on.",
+        "date": {
+          "precision": "exact",
+          "start": 1495,
+          "end": 1495
+        },
+        "sources": [
+          {
+            "work": "abravanel-commentaries",
+            "ref": "introduction to Deuteronomy"
+          }
+        ]
+      },
+      {
+        "place": "monopoli",
+        "certainty": "known",
+        "summary": "He lives and writes in southern Italy.",
+        "date": {
+          "precision": "exact",
+          "start": 1496,
+          "end": 1503
+        },
+        "sources": [
+          {
+            "work": "abravanel-commentaries",
+            "ref": "introduction to Deuteronomy"
+          }
+        ]
+      },
+      {
+        "place": "venice",
+        "certainty": "known",
+        "summary": "He settles there and dies in 1508.",
+        "date": {
+          "precision": "exact",
+          "start": 1503,
+          "end": 1508
+        },
+        "sources": [
+          {
+            "work": "abravanel-biography",
+            "ref": "Baruch Hazketto's life of Abravanel, 1551"
+          }
+        ]
+      }
+    ],
+    "event": "expulsion-from-spain"
+  },
+  {
+    "id": "gracia-nasi-to-constantinople",
+    "title": "Escape from the Inquisition",
+    "summary": "Born into a family of forced converts, Gracia Nasi crosses Europe until she can live openly as a Jew.",
+    "people": [
+      "gracia-nasi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1536,
+      "end": 1569
+    },
+    "sequence": 5150,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "lisbon",
+        "certainty": "known",
+        "summary": "Widowed, she leaves Portugal as the Inquisition arrives.",
+        "date": {
+          "precision": "approximate",
+          "start": 1536,
+          "end": 1537
+        },
+        "sources": [
+          {
+            "work": "consolation-for-tribulations",
+            "ref": "dedication and third dialogue"
+          }
+        ]
+      },
+      {
+        "place": "antwerp",
+        "certainty": "known",
+        "summary": "She runs the family bank and helps other converts to flee.",
+        "date": {
+          "precision": "approximate",
+          "start": 1537,
+          "end": 1544
+        },
+        "sources": [
+          {
+            "work": "consolation-for-tribulations",
+            "ref": "third dialogue"
+          }
+        ]
+      },
+      {
+        "place": "venice",
+        "certainty": "known",
+        "summary": "She moves her household and fortune to Italy.",
+        "date": {
+          "precision": "approximate",
+          "start": 1544,
+          "end": 1549
+        },
+        "sources": [
+          {
+            "work": "consolation-for-tribulations",
+            "ref": "third dialogue"
+          }
+        ]
+      },
+      {
+        "place": "ferrara",
+        "certainty": "known",
+        "summary": "She lives more openly as a Jew and supports Jewish printing.",
+        "date": {
+          "precision": "approximate",
+          "start": 1549,
+          "end": 1552
+        },
+        "sources": [
+          {
+            "work": "ferrara-bible",
+            "ref": "dedication"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "summary": "She settles in Constantinople, where she funds synagogues and scholars.",
+        "date": {
+          "precision": "approximate",
+          "start": 1553,
+          "end": 1569
+        },
+        "sources": [
+          {
+            "work": "almosnino-sermons",
+            "ref": "on Gracia Nasi"
+          }
+        ]
+      }
+    ],
+    "event": "sephardim-in-the-ottoman-empire"
+  },
+  {
+    "id": "karo-to-safed",
+    "title": "From Spain to Safed",
+    "summary": "As a child Karo leaves Spain with his family. He writes his great works in Ottoman lands.",
+    "people": [
+      "joseph-karo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1492,
+      "end": 1575
+    },
+    "sequence": 5160,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "toledo",
+        "certainty": "traditional",
+        "summary": "He is thought to have been born there in 1488. His family leaves when Spain expels the Jews.",
+        "date": {
+          "precision": "approximate",
+          "start": 1492,
+          "end": 1492
+        },
+        "sources": [
+          {
+            "work": "maggid-meisharim",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "nicopolis-danube",
+        "certainty": "known",
+        "summary": "He grows up and studies in this town on the Danube.",
+        "sources": [
+          {
+            "work": "karo-responsa",
+            "ref": "collected letters"
+          }
+        ]
+      },
+      {
+        "place": "adrianople",
+        "certainty": "known",
+        "summary": "He begins Beit Yosef, a huge survey of Jewish law, in 1522.",
+        "date": {
+          "precision": "approximate",
+          "start": 1522,
+          "end": 1535
+        },
+        "sources": [
+          {
+            "work": "beit-yosef",
+            "ref": "introduction"
+          }
+        ]
+      },
+      {
+        "place": "safed",
+        "certainty": "known",
+        "summary": "He leads the court there and completes the Shulchan Aruch.",
+        "date": {
+          "precision": "approximate",
+          "start": 1536,
+          "end": 1575
+        },
+        "event": "shulchan-aruch",
+        "sources": [
+          {
+            "work": "shulchan-aruch",
+            "ref": "introduction"
+          }
+        ]
+      }
+    ],
+    "event": "shulchan-aruch"
+  },
+  {
+    "id": "luria-to-safed",
+    "title": "From Cairo to Safed",
+    "summary": "Luria grows up in Egypt and teaches in Safed for the last two years of his life.",
+    "people": [
+      "isaac-luria"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1534,
+      "end": 1572
+    },
+    "sequence": 5170,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He is born there.",
+        "date": {
+          "precision": "approximate",
+          "start": 1534,
+          "end": 1534
+        },
+        "sources": [
+          {
+            "work": "shivhei-ha-ari",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "cairo",
+        "certainty": "known",
+        "summary": "Brought up by an uncle, he studies alone by the Nile for years.",
+        "sources": [
+          {
+            "work": "shivhei-ha-ari",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "safed",
+        "certainty": "known",
+        "summary": "He gathers a circle of students and dies in an epidemic.",
+        "date": {
+          "precision": "approximate",
+          "start": 1570,
+          "end": 1572
+        },
+        "event": "isaac-luria",
+        "sources": [
+          {
+            "work": "etz-hayyim",
+            "ref": "introduction"
+          }
+        ]
+      }
+    ],
+    "event": "isaac-luria",
+    "note": "The accounts of his early life were written after his death and include legends."
+  },
+  {
+    "id": "menasseh-to-london",
+    "title": "Mission to London",
+    "summary": "Menasseh pleads the case of the Jews before Oliver Cromwell.",
+    "people": [
+      "menasseh-ben-israel"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1655,
+      "end": 1657
+    },
+    "sequence": 5180,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "amsterdam",
+        "certainty": "known",
+        "summary": "He is a rabbi and runs a Hebrew printing press.",
+        "date": {
+          "precision": "exact",
+          "start": 1655,
+          "end": 1655
+        },
+        "sources": [
+          {
+            "work": "menasseh-humble-addresses",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "britain",
+        "certainty": "known",
+        "summary": "He presents his petition in London and stays for two years.",
+        "by": "sea",
+        "event": "jews-return-to-england",
+        "sources": [
+          {
+            "work": "menasseh-humble-addresses",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "middelburg",
+        "certainty": "known",
+        "summary": "He dies on the way home, bringing his son's body for burial.",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1657,
+          "end": 1657
+        },
+        "sources": [
+          {
+            "work": "menasseh-grave",
+            "ref": "epitaph at Ouderkerk"
+          }
+        ]
+      }
+    ],
+    "event": "jews-return-to-england"
+  },
+  {
+    "id": "sabbatai-zevi-messiah",
+    "title": "The claimed Messiah",
+    "summary": "Hope sweeps the Jewish world, and then collapses.",
+    "people": [
+      "sabbatai-zevi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1662,
+      "end": 1676
+    },
+    "sequence": 5190,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "He lives in the city and is sent to Egypt to raise money.",
+        "date": {
+          "precision": "exact",
+          "start": 1662,
+          "end": 1663
+        },
+        "sources": [
+          {
+            "work": "sasportas-letters",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "cairo",
+        "certainty": "known",
+        "summary": "He marries Sarah, a refugee from the massacres in Ukraine.",
+        "date": {
+          "precision": "exact",
+          "start": 1664,
+          "end": 1664
+        },
+        "sources": [
+          {
+            "work": "sasportas-letters",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "gaza",
+        "certainty": "known",
+        "summary": "The young mystic Nathan of Gaza declares him the Messiah.",
+        "date": {
+          "precision": "exact",
+          "start": 1665,
+          "end": 1665
+        },
+        "sources": [
+          {
+            "work": "sasportas-letters",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "smyrna",
+        "certainty": "known",
+        "summary": "He returns to the city of his birth, Smyrna, and crowds hail him.",
+        "date": {
+          "precision": "exact",
+          "start": 1665,
+          "end": 1665
+        },
+        "sources": [
+          {
+            "work": "sasportas-letters",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "summary": "He is arrested on his way to the capital.",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1666,
+          "end": 1666
+        },
+        "sources": [
+          {
+            "work": "sasportas-letters",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "adrianople",
+        "certainty": "known",
+        "summary": "Brought before the sultan, he becomes a Muslim.",
+        "date": {
+          "precision": "exact",
+          "start": 1666,
+          "end": 1666
+        },
+        "sources": [
+          {
+            "work": "sasportas-letters",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "ulcinj",
+        "certainty": "known",
+        "summary": "He is banished to the Adriatic coast and dies there.",
+        "date": {
+          "precision": "exact",
+          "start": 1673,
+          "end": 1676
+        },
+        "sources": [
+          {
+            "work": "sabbatean-letters",
+            "ref": "letters of the last years"
+          }
+        ]
+      }
+    ],
+    "event": "sabbatai-zevi"
+  },
+  {
+    "id": "baal-shem-tov-in-podolia",
+    "title": "A teacher in Podolia",
+    "summary": "Israel ben Eliezer moves from place to place as a healer before followers gather round him.",
+    "people": [
+      "israel-baal-shem-tov"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1700,
+      "end": 1760
+    },
+    "sequence": 5200,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "okopy",
+        "certainty": "traditional",
+        "summary": "He is born in or near this border fortress.",
+        "date": {
+          "precision": "traditional",
+          "start": 1700,
+          "end": 1700
+        },
+        "sources": [
+          {
+            "work": "shivhei-ha-besht",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "tluste",
+        "certainty": "traditional",
+        "summary": "He lives as a healer and begins to teach openly.",
+        "date": {
+          "precision": "traditional",
+          "start": 1734,
+          "end": 1739
+        },
+        "sources": [
+          {
+            "work": "shivhei-ha-besht",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "medzhybizh",
+        "certainty": "known",
+        "summary": "He settles there, followers gather, and he dies in 1760.",
+        "date": {
+          "precision": "traditional",
+          "start": 1740,
+          "end": 1760
+        },
+        "event": "baal-shem-tov",
+        "sources": [
+          {
+            "work": "shivhei-ha-besht",
+            "ref": "whole work"
+          },
+          {
+            "work": "medzhybizh-tax-rolls",
+            "ref": "1740–1760"
+          }
+        ]
+      }
+    ],
+    "event": "baal-shem-tov",
+    "note": "Stories of his early life were first printed in 1814 and are largely legend, including his birthplace. Polish tax records confirm that he lived in Medzhybizh."
+  },
+  {
+    "id": "mendelssohn-to-berlin",
+    "title": "Walking to Berlin",
+    "summary": "At fourteen, Mendelssohn follows his teacher to Berlin.",
+    "people": [
+      "moses-mendelssohn"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1743,
+      "end": 1786
+    },
+    "sequence": 5210,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "dessau",
+        "certainty": "known",
+        "summary": "He grows up in the home of a poor Torah scribe.",
+        "date": {
+          "precision": "exact",
+          "start": 1743,
+          "end": 1743
+        },
+        "sources": [
+          {
+            "work": "mendelssohn-letters",
+            "ref": "on his early life"
+          }
+        ]
+      },
+      {
+        "place": "berlin",
+        "certainty": "known",
+        "summary": "He studies in poverty, then wins fame across Europe as a writer.",
+        "by": "land",
+        "event": "haskalah",
+        "sources": [
+          {
+            "work": "mendelssohn-jerusalem",
+            "ref": "whole work"
+          }
+        ]
+      }
+    ],
+    "event": "haskalah"
+  },
+  {
+    "id": "szold-to-jerusalem",
+    "title": "From Baltimore to Jerusalem",
+    "summary": "Szold founds a movement in New York and spends her later life in Jerusalem.",
+    "people": [
+      "henrietta-szold"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1902,
+      "end": 1945
+    },
+    "sequence": 5220,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "baltimore",
+        "certainty": "known",
+        "summary": "A rabbi's daughter, she starts a night school for immigrants there.",
+        "date": {
+          "precision": "exact",
+          "start": 1902,
+          "end": 1902
+        },
+        "sources": [
+          {
+            "work": "jwa-encyclopedia",
+            "ref": "Henrietta Szold"
+          }
+        ]
+      },
+      {
+        "place": "new-york",
+        "certainty": "known",
+        "summary": "She studies at the Jewish Theological Seminary and founds Hadassah in 1912.",
+        "date": {
+          "precision": "exact",
+          "start": 1903,
+          "end": 1920
+        },
+        "sources": [
+          {
+            "work": "jwa-encyclopedia",
+            "ref": "Henrietta Szold"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "summary": "She builds up health care, and from 1933 directs Youth Aliyah, which saves thousands of children.",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1920,
+          "end": 1945
+        },
+        "sources": [
+          {
+            "work": "jwa-encyclopedia",
+            "ref": "Henrietta Szold"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "anne-frank-journey",
+    "title": "Into hiding, and to the camps",
+    "summary": "Anne's family flees Germany for the Netherlands but cannot escape the Nazis.",
+    "people": [
+      "anne-frank"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1933,
+      "end": 1945
+    },
+    "sequence": 5230,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "frankfurt",
+        "certainty": "known",
+        "summary": "She is born in 1929. The family leaves when Hitler comes to power.",
+        "date": {
+          "precision": "exact",
+          "start": 1933,
+          "end": 1933
+        },
+        "sources": [
+          {
+            "work": "anne-frank-house",
+            "ref": "Anne Frank's life"
+          }
+        ]
+      },
+      {
+        "place": "amsterdam",
+        "certainty": "known",
+        "summary": "From 1942 she hides in rooms behind her father's business and keeps her diary.",
+        "date": {
+          "precision": "exact",
+          "start": 1934,
+          "end": 1944
+        },
+        "sources": [
+          {
+            "work": "anne-frank-diary",
+            "ref": "whole work"
+          }
+        ]
+      },
+      {
+        "place": "westerbork",
+        "certainty": "known",
+        "summary": "The hiders are arrested in August 1944 and held in this camp.",
+        "date": {
+          "precision": "exact",
+          "start": 1944,
+          "end": 1944
+        },
+        "sources": [
+          {
+            "work": "anne-frank-house",
+            "ref": "Anne Frank's life"
+          }
+        ]
+      },
+      {
+        "place": "auschwitz",
+        "certainty": "known",
+        "summary": "They are deported by train in September.",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1944,
+          "end": 1944
+        },
+        "sources": [
+          {
+            "work": "anne-frank-house",
+            "ref": "Anne Frank's life"
+          }
+        ]
+      },
+      {
+        "place": "bergen-belsen",
+        "certainty": "known",
+        "summary": "Anne and her sister Margot die there, probably in February 1945.",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1944,
+          "end": 1945
+        },
+        "sources": [
+          {
+            "work": "anne-frank-house",
+            "ref": "Anne Frank's life"
+          }
+        ]
+      }
+    ],
+    "event": "anne-franks-diary"
+  },
+  {
+    "id": "schneerson-to-new-york",
+    "title": "From Ukraine to Brooklyn",
+    "summary": "Schneerson escapes Soviet and then Nazi rule, and leads Chabad from New York.",
+    "people": [
+      "menachem-mendel-schneerson"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1902,
+      "end": 1994
+    },
+    "sequence": 5240,
+    "traditions": [
+      "judaism"
+    ],
+    "stops": [
+      {
+        "place": "mykolaiv",
+        "certainty": "known",
+        "summary": "He is born there.",
+        "date": {
+          "precision": "exact",
+          "start": 1902,
+          "end": 1902
+        },
+        "sources": [
+          {
+            "work": "schneerson-days-in-chabad",
+            "ref": "chronology"
+          }
+        ]
+      },
+      {
+        "place": "dnipro",
+        "certainty": "known",
+        "summary": "He grows up in the city, where his father is chief rabbi.",
+        "date": {
+          "precision": "exact",
+          "start": 1909,
+          "end": 1927
+        },
+        "sources": [
+          {
+            "work": "schneerson-days-in-chabad",
+            "ref": "chronology"
+          }
+        ]
+      },
+      {
+        "place": "berlin",
+        "certainty": "known",
+        "summary": "He marries, and studies at the university.",
+        "date": {
+          "precision": "exact",
+          "start": 1928,
+          "end": 1932
+        },
+        "sources": [
+          {
+            "work": "schneerson-days-in-chabad",
+            "ref": "chronology"
+          }
+        ]
+      },
+      {
+        "place": "paris",
+        "certainty": "known",
+        "summary": "He moves to France when the Nazis take power, and trains as an engineer.",
+        "date": {
+          "precision": "exact",
+          "start": 1933,
+          "end": 1940
+        },
+        "sources": [
+          {
+            "work": "schneerson-days-in-chabad",
+            "ref": "chronology"
+          }
+        ]
+      },
+      {
+        "place": "crown-heights",
+        "certainty": "known",
+        "summary": "He escapes through Lisbon, joins his father-in-law in Brooklyn and becomes the Rebbe in 1951.",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1941,
+          "end": 1994
+        },
+        "event": "lubavitcher-rebbe",
+        "sources": [
+          {
+            "work": "schneerson-days-in-chabad",
+            "ref": "chronology"
+          }
+        ]
+      }
+    ],
+    "event": "lubavitcher-rebbe"
+  }
+]

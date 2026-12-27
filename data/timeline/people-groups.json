@@ -118,5 +118,40 @@
     "id": "islam-modern-figures",
     "name": "Modern figures",
     "tradition": "islam"
+  },
+  {
+    "id": "judaism-patriarchs-and-exodus",
+    "name": "Patriarchs and the Exodus",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-judges-kings-and-prophets",
+    "name": "Judges, kings and prophets",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-exile-and-return",
+    "name": "Exile and return",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-sages",
+    "name": "Sages and rabbis",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-medieval",
+    "name": "Medieval teachers and travellers",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-early-modern",
+    "name": "From the expulsion to Hasidism",
+    "tradition": "judaism"
+  },
+  {
+    "id": "judaism-modern",
+    "name": "Modern lives",
+    "tradition": "judaism"
   }
 ]
