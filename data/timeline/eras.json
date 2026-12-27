@@ -708,5 +708,50 @@
     "id": "zoroastrianism-today",
     "tradition": "zoroastrianism",
     "name": "Zoroastrians today"
+  },
+  {
+    "id": "roman-legends",
+    "tradition": "roman",
+    "name": "Gods, Trojans and the founding of Rome"
+  },
+  {
+    "id": "roman-early-italy",
+    "tradition": "roman",
+    "name": "Etruscans, Latins and kings"
+  },
+  {
+    "id": "roman-republic",
+    "tradition": "roman",
+    "name": "The Republic and its gods"
+  },
+  {
+    "id": "roman-late-republic",
+    "tradition": "roman",
+    "name": "Civil wars and new cults"
+  },
+  {
+    "id": "roman-emperors",
+    "tradition": "roman",
+    "name": "Gods and emperors"
+  },
+  {
+    "id": "roman-crisis",
+    "tradition": "roman",
+    "name": "Crisis, the Sun and the persecutions"
+  },
+  {
+    "id": "roman-christian-emperors",
+    "tradition": "roman",
+    "name": "From Constantine to Theodosius"
+  },
+  {
+    "id": "roman-last-pagans",
+    "tradition": "roman",
+    "name": "The last pagans"
+  },
+  {
+    "id": "roman-afterlife",
+    "tradition": "roman",
+    "name": "Afterlife and revival"
   }
 ]

@@ -1,0 +1,4053 @@
+[
+  {
+    "id": "roman-chaos-and-creation",
+    "title": "A god brings order out of Chaos",
+    "summary": "In Ovid’s poem a god, or kindly nature, separates earth, sea and sky out of a shapeless mass and human beings are made to look up at the stars.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "roman-legends",
+    "region": "world",
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "ovid-metamorphoses",
+        "ref": "1.1–88"
+      },
+      {
+        "work": "ovid-fasti",
+        "ref": "1.103–114"
+      }
+    ],
+    "note": "The Romans had no holy book of creation. Ovid wrote about AD 8 and drew on Greek poets. In another poem he has the god Janus say that he himself was once called Chaos."
+  },
+  {
+    "id": "age-of-saturn",
+    "title": "Saturn’s golden age in Italy",
+    "summary": "Driven out by Jupiter, Saturn hides in Latium and teaches its people laws and farming. Under him there is peace, and no one owns land.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "roman-legends",
+    "region": "italy",
+    "place": "Latium",
+    "locations": [
+      {
+        "place": "capitoline-hill",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "aeneid",
+        "ref": "8.314–329"
+      },
+      {
+        "work": "ovid-fasti",
+        "ref": "1.233–248"
+      }
+    ],
+    "note": "The midwinter feast of the Saturnalia was said to recall this age."
+  },
+  {
+    "id": "hercules-and-cacus",
+    "title": "Hercules kills Cacus",
+    "summary": "Driving a herd of cattle home from the far west, Hercules kills a cattle thief on the future site of Rome. The Greek settler Evander founds the Great Altar in his honour.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "roman-legends",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "forum-boarium",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "aeneid",
+        "ref": "8.184–279"
+      },
+      {
+        "work": "livy",
+        "ref": "1.7"
+      }
+    ]
+  },
+  {
+    "id": "aeneas-lands-in-italy",
+    "title": "Aeneas brings his gods to Italy",
+    "summary": "After years of wandering Aeneas settles at Lavinium with the gods of Troy. When he dies he is worshipped as Jupiter Indiges.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1184,
+      "end": -1176
+    },
+    "sequence": 50,
+    "era": "roman-legends",
+    "region": "italy",
+    "place": "Lavinium",
+    "locations": [
+      {
+        "place": "lavinium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "1.1–2"
+      },
+      {
+        "work": "aeneid",
+        "ref": "7.107–147"
+      }
+    ],
+    "note": "Roman magistrates still went to Lavinium each year to sacrifice to these gods."
+  },
+  {
+    "id": "alba-longa-founded",
+    "title": "Alba Longa is founded",
+    "summary": "Aeneas’s son Ascanius founds a new city in the Alban Hills. Romans counted its kings as the line that led to Romulus.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -1152,
+      "end": -1152
+    },
+    "sequence": 60,
+    "era": "roman-legends",
+    "region": "italy",
+    "place": "Alban Hills",
+    "locations": [
+      {
+        "place": "alba-longa",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "1.3"
+      },
+      {
+        "work": "dionysius-halicarnassus",
+        "ref": "1.66"
+      }
+    ],
+    "note": "The date rests on the story that the city was founded 30 years after Lavinium."
+  },
+  {
+    "id": "romulus-and-remus",
+    "title": "Romulus and Remus are saved by a wolf",
+    "summary": "The Vestal Rhea Silvia bears twins to the god Mars. Thrown into the Tiber, they are washed ashore and suckled by a she-wolf.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -771,
+      "end": -771
+    },
+    "sequence": 70,
+    "era": "roman-legends",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "lupercal",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "1.4"
+      },
+      {
+        "work": "plutarch-lives",
+        "ref": "Romulus 3–4"
+      }
+    ]
+  },
+  {
+    "id": "founding-of-rome",
+    "title": "Romulus founds Rome by the flight of birds",
+    "summary": "The twins ask the gods to choose between them by watching for vultures. Romulus sees twelve, kills his brother in a quarrel and becomes the first king.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -753,
+      "end": -753
+    },
+    "sequence": 80,
+    "era": "roman-legends",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "palatine-hill",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "1.6–7"
+      },
+      {
+        "work": "plutarch-lives",
+        "ref": "Romulus 9–11"
+      }
+    ],
+    "note": "Romans kept 21 April as the city’s birthday. Remains of Iron Age huts on the Palatine show that people were living there by then."
+  },
+  {
+    "id": "romulus-becomes-quirinus",
+    "title": "Romulus is taken up to the gods",
+    "summary": "The king vanishes in a storm. A senator swears that he has seen him come down from heaven, and he is worshipped as the god Quirinus.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -716,
+      "end": -716
+    },
+    "sequence": 90,
+    "era": "roman-legends",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "campus-martius",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "1.16"
+      },
+      {
+        "work": "plutarch-lives",
+        "ref": "Romulus 27–28"
+      }
+    ],
+    "note": "Livy also passes on a rumour that the senators had killed him."
+  },
+  {
+    "id": "numa-founds-the-priesthoods",
+    "title": "Numa gives Rome its religion",
+    "summary": "The peaceful second king sets up the priests, the Vestal Virgins, the calendar and the gates of Janus, guided, he says, by the nymph Egeria.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -715,
+      "end": -673
+    },
+    "sequence": 100,
+    "era": "roman-legends",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "temple-of-vesta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "1.18–21"
+      },
+      {
+        "work": "plutarch-lives",
+        "ref": "Numa 8–14"
+      }
+    ],
+    "note": "Numa may be a legend. Rome’s priesthoods grew up over a long time."
+  },
+  {
+    "id": "etruscan-civilisation",
+    "title": "The Etruscans",
+    "summary": "North of Rome a rich people of independent cities worships gods such as Tinia, Uni and Menrva, and reads the will of heaven in livers and lightning. Rome learns much from them.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -900,
+      "end": -90
+    },
+    "sequence": 110,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Etruria",
+    "locations": [
+      {
+        "place": "tarquinia",
+        "certainty": "known"
+      },
+      {
+        "place": "veii",
+        "certainty": "known"
+      },
+      {
+        "place": "caere",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "5.1"
+      },
+      {
+        "work": "etruscan-inscriptions",
+        "ref": "whole collection"
+      }
+    ],
+    "note": "The span runs from the first Iron Age villages to the grant of Roman citizenship."
+  },
+  {
+    "id": "hut-urns-of-latium",
+    "title": "The dead are given houses",
+    "summary": "In Latium the ashes of the dead are buried in small clay models of huts, one of the earliest traces of religion around Rome.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -900,
+      "end": -770
+    },
+    "sequence": 120,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Latium",
+    "locations": [
+      {
+        "place": "alba-longa",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Latial culture cemeteries of the Alban Hills and Rome"
+      }
+    ]
+  },
+  {
+    "id": "tages-teaches-divination",
+    "title": "Tages rises from a furrow",
+    "summary": "At Tarquinia a child with the wisdom of an old man is ploughed out of the earth. He teaches the Etruscans to read the livers of animals.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -700,
+      "end": -600
+    },
+    "sequence": 130,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Tarquinia",
+    "locations": [
+      {
+        "place": "tarquinia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cicero-on-divination",
+        "ref": "2.50–51"
+      },
+      {
+        "work": "ovid-metamorphoses",
+        "ref": "15.553–559"
+      }
+    ],
+    "note": "The story has no date. It is placed when the Etruscan cities were flourishing. Cicero tells it to mock it."
+  },
+  {
+    "id": "temples-at-sant-omobono",
+    "title": "Rome’s earliest known temple",
+    "summary": "A temple is built beside the Tiber harbour, on the site later shared by the goddesses Fortuna and Mater Matuta.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -600,
+      "end": -550
+    },
+    "sequence": 140,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "sant-omobono",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Sant’Omobono, Rome"
+      },
+      {
+        "work": "livy",
+        "ref": "5.19"
+      }
+    ],
+    "note": "Roman writers gave the credit to King Servius Tullius."
+  },
+  {
+    "id": "diana-on-the-aventine",
+    "title": "A shared temple of Diana",
+    "summary": "King Servius Tullius persuades the Latin cities to build a temple of Diana with Rome on the Aventine Hill.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -578,
+      "end": -535
+    },
+    "sequence": 150,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "aventine-hill",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "1.45"
+      },
+      {
+        "work": "dionysius-halicarnassus",
+        "ref": "4.26"
+      }
+    ]
+  },
+  {
+    "id": "lapis-niger",
+    "title": "A curse in the Forum",
+    "summary": "One of the oldest Latin inscriptions is set up at a shrine in the Forum. It warns that anyone who violates the place is given over to the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -570,
+      "end": -500
+    },
+    "sequence": 160,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "lapis-niger",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "CIL I² 1"
+      }
+    ],
+    "note": "Later Romans could no longer read it and thought that it marked the grave of Romulus."
+  },
+  {
+    "id": "altars-of-lavinium",
+    "title": "The altars of Lavinium",
+    "summary": "A row of altars grows to thirteen outside the town where Aeneas was said to have landed. Beside it a mound is honoured as his tomb.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -550,
+      "end": -300
+    },
+    "sequence": 170,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Lavinium",
+    "locations": [
+      {
+        "place": "lavinium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Pratica di Mare (Lavinium)"
+      },
+      {
+        "work": "dionysius-halicarnassus",
+        "ref": "1.64"
+      }
+    ],
+    "note": "The mound covers a much older grave."
+  },
+  {
+    "id": "sibylline-books",
+    "title": "The Sibyl sells her books",
+    "summary": "A mysterious old woman offers King Tarquin nine books of prophecy, burns six and sells him the last three at the full price. Rome consults them in every crisis.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -535,
+      "end": -510
+    },
+    "sequence": 180,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Cumae and Rome",
+    "locations": [
+      {
+        "place": "cumae",
+        "certainty": "traditional"
+      },
+      {
+        "place": "capitoline-hill",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "dionysius-halicarnassus",
+        "ref": "4.62"
+      },
+      {
+        "work": "gellius",
+        "ref": "1.19"
+      }
+    ],
+    "note": "Later writers identified her with the Sibyl of Cumae."
+  },
+  {
+    "id": "latin-festival",
+    "title": "The Latins meet on Jupiter’s mountain",
+    "summary": "Every year the Latin towns share a white bull sacrificed to Jupiter on the Alban Mount. Rome takes the lead, and its consuls keep the feast for centuries.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -534,
+      "end": -510
+    },
+    "sequence": 190,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Alban Mount",
+    "locations": [
+      {
+        "place": "alban-mount",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "dionysius-halicarnassus",
+        "ref": "4.49"
+      },
+      {
+        "work": "livy",
+        "ref": "21.63"
+      }
+    ],
+    "note": "Tradition says that King Tarquin set it up. The festival is probably older."
+  },
+  {
+    "id": "apollo-of-veii",
+    "title": "The Apollo of Veii",
+    "summary": "The Etruscans of Veii crown a temple with life-size painted gods of clay, among them a striding Apollo.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -510,
+      "end": -500
+    },
+    "sequence": 200,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Veii",
+    "locations": [
+      {
+        "place": "veii",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Portonaccio sanctuary, Veii"
+      },
+      {
+        "work": "pliny-natural-history",
+        "ref": "35.157"
+      }
+    ],
+    "note": "Pliny says that an artist from Veii made the statue of Jupiter for Rome’s Capitol."
+  },
+  {
+    "id": "capitoline-temple",
+    "title": "The temple of Jupiter Best and Greatest",
+    "summary": "A huge temple to Jupiter, Juno and Minerva is dedicated on the Capitol in the first year of the Republic. It becomes the centre of the Roman state.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -509,
+      "end": -509
+    },
+    "sequence": 210,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "temple-of-jupiter",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "2.8"
+      },
+      {
+        "work": "livy",
+        "ref": "1.55"
+      },
+      {
+        "work": "dionysius-halicarnassus",
+        "ref": "5.35"
+      }
+    ],
+    "note": "Tradition says that the last kings built it."
+  },
+  {
+    "id": "pyrgi-tablets",
+    "title": "A goddess with two names",
+    "summary": "The ruler of Caere dedicates a shrine at the port of Pyrgi on gold sheets in Etruscan and Phoenician. The same goddess is called Uni in one and Astarte in the other.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -500,
+      "end": -500
+    },
+    "sequence": 220,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Pyrgi",
+    "locations": [
+      {
+        "place": "pyrgi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "etruscan-inscriptions",
+        "ref": "Pyrgi Tablets"
+      }
+    ]
+  },
+  {
+    "id": "diana-at-nemi",
+    "title": "The priest-king of Nemi",
+    "summary": "Diana is worshipped by a wooded lake in the Alban Hills. Her priest is a runaway slave who wins the post by killing the man who held it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -500,
+      "end": -400
+    },
+    "sequence": 230,
+    "era": "roman-early-italy",
+    "region": "italy",
+    "place": "Lake Nemi",
+    "locations": [
+      {
+        "place": "lake-nemi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "strabo",
+        "ref": "5.3.12"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Caligula 35"
+      }
+    ],
+    "note": "The shrine is older than its first stone buildings. The strange rule is described only by later writers, who say that it was still kept in the first century AD."
+  },
+  {
+    "id": "castor-and-pollux-at-regillus",
+    "title": "Castor and Pollux ride for Rome",
+    "summary": "Two young horsemen are said to help the Romans beat the Latins at Lake Regillus, then water their horses in the Forum. A temple is built there in 484 BC.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -499,
+      "end": -484
+    },
+    "sequence": 240,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Lake Regillus and Rome",
+    "locations": [
+      {
+        "place": "lake-regillus",
+        "certainty": "approximate"
+      },
+      {
+        "place": "temple-of-castor",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "2.20"
+      },
+      {
+        "work": "livy",
+        "ref": "2.42"
+      },
+      {
+        "work": "dionysius-halicarnassus",
+        "ref": "6.13"
+      }
+    ],
+    "note": "The lake has dried up and its place is uncertain."
+  },
+  {
+    "id": "temple-of-saturn",
+    "title": "The temple of Saturn and the Saturnalia",
+    "summary": "A temple to Saturn opens in the Forum. At his December feast masters wait on their slaves, and people give each other candles and small gifts.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -497,
+      "end": -497
+    },
+    "sequence": 250,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "temple-of-saturn",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "2.21"
+      },
+      {
+        "work": "macrobius",
+        "ref": "1.7–11"
+      }
+    ],
+    "note": "Livy says that the feast was set up then. Others thought it far older."
+  },
+  {
+    "id": "temple-of-ceres",
+    "title": "A temple for the common people",
+    "summary": "During a famine Rome promises a temple to the farming gods Ceres, Liber and Libera. It becomes the centre of the plebeians, the ordinary citizens.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -496,
+      "end": -493
+    },
+    "sequence": 260,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "aventine-hill",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "dionysius-halicarnassus",
+        "ref": "6.17"
+      },
+      {
+        "work": "dionysius-halicarnassus",
+        "ref": "6.94"
+      }
+    ]
+  },
+  {
+    "id": "twelve-tables-on-religion",
+    "title": "Religion in Rome’s first law code",
+    "summary": "The Twelve Tables ban burials inside the city, limit the show of mourning at funerals and punish harmful spells.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -451,
+      "end": -450
+    },
+    "sequence": 270,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "roman-forum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cicero-on-the-laws",
+        "ref": "2.58–61"
+      },
+      {
+        "work": "pliny-natural-history",
+        "ref": "28.17–18"
+      }
+    ]
+  },
+  {
+    "id": "shrine-of-voltumna",
+    "title": "The Etruscans meet at Voltumna’s shrine",
+    "summary": "With Rome threatening Veii, the twelve Etruscan cities are called together at the shrine of their chief god, Voltumna.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -434,
+      "end": -434
+    },
+    "sequence": 280,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Probably Orvieto",
+    "locations": [
+      {
+        "place": "orvieto",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "4.23"
+      }
+    ],
+    "note": "This is the first meeting that Livy records there. Excavations at Campo della Fiera, below Orvieto, have probably found the site."
+  },
+  {
+    "id": "apollo-comes-to-rome",
+    "title": "A temple for Apollo the healer",
+    "summary": "In a plague Rome vows a temple to the Greek god Apollo. It is dedicated two years later.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -433,
+      "end": -431
+    },
+    "sequence": 290,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "sant-omobono",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "4.25"
+      },
+      {
+        "work": "livy",
+        "ref": "4.29"
+      }
+    ]
+  },
+  {
+    "id": "first-lectisternium",
+    "title": "A banquet for the gods",
+    "summary": "After a plague, on the advice of the Sibylline Books, statues of six gods are laid on couches and served a feast for eight days. People open their doors to strangers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -399,
+      "end": -399
+    },
+    "sequence": 300,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "5.13"
+      }
+    ]
+  },
+  {
+    "id": "juno-leaves-veii",
+    "title": "Juno is invited to leave Veii",
+    "summary": "Before the final attack the general Camillus promises the enemy’s goddess a better home. Her statue is said to nod, and she is moved to Rome.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -396,
+      "end": -396
+    },
+    "sequence": 310,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Veii and Rome",
+    "locations": [
+      {
+        "place": "veii",
+        "certainty": "known"
+      },
+      {
+        "place": "aventine-hill",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "5.21–23"
+      }
+    ],
+    "note": "The Romans called this rite evocatio, or “calling out”."
+  },
+  {
+    "id": "gauls-sack-rome",
+    "title": "The geese of Juno",
+    "summary": "Gauls plunder Rome. The Vestals save the sacred things by carrying them to Caere, and Juno’s geese are said to warn the last defenders on the Capitol.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -390,
+      "end": -390
+    },
+    "sequence": 320,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "capitoline-hill",
+        "certainty": "known"
+      },
+      {
+        "place": "caere",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "5.39–47"
+      }
+    ],
+    "note": "Many historians prefer 387 BC, the Greek date."
+  },
+  {
+    "id": "devotion-of-decius",
+    "title": "A general gives himself to the dead",
+    "summary": "To win a battle the consul Decius Mus vows himself and the enemy to the gods below, then rides into the enemy line to die.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -340,
+      "end": -340
+    },
+    "sequence": 330,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Near Mount Vesuvius",
+    "locations": [
+      {
+        "place": "vesuvius",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "8.6–10"
+      }
+    ],
+    "note": "His son was said to have done the same at Sentinum in 295 BC."
+  },
+  {
+    "id": "calendar-made-public",
+    "title": "The sacred calendar is made public",
+    "summary": "Gnaeus Flavius, the son of a freed slave, posts the list of days on which courts may sit. The priests had kept it to themselves.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -304,
+      "end": -304
+    },
+    "sequence": 340,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "roman-forum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "9.46"
+      }
+    ]
+  },
+  {
+    "id": "priesthoods-opened",
+    "title": "Priesthoods open to commoners",
+    "summary": "A law reserves places for plebeians among the pontiffs and the augurs, who watch for signs from the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -300,
+      "end": -300
+    },
+    "sequence": 350,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "10.6–9"
+      }
+    ]
+  },
+  {
+    "id": "liber-linteus",
+    "title": "The Etruscan book of linen",
+    "summary": "A calendar of Etruscan rites is written on linen. Later it is cut up to wrap a mummy in Egypt, which is the only reason that it survives.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -250,
+      "end": -200
+    },
+    "sequence": 370,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Etruria, now in Zagreb",
+    "locations": [
+      {
+        "place": "zagreb",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "etruscan-inscriptions",
+        "ref": "Liber Linteus, Archaeological Museum in Zagreb"
+      }
+    ],
+    "note": "The map shows the museum. Where the book was written is not known."
+  },
+  {
+    "id": "iguvine-tablets",
+    "title": "The bronze tablets of Gubbio",
+    "summary": "Seven bronze tablets set out the prayers and processions of a brotherhood of priests at Iguvium. They are the fullest account of any ritual in ancient Italy.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -250,
+      "end": -90
+    },
+    "sequence": 380,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Gubbio",
+    "locations": [
+      {
+        "place": "gubbio",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "iguvine-tablets",
+        "ref": "I–VII"
+      }
+    ],
+    "note": "They are in Umbrian, a language related to Latin."
+  },
+  {
+    "id": "sacred-chickens",
+    "title": "The admiral and the sacred chickens",
+    "summary": "Before a sea battle the chickens watched for omens will not eat. “Then let them drink,” says Claudius Pulcher, and throws them overboard. He loses his fleet.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -249,
+      "end": -249
+    },
+    "sequence": 390,
+    "era": "roman-republic",
+    "region": "mediterranean",
+    "place": "Trapani, Sicily",
+    "locations": [
+      {
+        "place": "trapani",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cicero-nature-of-the-gods",
+        "ref": "2.7"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Tiberius 2"
+      }
+    ]
+  },
+  {
+    "id": "floralia",
+    "title": "The games of Flora",
+    "summary": "After a drought Rome builds a temple to Flora, goddess of blossom. Her spring games become known for bright clothes, jokes and bawdy shows.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -241,
+      "end": -238
+    },
+    "sequence": 400,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "circus-maximus",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "pliny-natural-history",
+        "ref": "18.286"
+      },
+      {
+        "work": "ovid-fasti",
+        "ref": "5.183–378"
+      }
+    ]
+  },
+  {
+    "id": "venus-of-eryx",
+    "title": "Venus of Eryx comes to Rome",
+    "summary": "After defeat by Hannibal Rome vows a temple on the Capitol to the great goddess of Eryx in Sicily, whom Carthage also honoured.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -217,
+      "end": -215
+    },
+    "sequence": 410,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Eryx and Rome",
+    "locations": [
+      {
+        "place": "erice",
+        "certainty": "known"
+      },
+      {
+        "place": "capitoline-hill",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "22.9–10"
+      },
+      {
+        "work": "livy",
+        "ref": "23.30–31"
+      }
+    ]
+  },
+  {
+    "id": "human-sacrifice-in-rome",
+    "title": "Rome buries people alive",
+    "summary": "After the disaster at Cannae the Sibylline Books are read, and two Gauls and two Greeks are buried alive in the cattle market. Livy calls it a most un-Roman rite.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -216,
+      "end": -216
+    },
+    "sequence": 420,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "forum-boarium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "22.57"
+      }
+    ],
+    "note": "An unchaste Vestal was buried alive that year too. The senate banned human sacrifice in 97 BC."
+  },
+  {
+    "id": "bacchanalia-suppressed",
+    "title": "The Bacchanalia are suppressed",
+    "summary": "The senate hears of secret night rites of Bacchus and suspects a plot. Thousands are arrested, many are executed, and worship is allowed only in tiny groups with permission.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -186,
+      "end": -186
+    },
+    "sequence": 440,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome and southern Italy",
+    "locations": [
+      {
+        "place": "aventine-hill",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "39.8–19"
+      },
+      {
+        "work": "latin-inscriptions",
+        "ref": "Senate’s decree on the Bacchanalia, CIL I² 581"
+      }
+    ],
+    "note": "A bronze copy of the decree survives in Vienna. Livy’s vivid story may be partly invented."
+  },
+  {
+    "id": "books-of-numa-burned",
+    "title": "The books of Numa are burned",
+    "summary": "Farm workers dig up a chest of books said to be by King Numa. The senate decides that they would undermine religion and has them burned.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -181,
+      "end": -181
+    },
+    "sequence": 450,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "janiculum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "livy",
+        "ref": "40.29"
+      },
+      {
+        "work": "pliny-natural-history",
+        "ref": "13.84–87"
+      }
+    ],
+    "note": "The books were almost certainly fakes."
+  },
+  {
+    "id": "juno-of-carthage",
+    "title": "The gods of Carthage are called away",
+    "summary": "Before Carthage is destroyed Scipio is said to invite its great goddess to leave. As Juno Caelestis she is later worshipped widely in Roman Africa.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -146,
+      "end": -146
+    },
+    "sequence": 460,
+    "era": "roman-republic",
+    "region": "north-africa",
+    "place": "Carthage",
+    "locations": [
+      {
+        "place": "carthage",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "macrobius",
+        "ref": "3.9.1–13"
+      }
+    ],
+    "note": "The prayer is recorded only about 550 years later."
+  },
+  {
+    "id": "fortuna-of-praeneste",
+    "title": "The oracle of Fortune at Praeneste",
+    "summary": "A great stepped sanctuary covers a whole hillside. A child draws lots of oak wood to tell visitors their fortune.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -130,
+      "end": -100
+    },
+    "sequence": 480,
+    "era": "roman-republic",
+    "region": "italy",
+    "place": "Praeneste (Palestrina)",
+    "locations": [
+      {
+        "place": "palestrina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cicero-on-divination",
+        "ref": "2.85–86"
+      }
+    ],
+    "note": "The date is that of the great terraces. The oracle is older."
+  },
+  {
+    "id": "liver-of-piacenza",
+    "title": "A bronze guide to the heavens",
+    "summary": "An Etruscan diviner uses a bronze model of a sheep’s liver, marked with the names of the gods who live in each part of the sky.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -125,
+      "end": -100
+    },
+    "sequence": 490,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Near Piacenza",
+    "locations": [
+      {
+        "place": "piacenza",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "etruscan-inscriptions",
+        "ref": "Liver of Piacenza"
+      }
+    ]
+  },
+  {
+    "id": "isis-comes-to-italy",
+    "title": "Isis comes to Italy",
+    "summary": "Traders and freed slaves bring the Egyptian gods Isis and Serapis to the ports of Italy. Puteoli has a temple of Serapis by 105 BC, and Rome soon has priests of Isis.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -105,
+      "end": -80
+    },
+    "sequence": 500,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Puteoli and Rome",
+    "locations": [
+      {
+        "place": "puteoli",
+        "certainty": "known"
+      },
+      {
+        "place": "capitoline-hill",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "CIL I² 698, Puteoli"
+      },
+      {
+        "work": "apuleius-golden-ass",
+        "ref": "11.30"
+      }
+    ],
+    "note": "Apuleius says that a college of her priests at Rome was founded in the time of Sulla."
+  },
+  {
+    "id": "human-sacrifice-banned",
+    "title": "Human sacrifice is banned",
+    "summary": "The senate forbids human sacrifice.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -97,
+      "end": -97
+    },
+    "sequence": 510,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "curia-julia",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "pliny-natural-history",
+        "ref": "30.12"
+      }
+    ]
+  },
+  {
+    "id": "sibylline-books-burn",
+    "title": "The Capitol burns with its prophecies",
+    "summary": "Fire destroys the temple of Jupiter and the Sibylline Books. Envoys gather new prophecies from cities across the Mediterranean.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -83,
+      "end": -76
+    },
+    "sequence": 520,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "temple-of-jupiter",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "tacitus-histories",
+        "ref": "3.72"
+      },
+      {
+        "work": "dionysius-halicarnassus",
+        "ref": "4.62"
+      },
+      {
+        "work": "annals",
+        "ref": "6.12"
+      }
+    ],
+    "note": "The new collection was in place by 76 BC."
+  },
+  {
+    "id": "pirates-and-mithras",
+    "title": "The pirates’ rites of Mithras",
+    "summary": "Plutarch says that the pirates whom Pompey defeats off southern Asia Minor hold secret rites of the god Mithras.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -67,
+      "end": -67
+    },
+    "sequence": 530,
+    "era": "roman-late-republic",
+    "region": "asia-minor",
+    "place": "Cilicia",
+    "locations": [
+      {
+        "place": "tarsus",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "plutarch-lives",
+        "ref": "Pompey 24"
+      }
+    ],
+    "note": "Plutarch wrote about 150 years later. It is debated whether these rites had anything to do with the later Roman mysteries."
+  },
+  {
+    "id": "bona-dea-scandal",
+    "title": "A man at the women’s rites",
+    "summary": "Publius Clodius dresses as a woman to enter the secret rites of the Good Goddess in Caesar’s house. Caesar, the chief priest, divorces his wife.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -62,
+      "end": -61
+    },
+    "sequence": 540,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "regia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "plutarch-lives",
+        "ref": "Caesar 9–10"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Caesar 6"
+      }
+    ]
+  },
+  {
+    "id": "caesar-on-the-gauls",
+    "title": "Caesar describes the druids",
+    "summary": "While conquering Gaul Caesar writes about its priests, the druids, and gives Gaulish gods Roman names. Mercury, he says, is their favourite.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -58,
+      "end": -50
+    },
+    "sequence": 550,
+    "era": "roman-late-republic",
+    "region": "western-europe",
+    "place": "Gaul",
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "caesar-gallic-war",
+        "ref": "6.13–18"
+      }
+    ]
+  },
+  {
+    "id": "lucretius-on-the-gods",
+    "title": "Lucretius against fear of the gods",
+    "summary": "In his poem On the Nature of Things Lucretius argues that the gods take no interest in us, and that religion has led people into cruelty.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -55,
+      "end": -55
+    },
+    "sequence": 560,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "lucretius",
+        "ref": "1.62–101"
+      }
+    ]
+  },
+  {
+    "id": "isis-altars-torn-down",
+    "title": "The senate fights Isis",
+    "summary": "The senate orders private shrines of Isis and Serapis to be pulled down. Worshippers keep building new ones.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -53,
+      "end": -48
+    },
+    "sequence": 570,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "capitoline-hill",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "40.47"
+      },
+      {
+        "work": "cassius-dio",
+        "ref": "42.26"
+      }
+    ],
+    "note": "In 43 BC Rome’s new rulers voted to build a temple for the two gods."
+  },
+  {
+    "id": "varro-on-the-gods",
+    "title": "Varro records the old religion",
+    "summary": "The scholar Varro fears that Rome’s gods will be lost through neglect. He writes a long study of its priests, places, festivals and gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -47,
+      "end": -46
+    },
+    "sequence": 580,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "city-of-god",
+        "ref": "6.2–4"
+      }
+    ],
+    "note": "The work is lost. Most of what we know of it comes from Augustine, who wrote against it."
+  },
+  {
+    "id": "julian-calendar",
+    "title": "Caesar mends the calendar",
+    "summary": "As chief priest Julius Caesar adds 90 days to one year to put the festivals back in season, and starts the year of 365 days with a leap year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -46,
+      "end": -45
+    },
+    "sequence": 590,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "suetonius",
+        "ref": "Caesar 40"
+      },
+      {
+        "work": "plutarch-lives",
+        "ref": "Caesar 59"
+      },
+      {
+        "work": "macrobius",
+        "ref": "1.14"
+      }
+    ]
+  },
+  {
+    "id": "cicero-on-the-gods",
+    "title": "Cicero asks what the gods are",
+    "summary": "In three books Cicero sets the views of rival philosophers side by side and asks whether omens are real. He was an augur himself.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -45,
+      "end": -44
+    },
+    "sequence": 600,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cicero-nature-of-the-gods",
+        "ref": "1.1–17"
+      },
+      {
+        "work": "cicero-on-divination",
+        "ref": "2.148"
+      }
+    ]
+  },
+  {
+    "id": "caesar-becomes-a-god",
+    "title": "Julius Caesar becomes a god",
+    "summary": "A comet blazes during games held for the murdered Caesar, and people take it for his soul. The senate declares him a god, and his heir becomes “son of a god”.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -44,
+      "end": -42
+    },
+    "sequence": 610,
+    "era": "roman-late-republic",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "roman-forum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "suetonius",
+        "ref": "Caesar 88"
+      },
+      {
+        "work": "cassius-dio",
+        "ref": "47.18"
+      },
+      {
+        "work": "pliny-natural-history",
+        "ref": "2.93–94"
+      }
+    ]
+  },
+  {
+    "id": "emperor-worship-in-asia",
+    "title": "The first temples to a living emperor",
+    "summary": "Augustus lets the Greeks of Asia Minor build temples to him and the goddess Roma. Worship of the emperor spreads through the provinces.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -29,
+      "end": -29
+    },
+    "sequence": 620,
+    "era": "roman-emperors",
+    "region": "asia-minor",
+    "place": "Pergamon and Nicomedia",
+    "locations": [
+      {
+        "place": "pergamon",
+        "certainty": "known"
+      },
+      {
+        "place": "nicomedia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "51.20"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Augustus 52"
+      }
+    ],
+    "note": "Greek cities had long honoured kings in this way."
+  },
+  {
+    "id": "augustus-restores-temples",
+    "title": "Augustus rebuilds 82 temples",
+    "summary": "After years of civil war Augustus repairs the city’s temples, revives old priesthoods and presents himself as the man who made peace with the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -28,
+      "end": -28
+    },
+    "sequence": 630,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "temple-of-apollo-palatine",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "res-gestae",
+        "ref": "19–21"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Augustus 30–31"
+      }
+    ],
+    "note": "He also opened a splendid temple of Apollo beside his own house that year."
+  },
+  {
+    "id": "arval-brethren",
+    "title": "The Arval Brothers",
+    "summary": "Twelve priests of the farming goddess Dea Dia meet each spring in a grove outside Rome. They carve their minutes in stone, a record of ritual over more than 200 years.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": -28,
+      "end": 241
+    },
+    "sequence": 640,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "La Magliana, near Rome",
+    "locations": [
+      {
+        "place": "arval-grove",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "Acts of the Arval Brothers"
+      },
+      {
+        "work": "varro-latin-language",
+        "ref": "5.85"
+      }
+    ],
+    "note": "The start date is approximate. The records run most fully to AD 241, with scraps from later."
+  },
+  {
+    "id": "aeneid-published",
+    "title": "Virgil’s Aeneid",
+    "summary": "Virgil dies leaving a great poem in which Jupiter promises Aeneas’s descendants an empire without end. Augustus has it published.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -19,
+      "end": -19
+    },
+    "sequence": 650,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "aeneid",
+        "ref": "1.254–296"
+      }
+    ]
+  },
+  {
+    "id": "secular-games-of-augustus",
+    "title": "The Secular Games open a new age",
+    "summary": "For three nights and days Rome sacrifices to the Fates, Jupiter, Juno and Apollo. A choir of children sings a hymn by Horace.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -17,
+      "end": -17
+    },
+    "sequence": 660,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "campus-martius",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "CIL VI 32323"
+      },
+      {
+        "work": "horace",
+        "ref": "Secular Hymn"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Augustus 31"
+      }
+    ],
+    "note": "The games were meant to be so rare that no one could see them twice."
+  },
+  {
+    "id": "altar-of-peace",
+    "title": "The Altar of Peace",
+    "summary": "The senate votes an altar to Peace for Augustus’s safe return. Its carvings show Aeneas making sacrifice and the emperor’s family in procession.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -13,
+      "end": -9
+    },
+    "sequence": 670,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "ara-pacis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "res-gestae",
+        "ref": "12"
+      },
+      {
+        "work": "ovid-fasti",
+        "ref": "1.709–722"
+      }
+    ],
+    "note": "The map shows where the altar stands today, a short way from where it was built."
+  },
+  {
+    "id": "altar-of-the-three-gauls",
+    "title": "The altar at Lyon",
+    "summary": "Leaders from 60 peoples of Gaul gather each August at an altar to Rome and Augustus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -12,
+      "end": -10
+    },
+    "sequence": 680,
+    "era": "roman-emperors",
+    "region": "western-europe",
+    "place": "Lyon",
+    "locations": [
+      {
+        "place": "sanctuary-of-the-three-gauls",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "strabo",
+        "ref": "4.3.2"
+      },
+      {
+        "work": "cassius-dio",
+        "ref": "54.32"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Claudius 2"
+      }
+    ],
+    "note": "Ancient writers disagree over whether it was dedicated in 12 or 10 BC."
+  },
+  {
+    "id": "augustus-chief-priest",
+    "title": "The emperor becomes chief priest",
+    "summary": "Augustus is elected pontifex maximus, head of the state religion. Every emperor holds the title for almost 400 years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -12,
+      "end": -12
+    },
+    "sequence": 690,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "palatine-hill",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "res-gestae",
+        "ref": "10"
+      },
+      {
+        "work": "ovid-fasti",
+        "ref": "3.415–428"
+      }
+    ]
+  },
+  {
+    "id": "ovids-fasti",
+    "title": "Ovid’s poem of the festivals",
+    "summary": "Ovid sets out to describe every festival of the Roman year in verse. Augustus banishes him to the Black Sea, and only January to June survives.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 2,
+      "end": 8
+    },
+    "sequence": 700,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "ovid-fasti",
+        "ref": "1.1–26"
+      },
+      {
+        "work": "ovid-tristia",
+        "ref": "2.549–552"
+      }
+    ]
+  },
+  {
+    "id": "augustus-becomes-a-god",
+    "title": "Augustus is declared a god",
+    "summary": "A senator swears that he saw the dead emperor rise to heaven from the funeral pyre. A temple and priests follow, and good emperors are now expected to become gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 14,
+      "end": 14
+    },
+    "sequence": 710,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "campus-martius",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "56.46"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Augustus 100"
+      },
+      {
+        "work": "annals",
+        "ref": "1.10"
+      }
+    ]
+  },
+  {
+    "id": "isis-driven-from-rome",
+    "title": "Tiberius drives out Isis",
+    "summary": "After a scandal in her temple the emperor Tiberius has priests of Isis killed and her statue thrown into the Tiber. Jews are expelled from the city as well.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 19,
+      "end": 19
+    },
+    "sequence": 720,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "iseum-campense",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "antiquities",
+        "ref": "18.65–84"
+      },
+      {
+        "work": "annals",
+        "ref": "2.85"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Tiberius 36"
+      }
+    ]
+  },
+  {
+    "id": "iseum-of-rome",
+    "title": "Isis is welcomed in Rome",
+    "summary": "A great temple of Isis and Serapis stands on the Field of Mars, decorated with Egyptian obelisks and lions. The goddess now has the emperors’ favour.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 37,
+      "end": 80
+    },
+    "sequence": 730,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "iseum-campense",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "66.24"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Domitian 1"
+      }
+    ],
+    "note": "It was probably built under Caligula. It burned in AD 80 and Domitian rebuilt it."
+  },
+  {
+    "id": "caligula-demands-worship",
+    "title": "Caligula wants to be worshipped",
+    "summary": "The emperor appears dressed as the gods and orders his statue to be set up in the Temple at Jerusalem. His murder ends the crisis.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 39,
+      "end": 41
+    },
+    "sequence": 740,
+    "era": "roman-emperors",
+    "region": "holy-land",
+    "place": "Rome and Jerusalem",
+    "locations": [
+      {
+        "place": "palatine-hill",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman",
+      "judaism"
+    ],
+    "sources": [
+      {
+        "work": "suetonius",
+        "ref": "Caligula 22"
+      },
+      {
+        "work": "philo-embassy",
+        "ref": "184–348"
+      },
+      {
+        "work": "antiquities",
+        "ref": "18.261–309"
+      }
+    ]
+  },
+  {
+    "id": "druids-suppressed",
+    "title": "The druids are outlawed",
+    "summary": "Claudius bans the religion of the druids in Gaul. Rome accuses them of human sacrifice.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 41,
+      "end": 54
+    },
+    "sequence": 750,
+    "era": "roman-emperors",
+    "region": "western-europe",
+    "place": "Gaul",
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "suetonius",
+        "ref": "Claudius 25"
+      },
+      {
+        "work": "pliny-natural-history",
+        "ref": "30.13"
+      }
+    ],
+    "note": "Pliny gives the credit to Tiberius. Augustus had already barred Roman citizens from it."
+  },
+  {
+    "id": "claudius-and-the-haruspices",
+    "title": "Claudius saves the Etruscan art",
+    "summary": "The emperor Claudius, who wrote a history of the Etruscans, has the senate protect the dying skill of reading omens in entrails.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 47,
+      "end": 47
+    },
+    "sequence": 760,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "curia-julia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "annals",
+        "ref": "11.15"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Claudius 42"
+      }
+    ]
+  },
+  {
+    "id": "mona-and-boudica",
+    "title": "The sacred groves of Mona",
+    "summary": "Roman troops kill the druids of Anglesey and cut down their groves. Behind them Boudica’s rebels burn the temple of the divine Claudius at Colchester.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 60,
+      "end": 61
+    },
+    "sequence": 770,
+    "era": "roman-emperors",
+    "region": "western-europe",
+    "place": "Anglesey and Colchester",
+    "locations": [
+      {
+        "place": "anglesey",
+        "certainty": "known"
+      },
+      {
+        "place": "temple-of-claudius-colchester",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "annals",
+        "ref": "14.29–32"
+      }
+    ]
+  },
+  {
+    "id": "temple-of-jupiter-at-baalbek",
+    "title": "The giant temple at Baalbek",
+    "summary": "At Heliopolis in Lebanon, Jupiter is joined with the Syrian storm god Hadad. His temple has some of the largest stones and columns in the Roman world.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 60,
+      "end": 60
+    },
+    "sequence": 780,
+    "era": "roman-emperors",
+    "region": "syria",
+    "place": "Baalbek",
+    "locations": [
+      {
+        "place": "baalbek",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "unesco",
+        "ref": "Baalbek"
+      },
+      {
+        "work": "macrobius",
+        "ref": "1.23.10–13"
+      }
+    ]
+  },
+  {
+    "id": "sulis-minerva-at-bath",
+    "title": "Sulis Minerva at Bath",
+    "summary": "A temple rises beside Britain’s hot springs, where the local goddess Sulis is joined with Minerva. Visitors throw in curses scratched on lead.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 60,
+      "end": 75
+    },
+    "sequence": 790,
+    "era": "roman-emperors",
+    "region": "western-europe",
+    "place": "Bath",
+    "locations": [
+      {
+        "place": "bath",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "Curse tablets from Bath"
+      },
+      {
+        "work": "excavations",
+        "ref": "Roman Baths, Bath"
+      }
+    ]
+  },
+  {
+    "id": "capitol-burns-again",
+    "title": "The Capitol burns in the civil war",
+    "summary": "Rival armies fight on the Capitol, and Jupiter’s temple goes up in flames. Vespasian begins to rebuild it the next year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 69,
+      "end": 70
+    },
+    "sequence": 810,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "temple-of-jupiter",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "tacitus-histories",
+        "ref": "3.71–72"
+      },
+      {
+        "work": "tacitus-histories",
+        "ref": "4.53"
+      }
+    ]
+  },
+  {
+    "id": "vespasian-and-serapis",
+    "title": "Vespasian heals in the name of Serapis",
+    "summary": "In Alexandria the new emperor is said to cure a blind man and a man with a withered hand, sent to him by Serapis.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 69,
+      "end": 70
+    },
+    "sequence": 820,
+    "era": "roman-emperors",
+    "region": "egypt",
+    "place": "Alexandria",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "tacitus-histories",
+        "ref": "4.81–82"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Vespasian 7"
+      }
+    ]
+  },
+  {
+    "id": "pompeii-buried",
+    "title": "Vesuvius preserves Pompeii’s gods",
+    "summary": "The eruption buries Pompeii with its household shrines, its temple of Isis and a villa painted with the rites of Bacchus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 79,
+      "end": 79
+    },
+    "sequence": 840,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Pompeii",
+    "locations": [
+      {
+        "place": "pompeii",
+        "certainty": "known"
+      },
+      {
+        "place": "villa-of-the-mysteries",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "pliny-letters",
+        "ref": "6.16"
+      },
+      {
+        "work": "pliny-letters",
+        "ref": "6.20"
+      },
+      {
+        "work": "excavations",
+        "ref": "Pompeii"
+      }
+    ]
+  },
+  {
+    "id": "mithras-mysteries-begin",
+    "title": "The mysteries of Mithras begin",
+    "summary": "Soldiers, officials and freed slaves meet in cave-like rooms to share meals before an image of Mithras killing a bull. Members rise through seven grades.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 80,
+      "end": 100
+    },
+    "sequence": 850,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome and the frontiers",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "carnuntum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "statius-thebaid",
+        "ref": "1.719–720"
+      },
+      {
+        "work": "latin-inscriptions",
+        "ref": "Early dedications to Mithras from Rome and Carnuntum"
+      },
+      {
+        "work": "jerome-letters",
+        "ref": "107.2"
+      }
+    ],
+    "note": "Women are not known to have joined. The god’s name is Persian. How far the cult itself came from Persia is debated, and many scholars now think that it took shape in the Roman world."
+  },
+  {
+    "id": "vestal-buried-alive",
+    "title": "Domitian buries a Vestal alive",
+    "summary": "The chief Vestal, Cornelia, is condemned for breaking her vow of chastity. She calls on Vesta and the other gods as she is led to the underground cell.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 89,
+      "end": 91
+    },
+    "sequence": 860,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "campus-sceleratus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "pliny-letters",
+        "ref": "4.11"
+      },
+      {
+        "work": "suetonius",
+        "ref": "Domitian 8"
+      }
+    ]
+  },
+  {
+    "id": "pantheon-rebuilt",
+    "title": "The Pantheon",
+    "summary": "Hadrian finishes a temple with the widest concrete dome of the ancient world. Its name means “all the gods”.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 113,
+      "end": 126
+    },
+    "sequence": 11133,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "pantheon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "53.27"
+      },
+      {
+        "work": "cassius-dio",
+        "ref": "69.7"
+      },
+      {
+        "work": "historia-augusta",
+        "ref": "Hadrian 19"
+      }
+    ],
+    "note": "It replaced one built by Agrippa in 27–25 BC, whose name is still on the front."
+  },
+  {
+    "id": "temple-of-venus-and-roma",
+    "title": "A temple to Eternal Rome",
+    "summary": "Hadrian designs Rome’s largest temple himself, with the goddess Venus on one side and Rome, worshipped as a goddess, on the other.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 121,
+      "end": 141
+    },
+    "sequence": 11213,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "temple-of-venus-and-roma",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "69.4"
+      },
+      {
+        "work": "historia-augusta",
+        "ref": "Hadrian 19"
+      }
+    ]
+  },
+  {
+    "id": "jupiter-dolichenus",
+    "title": "Jupiter of Doliche",
+    "summary": "A Syrian storm god who stands on a bull with an axe and a thunderbolt becomes popular with the army from Britain to the Danube.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 126,
+      "end": 253
+    },
+    "sequence": 11263,
+    "era": "roman-emperors",
+    "region": "asia-minor",
+    "place": "Doliche and the frontiers",
+    "locations": [
+      {
+        "place": "doliche",
+        "certainty": "known"
+      },
+      {
+        "place": "aventine-hill",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "Dedications to Jupiter Dolichenus"
+      }
+    ],
+    "note": "The cult faded after the Persians sacked Doliche in the 250s."
+  },
+  {
+    "id": "taurobolium-at-lyon",
+    "title": "A bull for the Great Mother",
+    "summary": "A bull is sacrificed at Lyon to Cybele for the health of the emperor. The rite, the taurobolium, becomes her most famous ceremony.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 160,
+      "end": 160
+    },
+    "sequence": 11603,
+    "era": "roman-emperors",
+    "region": "western-europe",
+    "place": "Lyon",
+    "locations": [
+      {
+        "place": "lyon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "CIL XIII 1751"
+      }
+    ],
+    "note": "The story of a priest standing in a pit under the bull’s blood comes from a hostile Christian poem written much later."
+  },
+  {
+    "id": "golden-ass",
+    "title": "The Golden Ass",
+    "summary": "In Apuleius’s novel a man turned into a donkey is saved by Isis at Corinth’s harbour. It is the only inside account of joining an ancient mystery religion.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 160,
+      "end": 180
+    },
+    "sequence": 11604,
+    "era": "roman-emperors",
+    "region": "north-africa",
+    "place": "Madauros and Carthage",
+    "locations": [
+      {
+        "place": "madauros",
+        "certainty": "known"
+      },
+      {
+        "place": "carthage",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "apuleius-golden-ass",
+        "ref": "11"
+      }
+    ],
+    "note": "The hero is made up, but Apuleius had joined several mystery religions himself."
+  },
+  {
+    "id": "rain-miracle",
+    "title": "The rain that saved a legion",
+    "summary": "Trapped and thirsty on the Danube, Marcus Aurelius’s soldiers are saved by a storm. Pagans thank Mercury or Jupiter, and Christians say that their prayers did it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 172,
+      "end": 174
+    },
+    "sequence": 11723,
+    "era": "roman-emperors",
+    "region": "eastern-europe",
+    "place": "North of the Danube",
+    "locations": [
+      {
+        "place": "carnuntum",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cassius-dio",
+        "ref": "71.8–10"
+      },
+      {
+        "work": "church-history",
+        "ref": "5.5"
+      }
+    ]
+  },
+  {
+    "id": "nehalennia",
+    "title": "Altars for a North Sea goddess",
+    "summary": "Merchants sailing between the Rhine and Britain set up altars to thank the goddess Nehalennia for a safe crossing.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 150,
+      "end": 250
+    },
+    "sequence": 11503,
+    "era": "roman-emperors",
+    "region": "western-europe",
+    "place": "Colijnsplaat, Netherlands",
+    "locations": [
+      {
+        "place": "colijnsplaat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "Altars of Nehalennia"
+      }
+    ]
+  },
+  {
+    "id": "mithraeum-of-dura-europos",
+    "title": "Mithras on the Euphrates",
+    "summary": "Soldiers paint a shrine of Mithras in the frontier town of Dura-Europos. It stands near a synagogue, a Christian house church and temples of many gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 168,
+      "end": 256
+    },
+    "sequence": 11683,
+    "era": "roman-emperors",
+    "region": "syria",
+    "place": "Dura-Europos",
+    "locations": [
+      {
+        "place": "dura-europos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Mithraeum of Dura-Europos"
+      }
+    ]
+  },
+  {
+    "id": "secular-games-of-severus",
+    "title": "Septimius Severus holds the Secular Games",
+    "summary": "The first emperor from Africa repeats Augustus’s great festival and honours the gods of his home town, Bacchus and Hercules.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 204,
+      "end": 204
+    },
+    "sequence": 12043,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "campus-martius",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "CIL VI 32326–32335"
+      },
+      {
+        "work": "herodian",
+        "ref": "3.8.10"
+      }
+    ]
+  },
+  {
+    "id": "elagabalus",
+    "title": "A black stone replaces Jupiter",
+    "summary": "A teenage emperor, priest of the sun god of Emesa in Syria, brings the god’s black stone to Rome and sets him above Jupiter. He is murdered, and the stone is sent home.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 218,
+      "end": 222
+    },
+    "sequence": 12183,
+    "era": "roman-emperors",
+    "region": "italy",
+    "place": "Emesa and Rome",
+    "locations": [
+      {
+        "place": "homs",
+        "certainty": "known"
+      },
+      {
+        "place": "elagabalium",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "herodian",
+        "ref": "5.3–8"
+      },
+      {
+        "work": "cassius-dio",
+        "ref": "80.11"
+      },
+      {
+        "work": "historia-augusta",
+        "ref": "Elagabalus 3"
+      }
+    ]
+  },
+  {
+    "id": "millennium-of-rome",
+    "title": "Rome is a thousand years old",
+    "summary": "Philip the Arab marks the city’s thousandth birthday with great games, hunts and sacrifices.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 248,
+      "end": 248
+    },
+    "sequence": 12483,
+    "era": "roman-crisis",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "circus-maximus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "historia-augusta",
+        "ref": "The Three Gordians 33"
+      },
+      {
+        "work": "orosius",
+        "ref": "7.20"
+      }
+    ],
+    "note": "Some Christians later claimed that Philip was one of them."
+  },
+  {
+    "id": "valerian-and-gallienus",
+    "title": "Valerian strikes and Gallienus relents",
+    "summary": "Valerian orders Christian clergy to sacrifice or die. After the Persians capture him his son Gallienus stops the persecution and gives back the churches.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 257,
+      "end": 260
+    },
+    "sequence": 12573,
+    "era": "roman-crisis",
+    "region": "world",
+    "place": "Across the Roman Empire",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "carthage",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "church-history",
+        "ref": "7.10–13"
+      },
+      {
+        "work": "acts-of-cyprian",
+        "ref": "1–5"
+      }
+    ]
+  },
+  {
+    "id": "unconquered-sun",
+    "title": "Aurelian raises the Unconquered Sun",
+    "summary": "The emperor who reunites the empire builds a magnificent temple to the Sun in Rome and gives the god his own priests and games.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 274,
+      "end": 274
+    },
+    "sequence": 12743,
+    "era": "roman-crisis",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "campus-martius",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "historia-augusta",
+        "ref": "Aurelian 25"
+      },
+      {
+        "work": "historia-augusta",
+        "ref": "Aurelian 35"
+      },
+      {
+        "work": "zosimus",
+        "ref": "1.61"
+      }
+    ]
+  },
+  {
+    "id": "jupiter-and-hercules-tetrarchy",
+    "title": "Emperors under Jupiter and Hercules",
+    "summary": "Diocletian takes the name Jovius, after Jupiter, and his fellow emperor becomes Herculius. They present their rule as the gods’ own plan.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 286,
+      "end": 293
+    },
+    "sequence": 12863,
+    "era": "roman-crisis",
+    "region": "world",
+    "place": "Across the Roman Empire",
+    "locations": [
+      {
+        "place": "nicomedia",
+        "certainty": "known"
+      },
+      {
+        "place": "milan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-panegyrics",
+        "ref": "10 (2)"
+      },
+      {
+        "work": "on-the-deaths-of-the-persecutors",
+        "ref": "52"
+      }
+    ]
+  },
+  {
+    "id": "diocletian-against-the-manichaeans",
+    "title": "Diocletian outlaws the Manichaeans",
+    "summary": "From Alexandria the emperor orders the leaders of Mani’s new religion to be burned with their books. He calls it a poison from Persia, Rome’s enemy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 302,
+      "end": 302
+    },
+    "sequence": 13023,
+    "era": "roman-crisis",
+    "region": "egypt",
+    "place": "Alexandria",
+    "locations": [
+      {
+        "place": "alexandria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "collatio",
+        "ref": "15.3"
+      }
+    ]
+  },
+  {
+    "id": "mithras-protector-of-the-empire",
+    "title": "Mithras, protector of the empire",
+    "summary": "Rival emperors meet at Carnuntum on the Danube. Together they restore a shrine to the Unconquered Sun Mithras, “protector of their empire”.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 308,
+      "end": 308
+    },
+    "sequence": 13083,
+    "era": "roman-crisis",
+    "region": "eastern-europe",
+    "place": "Carnuntum",
+    "locations": [
+      {
+        "place": "carnuntum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "CIL III 4413"
+      }
+    ]
+  },
+  {
+    "id": "arch-of-constantine",
+    "title": "An arch with a careful inscription",
+    "summary": "The senate credits Constantine’s victory to “the prompting of the divinity” without saying which one. The arch shows the Sun and sacrifices to the old gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 315,
+      "end": 315
+    },
+    "sequence": 13153,
+    "era": "roman-christian-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "arch-of-constantine",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "CIL VI 1139"
+      }
+    ]
+  },
+  {
+    "id": "day-of-the-sun",
+    "title": "Sunday becomes a day of rest",
+    "summary": "Constantine closes the courts and workshops on “the venerable day of the Sun”. The name suits Christians and followers of the sun god alike.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 321,
+      "end": 321
+    },
+    "sequence": 13213,
+    "era": "roman-christian-emperors",
+    "region": "world",
+    "place": "Across the Roman Empire",
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "justinian-code",
+        "ref": "3.12.2"
+      },
+      {
+        "work": "theodosian-code",
+        "ref": "2.8.1"
+      }
+    ],
+    "note": "He also banned private divination at about this time, but let the haruspices practise in public."
+  },
+  {
+    "id": "temple-of-the-flavians",
+    "title": "A temple for the Christian emperor’s family",
+    "summary": "Constantine lets the town of Hispellum in Umbria build a temple to his family and hold games there, as long as no “superstition” stains it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 333,
+      "end": 337
+    },
+    "sequence": 13333,
+    "era": "roman-christian-emperors",
+    "region": "italy",
+    "place": "Hispellum (Spello)",
+    "locations": [
+      {
+        "place": "spello",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "CIL XI 5265"
+      }
+    ]
+  },
+  {
+    "id": "calendar-of-354",
+    "title": "One calendar for two religions",
+    "summary": "A Roman Christian is given a calendar of pagan festivals with a list of martyrs. It marks 25 December both as the birthday of the Unconquered Sun and as the birth of Christ.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 354,
+      "end": 354
+    },
+    "sequence": 13543,
+    "era": "roman-christian-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "chronography-of-354",
+        "ref": "Calendar; Burial of the martyrs"
+      }
+    ],
+    "note": "It is debated whether the Christian feast was set to match the pagan one. The list of martyrs was drawn up in 336."
+  },
+  {
+    "id": "praetextatus",
+    "title": "The last great pagan senators",
+    "summary": "Praetextatus restores statues of the twelve gods in the Forum. On his tomb he and his wife Paulina list the many priesthoods and mysteries they shared.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 367,
+      "end": 384
+    },
+    "sequence": 13673,
+    "era": "roman-christian-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "roman-forum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "latin-inscriptions",
+        "ref": "CIL VI 102"
+      },
+      {
+        "work": "latin-inscriptions",
+        "ref": "CIL VI 1779"
+      },
+      {
+        "work": "macrobius",
+        "ref": "1.17"
+      }
+    ]
+  },
+  {
+    "id": "mithras-shrine-smashed",
+    "title": "A prefect smashes the cave of Mithras",
+    "summary": "To prove that he is ready for baptism Gracchus, prefect of Rome, destroys a shrine of Mithras with all its images.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 376,
+      "end": 377
+    },
+    "sequence": 13763,
+    "era": "roman-christian-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "jerome-letters",
+        "ref": "107.2"
+      }
+    ],
+    "note": "Across the empire most shrines of Mithras fell out of use in the late fourth century."
+  },
+  {
+    "id": "altar-of-victory-removed",
+    "title": "The state stops paying the gods",
+    "summary": "The emperor Gratian removes the altar of Victory from the senate house and cuts off money for the Vestals and priests. He also gives up the title of chief priest.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 382,
+      "end": 382
+    },
+    "sequence": 13823,
+    "era": "roman-christian-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "curia-julia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "symmachus-relationes",
+        "ref": "3"
+      },
+      {
+        "work": "ambrose-letters",
+        "ref": "17"
+      },
+      {
+        "work": "zosimus",
+        "ref": "4.36"
+      }
+    ],
+    "note": "Constantius II had taken the altar away once before, in 357. When Gratian gave up the title is uncertain."
+  },
+  {
+    "id": "symmachus-and-ambrose",
+    "title": "Symmachus pleads for the old gods",
+    "summary": "“Not by one path alone can we reach so great a mystery,” the senator Symmachus writes to the emperor. Bishop Ambrose of Milan makes sure that he is refused.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 384,
+      "end": 384
+    },
+    "sequence": 13843,
+    "era": "roman-christian-emperors",
+    "region": "italy",
+    "place": "Rome and Milan",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      },
+      {
+        "place": "milan",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "symmachus-relationes",
+        "ref": "3.10"
+      },
+      {
+        "work": "ambrose-letters",
+        "ref": "17–18"
+      }
+    ]
+  },
+  {
+    "id": "battle-of-the-frigidus",
+    "title": "The battle of the Frigidus",
+    "summary": "Theodosius defeats a rival whose pagan generals are said to fight under images of Jupiter and Hercules. Christians say that God sent the wind that won the battle.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 394,
+      "end": 394
+    },
+    "sequence": 13943,
+    "era": "roman-christian-emperors",
+    "region": "balkans",
+    "place": "Vipava valley, Slovenia",
+    "locations": [
+      {
+        "place": "vipava-valley",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "city-of-god",
+        "ref": "5.26"
+      },
+      {
+        "work": "theodoret-church-history",
+        "ref": "5.24"
+      },
+      {
+        "work": "rufinus-church-history",
+        "ref": "11.33"
+      }
+    ],
+    "note": "The rival, Eugenius, was a Christian. Many historians now doubt that it was a battle over religion."
+  },
+  {
+    "id": "last-vestal",
+    "title": "The last Vestal",
+    "summary": "Theodosius’s niece Serena takes a necklace from a statue of the Great Mother. An old woman, the last of the Vestals, curses her.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 394,
+      "end": 394
+    },
+    "sequence": 13944,
+    "era": "roman-christian-emperors",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "palatine-hill",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "zosimus",
+        "ref": "5.38"
+      }
+    ],
+    "note": "The pagan writer Zosimus told the story a century later. The sacred fire must have gone out at about this time."
+  },
+  {
+    "id": "sibylline-books-destroyed",
+    "title": "The Sibylline Books are burned",
+    "summary": "The general Stilicho is accused of burning the prophecies that Rome had consulted for 900 years.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 402,
+      "end": 408
+    },
+    "sequence": 14023,
+    "era": "roman-last-pagans",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "temple-of-apollo-palatine",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "rutilius-namatianus",
+        "ref": "2.51–60"
+      }
+    ],
+    "note": "The only source is a poet who hated him."
+  },
+  {
+    "id": "etruscan-rites-against-alaric",
+    "title": "Etruscan rites against the Goths",
+    "summary": "With Rome under siege Etruscan diviners offer to call down lightning on the Goths. No one dares to hold the rites in public, and the city pays a ransom instead.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 408,
+      "end": 408
+    },
+    "sequence": 14083,
+    "era": "roman-last-pagans",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "zosimus",
+        "ref": "5.41"
+      }
+    ],
+    "note": "Zosimus says that Pope Innocent I agreed to the rites if they were held in secret. A Christian writer, Sozomen, disagrees."
+  },
+  {
+    "id": "macrobius-saturnalia",
+    "title": "A last banquet for the Saturnalia",
+    "summary": "Macrobius writes a dialogue in which Praetextatus, Symmachus and their friends spend the feast of Saturn talking about the old gods. All of them, says one, are really the Sun.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 430,
+      "end": 440
+    },
+    "sequence": 14303,
+    "era": "roman-last-pagans",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "macrobius",
+        "ref": "1.17–23"
+      }
+    ],
+    "note": "Macrobius may have been a Christian."
+  },
+  {
+    "id": "lupercalia-condemned",
+    "title": "A pope against the Lupercalia",
+    "summary": "Each February young men still run through Rome striking women with strips of goatskin. Pope Gelasius tells the Christians who defend the custom to run naked themselves.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 494,
+      "end": 496
+    },
+    "sequence": 14943,
+    "era": "roman-last-pagans",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "lupercal",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "gelasius-lupercalia",
+        "ref": "whole text"
+      },
+      {
+        "work": "livy",
+        "ref": "1.5"
+      },
+      {
+        "work": "plutarch-lives",
+        "ref": "Romulus 21"
+      }
+    ],
+    "note": "It is often said that he abolished it or turned it into another feast, but no evidence from the time says so."
+  },
+  {
+    "id": "pagans-of-sardinia",
+    "title": "The pagans of Sardinia",
+    "summary": "Pope Gregory the Great complains that mountain people in Sardinia still “adore stocks and stones”, and scolds landowners whose farm workers worship idols.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 594,
+      "end": 594
+    },
+    "sequence": 15943,
+    "era": "roman-last-pagans",
+    "region": "mediterranean",
+    "place": "Barbagia, Sardinia",
+    "locations": [
+      {
+        "place": "barbagia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "gregory-letters",
+        "ref": "4.23"
+      },
+      {
+        "work": "gregory-letters",
+        "ref": "4.25"
+      }
+    ]
+  },
+  {
+    "id": "pantheon-becomes-church",
+    "title": "The Pantheon becomes a church",
+    "summary": "The emperor Phocas gives the temple of all the gods to Pope Boniface IV, who dedicates it to Mary and all the martyrs. That saves the building.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 609,
+      "end": 609
+    },
+    "sequence": 16093,
+    "era": "roman-last-pagans",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "pantheon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "liber-pontificalis",
+        "ref": "69, Boniface IV"
+      },
+      {
+        "work": "bede",
+        "ref": "2.4"
+      }
+    ]
+  },
+  {
+    "id": "roman-academy-arrested",
+    "title": "Scholars accused of paganism",
+    "summary": "Pope Paul II jails members of Pomponio Leto’s Roman Academy, who take Latin names and keep Rome’s birthday. They are accused of plotting and of reviving paganism, and later freed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1468,
+      "end": 1468
+    },
+    "sequence": 24683,
+    "era": "roman-afterlife",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "platina-lives-of-the-popes",
+        "ref": "Paul II"
+      }
+    ]
+  },
+  {
+    "id": "temple-of-isis-found",
+    "title": "The temple of Isis is found at Pompeii",
+    "summary": "Diggers uncover a small temple with its paintings and statues almost whole. It feeds a European fashion for Egypt and its mysteries.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1764,
+      "end": 1766
+    },
+    "sequence": 27643,
+    "era": "roman-afterlife",
+    "region": "italy",
+    "place": "Pompeii",
+    "locations": [
+      {
+        "place": "pompeii",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temple of Isis, Pompeii"
+      }
+    ]
+  },
+  {
+    "id": "neptune-named",
+    "title": "A new planet is named after Neptune",
+    "summary": "Astronomers find an eighth planet and give it a Roman god’s name, like Mercury, Venus, Mars, Jupiter and Saturn before it. January, March and June still honour Janus, Mars and Juno.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1846,
+      "end": 1846
+    },
+    "sequence": 28463,
+    "era": "roman-afterlife",
+    "region": "world",
+    "place": "Berlin",
+    "locations": [
+      {
+        "place": "berlin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "galle-neptune",
+        "ref": "Discovery at the Berlin Observatory, 1846"
+      }
+    ]
+  },
+  {
+    "id": "cumont-on-mithras",
+    "title": "Where did Mithras come from?",
+    "summary": "The Belgian scholar Franz Cumont collects every known monument of Mithras and argues that the cult is Persian religion moved west.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1894,
+      "end": 1899
+    },
+    "sequence": 28943,
+    "era": "roman-afterlife",
+    "region": "western-europe",
+    "place": "Ghent",
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "cumont-mithras",
+        "ref": "Volumes 1–2"
+      }
+    ],
+    "note": "At a congress in Manchester in 1971 other scholars challenged this. Many now see a largely Roman creation with Persian names and colour."
+  },
+  {
+    "id": "altar-of-peace-rebuilt",
+    "title": "Mussolini rebuilds the Altar of Peace",
+    "summary": "Engineers freeze the ground to lift out the altar of Augustus. The Fascist government shows it off to link itself with the emperors.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1937,
+      "end": 1938
+    },
+    "sequence": 29373,
+    "era": "roman-afterlife",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "ara-pacis",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Ara Pacis, Rome, 1937–1938"
+      }
+    ]
+  },
+  {
+    "id": "london-mithraeum-found",
+    "title": "Crowds queue to see Mithras in London",
+    "summary": "Builders in the bombed City of London find a temple of Mithras from about AD 240. Hundreds of thousands of people come to look.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1954,
+      "end": 1954
+    },
+    "sequence": 29543,
+    "era": "roman-afterlife",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "london-mithraeum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Temple of Mithras, Walbrook, London"
+      }
+    ]
+  },
+  {
+    "id": "nova-roma",
+    "title": "The Roman gods are worshipped again",
+    "summary": "A group called Nova Roma forms to revive Roman religion and customs. Small communities in Italy and elsewhere keep the old festivals today.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1998,
+      "end": 1998
+    },
+    "sequence": 29983,
+    "era": "roman-afterlife",
+    "region": "world",
+    "traditions": [
+      "roman"
+    ],
+    "sources": [
+      {
+        "work": "nova-roma",
+        "ref": "Declaration of Nova Roma"
+      }
+    ]
+  }
+]

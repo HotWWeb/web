@@ -1001,6 +1001,11 @@
     {
       "event": "persian-ideas-and-judaism",
       "era": "judaism-return"
+    },
+    {
+      "event": "caligula-demands-worship",
+      "era": "judaism-rome",
+      "sequence": 1905
     }
   ],
   "people": [
