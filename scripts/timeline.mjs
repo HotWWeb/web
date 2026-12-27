@@ -51,20 +51,6 @@ function validateYears({ precision, start, end } = {}, fail) {
   if (start > end) fail("start is after end");
 }
 
-/** A shared event has a home era, and may name one era in each other tradition it belongs to. */
-function validateSharedEras({ era, sharedEras, traditions }, fail) {
-  if (sharedEras === undefined) return;
-  if (!sharedEras.length) fail("leave sharedEras out when there are none");
-  const used = new Set([lookup.era.get(era)?.tradition]);
-  for (const id of sharedEras) {
-    const tradition = lookup.era.get(id)?.tradition;
-    if (!tradition) fail(`unknown shared era "${id}"`);
-    else if (!traditions?.includes(tradition)) fail(`shared era "${id}" belongs to "${tradition}", which the event does not list`);
-    else if (used.has(tradition)) fail(`more than one era in "${tradition}"`);
-    used.add(tradition);
-  }
-}
-
 function validate(event, seen) {
   const fail = (message) => errors.push(`${event.id ?? "(no id)"}: ${message}`);
   if (!ID.test(event.id ?? "")) fail("id must be lowercase words joined by hyphens");
@@ -74,7 +60,6 @@ function validate(event, seen) {
   if (!["point", "span"].includes(event.kind)) fail(`unknown kind "${event.kind}"`);
   if (!Number.isInteger(event.sequence)) fail("sequence must be a whole number");
   if (!lookup.era.has(event.era)) fail(`unknown era "${event.era}"`);
-  validateSharedEras(event, fail);
   if (!lookup.region.has(event.region)) fail(`unknown region "${event.region}"`);
   validateTraditions(event.traditions, fail);
   validateSources(event.sources, fail);
@@ -126,7 +111,7 @@ function reviewDocument(tradition) {
   ];
   for (const era of eras.filter((era) => era.tradition === tradition.id)) {
     lines.push(`## ${era.name}`, "", "| Event | Date | Place | On the map | Summary | Source |", "| --- | --- | --- | --- | --- | --- |");
-    for (const event of list.filter((item) => item.era === era.id || item.sharedEras?.includes(era.id))) {
+    for (const event of list.filter((item) => item.era === era.id)) {
       const summary = event.note ? `${event.summary} _${event.note}_` : event.summary;
       const cells = [
         `**${event.title}**`,
