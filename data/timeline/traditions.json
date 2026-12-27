@@ -33,5 +33,10 @@
     "id": "norse",
     "name": "Norse religion and myth",
     "beginning": "ymir-and-the-void"
+  },
+  {
+    "id": "korea",
+    "name": "Korea: kingdoms and beliefs",
+    "beginning": "mireuk-makes-the-world"
   }
 ]
