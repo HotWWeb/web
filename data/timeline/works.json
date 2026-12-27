@@ -3843,5 +3843,130 @@
     "id": "sefer-zerubbabel",
     "name": "Book of Zerubbabel (Sefer Zerubbabel)",
     "kind": "Jewish apocalypse"
+  },
+  {
+    "id": "changsega",
+    "name": "Song of Creation (Changsega), a shaman song written down by Son Jin-tae",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "goryeo-dogyeong",
+    "name": "Xu Jing, Illustrated Account of Goryeo",
+    "kind": "travel account"
+  },
+  {
+    "id": "gwanggaeto-stele",
+    "name": "Stele of King Gwanggaeto, Ji'an",
+    "kind": "inscription"
+  },
+  {
+    "id": "mireuksa-inscription",
+    "name": "Inscription found in the west pagoda of Mireuksa (AD 639)",
+    "kind": "inscription"
+  },
+  {
+    "id": "seongdeok-bell",
+    "name": "Inscription on the Bell of King Seongdeok",
+    "kind": "inscription"
+  },
+  {
+    "id": "four-mountain-steles",
+    "name": "Choe Chiwon, Inscriptions of the Four Mountains",
+    "kind": "inscription"
+  },
+  {
+    "id": "kojiki",
+    "name": "Record of Ancient Matters (Kojiki)",
+    "kind": "ancient text"
+  },
+  {
+    "id": "jikji-colophon",
+    "name": "Jikji of 1377, National Library of France",
+    "kind": "printed book"
+  },
+  {
+    "id": "bulssi-japbyeon",
+    "name": "Jeong Dojeon, Arguments against Buddhism",
+    "kind": "Confucian text"
+  },
+  {
+    "id": "hunminjeongeum",
+    "name": "Correct Sounds for the Instruction of the People (Hunminjeongeum)",
+    "kind": "state record"
+  },
+  {
+    "id": "worin-seokbo",
+    "name": "Episodes from the Life of the Buddha and Songs of the Moon's Reflection (Worin seokbo)",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "gyeongguk-daejeon",
+    "name": "Great Code of State Administration (Gyeongguk daejeon)",
+    "kind": "state record"
+  },
+  {
+    "id": "ten-diagrams",
+    "name": "Yi Hwang, Ten Diagrams on Sage Learning",
+    "kind": "Confucian text"
+  },
+  {
+    "id": "seonghak-jibyo",
+    "name": "Yi I, Essentials of the Learning of the Sages",
+    "kind": "Confucian text"
+  },
+  {
+    "id": "buncheung-seorok",
+    "name": "Records of Samyeongdang Yujeong",
+    "kind": "Buddhist text"
+  },
+  {
+    "id": "dallet",
+    "name": "Charles Dallet, History of the Church of Korea",
+    "kind": "history"
+  },
+  {
+    "id": "andrew-kim-letters",
+    "name": "Letters of Andrew Kim Taegon",
+    "kind": "letter"
+  },
+  {
+    "id": "donggyeong-daejeon",
+    "name": "Choe Je-u, Great Scripture in Eastern Learning",
+    "kind": "Donghak scripture"
+  },
+  {
+    "id": "korea-missions",
+    "name": "Annual reports of the Protestant missions in Korea",
+    "kind": "letter"
+  },
+  {
+    "id": "annexation-treaty",
+    "name": "Japan–Korea Annexation Treaty of 1910",
+    "kind": "state record"
+  },
+  {
+    "id": "tasan-works",
+    "name": "Jeong Yagyong, Collected Works",
+    "kind": "Confucian text"
+  },
+  {
+    "id": "daejonggyo-tradition",
+    "name": "Tradition of Daejonggyo",
+    "kind": "local tradition"
+  },
+  {
+    "id": "bojo-stele",
+    "name": "Stele of the National Preceptor Bojo (Jinul)",
+    "kind": "inscription"
+  },
+  {
+    "id": "local-tradition-yeongam",
+    "name": "Tradition of Wang In at Yeongam",
+    "kind": "local tradition"
+  },
+  {
+    "id": "xin-tangshu",
+    "name": "New Book of Tang",
+    "kind": "dynastic history"
   }
 ]
