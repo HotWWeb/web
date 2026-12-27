@@ -5,7 +5,7 @@ import mapboxgl, { type GeoJSONSource, type Map as MapboxMap } from "mapbox-gl";
 import "mapbox-gl/dist/mapbox-gl.css";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { FollowedJourney } from "@/timeline/journeys";
-import { boundsOf, eventPlaces, type PlaceEvents, type Point } from "@/timeline/map";
+import { boundsOf, eventPlaces, mapLine, type PlaceEvents, type Point } from "@/timeline/map";
 import type { Place, TimelineEvent } from "@/timeline/types";
 import { addJourneyLayers, drawJourneys, JOURNEY_TARGETS } from "./journeyLayers";
 import styles from "./EventMap.module.css";
@@ -247,7 +247,7 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
     // A route can visit a place twice, but its name is shown once.
     setData(map, "selection", placeCollection([...new Set(selectedPlaces)]));
     setData(map, "route", selectedEvent?.route
-      ? { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: { type: "LineString", coordinates: selectedPlaces.map(toPoint) } }] }
+      ? { type: "FeatureCollection", features: [{ type: "Feature", properties: {}, geometry: { type: "MultiLineString", coordinates: mapLine(selectedPlaces.map(toPoint)) } }] }
       : emptyCollection());
   }, [selectedPlaces, selectedEvent, styleLoads]);
 
