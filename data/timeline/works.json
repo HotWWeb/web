@@ -1375,6 +1375,11 @@
     "kind": "law"
   },
   {
+    "id": "french-royal-edicts",
+    "name": "Royal edicts of France",
+    "kind": "law"
+  },
+  {
     "id": "lourdes-documents",
     "name": "Documents on the apparitions at Lourdes",
     "kind": "Church document"
@@ -2696,7 +2701,7 @@
   },
   {
     "id": "cassius-dio",
-    "name": "Cassius Dio, Roman History",
+    "name": "Cassius Dio, Roman History (books as numbered in the Loeb edition)",
     "kind": "ancient history"
   },
   {
