@@ -13,6 +13,8 @@ interface Props {
   dawn?: boolean;
   /** The tradition telling it, when that is not the one whose line it is on. */
   teller?: string;
+  /** The other tradition it belongs to as much, on a line between two bands. */
+  partner?: string;
   /** Who else tells it. */
   also?: string;
   selectedId: string | null;
@@ -21,7 +23,7 @@ interface Props {
 }
 
 /** One event, or a count of events too close to tell apart, which zooms in on them. */
-export function EventMarker({ marker, y, dawn, teller, also, selectedId, onSelect, onZoomTo }: Props) {
+export function EventMarker({ marker, y, dawn, teller, partner, also, selectedId, onSelect, onZoomTo }: Props) {
   const [{ event }] = marker.points;
   const cluster = marker.points.length > 1;
   const text = cluster ? describeCluster(marker.points) : dawn ? `Dawn of time: ${event.title}${also ? `\n${also}` : ""}` : `${event.title}, ${formatDate(event.date)}${also ? `\n${also}` : ""}`;
@@ -38,7 +40,7 @@ export function EventMarker({ marker, y, dawn, teller, also, selectedId, onSelec
       style={{ left: marker.x, top: y }}
       onClick={() => (cluster ? onZoomTo(clusterRange(marker)) : onSelect(event))}
     >
-      <span>{cluster && marker.points.length}</span>
+      <span>{partner && <i data-tradition={partner} />}{cluster && marker.points.length}</span>
     </button>
   );
 }

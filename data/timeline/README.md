@@ -75,6 +75,7 @@ A link joins a tradition's closed band to its neighbour's line from the beginnin
 
 - `tradition` and `with`: the tradition that branches off, and the one it runs along with. They must be next to each other in `traditions.json`, or the link is not drawn.
 - `until`: the last event of the shared stretch. It must be a `point` event told by both.
+- `mutual` (optional): `true` when neither broke away from the other. The shared line then runs between the two bands and both curve away from it.
 - `label`: a few words shown in the empty part of the band. `note`: one or two sentences shown when it is pointed at.
 - `certainty`: `accepted` if historians broadly agree, `debated` if they do not.
 - `sources`: as for events.
