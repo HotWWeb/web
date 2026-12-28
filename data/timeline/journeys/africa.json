@@ -1,0 +1,504 @@
+[
+  {
+    "id": "anokye-and-osei-tutu",
+    "title": "Founders of Asante",
+    "summary": "A prince and a priest build a nation.",
+    "people": [
+      "osei-tutu-and-anokye"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1680,
+      "end": 1717
+    },
+    "sequence": 26800,
+    "traditions": [
+      "africa"
+    ],
+    "event": "golden-stool",
+    "stops": [
+      {
+        "place": "kumasi",
+        "certainty": "known",
+        "summary": "Anokye plants a tree that lives, brings down the stool and gives the Asante their laws.",
+        "event": "golden-stool",
+        "sources": [
+          {
+            "work": "rattray-ashanti",
+            "ref": "The Golden Stool"
+          }
+        ]
+      }
+    ],
+    "note": "Known from Asante oral tradition."
+  },
+  {
+    "id": "kimpa-vita-to-the-capital",
+    "title": "Kimpa Vita restores the capital",
+    "summary": "She leads her people from the hills back to the empty city.",
+    "people": [
+      "kimpa-vita-of-kongo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1704,
+      "end": 1706
+    },
+    "sequence": 27040,
+    "traditions": [
+      "africa"
+    ],
+    "event": "kimpa-vita",
+    "stops": [
+      {
+        "place": "mount-kibangu",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1704,
+          "end": 1704
+        },
+        "summary": "She recovers from an illness as St Anthony and calls on King Pedro IV to come down from Mount Kibangu.",
+        "sources": [
+          {
+            "work": "thornton-kongo",
+            "ref": "The prophecy"
+          }
+        ]
+      },
+      {
+        "place": "mbanza-kongo",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1704,
+          "end": 1706
+        },
+        "summary": "She settles in the ruined cathedral.",
+        "event": "kimpa-vita",
+        "sources": [
+          {
+            "work": "thornton-kongo",
+            "ref": "The reoccupation of São Salvador"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "equiano-crosses-the-ocean",
+    "title": "Equiano’s passage",
+    "summary": "From a village to slavery, the sea and London.",
+    "people": [
+      "olaudah-equiano"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1753,
+      "end": 1797
+    },
+    "sequence": 27530,
+    "traditions": [
+      "africa"
+    ],
+    "event": "equiano-writes",
+    "stops": [
+      {
+        "place": "isseke",
+        "certainty": "approximate",
+        "date": {
+          "precision": "approximate",
+          "start": 1753,
+          "end": 1756
+        },
+        "summary": "He is kidnapped with his sister. The village, called Essaka, has been placed at Isseke.",
+        "sources": [
+          {
+            "work": "equiano",
+            "ref": "Chapters 1 and 2"
+          }
+        ]
+      },
+      {
+        "place": "barbados",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1754,
+          "end": 1757
+        },
+        "summary": "He fears that the white men are bad spirits. He is not sold here and is sent on to Virginia.",
+        "sources": [
+          {
+            "work": "equiano",
+            "ref": "Chapter 2"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1786,
+          "end": 1797
+        },
+        "summary": "He settles, writes his book and works to end the trade.",
+        "event": "equiano-writes",
+        "sources": [
+          {
+            "work": "equiano",
+            "ref": "Chapter 12"
+          }
+        ]
+      }
+    ],
+    "note": "Follows his own book. Some historians think that he was born in Carolina."
+  },
+  {
+    "id": "makhanda-to-robben-island",
+    "title": "Makhanda’s last fight",
+    "summary": "He gives himself up to bring peace.",
+    "people": [
+      "makhanda-nxele"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1819,
+      "end": 1820
+    },
+    "sequence": 28190,
+    "traditions": [
+      "africa"
+    ],
+    "event": "makhanda-attacks-grahamstown",
+    "stops": [
+      {
+        "place": "makhanda",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1819,
+          "end": 1819
+        },
+        "summary": "He leads thousands of men against the garrison in April.",
+        "event": "makhanda-attacks-grahamstown",
+        "sources": [
+          {
+            "work": "peires-dead",
+            "ref": "Nxele and Ntsikana"
+          }
+        ]
+      },
+      {
+        "place": "robben-island",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1819,
+          "end": 1820
+        },
+        "summary": "He is held here, and drowns while escaping in 1820. For years people wait for him to return.",
+        "sources": [
+          {
+            "work": "peires-dead",
+            "ref": "Nxele and Ntsikana"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nehanda-taken",
+    "title": "Nehanda is taken to Salisbury",
+    "summary": "The medium is captured, tried and hanged.",
+    "people": [
+      "nehanda"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1896,
+      "end": 1898
+    },
+    "sequence": 28960,
+    "traditions": [
+      "africa"
+    ],
+    "event": "first-chimurenga",
+    "stops": [
+      {
+        "place": "mazowe",
+        "certainty": "known",
+        "summary": "She is accused of the killing of an official.",
+        "event": "first-chimurenga",
+        "sources": [
+          {
+            "work": "ranger-revolt",
+            "ref": "The Shona rising"
+          }
+        ]
+      },
+      {
+        "place": "harare",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1897,
+          "end": 1898
+        },
+        "summary": "She refuses baptism and is hanged on 27 April 1898.",
+        "sources": [
+          {
+            "work": "ranger-revolt",
+            "ref": "The trials"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "shembe-preaches",
+    "title": "Shembe finds his holy mountain",
+    "summary": "He walks through Natal healing and singing.",
+    "people": [
+      "isaiah-shembe"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1910,
+      "end": 1935
+    },
+    "sequence": 29100,
+    "traditions": [
+      "africa"
+    ],
+    "event": "shembe-nazareth-church",
+    "stops": [
+      {
+        "place": "durban",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1910,
+          "end": 1910
+        },
+        "summary": "He begins to baptise followers in the sea.",
+        "sources": [
+          {
+            "work": "gunner-shembe",
+            "ref": "The founding of the church"
+          }
+        ]
+      },
+      {
+        "place": "ekuphakameni",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1911,
+          "end": 1935
+        },
+        "summary": "He buys land for a holy village.",
+        "event": "shembe-nazareth-church",
+        "sources": [
+          {
+            "work": "gunner-shembe",
+            "ref": "The founding of the church"
+          }
+        ]
+      },
+      {
+        "place": "nhlangakazi",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1913,
+          "end": 1935
+        },
+        "summary": "He leads a pilgrimage to the mountain each January.",
+        "sources": [
+          {
+            "work": "gunner-shembe",
+            "ref": "The pilgrimage"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mekatilili-walks-home",
+    "title": "Mekatilili walks home",
+    "summary": "Exiled to the far side of Kenya, she comes back.",
+    "people": [
+      "mekatilili-wa-menza"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1913,
+      "end": 1919
+    },
+    "sequence": 29130,
+    "traditions": [
+      "africa"
+    ],
+    "event": "mekatilili",
+    "stops": [
+      {
+        "place": "kaya-fungo",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1913,
+          "end": 1913
+        },
+        "summary": "She calls the people to swear the oath of women.",
+        "event": "mekatilili",
+        "sources": [
+          {
+            "work": "brantley-giriama",
+            "ref": "The oaths"
+          }
+        ]
+      },
+      {
+        "place": "mombasa",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1913,
+          "end": 1914
+        },
+        "summary": "She is arrested in October and taken away.",
+        "sources": [
+          {
+            "work": "brantley-giriama",
+            "ref": "Exile"
+          }
+        ]
+      },
+      {
+        "place": "kisii",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1914,
+          "end": 1914
+        },
+        "summary": "She escapes from prison.",
+        "sources": [
+          {
+            "work": "brantley-giriama",
+            "ref": "Exile"
+          }
+        ]
+      },
+      {
+        "place": "kaya-fungo",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1914,
+          "end": 1919
+        },
+        "summary": "She is home in time for the fighting of 1914, is caught again, and is freed in 1919.",
+        "sources": [
+          {
+            "work": "brantley-giriama",
+            "ref": "The rising"
+          }
+        ]
+      }
+    ],
+    "note": "That she walked the whole way is oral tradition."
+  },
+  {
+    "id": "kimbangu-in-prison",
+    "title": "Kimbangu’s thirty years",
+    "summary": "Five months of preaching, and thirty years in prison.",
+    "people": [
+      "simon-kimbangu"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1921,
+      "end": 1960
+    },
+    "sequence": 29210,
+    "traditions": [
+      "africa"
+    ],
+    "event": "kimbangu",
+    "stops": [
+      {
+        "place": "nkamba",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1921,
+          "end": 1921
+        },
+        "summary": "He heals a sick woman in April.",
+        "event": "kimbangu",
+        "sources": [
+          {
+            "work": "martin-kimbangu",
+            "ref": "The ministry of 1921"
+          }
+        ]
+      },
+      {
+        "place": "lubumbashi",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1921,
+          "end": 1951
+        },
+        "summary": "He dies in prison here on 12 October 1951.",
+        "sources": [
+          {
+            "work": "martin-kimbangu",
+            "ref": "Prison and death"
+          }
+        ]
+      },
+      {
+        "place": "nkamba",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1960,
+          "end": 1960
+        },
+        "summary": "His body is brought home, and Nkamba becomes a “New Jerusalem”.",
+        "sources": [
+          {
+            "work": "martin-kimbangu",
+            "ref": "The church today"
+          }
+        ]
+      }
+    ]
+  }
+]

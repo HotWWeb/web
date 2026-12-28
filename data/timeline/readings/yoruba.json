@@ -1,0 +1,24 @@
+{
+  "events": [
+    {
+      "event": "sokoto-caliphate",
+      "era": "yoruba-atlantic",
+      "title": "Jihad reaches the Yoruba",
+      "summary": "Usman dan Fodio’s movement founds a Muslim state in the north. From Ilorin, which breaks away from Oyo in 1817, it brings Islam and war deep into Yoruba country. Today perhaps half of the Yoruba are Muslims.",
+      "sequence": 28040
+    },
+    {
+      "event": "enslaved-muslims-in-the-americas",
+      "era": "yoruba-atlantic",
+      "title": "Yoruba Muslims in Bahia",
+      "summary": "Many people taken to Bahia after the wars of Oyo are Yoruba, there called Nagô. Muslims among them lead the rising of 1835 in Salvador. In the harsh years that follow, many who are freed go back to Lagos and Ouidah.",
+      "sequence": 27300
+    },
+    {
+      "event": "atlantic-slave-trade",
+      "era": "yoruba-oyo",
+      "title": "The Atlantic slave trade",
+      "summary": "European ships carry 12.5 million Africans to the Americas, and nearly two million die at sea. Yoruba captives come mostly late, between 1780 and 1850. They are called Lucumí in Cuba and Nagô in Brazil, and their religion shapes both."
+    }
+  ]
+}

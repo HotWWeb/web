@@ -1,0 +1,67 @@
+{
+  "events": [
+    {
+      "event": "kushite-dynasty",
+      "era": "africa-kush",
+      "title": "Kings of Kush rule Egypt",
+      "summary": "Kings from Napata, in today’s Sudan, rule both lands. They believe that Amun lives inside the flat topped mountain of Jebel Barkal and picks their kings.",
+      "sequence": 190
+    },
+    {
+      "event": "piye-conquers-egypt",
+      "era": "africa-kush",
+      "sequence": 200
+    },
+    {
+      "event": "frumentius-in-aksum",
+      "era": "africa-kush",
+      "title": "Aksum turns from Mahrem to Christ",
+      "summary": "King Ezana’s early inscriptions thank the war god Mahrem. Later ones thank the “Lord of Heaven”, and his coins change from the crescent to the cross.",
+      "sequence": 13280
+    },
+    {
+      "event": "takrur-and-ghana",
+      "era": "africa-kingdoms",
+      "title": "The sacred grove of Ghana",
+      "summary": "Al-Bakri writes in 1068 of a king of Ghana who keeps the religion of his ancestors beside a Muslim town. Domed huts and thickets near his own town hold the images and the royal graves, guarded by priests.",
+      "note": "Al-Bakri never went there and relied on travellers. The king was of the Soninke people.",
+      "sources": [
+        {
+          "work": "al-bakri",
+          "ref": "On Ghana"
+        }
+      ],
+      "sequence": 20300
+    },
+    {
+      "event": "kongo-baptism",
+      "era": "africa-atlantic",
+      "title": "A king of Kongo is baptised",
+      "summary": "The king sees new rites that may give power over the spirit world. A cross already stood in Kongo thought for the meeting of the living and the dead. Many keep their healers and sacred nkisi objects beside the new faith.",
+      "sources": [
+        {
+          "work": "macgaffey-kongo",
+          "ref": "The Kongo cosmos"
+        },
+        {
+          "work": "thornton-kongo",
+          "ref": "Kongo Christianity"
+        }
+      ],
+      "sequence": 24910
+    },
+    {
+      "event": "uganda-martyrs",
+      "era": "africa-colonial",
+      "title": "Buganda’s king and the new religions",
+      "summary": "The Kabaka of Buganda had many shrines to the lubaale, spirits of heroes and of the lake. Mwanga II kills young Christians at his court who put another lord above him. In the wars that follow, the old shrines are burned.",
+      "sequence": 28850
+    }
+  ],
+  "people": [
+    {
+      "person": "piye",
+      "group": "africa-founders"
+    }
+  ]
+}

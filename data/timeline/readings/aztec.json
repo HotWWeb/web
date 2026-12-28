@@ -1,0 +1,29 @@
+{
+  "events": [
+    {
+      "event": "our-lady-of-guadalupe",
+      "era": "aztec-colonial",
+      "summary": "By tradition Mary appears on the hill of Tepeyac and speaks Nahuatl to Juan Diego. Friars complain that people come there to worship Tonantzin, “our mother”, as they did before.",
+      "note": "The complaint is Sahagún’s, from 1576. Whether a goddess had a temple at Tepeyac is debated.",
+      "sources": [
+        {
+          "work": "florentine-codex-text",
+          "ref": "Book 11, appendix"
+        }
+      ],
+      "sequence": 25310
+    },
+    {
+      "event": "sihyaj-kahk-arrives",
+      "era": "aztec-teotihuacan",
+      "title": "Teotihuacan reaches the Maya",
+      "summary": "A lord linked with Teotihuacan arrives at Tikal in January 378 and its king dies the same day. The storm god and the war serpent of central Mexico now appear in Maya art."
+    }
+  ],
+  "people": [
+    {
+      "person": "pedro-de-alvarado",
+      "group": "aztec-witnesses"
+    }
+  ]
+}

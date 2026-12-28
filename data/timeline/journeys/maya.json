@@ -1,0 +1,548 @@
+[
+  {
+    "id": "sihyaj-kahk-to-tikal",
+    "title": "Sihyaj K’ahk’ comes to Tikal",
+    "summary": "Texts follow him from the west to Tikal in January 378.",
+    "people": [
+      "sihyaj-kahk"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 378,
+      "end": 378
+    },
+    "sequence": 13780,
+    "traditions": [
+      "maya"
+    ],
+    "event": "sihyaj-kahk-arrives",
+    "stops": [
+      {
+        "place": "teotihuacan",
+        "certainty": "known",
+        "summary": "The city whose weapons and gods he brings.",
+        "assumed": true
+      },
+      {
+        "place": "el-peru",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He is named here eight days before he reaches Tikal.",
+        "sources": [
+          {
+            "work": "maya-inscriptions",
+            "ref": "El Perú, Stela 15"
+          }
+        ]
+      },
+      {
+        "place": "tikal",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He arrives, and the king “enters the water”, a way to say that he died.",
+        "event": "sihyaj-kahk-arrives",
+        "sources": [
+          {
+            "work": "maya-inscriptions",
+            "ref": "Tikal, Stela 31"
+          }
+        ]
+      }
+    ],
+    "note": "The start at Teotihuacan is inferred from the art and names that came with him."
+  },
+  {
+    "id": "yax-kuk-mo-to-copan",
+    "title": "Yax K’uk’ Mo’ takes the kingship",
+    "summary": "He receives the signs of a king and travels 152 days to Copán.",
+    "people": [
+      "yax-kuk-mo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 426,
+      "end": 427
+    },
+    "sequence": 14260,
+    "traditions": [
+      "maya"
+    ],
+    "event": "copan-founded",
+    "stops": [
+      {
+        "place": "teotihuacan",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 426,
+          "end": 426
+        },
+        "summary": "He takes the royal sceptre at a “house of origins”, which many scholars place at Teotihuacan.",
+        "sources": [
+          {
+            "work": "maya-inscriptions",
+            "ref": "Copán, Altar Q"
+          }
+        ]
+      },
+      {
+        "place": "copan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 427,
+          "end": 427
+        },
+        "summary": "He arrives as the first king of a new line.",
+        "event": "copan-founded",
+        "sources": [
+          {
+            "work": "maya-inscriptions",
+            "ref": "Copán, Altar Q"
+          }
+        ]
+      }
+    ],
+    "note": "Altar Q, carved in 776, tells of the journey. Study of his bones suggests that he grew up in the central lowlands."
+  },
+  {
+    "id": "lady-six-sky-to-naranjo",
+    "title": "Lady Six Sky goes to Naranjo",
+    "summary": "Her father sends her to restore a ruined royal house.",
+    "people": [
+      "lady-six-sky-of-naranjo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 682,
+      "end": 682
+    },
+    "sequence": 16820,
+    "traditions": [
+      "maya"
+    ],
+    "event": "lady-six-sky",
+    "stops": [
+      {
+        "place": "dos-pilas",
+        "certainty": "known",
+        "summary": "Home of her father, B’alaj Chan K’awiil.",
+        "assumed": true
+      },
+      {
+        "place": "naranjo",
+        "certainty": "known",
+        "by": "land",
+        "summary": "She arrives in August 682 and performs rites at the temple three days later.",
+        "event": "lady-six-sky",
+        "sources": [
+          {
+            "work": "maya-inscriptions",
+            "ref": "Naranjo, Stela 24"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kan-bahlam-against-tonina",
+    "title": "Kan Bahlam attacks Toniná",
+    "summary": "The king of Palenque raids a rival city in the hills.",
+    "people": [
+      "kan-bahlam"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 687,
+      "end": 687
+    },
+    "sequence": 16870,
+    "traditions": [
+      "maya"
+    ],
+    "stops": [
+      {
+        "place": "palenque",
+        "certainty": "known",
+        "summary": "He rules from the city of his father, Pakal.",
+        "sources": [
+          {
+            "work": "maya-inscriptions",
+            "ref": "Palenque, Temple of the Sun"
+          }
+        ]
+      },
+      {
+        "place": "tonina",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He defeats its king.",
+        "sources": [
+          {
+            "work": "maya-inscriptions",
+            "ref": "Palenque, Temple XVII panel"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "guerrero-in-yucatan",
+    "title": "A shipwrecked sailor stays",
+    "summary": "He is wrecked on the way from Panama to Santo Domingo and lives the rest of his life among the Maya.",
+    "people": [
+      "gonzalo-guerrero"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1511,
+      "end": 1536
+    },
+    "sequence": 25110,
+    "traditions": [
+      "maya"
+    ],
+    "event": "guerrero-joins-the-maya",
+    "stops": [
+      {
+        "place": "tulum",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1511,
+          "end": 1511
+        },
+        "summary": "The ship’s boat drifts to the east coast of Yucatán.",
+        "sources": [
+          {
+            "work": "bernal-diaz",
+            "ref": "Gonzalo Guerrero and Jerónimo de Aguilar"
+          }
+        ]
+      },
+      {
+        "place": "chetumal",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1512,
+          "end": 1535
+        },
+        "summary": "He marries a lord’s daughter and leads men in war.",
+        "event": "guerrero-joins-the-maya",
+        "sources": [
+          {
+            "work": "landa-relacion-text",
+            "ref": "The shipwrecked Spaniards"
+          }
+        ]
+      }
+    ],
+    "note": "The place of the wreck is not known. A Spanish report of 1536 describes his body."
+  },
+  {
+    "id": "alvarado-to-guatemala",
+    "title": "Alvarado conquers the highlands",
+    "summary": "Cortés’ captain marches south with Spaniards and thousands of allies from central Mexico.",
+    "people": [
+      "pedro-de-alvarado"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1523,
+      "end": 1524
+    },
+    "sequence": 25230,
+    "traditions": [
+      "maya",
+      "aztec"
+    ],
+    "event": "alvarado-conquers-the-kiche",
+    "stops": [
+      {
+        "place": "mexico-city",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1523,
+          "end": 1523
+        },
+        "summary": "He leaves in December 1523.",
+        "sources": [
+          {
+            "work": "bernal-diaz",
+            "ref": "Alvarado’s march to Guatemala"
+          }
+        ]
+      },
+      {
+        "place": "quetzaltenango",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1524,
+          "end": 1524
+        },
+        "summary": "He defeats the K’iche’ army in battle.",
+        "event": "alvarado-conquers-the-kiche",
+        "sources": [
+          {
+            "work": "alvarado-letters",
+            "ref": "First letter, 11 April 1524"
+          }
+        ]
+      },
+      {
+        "place": "qumarkaj",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1524,
+          "end": 1524
+        },
+        "summary": "He burns the kings and their city.",
+        "sources": [
+          {
+            "work": "alvarado-letters",
+            "ref": "First letter, 11 April 1524"
+          }
+        ]
+      },
+      {
+        "place": "iximche",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1524,
+          "end": 1524
+        },
+        "summary": "The Kaqchikel receive him as an ally. Within months his demands for gold turn them against him.",
+        "sources": [
+          {
+            "work": "annals-of-the-kaqchikels",
+            "ref": "The coming of the Spaniards"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "landa-in-yucatan",
+    "title": "Landa in Yucatán and Spain",
+    "summary": "He comes as a young friar, is sent home to face judges, and returns as bishop.",
+    "people": [
+      "diego-de-landa"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1549,
+      "end": 1579
+    },
+    "sequence": 25490,
+    "traditions": [
+      "maya"
+    ],
+    "stops": [
+      {
+        "place": "merida-yucatan",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1549,
+          "end": 1549
+        },
+        "summary": "He arrives with a small group of Franciscans.",
+        "sources": [
+          {
+            "work": "clendinnen-ambivalent",
+            "ref": "The Franciscans in Yucatan"
+          }
+        ]
+      },
+      {
+        "place": "mani-yucatan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1562,
+          "end": 1562
+        },
+        "summary": "He holds trials and burns books and images.",
+        "event": "mani-book-burning",
+        "sources": [
+          {
+            "work": "clendinnen-ambivalent",
+            "ref": "The trials of 1562"
+          }
+        ]
+      },
+      {
+        "place": "madrid",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1564,
+          "end": 1572
+        },
+        "summary": "He defends himself before the Council of the Indies and is cleared.",
+        "event": "landa-writes",
+        "sources": [
+          {
+            "work": "clendinnen-ambivalent",
+            "ref": "Landa in Spain"
+          }
+        ]
+      },
+      {
+        "place": "merida-yucatan",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1573,
+          "end": 1579
+        },
+        "summary": "He returns as bishop and dies here in 1579.",
+        "sources": [
+          {
+            "work": "clendinnen-ambivalent",
+            "ref": "Landa as bishop"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ximenez-among-the-kiche",
+    "title": "Ximénez among the K’iche’",
+    "summary": "He sails from Spain, learns K’iche’ and copies its greatest book.",
+    "people": [
+      "francisco-ximenez"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1688,
+      "end": 1729
+    },
+    "sequence": 26880,
+    "traditions": [
+      "maya"
+    ],
+    "stops": [
+      {
+        "place": "guatemala",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1688,
+          "end": 1688
+        },
+        "summary": "He arrives as a young Dominican.",
+        "sources": [
+          {
+            "work": "ximenez-history",
+            "ref": "The author’s life"
+          }
+        ]
+      },
+      {
+        "place": "chichicastenango",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1701,
+          "end": 1703
+        },
+        "summary": "He copies and translates the Popol Vuh.",
+        "event": "ximenez-copies-popol-vuh",
+        "sources": [
+          {
+            "work": "popol-vuh",
+            "ref": "The Newberry Library manuscript"
+          }
+        ]
+      },
+      {
+        "place": "rabinal",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1704,
+          "end": 1714
+        },
+        "summary": "He serves as priest here.",
+        "sources": [
+          {
+            "work": "ximenez-history",
+            "ref": "The author’s life"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "canek-rises",
+    "title": "Canek’s short reign",
+    "summary": "From a village feast to the scaffold in under a month.",
+    "people": [
+      "jacinto-canek"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1761,
+      "end": 1761
+    },
+    "sequence": 27610,
+    "traditions": [
+      "maya"
+    ],
+    "event": "canek-uprising",
+    "stops": [
+      {
+        "place": "cisteil",
+        "certainty": "approximate",
+        "summary": "He calls on the people after Mass and is crowned.",
+        "event": "canek-uprising",
+        "sources": [
+          {
+            "work": "clendinnen-ambivalent",
+            "ref": "Later risings"
+          }
+        ]
+      },
+      {
+        "place": "merida-yucatan",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He is captured and executed in the main square on 14 December.",
+        "sources": [
+          {
+            "work": "clendinnen-ambivalent",
+            "ref": "Later risings"
+          }
+        ]
+      }
+    ]
+  }
+]

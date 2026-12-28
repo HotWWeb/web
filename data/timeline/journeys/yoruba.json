@@ -1,0 +1,520 @@
+[
+  {
+    "id": "oranmiyan-founds-kingdoms",
+    "title": "Oranmiyan’s travels",
+    "summary": "From Ife to Benin and Oyo, he plants two lines of kings.",
+    "people": [
+      "oranmiyan-of-ife"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1170,
+      "end": 1300
+    },
+    "sequence": 21700,
+    "traditions": [
+      "yoruba"
+    ],
+    "event": "oranmiyan",
+    "stops": [
+      {
+        "place": "ife",
+        "certainty": "known",
+        "summary": "He is born into the family of Oduduwa.",
+        "sources": [
+          {
+            "work": "yoruba-oral-history",
+            "ref": "The line of Oduduwa"
+          }
+        ]
+      },
+      {
+        "place": "benin-city",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He finds the land too troublesome, and leaves it to his son Eweka.",
+        "sources": [
+          {
+            "work": "yoruba-oral-history",
+            "ref": "The founding of the Benin dynasty"
+          }
+        ]
+      },
+      {
+        "place": "old-oyo",
+        "certainty": "known",
+        "by": "land",
+        "summary": "A snake with a charm about its neck shows him where to build.",
+        "sources": [
+          {
+            "work": "johnson-yorubas",
+            "ref": "Oranyan"
+          }
+        ]
+      }
+    ],
+    "note": "Legend. Benin and Oyo tell it differently."
+  },
+  {
+    "id": "shango-leaves-oyo",
+    "title": "Shango’s last road",
+    "summary": "The king leaves his city in grief. His followers will not believe him dead.",
+    "people": [
+      "shango-of-oyo"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1350,
+      "end": 1500
+    },
+    "sequence": 23500,
+    "traditions": [
+      "yoruba"
+    ],
+    "event": "shango",
+    "stops": [
+      {
+        "place": "old-oyo",
+        "certainty": "known",
+        "summary": "He rules for seven years before lightning destroys his palace.",
+        "event": "shango",
+        "sources": [
+          {
+            "work": "johnson-yorubas",
+            "ref": "Sango, son of Oranyan"
+          }
+        ]
+      }
+    ],
+    "note": "Legend. The place where he ended, called Koso, is not mapped."
+  },
+  {
+    "id": "crowther-from-slave-to-bishop",
+    "title": "Ajayi Crowther’s life",
+    "summary": "Captive, teacher, translator and bishop.",
+    "people": [
+      "samuel-ajayi-crowther"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1821,
+      "end": 1891
+    },
+    "sequence": 28210,
+    "traditions": [
+      "yoruba"
+    ],
+    "event": "crowther-captured",
+    "stops": [
+      {
+        "place": "osoogun",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1821,
+          "end": 1821
+        },
+        "summary": "He is captured with his mother and sisters.",
+        "sources": [
+          {
+            "work": "crowther-letter",
+            "ref": "The whole letter"
+          }
+        ]
+      },
+      {
+        "place": "lagos",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1821,
+          "end": 1822
+        },
+        "summary": "He is sold to Portuguese traders and put on a ship.",
+        "sources": [
+          {
+            "work": "crowther-letter",
+            "ref": "The whole letter"
+          }
+        ]
+      },
+      {
+        "place": "freetown",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1822,
+          "end": 1822
+        },
+        "summary": "The British navy sets him free. He is baptised here in 1825.",
+        "sources": [
+          {
+            "work": "crowther-letter",
+            "ref": "The whole letter"
+          }
+        ]
+      },
+      {
+        "place": "badagry",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1845,
+          "end": 1846
+        },
+        "summary": "He comes back as a priest.",
+        "sources": [
+          {
+            "work": "peel-encounter",
+            "ref": "The missions"
+          }
+        ]
+      },
+      {
+        "place": "abeokuta",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1846,
+          "end": 1846
+        },
+        "summary": "He finds his mother.",
+        "event": "abeokuta-mission",
+        "sources": [
+          {
+            "work": "peel-encounter",
+            "ref": "The missions"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1864,
+          "end": 1864
+        },
+        "summary": "He is made bishop in Canterbury Cathedral.",
+        "sources": [
+          {
+            "work": "peel-encounter",
+            "ref": "The Niger mission"
+          }
+        ]
+      },
+      {
+        "place": "lokoja",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1865,
+          "end": 1890
+        },
+        "summary": "He leads an African mission along the Niger.",
+        "sources": [
+          {
+            "work": "peel-encounter",
+            "ref": "The Niger mission"
+          }
+        ]
+      },
+      {
+        "place": "lagos",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1891,
+          "end": 1891
+        },
+        "summary": "Pushed aside by younger English missionaries, he dies here.",
+        "sources": [
+          {
+            "work": "peel-encounter",
+            "ref": "The Niger mission"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "iya-nasso-returns",
+    "title": "Iyá Nassô goes home",
+    "summary": "After the 1835 rising she leaves Brazil for the coast of Africa.",
+    "people": [
+      "iya-nasso"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1830,
+      "end": 1840
+    },
+    "sequence": 28300,
+    "traditions": [
+      "yoruba"
+    ],
+    "event": "casa-branca",
+    "stops": [
+      {
+        "place": "salvador",
+        "certainty": "known",
+        "summary": "A freed woman, she leads a group devoted to Shango.",
+        "event": "casa-branca",
+        "sources": [
+          {
+            "work": "castillo-nago",
+            "ref": "The founding of the Casa Branca"
+          }
+        ]
+      },
+      {
+        "place": "ouidah",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1837,
+          "end": 1840
+        },
+        "summary": "She sails with her household and settles near the coast. One of them, Marcelina da Silva, returns to lead the temple.",
+        "sources": [
+          {
+            "work": "castillo-nago",
+            "ref": "The return to Africa"
+          }
+        ]
+      }
+    ],
+    "note": "Pieced together by historians from passports and wills. Tradition says that she went to Ketu."
+  },
+  {
+    "id": "adechina-to-regla",
+    "title": "Adechina carries Ifá to Cuba",
+    "summary": "Tradition says that he swallowed his sacred palm nuts to keep them safe on the slave ship.",
+    "people": [
+      "adechina"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1830,
+      "end": 1905
+    },
+    "sequence": 28301,
+    "traditions": [
+      "yoruba"
+    ],
+    "event": "babalawos-in-cuba",
+    "stops": [
+      {
+        "place": "matanzas",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1830,
+          "end": 1850
+        },
+        "summary": "He works on a sugar estate and is freed.",
+        "sources": [
+          {
+            "work": "brown-santeria",
+            "ref": "The founding of Ifá in Cuba"
+          }
+        ]
+      },
+      {
+        "place": "regla",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1866,
+          "end": 1905
+        },
+        "summary": "He founds a house and leads the yearly procession of the Virgin of Regla, seen as Yemoja.",
+        "event": "babalawos-in-cuba",
+        "sources": [
+          {
+            "work": "brown-santeria",
+            "ref": "The founding of Ifá in Cuba"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "aninha-founds-a-house",
+    "title": "Mãe Aninha in Bahia and Rio",
+    "summary": "She builds houses for Shango in two cities.",
+    "people": [
+      "mae-aninha"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1910,
+      "end": 1938
+    },
+    "sequence": 29100,
+    "traditions": [
+      "yoruba"
+    ],
+    "event": "opo-afonja",
+    "stops": [
+      {
+        "place": "salvador",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1910,
+          "end": 1910
+        },
+        "summary": "She buys land on a hill outside the city.",
+        "event": "opo-afonja",
+        "sources": [
+          {
+            "work": "matory-atlantic",
+            "ref": "The great houses"
+          }
+        ]
+      },
+      {
+        "place": "rio-de-janeiro",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1930,
+          "end": 1935
+        },
+        "summary": "She stays with her followers in the capital.",
+        "sources": [
+          {
+            "work": "matory-atlantic",
+            "ref": "The great houses"
+          }
+        ]
+      },
+      {
+        "place": "salvador",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1935,
+          "end": 1938
+        },
+        "summary": "She returns, names twelve ministers of Shango and dies in 1938.",
+        "sources": [
+          {
+            "work": "matory-atlantic",
+            "ref": "The great houses"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "adefunmi-builds-a-kingdom",
+    "title": "From Detroit to Oyotunji",
+    "summary": "An African American seeks out the gods of Africa.",
+    "people": [
+      "oba-adefunmi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1959,
+      "end": 2005
+    },
+    "sequence": 29590,
+    "traditions": [
+      "yoruba"
+    ],
+    "event": "oyotunji-village",
+    "stops": [
+      {
+        "place": "matanzas",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1959,
+          "end": 1959
+        },
+        "summary": "He is made a priest of Obatala.",
+        "event": "walter-king-initiated",
+        "sources": [
+          {
+            "work": "clarke-mapping",
+            "ref": "The founder of Oyotunji"
+          }
+        ]
+      },
+      {
+        "place": "new-york",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1959,
+          "end": 1970
+        },
+        "summary": "He opens a temple in Harlem.",
+        "sources": [
+          {
+            "work": "clarke-mapping",
+            "ref": "The founder of Oyotunji"
+          }
+        ]
+      },
+      {
+        "place": "oyotunji",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1970,
+          "end": 2005
+        },
+        "summary": "He founds the village and is crowned as its king.",
+        "event": "oyotunji-village",
+        "sources": [
+          {
+            "work": "clarke-mapping",
+            "ref": "The whole work"
+          }
+        ]
+      },
+      {
+        "place": "ife",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1981,
+          "end": 1981
+        },
+        "summary": "The Ooni of Ife has him given a chief’s title.",
+        "sources": [
+          {
+            "work": "clarke-mapping",
+            "ref": "The founder of Oyotunji"
+          }
+        ]
+      }
+    ]
+  }
+]

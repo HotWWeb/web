@@ -1,0 +1,2420 @@
+[
+  {
+    "id": "maya-gods-make-the-earth",
+    "title": "The gods speak the earth into being",
+    "summary": "There is only calm sea and empty sky. Heart of Sky and the Plumed Serpent talk together in the dark, say “Earth”, and it rises from the water like a cloud, with its mountains and forests.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "maya-beginnings",
+    "region": "world",
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "Opening of the book"
+      }
+    ],
+    "note": "This is the K’iche’ Maya telling, written down in the 1550s. Other Maya peoples have their own versions, but older carvings and paintings show many of the same figures."
+  },
+  {
+    "id": "people-of-mud-and-wood",
+    "title": "People of mud and people of wood",
+    "summary": "The gods want beings who will speak their names and keep their days. Animals can only squawk. Mud people dissolve, and wooden people have no hearts or memory, so a flood destroys them. Monkeys are said to be what is left of them.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "maya-beginnings",
+    "region": "world",
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "The first attempts to make people"
+      }
+    ]
+  },
+  {
+    "id": "seven-macaw-brought-down",
+    "title": "The Hero Twins bring down Seven Macaw",
+    "summary": "Before the first true dawn a great bird boasts that he is the sun and the moon. The twins Hunahpu and Xbalanque shoot him with a blowgun and take away his shining teeth.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "maya-beginnings",
+    "region": "world",
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "The defeat of Seven Macaw"
+      }
+    ],
+    "note": "A great bird shot from a tree by twins is carved at Izapa and other sites about 2,000 years ago."
+  },
+  {
+    "id": "hero-twins-in-xibalba",
+    "title": "The Hero Twins defeat the lords of death",
+    "summary": "The lords of Xibalba, the underworld, call the twins to play ball, as they had called and killed the twins’ father. The twins survive every trial, let themselves be killed, return as dancers and trick the lords into dying. They rise as the sun and the moon.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "maya-beginnings",
+    "region": "world",
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "The twins in Xibalba"
+      }
+    ]
+  },
+  {
+    "id": "maize-god-rises",
+    "title": "The maize god rises again",
+    "summary": "The twins’ father, killed in the underworld, is honoured by his sons. In Classic Maya art he is the maize god, who dies and springs up again from the cracked shell of a turtle, as maize does from the ground.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "maya-beginnings",
+    "region": "world",
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "One Hunahpu and the twins"
+      },
+      {
+        "work": "san-bartolo-paintings",
+        "ref": "North and west walls"
+      }
+    ],
+    "note": "In the Popol Vuh the father stays at the ballcourt. That he returns to life is read from painted pots and murals."
+  },
+  {
+    "id": "people-of-maize",
+    "title": "The first people are made of maize",
+    "summary": "Animals show the gods a mountain full of yellow and white maize. The grandmother Xmucane grinds it nine times, and from the dough the gods make four men and then four women. They see so well that the gods cloud their eyes.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "maya-beginnings",
+    "region": "americas",
+    "place": "Paxil, Guatemala",
+    "locations": [
+      {
+        "place": "paxil",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "The creation of the four first men"
+      }
+    ],
+    "note": "Paxil is linked by local tradition with a mountain in western Guatemala."
+  },
+  {
+    "id": "first-dawn-of-the-kiche",
+    "title": "The first dawn",
+    "summary": "The ancestors carry their gods from Tulan in the east and wait on a mountain, fasting and weeping. When the sun first rises they burn incense and dance, and their gods turn to stone.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "maya-beginnings",
+    "region": "americas",
+    "place": "K’iche’ highlands, Guatemala",
+    "locations": [
+      {
+        "place": "quiche-highlands",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "The first dawn"
+      },
+      {
+        "work": "title-of-totonicapan",
+        "ref": "The first dawn"
+      }
+    ],
+    "note": "Tulan is a half legendary city, linked by some with Tula or Chichen Itza."
+  },
+  {
+    "id": "long-count-begins",
+    "title": "Day zero of the Long Count",
+    "summary": "Maya scribes count days from a creation on 4 Ahau 8 Cumku, 11 August 3114 BC in our calendar. An inscription at Quiriguá says that three stones were set in place that day.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -3114,
+      "end": -3114
+    },
+    "sequence": 80,
+    "era": "maya-beginnings",
+    "region": "world",
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Quiriguá, Stela C"
+      },
+      {
+        "work": "maya-inscriptions",
+        "ref": "Cobá, Stela 1"
+      }
+    ],
+    "note": "The day was reckoned backwards, perhaps 3,000 years later. Nothing from the time itself marks it. Some scholars give 13 August."
+  },
+  {
+    "id": "first-maya-villages",
+    "title": "The first Maya farming villages",
+    "summary": "Families who grow maize, beans and squash settle in villages in today’s Mexico, Guatemala and Belize. Many bury their dead beneath the floors of their houses.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2000,
+      "end": -1000
+    },
+    "sequence": 90,
+    "era": "maya-preclassic",
+    "region": "americas",
+    "place": "Maya lowlands and highlands",
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "coe-maya",
+        "ref": "The Preclassic period"
+      }
+    ],
+    "note": "Few traces of belief survive from these centuries."
+  },
+  {
+    "id": "aguada-fenix",
+    "title": "A vast platform at Aguada Fénix",
+    "summary": "People raise an earth platform 1.4 kilometres long, the oldest and largest monument known in the Maya area. It seems to have been a place for gatherings and shows no clear sign of a king.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1000,
+      "end": -800
+    },
+    "sequence": 100,
+    "era": "maya-preclassic",
+    "region": "americas",
+    "place": "Aguada Fénix, Mexico",
+    "locations": [
+      {
+        "place": "aguada-fenix",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "inomata-2020",
+        "ref": "Main findings"
+      }
+    ],
+    "note": "It was found in 2017 with laser scanning from the air, and announced in 2020."
+  },
+  {
+    "id": "ceibal-plaza",
+    "title": "A plaza for the sun at Ceibal",
+    "summary": "Builders lay out a mound facing a long platform to its east, a plan linked with watching the sun rise. Offerings of greenstone axes are buried along the middle line.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -950,
+      "end": -850
+    },
+    "sequence": 110,
+    "era": "maya-preclassic",
+    "region": "americas",
+    "place": "Ceibal, Guatemala",
+    "locations": [
+      {
+        "place": "ceibal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "sharer-traxler",
+        "ref": "The Middle Preclassic"
+      },
+      {
+        "work": "coe-maya",
+        "ref": "The Preclassic period"
+      }
+    ]
+  },
+  {
+    "id": "el-mirador",
+    "title": "The pyramids of El Mirador",
+    "summary": "One of the first great Maya cities builds La Danta, a temple complex about 70 metres high. Giant plaster masks of gods flank the stairs.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -300,
+      "end": -100
+    },
+    "sequence": 130,
+    "era": "maya-preclassic",
+    "region": "americas",
+    "place": "El Mirador, Guatemala",
+    "locations": [
+      {
+        "place": "el-mirador",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "sharer-traxler",
+        "ref": "The Late Preclassic"
+      }
+    ]
+  },
+  {
+    "id": "oldest-maya-calendar-date",
+    "title": "The oldest known Maya calendar date",
+    "summary": "A fragment of painted wall bears the sign “7 Deer”, a day in the sacred calendar of 260 days. Daykeepers in the highlands of Guatemala still count the same days.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -300,
+      "end": -200
+    },
+    "sequence": 120,
+    "era": "maya-preclassic",
+    "region": "americas",
+    "place": "San Bartolo, Guatemala",
+    "locations": [
+      {
+        "place": "san-bartolo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "stuart-2022",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "izapa-carvings",
+    "title": "Carved myths at Izapa",
+    "summary": "Stone slabs show scenes from myth beside altars: a great bird, a world tree, and gods of rain. Scholars see a bridge between Olmec art and that of the Maya.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -300,
+      "end": -50
+    },
+    "sequence": 140,
+    "era": "maya-preclassic",
+    "region": "americas",
+    "place": "Izapa, Mexico",
+    "locations": [
+      {
+        "place": "izapa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "coe-maya",
+        "ref": "Izapa and the Pacific coast"
+      }
+    ]
+  },
+  {
+    "id": "cerros-temple",
+    "title": "Gods on the temple at Cerros",
+    "summary": "A fishing village turns itself into a sacred town. Masks on its new temple show the sun and Venus on their paths across the sky.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -50,
+      "end": -50
+    },
+    "sequence": 160,
+    "era": "maya-preclassic",
+    "region": "americas",
+    "place": "Cerros, Belize",
+    "locations": [
+      {
+        "place": "cerros",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "sharer-traxler",
+        "ref": "The Late Preclassic"
+      }
+    ],
+    "note": "What the masks stand for is an interpretation."
+  },
+  {
+    "id": "san-bartolo-murals",
+    "title": "The murals of San Bartolo",
+    "summary": "Paintings in a small room show the maize god, a birth from a gourd, sacrifices before world trees, and the crowning of a king by the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -100,
+      "end": -100
+    },
+    "sequence": 150,
+    "era": "maya-preclassic",
+    "region": "americas",
+    "place": "San Bartolo, Guatemala",
+    "locations": [
+      {
+        "place": "san-bartolo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "san-bartolo-paintings",
+        "ref": "North and west walls"
+      }
+    ],
+    "note": "They were found in 2001 and are the earliest well preserved Maya paintings."
+  },
+  {
+    "id": "first-long-count-date",
+    "title": "The first Long Count date on stone",
+    "summary": "A broken slab bears a date that matches December 36 BC. The Long Count counts single days, so events can be fixed exactly.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": -36,
+      "end": -36
+    },
+    "sequence": 170,
+    "era": "maya-preclassic",
+    "region": "americas",
+    "place": "Chiapa de Corzo, Mexico",
+    "locations": [
+      {
+        "place": "chiapa-de-corzo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "coe-maya",
+        "ref": "The calendar"
+      }
+    ],
+    "note": "It comes from neighbours of the Maya, who may have invented the count."
+  },
+  {
+    "id": "end-of-the-preclassic",
+    "title": "El Mirador is abandoned",
+    "summary": "El Mirador and other early cities empty, perhaps after drought and worn out soil. Others, such as Tikal, live on.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 100,
+      "end": 250
+    },
+    "sequence": 11000,
+    "era": "maya-preclassic",
+    "region": "americas",
+    "place": "El Mirador, Guatemala",
+    "locations": [
+      {
+        "place": "el-mirador",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "sharer-traxler",
+        "ref": "The end of the Preclassic"
+      }
+    ]
+  },
+  {
+    "id": "tikal-dynasty",
+    "title": "Kings of Tikal",
+    "summary": "At least 33 rulers follow a founder named Yax Ehb Xook. They are holy lords, who burn incense, give their own blood and dress as gods. Their temples stand above the tombs of their ancestors.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 90,
+      "end": 869
+    },
+    "sequence": 180,
+    "era": "maya-early-classic",
+    "region": "americas",
+    "place": "Tikal, Guatemala",
+    "locations": [
+      {
+        "place": "tikal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "martin-grube",
+        "ref": "Tikal"
+      }
+    ]
+  },
+  {
+    "id": "tikal-stela-29",
+    "title": "A king carves the date",
+    "summary": "Stela 29 has the oldest certain Long Count date in the Maya lowlands. For six centuries kings raise such stones to mark the turning of time.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 292,
+      "end": 292
+    },
+    "sequence": 12920,
+    "era": "maya-early-classic",
+    "region": "americas",
+    "place": "Tikal, Guatemala",
+    "locations": [
+      {
+        "place": "tikal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Tikal, Stela 29"
+      }
+    ]
+  },
+  {
+    "id": "sihyaj-kahk-arrives",
+    "title": "Strangers from Teotihuacan reach Tikal",
+    "summary": "A lord named Sihyaj K’ahk’, “Born of Fire”, arrives and the king of Tikal dies the same day. A new line of kings follows, with the weapons and gods of far off Teotihuacan.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 378,
+      "end": 378
+    },
+    "sequence": 13780,
+    "era": "maya-early-classic",
+    "region": "americas",
+    "place": "Tikal, Guatemala",
+    "locations": [
+      {
+        "place": "tikal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya",
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Tikal, Marcador and Stela 31"
+      },
+      {
+        "work": "martin-grube",
+        "ref": "Tikal"
+      }
+    ],
+    "note": "Whether he came as a conqueror or an ally is debated."
+  },
+  {
+    "id": "copan-founded",
+    "title": "K’inich Yax K’uk’ Mo’ founds a line at Copán",
+    "summary": "A stranger takes the signs of kingship at a “house of origins” and arrives at Copán months later. For four centuries later kings build temple upon temple over his tomb.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 426,
+      "end": 426
+    },
+    "sequence": 14260,
+    "era": "maya-early-classic",
+    "region": "americas",
+    "place": "Copán, Honduras",
+    "locations": [
+      {
+        "place": "copan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Copán, Altar Q"
+      },
+      {
+        "work": "martin-grube",
+        "ref": "Copán"
+      }
+    ]
+  },
+  {
+    "id": "kings-of-palenque",
+    "title": "Kings of Palenque",
+    "summary": "A line of kings and at least one ruling queen trace their descent from three gods born thousands of years before. Each of the three gods has a temple.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 431,
+      "end": 799
+    },
+    "sequence": 14310,
+    "era": "maya-early-classic",
+    "region": "americas",
+    "place": "Palenque, Mexico",
+    "locations": [
+      {
+        "place": "palenque",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "martin-grube",
+        "ref": "Palenque"
+      }
+    ]
+  },
+  {
+    "id": "star-war-on-tikal",
+    "title": "A star war against Tikal",
+    "summary": "Tikal is crushed in a war written with the sign of a falling star. The Snake kings of Dzibanché and Calakmul are now the strongest power. Some such wars may have been timed by Venus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 562,
+      "end": 562
+    },
+    "sequence": 15620,
+    "era": "maya-early-classic",
+    "region": "americas",
+    "place": "Tikal, Guatemala",
+    "locations": [
+      {
+        "place": "tikal",
+        "certainty": "known"
+      },
+      {
+        "place": "dzibanche",
+        "certainty": "known"
+      },
+      {
+        "place": "calakmul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Caracol, Altar 21"
+      },
+      {
+        "work": "martin-grube",
+        "ref": "Tikal"
+      }
+    ],
+    "note": "The stone is worn, and the link with Venus is debated."
+  },
+  {
+    "id": "rosalila",
+    "title": "A temple buried whole at Copán",
+    "summary": "A temple covered in painted plaster honours the founder as the sun god. When a larger pyramid is built over it, the Maya bury it whole, with offerings.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 571,
+      "end": 571
+    },
+    "sequence": 15710,
+    "era": "maya-early-classic",
+    "region": "americas",
+    "place": "Copán, Honduras",
+    "locations": [
+      {
+        "place": "copan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "sharer-traxler",
+        "ref": "Copán"
+      }
+    ],
+    "note": "Its modern name is Rosalila."
+  },
+  {
+    "id": "pakal-reign",
+    "title": "Pakal the Great",
+    "summary": "K’inich Janaab’ Pakal becomes king at twelve and reigns for 68 years. He rebuilds a defeated city and its temples.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 615,
+      "end": 683
+    },
+    "sequence": 16150,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Palenque, Mexico",
+    "locations": [
+      {
+        "place": "palenque",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "martin-grube",
+        "ref": "Palenque"
+      },
+      {
+        "work": "maya-inscriptions",
+        "ref": "Palenque, Temple of the Inscriptions"
+      }
+    ]
+  },
+  {
+    "id": "lady-six-sky",
+    "title": "Lady Six Sky renews Naranjo",
+    "summary": "A princess from Dos Pilas arrives at a broken city, performs rites at its temple and rules for decades. Stones show her standing on captives, as kings did.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 682,
+      "end": 682
+    },
+    "sequence": 16820,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Naranjo, Guatemala",
+    "locations": [
+      {
+        "place": "naranjo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Naranjo, Stela 24"
+      },
+      {
+        "work": "martin-grube",
+        "ref": "Naranjo"
+      }
+    ]
+  },
+  {
+    "id": "pakal-buried",
+    "title": "Pakal is buried beneath his pyramid",
+    "summary": "He lies in a jade mask under a carved lid. It shows him between death and rebirth, at the foot of a world tree and in the jaws of the underworld.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 683,
+      "end": 683
+    },
+    "sequence": 16830,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Palenque, Mexico",
+    "locations": [
+      {
+        "place": "palenque",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Palenque, sarcophagus lid"
+      }
+    ]
+  },
+  {
+    "id": "temples-of-the-cross",
+    "title": "The Temples of the Cross",
+    "summary": "Pakal’s son K’inich Kan Bahlam builds three temples for the city’s three gods. Their long texts join the birth of the gods, around 2360 BC, to the reign of the king.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 692,
+      "end": 692
+    },
+    "sequence": 16920,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Palenque, Mexico",
+    "locations": [
+      {
+        "place": "palenque",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Palenque, Temples of the Cross, the Sun and the Foliated Cross"
+      }
+    ],
+    "note": "The “cross” is a world tree and has nothing to do with Christianity."
+  },
+  {
+    "id": "naj-tunich-paintings",
+    "title": "Pilgrims write in the cave of Naj Tunich",
+    "summary": "Visitors paint rituals, ballplayers and nearly a hundred texts deep inside a cave. Caves are doors to the rain gods and the underworld, and many are still used for prayer.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 692,
+      "end": 771
+    },
+    "sequence": 16921,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Naj Tunich, Guatemala",
+    "locations": [
+      {
+        "place": "naj-tunich",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "sharer-traxler",
+        "ref": "Caves and religion"
+      }
+    ]
+  },
+  {
+    "id": "jasaw-defeats-calakmul",
+    "title": "Tikal rises again",
+    "summary": "Jasaw Chan K’awiil defeats Calakmul and brings home the image of one of its gods. He celebrates exactly 13 katuns, about 256 years, after a king of Teotihuacan’s line.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 695,
+      "end": 695
+    },
+    "sequence": 16950,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Tikal, Guatemala",
+    "locations": [
+      {
+        "place": "tikal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Tikal, Temple I, Lintel 3"
+      },
+      {
+        "work": "martin-grube",
+        "ref": "Tikal"
+      }
+    ]
+  },
+  {
+    "id": "lady-xook-visions",
+    "title": "Lady Xook draws blood and sees a vision",
+    "summary": "Carvings made for a queen show her pulling a rope of thorns through her tongue. From the burning, blood spotted paper a serpent rises with an ancestor in its mouth. Kings and queens gave blood to feed the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 723,
+      "end": 726
+    },
+    "sequence": 17230,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Yaxchilan, Mexico",
+    "locations": [
+      {
+        "place": "yaxchilan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Yaxchilan, Lintels 24 and 25"
+      }
+    ],
+    "note": "The rites shown are dated 709 and 681. The years here are those of the carving."
+  },
+  {
+    "id": "tikal-temple-one",
+    "title": "Temple I rises over a king’s tomb",
+    "summary": "Jasaw Chan K’awiil is buried with jade and carved bones. One shows the maize god carried in a canoe by gods of the underworld. A steep pyramid of nine steps stands over him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 732,
+      "end": 740
+    },
+    "sequence": 17320,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Tikal, Guatemala",
+    "locations": [
+      {
+        "place": "tikal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "martin-grube",
+        "ref": "Tikal"
+      }
+    ]
+  },
+  {
+    "id": "copan-king-beheaded",
+    "title": "The king of Copán is beheaded",
+    "summary": "K’ahk’ Tiliw of Quiriguá captures his overlord and has him beheaded. The images of Copán’s gods are burned. Captive kings are the greatest of all offerings.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 738,
+      "end": 738
+    },
+    "sequence": 17380,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Quiriguá, Guatemala",
+    "locations": [
+      {
+        "place": "quirigua",
+        "certainty": "known"
+      },
+      {
+        "place": "copan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Quiriguá, Stela E"
+      },
+      {
+        "work": "martin-grube",
+        "ref": "Copán"
+      }
+    ]
+  },
+  {
+    "id": "copan-hieroglyphic-stairway",
+    "title": "A stairway of words at Copán",
+    "summary": "Copán answers its defeat with the longest text of the ancient Maya, more than 2,000 signs on over 60 steps. It tells the deeds of its dead kings.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 755,
+      "end": 757
+    },
+    "sequence": 17550,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Copán, Honduras",
+    "locations": [
+      {
+        "place": "copan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Copán, Hieroglyphic Stairway"
+      }
+    ]
+  },
+  {
+    "id": "copan-altar-q",
+    "title": "Sixteen kings on one altar",
+    "summary": "Around four sides of a stone, the founder hands a torch to the sixteenth king. Beside it lie the bones of 15 jaguars, one for each ancestor.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 776,
+      "end": 776
+    },
+    "sequence": 17760,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Copán, Honduras",
+    "locations": [
+      {
+        "place": "copan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Copán, Altar Q"
+      }
+    ]
+  },
+  {
+    "id": "bonampak-murals",
+    "title": "The murals of Bonampak",
+    "summary": "Three painted rooms show musicians, masked dancers, a battle, and captives bleeding on the steps of a temple. They ended the idea that the Maya were peaceful stargazers.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 790,
+      "end": 792
+    },
+    "sequence": 17900,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Bonampak, Mexico",
+    "locations": [
+      {
+        "place": "bonampak",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "bonampak-paintings",
+        "ref": "Rooms 1 to 3"
+      }
+    ]
+  },
+  {
+    "id": "classic-maya-collapse",
+    "title": "The cities of the south fall silent",
+    "summary": "One city after another stops raising monuments and empties. War, crowded land and long droughts all played a part. Trust in holy kings seems to have gone with them. The Maya people themselves live on.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 910
+    },
+    "sequence": 18002,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Southern Maya lowlands",
+    "locations": [
+      {
+        "place": "tikal",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "coe-maya",
+        "ref": "The end of the Classic Maya"
+      },
+      {
+        "work": "sharer-traxler",
+        "ref": "The Terminal Classic"
+      }
+    ]
+  },
+  {
+    "id": "last-long-count-monument",
+    "title": "The last Long Count monument",
+    "summary": "Toniná carves the last known date in the old count of days. The shorter calendars go on.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 909,
+      "end": 909
+    },
+    "sequence": 19090,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Toniná, Mexico",
+    "locations": [
+      {
+        "place": "tonina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Toniná, Monument 101"
+      }
+    ]
+  },
+  {
+    "id": "uxmal",
+    "title": "Temples of the rain god at Uxmal",
+    "summary": "In the dry hills of Yucatán, masks with long noses cover the walls from top to bottom. Many see in them Chaac, the god of rain. The Governor’s Palace faces a rising or setting point of Venus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 850,
+      "end": 910
+    },
+    "sequence": 18500,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Uxmal, Mexico",
+    "locations": [
+      {
+        "place": "uxmal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "coe-maya",
+        "ref": "The Puuc cities"
+      }
+    ]
+  },
+  {
+    "id": "chichen-itza",
+    "title": "Chichen Itza",
+    "summary": "A city drawing on many peoples builds the largest ballcourt in Mesoamerica and a platform carved with skulls. Its gods include the feathered serpent, known in the Maya language as K’uk’ulkan.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 1100
+    },
+    "sequence": 18000,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Chichen Itza, Mexico",
+    "locations": [
+      {
+        "place": "chichen-itza",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "coe-maya",
+        "ref": "Chichen Itza"
+      },
+      {
+        "work": "sharer-traxler",
+        "ref": "Chichen Itza"
+      }
+    ],
+    "note": "How its links with the Toltecs of Tula came about has been argued over for a century."
+  },
+  {
+    "id": "sacred-cenote",
+    "title": "Offerings to the Sacred Cenote",
+    "summary": "Pilgrims throw gold, jade, incense and people into a deep natural well. Prayers for rain are among the reasons.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 1550
+    },
+    "sequence": 18001,
+    "era": "maya-late-classic",
+    "region": "americas",
+    "place": "Chichen Itza, Mexico",
+    "locations": [
+      {
+        "place": "chichen-itza",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "landa-relacion-text",
+        "ref": "The well of Chichen Itza"
+      },
+      {
+        "work": "sharer-traxler",
+        "ref": "Chichen Itza"
+      }
+    ],
+    "note": "A study in 2024 found that children buried in a nearby chamber were all boys, some of them twins."
+  },
+  {
+    "id": "el-castillo",
+    "title": "The pyramid of K’uk’ulkan",
+    "summary": "Four stairways and the platform on top make 365 steps. Near the equinoxes the late sun throws a pattern of light like a snake down the northern stair.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 900,
+      "end": 1000
+    },
+    "sequence": 19000,
+    "era": "maya-postclassic",
+    "region": "americas",
+    "place": "Chichen Itza, Mexico",
+    "locations": [
+      {
+        "place": "chichen-itza",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "coe-maya",
+        "ref": "Chichen Itza"
+      }
+    ],
+    "note": "Whether the builders planned the snake of light is not certain."
+  },
+  {
+    "id": "maya-codex-of-mexico",
+    "title": "The oldest surviving book of the Americas",
+    "summary": "A bark paper book follows the planet Venus, whose rising was a time of danger. It came from looters in the 1960s and was long thought a fake. Tests declared it genuine in 2018.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1021,
+      "end": 1154
+    },
+    "sequence": 20210,
+    "era": "maya-postclassic",
+    "region": "americas",
+    "place": "Mexico",
+    "locations": [
+      {
+        "place": "mexico-city",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-codex-text",
+        "ref": "Pages on Venus"
+      }
+    ],
+    "note": "The findspot is unknown. The point marks Mexico City, where it is kept."
+  },
+  {
+    "id": "dresden-codex",
+    "title": "The Dresden Codex",
+    "summary": "Maya priests copy tables of Venus and of eclipses, with almanacs of gods for the days of the sacred year. Only four Maya books are known to survive.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1200,
+      "end": 1500
+    },
+    "sequence": 22000,
+    "era": "maya-postclassic",
+    "region": "americas",
+    "place": "Yucatán, Mexico",
+    "locations": [
+      {
+        "place": "chichen-itza",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "dresden-codex-text",
+        "ref": "Venus and eclipse tables"
+      }
+    ],
+    "note": "Its date and home are uncertain. It has been in Dresden since the 18th century."
+  },
+  {
+    "id": "mayapan",
+    "title": "Mayapan",
+    "summary": "A walled city of perhaps 15,000 people leads Yucatán. Its main temple copies the pyramid of Chichen Itza, and homes have their own clay images of the gods.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1220,
+      "end": 1441
+    },
+    "sequence": 22200,
+    "era": "maya-postclassic",
+    "region": "americas",
+    "place": "Mayapan, Mexico",
+    "locations": [
+      {
+        "place": "mayapan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "landa-relacion-text",
+        "ref": "The founding of Mayapan"
+      },
+      {
+        "work": "coe-maya",
+        "ref": "Mayapan"
+      }
+    ]
+  },
+  {
+    "id": "kiche-kingdom",
+    "title": "K’iche’ kingdom",
+    "summary": "Lords who trace their gods to Tulan rule much of the Guatemalan highlands. Their capital has temples to Tohil, god of fire, who asks for sacrifice.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1225,
+      "end": 1524
+    },
+    "sequence": 22250,
+    "era": "maya-postclassic",
+    "region": "americas",
+    "place": "Q’umarkaj, Guatemala",
+    "locations": [
+      {
+        "place": "qumarkaj",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "The kings of the K’iche’"
+      },
+      {
+        "work": "annals-of-the-kaqchikels",
+        "ref": "The wars with the K’iche’"
+      }
+    ]
+  },
+  {
+    "id": "ixchel-pilgrims",
+    "title": "Pilgrims cross the sea to Ix Chel",
+    "summary": "Women travel by canoe to the island shrine of Ix Chel, goddess of childbirth and healing. A priest is said to speak through a hollow clay image.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1250,
+      "end": 1519
+    },
+    "sequence": 22500,
+    "era": "maya-postclassic",
+    "region": "americas",
+    "place": "Cozumel, Mexico",
+    "locations": [
+      {
+        "place": "cozumel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "landa-relacion-text",
+        "ref": "Pilgrimages to Cozumel and Chichen Itza"
+      }
+    ]
+  },
+  {
+    "id": "tulum",
+    "title": "Tulum, a shrine above the sea",
+    "summary": "A walled port keeps temples to the Descending God, shown diving headfirst from the sky. Some link the figure with bees, others with Venus.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1200,
+      "end": 1521
+    },
+    "sequence": 22001,
+    "era": "maya-postclassic",
+    "region": "americas",
+    "place": "Tulum, Mexico",
+    "locations": [
+      {
+        "place": "tulum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "coe-maya",
+        "ref": "The Late Postclassic"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-mayapan",
+    "title": "Mayapan is burned",
+    "summary": "The Xiu family kills the ruling Cocom, and the city is left. Yucatán splits into small states. Books of prophecy tie the fall to a turn in the count of years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1441,
+      "end": 1441
+    },
+    "sequence": 24410,
+    "era": "maya-postclassic",
+    "region": "americas",
+    "place": "Mayapan, Mexico",
+    "locations": [
+      {
+        "place": "mayapan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "landa-relacion-text",
+        "ref": "The fall of Mayapan"
+      },
+      {
+        "work": "chilam-balam",
+        "ref": "The katun histories"
+      }
+    ]
+  },
+  {
+    "id": "columbus-meets-maya-canoe",
+    "title": "Columbus meets a Maya canoe",
+    "summary": "Off the island of Guanaja, Spaniards stop a large trading canoe with cacao, copper and fine cloth. It is the first recorded meeting of the Maya and Europeans.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1502,
+      "end": 1502
+    },
+    "sequence": 25020,
+    "era": "maya-conquest",
+    "region": "americas",
+    "place": "Guanaja, Honduras",
+    "locations": [
+      {
+        "place": "guanaja",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "ferdinand-columbus",
+        "ref": "The fourth voyage"
+      }
+    ]
+  },
+  {
+    "id": "guerrero-joins-the-maya",
+    "title": "A Spaniard becomes Maya",
+    "summary": "Shipwrecked sailors are held captive in Yucatán, and some are sacrificed. Gonzalo Guerrero marries, tattoos his face and later fights against the Spaniards. The other known survivor, a friar in training, becomes Cortés’ interpreter.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1511,
+      "end": 1511
+    },
+    "sequence": 25110,
+    "era": "maya-conquest",
+    "region": "americas",
+    "place": "Chetumal, Mexico",
+    "locations": [
+      {
+        "place": "chetumal",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "bernal-diaz",
+        "ref": "Gonzalo Guerrero and Jerónimo de Aguilar"
+      },
+      {
+        "work": "landa-relacion-text",
+        "ref": "The shipwrecked Spaniards"
+      }
+    ]
+  },
+  {
+    "id": "cortes-at-cozumel",
+    "title": "Cortés breaks the images on Cozumel",
+    "summary": "He finds a shrine crowded with pilgrims, has the images rolled down the steps and sets up a cross and a picture of Mary.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1519,
+      "end": 1519
+    },
+    "sequence": 25190,
+    "era": "maya-conquest",
+    "region": "americas",
+    "place": "Cozumel, Mexico",
+    "locations": [
+      {
+        "place": "cozumel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "bernal-diaz",
+        "ref": "Cozumel"
+      }
+    ]
+  },
+  {
+    "id": "alvarado-conquers-the-kiche",
+    "title": "The K’iche’ kingdom falls",
+    "summary": "Pedro de Alvarado defeats the K’iche’ near Quetzaltenango, burns their lords alive and destroys Q’umarkaj. In later K’iche’ tradition the hero Tecun Uman dies in the battle, and his spirit is a quetzal bird.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1524,
+      "end": 1524
+    },
+    "sequence": 25240,
+    "era": "maya-conquest",
+    "region": "americas",
+    "place": "Q’umarkaj, Guatemala",
+    "locations": [
+      {
+        "place": "quetzaltenango",
+        "certainty": "known"
+      },
+      {
+        "place": "qumarkaj",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "alvarado-letters",
+        "ref": "First letter, 11 April 1524"
+      },
+      {
+        "work": "title-of-totonicapan",
+        "ref": "The coming of the Spaniards"
+      }
+    ],
+    "note": "Alvarado’s letter says that a leading lord died, but gives no name."
+  },
+  {
+    "id": "verapaz-mission",
+    "title": "Friars enter the Land of War without soldiers",
+    "summary": "Bartolomé de las Casas agrees with the governor that no settlers may enter for five years. Dominicans win over local lords, by one account with songs in K’iche’. The region is renamed Verapaz, “true peace”.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1537,
+      "end": 1537
+    },
+    "sequence": 25370,
+    "era": "maya-conquest",
+    "region": "americas",
+    "place": "Verapaz, Guatemala",
+    "locations": [
+      {
+        "place": "coban",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "ximenez-history",
+        "ref": "The entry into Verapaz"
+      }
+    ]
+  },
+  {
+    "id": "merida-founded",
+    "title": "Mérida is built on a Maya city",
+    "summary": "The Spaniards settle among the pyramids of T’ho and take their stones for a cathedral. The conquest of northern Yucatán has taken them 15 years, and never becomes complete.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1542,
+      "end": 1542
+    },
+    "sequence": 25420,
+    "era": "maya-conquest",
+    "region": "americas",
+    "place": "Mérida, Mexico",
+    "locations": [
+      {
+        "place": "merida-yucatan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "landa-relacion-text",
+        "ref": "The conquest of Yucatan"
+      }
+    ]
+  },
+  {
+    "id": "popol-vuh-written",
+    "title": "The Popol Vuh is written down",
+    "summary": "K’iche’ nobles use the Spanish alphabet to save their account of creation. They write, they say, “now amid the preaching of God”, because the old book can no longer be seen.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1554,
+      "end": 1558
+    },
+    "sequence": 25540,
+    "era": "maya-conquest",
+    "region": "americas",
+    "place": "Q’umarkaj, Guatemala",
+    "locations": [
+      {
+        "place": "qumarkaj",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "Opening of the book"
+      }
+    ],
+    "note": "The authors gave no names or date. The years come from the kings that they list."
+  },
+  {
+    "id": "mani-book-burning",
+    "title": "Landa burns the Maya books at Maní",
+    "summary": "The friar Diego de Landa finds that converts still worship the old gods. Thousands are tortured. On 12 July he burns at least 27 books and thousands of images. The books held “superstition and lies of the devil”, he writes, and the Maya grieved greatly.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1562,
+      "end": 1562
+    },
+    "sequence": 25620,
+    "era": "maya-conquest",
+    "region": "americas",
+    "place": "Maní, Mexico",
+    "locations": [
+      {
+        "place": "mani-yucatan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "landa-relacion-text",
+        "ref": "The Maya books"
+      },
+      {
+        "work": "clendinnen-ambivalent",
+        "ref": "The trials of 1562"
+      }
+    ]
+  },
+  {
+    "id": "landa-writes",
+    "title": "Landa describes the religion that he fought",
+    "summary": "Called to Spain to answer for his acts, Landa is thought to have written an account of Maya feasts, gods and calendar. It is still the main source, and later helps to unlock the script.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1566,
+      "end": 1566
+    },
+    "sequence": 25660,
+    "era": "maya-conquest",
+    "region": "iberia",
+    "place": "Spain",
+    "locations": [
+      {
+        "place": "madrid",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "landa-relacion-text",
+        "ref": "The whole work"
+      }
+    ],
+    "note": "Only a shortened copy survives, and some scholars doubt how much is his."
+  },
+  {
+    "id": "chilam-balam-books",
+    "title": "The Books of Chilam Balam",
+    "summary": "In village after village Maya scribes copy histories, cures and prophecies in their own language and the Spanish alphabet. They are named after a prophet, the “Jaguar Priest”, said to have foretold the coming of strangers.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1650,
+      "end": 1800
+    },
+    "sequence": 26500,
+    "era": "maya-colonial",
+    "region": "americas",
+    "place": "Yucatán, Mexico",
+    "locations": [
+      {
+        "place": "mani-yucatan",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "chilam-balam",
+        "ref": "Chumayel, Tizimin and Mani"
+      }
+    ]
+  },
+  {
+    "id": "nojpeten-falls",
+    "title": "The last Maya kingdom falls",
+    "summary": "On 13 March the Spaniards storm the island capital of the Itza in Lake Petén. They spend a day smashing the images in its temples. It had held out for 170 years after Cortés passed through.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1697,
+      "end": 1697
+    },
+    "sequence": 26970,
+    "era": "maya-colonial",
+    "region": "americas",
+    "place": "Nojpetén, Guatemala",
+    "locations": [
+      {
+        "place": "flores-peten",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "villagutierre",
+        "ref": "The storming of the island"
+      }
+    ]
+  },
+  {
+    "id": "ximenez-copies-popol-vuh",
+    "title": "A friar copies the Popol Vuh",
+    "summary": "The parish priest Francisco Ximénez is shown the K’iche’ text and copies it beside a Spanish translation. The original is lost, and every edition rests on his copy.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1701,
+      "end": 1703
+    },
+    "sequence": 27010,
+    "era": "maya-colonial",
+    "region": "americas",
+    "place": "Chichicastenango, Guatemala",
+    "locations": [
+      {
+        "place": "chichicastenango",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "The Newberry Library manuscript"
+      }
+    ]
+  },
+  {
+    "id": "cancuc-rebellion",
+    "title": "The Virgin of Cancuc",
+    "summary": "A girl named María de la Candelaria says that the Virgin has appeared to her. Thousands of Tzeltal, Tzotzil and Ch’ol Maya follow, ordain their own priests and declare that there is no more tribute or king. Spain crushes them within months.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1712,
+      "end": 1712
+    },
+    "sequence": 27120,
+    "era": "maya-colonial",
+    "region": "americas",
+    "place": "Cancuc, Mexico",
+    "locations": [
+      {
+        "place": "cancuc",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "ximenez-history",
+        "ref": "The revolt of the Tzeltals"
+      }
+    ]
+  },
+  {
+    "id": "canek-uprising",
+    "title": "Jacinto Canek is crowned",
+    "summary": "A Maya baker takes the name of the Itza kings and a crown from a statue of Mary, and calls on the Maya to rise. He is executed in Mérida with great cruelty.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1761,
+      "end": 1761
+    },
+    "sequence": 27610,
+    "era": "maya-colonial",
+    "region": "americas",
+    "place": "Cisteil, Mexico",
+    "locations": [
+      {
+        "place": "cisteil",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "clendinnen-ambivalent",
+        "ref": "Later risings"
+      }
+    ]
+  },
+  {
+    "id": "stephens-and-catherwood",
+    "title": "Stephens and Catherwood draw the ruins",
+    "summary": "An American writer and a British artist show the world lost cities. Stephens argues that they were built by the ancestors of the people who live there, not by Egyptians or lost tribes.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1839,
+      "end": 1842
+    },
+    "sequence": 28390,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Copán, Palenque and Uxmal",
+    "locations": [
+      {
+        "place": "copan",
+        "certainty": "known"
+      },
+      {
+        "place": "palenque",
+        "certainty": "known"
+      },
+      {
+        "place": "uxmal",
+        "certainty": "known"
+      },
+      {
+        "place": "chichen-itza",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "stephens-travels",
+        "ref": "Copán and Palenque"
+      }
+    ]
+  },
+  {
+    "id": "caste-war-of-yucatan",
+    "title": "Caste War of Yucatán",
+    "summary": "Maya people rise against landowners and nearly take the whole peninsula. Driven back, many hold a free state in the eastern forest for half a century.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1847,
+      "end": 1901
+    },
+    "sequence": 28470,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Yucatán, Mexico",
+    "locations": [
+      {
+        "place": "carrillo-puerto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "reed-caste-war",
+        "ref": "The whole work"
+      }
+    ],
+    "note": "Some communities did not make peace until the 1930s."
+  },
+  {
+    "id": "talking-cross",
+    "title": "The Talking Cross",
+    "summary": "A cross beside a sacred well speaks to the defeated rebels and tells them to fight on. A town and a church with its own priests grow around it. Its followers still keep guard over the crosses in Maya villages.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1850,
+      "end": 1850
+    },
+    "sequence": 28500,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Chan Santa Cruz, Mexico",
+    "locations": [
+      {
+        "place": "carrillo-puerto",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "reed-caste-war",
+        "ref": "The Talking Cross"
+      }
+    ]
+  },
+  {
+    "id": "popol-vuh-published",
+    "title": "The Popol Vuh reaches the world",
+    "summary": "Charles Étienne Brasseur de Bourbourg prints the K’iche’ text with a French translation, after Carl Scherzer’s Spanish edition of 1857.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1861,
+      "end": 1861
+    },
+    "sequence": 28610,
+    "era": "maya-modern",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "popol-vuh",
+        "ref": "Edition of Brasseur de Bourbourg (1861)"
+      }
+    ]
+  },
+  {
+    "id": "maximon-dispute",
+    "title": "A priest tries to remove Maximón",
+    "summary": "Tz’utujil Maya honour a wooden figure who smokes, drinks and grants favours. A Catholic priest attacks it, and its mask is taken away until 1979. The cult goes on, and mixes an old Maya lord with saints and Judas.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1950,
+      "end": 1950
+    },
+    "sequence": 29500,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Santiago Atitlán, Guatemala",
+    "locations": [
+      {
+        "place": "santiago-atitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "press-americas",
+        "ref": "Maximón of Santiago Atitlán"
+      }
+    ]
+  },
+  {
+    "id": "maya-writing-deciphered",
+    "title": "Maya writing begins to be read",
+    "summary": "Yuri Knorozov shows that the signs stand for syllables as well as whole words. In 1960 Tatiana Proskouriakoff shows that the monuments tell the lives of kings. Most texts can now be read.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1952,
+      "end": 1952
+    },
+    "sequence": 29520,
+    "era": "maya-modern",
+    "region": "eastern-europe",
+    "place": "Leningrad",
+    "locations": [
+      {
+        "place": "saint-petersburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "coe-breaking",
+        "ref": "Knorosov"
+      }
+    ]
+  },
+  {
+    "id": "pakal-tomb-opened",
+    "title": "Pakal’s tomb is opened",
+    "summary": "Alberto Ruz Lhuillier clears a stair hidden inside the Temple of the Inscriptions and reaches the king’s stone coffin.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1952,
+      "end": 1952
+    },
+    "sequence": 29521,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Palenque, Mexico",
+    "locations": [
+      {
+        "place": "palenque",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "coe-breaking",
+        "ref": "Palenque"
+      }
+    ]
+  },
+  {
+    "id": "guatemala-civil-war",
+    "title": "Guatemalan Civil War",
+    "summary": "About 200,000 people are killed or disappear, and 83 percent of the identified victims are Maya. The truth commission finds that the army committed genocide in 1981–1983. It attacked elders and sacred places, and many hid their ceremonies.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1960,
+      "end": 1996
+    },
+    "sequence": 29600,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Guatemala",
+    "locations": [
+      {
+        "place": "quiche-highlands",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "ceh-memory-of-silence",
+        "ref": "Acts of genocide"
+      }
+    ]
+  },
+  {
+    "id": "outsiders-train-as-daykeepers",
+    "title": "A daykeeper teaches two outsiders",
+    "summary": "The K’iche’ priest Andrés Xiloj trains the scholars Barbara and Dennis Tedlock in the 260-day count. Every 260 days, on 8 Batz, people come to Momostenango to pray at its altars and make new daykeepers.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1976,
+      "end": 1976
+    },
+    "sequence": 29760,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Momostenango, Guatemala",
+    "locations": [
+      {
+        "place": "momostenango",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "tedlock-time",
+        "ref": "The training of a daykeeper"
+      }
+    ]
+  },
+  {
+    "id": "menchu-nobel-prize",
+    "title": "Rigoberta Menchú wins the Nobel Peace Prize",
+    "summary": "A K’iche’ woman who lost much of her family in the war is honoured in the year that marks 500 years since Columbus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1992,
+      "end": 1992
+    },
+    "sequence": 29920,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Guatemala",
+    "locations": [
+      {
+        "place": "quiche-highlands",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "nobel-prize",
+        "ref": "Peace Prize 1992"
+      }
+    ]
+  },
+  {
+    "id": "guatemala-recognises-maya-spirituality",
+    "title": "Guatemala recognises Maya spirituality",
+    "summary": "A peace agreement signed in March says that Maya religion must be respected, with its guides and its ceremonies at ancient sites.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1995,
+      "end": 1995
+    },
+    "sequence": 29950,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Mexico City",
+    "locations": [
+      {
+        "place": "mexico-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "guatemala-accords",
+        "ref": "Spirituality"
+      }
+    ]
+  },
+  {
+    "id": "rabinal-achi-listed",
+    "title": "A dance drama older than the conquest",
+    "summary": "UNESCO honours the Rabinal Achi, in which a captured K’iche’ warrior faces his sacrifice. Masked dancers perform it each January with prayers to the ancestors.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2005,
+      "end": 2005
+    },
+    "sequence": 30050,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Rabinal, Guatemala",
+    "locations": [
+      {
+        "place": "rabinal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "rabinal-achi-text",
+        "ref": "The whole work"
+      },
+      {
+        "work": "unesco-ich",
+        "ref": "Rabinal Achí dance drama tradition"
+      }
+    ]
+  },
+  {
+    "id": "thirteenth-baktun-ends",
+    "title": "The Long Count turns over",
+    "summary": "On 21 December the 13th period of 144,000 days ends. Maya people hold ceremonies at Tikal and elsewhere. The end of the world, expected by many outsiders, is not something that ancient texts foretold.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2012,
+      "end": 2012
+    },
+    "sequence": 30120,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "Maya sites of Mexico and Central America",
+    "locations": [
+      {
+        "place": "tikal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "maya-inscriptions",
+        "ref": "Tortuguero, Monument 6"
+      }
+    ]
+  },
+  {
+    "id": "domingo-choc-killed",
+    "title": "A Maya healer is burned to death",
+    "summary": "Neighbours accuse Domingo Choc Che, a Q’eqchi’ spiritual guide and expert in healing plants, of witchcraft and set him alight. Three people are later sentenced to 20 years in prison.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2020,
+      "end": 2020
+    },
+    "sequence": 30200,
+    "era": "maya-modern",
+    "region": "americas",
+    "place": "San Luis, Petén, Guatemala",
+    "locations": [
+      {
+        "place": "chimay-peten",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "maya"
+    ],
+    "sources": [
+      {
+        "work": "press-americas",
+        "ref": "Killing of Domingo Choc, June 2020"
+      }
+    ],
+    "note": "The place on the map is approximate."
+  }
+]
