@@ -16,13 +16,13 @@ Called by God to leave his homeland for Canaan, and honoured as the father of Go
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Ur (Tell el-Muqayyar) (traditional) |  | Abraham's father Terah sets out with the family. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 11:27–31 |
-| Haran |  | The family settles and Terah dies. God calls Abraham to go on. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 11:31–12:4 |
-| Shechem |  | God promises him the land, and he builds an altar. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 12:6–7 |
-| Bethel |  | He camps in the hills east of Bethel. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 12:8 |
-| Memphis (approximate) |  | Famine drives him to Egypt. The text names no city. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 12:10–20 |
-| Bethel |  | He returns to his earlier camp, and Lot parts from him. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 13:1–12 |
-| Hebron |  | He settles by the oaks of Mamre, near Hebron. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 13:18 |
+| Ur (Tell el-Muqayyar) (traditional) |  | Abraham's father Terah sets out with the family. | Genesis 11:27–31 |
+| Haran |  | The family settles and Terah dies. God calls Abraham to go on. | Genesis 11:31–12:4 |
+| Shechem |  | God promises him the land, and he builds an altar. | Genesis 12:6–7 |
+| Bethel |  | He camps in the hills east of Bethel. | Genesis 12:8 |
+| Memphis (approximate) |  | Famine drives him to Egypt. The text names no city. | Genesis 12:10–20 |
+| Bethel |  | He returns to his earlier camp, and Lot parts from him. | Genesis 13:1–12 |
+| Hebron |  | He settles by the oaks of Mamre, near Hebron. | Genesis 13:18 |
 
 _The site of Ur is debated. Most identify it with Tell el-Muqayyar in southern Iraq, while some prefer a place nearer Haran._
 
@@ -32,10 +32,10 @@ _The site of Ur is debated. Most identify it with Tell el-Muqayyar in southern I
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Hebron |  | News of Lot's capture reaches Abraham at Mamre. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 14:13 |
-| Dan |  | He pursues the raiders with 318 men. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 14:14 |
-| Damascus (approximate) |  | He chases them to Hobah, north of Damascus, and frees the captives. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 14:15–16 |
-| Jerusalem (traditional) |  | Melchizedek, king of Salem, blesses him. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 14:17–20 |
+| Hebron |  | News of Lot's capture reaches Abraham at Mamre. | Genesis 14:13 |
+| Dan |  | He pursues the raiders with 318 men. | Genesis 14:14 |
+| Damascus (approximate) |  | He chases them to Hobah, north of Damascus, and frees the captives. | Genesis 14:15–16 |
+| Jerusalem (traditional) |  | Melchizedek, king of Salem, blesses him. | Genesis 14:17–20 |
 
 #### Gerar, Beer-sheba and Moriah
 
@@ -43,11 +43,11 @@ _The site of Ur is debated. Most identify it with Tell el-Muqayyar in southern I
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Gerar (Tel Haror) (traditional) |  | He stays in the land of King Abimelech. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 20:1–18 |
-| Beersheba |  | He makes a pact with Abimelech over a well. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 21:22–34 |
-| Jerusalem (traditional) |  | He is ready to offer Isaac in the land of Moriah. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 22:1–18 |
-| Beersheba |  | He returns to Beer-sheba. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 22:19 |
-| Hebron |  | He buys the cave of Machpelah to bury Sarah, and is later buried there himself. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 23:1–20; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 25:7–10 |
+| Gerar (Tel Haror) (traditional) |  | He stays in the land of King Abimelech. | Genesis 20:1–18 |
+| Beersheba |  | He makes a pact with Abimelech over a well. | Genesis 21:22–34 |
+| Jerusalem (traditional) |  | He is ready to offer Isaac in the land of Moriah. | Genesis 22:1–18 |
+| Beersheba |  | He returns to Beer-sheba. | Genesis 22:19 |
+| Hebron |  | He buys the cave of Machpelah to bury Sarah, and is later buried there himself. | Genesis 23:1–20; Genesis 25:7–10 |
 
 _2 Chronicles 3:1 identifies Moriah with the site of the Temple in Jerusalem._
 
@@ -61,9 +61,9 @@ Abraham's grandson, renamed Israel, whose twelve sons gave their names to the tr
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Beersheba |  | He leaves home after taking Esau's blessing. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 28:10 |
-| Bethel |  | He dreams of a stairway to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 28:11–22 |
-| Haran |  | He works for Laban for twenty years and marries Leah and Rachel. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 29:1–30; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 31:38–41 |
+| Beersheba |  | He leaves home after taking Esau's blessing. | Genesis 28:10 |
+| Bethel |  | He dreams of a stairway to heaven. | Genesis 28:11–22 |
+| Haran |  | He works for Laban for twenty years and marries Leah and Rachel. | Genesis 29:1–30; Genesis 31:38–41 |
 
 #### Return to Canaan
 
@@ -71,15 +71,15 @@ Abraham's grandson, renamed Israel, whose twelve sons gave their names to the tr
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Haran |  | He slips away with his family and flocks. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 31:17–21 |
-| Gilead (approximate) |  | Laban catches up with him, and they make a pact. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 31:22–32:1 |
-| Mahanaim (Tulul adh-Dhahab) (traditional) |  | He is met by angels of God. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 32:2–3 |
-| Penuel (traditional) |  | He wrestles through the night and is named Israel. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 32:23–33 |
-| Succoth (Tell Deir Alla) (traditional) |  | After making peace with Esau he builds a house and shelters for his flocks. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 33:17 |
-| Shechem |  | He camps by the city and buys land. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 33:18–20 |
-| Bethel |  | He builds an altar, and God confirms the name Israel. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 35:1–15 |
-| Bethlehem (traditional) |  | Rachel dies giving birth to Benjamin on the way to Ephrath. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 35:16–20 |
-| Hebron |  | He reaches his father Isaac at Mamre. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 35:27–29 |
+| Haran |  | He slips away with his family and flocks. | Genesis 31:17–21 |
+| Gilead (approximate) |  | Laban catches up with him, and they make a pact. | Genesis 31:22–32:1 |
+| Mahanaim (Tulul adh-Dhahab) (traditional) |  | He is met by angels of God. | Genesis 32:2–3 |
+| Penuel (traditional) |  | He wrestles through the night and is named Israel. | Genesis 32:23–33 |
+| Succoth (Tell Deir Alla) (traditional) |  | After making peace with Esau he builds a house and shelters for his flocks. | Genesis 33:17 |
+| Shechem |  | He camps by the city and buys land. | Genesis 33:18–20 |
+| Bethel |  | He builds an altar, and God confirms the name Israel. | Genesis 35:1–15 |
+| Bethlehem (traditional) |  | Rachel dies giving birth to Benjamin on the way to Ephrath. | Genesis 35:16–20 |
+| Hebron |  | He reaches his father Isaac at Mamre. | Genesis 35:27–29 |
 
 #### Down to Egypt
 
@@ -87,9 +87,9 @@ Abraham's grandson, renamed Israel, whose twelve sons gave their names to the tr
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Beersheba |  | God tells him not to be afraid to go down to Egypt. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 46:1–7 |
-| Goshen, eastern Nile Delta (approximate) |  | He is reunited with Joseph and settles in Goshen. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 46:28–47:12 |
-| Hebron |  | His sons bury him in the cave of Machpelah. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 50:4–14 |
+| Beersheba |  | God tells him not to be afraid to go down to Egypt. | Genesis 46:1–7 |
+| Goshen, eastern Nile Delta (approximate) |  | He is reunited with Joseph and settles in Goshen. | Genesis 46:28–47:12 |
+| Hebron |  | His sons bury him in the cave of Machpelah. | Genesis 50:4–14 |
 
 ### Joseph, son of Jacob
 
@@ -101,10 +101,10 @@ Sold into Egypt by his brothers, where he rose to govern the land.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Hebron |  | Jacob sends him to look for his brothers. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 37:12–14 |
-| Shechem |  | He is told that they have moved on. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 37:14–17 |
-| Dothan |  | His brothers throw him into a cistern and sell him. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 37:17–28 |
-| Memphis (approximate) |  | He is enslaved and imprisoned, then set over all Egypt. The text names no city. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 39:1–20; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 41:37–46 |
+| Hebron |  | Jacob sends him to look for his brothers. | Genesis 37:12–14 |
+| Shechem |  | He is told that they have moved on. | Genesis 37:14–17 |
+| Dothan |  | His brothers throw him into a cistern and sell him. | Genesis 37:17–28 |
+| Memphis (approximate) |  | He is enslaved and imprisoned, then set over all Egypt. The text names no city. | Genesis 39:1–20; Genesis 41:37–46 |
 
 #### Burying his father
 
@@ -112,9 +112,9 @@ Sold into Egypt by his brothers, where he rose to govern the land.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Goshen, eastern Nile Delta (approximate) |  | He asks Pharaoh for leave to go. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 50:1–9 |
-| Hebron |  | He buries his father in the cave of Machpelah. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 50:12–13 |
-| Goshen, eastern Nile Delta (approximate) |  | He returns to Egypt, where he later dies. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Genesis 50:14–26 |
+| Goshen, eastern Nile Delta (approximate) |  | He asks Pharaoh for leave to go. | Genesis 50:1–9 |
+| Hebron |  | He buries his father in the cave of Machpelah. | Genesis 50:12–13 |
+| Goshen, eastern Nile Delta (approximate) |  | He returns to Egypt, where he later dies. | Genesis 50:14–26 |
 
 #### His bones carried home
 
@@ -122,8 +122,8 @@ Sold into Egypt by his brothers, where he rose to govern the land.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Goshen, eastern Nile Delta (approximate) |  | Moses takes the bones with him, as Joseph had asked. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 13:19 |
-| Shechem |  | They are buried in the land Jacob had bought. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 24:32 |
+| Goshen, eastern Nile Delta (approximate) |  | Moses takes the bones with him, as Joseph had asked. | Exodus 13:19 |
+| Shechem |  | They are buried in the land Jacob had bought. | Joshua 24:32 |
 
 ### Moses
 
@@ -135,10 +135,10 @@ Led Israel out of Egypt and received the Law at Mount Sinai.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Goshen, eastern Nile Delta (approximate) |  | He is born to Hebrew slaves and brought up by Pharaoh's daughter. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 2:1–14 |
-| Midian (approximate) |  | He marries Zipporah and keeps her father's sheep. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 2:15–22 |
-| Mount Sinai (Jebel Musa) (traditional) |  | God speaks to him from the burning bush. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 3:1–4:17 |
-| Goshen, eastern Nile Delta (approximate) |  | He returns to face Pharaoh. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 4:18–31 |
+| Goshen, eastern Nile Delta (approximate) |  | He is born to Hebrew slaves and brought up by Pharaoh's daughter. | Exodus 2:1–14 |
+| Midian (approximate) |  | He marries Zipporah and keeps her father's sheep. | Exodus 2:15–22 |
+| Mount Sinai (Jebel Musa) (traditional) |  | God speaks to him from the burning bush. | Exodus 3:1–4:17 |
+| Goshen, eastern Nile Delta (approximate) |  | He returns to face Pharaoh. | Exodus 4:18–31 |
 
 #### From Egypt to the edge of Canaan
 
@@ -146,18 +146,18 @@ Led Israel out of Egypt and received the Law at Mount Sinai.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Goshen, eastern Nile Delta (approximate) |  | Israel sets out from Rameses after the first Passover. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 12:37–42; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Numbers 33:3–5 |
-| Gulf of Suez, northern end (traditional) |  | The people cross the sea on dry ground. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 14:1–31 |
-| Marah (Ain Hawarah) (traditional) |  | Bitter water is made sweet. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 15:22–26 |
-| Elim (Wadi Gharandel) (traditional) |  | They camp by twelve springs and seventy palm trees. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 15:27 |
-| Desert of Sin (approximate) |  | God feeds them with quail and manna. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 16:1–36 |
-| Rephidim (Wadi Feiran) (traditional) |  | Water flows from the rock, and Joshua fights Amalek. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 17:1–16 |
-| Mount Sinai (Jebel Musa) (traditional) |  | They receive the Law and stay for almost a year. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Exodus 19:1–20:21; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Numbers 10:11–12 |
-| Kadesh-barnea |  | Scouts are sent into Canaan, and the people refuse to go on. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Numbers 13:1–14:38 |
-| Mount Hor (Jebel Harun) (traditional) |  | Moses' brother Aaron dies. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Numbers 20:22–29 |
-| Arabah, near Punon (approximate) |  | Moses raises the bronze serpent on the way around Edom. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Numbers 21:4–9 |
-| Plains of Moab (approximate) |  | He gives his last speeches to the people. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Numbers 22:1; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Deuteronomy 1:1–5 |
-| Mount Nebo |  | He sees the promised land and dies. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Deuteronomy 34:1–8 |
+| Goshen, eastern Nile Delta (approximate) |  | Israel sets out from Rameses after the first Passover. | Exodus 12:37–42; Numbers 33:3–5 |
+| Gulf of Suez, northern end (traditional) |  | The people cross the sea on dry ground. | Exodus 14:1–31 |
+| Marah (Ain Hawarah) (traditional) |  | Bitter water is made sweet. | Exodus 15:22–26 |
+| Elim (Wadi Gharandel) (traditional) |  | They camp by twelve springs and seventy palm trees. | Exodus 15:27 |
+| Desert of Sin (approximate) |  | God feeds them with quail and manna. | Exodus 16:1–36 |
+| Rephidim (Wadi Feiran) (traditional) |  | Water flows from the rock, and Joshua fights Amalek. | Exodus 17:1–16 |
+| Mount Sinai (Jebel Musa) (traditional) |  | They receive the Law and stay for almost a year. | Exodus 19:1–20:21; Numbers 10:11–12 |
+| Kadesh-barnea |  | Scouts are sent into Canaan, and the people refuse to go on. | Numbers 13:1–14:38 |
+| Mount Hor (Jebel Harun) (traditional) |  | Moses' brother Aaron dies. | Numbers 20:22–29 |
+| Arabah, near Punon (approximate) |  | Moses raises the bronze serpent on the way around Edom. | Numbers 21:4–9 |
+| Plains of Moab (approximate) |  | He gives his last speeches to the people. | Numbers 22:1; Deuteronomy 1:1–5 |
+| Mount Nebo |  | He sees the promised land and dies. | Deuteronomy 34:1–8 |
 
 _The route through Sinai is debated. This follows the traditional southern route. Numbers 33 lists more stops, most of them unidentified._
 
@@ -171,9 +171,9 @@ Moses' successor, who led Israel into Canaan.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Kadesh-barnea (approximate) |  | Moses sends the scouts from the desert of Paran. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Numbers 13:1–20 |
-| Hebron |  | They go up through the Negeb to Hebron and cut a huge cluster of grapes nearby. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Numbers 13:21–24 |
-| Kadesh-barnea |  | They report back. Only Joshua and Caleb urge the people to go on. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Numbers 13:25–14:9 |
+| Kadesh-barnea (approximate) |  | Moses sends the scouts from the desert of Paran. | Numbers 13:1–20 |
+| Hebron |  | They go up through the Negeb to Hebron and cut a huge cluster of grapes nearby. | Numbers 13:21–24 |
+| Kadesh-barnea |  | They report back. Only Joshua and Caleb urge the people to go on. | Numbers 13:25–14:9 |
 
 _Numbers 13:21 says that they went as far north as Lebo-hamath._
 
@@ -183,18 +183,18 @@ _Numbers 13:21 says that they went as far north as Lebo-hamath._
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Plains of Moab (approximate) |  | Israel sets out from Shittim. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 2:1; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 3:1 |
-| River Jordan near Jericho (approximate) |  | The river stops, and the people cross. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 3:14–17 |
-| Gilgal, near Jericho (traditional) |  | They set up twelve stones and keep the Passover. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 4:19–5:12 |
-| Jericho |  | The walls fall. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 6:1–27 |
-| Ai (et-Tell) (traditional) |  | The city is taken at the second attempt. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 7:2–8:29 |
-| Shechem |  | Joshua builds an altar on Mount Ebal and reads out the Law. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 8:30–35 |
-| Gibeon |  | He marches through the night from Gilgal to defend the Gibeonites. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 10:1–14 |
-| Lachish |  | He takes the city during the southern campaign. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 10:31–32 |
-| Hazor |  | He burns the city after a battle at the waters of Merom. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 11:1–13 |
-| Shiloh |  | The Tent of Meeting is set up and the land is divided. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 18:1–10 |
-| Shechem |  | He renews the covenant with the tribes. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 24:1–28 |
-| Timnath-serah (Khirbet Tibnah) (traditional) |  | He dies and is buried on his own land. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Joshua 24:29–30 |
+| Plains of Moab (approximate) |  | Israel sets out from Shittim. | Joshua 2:1; Joshua 3:1 |
+| River Jordan near Jericho (approximate) |  | The river stops, and the people cross. | Joshua 3:14–17 |
+| Gilgal, near Jericho (traditional) |  | They set up twelve stones and keep the Passover. | Joshua 4:19–5:12 |
+| Jericho |  | The walls fall. | Joshua 6:1–27 |
+| Ai (et-Tell) (traditional) |  | The city is taken at the second attempt. | Joshua 7:2–8:29 |
+| Shechem |  | Joshua builds an altar on Mount Ebal and reads out the Law. | Joshua 8:30–35 |
+| Gibeon |  | He marches through the night from Gilgal to defend the Gibeonites. | Joshua 10:1–14 |
+| Lachish |  | He takes the city during the southern campaign. | Joshua 10:31–32 |
+| Hazor |  | He burns the city after a battle at the waters of Merom. | Joshua 11:1–13 |
+| Shiloh |  | The Tent of Meeting is set up and the land is divided. | Joshua 18:1–10 |
+| Shechem |  | He renews the covenant with the tribes. | Joshua 24:1–28 |
+| Timnath-serah (Khirbet Tibnah) (traditional) |  | He dies and is buried on his own land. | Joshua 24:29–30 |
 
 _Archaeologists disagree about how closely this account matches the evidence, above all at Jericho and Ai._
 
@@ -208,8 +208,8 @@ A Moabite widow who followed her mother-in-law to Bethlehem and became David's g
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Moab (approximate) |  | Ruth refuses to leave Naomi: "Wherever you go I will go." | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Ruth 1:1–18 |
-| Bethlehem |  | She gleans in the fields of Boaz, marries him and has a son, Obed. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Ruth 1:19–2:3; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Ruth 4:13–17 |
+| Moab (approximate) |  | Ruth refuses to leave Naomi: "Wherever you go I will go." | Ruth 1:1–18 |
+| Bethlehem |  | She gleans in the fields of Boaz, marries him and has a son, Obed. | Ruth 1:19–2:3; Ruth 4:13–17 |
 
 ### David
 
@@ -221,18 +221,18 @@ Shepherd, fugitive and then king, who made Jerusalem his capital.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Gibeah |  | Saul tries to kill him. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 19:1–17 |
-| Ramah (er-Ram) (traditional) |  | He takes refuge with Samuel. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 19:18–24 |
-| Nob (Mount Scopus) (traditional) |  | The priest gives him holy bread and Goliath's sword. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 21:2–10 |
-| Gath |  | He feigns madness before the Philistine king. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 21:11–16 |
-| Adullam |  | Outcasts gather round him at a cave. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 22:1–2 |
-| Moab (approximate) |  | He leaves his parents with the king of Moab. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 22:3–4 |
-| Keilah |  | He saves the town from the Philistines. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 23:1–13 |
-| Ziph |  | He hides in the wilderness, and Jonathan visits him. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 23:14–24 |
-| En-gedi |  | He spares Saul's life in a cave. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 24:1–23 |
-| Maon |  | He meets Abigail, whom he later marries. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 25:2–42 |
-| Gath |  | He goes over to the Philistines with six hundred men. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 27:1–4 |
-| Ziklag (Tel Sera) (traditional) |  | The town is given to him as a base. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 27:5–7; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Samuel 30:1–31 |
+| Gibeah |  | Saul tries to kill him. | 1 Samuel 19:1–17 |
+| Ramah (er-Ram) (traditional) |  | He takes refuge with Samuel. | 1 Samuel 19:18–24 |
+| Nob (Mount Scopus) (traditional) |  | The priest gives him holy bread and Goliath's sword. | 1 Samuel 21:2–10 |
+| Gath |  | He feigns madness before the Philistine king. | 1 Samuel 21:11–16 |
+| Adullam |  | Outcasts gather round him at a cave. | 1 Samuel 22:1–2 |
+| Moab (approximate) |  | He leaves his parents with the king of Moab. | 1 Samuel 22:3–4 |
+| Keilah |  | He saves the town from the Philistines. | 1 Samuel 23:1–13 |
+| Ziph |  | He hides in the wilderness, and Jonathan visits him. | 1 Samuel 23:14–24 |
+| En-gedi |  | He spares Saul's life in a cave. | 1 Samuel 24:1–23 |
+| Maon |  | He meets Abigail, whom he later marries. | 1 Samuel 25:2–42 |
+| Gath |  | He goes over to the Philistines with six hundred men. | 1 Samuel 27:1–4 |
+| Ziklag (Tel Sera) (traditional) |  | The town is given to him as a base. | 1 Samuel 27:5–7; 1 Samuel 30:1–31 |
 
 #### From Ziklag to Jerusalem
 
@@ -240,9 +240,9 @@ Shepherd, fugitive and then king, who made Jerusalem his capital.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Ziklag (Tel Sera) (traditional) |  | He hears that Saul and Jonathan are dead. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Samuel 1:1–12 |
-| Hebron |  | He is anointed king of Judah and reigns there for seven and a half years. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Samuel 2:1–4; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Samuel 5:1–5 |
-| Jerusalem |  | He takes the city and makes it his capital. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Samuel 5:6–10 |
+| Ziklag (Tel Sera) (traditional) |  | He hears that Saul and Jonathan are dead. | 2 Samuel 1:1–12 |
+| Hebron |  | He is anointed king of Judah and reigns there for seven and a half years. | 2 Samuel 2:1–4; 2 Samuel 5:1–5 |
+| Jerusalem |  | He takes the city and makes it his capital. | 2 Samuel 5:6–10 |
 
 #### Flight from Absalom
 
@@ -250,12 +250,12 @@ Shepherd, fugitive and then king, who made Jerusalem his capital.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | He leaves the city with his household. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Samuel 15:13–17 |
-| Mount of Olives |  | He climbs the hill weeping and barefoot. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Samuel 15:30–32 |
-| River Jordan near Jericho (approximate) |  | He crosses the river by night. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Samuel 17:21–22 |
-| Mahanaim (Tulul adh-Dhahab) (traditional) |  | He waits there while his army defeats Absalom. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Samuel 17:24–18:5 |
-| Gilgal, near Jericho (traditional) |  | The men of Judah meet him as he crosses back. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Samuel 19:16–41 |
-| Jerusalem |  | He returns to his house. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Samuel 20:1–3 |
+| Jerusalem |  | He leaves the city with his household. | 2 Samuel 15:13–17 |
+| Mount of Olives |  | He climbs the hill weeping and barefoot. | 2 Samuel 15:30–32 |
+| River Jordan near Jericho (approximate) |  | He crosses the river by night. | 2 Samuel 17:21–22 |
+| Mahanaim (Tulul adh-Dhahab) (traditional) |  | He waits there while his army defeats Absalom. | 2 Samuel 17:24–18:5 |
+| Gilgal, near Jericho (traditional) |  | The men of Judah meet him as he crosses back. | 2 Samuel 19:16–41 |
+| Jerusalem |  | He returns to his house. | 2 Samuel 20:1–3 |
 
 ### Elijah
 
@@ -267,14 +267,14 @@ Prophet in the northern kingdom who opposed the worship of Baal.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Wadi Cherith (approximate) |  | Ravens feed him by a stream east of the Jordan. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Kings 17:2–7 |
-| Zarephath |  | He stays with a widow and raises her son. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Kings 17:8–24 |
-| Mount Carmel |  | Fire from heaven consumes his offering. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Kings 18:19–40 |
-| Jezreel |  | He runs ahead of Ahab's chariot in the rain. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Kings 18:41–46 |
-| Beersheba |  | Jezebel threatens him, and he flees south. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Kings 19:1–3 |
-| Mount Sinai (Jebel Musa) (traditional) |  | At Horeb he meets God in a quiet sound. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Kings 19:4–18 |
-| Abel-meholah (approximate) |  | He calls Elisha to follow him. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Kings 19:16–21 |
-| Jezreel |  | He confronts Ahab in Naboth's vineyard. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Kings 21:1–24 |
+| Wadi Cherith (approximate) |  | Ravens feed him by a stream east of the Jordan. | 1 Kings 17:2–7 |
+| Zarephath |  | He stays with a widow and raises her son. | 1 Kings 17:8–24 |
+| Mount Carmel |  | Fire from heaven consumes his offering. | 1 Kings 18:19–40 |
+| Jezreel |  | He runs ahead of Ahab's chariot in the rain. | 1 Kings 18:41–46 |
+| Beersheba |  | Jezebel threatens him, and he flees south. | 1 Kings 19:1–3 |
+| Mount Sinai (Jebel Musa) (traditional) |  | At Horeb he meets God in a quiet sound. | 1 Kings 19:4–18 |
+| Abel-meholah (approximate) |  | He calls Elisha to follow him. | 1 Kings 19:16–21 |
+| Jezreel |  | He confronts Ahab in Naboth's vineyard. | 1 Kings 21:1–24 |
 
 #### Elijah's last journey
 
@@ -284,10 +284,10 @@ With Elisha.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Gilgal, near Jericho (traditional) |  | They set out together. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:1 |
-| Bethel |  | The prophets there tell Elisha what will happen. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:2–3 |
-| Jericho |  | The prophets there say the same. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:4–5 |
-| River Jordan near Jericho (approximate) |  | They cross, and Elijah is taken up in a whirlwind. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:6–14 |
+| Gilgal, near Jericho (traditional) |  | They set out together. | 2 Kings 2:1 |
+| Bethel |  | The prophets there tell Elisha what will happen. | 2 Kings 2:2–3 |
+| Jericho |  | The prophets there say the same. | 2 Kings 2:4–5 |
+| River Jordan near Jericho (approximate) |  | They cross, and Elijah is taken up in a whirlwind. | 2 Kings 2:6–14 |
 
 _The Gilgal in this story may be a different place, north of Bethel._
 
@@ -303,10 +303,10 @@ With Elijah.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Gilgal, near Jericho (traditional) |  | They set out together. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:1 |
-| Bethel |  | The prophets there tell Elisha what will happen. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:2–3 |
-| Jericho |  | The prophets there say the same. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:4–5 |
-| River Jordan near Jericho (approximate) |  | They cross, and Elijah is taken up in a whirlwind. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:6–14 |
+| Gilgal, near Jericho (traditional) |  | They set out together. | 2 Kings 2:1 |
+| Bethel |  | The prophets there tell Elisha what will happen. | 2 Kings 2:2–3 |
+| Jericho |  | The prophets there say the same. | 2 Kings 2:4–5 |
+| River Jordan near Jericho (approximate) |  | They cross, and Elijah is taken up in a whirlwind. | 2 Kings 2:6–14 |
 
 _The Gilgal in this story may be a different place, north of Bethel._
 
@@ -316,12 +316,12 @@ _The Gilgal in this story may be a different place, north of Bethel._
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jericho |  | He makes the city's water wholesome. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:15–22 |
-| Bethel |  | Boys jeer at him on the road. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:23–24 |
-| Mount Carmel |  | He goes on to Mount Carmel, and from there to Samaria. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:25 |
-| Samaria |  | He often stays in the capital. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 2:25; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 6:24–7:2 |
-| Shunem |  | He raises the son of a woman who gives him lodging. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 4:8–37 |
-| Damascus |  | He tells Hazael that he will be king of Aram. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 8:7–15 |
+| Jericho |  | He makes the city's water wholesome. | 2 Kings 2:15–22 |
+| Bethel |  | Boys jeer at him on the road. | 2 Kings 2:23–24 |
+| Mount Carmel |  | He goes on to Mount Carmel, and from there to Samaria. | 2 Kings 2:25 |
+| Samaria |  | He often stays in the capital. | 2 Kings 2:25; 2 Kings 6:24–7:2 |
+| Shunem |  | He raises the son of a woman who gives him lodging. | 2 Kings 4:8–37 |
+| Damascus |  | He tells Hazael that he will be king of Aram. | 2 Kings 8:7–15 |
 
 _The stories are not all in time order, so the order of the later stops is uncertain._
 
@@ -335,9 +335,9 @@ The prophet sent to Nineveh who first fled the other way.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Gath-hepher |  | His home town, named in the Books of Kings. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Kings 14:25 |
-| Joppa |  | He boards a ship for Tarshish. After a storm he is swallowed by a great fish and brought back to land. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Jonah 1:1–2:11 |
-| Nineveh |  | The city repents at his preaching. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Jonah 3:1–4:11 |
+| Gath-hepher |  | His home town, named in the Books of Kings. | 2 Kings 14:25 |
+| Joppa |  | He boards a ship for Tarshish. After a storm he is swallowed by a great fish and brought back to land. | Jonah 1:1–2:11 |
+| Nineveh |  | The city repents at his preaching. | Jonah 3:1–4:11 |
 
 _Tarshish was probably far to the west, perhaps in Spain, but Jonah never arrived. The text does not say where he came ashore. Many scholars read the book as a parable._
 
@@ -351,8 +351,8 @@ Prophet who lived through the fall of Jerusalem and was taken to Egypt.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Anathoth |  | God calls him while he is still young. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Jeremiah 1:1–10 |
-| Jerusalem |  | He preaches in the Temple, is imprisoned and sees the city fall. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Jeremiah 26:1–19; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Jeremiah 38:1–28 |
+| Anathoth |  | God calls him while he is still young. | Jeremiah 1:1–10 |
+| Jerusalem |  | He preaches in the Temple, is imprisoned and sees the city fall. | Jeremiah 26:1–19; Jeremiah 38:1–28 |
 
 #### Taken to Egypt
 
@@ -360,10 +360,10 @@ Prophet who lived through the fall of Jerusalem and was taken to Egypt.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Ramah (er-Ram) (traditional) |  | The Babylonians free him from a line of captives. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Jeremiah 40:1–5 |
-| Mizpah |  | He joins the governor Gedaliah. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Jeremiah 40:6 |
-| Bethlehem (approximate) |  | The survivors stop nearby. He warns them not to go to Egypt. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Jeremiah 41:17–42:22 |
-| Tahpanhes |  | He is taken there and goes on prophesying. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Jeremiah 43:4–13 |
+| Ramah (er-Ram) (traditional) |  | The Babylonians free him from a line of captives. | Jeremiah 40:1–5 |
+| Mizpah |  | He joins the governor Gedaliah. | Jeremiah 40:6 |
+| Bethlehem (approximate) |  | The survivors stop nearby. He warns them not to go to Egypt. | Jeremiah 41:17–42:22 |
+| Tahpanhes |  | He is taken there and goes on prophesying. | Jeremiah 43:4–13 |
 
 ### Ezekiel
 
@@ -376,7 +376,7 @@ Priest and prophet among the exiles in Babylonia.
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Jerusalem | 597 BC | Starting point assumed. The source does not name one. |  |
-| River Chebar, near Nippur (approximate) | c. 593–571 BC | He sees visions of God by the river Chebar and lives among the exiles. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Ezekiel 1:1–3; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Ezekiel 3:15 |
+| River Chebar, near Nippur (approximate) | c. 593–571 BC | He sees visions of God by the river Chebar and lives among the exiles. | Ezekiel 1:1–3; Ezekiel 3:15 |
 
 _In Ezekiel 8:3 he is carried to Jerusalem in a vision, which is not shown as a journey._
 
@@ -390,9 +390,9 @@ A young exile who served at the courts of Babylon and Persia.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | He is taken away with other young nobles. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Daniel 1:1–6 |
-| Babylon |  | He interprets dreams and survives the lions' den. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Daniel 2:24–49; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Daniel 6:2–29 |
-| Susa |  | He finds himself there in a vision. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Daniel 8:1–2 |
+| Jerusalem |  | He is taken away with other young nobles. | Daniel 1:1–6 |
+| Babylon |  | He interprets dreams and survives the lions' den. | Daniel 2:24–49; Daniel 6:2–29 |
+| Susa |  | He finds himself there in a vision. | Daniel 8:1–2 |
 
 _Most scholars date the book to the second century BC and read these stories as teaching rather than history. Daniel 8 may mean that he was in Susa only in his vision._
 
@@ -406,8 +406,8 @@ Priest and scribe who led a group home from Babylon and taught the Law.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Babylon |  | King Artaxerxes gives him leave to go. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Ezra 7:1–28 |
-| Jerusalem, by land |  | He arrives after a journey of four months. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Ezra 7:8–9; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Ezra 8:31–36 |
+| Babylon |  | King Artaxerxes gives him leave to go. | Ezra 7:1–28 |
+| Jerusalem, by land |  | He arrives after a journey of four months. | Ezra 7:8–9; Ezra 8:31–36 |
 
 _The group gathered at the river Ahava, which has not been identified. Some scholars place this journey in 398 BC._
 
@@ -421,10 +421,10 @@ Cupbearer to the Persian king who rebuilt Jerusalem's walls.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Susa | c. 445 BC | He asks the king to let him go. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Nehemiah 1:1–2:8 |
-| Jerusalem | c. 445–433 BC | He inspects the ruined walls and has them rebuilt. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Nehemiah 2:11–18; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Nehemiah 6:15 |
-| Babylon (approximate) | c. 433 BC | He goes back to the king, whom the text calls king of Babylon. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Nehemiah 13:6 |
-| Jerusalem | c. 432–430 BC | He returns and corrects abuses. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Nehemiah 13:7–31 |
+| Susa | c. 445 BC | He asks the king to let him go. | Nehemiah 1:1–2:8 |
+| Jerusalem | c. 445–433 BC | He inspects the ruined walls and has them rebuilt. | Nehemiah 2:11–18; Nehemiah 6:15 |
+| Babylon (approximate) | c. 433 BC | He goes back to the king, whom the text calls king of Babylon. | Nehemiah 13:6 |
+| Jerusalem | c. 432–430 BC | He returns and corrects abuses. | Nehemiah 13:7–31 |
 
 ## Apostles and first disciples
 
@@ -440,10 +440,10 @@ With Andrew; James, son of Zebedee; John; Philip; Bartholomew; Matthew; Thomas; 
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -455,9 +455,9 @@ With John.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | The apostles hear that Samaria has accepted the word of God. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:14 |
-| Samaria (approximate) |  | They lay hands on the believers, who receive the Holy Spirit. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:15–24 |
-| Jerusalem |  | They preach in Samaritan villages on the way back. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:25 |
+| Jerusalem |  | The apostles hear that Samaria has accepted the word of God. | Acts 8:14 |
+| Samaria (approximate) |  | They lay hands on the believers, who receive the Holy Spirit. | Acts 8:15–24 |
+| Jerusalem |  | They preach in Samaritan villages on the way back. | Acts 8:25 |
 
 #### Lydda, Joppa and Caesarea
 
@@ -465,10 +465,10 @@ With John.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Lydda |  | He heals Aeneas. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 9:32–35 |
-| Joppa |  | He raises Tabitha and sees a vision of clean and unclean animals. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 9:36–43; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 10:9–23 |
-| Caesarea |  | He baptises the centurion Cornelius and his household. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 10:24–48 |
-| Jerusalem |  | He explains himself to the believers there. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 11:1–18 |
+| Lydda |  | He heals Aeneas. | Acts 9:32–35 |
+| Joppa |  | He raises Tabitha and sees a vision of clean and unclean animals. | Acts 9:36–43; Acts 10:9–23 |
+| Caesarea |  | He baptises the centurion Cornelius and his household. | Acts 10:24–48 |
+| Jerusalem |  | He explains himself to the believers there. | Acts 11:1–18 |
 
 #### Prison, the council and Antioch
 
@@ -476,9 +476,9 @@ With John.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem | c. AD 41–44 | An angel frees him from Herod Agrippa's prison. He leaves for "another place", which Acts does not name. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 12:1–17 |
-| Jerusalem | c. AD 49–50 | He speaks for the Gentile believers at the council. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:6–11 |
-| Antioch | c. AD 48–50 | Paul rebukes him for no longer eating with Gentiles. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Galatians 2:11–14 |
+| Jerusalem | c. AD 41–44 | An angel frees him from Herod Agrippa's prison. He leaves for "another place", which Acts does not name. | Acts 12:1–17 |
+| Jerusalem | c. AD 49–50 | He speaks for the Gentile believers at the council. | Acts 15:6–11 |
+| Antioch | c. AD 48–50 | Paul rebukes him for no longer eating with Gentiles. | Galatians 2:11–14 |
 
 _Scholars disagree about whether the quarrel at Antioch came before or after the council._
 
@@ -490,7 +490,7 @@ _Scholars disagree about whether the quarrel at Antioch came before or after the
 | --- | --- | --- | --- |
 | Antioch |  | Eusebius counts Ignatius as the second bishop after Peter. | Eusebius, Church History, 3.36 |
 | Corinth |  | Bishop Dionysius of Corinth, writing around 170, says that Peter and Paul both taught there. | Eusebius, Church History, 2.25 |
-| Rome | AD 64–67 (traditional) | He preaches in the city and is crucified under Nero. | Eusebius, Church History, 2.14; Eusebius, Church History, 2.25; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Peter 5:13 |
+| Rome | AD 64–67 (traditional) | He preaches in the city and is crucified under Nero. | Eusebius, Church History, 2.14; Eusebius, Church History, 2.25; 1 Peter 5:13 |
 
 _Eusebius has Peter reach Rome under Claudius (41–54). Many historians think that he came later, partly because Paul's letter to Rome does not mention him. The "Babylon" of 1 Peter 5:13 is usually read as Rome. Eusebius (3.1) also says that he preached in Pontus, Galatia, Bithynia, Cappadocia and Asia._
 
@@ -506,10 +506,10 @@ With Peter; James, son of Zebedee; John; Philip; Bartholomew; Matthew; Thomas; J
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -574,10 +574,10 @@ With Peter; Andrew; John; Philip; Bartholomew; Matthew; Thomas; James, son of Al
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -587,7 +587,7 @@ _The Gospels tell this differently. Luke mentions only Jerusalem and its surroun
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Herod Agrippa I has him killed with a sword. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 12:1–2 |
+| Jerusalem |  | Herod Agrippa I has him killed with a sword. | Acts 12:1–2 |
 
 ### John
 
@@ -601,10 +601,10 @@ With Peter; Andrew; James, son of Zebedee; Philip; Bartholomew; Matthew; Thomas;
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -616,9 +616,9 @@ With Peter.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | The apostles hear that Samaria has accepted the word of God. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:14 |
-| Samaria (approximate) |  | They lay hands on the believers, who receive the Holy Spirit. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:15–24 |
-| Jerusalem |  | They preach in Samaritan villages on the way back. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:25 |
+| Jerusalem |  | The apostles hear that Samaria has accepted the word of God. | Acts 8:14 |
+| Samaria (approximate) |  | They lay hands on the believers, who receive the Holy Spirit. | Acts 8:15–24 |
+| Jerusalem |  | They preach in Samaritan villages on the way back. | Acts 8:25 |
 
 #### Ephesus, Rome and Patmos
 
@@ -628,7 +628,7 @@ With Peter.
 | --- | --- | --- | --- |
 | Ephesus |  | He leads the churches of Asia. | Irenaeus, Against Heresies, 3.1.1; Eusebius, Church History, 3.1 |
 | Rome |  | He is plunged into boiling oil and comes out unharmed. | Tertullian, Prescription Against Heretics, 36 |
-| Patmos, by sea | c. AD 95 | He is exiled to the island, where he sees his visions. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Revelation 1:9; Eusebius, Church History, 3.18 |
+| Patmos, by sea | c. AD 95 | He is exiled to the island, where he sees his visions. | Revelation 1:9; Eusebius, Church History, 3.18 |
 | Ephesus, by sea | AD 96–100 (traditional) | He returns after Domitian's death and lives on into the reign of Trajan. | Eusebius, Church History, 3.23; Irenaeus, Against Heresies, 3.3.4 |
 
 _Only Tertullian, writing around 200, tells the story of the oil. Some scholars think that the John of Ephesus or of Patmos was a different man from the apostle._
@@ -645,10 +645,10 @@ With Peter; Andrew; James, son of Zebedee; John; Bartholomew; Matthew; Thomas; J
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -686,10 +686,10 @@ With Peter; Andrew; James, son of Zebedee; John; Philip; Matthew; Thomas; James,
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -731,10 +731,10 @@ With Peter; Andrew; James, son of Zebedee; John; Philip; Bartholomew; Thomas; Ja
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -786,10 +786,10 @@ With Peter; Andrew; James, son of Zebedee; John; Philip; Bartholomew; Matthew; J
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -854,10 +854,10 @@ With Peter; Andrew; James, son of Zebedee; John; Philip; Bartholomew; Matthew; T
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -898,10 +898,10 @@ With Peter; Andrew; James, son of Zebedee; John; Philip; Bartholomew; Matthew; T
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -959,10 +959,10 @@ With Peter; Andrew; James, son of Zebedee; John; Philip; Bartholomew; Matthew; T
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:19–29 |
-| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Matthew 28:16–20 |
-| Mount of Olives |  | They see him taken up to heaven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:6–12 |
-| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:12–14; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 2:1–13 |
+| Jerusalem |  | Jesus appears to them behind locked doors. Thomas is absent at first, and believes a week later. | John 20:19–29 |
+| Galilee (approximate) |  | He meets them on a mountain and sends them to all nations. | Matthew 28:16–20 |
+| Mount of Olives |  | They see him taken up to heaven. | Acts 1:6–12 |
+| Jerusalem |  | They wait in prayer, and the Holy Spirit comes upon them. | Acts 1:12–14; Acts 2:1–13 |
 
 _The Gospels tell this differently. Luke mentions only Jerusalem and its surroundings, and Matthew mentions only Galilee. Acts 8:1 says that the apostles stayed in Jerusalem when other believers were scattered._
 
@@ -1006,7 +1006,7 @@ Chosen by lot to take the place of Judas Iscariot.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | The lot falls on him, and he joins the eleven. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:15–26 |
+| Jerusalem |  | The lot falls on him, and he joins the eleven. | Acts 1:15–26 |
 
 #### Jerusalem
 
@@ -1043,14 +1043,14 @@ Saul of Tarsus, a persecutor of Christians who became the apostle to the Gentile
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem | c. AD 33–36 | He persecutes the Church and asks for letters to Damascus. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:1–3; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 9:1–2 |
-| Damascus, by land | c. AD 33–36 | The risen Jesus appears to him on the road, and he is baptised in the city. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 9:3–19 |
-| Arabia (Petra) (approximate) |  | He goes into Arabia, probably the Nabataean kingdom around Petra. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Galatians 1:17 |
-| Damascus |  | He returns, and escapes from the city in a basket. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Galatians 1:17; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 9:23–25; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Corinthians 11:32–33 |
-| Jerusalem | c. AD 36–39 | After three years he spends fifteen days with Peter. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Galatians 1:18–19; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 9:26–29 |
-| Caesarea |  | The believers take him down to the coast. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 9:30 |
-| Tarsus |  | He goes back to his home city. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 9:30; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Galatians 1:21 |
-| Antioch | c. AD 40–44 | Barnabas fetches him to help teach the new church. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 11:25–26 |
+| Jerusalem | c. AD 33–36 | He persecutes the Church and asks for letters to Damascus. | Acts 8:1–3; Acts 9:1–2 |
+| Damascus, by land | c. AD 33–36 | The risen Jesus appears to him on the road, and he is baptised in the city. | Acts 9:3–19 |
+| Arabia (Petra) (approximate) |  | He goes into Arabia, probably the Nabataean kingdom around Petra. | Galatians 1:17 |
+| Damascus |  | He returns, and escapes from the city in a basket. | Galatians 1:17; Acts 9:23–25; 2 Corinthians 11:32–33 |
+| Jerusalem | c. AD 36–39 | After three years he spends fifteen days with Peter. | Galatians 1:18–19; Acts 9:26–29 |
+| Caesarea |  | The believers take him down to the coast. | Acts 9:30 |
+| Tarsus |  | He goes back to his home city. | Acts 9:30; Galatians 1:21 |
+| Antioch | c. AD 40–44 | Barnabas fetches him to help teach the new church. | Acts 11:25–26 |
 
 #### Relief for Jerusalem
 
@@ -1060,9 +1060,9 @@ With Barnabas.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Antioch |  | The church collects money after a prophet foretells a famine. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 11:27–30 |
-| Jerusalem |  | They deliver the gift. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 11:30 |
-| Antioch |  | They return and bring John Mark with them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 12:25 |
+| Antioch |  | The church collects money after a prophet foretells a famine. | Acts 11:27–30 |
+| Jerusalem |  | They deliver the gift. | Acts 11:30 |
+| Antioch |  | They return and bring John Mark with them. | Acts 12:25 |
 
 #### First missionary journey
 
@@ -1072,21 +1072,21 @@ With Barnabas.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Antioch |  | The church sends them out. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:1–3 |
-| Seleucia Pieria, by land |  | They sail from Antioch's port. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:4 |
-| Salamis, Cyprus, by sea |  | They preach in the synagogues. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:5 |
-| Paphos, Cyprus, by land |  | The governor Sergius Paulus believes. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:6–12 |
-| Perga, by sea |  | They land in Pamphylia, and Mark leaves them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:13 |
-| Antioch in Pisidia, by land |  | Paul preaches, and they are driven out. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:14–50 |
-| Iconium, by land |  | They stay until there is a plot to stone them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:51–14:5 |
-| Lystra, by land |  | They are taken for gods. Then Paul is stoned and left for dead. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:6–20 |
-| Derbe, by land |  | They make many disciples. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:20–21 |
-| Lystra, by land |  | They turn back to strengthen the new communities. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:21–22 |
-| Iconium, by land |  | They appoint elders in each church. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:21–23 |
-| Antioch in Pisidia, by land |  | They continue back through Pisidia. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:21–24 |
-| Perga, by land |  | They preach in the city. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:25 |
-| Attalia, by land |  | They go down to the port. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:25 |
-| Antioch, by sea |  | They report what God has done. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:26–28 |
+| Antioch |  | The church sends them out. | Acts 13:1–3 |
+| Seleucia Pieria, by land |  | They sail from Antioch's port. | Acts 13:4 |
+| Salamis, Cyprus, by sea |  | They preach in the synagogues. | Acts 13:5 |
+| Paphos, Cyprus, by land |  | The governor Sergius Paulus believes. | Acts 13:6–12 |
+| Perga, by sea |  | They land in Pamphylia, and Mark leaves them. | Acts 13:13 |
+| Antioch in Pisidia, by land |  | Paul preaches, and they are driven out. | Acts 13:14–50 |
+| Iconium, by land |  | They stay until there is a plot to stone them. | Acts 13:51–14:5 |
+| Lystra, by land |  | They are taken for gods. Then Paul is stoned and left for dead. | Acts 14:6–20 |
+| Derbe, by land |  | They make many disciples. | Acts 14:20–21 |
+| Lystra, by land |  | They turn back to strengthen the new communities. | Acts 14:21–22 |
+| Iconium, by land |  | They appoint elders in each church. | Acts 14:21–23 |
+| Antioch in Pisidia, by land |  | They continue back through Pisidia. | Acts 14:21–24 |
+| Perga, by land |  | They preach in the city. | Acts 14:25 |
+| Attalia, by land |  | They go down to the port. | Acts 14:25 |
+| Antioch, by sea |  | They report what God has done. | Acts 14:26–28 |
 
 #### To the Council of Jerusalem
 
@@ -1096,11 +1096,11 @@ With Barnabas.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Antioch |  | A dispute breaks out, and they are sent to Jerusalem. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:1–2 |
-| Tyre (approximate), by land |  | They bring news to the believers in Phoenicia. No city is named. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:3 |
-| Samaria (approximate), by land |  | They pass through Samaria. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:3 |
-| Jerusalem, by land |  | The council decides in favour of the Gentiles. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:4–29 |
-| Antioch |  | They return with the council's letter. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:30–35 |
+| Antioch |  | A dispute breaks out, and they are sent to Jerusalem. | Acts 15:1–2 |
+| Tyre (approximate), by land |  | They bring news to the believers in Phoenicia. No city is named. | Acts 15:3 |
+| Samaria (approximate), by land |  | They pass through Samaria. | Acts 15:3 |
+| Jerusalem, by land |  | The council decides in favour of the Gentiles. | Acts 15:4–29 |
+| Antioch |  | They return with the council's letter. | Acts 15:30–35 |
 
 #### Second missionary journey
 
@@ -1108,25 +1108,25 @@ With Barnabas.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Antioch |  | He chooses Silas and sets out. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:40 |
-| Tarsus (approximate), by land |  | They visit the churches of Syria and Cilicia. No city is named. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:41 |
-| Derbe, by land |  | They return to the churches of the first journey. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 16:1 |
-| Lystra, by land |  | Timothy joins them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 16:1–5 |
-| Troas, by land |  | In a vision a man of Macedonia asks for help. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 16:6–10 |
-| Samothrace, by sea |  | They sail straight to the island. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 16:11 |
-| Neapolis (Kavala), by sea |  | They land in Europe. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 16:11 |
-| Philippi, by land |  | Lydia is baptised. Paul and Silas are beaten and jailed. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 16:12–40 |
-| Amphipolis, by land |  | They pass through on the way to Thessalonica. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 17:1 |
-| Apollonia, by land |  | They pass through on the way to Thessalonica. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 17:1 |
-| Thessalonica, by land |  | A riot forces them to leave by night. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 17:1–10 |
-| Beroea, by land |  | The people examine the scriptures daily. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 17:10–14 |
-| Athens |  | He speaks at the Areopagus. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 17:15–34 |
-| Corinth | c. AD 50–52 | He stays for eighteen months with Aquila and Priscilla. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 18:1–17 |
-| Cenchreae, by land |  | He has his hair cut because of a vow. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 18:18 |
-| Ephesus, by sea |  | He makes a short visit and promises to return. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 18:19–21 |
-| Caesarea, by sea |  | He lands in Judea. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 18:22 |
-| Jerusalem, by land |  | He goes up and greets the church, which is usually taken to mean Jerusalem. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 18:22 |
-| Antioch |  | He returns to Antioch. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 18:22 |
+| Antioch |  | He chooses Silas and sets out. | Acts 15:40 |
+| Tarsus (approximate), by land |  | They visit the churches of Syria and Cilicia. No city is named. | Acts 15:41 |
+| Derbe, by land |  | They return to the churches of the first journey. | Acts 16:1 |
+| Lystra, by land |  | Timothy joins them. | Acts 16:1–5 |
+| Troas, by land |  | In a vision a man of Macedonia asks for help. | Acts 16:6–10 |
+| Samothrace, by sea |  | They sail straight to the island. | Acts 16:11 |
+| Neapolis (Kavala), by sea |  | They land in Europe. | Acts 16:11 |
+| Philippi, by land |  | Lydia is baptised. Paul and Silas are beaten and jailed. | Acts 16:12–40 |
+| Amphipolis, by land |  | They pass through on the way to Thessalonica. | Acts 17:1 |
+| Apollonia, by land |  | They pass through on the way to Thessalonica. | Acts 17:1 |
+| Thessalonica, by land |  | A riot forces them to leave by night. | Acts 17:1–10 |
+| Beroea, by land |  | The people examine the scriptures daily. | Acts 17:10–14 |
+| Athens |  | He speaks at the Areopagus. | Acts 17:15–34 |
+| Corinth | c. AD 50–52 | He stays for eighteen months with Aquila and Priscilla. | Acts 18:1–17 |
+| Cenchreae, by land |  | He has his hair cut because of a vow. | Acts 18:18 |
+| Ephesus, by sea |  | He makes a short visit and promises to return. | Acts 18:19–21 |
+| Caesarea, by sea |  | He lands in Judea. | Acts 18:22 |
+| Jerusalem, by land |  | He goes up and greets the church, which is usually taken to mean Jerusalem. | Acts 18:22 |
+| Antioch |  | He returns to Antioch. | Acts 18:22 |
 
 _Acts 16:6 also mentions the region of Phrygia and Galatia. Its route there is debated._
 
@@ -1136,26 +1136,26 @@ _Acts 16:6 also mentions the region of Phrygia and Galatia. Its route there is d
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Antioch |  | He sets out again. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 18:23 |
-| Antioch in Pisidia (approximate), by land |  | He travels through Galatia and Phrygia. No city is named. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 18:23 |
-| Ephesus, by land | c. AD 53–56 | He teaches for over two years, until the silversmiths riot. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 19:1–40 |
-| Troas |  | He looks for Titus and does not find him. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Corinthians 2:12–13 |
-| Philippi (approximate) |  | He travels through Macedonia. No city is named. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 20:1–2; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Corinthians 7:5–7 |
-| Corinth (approximate) | c. AD 56–58 | He spends three months in Greece. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 20:2–3 |
-| Philippi, by land |  | He keeps Passover there. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 20:3–6 |
-| Troas, by sea |  | He raises Eutychus, who had fallen from a window. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 20:6–12 |
-| Assos, by land |  | He walks there while the others sail. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 20:13 |
-| Mitylene, by sea |  | He joins the ship and sails along the coast. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 20:14 |
-| Chios (approximate), by sea |  | They pass the island. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 20:15 |
-| Samos (approximate), by sea |  | They reach the island the next day. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 20:15 |
-| Miletus, by sea |  | He says goodbye to the elders of Ephesus. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 20:15–38 |
-| Cos, by sea |  | They sail straight there. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 21:1 |
-| Rhodes, by sea |  | They go on to Rhodes. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 21:1 |
-| Patara, by sea |  | They change ships for Phoenicia. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 21:1–2 |
-| Tyre, by sea |  | They stay with the believers for a week. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 21:3–6 |
-| Ptolemais (Acre), by sea |  | They stay for one day. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 21:7 |
-| Caesarea |  | At Philip the Evangelist's house Agabus warns him of arrest. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 21:8–14 |
-| Jerusalem, by land |  | He is welcomed by James and the elders. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 21:15–19 |
+| Antioch |  | He sets out again. | Acts 18:23 |
+| Antioch in Pisidia (approximate), by land |  | He travels through Galatia and Phrygia. No city is named. | Acts 18:23 |
+| Ephesus, by land | c. AD 53–56 | He teaches for over two years, until the silversmiths riot. | Acts 19:1–40 |
+| Troas |  | He looks for Titus and does not find him. | 2 Corinthians 2:12–13 |
+| Philippi (approximate) |  | He travels through Macedonia. No city is named. | Acts 20:1–2; 2 Corinthians 7:5–7 |
+| Corinth (approximate) | c. AD 56–58 | He spends three months in Greece. | Acts 20:2–3 |
+| Philippi, by land |  | He keeps Passover there. | Acts 20:3–6 |
+| Troas, by sea |  | He raises Eutychus, who had fallen from a window. | Acts 20:6–12 |
+| Assos, by land |  | He walks there while the others sail. | Acts 20:13 |
+| Mitylene, by sea |  | He joins the ship and sails along the coast. | Acts 20:14 |
+| Chios (approximate), by sea |  | They pass the island. | Acts 20:15 |
+| Samos (approximate), by sea |  | They reach the island the next day. | Acts 20:15 |
+| Miletus, by sea |  | He says goodbye to the elders of Ephesus. | Acts 20:15–38 |
+| Cos, by sea |  | They sail straight there. | Acts 21:1 |
+| Rhodes, by sea |  | They go on to Rhodes. | Acts 21:1 |
+| Patara, by sea |  | They change ships for Phoenicia. | Acts 21:1–2 |
+| Tyre, by sea |  | They stay with the believers for a week. | Acts 21:3–6 |
+| Ptolemais (Acre), by sea |  | They stay for one day. | Acts 21:7 |
+| Caesarea |  | At Philip the Evangelist's house Agabus warns him of arrest. | Acts 21:8–14 |
+| Jerusalem, by land |  | He is welcomed by James and the elders. | Acts 21:15–19 |
 
 #### Prisoner to Rome
 
@@ -1163,20 +1163,20 @@ _Acts 16:6 also mentions the region of Phrygia and Galatia. Its route there is d
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem | c. AD 58 | He is seized at the Temple. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 21:27–36 |
-| Antipatris, by land | c. AD 58 | Soldiers take him there by night. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 23:31 |
-| Caesarea, by land | c. AD 58–60 | He is held for two years. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 23:33–26:32 |
-| Sidon, by sea | c. AD 60 | He is allowed to visit friends. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 27:3 |
-| Myra, by sea | c. AD 60 | They change to an Alexandrian ship. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 27:5–6 |
-| Cnidus (approximate), by sea | c. AD 60 | They come level with Cnidus against the wind. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 27:7 |
-| Fair Havens, Crete, by sea | c. AD 60 | Paul warns against sailing on. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 27:8–12 |
-| Malta, by sea | c. AD 60–61 | The ship is wrecked, and they spend the winter. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 27:39–28:10 |
-| Syracuse, by sea | c. AD 61 | They stop for three days. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 28:11–12 |
-| Rhegium, by sea | c. AD 61 | They wait a day for a south wind. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 28:13 |
-| Puteoli, by sea | c. AD 61 | They stay a week with fellow believers. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 28:13–14 |
-| Forum of Appius, by land | c. AD 61 | Christians from Rome come out to meet him. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 28:15 |
-| Three Taverns (approximate), by land | c. AD 61 | More of them meet him here. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 28:15 |
-| Rome, by land | c. AD 61–63 | He lives under guard for two years and preaches freely. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 28:16–31 |
+| Jerusalem | c. AD 58 | He is seized at the Temple. | Acts 21:27–36 |
+| Antipatris, by land | c. AD 58 | Soldiers take him there by night. | Acts 23:31 |
+| Caesarea, by land | c. AD 58–60 | He is held for two years. | Acts 23:33–26:32 |
+| Sidon, by sea | c. AD 60 | He is allowed to visit friends. | Acts 27:3 |
+| Myra, by sea | c. AD 60 | They change to an Alexandrian ship. | Acts 27:5–6 |
+| Cnidus (approximate), by sea | c. AD 60 | They come level with Cnidus against the wind. | Acts 27:7 |
+| Fair Havens, Crete, by sea | c. AD 60 | Paul warns against sailing on. | Acts 27:8–12 |
+| Malta, by sea | c. AD 60–61 | The ship is wrecked, and they spend the winter. | Acts 27:39–28:10 |
+| Syracuse, by sea | c. AD 61 | They stop for three days. | Acts 28:11–12 |
+| Rhegium, by sea | c. AD 61 | They wait a day for a south wind. | Acts 28:13 |
+| Puteoli, by sea | c. AD 61 | They stay a week with fellow believers. | Acts 28:13–14 |
+| Forum of Appius, by land | c. AD 61 | Christians from Rome come out to meet him. | Acts 28:15 |
+| Three Taverns (approximate), by land | c. AD 61 | More of them meet him here. | Acts 28:15 |
+| Rome, by land | c. AD 61–63 | He lives under guard for two years and preaches freely. | Acts 28:16–31 |
 
 #### Later travels in the letters
 
@@ -1184,13 +1184,13 @@ _Acts 16:6 also mentions the region of Phrygia and Galatia. Its route there is d
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Crete (Gortyn) (approximate) |  | He leaves Titus there to organise the church. No town is named. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Titus 1:5 |
-| Ephesus |  | He asks Timothy to stay there. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Timothy 1:3 |
-| Philippi (approximate) |  | He goes to Macedonia. No city is named. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Timothy 1:3 |
-| Nicopolis, Epirus (traditional) |  | He plans to spend the winter there. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Titus 3:12 |
-| Troas |  | He leaves his cloak and scrolls behind. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Timothy 4:13 |
-| Miletus |  | He leaves Trophimus there, ill. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Timothy 4:20 |
-| Rome | AD 64–67 (traditional) | He is in chains and expects to die. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Timothy 1:16–17; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 2 Timothy 4:6–8 |
+| Crete (Gortyn) (approximate) |  | He leaves Titus there to organise the church. No town is named. | Titus 1:5 |
+| Ephesus |  | He asks Timothy to stay there. | 1 Timothy 1:3 |
+| Philippi (approximate) |  | He goes to Macedonia. No city is named. | 1 Timothy 1:3 |
+| Nicopolis, Epirus (traditional) |  | He plans to spend the winter there. | Titus 3:12 |
+| Troas |  | He leaves his cloak and scrolls behind. | 2 Timothy 4:13 |
+| Miletus |  | He leaves Trophimus there, ill. | 2 Timothy 4:20 |
+| Rome | AD 64–67 (traditional) | He is in chains and expects to die. | 2 Timothy 1:16–17; 2 Timothy 4:6–8 |
 
 _The letters do not give the order of these stops, so this is one reconstruction. Many scholars think that the letters were written after Paul's death._
 
@@ -1201,7 +1201,7 @@ _The letters do not give the order of these stops, so this is one reconstruction
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Rome |  | He is said to have been released after two years. | Eusebius, Church History, 2.22 |
-| Tarragona (Tarraco) (approximate) |  | He reaches "the limits of the west". No town is named. | First Letter of Clement, 5; Muratorian Fragment, lines 35–39; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Romans 15:24–28 |
+| Tarragona (Tarraco) (approximate) |  | He reaches "the limits of the west". No town is named. | First Letter of Clement, 5; Muratorian Fragment, lines 35–39; Romans 15:24–28 |
 | Rome | AD 64–67 (traditional) | He is beheaded under Nero. | Eusebius, Church History, 2.25 |
 
 _Historians disagree about whether this journey took place. Tarragona is a guess, as the main Roman port on that coast._
@@ -1216,10 +1216,10 @@ A Levite from Cyprus who vouched for Paul and travelled with him.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | He sells a field for the community and vouches for Saul. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 4:36–37; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 9:27 |
-| Antioch |  | He is sent to encourage the new believers. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 11:22–24 |
-| Tarsus |  | He goes to look for Saul. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 11:25 |
-| Antioch |  | The two teach there for a year. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 11:26 |
+| Jerusalem |  | He sells a field for the community and vouches for Saul. | Acts 4:36–37; Acts 9:27 |
+| Antioch |  | He is sent to encourage the new believers. | Acts 11:22–24 |
+| Tarsus |  | He goes to look for Saul. | Acts 11:25 |
+| Antioch |  | The two teach there for a year. | Acts 11:26 |
 
 #### Relief for Jerusalem
 
@@ -1229,9 +1229,9 @@ With Paul.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Antioch |  | The church collects money after a prophet foretells a famine. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 11:27–30 |
-| Jerusalem |  | They deliver the gift. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 11:30 |
-| Antioch |  | They return and bring John Mark with them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 12:25 |
+| Antioch |  | The church collects money after a prophet foretells a famine. | Acts 11:27–30 |
+| Jerusalem |  | They deliver the gift. | Acts 11:30 |
+| Antioch |  | They return and bring John Mark with them. | Acts 12:25 |
 
 #### First missionary journey
 
@@ -1241,21 +1241,21 @@ With Paul.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Antioch |  | The church sends them out. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:1–3 |
-| Seleucia Pieria, by land |  | They sail from Antioch's port. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:4 |
-| Salamis, Cyprus, by sea |  | They preach in the synagogues. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:5 |
-| Paphos, Cyprus, by land |  | The governor Sergius Paulus believes. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:6–12 |
-| Perga, by sea |  | They land in Pamphylia, and Mark leaves them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:13 |
-| Antioch in Pisidia, by land |  | Paul preaches, and they are driven out. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:14–50 |
-| Iconium, by land |  | They stay until there is a plot to stone them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:51–14:5 |
-| Lystra, by land |  | They are taken for gods. Then Paul is stoned and left for dead. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:6–20 |
-| Derbe, by land |  | They make many disciples. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:20–21 |
-| Lystra, by land |  | They turn back to strengthen the new communities. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:21–22 |
-| Iconium, by land |  | They appoint elders in each church. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:21–23 |
-| Antioch in Pisidia, by land |  | They continue back through Pisidia. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:21–24 |
-| Perga, by land |  | They preach in the city. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:25 |
-| Attalia, by land |  | They go down to the port. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:25 |
-| Antioch, by sea |  | They report what God has done. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 14:26–28 |
+| Antioch |  | The church sends them out. | Acts 13:1–3 |
+| Seleucia Pieria, by land |  | They sail from Antioch's port. | Acts 13:4 |
+| Salamis, Cyprus, by sea |  | They preach in the synagogues. | Acts 13:5 |
+| Paphos, Cyprus, by land |  | The governor Sergius Paulus believes. | Acts 13:6–12 |
+| Perga, by sea |  | They land in Pamphylia, and Mark leaves them. | Acts 13:13 |
+| Antioch in Pisidia, by land |  | Paul preaches, and they are driven out. | Acts 13:14–50 |
+| Iconium, by land |  | They stay until there is a plot to stone them. | Acts 13:51–14:5 |
+| Lystra, by land |  | They are taken for gods. Then Paul is stoned and left for dead. | Acts 14:6–20 |
+| Derbe, by land |  | They make many disciples. | Acts 14:20–21 |
+| Lystra, by land |  | They turn back to strengthen the new communities. | Acts 14:21–22 |
+| Iconium, by land |  | They appoint elders in each church. | Acts 14:21–23 |
+| Antioch in Pisidia, by land |  | They continue back through Pisidia. | Acts 14:21–24 |
+| Perga, by land |  | They preach in the city. | Acts 14:25 |
+| Attalia, by land |  | They go down to the port. | Acts 14:25 |
+| Antioch, by sea |  | They report what God has done. | Acts 14:26–28 |
 
 #### To the Council of Jerusalem
 
@@ -1265,11 +1265,11 @@ With Paul.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Antioch |  | A dispute breaks out, and they are sent to Jerusalem. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:1–2 |
-| Tyre (approximate), by land |  | They bring news to the believers in Phoenicia. No city is named. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:3 |
-| Samaria (approximate), by land |  | They pass through Samaria. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:3 |
-| Jerusalem, by land |  | The council decides in favour of the Gentiles. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:4–29 |
-| Antioch |  | They return with the council's letter. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:30–35 |
+| Antioch |  | A dispute breaks out, and they are sent to Jerusalem. | Acts 15:1–2 |
+| Tyre (approximate), by land |  | They bring news to the believers in Phoenicia. No city is named. | Acts 15:3 |
+| Samaria (approximate), by land |  | They pass through Samaria. | Acts 15:3 |
+| Jerusalem, by land |  | The council decides in favour of the Gentiles. | Acts 15:4–29 |
+| Antioch |  | They return with the council's letter. | Acts 15:30–35 |
 
 #### Barnabas and Mark return to Cyprus
 
@@ -1279,8 +1279,8 @@ With Mark.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Antioch |  | The two friends part after a sharp disagreement. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:36–39 |
-| Salamis, Cyprus (approximate), by sea |  | Barnabas and Mark sail to Cyprus. Acts does not say where they land. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:39 |
+| Antioch |  | The two friends part after a sharp disagreement. | Acts 15:36–39 |
+| Salamis, Cyprus (approximate), by sea |  | Barnabas and Mark sail to Cyprus. Acts does not say where they land. | Acts 15:39 |
 
 #### Martyrdom at Salamis
 
@@ -1303,12 +1303,12 @@ John Mark, companion of Barnabas, Paul and Peter, and traditionally the author o
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem |  | The believers meet at his mother's house. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 12:12 |
-| Antioch |  | Barnabas and Paul bring him back with them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 12:25 |
-| Salamis, Cyprus, by sea |  | He helps them in Cyprus. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:4–5 |
-| Paphos, Cyprus, by land |  | They cross the island. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:6 |
-| Perga, by sea |  | He leaves the others here. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:13 |
-| Jerusalem |  | He goes home. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 13:13 |
+| Jerusalem |  | The believers meet at his mother's house. | Acts 12:12 |
+| Antioch |  | Barnabas and Paul bring him back with them. | Acts 12:25 |
+| Salamis, Cyprus, by sea |  | He helps them in Cyprus. | Acts 13:4–5 |
+| Paphos, Cyprus, by land |  | They cross the island. | Acts 13:6 |
+| Perga, by sea |  | He leaves the others here. | Acts 13:13 |
+| Jerusalem |  | He goes home. | Acts 13:13 |
 
 #### Barnabas and Mark return to Cyprus
 
@@ -1318,8 +1318,8 @@ With Barnabas.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Antioch |  | The two friends part after a sharp disagreement. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:36–39 |
-| Salamis, Cyprus (approximate), by sea |  | Barnabas and Mark sail to Cyprus. Acts does not say where they land. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:39 |
+| Antioch |  | The two friends part after a sharp disagreement. | Acts 15:36–39 |
+| Salamis, Cyprus (approximate), by sea |  | Barnabas and Mark sail to Cyprus. Acts does not say where they land. | Acts 15:39 |
 
 #### With Paul and Peter in Rome
 
@@ -1327,7 +1327,7 @@ With Barnabas.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Rome (traditional) |  | He sends greetings from beside Paul, and from beside Peter in "Babylon". | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Colossians 4:10; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Philemon 1:24; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), 1 Peter 5:13 |
+| Rome (traditional) |  | He sends greetings from beside Paul, and from beside Peter in "Babylon". | Colossians 4:10; Philemon 1:24; 1 Peter 5:13 |
 
 _The "Babylon" of 1 Peter is usually read as Rome. Colossians and Philemon do not say where they were written, and Ephesus and Caesarea have also been suggested._
 
@@ -1365,8 +1365,8 @@ The first witness of the risen Jesus, honoured as "Equal to the Apostles".
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Golgotha (Church of the Holy Sepulchre) (traditional) |  | She stands by the cross. On the third day she meets the risen Jesus at the tomb nearby. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 19:25; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:1–17 |
-| Jerusalem |  | She tells the disciples, "I have seen the Lord." | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 20:18 |
+| Golgotha (Church of the Holy Sepulchre) (traditional) |  | She stands by the cross. On the third day she meets the risen Jesus at the tomb nearby. | John 19:25; John 20:1–17 |
+| Jerusalem |  | She tells the disciples, "I have seen the Lord." | John 20:18 |
 
 _The New Testament does not say what became of her. She may be among the women with the apostles in Acts 1:14._
 
@@ -1393,8 +1393,8 @@ The Theotokos, honoured above all the saints, and present with the disciples in 
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Golgotha (Church of the Holy Sepulchre) (traditional) |  | Jesus entrusts her to the disciple he loved. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), John 19:25–27 |
-| Jerusalem |  | She prays with the apostles after the Ascension. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 1:14 |
+| Golgotha (Church of the Holy Sepulchre) (traditional) |  | Jesus entrusts her to the disciple he loved. | John 19:25–27 |
+| Jerusalem |  | She prays with the apostles after the Ascension. | Acts 1:14 |
 
 #### Last years in Jerusalem
 
@@ -1431,9 +1431,9 @@ Leader of the Jerusalem church and, in Orthodox tradition, its first bishop. He 
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem | c. AD 36–39 | Paul meets him on his first visit after his conversion. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Galatians 1:18–19 |
-| Jerusalem | c. AD 49–50 | He gives the council's judgment on Gentile believers. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 15:13–21 |
-| Jerusalem | c. AD 58 | He receives Paul after the third journey. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 21:17–26 |
+| Jerusalem | c. AD 36–39 | Paul meets him on his first visit after his conversion. | Galatians 1:18–19 |
+| Jerusalem | c. AD 49–50 | He gives the council's judgment on Gentile believers. | Acts 15:13–21 |
+| Jerusalem | c. AD 58 | He receives Paul after the third journey. | Acts 21:17–26 |
 
 #### Death in Jerusalem
 
@@ -1453,11 +1453,11 @@ One of the Seven chosen to serve, who took the Gospel to Samaria.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Jerusalem | c. AD 31–34 | He is one of the Seven chosen to serve. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 6:1–6 |
-| Samaria (approximate) | c. AD 33–36 | He preaches and heals, and many are baptised. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:4–13 |
-| Road from Jerusalem to Gaza (approximate) | c. AD 33–36 | He baptises an Ethiopian official. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:26–39 |
-| Azotus (Ashdod) | c. AD 33–36 | He is next seen here, and preaches along the coast. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:40 |
-| Caesarea | c. AD 33–58 | He settles here with his four daughters, and Paul later stays with them. | Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 8:40; Orthodox Bible (chapter and verse numbers as in the Catholic NABRE), Acts 21:8–9 |
+| Jerusalem | c. AD 31–34 | He is one of the Seven chosen to serve. | Acts 6:1–6 |
+| Samaria (approximate) | c. AD 33–36 | He preaches and heals, and many are baptised. | Acts 8:4–13 |
+| Road from Jerusalem to Gaza (approximate) | c. AD 33–36 | He baptises an Ethiopian official. | Acts 8:26–39 |
+| Azotus (Ashdod) | c. AD 33–36 | He is next seen here, and preaches along the coast. | Acts 8:40 |
+| Caesarea | c. AD 33–58 | He settles here with his four daughters, and Paul later stays with them. | Acts 8:40; Acts 21:8–9 |
 
 ## Church Fathers and early monks
 

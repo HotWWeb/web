@@ -1,5 +1,14 @@
 [
   {
+    "tradition": "protestantism",
+    "with": "catholicism",
+    "until": "ninety-five-theses",
+    "label": "One story with Catholicism until the Reformation",
+    "note": "The Protestant churches grew out of the western Church, and count its first centuries as their own. Many trace their own line further back, to Hus, Wycliffe or the Waldensians.",
+    "certainty": "accepted",
+    "sources": [{ "work": "augsburg-confession-text", "ref": "Conclusion of part 1" }, { "work": "joint-declaration-text", "ref": "Preamble" }]
+  },
+  {
     "tradition": "catholicism",
     "with": "judaism",
     "until": "herod-rebuilds-temple",
