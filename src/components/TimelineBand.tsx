@@ -19,6 +19,9 @@ const TWO_ROWS = 40;
 const MAX_BAND = 44;
 
 const CAPTION_LEFT = 12;
+/** Half the height of a caption and a little more, and about how wide one is. */
+const CAPTION_LINE = 13;
+const CAPTION_WIDTH = 280;
 /** Too narrow a gap for a caption to say anything. */
 const CAPTION_MIN = 120;
 
@@ -76,6 +79,8 @@ export function TimelineBand({ layout, lane, dawnAt, merged, path, top, traditio
   const markers = placeMarkers(shown.points, lane.dawn, scale, mark + 4);
   const branch = merged.branches.get(lane.tradition);
   const captionLeft = Math.max(CAPTION_LEFT, joinOf(scale, lane) + 12);
+  /** Whether the line it shares runs through its caption, in a band too thin to hold both. */
+  const crossed = path && line < CAPTION_LINE && Math.abs(middleAt(path, captionLeft + CAPTION_WIDTH) - top - line) < CAPTION_LINE;
   const captionWidth = branch ? curveOf(scale, branch.end, lane).from - captionLeft - 12 : 0;
   const tellerOf = (events: TimelineEvent[]) => {
     const [teller, ...others] = new Set(events.map((event) => merged.guests.get(event)));
@@ -105,7 +110,7 @@ export function TimelineBand({ layout, lane, dawnAt, merged, path, top, traditio
       })}
       {lane.prologue && scale.view.start < lane.prologue.end && <div className={styles.prologue} style={{ ...rangeBox(scale, lane.prologue).style, top: 0 }} />}
       {!path && <Baseline lane={lane} scale={scale} top={line} dawnAt={dawnAt} />}
-      {branch && captionWidth > CAPTION_MIN && (
+      {branch && captionWidth > CAPTION_MIN && !crossed && (
         <p className={styles.caption} style={{ left: captionLeft, top: branch.link.mutual ? Math.max(0, line - 14) : line - 10, maxWidth: captionWidth }} data-tip={branch.link.note}>{branch.link.label}</p>
       )}
 
