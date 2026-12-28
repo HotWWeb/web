@@ -1,0 +1,1854 @@
+[
+  {
+    "id": "aztec-first-gods",
+    "title": "The first couple and their four sons",
+    "summary": "In the highest heaven live the Lord and Lady of Duality, who are two and yet one. They have four sons, among them Tezcatlipoca, Quetzalcoatl and Huitzilopochtli. After 600 years of stillness the sons begin to make the world.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "aztec-beginnings",
+    "region": "world",
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "historia-mexicanos",
+        "ref": "The first gods"
+      },
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 6"
+      }
+    ],
+    "note": "Nahua stories of the beginning differ from town to town. All were written down after the conquest."
+  },
+  {
+    "id": "four-suns-end",
+    "title": "Four suns are destroyed",
+    "summary": "Four worlds come before this one, each with its own sun and people. Jaguars eat the first, wind sweeps away the second, fire rains on the third, and the fourth drowns in a flood.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "aztec-beginnings",
+    "region": "world",
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "legend-of-the-suns",
+        "ref": "The first four suns"
+      },
+      {
+        "work": "historia-mexicanos",
+        "ref": "The ages of the world"
+      }
+    ],
+    "note": "The order differs between sources. All four are carved on the Sun Stone."
+  },
+  {
+    "id": "earth-from-a-monster",
+    "title": "The earth is made from a monster",
+    "summary": "Quetzalcoatl and Tezcatlipoca become serpents and tear apart Tlaltecuhtli, who floats on the water biting with many mouths. Half becomes the earth and half the sky. She gives plants and rivers but cries at night for hearts and blood.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "aztec-beginnings",
+    "region": "world",
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "histoyre-du-mechique",
+        "ref": "The making of the earth"
+      }
+    ]
+  },
+  {
+    "id": "bones-from-the-underworld",
+    "title": "Quetzalcoatl brings the bones from the underworld",
+    "summary": "Quetzalcoatl goes down to Mictlan for the bones of earlier people. He drops them and they break, which is why people differ in size. The gods mix the ground bones with their own blood, and human beings live.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "aztec-beginnings",
+    "region": "world",
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "legend-of-the-suns",
+        "ref": "The making of people"
+      }
+    ]
+  },
+  {
+    "id": "quetzalcoatl-finds-maize",
+    "title": "An ant shows Quetzalcoatl the maize",
+    "summary": "The god turns himself into an ant and carries grains out of a mountain where all food is hidden. The rain gods, the Tlaloque, take the rest, and so give it back each year as rain.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "aztec-beginnings",
+    "region": "world",
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "legend-of-the-suns",
+        "ref": "The Mountain of Sustenance"
+      }
+    ]
+  },
+  {
+    "id": "fifth-sun-at-teotihuacan",
+    "title": "The gods die to move the fifth sun",
+    "summary": "In the dark at Teotihuacan the proud god holds back from the fire. Poor, sick Nanahuatzin leaps in and becomes the sun, and the other follows and becomes the moon. The sun will not move until the gods give their lives. People owe a debt for this, paid with blood.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "aztec-beginnings",
+    "region": "americas",
+    "place": "Teotihuacan, Mexico",
+    "locations": [
+      {
+        "place": "teotihuacan",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 7"
+      },
+      {
+        "work": "legend-of-the-suns",
+        "ref": "The fifth sun"
+      }
+    ]
+  },
+  {
+    "id": "huitzilopochtli-born",
+    "title": "Huitzilopochtli is born fully armed",
+    "summary": "Coatlicue, sweeping a temple on Snake Mountain, is made pregnant by a ball of feathers. Her daughter Coyolxauhqui leads 400 brothers to kill her. Huitzilopochtli springs out armed, cuts his sister to pieces and scatters the rest.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "aztec-beginnings",
+    "region": "americas",
+    "place": "Coatepec, near Tula, Mexico",
+    "locations": [
+      {
+        "place": "coatepec",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 3"
+      }
+    ],
+    "note": "The Great Temple of Tenochtitlan was built as Snake Mountain, with a stone of the broken goddess at its foot."
+  },
+  {
+    "id": "maize-domesticated",
+    "title": "A wild grass becomes maize",
+    "summary": "Farmers in southwest Mexico have begun to turn teosinte into maize. The plant that they make will feed nearly every people of the region and shape their gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -7000,
+      "end": -6700
+    },
+    "sequence": 80,
+    "era": "aztec-olmec",
+    "region": "americas",
+    "place": "Balsas valley, Mexico",
+    "locations": [
+      {
+        "place": "balsas-valley",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "piperno-2009",
+        "ref": "Main findings"
+      }
+    ],
+    "note": "The date is that of the oldest known traces. Nothing is known of these farmers’ beliefs."
+  },
+  {
+    "id": "el-manati-offerings",
+    "title": "Offerings in the spring of El Manatí",
+    "summary": "People lay jade axes and rubber balls in a spring at the foot of a hill. Later they add wooden busts and the bones of infants. The balls are the oldest known, and hint at the sacred ball game.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1700,
+      "end": -1600
+    },
+    "sequence": 90,
+    "era": "aztec-olmec",
+    "region": "americas",
+    "place": "El Manatí, Mexico",
+    "locations": [
+      {
+        "place": "el-manati",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "pool-olmec",
+        "ref": "El Manatí"
+      }
+    ]
+  },
+  {
+    "id": "san-lorenzo",
+    "title": "The great heads of San Lorenzo",
+    "summary": "The first great Olmec centre carves giant stone heads, probably of rulers, from rock dragged over 60 kilometres. Other carvings join human and jaguar.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1400,
+      "end": -900
+    },
+    "sequence": 100,
+    "era": "aztec-olmec",
+    "region": "americas",
+    "place": "San Lorenzo, Mexico",
+    "locations": [
+      {
+        "place": "san-lorenzo-olmec",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "pool-olmec",
+        "ref": "San Lorenzo"
+      },
+      {
+        "work": "coe-koontz",
+        "ref": "The Olmecs"
+      }
+    ]
+  },
+  {
+    "id": "la-venta",
+    "title": "La Venta, city of buried offerings",
+    "summary": "The Olmecs build one of the first pyramids in Mexico and bury tonnes of green stone where no one can see it. A great serpent, a maize god and a rain god appear in their art.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -900,
+      "end": -400
+    },
+    "sequence": 110,
+    "era": "aztec-olmec",
+    "region": "americas",
+    "place": "La Venta, Mexico",
+    "locations": [
+      {
+        "place": "la-venta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "pool-olmec",
+        "ref": "La Venta"
+      }
+    ],
+    "note": "The Olmecs left no readable account, so names and meanings are read back from later peoples."
+  },
+  {
+    "id": "zapotec-day-name",
+    "title": "A captive’s name in signs",
+    "summary": "A slab shows a man with his chest opened, and beside him the sign “1 Earthquake”. It is probably his name in the calendar of 260 days, and among the oldest writing in the Americas.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -600,
+      "end": -500
+    },
+    "sequence": 120,
+    "era": "aztec-olmec",
+    "region": "americas",
+    "place": "San José Mogote, Mexico",
+    "locations": [
+      {
+        "place": "san-jose-mogote",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "marcus-flannery",
+        "ref": "San José Mogote, Monument 3"
+      }
+    ],
+    "note": "Its date is debated."
+  },
+  {
+    "id": "monte-alban",
+    "title": "Monte Albán",
+    "summary": "The Zapotecs level a mountain top for temples, tombs and a ballcourt. They honour Cocijo, god of lightning and rain, and ask dead ancestors to speak for them.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -500,
+      "end": 750
+    },
+    "sequence": 130,
+    "era": "aztec-teotihuacan",
+    "region": "americas",
+    "place": "Monte Albán, Mexico",
+    "locations": [
+      {
+        "place": "monte-alban",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "marcus-flannery",
+        "ref": "Monte Albán"
+      }
+    ]
+  },
+  {
+    "id": "teotihuacan",
+    "title": "Teotihuacan",
+    "summary": "A planned city of over 100,000 people grows around a long avenue. Its people worship a storm god, a feathered serpent and a powerful goddess. The Aztecs, who found it in ruins, give it the name “place where gods are made”.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -100,
+      "end": 550
+    },
+    "sequence": 150,
+    "era": "aztec-teotihuacan",
+    "region": "americas",
+    "place": "Teotihuacan, Mexico",
+    "locations": [
+      {
+        "place": "teotihuacan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "cowgill-teotihuacan",
+        "ref": "The whole work"
+      },
+      {
+        "work": "coe-koontz",
+        "ref": "Teotihuacan"
+      }
+    ]
+  },
+  {
+    "id": "pyramid-of-the-sun",
+    "title": "The Pyramid of the Sun",
+    "summary": "One of the largest pyramids on earth rises over a tunnel dug beneath it. Its name comes from the Aztecs, and which god it served is not known.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 200
+    },
+    "sequence": 12000,
+    "era": "aztec-teotihuacan",
+    "region": "americas",
+    "place": "Teotihuacan, Mexico",
+    "locations": [
+      {
+        "place": "teotihuacan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "cowgill-teotihuacan",
+        "ref": "The great pyramids"
+      }
+    ]
+  },
+  {
+    "id": "feathered-serpent-temple",
+    "title": "The Feathered Serpent Pyramid",
+    "summary": "Stone serpent heads ringed with feathers line a new pyramid. More than 130 people, many dressed as warriors, are killed and buried when it is dedicated.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 250
+    },
+    "sequence": 12001,
+    "era": "aztec-teotihuacan",
+    "region": "americas",
+    "place": "Teotihuacan, Mexico",
+    "locations": [
+      {
+        "place": "teotihuacan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "cowgill-teotihuacan",
+        "ref": "The Ciudadela"
+      }
+    ]
+  },
+  {
+    "id": "cuicuilco-buried",
+    "title": "Lava buries Cuicuilco",
+    "summary": "The volcano Xitle covers a city with a great round pyramid. Clay images of an old fire god were made there, much like those the Aztecs later carved.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 245,
+      "end": 315
+    },
+    "sequence": 12450,
+    "era": "aztec-teotihuacan",
+    "region": "americas",
+    "place": "Cuicuilco, Mexico City",
+    "locations": [
+      {
+        "place": "cuicuilco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "coe-koontz",
+        "ref": "Cuicuilco"
+      }
+    ]
+  },
+  {
+    "id": "great-goddess-mural",
+    "title": "Paintings of a watery paradise",
+    "summary": "Walls at Tepantitla show a figure with a bird headdress, water flowing from the hands, and small people singing and playing. It has been called the Great Goddess, and the paradise of Tlaloc.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 450,
+      "end": 550
+    },
+    "sequence": 14500,
+    "era": "aztec-teotihuacan",
+    "region": "americas",
+    "place": "Teotihuacan, Mexico",
+    "locations": [
+      {
+        "place": "teotihuacan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "cowgill-teotihuacan",
+        "ref": "Religion and art"
+      }
+    ],
+    "note": "Both names are guesses."
+  },
+  {
+    "id": "great-pyramid-of-cholula",
+    "title": "The largest pyramid in the world",
+    "summary": "Generation after generation builds over the last temple until the pyramid holds more stone and earth than any other. Later it is sacred to a rain god. The Spaniards take it for a hill and put a church on top.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -200,
+      "end": 800
+    },
+    "sequence": 140,
+    "era": "aztec-teotihuacan",
+    "region": "americas",
+    "place": "Cholula, Mexico",
+    "locations": [
+      {
+        "place": "cholula",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "coe-koontz",
+        "ref": "Cholula"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-teotihuacan",
+    "title": "The temples of Teotihuacan burn",
+    "summary": "Temples and palaces along the avenue are burned and sacred images smashed, perhaps by the city’s own people. Pilgrims and Aztec kings will still come to the ruins.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 550,
+      "end": 575
+    },
+    "sequence": 15500,
+    "era": "aztec-teotihuacan",
+    "region": "americas",
+    "place": "Teotihuacan, Mexico",
+    "locations": [
+      {
+        "place": "teotihuacan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "cowgill-teotihuacan",
+        "ref": "The end of the state"
+      }
+    ]
+  },
+  {
+    "id": "xochicalco",
+    "title": "Priests of the calendar at Xochicalco",
+    "summary": "A fortified hill town carves a feathered serpent around its temple, with signs that seem to correct the calendar. A shaft lets sunlight fall into a cave on certain days.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 650,
+      "end": 900
+    },
+    "sequence": 16500,
+    "era": "aztec-toltec",
+    "region": "americas",
+    "place": "Xochicalco, Mexico",
+    "locations": [
+      {
+        "place": "xochicalco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "coe-koontz",
+        "ref": "Xochicalco"
+      }
+    ]
+  },
+  {
+    "id": "el-tajin",
+    "title": "The ball game at El Tajín",
+    "summary": "Carvings in one of the city’s many ballcourts show a player being sacrificed, while gods above draw blood to fill a vat of pulque, the sacred drink.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 1100
+    },
+    "sequence": 18000,
+    "era": "aztec-toltec",
+    "region": "americas",
+    "place": "El Tajín, Mexico",
+    "locations": [
+      {
+        "place": "el-tajin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "coe-koontz",
+        "ref": "Classic Veracruz"
+      }
+    ]
+  },
+  {
+    "id": "tula",
+    "title": "Tula of the Toltecs",
+    "summary": "Stone warriors carry the roof of a temple. The Aztecs look back on the Toltecs as the masters of all arts, and every royal house claims their blood.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 900,
+      "end": 1150
+    },
+    "sequence": 19000,
+    "era": "aztec-toltec",
+    "region": "americas",
+    "place": "Tula, Mexico",
+    "locations": [
+      {
+        "place": "tula-hidalgo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "coe-koontz",
+        "ref": "The Toltecs"
+      },
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 10"
+      }
+    ]
+  },
+  {
+    "id": "topiltzin-leaves-tula",
+    "title": "Quetzalcoatl, priest and king, leaves Tula",
+    "summary": "A priest king who offers only snakes, birds and butterflies is tricked by Tezcatlipoca into drunkenness and shame. He goes east to the sea. Some say he burned himself and became the morning star, others that he sailed away on a raft of serpents.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 987,
+      "end": 999
+    },
+    "sequence": 19870,
+    "era": "aztec-toltec",
+    "region": "americas",
+    "place": "Tula to the Gulf coast, Mexico",
+    "locations": [
+      {
+        "place": "tula-hidalgo",
+        "certainty": "known"
+      },
+      {
+        "place": "cholula",
+        "certainty": "known"
+      },
+      {
+        "place": "coatzacoalcos",
+        "certainty": "approximate"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "annals-of-cuauhtitlan",
+        "ref": "Ce Acatl Topiltzin"
+      },
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 3"
+      }
+    ],
+    "note": "The stories mix a man with a god, and the dates differ by a century. That he promised to return is known only from after the conquest."
+  },
+  {
+    "id": "eight-deer",
+    "title": "Eight Deer Jaguar Claw",
+    "summary": "Painted books tell of a Mixtec lord who visits an oracle in a cave, wins some 100 towns, has his nose pierced as a king and is sacrificed by the son of a rival.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1063,
+      "end": 1115
+    },
+    "sequence": 20630,
+    "era": "aztec-toltec",
+    "region": "americas",
+    "place": "Tilantongo, Mexico",
+    "locations": [
+      {
+        "place": "tilantongo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "codex-zouche-nuttall",
+        "ref": "The life of Eight Deer"
+      }
+    ]
+  },
+  {
+    "id": "leaving-aztlan",
+    "title": "The Mexica leave Aztlan",
+    "summary": "From an island home the ancestors set out, carrying Huitzilopochtli in a bundle. He speaks to them on the way and gives them their name, the Mexica.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1064,
+      "end": 1168
+    },
+    "sequence": 20640,
+    "era": "aztec-toltec",
+    "region": "americas",
+    "place": "Aztlan",
+    "locations": [
+      {
+        "place": "mexcaltitan",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "codex-boturini",
+        "ref": "First pages"
+      },
+      {
+        "work": "duran-history",
+        "ref": "The departure from Aztlan"
+      }
+    ],
+    "note": "Whether Aztlan existed, and where, is not known. The island of Mexcaltitán is one popular guess."
+  },
+  {
+    "id": "borgia-books",
+    "title": "Painted books of fate",
+    "summary": "Priests open folding books of deerskin to find which gods rule each day of the 260-day count, for a birth, a marriage or a journey. A handful survive, now named after the Europeans who owned them.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1250,
+      "end": 1500
+    },
+    "sequence": 22500,
+    "era": "aztec-toltec",
+    "region": "americas",
+    "place": "Central Mexico",
+    "locations": [
+      {
+        "place": "cholula",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "codex-borgia-text",
+        "ref": "The whole book"
+      }
+    ],
+    "note": "Where the Codex Borgia was painted is debated."
+  },
+  {
+    "id": "flayed-princess-of-culhuacan",
+    "title": "The princess of Culhuacan",
+    "summary": "The Mexica ask their overlord for his daughter, to make her a goddess. He comes to the feast and sees a priest dancing in her skin. They are driven into the marshes.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1323,
+      "end": 1323
+    },
+    "sequence": 23230,
+    "era": "aztec-toltec",
+    "region": "americas",
+    "place": "Culhuacan, Mexico City",
+    "locations": [
+      {
+        "place": "culhuacan",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "duran-history",
+        "ref": "The daughter of the king of Culhuacan"
+      }
+    ],
+    "note": "A story of origins, linked with the feast of the goddess Toci, “Our Grandmother”."
+  },
+  {
+    "id": "tenochtitlan-founded",
+    "title": "An eagle on a cactus",
+    "summary": "On an island in the lake the Mexica see the sign promised by Huitzilopochtli: an eagle on a prickly pear. They build a first temple of reeds and mud there. The eagle is still on Mexico’s flag.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1325,
+      "end": 1325
+    },
+    "sequence": 23250,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Tenochtitlan, Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "codex-mendoza",
+        "ref": "Folio 2"
+      },
+      {
+        "work": "duran-history",
+        "ref": "The founding of Mexico"
+      }
+    ],
+    "note": "Archaeology suggests that people lived on the island earlier."
+  },
+  {
+    "id": "triple-alliance",
+    "title": "The Triple Alliance",
+    "summary": "Three cities overthrow their overlord and share an empire. The Mexica come to lead it, and their god Huitzilopochtli rises with them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1428,
+      "end": 1428
+    },
+    "sequence": 24280,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Tenochtitlan, Texcoco and Tlacopan",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      },
+      {
+        "place": "texcoco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "duran-history",
+        "ref": "The war against Azcapotzalco"
+      },
+      {
+        "work": "smith-aztecs",
+        "ref": "The growth of the empire"
+      }
+    ]
+  },
+  {
+    "id": "itzcoatl-burns-the-books",
+    "title": "King Itzcoatl burns the histories",
+    "summary": "The old painted books are destroyed because, it was said, they held many lies. A new history can now place the Mexica and their god at the centre.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1430,
+      "end": 1430
+    },
+    "sequence": 24300,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Tenochtitlan, Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 10"
+      }
+    ]
+  },
+  {
+    "id": "famine-and-flower-wars",
+    "title": "Famine and the wars of flowers",
+    "summary": "After years of frost and drought, people sell themselves for maize. Priests say that the gods are angry. In later accounts the cities agree to fight set battles to take captives for sacrifice.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1450,
+      "end": 1454
+    },
+    "sequence": 24500,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Tenochtitlan and Tlaxcala",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      },
+      {
+        "place": "tlaxcala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "duran-history",
+        "ref": "The great famine"
+      },
+      {
+        "work": "chimalpahin-annals",
+        "ref": "The year One Rabbit"
+      }
+    ],
+    "note": "How far these wars were staged for sacrifice is debated."
+  },
+  {
+    "id": "tlaloc-mountain",
+    "title": "Kings climb the mountain of rain",
+    "summary": "Each spring four kings go up to a temple 4,100 metres high to dress the image of the rain god Tlaloc and offer food and a child. The tears of children were a sign of rain.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1450,
+      "end": 1519
+    },
+    "sequence": 24501,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Mount Tlaloc, Mexico",
+    "locations": [
+      {
+        "place": "mount-tlaloc",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "duran-gods",
+        "ref": "The feast of Tlaloc"
+      }
+    ]
+  },
+  {
+    "id": "nezahualcoyotl-unknown-god",
+    "title": "Nezahualcoyotl’s temple to an unseen god",
+    "summary": "The poet king of Texcoco is said to have built a tower without an image for the “giver of life”, creator of all things.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1467,
+      "end": 1467
+    },
+    "sequence": 24670,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Texcoco, Mexico",
+    "locations": [
+      {
+        "place": "texcoco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "ixtlilxochitl",
+        "ref": "History of the Chichimec nation"
+      }
+    ],
+    "note": "The account was written by his Christian descendant. Many historians doubt that he turned from the other gods."
+  },
+  {
+    "id": "coyolxauhqui-stone",
+    "title": "The broken moon goddess",
+    "summary": "A round stone at the foot of the Great Temple shows Coyolxauhqui cut to pieces. Captives killed at the top fall onto it, as she fell down Snake Mountain.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1469,
+      "end": 1473
+    },
+    "sequence": 24690,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Templo Mayor, Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "lopez-lujan",
+        "ref": "The Coyolxauhqui stone"
+      }
+    ]
+  },
+  {
+    "id": "feasts-of-the-year",
+    "title": "Eighteen feasts of the year",
+    "summary": "Every 20 days brings a new feast, with fasting, dancing, food and often human sacrifice. For Xipe Totec, god of spring, priests wear the skins of the dead. For Toxcatl, a young man lives as a god for a year and then dies.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1450,
+      "end": 1519
+    },
+    "sequence": 24502,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Tenochtitlan, Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 2"
+      },
+      {
+        "work": "duran-gods",
+        "ref": "The feasts"
+      }
+    ],
+    "note": "The descriptions were gathered after the conquest, from elders and by friars who wished to end the feasts."
+  },
+  {
+    "id": "templo-mayor-dedicated",
+    "title": "The Great Temple is dedicated",
+    "summary": "King Ahuitzotl opens the enlarged temple of Tlaloc and Huitzilopochtli with four days of sacrifice.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1487,
+      "end": 1487
+    },
+    "sequence": 24870,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Templo Mayor, Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "codex-telleriano",
+        "ref": "The year Eight Reed"
+      },
+      {
+        "work": "duran-history",
+        "ref": "The dedication of the temple"
+      }
+    ],
+    "note": "Durán’s figure of 80,400 dead is not believed. The Codex Telleriano-Remensis gives 20,000, and many scholars think that too high as well."
+  },
+  {
+    "id": "malinalco-temple",
+    "title": "A temple cut from the rock",
+    "summary": "Eagles and jaguars lie carved around a circular chamber, entered through the mouth of a serpent. It was probably used by warriors of high rank.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1501,
+      "end": 1501
+    },
+    "sequence": 25010,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Malinalco, Mexico",
+    "locations": [
+      {
+        "place": "malinalco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "smith-aztecs",
+        "ref": "Religion"
+      }
+    ]
+  },
+  {
+    "id": "sun-stone",
+    "title": "The Sun Stone",
+    "summary": "A disc of basalt weighing over 20 tonnes shows a face among the four lost suns and the twenty days. It names the fifth sun, which will end in earthquakes.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1502,
+      "end": 1520
+    },
+    "sequence": 25020,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Tenochtitlan, Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "smith-aztecs",
+        "ref": "Science and art"
+      },
+      {
+        "work": "leon-y-gama",
+        "ref": "The second stone"
+      }
+    ],
+    "note": "Often called a calendar, it was perhaps a platform for sacrifice."
+  },
+  {
+    "id": "last-new-fire",
+    "title": "The last New Fire",
+    "summary": "Every 52 years all fires are put out and people wait in the dark to learn if the world will end. When certain stars pass overhead, a fire is drilled on the chest of a victim and runners carry it to every home.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1507,
+      "end": 1507
+    },
+    "sequence": 25070,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Cerro de la Estrella, Mexico City",
+    "locations": [
+      {
+        "place": "cerro-de-la-estrella",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 7"
+      }
+    ]
+  },
+  {
+    "id": "omens-before-the-spaniards",
+    "title": "Eight omens",
+    "summary": "A tongue of fire in the sky, a temple that burns by itself and a woman weeping at night for her children are said to have warned the city.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1509,
+      "end": 1519
+    },
+    "sequence": 25090,
+    "era": "aztec-mexica",
+    "region": "americas",
+    "place": "Tenochtitlan, Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 12"
+      }
+    ],
+    "note": "They were told after the conquest, and look like a later attempt to make sense of it."
+  },
+  {
+    "id": "cortes-meets-moctezuma",
+    "title": "Cortés meets Moctezuma",
+    "summary": "On 8 November Moctezuma greets the strangers at the edge of the city. Within days he is their prisoner. On the way they have killed thousands gathered at Cholula, the holy city of Quetzalcoatl.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1519,
+      "end": 1519
+    },
+    "sequence": 25190,
+    "era": "aztec-conquest",
+    "region": "americas",
+    "place": "Mexico City",
+    "locations": [
+      {
+        "place": "veracruz",
+        "certainty": "known"
+      },
+      {
+        "place": "tlaxcala",
+        "certainty": "known"
+      },
+      {
+        "place": "cholula",
+        "certainty": "known"
+      },
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "cortes-letters",
+        "ref": "Second letter"
+      },
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 12"
+      }
+    ],
+    "note": "The tale that he took Cortés for the god Quetzalcoatl appears only decades later. Many historians reject it."
+  },
+  {
+    "id": "toxcatl-massacre",
+    "title": "The massacre at the feast of Toxcatl",
+    "summary": "While Cortés is away, Pedro de Alvarado seals the temple court and kills the nobles as they dance for their god. The city rises and drives the Spaniards out.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1520,
+      "end": 1520
+    },
+    "sequence": 25200,
+    "era": "aztec-conquest",
+    "region": "americas",
+    "place": "Templo Mayor, Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 12"
+      },
+      {
+        "work": "duran-history",
+        "ref": "The massacre at the temple"
+      }
+    ]
+  },
+  {
+    "id": "smallpox-in-mexico",
+    "title": "The great rash",
+    "summary": "Smallpox arrives with the Spaniards and spreads for 60 days. So many die that there is no one to cook or grind maize. Later plagues in 1545 and 1576 are worse still.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1520,
+      "end": 1520
+    },
+    "sequence": 25201,
+    "era": "aztec-conquest",
+    "region": "americas",
+    "place": "Tenochtitlan, Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 12"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-tenochtitlan",
+    "title": "Tenochtitlan falls",
+    "summary": "After a siege of nearly three months, on 13 August, Cuauhtemoc surrenders to Cortés and his many allies from Tlaxcala and other cities. The Great Temple is pulled down, and its stones go into churches and palaces.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1521,
+      "end": 1521
+    },
+    "sequence": 25210,
+    "era": "aztec-conquest",
+    "region": "americas",
+    "place": "Tlatelolco, Mexico City",
+    "locations": [
+      {
+        "place": "tlatelolco",
+        "certainty": "known"
+      },
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "florentine-codex-text",
+        "ref": "Book 12"
+      },
+      {
+        "work": "cortes-letters",
+        "ref": "Third letter"
+      }
+    ]
+  },
+  {
+    "id": "twelve-franciscans",
+    "title": "Twelve friars and the priests of the old gods",
+    "summary": "Twelve Franciscans walk barefoot from the coast. In a later account of their talks, Aztec priests answer: “You say that our gods are not true gods. If they are dead, then let us die too.”",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1524,
+      "end": 1524
+    },
+    "sequence": 25240,
+    "era": "aztec-conquest",
+    "region": "americas",
+    "place": "Mexico City",
+    "locations": [
+      {
+        "place": "veracruz",
+        "certainty": "known"
+      },
+      {
+        "place": "mexico-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "coloquios-1564",
+        "ref": "The answer of the priests"
+      },
+      {
+        "work": "motolinia-history",
+        "ref": "The coming of the Twelve"
+      }
+    ],
+    "note": "The dialogue was written up by Sahagún in 1564, and is not a direct record."
+  },
+  {
+    "id": "children-of-tlaxcala",
+    "title": "Children die for the new faith",
+    "summary": "Boys taught by the friars go about smashing household images. Cristóbal is killed by his father, a lord, and Antonio and Juan by angry villagers. The Catholic Church made them saints in 2017.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1527,
+      "end": 1529
+    },
+    "sequence": 25270,
+    "era": "aztec-conquest",
+    "region": "americas",
+    "place": "Tlaxcala, Mexico",
+    "locations": [
+      {
+        "place": "tlaxcala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "motolinia-history",
+        "ref": "The boys of Tlaxcala"
+      }
+    ]
+  },
+  {
+    "id": "don-carlos-burned",
+    "title": "Don Carlos of Texcoco is burned",
+    "summary": "A grandson of Nezahualcoyotl is accused of keeping idols and of saying that each people should live by its own ways. The bishop has him burned. Spain finds this too harsh, and later takes Native people out of the Inquisition’s hands.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1539,
+      "end": 1539
+    },
+    "sequence": 25390,
+    "era": "aztec-conquest",
+    "region": "americas",
+    "place": "Mexico City",
+    "locations": [
+      {
+        "place": "mexico-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "don-carlos-trial",
+        "ref": "The sentence"
+      }
+    ]
+  },
+  {
+    "id": "codex-mendoza-painted",
+    "title": "The Codex Mendoza",
+    "summary": "Nahua painters set down the founding of the city, its tribute and its daily life for the king of Spain. Pirates seize it, and it ends in Oxford.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1541,
+      "end": 1541
+    },
+    "sequence": 25410,
+    "era": "aztec-colonial",
+    "region": "americas",
+    "place": "Mexico City",
+    "locations": [
+      {
+        "place": "mexico-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "codex-mendoza",
+        "ref": "The whole book"
+      }
+    ]
+  },
+  {
+    "id": "florentine-codex",
+    "title": "The Florentine Codex",
+    "summary": "Friar Bernardino de Sahagún and Nahua scholars question elders and fill twelve books with gods, prayers, medicine and the story of the conquest, in Nahuatl and Spanish. They finish during a plague. The king orders such writings to be seized.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1545,
+      "end": 1577
+    },
+    "sequence": 25450,
+    "era": "aztec-colonial",
+    "region": "americas",
+    "place": "Tlatelolco, Mexico City",
+    "locations": [
+      {
+        "place": "tlatelolco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "florentine-codex-text",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "peyote-banned",
+    "title": "The Inquisition bans peyote",
+    "summary": "The cactus is used to find lost things and see the future. Because this comes, the judges say, from the devil, taking it is forbidden to all. Many go on using it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1620,
+      "end": 1620
+    },
+    "sequence": 26200,
+    "era": "aztec-colonial",
+    "region": "americas",
+    "place": "Mexico City",
+    "locations": [
+      {
+        "place": "mexico-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "inquisition-peyote",
+        "ref": "The edict"
+      }
+    ]
+  },
+  {
+    "id": "ruiz-de-alarcon-treatise",
+    "title": "A priest writes down Nahua spells",
+    "summary": "Hernando Ruiz de Alarcón hunts out the prayers that villagers still say over crops, hunting and the sick, a century after the conquest. By recording them in Nahuatl to stamp them out, he preserves them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1629,
+      "end": 1629
+    },
+    "sequence": 26290,
+    "era": "aztec-colonial",
+    "region": "americas",
+    "place": "Guerrero, Mexico",
+    "locations": [
+      {
+        "place": "balsas-valley",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "ruiz-de-alarcon",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "coatlicue-unearthed",
+    "title": "Coatlicue is dug up, and buried again",
+    "summary": "Workmen in the main square find the goddess with two serpent heads and a skirt of snakes, and then the Sun Stone. Native people bring her candles and flowers, and the university has her buried again.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1790,
+      "end": 1790
+    },
+    "sequence": 27900,
+    "era": "aztec-colonial",
+    "region": "americas",
+    "place": "Mexico City",
+    "locations": [
+      {
+        "place": "mexico-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "leon-y-gama",
+        "ref": "The two stones"
+      }
+    ]
+  },
+  {
+    "id": "maria-sabina",
+    "title": "María Sabina’s mushrooms",
+    "summary": "A Mazatec healer lets an American banker share the mushrooms that she calls “holy children”. His article brings crowds of seekers. She later says that the mushrooms lost their power.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1955,
+      "end": 1955
+    },
+    "sequence": 29550,
+    "era": "aztec-modern",
+    "region": "americas",
+    "place": "Huautla de Jiménez, Mexico",
+    "locations": [
+      {
+        "place": "huautla",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "wasson-1957",
+        "ref": "The night of 29 June 1955"
+      }
+    ]
+  },
+  {
+    "id": "templo-mayor-found",
+    "title": "The Great Temple is found",
+    "summary": "Electricity workers strike the stone of Coyolxauhqui beside the cathedral. Digs uncover the temple’s seven stages and over 200 offerings.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1978,
+      "end": 1978
+    },
+    "sequence": 29780,
+    "era": "aztec-modern",
+    "region": "americas",
+    "place": "Templo Mayor, Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "lopez-lujan",
+        "ref": "The discovery"
+      }
+    ]
+  },
+  {
+    "id": "day-of-the-dead-listed",
+    "title": "The Day of the Dead is honoured",
+    "summary": "UNESCO recognises the days in November when families welcome home their dead with food, candles and marigolds.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2003,
+      "end": 2003
+    },
+    "sequence": 30030,
+    "era": "aztec-modern",
+    "region": "americas",
+    "place": "Mexico",
+    "locations": [
+      {
+        "place": "mexico-city",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "unesco-ich",
+        "ref": "Indigenous festivity dedicated to the dead"
+      }
+    ],
+    "note": "How much comes from Aztec feasts and how much from Catholic Spain is debated."
+  },
+  {
+    "id": "voladores-listed",
+    "title": "The flying men of Papantla",
+    "summary": "UNESCO lists a rite kept by Totonacs and other peoples. Four men tied by ropes circle down from a tall pole while a fifth plays the flute on top, in thanks for rain and crops.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2009,
+      "end": 2009
+    },
+    "sequence": 30090,
+    "era": "aztec-modern",
+    "region": "americas",
+    "place": "Papantla, Mexico",
+    "locations": [
+      {
+        "place": "papantla",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "unesco-ich",
+        "ref": "Ritual ceremony of the Voladores"
+      }
+    ]
+  },
+  {
+    "id": "skull-rack-found",
+    "title": "The great skull rack is found",
+    "summary": "Archaeologists uncover the rack where heads of the sacrificed were shown. Hundreds of skulls, of men, women and children, confirm Spanish reports that many had thought exaggerated.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2015,
+      "end": 2015
+    },
+    "sequence": 30150,
+    "era": "aztec-modern",
+    "region": "americas",
+    "place": "Mexico City",
+    "locations": [
+      {
+        "place": "tenochtitlan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "press-americas",
+        "ref": "The Huey Tzompantli excavations, 2015–2020"
+      }
+    ]
+  },
+  {
+    "id": "wixarika-pilgrimage",
+    "title": "The Wixárika road to Wirikuta",
+    "summary": "UNESCO lists the pilgrimage of the Wixárika (Huichol) people. They walk to the desert where the sun was born to gather peyote, and pray for rain and for the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2025,
+      "end": 2025
+    },
+    "sequence": 30250,
+    "era": "aztec-modern",
+    "region": "americas",
+    "place": "Wirikuta, San Luis Potosí, Mexico",
+    "locations": [
+      {
+        "place": "wirikuta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aztec"
+    ],
+    "sources": [
+      {
+        "work": "unesco-whl",
+        "ref": "Wixárika Route through Sacred Sites to Wirikuta"
+      }
+    ]
+  }
+]

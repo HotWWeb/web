@@ -1,0 +1,488 @@
+[
+  {
+    "id": "kupe-finds-aotearoa",
+    "title": "Kupe crosses to Aotearoa",
+    "summary": "He sails from Hawaiki, by some accounts in chase of a giant octopus.",
+    "people": [
+      "kupe"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1000,
+      "end": 1300
+    },
+    "sequence": 20000,
+    "traditions": [
+      "pacific"
+    ],
+    "event": "maori-settlement",
+    "stops": [
+      {
+        "place": "taputapuatea",
+        "certainty": "approximate",
+        "summary": "He leaves Hawaiki, which many link with Raiatea.",
+        "sources": [
+          {
+            "work": "smith-tainui",
+            "ref": "Kupe"
+          }
+        ]
+      },
+      {
+        "place": "hokianga",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He sets off home from here. The harbour’s full name means the great returning place of Kupe.",
+        "sources": [
+          {
+            "work": "smith-tainui",
+            "ref": "Kupe"
+          }
+        ]
+      }
+    ],
+    "note": "Tribes tell the story in very different ways, and give different dates."
+  },
+  {
+    "id": "hotu-matua-lands",
+    "title": "Hotu Matuʻa comes to Rapa Nui",
+    "summary": "A king whose land is sinking follows a dream to an empty island.",
+    "people": [
+      "hotu-matua"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1000,
+      "end": 1250
+    },
+    "sequence": 20001,
+    "traditions": [
+      "pacific"
+    ],
+    "event": "moai",
+    "stops": [
+      {
+        "place": "anakena",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He lands on the white beach with two canoes.",
+        "sources": [
+          {
+            "work": "routledge-easter",
+            "ref": "The legend of the first settlers"
+          }
+        ]
+      }
+    ],
+    "note": "Legend. The land that he left, Hiva, is often linked with the Marquesas."
+  },
+  {
+    "id": "paao-sails-north",
+    "title": "Paʻao sails to Hawaiʻi",
+    "summary": "After a quarrel with his brother he leaves the south for good.",
+    "people": [
+      "paao"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1100,
+      "end": 1300
+    },
+    "sequence": 21000,
+    "traditions": [
+      "pacific"
+    ],
+    "event": "paao-in-hawaii",
+    "stops": [
+      {
+        "place": "taputapuatea",
+        "certainty": "approximate",
+        "summary": "His home is often placed in the Society Islands or Samoa.",
+        "sources": [
+          {
+            "work": "kamakau",
+            "ref": "Ruling chiefs"
+          }
+        ]
+      },
+      {
+        "place": "wahaula",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He builds the temple of the Red Mouth, now under lava.",
+        "event": "paao-in-hawaii",
+        "sources": [
+          {
+            "work": "malo-antiquities",
+            "ref": "The coming of Paao"
+          }
+        ]
+      },
+      {
+        "place": "mookini",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He builds a second great temple in the north.",
+        "sources": [
+          {
+            "work": "kamakau",
+            "ref": "Ruling chiefs"
+          }
+        ]
+      }
+    ],
+    "note": "Legend."
+  },
+  {
+    "id": "tupaia-with-cook",
+    "title": "Tupaia’s voyage on the Endeavour",
+    "summary": "A refugee priest becomes the guide of a British ship.",
+    "people": [
+      "tupaia"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1760,
+      "end": 1770
+    },
+    "sequence": 27600,
+    "traditions": [
+      "pacific"
+    ],
+    "event": "tupaia-joins-cook",
+    "stops": [
+      {
+        "place": "taputapuatea",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1760,
+          "end": 1760
+        },
+        "summary": "Warriors from Bora Bora drive him from his home.",
+        "sources": [
+          {
+            "work": "salmond-tupaia",
+            "ref": "Tupaia"
+          }
+        ]
+      },
+      {
+        "place": "tahiti",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1769,
+          "end": 1769
+        },
+        "summary": "He joins the ship in July.",
+        "event": "tupaia-joins-cook",
+        "sources": [
+          {
+            "work": "cook-journals",
+            "ref": "July to October 1769"
+          }
+        ]
+      },
+      {
+        "place": "taputapuatea",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1769,
+          "end": 1769
+        },
+        "summary": "He leads prayers at the marae of his birth.",
+        "sources": [
+          {
+            "work": "cook-journals",
+            "ref": "July to October 1769"
+          }
+        ]
+      },
+      {
+        "place": "gisborne",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1769,
+          "end": 1769
+        },
+        "summary": "He speaks to Māori, and to everyone’s surprise they understand.",
+        "sources": [
+          {
+            "work": "cook-journals",
+            "ref": "July to October 1769"
+          }
+        ]
+      },
+      {
+        "place": "sydney",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1770,
+          "end": 1770
+        },
+        "summary": "At Botany Bay he cannot follow the language.",
+        "sources": [
+          {
+            "work": "cook-journals",
+            "ref": "April and May 1770"
+          }
+        ]
+      },
+      {
+        "place": "jakarta",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1770,
+          "end": 1770
+        },
+        "summary": "He dies of fever, days after his young companion Taiata.",
+        "sources": [
+          {
+            "work": "cook-journals",
+            "ref": "December 1770"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "williams-in-the-south-seas",
+    "title": "John Williams’ voyages",
+    "summary": "He builds his own ship to carry teachers from island to island.",
+    "people": [
+      "john-williams"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1817,
+      "end": 1839
+    },
+    "sequence": 28170,
+    "traditions": [
+      "pacific"
+    ],
+    "event": "williams-reaches-samoa",
+    "stops": [
+      {
+        "place": "taputapuatea",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1818,
+          "end": 1823
+        },
+        "summary": "He is based on Raiatea.",
+        "sources": [
+          {
+            "work": "williams-narrative",
+            "ref": "Raiatea"
+          }
+        ]
+      },
+      {
+        "place": "rarotonga",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1823,
+          "end": 1828
+        },
+        "summary": "He leaves the teacher Papeiha, and comes back to build a ship.",
+        "sources": [
+          {
+            "work": "williams-narrative",
+            "ref": "Rarotonga"
+          }
+        ]
+      },
+      {
+        "place": "sapapalii",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1830,
+          "end": 1830
+        },
+        "summary": "He lands eight teachers with the chief Malietoa.",
+        "event": "williams-reaches-samoa",
+        "sources": [
+          {
+            "work": "williams-narrative",
+            "ref": "The Samoan Islands"
+          }
+        ]
+      },
+      {
+        "place": "erromango",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1839,
+          "end": 1839
+        },
+        "summary": "He is killed and eaten by people who had suffered from sandalwood traders.",
+        "sources": [
+          {
+            "work": "press-pacific",
+            "ref": "The death of John Williams"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "te-kooti-comes-home",
+    "title": "Te Kooti’s exodus",
+    "summary": "Exile, escape, war and at last a pardon.",
+    "people": [
+      "te-kooti"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1866,
+      "end": 1893
+    },
+    "sequence": 28660,
+    "traditions": [
+      "pacific"
+    ],
+    "event": "ringatu",
+    "stops": [
+      {
+        "place": "gisborne",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1866,
+          "end": 1866
+        },
+        "summary": "He is accused of spying and shipped away without trial.",
+        "sources": [
+          {
+            "work": "binney-redemption",
+            "ref": "Exile and return"
+          }
+        ]
+      },
+      {
+        "place": "chatham-islands",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1866,
+          "end": 1868
+        },
+        "summary": "He falls ill, sees visions and begins to teach.",
+        "event": "ringatu",
+        "sources": [
+          {
+            "work": "binney-redemption",
+            "ref": "Exile and return"
+          }
+        ]
+      },
+      {
+        "place": "whareongaonga",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1868,
+          "end": 1868
+        },
+        "summary": "He lands on 10 July. In November his men kill about 60 people at Matawhero.",
+        "event": "ringatu",
+        "sources": [
+          {
+            "work": "binney-redemption",
+            "ref": "Exile and return"
+          }
+        ]
+      },
+      {
+        "place": "te-kuiti",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1872,
+          "end": 1883
+        },
+        "summary": "Hunted for four years, he finds shelter with the Māori King and has a great meeting house built.",
+        "sources": [
+          {
+            "work": "binney-redemption",
+            "ref": "In the King Country"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mau-guides-hokulea",
+    "title": "Mau Piailug guides Hōkūleʻa",
+    "summary": "He finds Tahiti without ever having sailed there.",
+    "people": [
+      "mau-piailug"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1976,
+      "end": 1976
+    },
+    "sequence": 29760,
+    "traditions": [
+      "pacific"
+    ],
+    "event": "hokulea",
+    "stops": [
+      {
+        "place": "honolulu",
+        "certainty": "approximate",
+        "summary": "He prepares the canoe in Hawaiʻi. It leaves from Maui on 1 May.",
+        "event": "hokulea",
+        "sources": [
+          {
+            "work": "finney-hokulea",
+            "ref": "The voyage"
+          }
+        ]
+      },
+      {
+        "place": "papeete",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He brings it in on 4 June.",
+        "event": "hokulea",
+        "sources": [
+          {
+            "work": "finney-hokulea",
+            "ref": "The voyage"
+          }
+        ]
+      }
+    ]
+  }
+]

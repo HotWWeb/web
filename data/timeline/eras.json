@@ -823,5 +823,285 @@
     "id": "sikhism-modern",
     "tradition": "sikhism",
     "name": "Partition to the present"
+  },
+  {
+    "id": "aboriginal-australia-beginnings",
+    "tradition": "aboriginal-australia",
+    "name": "Country and its makers"
+  },
+  {
+    "id": "aboriginal-australia-deep-past",
+    "tradition": "aboriginal-australia",
+    "name": "The longest story"
+  },
+  {
+    "id": "aboriginal-australia-ancient",
+    "tradition": "aboriginal-australia",
+    "name": "Rising seas and living places"
+  },
+  {
+    "id": "aboriginal-australia-contact",
+    "tradition": "aboriginal-australia",
+    "name": "Strangers on the shore"
+  },
+  {
+    "id": "aboriginal-australia-missions",
+    "tradition": "aboriginal-australia",
+    "name": "Missions, reserves and removal"
+  },
+  {
+    "id": "aboriginal-australia-land",
+    "tradition": "aboriginal-australia",
+    "name": "Land, art and law"
+  },
+  {
+    "id": "pacific-beginnings",
+    "tradition": "pacific",
+    "name": "Many islands, many beginnings"
+  },
+  {
+    "id": "pacific-voyagers",
+    "tradition": "pacific",
+    "name": "Gardeners and first voyagers"
+  },
+  {
+    "id": "pacific-sacred-islands",
+    "tradition": "pacific",
+    "name": "Marae, statues and stone cities"
+  },
+  {
+    "id": "pacific-contact",
+    "tradition": "pacific",
+    "name": "Tupaia, Cook and the end of kapu"
+  },
+  {
+    "id": "pacific-missions",
+    "tradition": "pacific",
+    "name": "Missions and prophets"
+  },
+  {
+    "id": "pacific-revival",
+    "tradition": "pacific",
+    "name": "Cargo, revival and return"
+  },
+  {
+    "id": "north-america-beginnings",
+    "tradition": "north-america",
+    "name": "Many peoples, many beginnings"
+  },
+  {
+    "id": "north-america-mounds",
+    "tradition": "north-america",
+    "name": "The first mounds and gatherings"
+  },
+  {
+    "id": "north-america-towns",
+    "tradition": "north-america",
+    "name": "Pueblos, Cahokia and new ceremonies"
+  },
+  {
+    "id": "north-america-contact",
+    "tradition": "north-america",
+    "name": "Strangers and missions"
+  },
+  {
+    "id": "north-america-prophets",
+    "tradition": "north-america",
+    "name": "Prophets and removal"
+  },
+  {
+    "id": "north-america-banned",
+    "tradition": "north-america",
+    "name": "Ceremonies forbidden"
+  },
+  {
+    "id": "north-america-revival",
+    "tradition": "north-america",
+    "name": "Revival and rights"
+  },
+  {
+    "id": "aztec-beginnings",
+    "tradition": "aztec",
+    "name": "Creation and the five suns"
+  },
+  {
+    "id": "aztec-olmec",
+    "tradition": "aztec",
+    "name": "Maize farmers and the Olmecs"
+  },
+  {
+    "id": "aztec-teotihuacan",
+    "tradition": "aztec",
+    "name": "Monte Albán and Teotihuacan"
+  },
+  {
+    "id": "aztec-toltec",
+    "tradition": "aztec",
+    "name": "Toltecs, Mixtecs and the coming of the Mexica"
+  },
+  {
+    "id": "aztec-mexica",
+    "tradition": "aztec",
+    "name": "The Mexica empire"
+  },
+  {
+    "id": "aztec-conquest",
+    "tradition": "aztec",
+    "name": "The Spanish conquest"
+  },
+  {
+    "id": "aztec-colonial",
+    "tradition": "aztec",
+    "name": "Old gods under Spanish rule"
+  },
+  {
+    "id": "aztec-modern",
+    "tradition": "aztec",
+    "name": "Rediscovery and revival"
+  },
+  {
+    "id": "maya-beginnings",
+    "tradition": "maya",
+    "name": "Creation and the Hero Twins"
+  },
+  {
+    "id": "maya-preclassic",
+    "tradition": "maya",
+    "name": "First villages and temples"
+  },
+  {
+    "id": "maya-early-classic",
+    "tradition": "maya",
+    "name": "Holy kings and the calendar"
+  },
+  {
+    "id": "maya-late-classic",
+    "tradition": "maya",
+    "name": "The great cities"
+  },
+  {
+    "id": "maya-postclassic",
+    "tradition": "maya",
+    "name": "Chichen Itza, Mayapan and the K’iche’"
+  },
+  {
+    "id": "maya-conquest",
+    "tradition": "maya",
+    "name": "The Spanish conquest"
+  },
+  {
+    "id": "maya-colonial",
+    "tradition": "maya",
+    "name": "Hidden books and risings"
+  },
+  {
+    "id": "maya-modern",
+    "tradition": "maya",
+    "name": "Rediscovery and revival"
+  },
+  {
+    "id": "andes-beginnings",
+    "tradition": "andes",
+    "name": "Viracocha and the first people"
+  },
+  {
+    "id": "andes-early",
+    "tradition": "andes",
+    "name": "The dead and the first temples"
+  },
+  {
+    "id": "andes-chavin",
+    "tradition": "andes",
+    "name": "Chavín, Paracas and Nazca"
+  },
+  {
+    "id": "andes-middle",
+    "tradition": "andes",
+    "name": "Moche, Tiwanaku and Wari"
+  },
+  {
+    "id": "andes-late",
+    "tradition": "andes",
+    "name": "Sicán, Chimú and Muisca"
+  },
+  {
+    "id": "andes-inca",
+    "tradition": "andes",
+    "name": "The Inca Empire"
+  },
+  {
+    "id": "andes-conquest",
+    "tradition": "andes",
+    "name": "Conquest and the hunt for idols"
+  },
+  {
+    "id": "andes-modern",
+    "tradition": "andes",
+    "name": "The living mountains"
+  },
+  {
+    "id": "yoruba-beginnings",
+    "tradition": "yoruba",
+    "name": "The orisha and the first people"
+  },
+  {
+    "id": "yoruba-ife",
+    "tradition": "yoruba",
+    "name": "Ife and the sacred kings"
+  },
+  {
+    "id": "yoruba-oyo",
+    "tradition": "yoruba",
+    "name": "Oyo, Ifá and the masks"
+  },
+  {
+    "id": "yoruba-atlantic",
+    "tradition": "yoruba",
+    "name": "Taken across the ocean"
+  },
+  {
+    "id": "yoruba-houses",
+    "tradition": "yoruba",
+    "name": "New houses in Brazil and Cuba"
+  },
+  {
+    "id": "yoruba-modern",
+    "tradition": "yoruba",
+    "name": "A world religion"
+  },
+  {
+    "id": "africa-beginnings",
+    "tradition": "africa",
+    "name": "Many peoples, many beginnings"
+  },
+  {
+    "id": "africa-early",
+    "tradition": "africa",
+    "name": "Rock art, stones and early temples"
+  },
+  {
+    "id": "africa-kush",
+    "tradition": "africa",
+    "name": "Kush, Nok and Aksum"
+  },
+  {
+    "id": "africa-kingdoms",
+    "tradition": "africa",
+    "name": "Sacred kings and stone cities"
+  },
+  {
+    "id": "africa-atlantic",
+    "tradition": "africa",
+    "name": "Kongo, Asante and the slave trade"
+  },
+  {
+    "id": "africa-colonial",
+    "tradition": "africa",
+    "name": "Prophets against empire"
+  },
+  {
+    "id": "africa-modern",
+    "tradition": "africa",
+    "name": "Independence and return"
   }
 ]
