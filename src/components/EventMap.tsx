@@ -5,6 +5,7 @@ import mapboxgl, { type GeoJSONSource, type Map as MapboxMap } from "mapbox-gl";
 import "mapbox-gl/dist/mapbox-gl.css";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { FollowedJourney } from "@/timeline/journeys";
+import { isTold } from "@/timeline/filter";
 import { boundsOf, eventPlaces, mapLine, type PlaceEvents, type Point } from "@/timeline/map";
 import type { Place, TimelineEvent } from "@/timeline/types";
 import { addJourneyLayers, drawJourneys, JOURNEY_TARGETS } from "./journeyLayers";
@@ -21,6 +22,8 @@ const MODERN_LAYERS = new Set([
 
 interface Props {
   groups: PlaceEvents[];
+  /** The religions chosen, which colour the places. None means all of them. */
+  chosen: string[];
   places: ReadonlyMap<string, Place>;
   /** The map moves to show all of these whenever they change. */
   framePlaces: Place[];
@@ -133,7 +136,7 @@ function frame(map: MapboxMap | null, points: Point[], maxZoom: number) {
   map.fitBounds(bounds, { padding: { left: x, right: x, top: y, bottom: y }, maxZoom, duration: 700 });
 }
 
-export default function EventMap({ groups, places, framePlaces, selectedEvent, selectedPlaceId, onSelectPlace, journeys, selectedJourneyId, onSelectJourney }: Props) {
+export default function EventMap({ groups, chosen, places, framePlaces, selectedEvent, selectedPlaceId, onSelectPlace, journeys, selectedJourneyId, onSelectJourney }: Props) {
   const container = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapboxMap | null>(null);
   const selectPlace = useRef(onSelectPlace);
@@ -219,7 +222,7 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
     setData(mapRef.current, "places", {
       type: "FeatureCollection",
       features: groups.map(({ place, events }) => {
-        const traditions = new Set(events.flatMap((event) => event.traditions));
+        const traditions = new Set(events.flatMap((event) => event.traditions.filter((id) => isTold([id], chosen))));
         const colour = traditions.size === 1 ? colours.tradition([...traditions][0]) : colours.shared;
         return {
           type: "Feature",
@@ -228,7 +231,7 @@ export default function EventMap({ groups, places, framePlaces, selectedEvent, s
         };
       }),
     });
-  }, [groups, styleLoads]);
+  }, [groups, chosen, styleLoads]);
 
   useEffect(() => {
     if (!mapRef.current || !container.current || !styleLoads) return;

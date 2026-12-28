@@ -1,8 +1,8 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { formatDate, positionToYear, yearEndToPosition, yearToPosition } from "./dates.ts";
-import { NO_FILTERS, filterEvents } from "./filter.ts";
-import { BASES, followedJourneys, journeyLegs, MAX_FOLLOWED, toggleFollowed, visitedPlaces, type Followed } from "./journeys.ts";
+import { NO_FILTERS, filterEvents, isTold } from "./filter.ts";
+import { BASES, followedJourneys, journeyLegs, keepFollowed, MAX_FOLLOWED, toggleFollowed, visitedPlaces, type Followed } from "./journeys.ts";
 import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels, stackSpans, toggleOpen, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
 import { boundsOf, eventPlaces, groupByPlace, mapLine } from "./map.ts";
@@ -237,6 +237,15 @@ test("people keep their colour as others come and go, up to the limit", () => {
   assert.equal(all.length, MAX_FOLLOWED);
   const swapped = toggleFollowed(toggleFollowed(all, "a", "t"), "d", "t");
   assert.deepEqual(swapped, [{ id: "b", teller: "t", slot: 1 }, { id: "c", teller: "t", slot: 2 }, { id: "d", teller: "t", slot: 0 }]);
+});
+
+test("something shared shows for any chosen tradition, and followed people move to one that is chosen", () => {
+  assert.ok(isTold(["a", "b"], ["b", "c"]) && isTold(["a"], []) && !isTold(["a"], ["b"]));
+  const followed = [{ id: "shared", teller: "a", slot: 0 }, { id: "other", teller: "a", slot: 1 }];
+  const traditionsOf = (id: string) => (id === "shared" ? ["a", "b"] : ["a"]);
+  assert.deepEqual(keepFollowed(followed, ["b"], traditionsOf), [{ id: "shared", teller: "b", slot: 0 }]);
+  assert.deepEqual(keepFollowed(followed, ["b", "a"], traditionsOf), followed);
+  assert.deepEqual(keepFollowed(followed, [], traditionsOf), followed);
 });
 
 test("a shared journey is followed once, and the basis filter hides the rest", () => {

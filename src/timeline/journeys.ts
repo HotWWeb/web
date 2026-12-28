@@ -25,6 +25,16 @@ export function toggleFollowed(followed: Followed[], id: string, teller: string)
   return [...followed, { id, teller, slot }];
 }
 
+/** Those whom a chosen tradition tells of, each followed in one that is chosen. No choice keeps everyone. */
+export function keepFollowed(followed: Followed[], chosen: string[], traditionsOf: (id: string) => string[]): Followed[] {
+  if (!chosen.length) return followed;
+  return followed.flatMap((person) => {
+    if (chosen.includes(person.teller)) return [person];
+    const teller = traditionsOf(person.id).find((id) => chosen.includes(id));
+    return teller ? [{ ...person, teller }] : [];
+  });
+}
+
 export interface FollowedJourney extends Range {
   journey: Journey;
   /** The colour of the first followed person who made it. */
