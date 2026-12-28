@@ -73,11 +73,11 @@
   "council-of-crete",
   "orthodox-in-alaska",
   "rublev-trinity",
-  "union-of-brest",
   "trinity-lavra",
   "lalibela-churches",
   "serbian-church-independent",
   "patriarch-gregory-hanged",
+  "ninety-five-theses",
   "diet-of-worms",
   "luther-bible",
   "anabaptists-begin",
@@ -100,7 +100,6 @@
   "king-and-civil-rights",
   "belhar-confession",
   "lausanne-congress",
-  "joint-declaration-justification",
   "first-baptists",
   "wycliffe-bible",
   "livingstone-crosses-africa",
@@ -183,7 +182,6 @@
   "council-of-nicaea",
   "east-west-schism",
   "council-of-clermont",
-  "ninety-five-theses",
   "second-vatican-council",
   "edict-of-milan",
   "saladin-takes-jerusalem",
@@ -595,5 +593,7 @@
   "act-of-supremacy",
   "thirty-years-war",
   "council-of-constance",
-  "gutenberg-bible"
+  "gutenberg-bible",
+  "union-of-brest",
+  "joint-declaration-justification"
 ]
