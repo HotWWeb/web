@@ -119,6 +119,8 @@ export interface Link {
   with: string;
   /** The last event of the shared stretch, told by both. */
   until: string;
+  /** Whether both part from the line they share, so that neither runs straight on. */
+  mutual?: boolean;
   label: string;
   note: string;
   /** Whether historians broadly accept the link, or argue over it. */

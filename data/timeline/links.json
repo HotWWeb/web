@@ -12,8 +12,9 @@
     "tradition": "catholicism",
     "with": "orthodoxy",
     "until": "east-west-schism",
+    "mutual": true,
     "label": "One church with Orthodoxy until the split of 1054",
-    "note": "Both churches trace themselves to the one early Church, and neither is a branch of the other. The split was gradual: few saw 1054 as final at the time.",
+    "note": "Neither church broke away from the other. They grew apart over centuries, and each sees itself as the one early Church continued. Few saw 1054 as final at the time.",
     "certainty": "accepted",
     "sources": [{ "work": "humbert-commemoratio", "ref": "Brief account of events at Constantinople (1054)" }, { "work": "cerularius-edict", "ref": "Synodal edict (1054)" }]
   },
