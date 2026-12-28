@@ -2,27 +2,32 @@
   {
     "id": "protestantism",
     "name": "Protestant Christianity",
-    "beginning": "creation"
+    "beginning": "creation",
+    "shownFirst": true
   },
   {
     "id": "catholicism",
     "name": "Catholicism",
-    "beginning": "creation"
+    "beginning": "creation",
+    "shownFirst": true
   },
   {
     "id": "orthodoxy",
     "name": "Orthodox Christianity",
-    "beginning": "creation"
+    "beginning": "creation",
+    "shownFirst": true
   },
   {
     "id": "judaism",
     "name": "Judaism",
-    "beginning": "creation"
+    "beginning": "creation",
+    "shownFirst": true
   },
   {
     "id": "islam",
     "name": "Islam",
-    "beginning": "creation"
+    "beginning": "creation",
+    "shownFirst": true
   },
   {
     "id": "zoroastrianism",
@@ -57,7 +62,8 @@
   {
     "id": "hinduism",
     "name": "Hinduism",
-    "beginning": "hymn-of-creation"
+    "beginning": "hymn-of-creation",
+    "shownFirst": true
   },
   {
     "id": "india",
@@ -67,7 +73,8 @@
   {
     "id": "buddhism",
     "name": "Buddhism",
-    "beginning": "no-first-beginning"
+    "beginning": "no-first-beginning",
+    "shownFirst": true
   },
   {
     "id": "jainism",
@@ -77,7 +84,8 @@
   {
     "id": "sikhism",
     "name": "Sikhism",
-    "beginning": "one-maker-of-all"
+    "beginning": "one-maker-of-all",
+    "shownFirst": true
   },
   {
     "id": "china",

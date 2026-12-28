@@ -79,6 +79,8 @@ export interface Named {
 export interface Tradition extends Named {
   /** The event that tells how it sees the beginning, if it has one. */
   beginning?: string;
+  /** Whether it is shown before a visitor has chosen which to see. */
+  shownFirst?: boolean;
 }
 
 export interface Era extends Named {

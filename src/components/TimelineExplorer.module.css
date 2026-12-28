@@ -32,23 +32,30 @@
   text-overflow: ellipsis;
 }
 
-.filters select,
-.filters .religions {
+.filters select {
   width: clamp(125px, 8vw + 23px, 160px);
 }
 
-.religions {
+/* What is shown, right above it. */
+.above {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 6px;
-  anchor-name: --religions;
+  gap: 6px 14px;
+  padding: 0 20px 10px;
 }
 
-.religions span {
-  overflow: hidden;
-  text-overflow: ellipsis;
-  white-space: nowrap;
+.religions {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 36px;
+  padding: 0 12px;
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  background: var(--bg);
+  font-weight: 700;
+  anchor-name: --religions;
 }
 
 .religions::after {
@@ -83,16 +90,47 @@
   }
 }
 
-.religionList label {
+.presets {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.presets button {
+  flex: 1;
+  height: 40px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: none;
+}
+
+.religion {
+  display: flex;
+  border-radius: 4px;
+}
+
+.religion label {
+  flex: 1;
   display: flex;
   align-items: center;
   gap: 9px;
   min-height: 36px;
   padding: 0 12px;
-  border-radius: 4px;
 }
 
-.religionList label:hover {
+.religion button {
+  padding: 0 12px;
+  border: 0;
+  background: none;
+  color: var(--ink-soft);
+  text-decoration: underline;
+}
+
+.religion button:hover {
+  color: var(--ink);
+}
+
+.religion:hover {
   background: color-mix(in oklab, var(--tone) 12%, var(--bg));
 }
 
@@ -110,13 +148,14 @@
   background: var(--tone);
 }
 
-.filters .religionList button {
-  width: 100%;
-  margin-bottom: 4px;
+.presets button:disabled {
+  border-color: var(--ink);
+  color: var(--ink);
+  font-weight: 700;
 }
 
-.religionList button:disabled {
-  color: var(--ink-soft);
+.religion button:disabled {
+  visibility: hidden;
 }
 
 .modes {
@@ -162,7 +201,6 @@
 
 .status {
   margin: 0;
-  padding: 0 20px 10px;
   color: var(--ink-soft);
 }
 
@@ -248,19 +286,14 @@
   }
 
   /* The choices take a row of their own. */
-  .filters select,
-  .filters .religions {
+  .filters select {
     order: 1;
-    flex: 1 0 28%;
+    flex: 1 0 40%;
     width: 0;
     padding: 0 8px;
   }
 
-  .filters .religions {
-    flex-basis: 36%;
-  }
-
-  .status,
+  .above,
   .years,
   .key {
     padding-inline: 16px;

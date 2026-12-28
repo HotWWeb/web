@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { formatDate, positionToYear, yearEndToPosition, yearToPosition } from "./dates.ts";
-import { NO_FILTERS, filterEvents, isTold } from "./filter.ts";
+import { NO_FILTERS, filterEvents, isTold, toggleShown } from "./filter.ts";
 import { BASES, followedJourneys, journeyLegs, keepFollowed, MAX_FOLLOWED, toggleFollowed, visitedPlaces, type Followed } from "./journeys.ts";
 import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels, stackSpans, toggleOpen, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
@@ -280,6 +280,15 @@ test("legs from an assumed start are marked, and repeat visits share one place",
   const journey = { stops: [stop("a", true), stop("b"), stop("b"), stop("a")] } as Journey;
   assert.deepEqual(journeyLegs(journey, places).map(({ from, to, assumed }) => [from.id, to.id, assumed]), [["a", "b", true], ["b", "a", false]]);
   assert.deepEqual(visitedPlaces(journey, places).map(({ place, visits, assumed }) => [place.id, visits, assumed]), [["a", [1, 4], false], ["b", [2, 3], false]]);
+});
+
+test("religions are shown and hidden one at a time, and never all hidden", () => {
+  const all = ["a", "b", "c"];
+  assert.deepEqual(toggleShown([], "b", all), ["a", "c"], "hiding one of all leaves the others");
+  assert.deepEqual(toggleShown(["c"], "a", all), ["a", "c"]);
+  assert.deepEqual(toggleShown(["a", "c"], "b", all), [], "showing the last one missing shows all");
+  assert.deepEqual(toggleShown(["a"], "a", all), ["a"]);
+  assert.ok(data.traditions.some(({ shownFirst }) => shownFirst));
 });
 
 test("everyone has a journey to follow, and links to events and journeys cannot be confused", () => {
