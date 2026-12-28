@@ -259,7 +259,9 @@
     "summary": "About 12,800 years ago a small boy is buried with more than a hundred tools covered in red ochre. It is the oldest known burial in North America. His people are ancestors of many Native nations, who laid him to rest again in 2014.",
     "kind": "point",
     "date": {
-      "precision": "undated"
+      "precision": "approximate",
+      "start": -10950,
+      "end": -10750
     },
     "sequence": 100,
     "era": "north-america-beginnings",
@@ -279,8 +281,7 @@
         "work": "rasmussen-anzick",
         "ref": "Main findings"
       }
-    ],
-    "note": "Given without a year because it is far older than the rest of the timeline."
+    ]
   },
   {
     "id": "watson-brake",

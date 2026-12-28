@@ -6,7 +6,7 @@ import { filterEvents, isNarrowing, isTold, NO_FILTERS, type Filters } from "@/t
 import { coveringRange, journeyRange, BASES, keepFollowed, toggleFollowed } from "@/timeline/journeys";
 import { carryView, toggleOpen } from "@/timeline/layout";
 import { groupByPlace } from "@/timeline/map";
-import { formatYear, positionToYear, SQUEEZED_BEFORE, yearToPosition } from "@/timeline/dates";
+import { formatYear, positionToYear, SQUEEZES } from "@/timeline/dates";
 import { buildTellings, tellOnce } from "@/timeline/readings";
 import { buildLane, shareOpenings, type Openings, type Range } from "@/timeline/placement";
 import type { Journey, Named, TimelineData, TimelineEvent } from "@/timeline/types";
@@ -377,7 +377,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 <li><i data-precision="undated" />No agreed date</li>
                 <li>Faint line: no dated events yet</li>
                 <li>Same dates spread in story order</li>
-                {index.firstDated < yearToPosition(SQUEEZED_BEFORE) && <li>Squeezed before {formatYear(SQUEEZED_BEFORE)}</li>}
+                <li>Squeezed before {SQUEEZES.map(({ before }) => formatYear(before)).join(", and more before ")}</li>
                 {openIds.length < lanes.length && <li>Point at or tap a mark for its name</li>}
               </ul>
             </>

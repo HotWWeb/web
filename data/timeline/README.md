@@ -88,7 +88,7 @@ Egypt follows the dates in *The Oxford History of Ancient Egypt*, edited by Ian 
 
 ## Dates before 8000 BC
 
-Give anything older than about 8000 BC, such as early rock art and burials, as `undated`, with its age in the summary and a note that it is far older than the rest. A true date would stretch the whole timeline for a few events.
+Give things from the deep past, such as early rock art and burials, an `approximate` date as wide as the likely range, with the age in the summary. The timeline squeezes the years before 3500 BC, and squeezes those before 10,000 BC much more, so a few very old events do not stretch it.
 
 ## Bands that hold many peoples
 

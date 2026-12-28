@@ -1,4 +1,4 @@
-import { positionToYear, formatYear, SQUEEZE, SQUEEZED_BEFORE, yearToPosition } from "./dates.ts";
+import { positionToYear, formatYear, SQUEEZES, yearToPosition } from "./dates.ts";
 import type { PlacedPoint, Range } from "./placement.ts";
 
 /** Maps positions on the timeline to pixels for the part in view. */
@@ -39,18 +39,24 @@ export interface Tick {
   odd: boolean;
 }
 
-const TICK_STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000];
+const TICK_STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000];
 
-/** The squeezed years have their own spacing, and give way to the ticks after them. */
+/** Squeezed years have their own spacing, and give way to the ticks after them. */
 export function buildTicks(scale: Scale, minGap: number): Tick[] {
   const { start, end } = scale.view;
-  const edge = yearToPosition(SQUEEZED_BEFORE);
   const yearsPerGap = ((end - start) / scale.width) * minGap;
-  const ticks = end > edge ? ticksBetween({ start: Math.max(start, edge), end }, yearsPerGap) : [];
-  if (start >= edge) return ticks;
-  const next = ticks.length ? toPixel(scale, ticks[0].position) : Infinity;
-  const squeezed = ticksBetween({ start, end: Math.min(end, edge) }, yearsPerGap * SQUEEZE);
-  return [...squeezed.filter(({ position }) => toPixel(scale, position) <= next - minGap), ...ticks];
+  let ticks: Tick[] = [];
+  let until = Infinity;
+  for (const [i, by] of [1, ...SQUEEZES.map((squeezed) => squeezed.by)].entries()) {
+    const from = i < SQUEEZES.length ? yearToPosition(SQUEEZES[i].before) : -Infinity;
+    if (from < end && until > start) {
+      const next = ticks.length ? toPixel(scale, ticks[0].position) : Infinity;
+      const earlier = ticksBetween({ start: Math.max(start, from), end: Math.min(end, until) }, yearsPerGap * by);
+      ticks = [...earlier.filter(({ position }) => toPixel(scale, position) <= next - minGap), ...ticks];
+    }
+    until = from;
+  }
+  return ticks;
 }
 
 function ticksBetween(range: Range, yearsPerGap: number): Tick[] {

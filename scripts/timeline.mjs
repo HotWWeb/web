@@ -83,11 +83,12 @@ function validate(event, seen) {
 function formatDate({ precision, start, end }) {
   if (precision === "undated") return "Undated";
   const era = (year) => (year < 0 ? "BC" : "AD");
-  const single = (year) => (year < 0 ? `${-year} BC` : `AD ${year}`);
+  const digits = (year) => (Math.abs(year) < 10000 ? `${Math.abs(year)}` : Math.abs(year).toLocaleString("en-GB"));
+  const single = (year) => (year < 0 ? `${digits(year)} BC` : `AD ${year}`);
   let text = single(start);
   if (end !== start) {
     if (era(start) !== era(end)) text = `${single(start)} – ${single(end)}`;
-    else text = start < 0 ? `${-start}–${-end} BC` : `AD ${start}–${end}`;
+    else text = start < 0 ? `${digits(start)}–${digits(end)} BC` : `AD ${start}–${end}`;
   }
   return { exact: text, approximate: `c. ${text}`, traditional: `${text} (traditional)` }[precision];
 }
