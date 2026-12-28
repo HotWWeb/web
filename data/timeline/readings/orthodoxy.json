@@ -1,0 +1,1366 @@
+{
+  "works": {
+    "bible": "orthodox-bible"
+  },
+  "events": [
+    {
+      "event": "creation",
+      "era": "orthodoxy-beginnings",
+      "note": "The Byzantine calendar counted its years from Creation, which it placed in 5509 BC."
+    },
+    {
+      "event": "adam-and-eve",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "the-fall",
+      "era": "orthodoxy-beginnings",
+      "summary": "Adam and Eve disobey God and are sent out of Eden. Orthodox teaching says that their children inherit death and weakness, rather than their guilt."
+    },
+    {
+      "event": "cain-and-abel",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "the-flood",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "covenant-with-noah",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "tower-of-babel",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "job",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "call-of-abraham",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "melchizedek",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "covenant-with-abraham",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "hagar-and-ishmael",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "sodom-and-gomorrah",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "birth-of-isaac",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "sacrifice-of-isaac",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "isaac-and-rebekah",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "jacob-and-esau",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "jacobs-ladder",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "jacob-in-haran",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "jacob-named-israel",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "joseph-sold",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "joseph-governor",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "jacob-family-to-egypt",
+      "era": "orthodoxy-beginnings"
+    },
+    {
+      "event": "slavery-in-egypt",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "birth-of-moses",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "burning-bush",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "ten-plagues",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "first-passover",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "exodus-and-red-sea",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "manna-in-the-desert",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "ten-commandments",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "golden-calf",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "tabernacle",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "aaronic-priesthood",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "twelve-scouts",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "wilderness-years",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "bronze-serpent",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "balaam",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "death-of-moses",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "crossing-the-jordan",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "fall-of-jericho",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "settlement-of-canaan",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "covenant-at-shechem",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "time-of-the-judges",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "deborah",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "gideon",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "ruth",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "jephthah",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "samson",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "call-of-samuel",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "ark-captured",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "reign-of-saul",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "david-anointed",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "david-and-goliath",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "death-of-saul",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "reign-of-david",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "jerusalem-captured",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "covenant-with-david",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "david-and-bathsheba",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "absaloms-revolt",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "reign-of-solomon",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "first-temple",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "queen-of-sheba",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "kingdom-divides",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "kingdom-of-israel",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "kingdom-of-judah",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "jeroboams-golden-calves",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "shishak-invades",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "reign-of-asa",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "omri-founds-samaria",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "reign-of-ahab",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "elijah-at-carmel",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "elijah-at-horeb",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "elijah-taken-up",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "ministry-of-elisha",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "jehus-revolt",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "athaliah-and-joash",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "jonah",
+      "era": "orthodoxy-israel",
+      "note": "The date comes from the prophet Jonah in 2 Kings 14:25. Many scholars read the book as a parable written later. The whole story is read aloud on the day before Easter."
+    },
+    {
+      "event": "amos",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "hosea",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "call-of-isaiah",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "immanuel-prophecy",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "micah",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "fall-of-samaria",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "tobit",
+      "era": "orthodoxy-israel",
+      "note": "This is the setting of the story. Many scholars read it as a religious tale written around 200 BC."
+    },
+    {
+      "event": "reign-of-hezekiah",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "sennacheribs-siege",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "reign-of-manasseh",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "judith",
+      "era": "orthodoxy-israel",
+      "note": "The book mixes details from different centuries, so no date fits. Many scholars read it as a story rather than a historical record."
+    },
+    {
+      "event": "reign-of-josiah",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "call-of-jeremiah",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "book-of-the-law-found",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "fall-of-nineveh",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "new-covenant-prophecy",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "first-deportation",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "call-of-ezekiel",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "fall-of-jerusalem",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "babylonian-exile",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "gedaliah-murdered",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "lamentations",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "valley-of-dry-bones",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "fiery-furnace",
+      "era": "orthodoxy-israel",
+      "summary": "Three Jews refuse to worship a golden statue and are kept safe in the fire. The song of praise in the Greek text is sung in Orthodox services."
+    },
+    {
+      "event": "susanna",
+      "era": "orthodoxy-israel",
+      "note": "This chapter is in the Greek Old Testament. Protestant Bibles leave it out or place it in the Apocrypha."
+    },
+    {
+      "event": "jehoiachin-released",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "belshazzars-feast",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "daniel-lions-den",
+      "era": "orthodoxy-israel"
+    },
+    {
+      "event": "edict-of-cyrus",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "first-return",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "haggai-and-zechariah",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "second-temple",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "esther",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "ezra-returns",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "nehemiah-rebuilds-walls",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "reading-of-the-law",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "malachi",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "alexander-the-great",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "septuagint",
+      "era": "orthodoxy-return",
+      "summary": "Jewish scholars in Alexandria begin the Greek translation known as the Septuagint. It is still the Old Testament of the Greek Orthodox Church and the base for others."
+    },
+    {
+      "event": "seleucids-take-judea",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "book-of-sirach",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "heliodorus",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "antiochus-iv",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "temple-desecrated",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "maccabean-martyrs",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "maccabean-revolt",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "judas-maccabeus",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "temple-rededicated",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "prayer-for-the-dead",
+      "era": "orthodoxy-return",
+      "summary": "Judas sends an offering for his fallen soldiers. Orthodox Christians too pray for the dead, though they do not teach the western idea of purgatory."
+    },
+    {
+      "event": "jonathan-high-priest",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "simon-independence",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "death-of-simon",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "book-of-wisdom",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "pompey-takes-jerusalem",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "reign-of-herod",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "herod-rebuilds-temple",
+      "era": "orthodoxy-return"
+    },
+    {
+      "event": "birth-of-mary",
+      "era": "orthodoxy-christ",
+      "title": "Birth of the Mother of God",
+      "summary": "Mary is born to Joachim and Anna, according to early Christian tradition. It is the first great feast of the Orthodox year, on 8 September."
+    },
+    {
+      "event": "john-the-baptist-announced",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "annunciation",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "visitation",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "birth-of-john-the-baptist",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "birth-of-jesus",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "presentation-in-the-temple",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "visit-of-the-magi",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "flight-into-egypt",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "finding-in-the-temple",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "john-the-baptist-preaches",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "baptism-of-jesus",
+      "era": "orthodoxy-christ",
+      "title": "Baptism of Jesus, the Theophany",
+      "summary": "John baptises Jesus, the Spirit descends like a dove, and a voice from heaven calls him the beloved Son. Orthodox Christians see the Trinity revealed here, and bless rivers and seas on the feast."
+    },
+    {
+      "event": "temptation-of-jesus",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "wedding-at-cana",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "nicodemus",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "samaritan-woman",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "rejection-at-nazareth",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "first-disciples",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "healing-the-paralytic",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "twelve-apostles",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "sermon-on-the-mount",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "calming-the-storm",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "jairus-daughter",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "death-of-john-the-baptist",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "feeding-the-five-thousand",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "walking-on-water",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "bread-of-life",
+      "era": "orthodoxy-christ",
+      "summary": "Jesus calls himself the living bread from heaven, a key text for Orthodox belief in the Eucharist."
+    },
+    {
+      "event": "peters-confession",
+      "era": "orthodoxy-christ",
+      "summary": "Peter calls Jesus the Messiah, and Jesus gives him the keys of the kingdom. Orthodox teaching sees the rock in Peter's faith, and the keys as given to all the apostles."
+    },
+    {
+      "event": "transfiguration",
+      "era": "orthodoxy-christ",
+      "summary": "Jesus shines with glory before Peter, James and John, with Moses and Elijah beside him. Orthodox monks later speak of seeing this same light in prayer."
+    },
+    {
+      "event": "good-samaritan",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "prodigal-son",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "raising-of-lazarus",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "zacchaeus",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "palm-sunday",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "cleansing-the-temple",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "judas-betrays",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "last-supper",
+      "era": "orthodoxy-christ",
+      "title": "The Mystical Supper",
+      "summary": "Jesus shares bread and wine as his body and blood, and washes his disciples' feet. The Orthodox Liturgy takes its centre from this meal."
+    },
+    {
+      "event": "agony-in-the-garden",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "trial-before-sanhedrin",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "trial-before-pilate",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "crucifixion",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "burial-of-jesus",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "resurrection",
+      "era": "orthodoxy-christ",
+      "summary": "On the third day the tomb is found empty, and the risen Jesus appears to Mary Magdalene and others. Pascha, the feast of the Resurrection, is the heart of the Orthodox year."
+    },
+    {
+      "event": "road-to-emmaus",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "doubting-thomas",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "feed-my-sheep",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "great-commission",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "ascension",
+      "era": "orthodoxy-christ"
+    },
+    {
+      "event": "matthias-chosen",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "pentecost",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "first-deacons",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "martyrdom-of-stephen",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "philip-and-the-ethiopian",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "conversion-of-paul",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "cornelius-baptised",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "christians-at-antioch",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "james-killed-peter-freed",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "death-of-herod-agrippa",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "pauls-first-journey",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "council-of-jerusalem",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "pauls-second-journey",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "first-thessalonians",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "paul-before-gallio",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "pauls-third-journey",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "letters-to-corinth",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "letter-to-romans",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "paul-arrested",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "paul-in-caesarea",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "paul-shipwrecked",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "paul-in-rome",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "james-of-jerusalem-killed",
+      "era": "orthodoxy-apostles",
+      "note": "Not told in the New Testament. Eastern tradition usually holds that the \"brothers\" of Jesus were sons of Joseph by an earlier marriage."
+    },
+    {
+      "event": "neros-persecution",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "martyrdom-of-peter",
+      "era": "orthodoxy-apostles",
+      "summary": "Peter is crucified in Rome under Nero. Orthodox Christians honour him together with Paul, and Antioch counts him as its first bishop."
+    },
+    {
+      "event": "martyrdom-of-paul",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "gospel-of-mark",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "destruction-of-second-temple",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "assumption-of-mary",
+      "era": "orthodoxy-apostles",
+      "title": "The Dormition of the Mother of God",
+      "summary": "Mary falls asleep in death with the apostles around her, and Christ takes her to himself, body and soul. The Orthodox keep the feast on 15 August after two weeks of fasting.",
+      "note": "Not told in the Bible. The stories were written down from about the 5th century.",
+      "sources": [
+        {
+          "work": "dormition-of-mary",
+          "ref": "John the Theologian, On the Dormition"
+        }
+      ]
+    },
+    {
+      "event": "gospels-of-matthew-and-luke",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "gospel-of-john",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "book-of-revelation",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "death-of-john",
+      "era": "orthodoxy-apostles"
+    },
+    {
+      "event": "ignatius-to-rome",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "pliny-and-trajan",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "marcion-expelled",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "justin-describes-the-eucharist",
+      "era": "orthodoxy-martyrs",
+      "summary": "Justin Martyr's defence of Christians to the emperor describes baptism, readings, prayers and the Eucharist, much as in the later Liturgy."
+    },
+    {
+      "event": "martyrdom-of-polycarp",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "martyrs-of-lyon",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "irenaeus-against-heresies",
+      "era": "orthodoxy-martyrs",
+      "summary": "Irenaeus, who came from Asia Minor, answers the Gnostics by pointing to the four Gospels and to the teaching handed down by bishops from the apostles."
+    },
+    {
+      "event": "perpetua-and-felicity",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "origen-at-caesarea",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "dura-europos-church",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "decian-persecution",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "cyprian-martyred",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "antony-in-the-desert",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "armenia-becomes-christian",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "great-persecution",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "edict-of-galerius",
+      "era": "orthodoxy-martyrs"
+    },
+    {
+      "event": "milvian-bridge",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "edict-of-milan",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "day-of-the-sun",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "council-of-nicaea",
+      "era": "orthodoxy-councils",
+      "note": "Orthodox churches count seven ecumenical councils, from this one to the second at Nicaea in 787."
+    },
+    {
+      "event": "helena-and-the-holy-sepulchre",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "frumentius-in-aksum",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "constantinople-founded",
+      "era": "orthodoxy-councils",
+      "summary": "Constantine opens his new capital on the Bosporus, the \"New Rome\". Its bishop becomes the first in honour among Orthodox patriarchs."
+    },
+    {
+      "event": "athanasius-exiled",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "death-of-constantine",
+      "era": "orthodoxy-councils",
+      "summary": "The first Christian emperor is baptised on his deathbed. The Orthodox Church honours him and his mother Helena as \"Equal to the Apostles\"."
+    },
+    {
+      "event": "shapur-ii-persecutes-christians",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "julian-restores-the-gods",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "edict-of-thessalonica",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "council-of-constantinople",
+      "era": "orthodoxy-councils",
+      "summary": "The council affirms the divinity of the Holy Spirit. The creed linked with it is said at every Orthodox Liturgy, without the later western words \"and the Son\"."
+    },
+    {
+      "event": "council-of-ephesus",
+      "era": "orthodoxy-councils",
+      "summary": "The council condemns Nestorius and upholds the title Theotokos, \"Mother of God\", for Mary. The Church of the East did not accept it."
+    },
+    {
+      "event": "council-of-chalcedon",
+      "era": "orthodoxy-councils",
+      "title": "Council of Chalcedon and the first great division",
+      "summary": "The council teaches that Christ is one person in two natures, divine and human. The Eastern Orthodox accept it. The Coptic, Syriac, Armenian and Ethiopian churches, now called Oriental Orthodox, do not."
+    },
+    {
+      "event": "battle-of-avarayr",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "parthenon-becomes-church",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "acacian-schism",
+      "era": "orthodoxy-councils",
+      "summary": "Emperor Zeno offers a formula to win back opponents of Chalcedon. Rome rejects it and breaks communion with Constantinople for 35 years."
+    },
+    {
+      "event": "academy-closed",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "hagia-sophia",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "second-council-of-constantinople",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "persians-take-jerusalem-614",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "muslim-conquest-of-jerusalem",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "conquest-of-egypt",
+      "era": "orthodoxy-councils",
+      "title": "Egypt's Christians come under Muslim rule",
+      "summary": "The Byzantines, who had persecuted the Coptic Church, lose Egypt. The Muslim commander lets the Coptic patriarch Benjamin come out of hiding. Copts become a minority over the following centuries."
+    },
+    {
+      "event": "third-council-of-constantinople",
+      "era": "orthodoxy-councils"
+    },
+    {
+      "event": "iconoclasm",
+      "era": "orthodoxy-slavs",
+      "summary": "Emperors ban and destroy icons, with a pause from 787 to about 814. Monks and many women resist, and some are tortured or killed."
+    },
+    {
+      "event": "second-council-of-nicaea",
+      "era": "orthodoxy-slavs",
+      "summary": "The council allows holy images to be honoured, though not worshipped. It is the seventh and last council that the Eastern Orthodox accept as ecumenical."
+    },
+    {
+      "event": "cyril-and-methodius",
+      "era": "orthodoxy-slavs"
+    },
+    {
+      "event": "photian-schism",
+      "era": "orthodoxy-slavs",
+      "summary": "Pope Nicholas I rejects the learned patriarch Photius. Photius in turn condemns the western addition of the words \"and the Son\" to the creed. The Orthodox honour him as a saint."
+    },
+    {
+      "event": "bulgaria-baptised",
+      "era": "orthodoxy-slavs"
+    },
+    {
+      "event": "baptism-of-vladimir",
+      "era": "orthodoxy-slavs"
+    },
+    {
+      "event": "al-hakim-destroys-holy-sepulchre",
+      "era": "orthodoxy-slavs"
+    },
+    {
+      "event": "east-west-schism",
+      "era": "orthodoxy-late-byzantium",
+      "summary": "Cardinal Humbert lays a sentence of excommunication on the altar of Hagia Sophia, and Patriarch Michael Cerularius answers in kind. Behind it lie papal claims, the creed and the bread used at the Eucharist."
+    },
+    {
+      "event": "battle-of-manzikert",
+      "era": "orthodoxy-late-byzantium"
+    },
+    {
+      "event": "sack-of-constantinople-1204",
+      "era": "orthodoxy-late-byzantium",
+      "note": "For Orthodox Christians this, more than 1054, broke the unity of East and West."
+    },
+    {
+      "event": "second-council-of-lyon",
+      "era": "orthodoxy-late-byzantium"
+    },
+    {
+      "event": "battle-of-kosovo",
+      "era": "orthodoxy-late-byzantium",
+      "summary": "Prince Lazar of Serbia and the sultan Murad I both die. Serbian songs say that Lazar chose a heavenly kingdom over an earthly one, and the Church honours him as a martyr."
+    },
+    {
+      "event": "council-of-florence",
+      "era": "orthodoxy-late-byzantium",
+      "summary": "Facing the Ottomans, the emperor and most of his bishops accept union with Rome. Mark of Ephesus refuses to sign, and the people reject the union."
+    },
+    {
+      "event": "battle-of-varna",
+      "era": "orthodoxy-late-byzantium"
+    },
+    {
+      "event": "fall-of-constantinople",
+      "era": "orthodoxy-ottoman",
+      "title": "The fall of Constantinople",
+      "summary": "After a last service in Hagia Sophia, the city falls to Mehmed II and the last emperor dies in the fighting. The Byzantine Empire ends, and Hagia Sophia becomes a mosque.",
+      "note": "The Orthodox patriarchate continued under the sultan."
+    },
+    {
+      "event": "adal-war",
+      "era": "orthodoxy-ottoman",
+      "title": "Ethiopian churches burn in a holy war",
+      "summary": "Imam Ahmad ibn Ibrahim of Adal conquers much of Christian Ethiopia and destroys many churches and monasteries. He is killed in 1543 by an army helped by the Portuguese."
+    },
+    {
+      "event": "khmelnytsky-massacres",
+      "era": "orthodoxy-ottoman",
+      "summary": "Orthodox Cossacks and peasants rebel against Polish Catholic rule. They kill many thousands of Jews, and Catholic clergy too."
+    },
+    {
+      "event": "kishinev-pogrom",
+      "era": "orthodoxy-nations",
+      "summary": "After a local newspaper spreads the lie that Jews had killed a Christian boy, a mob murders nearly fifty Jews over Orthodox Easter. Some clergy, John of Kronstadt among them, speak against the violence.",
+      "note": "John of Kronstadt soon afterwards blamed the Jews as well."
+    },
+    {
+      "event": "world-council-of-churches",
+      "era": "orthodoxy-modern",
+      "summary": "Delegates of 147 churches meet at Amsterdam, the Patriarchate of Constantinople among them. Moscow refuses at first, and joins in 1961."
+    },
+    {
+      "event": "paul-vi-meets-athenagoras",
+      "era": "orthodoxy-modern"
+    },
+    {
+      "event": "john-paul-ii-in-athens-and-damascus",
+      "era": "orthodoxy-modern",
+      "title": "A pope says sorry for 1204",
+      "summary": "In Athens John Paul II asks forgiveness for the sack of Constantinople, to the applause of Archbishop Christodoulos. Some monks had protested against the visit."
+    },
+    {
+      "event": "havana-declaration",
+      "era": "orthodoxy-modern",
+      "summary": "Patriarch Kirill and Pope Francis hold the first meeting ever between a patriarch of Moscow and a pope."
+    },
+    {
+      "event": "hagia-sophia-2020",
+      "era": "orthodoxy-modern",
+      "summary": "Turkey opens Hagia Sophia, once the greatest church of the Orthodox world, for Muslim prayer again. It had been a museum since 1935. Orthodox leaders protest."
+    },
+    {
+      "event": "nicaea-anniversary",
+      "era": "orthodoxy-modern"
+    }
+  ],
+  "people": [
+    {
+      "person": "abraham",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "jacob",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "joseph-son-of-jacob",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "moses",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "joshua",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "ruth",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "david",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "elijah",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "elisha",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "jonah",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "jeremiah",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "ezekiel",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "daniel",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "ezra",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "nehemiah",
+      "group": "orthodoxy-old-testament"
+    },
+    {
+      "person": "peter",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "andrew",
+      "group": "orthodoxy-apostles",
+      "summary": "Peter's brother, called the First-Called, whom Constantinople honours as the founder of its Church."
+    },
+    {
+      "person": "james-son-of-zebedee",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "john",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "philip-the-apostle",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "bartholomew",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "matthew",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "thomas",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "james-son-of-alphaeus",
+      "group": "orthodoxy-apostles",
+      "summary": "One of the Twelve. Orthodox tradition keeps him apart from James, the brother of the Lord."
+    },
+    {
+      "person": "jude",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "simon-the-zealot",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "matthias",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "paul",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "barnabas",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "mark",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "mary-magdalene",
+      "group": "orthodoxy-apostles",
+      "summary": "The first witness of the risen Jesus, honoured as \"Equal to the Apostles\"."
+    },
+    {
+      "person": "mary-mother-of-jesus",
+      "group": "orthodoxy-apostles",
+      "name": "Mary, the Mother of God",
+      "summary": "The Theotokos, honoured above all the saints, and present with the disciples in Jerusalem after the Ascension."
+    },
+    {
+      "person": "james-brother-of-the-lord",
+      "group": "orthodoxy-apostles",
+      "summary": "Leader of the Jerusalem church and, in Orthodox tradition, its first bishop. He is often thought to be a son of Joseph by an earlier marriage."
+    },
+    {
+      "person": "philip-the-evangelist",
+      "group": "orthodoxy-apostles"
+    },
+    {
+      "person": "ignatius-of-antioch",
+      "group": "orthodoxy-fathers"
+    },
+    {
+      "person": "helena",
+      "group": "orthodoxy-fathers"
+    },
+    {
+      "person": "athanasius",
+      "group": "orthodoxy-fathers"
+    },
+    {
+      "person": "cyril",
+      "group": "orthodoxy-missionaries",
+      "summary": "Scholar of Thessalonica who devised the first Slavic alphabet, honoured as \"Equal to the Apostles\"."
+    },
+    {
+      "person": "methodius",
+      "group": "orthodoxy-missionaries"
+    },
+    {
+      "person": "constantine",
+      "group": "orthodoxy-fathers",
+      "name": "Constantine the Great",
+      "summary": "The first emperor to follow Christ, honoured with his mother Helena as \"Equal to the Apostles\"."
+    }
+  ],
+  "journeys": [
+    {
+      "journey": "jonah-goes-to-nineveh",
+      "note": "Tarshish was probably far to the west, perhaps in Spain, but Jonah never arrived. The text does not say where he came ashore. Many scholars read the book as a parable."
+    }
+  ]
+}

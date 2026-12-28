@@ -1,0 +1,3203 @@
+[
+  {
+    "id": "george-the-martyr",
+    "title": "George, soldier and martyr",
+    "summary": "A soldier named George is said to have died for his faith under Diocletian. He becomes one of the best loved saints of the East, and pilgrims visit his tomb at Lydda.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 303,
+      "end": 303
+    },
+    "sequence": 13033,
+    "era": "orthodoxy-martyrs",
+    "region": "holy-land",
+    "place": "Lydda (Lod)",
+    "locations": [
+      {
+        "place": "lydda",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "passion-of-george",
+        "ref": "Greek Passion"
+      }
+    ],
+    "note": "Almost nothing certain is known of him. The dragon was added to the story centuries later."
+  },
+  {
+    "id": "pachomius-founds-monasteries",
+    "title": "Pachomius gathers monks to live together",
+    "summary": "Pachomius, a former soldier, sets up a monastery on the Nile where monks share work, meals and prayer under a rule. It becomes the model for monastic communities.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 318,
+      "end": 323
+    },
+    "sequence": 13182,
+    "era": "orthodoxy-councils",
+    "region": "egypt",
+    "place": "Tabennisi, Upper Egypt",
+    "locations": [
+      {
+        "place": "tabennisi",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "life-of-pachomius",
+        "ref": "First Greek Life 12–25"
+      }
+    ]
+  },
+  {
+    "id": "nino-in-georgia",
+    "title": "Nino and the conversion of Georgia",
+    "summary": "A captive woman heals the queen and wins King Mirian to Christ. Georgia becomes one of the first Christian kingdoms.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 320,
+      "end": 340
+    },
+    "sequence": 13202,
+    "era": "orthodoxy-councils",
+    "region": "caucasus",
+    "place": "Mtskheta",
+    "locations": [
+      {
+        "place": "mtskheta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "rufinus-church-history",
+        "ref": "10.11"
+      },
+      {
+        "work": "conversion-of-kartli",
+        "ref": "Life of Nino"
+      }
+    ],
+    "note": "Rufinus, writing around 400, does not name her. Georgian tradition calls her Nino."
+  },
+  {
+    "id": "nicholas-of-myra",
+    "title": "Nicholas, bishop of Myra",
+    "summary": "Nicholas is remembered for secret gifts to poor girls and for saving innocent men from execution. In the West he later turns into Santa Claus.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 343,
+      "end": 343
+    },
+    "sequence": 13432,
+    "era": "orthodoxy-councils",
+    "region": "asia-minor",
+    "place": "Myra",
+    "locations": [
+      {
+        "place": "myra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "life-of-nicholas",
+        "ref": "Praxis de stratelatis; Michael the Archimandrite, Life"
+      }
+    ],
+    "note": "No writing from his own time mentions him, and the year of his death is traditional."
+  },
+  {
+    "id": "ephrem-in-edessa",
+    "title": "Ephrem the Syrian writes hymns",
+    "summary": "When Nisibis passes to Persia, the deacon Ephrem moves to Edessa. He teaches the faith in Syriac poetry, much of it written for choirs of women.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 363,
+      "end": 373
+    },
+    "sequence": 13634,
+    "era": "orthodoxy-councils",
+    "region": "mesopotamia",
+    "place": "Edessa",
+    "locations": [
+      {
+        "place": "edessa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "ephrem-nisibene-hymns",
+        "ref": "1–21"
+      },
+      {
+        "work": "sozomen",
+        "ref": "3.16"
+      }
+    ]
+  },
+  {
+    "id": "basil-of-caesarea",
+    "title": "Basil and the Cappadocian Fathers",
+    "summary": "Basil becomes bishop of Caesarea and builds a town of care for the sick and poor. With his brother Gregory of Nyssa and his friend Gregory of Nazianzus he shapes the Orthodox teaching on the Trinity. His sister Macrina leads a community of women.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 370,
+      "end": 379
+    },
+    "sequence": 13702,
+    "era": "orthodoxy-councils",
+    "region": "asia-minor",
+    "place": "Caesarea in Cappadocia",
+    "locations": [
+      {
+        "place": "caesarea-cappadocia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "basil-letters",
+        "ref": "Letters 94 and 223"
+      },
+      {
+        "work": "gregory-nazianzen-orations",
+        "ref": "43"
+      }
+    ]
+  },
+  {
+    "id": "chrysostom-exiled",
+    "title": "John Chrysostom, bishop and exile",
+    "summary": "The preacher called \"Golden Mouth\" becomes archbishop of Constantinople, attacks the luxury of the rich and angers the empress Eudoxia. He is exiled and dies on the road. The usual Orthodox liturgy bears his name.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 398,
+      "end": 407
+    },
+    "sequence": 13982,
+    "era": "orthodoxy-councils",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "palladius-dialogue",
+        "ref": "5–11"
+      },
+      {
+        "work": "socrates-church-history",
+        "ref": "6.2–21"
+      }
+    ]
+  },
+  {
+    "id": "armenian-alphabet",
+    "title": "Mesrop Mashtots creates the Armenian alphabet",
+    "summary": "The monk Mesrop Mashtots designs letters for Armenian so that the Bible can be read in the language of the people.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 405,
+      "end": 405
+    },
+    "sequence": 14052,
+    "era": "orthodoxy-councils",
+    "region": "caucasus",
+    "place": "Vagharshapat",
+    "locations": [
+      {
+        "place": "etchmiadzin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "koriun",
+        "ref": "6–11"
+      }
+    ]
+  },
+  {
+    "id": "simeon-stylites",
+    "title": "Simeon lives on a pillar",
+    "summary": "Simeon spends more than thirty years on top of a pillar in Syria. Crowds, and even emperors, ask for his advice, and others copy his way of life.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 423,
+      "end": 459
+    },
+    "sequence": 14232,
+    "era": "orthodoxy-councils",
+    "region": "syria",
+    "place": "Telanissos, near Aleppo",
+    "locations": [
+      {
+        "place": "qalat-siman",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "theodoret-religious-history",
+        "ref": "26"
+      }
+    ]
+  },
+  {
+    "id": "nine-saints-of-aksum",
+    "title": "The Nine Saints of Ethiopia",
+    "summary": "Monks from the eastern Mediterranean are said to have founded monasteries, preached in the countryside and helped to put the Bible into Ge'ez.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 480,
+      "end": 520
+    },
+    "sequence": 14802,
+    "era": "orthodoxy-councils",
+    "region": "sub-saharan-africa",
+    "place": "Aksum and Debre Damo",
+    "locations": [
+      {
+        "place": "ethiopia",
+        "certainty": "known"
+      },
+      {
+        "place": "debre-damo",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "nine-saints-lives",
+        "ref": "Lives of the Nine Saints"
+      }
+    ],
+    "note": "The accounts of their lives were written many centuries later, and scholars debate where they came from."
+  },
+  {
+    "id": "mar-saba-founded",
+    "title": "Sabas founds a monastery in the desert",
+    "summary": "Sabas gathers hermits in a gorge east of Bethlehem. The monastery is still lived in, and its order of services shaped Orthodox worship.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 483,
+      "end": 483
+    },
+    "sequence": 14832,
+    "era": "orthodoxy-councils",
+    "region": "holy-land",
+    "place": "Kidron valley, near Bethlehem",
+    "locations": [
+      {
+        "place": "mar-saba",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "cyril-of-scythopolis",
+        "ref": "Life of Sabas 16–18"
+      }
+    ]
+  },
+  {
+    "id": "council-of-dvin",
+    "title": "The Armenian Church rejects Chalcedon",
+    "summary": "At councils held at Dvin, Armenian bishops side with those who reject the Council of Chalcedon. The Armenian Church is one of the Oriental Orthodox churches to this day.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 506,
+      "end": 555
+    },
+    "sequence": 15062,
+    "era": "orthodoxy-councils",
+    "region": "caucasus",
+    "place": "Dvin",
+    "locations": [
+      {
+        "place": "dvin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "book-of-letters",
+        "ref": "Letters of the councils of Dvin"
+      }
+    ],
+    "note": "Scholars differ on whether the final break came in 506 or in the 550s."
+  },
+  {
+    "id": "romanos-the-melodist",
+    "title": "Romanos sings the Gospel",
+    "summary": "Romanos, a deacon from Syria, writes long sung sermons in verse. His Christmas hymn, \"Today the Virgin gives birth\", is still sung.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 518,
+      "end": 560
+    },
+    "sequence": 15182,
+    "era": "orthodoxy-councils",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "romanos-kontakia",
+        "ref": "On the Nativity"
+      }
+    ]
+  },
+  {
+    "id": "jacob-baradaeus",
+    "title": "Jacob Baradaeus rebuilds a hunted church",
+    "summary": "Made bishop with the help of the empress Theodora, Jacob travels in rags for over thirty years and ordains clergy for those who reject Chalcedon. The Syriac Orthodox Church grows from his work.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 543,
+      "end": 578
+    },
+    "sequence": 15432,
+    "era": "orthodoxy-councils",
+    "region": "syria",
+    "place": "Syria, Asia Minor and Egypt",
+    "locations": [
+      {
+        "place": "edessa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "john-of-ephesus",
+        "ref": "Lives of the Eastern Saints 49–50"
+      }
+    ]
+  },
+  {
+    "id": "saint-catherines-sinai",
+    "title": "A monastery at the foot of Mount Sinai",
+    "summary": "Justinian builds a walled monastery at the place honoured as the Burning Bush. It has some of the oldest icons and manuscripts in Christendom.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 548,
+      "end": 565
+    },
+    "sequence": 15482,
+    "era": "orthodoxy-councils",
+    "region": "sinai",
+    "place": "Mount Sinai",
+    "locations": [
+      {
+        "place": "mount-sinai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "procopius-buildings",
+        "ref": "5.8"
+      }
+    ]
+  },
+  {
+    "id": "ladder-of-divine-ascent",
+    "title": "John Climacus writes The Ladder",
+    "summary": "The abbot of Sinai describes the monk's life as thirty steps towards God. Orthodox monasteries read the book every Lent.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 600,
+      "end": 649
+    },
+    "sequence": 16002,
+    "era": "orthodoxy-councils",
+    "region": "sinai",
+    "place": "Mount Sinai",
+    "locations": [
+      {
+        "place": "mount-sinai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "climacus-ladder",
+        "ref": "Steps 1–30"
+      }
+    ]
+  },
+  {
+    "id": "akathist-siege-626",
+    "title": "The city thanks the Mother of God",
+    "summary": "Avars and Persians besiege Constantinople while the emperor is away. When the attack fails, the people thank the Virgin Mary with the Akathist hymn, sung standing.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 626,
+      "end": 626
+    },
+    "sequence": 16262,
+    "era": "orthodoxy-councils",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "chronicon-paschale",
+        "ref": "Year 626"
+      },
+      {
+        "work": "akathist",
+        "ref": "Prooemium \"To you, the Champion\""
+      }
+    ],
+    "note": "The hymn itself is probably older. Its opening verse is linked with this siege."
+  },
+  {
+    "id": "maximus-the-confessor",
+    "title": "Maximus loses his tongue and his hand",
+    "summary": "The monk Maximus insists that Christ had a human will as well as a divine one, against the emperor and the patriarch. He is mutilated and dies in exile. A council proves him right in 681.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 662,
+      "end": 662
+    },
+    "sequence": 16622,
+    "era": "orthodoxy-councils",
+    "region": "caucasus",
+    "place": "Lazica (western Georgia)",
+    "locations": [
+      {
+        "place": "tsageri",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "maximus-trial",
+        "ref": "Record of the Trial; Letter of Anastasius"
+      }
+    ]
+  },
+  {
+    "id": "quinisext-council",
+    "title": "The Council in Trullo sets the rules of church life",
+    "summary": "Eastern bishops pass 102 rules, among them that married men may become priests. Rome does not accept all of them, and the customs of East and West draw apart.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 692,
+      "end": 692
+    },
+    "sequence": 16922,
+    "era": "orthodoxy-councils",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Council in Trullo, canons 1–102"
+      }
+    ],
+    "note": "Some date it to 691."
+  },
+  {
+    "id": "john-of-damascus",
+    "title": "John of Damascus defends the icons",
+    "summary": "Safe under Muslim rule, the monk John argues that since God became visible in Christ, Christ may be painted. He also writes the classic summary of Orthodox teaching.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 726,
+      "end": 749
+    },
+    "sequence": 17263,
+    "era": "orthodoxy-slavs",
+    "region": "holy-land",
+    "place": "Mar Saba",
+    "locations": [
+      {
+        "place": "mar-saba",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "john-damascene-images",
+        "ref": "1.16"
+      },
+      {
+        "work": "john-damascene-faith",
+        "ref": "4.16"
+      }
+    ]
+  },
+  {
+    "id": "stoudios-monastery",
+    "title": "Theodore leads the monks of Stoudios",
+    "summary": "Theodore reforms the Stoudios monastery, whose rule spreads to Athos and Kyiv. He defends icons and is flogged and exiled for it.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 799,
+      "end": 826
+    },
+    "sequence": 17992,
+    "era": "orthodoxy-slavs",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "theodore-studite",
+        "ref": "Testament and letters"
+      }
+    ]
+  },
+  {
+    "id": "kassia-the-hymn-writer",
+    "title": "Kassia, abbess and composer",
+    "summary": "Kassia founds a convent and writes hymns and sharp epigrams. Her song of the sinful woman is sung every Holy Week.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 840,
+      "end": 867
+    },
+    "sequence": 18402,
+    "era": "orthodoxy-slavs",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "kassia-hymns",
+        "ref": "Hymn of the Fallen Woman"
+      }
+    ]
+  },
+  {
+    "id": "triumph-of-orthodoxy",
+    "title": "The Triumph of Orthodoxy",
+    "summary": "The empress Theodora restores the icons for good. Orthodox churches still celebrate it on the first Sunday of Lent.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 843,
+      "end": 843
+    },
+    "sequence": 18432,
+    "era": "orthodoxy-slavs",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "hagia-sophia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "synodikon-of-orthodoxy",
+        "ref": "Text of 843"
+      }
+    ]
+  },
+  {
+    "id": "clement-in-ohrid",
+    "title": "Clement and Naum teach at Ohrid",
+    "summary": "Driven out of Moravia, pupils of Cyril and Methodius find a welcome in Bulgaria. Clement is said to have trained 3,500 students, and the Cyrillic alphabet takes shape in these years.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 886,
+      "end": 916
+    },
+    "sequence": 18862,
+    "era": "orthodoxy-slavs",
+    "region": "balkans",
+    "place": "Ohrid",
+    "locations": [
+      {
+        "place": "ohrid",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "theophylact-life-of-clement",
+        "ref": "Chapters 14–29"
+      }
+    ]
+  },
+  {
+    "id": "bulgarian-patriarchate",
+    "title": "Bulgaria has its own patriarch",
+    "summary": "Constantinople recognises the head of the Bulgarian Church as a patriarch, the first new one since ancient times.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 927,
+      "end": 927
+    },
+    "sequence": 19272,
+    "era": "orthodoxy-slavs",
+    "region": "balkans",
+    "place": "Preslav",
+    "locations": [
+      {
+        "place": "preslav",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "theophanes-continuatus",
+        "ref": "6.22"
+      },
+      {
+        "work": "synodikon-of-boril",
+        "ref": "List of patriarchs"
+      }
+    ]
+  },
+  {
+    "id": "rila-monastery",
+    "title": "John of Rila, hermit of the mountains",
+    "summary": "Ivan (John) of Rila lives in a cave and a hollow tree, and refuses the tsar's gold. The monastery founded by his followers becomes the spiritual heart of Bulgaria.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 930,
+      "end": 946
+    },
+    "sequence": 19303,
+    "era": "orthodoxy-slavs",
+    "region": "balkans",
+    "place": "Rila mountains",
+    "locations": [
+      {
+        "place": "rila",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "life-of-john-of-rila",
+        "ref": "Folk Life"
+      }
+    ]
+  },
+  {
+    "id": "olga-baptised",
+    "title": "Olga of Kyiv becomes a Christian",
+    "summary": "The ruler of the Rus is baptised, in Constantinople according to the chronicle. Her son refuses, but her grandson Vladimir later follows her.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 946,
+      "end": 957
+    },
+    "sequence": 19462,
+    "era": "orthodoxy-slavs",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "primary-chronicle",
+        "ref": "Year 6463 (955)"
+      },
+      {
+        "work": "skylitzes",
+        "ref": "11.6"
+      }
+    ],
+    "note": "Historians date it between 946 and 957."
+  },
+  {
+    "id": "great-lavra-athos",
+    "title": "The Great Lavra on Mount Athos",
+    "summary": "Athanasius founds a large monastery on the Holy Mountain, where hermits already live. Georgians, Bulgarians, Serbs, Rus and others join, and twenty monasteries govern the peninsula today. Women may not enter.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 963,
+      "end": 963
+    },
+    "sequence": 19632,
+    "era": "orthodoxy-slavs",
+    "region": "greece",
+    "place": "Mount Athos",
+    "locations": [
+      {
+        "place": "great-lavra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "athos-typika",
+        "ref": "Typikon of Athanasius; Typikon of 971–972"
+      }
+    ]
+  },
+  {
+    "id": "symeon-the-new-theologian",
+    "title": "Symeon writes of seeing God's light",
+    "summary": "The abbot Symeon teaches that every Christian can know God directly, and describes his own visions of light. The Church gives him the rare title of Theologian.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 980,
+      "end": 1022
+    },
+    "sequence": 19802,
+    "era": "orthodoxy-slavs",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "symeon-hymns",
+        "ref": "Hymns of Divine Love"
+      },
+      {
+        "work": "symeon-discourses",
+        "ref": "Discourse 22"
+      }
+    ]
+  },
+  {
+    "id": "boris-and-gleb",
+    "title": "Boris and Gleb refuse to fight their brother",
+    "summary": "Two sons of Vladimir let themselves be killed rather than start a war for the throne. They become the first saints of the Rus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1015,
+      "end": 1015
+    },
+    "sequence": 20152,
+    "era": "orthodoxy-slavs",
+    "region": "eastern-europe",
+    "place": "Kyiv",
+    "locations": [
+      {
+        "place": "kyiv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "primary-chronicle",
+        "ref": "Year 6523 (1015)"
+      },
+      {
+        "work": "tale-of-boris-and-gleb",
+        "ref": "Tale"
+      }
+    ]
+  },
+  {
+    "id": "saint-sophia-kyiv",
+    "title": "Saint Sophia rises in Kyiv",
+    "summary": "Yaroslav the Wise builds a cathedral named after Hagia Sophia, bright with mosaics and frescoes.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1037,
+      "end": 1037
+    },
+    "sequence": 20373,
+    "era": "orthodoxy-slavs",
+    "region": "eastern-europe",
+    "place": "Kyiv",
+    "locations": [
+      {
+        "place": "saint-sophia-kyiv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "primary-chronicle",
+        "ref": "Year 6545 (1037)"
+      }
+    ],
+    "note": "Some historians think the building began in 1011."
+  },
+  {
+    "id": "kyiv-caves-monastery",
+    "title": "The Monastery of the Caves",
+    "summary": "Antony, a monk from Athos, settles in a cave above the Dnieper. With Theodosius he founds the mother monastery of the Rus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1051,
+      "end": 1051
+    },
+    "sequence": 20512,
+    "era": "orthodoxy-slavs",
+    "region": "eastern-europe",
+    "place": "Kyiv",
+    "locations": [
+      {
+        "place": "kyiv-caves",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "primary-chronicle",
+        "ref": "Year 6559 (1051)"
+      },
+      {
+        "work": "kyiv-caves-patericon",
+        "ref": "Discourse 7"
+      }
+    ]
+  },
+  {
+    "id": "nicholas-relics-to-bari",
+    "title": "Sailors carry off the bones of Saint Nicholas",
+    "summary": "Merchants from Bari take the saint's relics from Myra, now under Turkish threat. Russians celebrate the day, while Greeks remember it as a theft.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1087,
+      "end": 1087
+    },
+    "sequence": 20872,
+    "era": "orthodoxy-late-byzantium",
+    "region": "italy",
+    "place": "Bari",
+    "locations": [
+      {
+        "place": "myra",
+        "certainty": "known"
+      },
+      {
+        "place": "bari",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "nikephoros-translation",
+        "ref": "Translation of Saint Nicholas"
+      }
+    ]
+  },
+  {
+    "id": "gelati-monastery",
+    "title": "David the Builder founds Gelati",
+    "summary": "The Georgian king David IV founds a monastery with an academy, meant to be \"another Athos and a second Jerusalem\".",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1106,
+      "end": 1106
+    },
+    "sequence": 21062,
+    "era": "orthodoxy-late-byzantium",
+    "region": "caucasus",
+    "place": "Kutaisi, Georgia",
+    "locations": [
+      {
+        "place": "gelati",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "life-of-david-georgia",
+        "ref": "Life of David, King of Kings"
+      }
+    ]
+  },
+  {
+    "id": "lalibela-churches",
+    "title": "Churches cut from the rock at Lalibela",
+    "summary": "Eleven churches are carved downwards into the rock of the Ethiopian highlands. Tradition says that King Lalibela built a new Jerusalem with the help of angels.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1181,
+      "end": 1221
+    },
+    "sequence": 21812,
+    "era": "orthodoxy-late-byzantium",
+    "region": "sub-saharan-africa",
+    "place": "Lalibela",
+    "locations": [
+      {
+        "place": "lalibela",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "gadla-lalibela",
+        "ref": "Acts of Lalibela"
+      }
+    ],
+    "note": "Archaeologists think that some of the rock was cut earlier."
+  },
+  {
+    "id": "hilandar-monastery",
+    "title": "Two Serbian princes rebuild Hilandar",
+    "summary": "The ruler Stefan Nemanja gives up his throne and joins his son Sava as a monk on Mount Athos. Their monastery becomes the school of the Serbian Church.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1198,
+      "end": 1198
+    },
+    "sequence": 21984,
+    "era": "orthodoxy-late-byzantium",
+    "region": "greece",
+    "place": "Mount Athos",
+    "locations": [
+      {
+        "place": "hilandar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "hilandar-charter",
+        "ref": "Charter of Alexios III (1198)"
+      }
+    ]
+  },
+  {
+    "id": "serbian-church-independent",
+    "title": "Sava wins a Serbian Church",
+    "summary": "The patriarch, in exile at Nicaea, makes Sava the first archbishop of a self-governing Serbian Church.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1219,
+      "end": 1219
+    },
+    "sequence": 22194,
+    "era": "orthodoxy-late-byzantium",
+    "region": "balkans",
+    "place": "Nicaea and Zica",
+    "locations": [
+      {
+        "place": "nicaea",
+        "certainty": "known"
+      },
+      {
+        "place": "zica",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "domentijan",
+        "ref": "Life of Saint Sava"
+      }
+    ]
+  },
+  {
+    "id": "mongols-sack-kyiv",
+    "title": "The Mongols destroy Kyiv",
+    "summary": "Batu Khan's army storms the city and its churches. The khans later free the clergy from tax, and the Church holds the Rus together.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1240,
+      "end": 1240
+    },
+    "sequence": 22403,
+    "era": "orthodoxy-late-byzantium",
+    "region": "eastern-europe",
+    "place": "Kyiv",
+    "locations": [
+      {
+        "place": "kyiv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "hypatian-chronicle",
+        "ref": "Year 6748 (1240)"
+      }
+    ]
+  },
+  {
+    "id": "alexander-nevsky",
+    "title": "Alexander Nevsky defeats the Teutonic Knights",
+    "summary": "The prince of Novgorod beats a crusading army on a frozen lake. He bows to the Mongols but refuses an alliance with the pope, and is made a saint.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1242,
+      "end": 1242
+    },
+    "sequence": 22422,
+    "era": "orthodoxy-late-byzantium",
+    "region": "eastern-europe",
+    "place": "Lake Peipus",
+    "locations": [
+      {
+        "place": "lake-peipus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "novgorod-first-chronicle",
+        "ref": "Year 6750 (1242)"
+      }
+    ]
+  },
+  {
+    "id": "constantinople-recovered",
+    "title": "The Greeks win back Constantinople",
+    "summary": "A small Byzantine force slips into the city and ends the Latin empire. The patriarch returns to Hagia Sophia after 57 years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1261,
+      "end": 1261
+    },
+    "sequence": 22612,
+    "era": "orthodoxy-late-byzantium",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "pachymeres",
+        "ref": "2.26–35"
+      }
+    ]
+  },
+  {
+    "id": "chora-mosaics",
+    "title": "The mosaics of the Chora church",
+    "summary": "The statesman Theodore Metochites fills a monastery church with mosaics and paintings, among them Christ pulling Adam and Eve from their graves.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1315,
+      "end": 1321
+    },
+    "sequence": 23152,
+    "era": "orthodoxy-late-byzantium",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "chora",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "chora-inscriptions",
+        "ref": "Donor mosaic of Theodore Metochites"
+      }
+    ]
+  },
+  {
+    "id": "moscow-becomes-church-centre",
+    "title": "The metropolitan settles in Moscow",
+    "summary": "Peter, metropolitan of Kyiv and all Rus, makes his home in Moscow, then a small town, and asks its prince to build a stone cathedral. Moscow's rise begins.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1325,
+      "end": 1325
+    },
+    "sequence": 23254,
+    "era": "orthodoxy-late-byzantium",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "moscow",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "life-of-metropolitan-peter",
+        "ref": "Life by Prokhor"
+      }
+    ]
+  },
+  {
+    "id": "trinity-lavra",
+    "title": "Sergius of Radonezh goes into the forest",
+    "summary": "Sergius builds a wooden chapel to the Trinity in the woods north of Moscow. His pupils found dozens of monasteries across the Russian north.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1337,
+      "end": 1345
+    },
+    "sequence": 23372,
+    "era": "orthodoxy-late-byzantium",
+    "region": "eastern-europe",
+    "place": "Sergiyev Posad",
+    "locations": [
+      {
+        "place": "trinity-lavra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "epiphanius-life-of-sergius",
+        "ref": "Life of Sergius"
+      }
+    ]
+  },
+  {
+    "id": "hesychast-councils",
+    "title": "Gregory Palamas defends the prayer of the heart",
+    "summary": "Monks on Athos repeat the Jesus Prayer and speak of seeing divine light. Councils accept the teaching of Gregory Palamas, that God's essence cannot be known but his energies can.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1341,
+      "end": 1351
+    },
+    "sequence": 23412,
+    "era": "orthodoxy-late-byzantium",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "hagia-sophia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "palamas-triads",
+        "ref": "Triads in Defence of the Holy Hesychasts"
+      },
+      {
+        "work": "councils",
+        "ref": "Constantinople 1341, 1347 and 1351, Synodal Tome"
+      }
+    ]
+  },
+  {
+    "id": "meteora-founded",
+    "title": "Monasteries on the pillars of rock",
+    "summary": "Athanasios, a monk from Athos, climbs a tall rock in Thessaly and founds the Great Meteoron. More than twenty monasteries follow, reached by ladders and nets.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1344,
+      "end": 1372
+    },
+    "sequence": 23442,
+    "era": "orthodoxy-late-byzantium",
+    "region": "greece",
+    "place": "Meteora, Thessaly",
+    "locations": [
+      {
+        "place": "meteora",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "life-of-athanasios-meteora",
+        "ref": "Life"
+      }
+    ]
+  },
+  {
+    "id": "serbian-patriarchate",
+    "title": "Serbia has a patriarch and an emperor",
+    "summary": "Stefan Dusan raises the Serbian archbishop to patriarch, who then crowns him emperor. Constantinople answers with excommunication, lifted in 1375.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1346,
+      "end": 1346
+    },
+    "sequence": 23462,
+    "era": "orthodoxy-late-byzantium",
+    "region": "balkans",
+    "place": "Skopje",
+    "locations": [
+      {
+        "place": "skopje",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "dusan-code",
+        "ref": "Preamble and chapters 1–38"
+      }
+    ]
+  },
+  {
+    "id": "stephen-of-perm",
+    "title": "Stephen of Perm preaches to the Komi",
+    "summary": "The missionary Stephen makes an alphabet for the Komi people and puts the liturgy into their language. He is their first bishop.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1379,
+      "end": 1396
+    },
+    "sequence": 23792,
+    "era": "orthodoxy-late-byzantium",
+    "region": "eastern-europe",
+    "place": "Ust-Vym, Komi lands",
+    "locations": [
+      {
+        "place": "ust-vym",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "epiphanius-life-of-stephen",
+        "ref": "Life of Stephen"
+      }
+    ]
+  },
+  {
+    "id": "rublev-trinity",
+    "title": "Andrei Rublev paints the Trinity",
+    "summary": "Rublev shows the Trinity as the three angels who visited Abraham. In 1551 a Moscow council makes his icon the model for others.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1411,
+      "end": 1427
+    },
+    "sequence": 24112,
+    "era": "orthodoxy-late-byzantium",
+    "region": "eastern-europe",
+    "place": "Sergiyev Posad",
+    "locations": [
+      {
+        "place": "trinity-lavra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "rublev-icon",
+        "ref": "Trinity icon"
+      }
+    ]
+  },
+  {
+    "id": "russian-church-independent",
+    "title": "Moscow chooses its own metropolitan",
+    "summary": "Russian bishops reject the union signed at Florence and elect Jonah without asking Constantinople.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1448,
+      "end": 1448
+    },
+    "sequence": 24482,
+    "era": "orthodoxy-late-byzantium",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "moscow",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "russian-chronicles",
+        "ref": "Nikon Chronicle, year 6957"
+      }
+    ]
+  },
+  {
+    "id": "debre-mitmaq",
+    "title": "Ethiopia keeps two Sabbaths",
+    "summary": "After a century of dispute, Emperor Zara Yaqob's council lets Christians rest on both Saturday and Sunday, as the followers of the monk Ewostatewos had asked.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1450,
+      "end": 1450
+    },
+    "sequence": 24502,
+    "era": "orthodoxy-late-byzantium",
+    "region": "sub-saharan-africa",
+    "place": "Debre Mitmaq, Shewa",
+    "locations": [
+      {
+        "place": "tegulet",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "zara-yaqob-works",
+        "ref": "Book of Light; Chronicle of Zara Yaqob"
+      }
+    ]
+  },
+  {
+    "id": "gennadios-patriarch",
+    "title": "The sultan appoints a patriarch",
+    "summary": "Mehmed II makes the monk Gennadios, an opponent of union with Rome, patriarch of Constantinople. The Church keeps its law and becomes the voice of Orthodox Christians in the empire.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1454,
+      "end": 1454
+    },
+    "sequence": 24543,
+    "era": "orthodoxy-ottoman",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "kritovoulos",
+        "ref": "2.2"
+      },
+      {
+        "work": "sphrantzes",
+        "ref": "Chronicle of Pseudo-Sphrantzes 3.11"
+      }
+    ]
+  },
+  {
+    "id": "possessors-dispute",
+    "title": "May monasteries own villages?",
+    "summary": "Nil Sorsky argues that monks should live in poverty by their own work. Joseph of Volokolamsk replies that rich monasteries can feed the poor and train bishops, and his side wins.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1503,
+      "end": 1503
+    },
+    "sequence": 25032,
+    "era": "orthodoxy-ottoman",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "moscow",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "nil-sorsky-rule",
+        "ref": "Rule; Tradition"
+      },
+      {
+        "work": "joseph-volotsky-rule",
+        "ref": "Monastic Rule"
+      }
+    ],
+    "note": "The debate at the council of 1503 is known from later writings, and some historians doubt the details."
+  },
+  {
+    "id": "third-rome",
+    "title": "\"Two Romes have fallen\"",
+    "summary": "The monk Filofei of Pskov writes that Rome and Constantinople have fallen, that Moscow is the third Rome, \"and a fourth there will not be\".",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1510,
+      "end": 1524
+    },
+    "sequence": 25102,
+    "era": "orthodoxy-ottoman",
+    "region": "eastern-europe",
+    "place": "Pskov",
+    "locations": [
+      {
+        "place": "pskov",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "filofei-letter",
+        "ref": "Letter to Misyur-Munekhin"
+      }
+    ]
+  },
+  {
+    "id": "saint-basils-cathedral",
+    "title": "Ivan the Terrible builds Saint Basil's",
+    "summary": "A cluster of nine churches on Red Square marks the capture of Kazan. It takes its popular name from Basil, a holy fool who dared to rebuke the tsar.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1555,
+      "end": 1561
+    },
+    "sequence": 25554,
+    "era": "orthodoxy-ottoman",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "saint-basils",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "russian-chronicles",
+        "ref": "Nikon Chronicle, year 7063"
+      }
+    ]
+  },
+  {
+    "id": "jeremias-and-the-lutherans",
+    "title": "The patriarch writes to the Lutherans",
+    "summary": "Lutheran professors at Tubingen send their Augsburg Confession to Constantinople in Greek. Patriarch Jeremias II answers point by point, then kindly asks them to write only about friendship.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1573,
+      "end": 1581
+    },
+    "sequence": 25732,
+    "era": "orthodoxy-ottoman",
+    "region": "asia-minor",
+    "place": "Constantinople and Tubingen",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      },
+      {
+        "place": "tubingen",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy",
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "acta-wirtembergensium",
+        "ref": "Letters of Jeremias II and the Tubingen theologians"
+      }
+    ]
+  },
+  {
+    "id": "ostrog-bible",
+    "title": "The Ostrog Bible",
+    "summary": "The printer Ivan Fyodorov produces the first complete printed Bible in Church Slavonic, for Prince Ostrozky.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1581,
+      "end": 1581
+    },
+    "sequence": 25812,
+    "era": "orthodoxy-ottoman",
+    "region": "eastern-europe",
+    "place": "Ostroh",
+    "locations": [
+      {
+        "place": "ostroh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "ostrog-bible-book",
+        "ref": "Preface and colophon"
+      }
+    ],
+    "note": "Copies carry two dates, 1580 and 1581."
+  },
+  {
+    "id": "moscow-patriarchate",
+    "title": "Moscow gets its own patriarch",
+    "summary": "Patriarch Jeremias II of Constantinople, visiting to raise money, is pressed into making Job the first patriarch of Moscow.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1589,
+      "end": 1589
+    },
+    "sequence": 25892,
+    "era": "orthodoxy-ottoman",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "moscow",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "moscow-patriarchate-charter",
+        "ref": "Charter of May 1589"
+      }
+    ]
+  },
+  {
+    "id": "union-of-brest",
+    "title": "The Union of Brest",
+    "summary": "Most Orthodox bishops in Poland-Lithuania accept the pope while keeping their own liturgy. Others refuse, and the split shapes Ukraine and Belarus to this day.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1596,
+      "end": 1596
+    },
+    "sequence": 25962,
+    "era": "orthodoxy-ottoman",
+    "region": "eastern-europe",
+    "place": "Brest",
+    "locations": [
+      {
+        "place": "brest-belarus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "union-of-brest-articles",
+        "ref": "Articles of 1595"
+      },
+      {
+        "work": "papal-documents",
+        "ref": "Clement VIII, Magnus Dominus (1595)"
+      }
+    ]
+  },
+  {
+    "id": "armenians-to-new-julfa",
+    "title": "The Armenians of Julfa are moved to Isfahan",
+    "summary": "Shah Abbas empties the Armenian town of Julfa and settles its merchants at his capital. They build richly painted churches and trade from Europe to India.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1604,
+      "end": 1606
+    },
+    "sequence": 26042,
+    "era": "orthodoxy-ottoman",
+    "region": "persia",
+    "place": "Isfahan",
+    "locations": [
+      {
+        "place": "isfahan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "arakel",
+        "ref": "Book of Histories 4–6"
+      }
+    ]
+  },
+  {
+    "id": "lucaris-confession",
+    "title": "A patriarch with Calvinist ideas",
+    "summary": "Under the name of Patriarch Cyril Lucaris, a confession of faith close to Calvin's is printed at Geneva. Envoys of Catholic and Protestant powers scheme over him, and the sultan has him strangled in 1638.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1629,
+      "end": 1638
+    },
+    "sequence": 26292,
+    "era": "orthodoxy-ottoman",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy",
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "lucaris-confession-text",
+        "ref": "Eastern Confession of the Christian Faith (1629)"
+      }
+    ],
+    "note": "Some Orthodox writers deny that he wrote it."
+  },
+  {
+    "id": "ethiopia-restores-orthodoxy",
+    "title": "Ethiopia returns to its old faith",
+    "summary": "Emperor Susenyos had joined the Catholic Church under Jesuit guidance, which led to revolts. He restores the old faith and steps down, and his son Fasilides sends the Jesuits away.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1632,
+      "end": 1632
+    },
+    "sequence": 26324,
+    "era": "orthodoxy-ottoman",
+    "region": "sub-saharan-africa",
+    "place": "Ethiopia",
+    "locations": [
+      {
+        "place": "gondar",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "orthodoxy",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "almeida-ethiopia",
+        "ref": "Historia de Ethiopia a alta"
+      },
+      {
+        "work": "susenyos-chronicle",
+        "ref": "Chronicle of Susenyos"
+      }
+    ]
+  },
+  {
+    "id": "mohyla-academy",
+    "title": "Petro Mohyla's school in Kyiv",
+    "summary": "The monk Petro Mohyla joins two schools into a college that teaches Latin as well as Slavonic, and later writes a widely used Orthodox catechism.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1632,
+      "end": 1632
+    },
+    "sequence": 26325,
+    "era": "orthodoxy-ottoman",
+    "region": "eastern-europe",
+    "place": "Kyiv",
+    "locations": [
+      {
+        "place": "kyiv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "mohyla-confession",
+        "ref": "Orthodox Confession (1640)"
+      }
+    ]
+  },
+  {
+    "id": "nikon-reforms",
+    "title": "Nikon's reforms split the Russian Church",
+    "summary": "Patriarch Nikon changes service books and customs to match the Greeks, such as crossing oneself with three fingers. Old Believers refuse, and are cursed by a council and persecuted.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1652,
+      "end": 1667
+    },
+    "sequence": 26524,
+    "era": "orthodoxy-ottoman",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "moscow",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "avvakum-life",
+        "ref": "Life"
+      },
+      {
+        "work": "moscow-council-1667",
+        "ref": "Acts"
+      }
+    ]
+  },
+  {
+    "id": "synod-of-jerusalem-1672",
+    "title": "The Synod of Jerusalem answers Calvinism",
+    "summary": "Patriarch Dositheus and other bishops reject the Calvinist confession printed under the name of Cyril Lucaris. Their statement is among the clearest accounts of Orthodox belief.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1672,
+      "end": 1672
+    },
+    "sequence": 26723,
+    "era": "orthodoxy-ottoman",
+    "region": "holy-land",
+    "place": "Bethlehem and Jerusalem",
+    "locations": [
+      {
+        "place": "bethlehem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "dositheus-confession",
+        "ref": "Decrees 1–18"
+      }
+    ]
+  },
+  {
+    "id": "avvakum-burned",
+    "title": "The Old Believer Avvakum is burned",
+    "summary": "After fourteen years in an Arctic pit prison, where he wrote the story of his life, the priest Avvakum is burned. Thousands of Old Believers flee to the forests and Siberia.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1682,
+      "end": 1682
+    },
+    "sequence": 26822,
+    "era": "orthodoxy-ottoman",
+    "region": "eastern-europe",
+    "place": "Pustozersk",
+    "locations": [
+      {
+        "place": "pustozersk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "avvakum-life",
+        "ref": "Life"
+      }
+    ]
+  },
+  {
+    "id": "holy-synod",
+    "title": "Peter the Great abolishes the patriarch",
+    "summary": "The tsar replaces the patriarch with a Holy Synod watched over by a lay official. The Russian Church is run almost as a department of state until 1917.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1721,
+      "end": 1721
+    },
+    "sequence": 27212,
+    "era": "orthodoxy-ottoman",
+    "region": "eastern-europe",
+    "place": "Saint Petersburg",
+    "locations": [
+      {
+        "place": "saint-petersburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "spiritual-regulation",
+        "ref": "Ecclesiastical Regulation (1721)"
+      }
+    ]
+  },
+  {
+    "id": "antioch-divides",
+    "title": "The Church of Antioch divides",
+    "summary": "Two rival patriarchs are elected. One group joins Rome and becomes the Melkite Greek Catholic Church, and the other stays Orthodox.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1724,
+      "end": 1724
+    },
+    "sequence": 27242,
+    "era": "orthodoxy-ottoman",
+    "region": "syria",
+    "place": "Damascus",
+    "locations": [
+      {
+        "place": "damascus",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "melkite-histories",
+        "ref": "Election of 1724"
+      }
+    ]
+  },
+  {
+    "id": "kosmas-of-aetolia",
+    "title": "Kosmas of Aetolia preaches in the villages",
+    "summary": "The monk Kosmas walks through Greece and Albania, preaches under the open sky and founds more than a hundred schools. Ottoman officials hang him.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1760,
+      "end": 1779
+    },
+    "sequence": 27602,
+    "era": "orthodoxy-ottoman",
+    "region": "balkans",
+    "place": "Greece and Albania",
+    "locations": [
+      {
+        "place": "kolkondas",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "kosmas-teachings",
+        "ref": "Teachings; Prophecies"
+      }
+    ]
+  },
+  {
+    "id": "philokalia",
+    "title": "The Philokalia is printed",
+    "summary": "Nikodemos of Mount Athos and Makarios of Corinth publish old texts on prayer of the heart. Paisius Velichkovsky's Slavonic version of 1793 spreads them to Russia.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1782,
+      "end": 1782
+    },
+    "sequence": 27822,
+    "era": "orthodoxy-ottoman",
+    "region": "italy",
+    "place": "Venice",
+    "locations": [
+      {
+        "place": "venice",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "philokalia-book",
+        "ref": "Title page and preface"
+      }
+    ]
+  },
+  {
+    "id": "orthodox-in-alaska",
+    "title": "Monks land in Alaska",
+    "summary": "Monks from Valaam bring Orthodoxy to Russian America. Herman, the last of them, lives on Spruce Island and defends the Alutiiq people against the trading company.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1794,
+      "end": 1794
+    },
+    "sequence": 27942,
+    "era": "orthodoxy-nations",
+    "region": "americas",
+    "place": "Kodiak Island",
+    "locations": [
+      {
+        "place": "kodiak",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "valaam-mission-letters",
+        "ref": "Letters of Archimandrite Ioasaph and Herman"
+      }
+    ]
+  },
+  {
+    "id": "patriarch-gregory-hanged",
+    "title": "The patriarch is hanged at Easter",
+    "summary": "When Greeks rise against the sultan, Patriarch Gregory V is hanged from the gate of his own residence, although he had condemned the revolt. The gate has stayed shut ever since.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1821,
+      "end": 1821
+    },
+    "sequence": 28212,
+    "era": "orthodoxy-nations",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "fener",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "walsh-residence",
+        "ref": "Volume 1"
+      }
+    ]
+  },
+  {
+    "id": "seraphim-of-sarov",
+    "title": "Seraphim of Sarov opens his door",
+    "summary": "After years alone in the forest and in his cell, the monk Seraphim receives thousands of visitors. He greets each one with \"My joy, Christ is risen!\"",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1825,
+      "end": 1833
+    },
+    "sequence": 28253,
+    "era": "orthodoxy-nations",
+    "region": "eastern-europe",
+    "place": "Sarov",
+    "locations": [
+      {
+        "place": "sarov",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "motovilov-conversation",
+        "ref": "On the Aim of the Christian Life"
+      }
+    ]
+  },
+  {
+    "id": "optina-elders",
+    "title": "The elders of Optina",
+    "summary": "Peasants and writers, Gogol, Dostoevsky and Tolstoy among them, come to the monastery of Optina for advice. The elder Ambrose helps to inspire Father Zosima in The Brothers Karamazov.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1829,
+      "end": 1891
+    },
+    "sequence": 28293,
+    "era": "orthodoxy-nations",
+    "region": "eastern-europe",
+    "place": "Optina, near Kozelsk",
+    "locations": [
+      {
+        "place": "optina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "optina-letters",
+        "ref": "Letters of Macarius and Ambrose"
+      }
+    ]
+  },
+  {
+    "id": "church-of-greece",
+    "title": "Greece declares its Church independent",
+    "summary": "The new Greek kingdom cuts its Church loose from a patriarch who lives under the sultan. Constantinople accepts this in 1850. Other new Balkan states do the same.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1833,
+      "end": 1850
+    },
+    "sequence": 28333,
+    "era": "orthodoxy-nations",
+    "region": "greece",
+    "place": "Nafplio and Athens",
+    "locations": [
+      {
+        "place": "nafplio",
+        "certainty": "known"
+      },
+      {
+        "place": "athens",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "greek-church-tomos",
+        "ref": "Tomos of 1850"
+      }
+    ]
+  },
+  {
+    "id": "eastern-patriarchs-1848",
+    "title": "The eastern patriarchs answer Pius IX",
+    "summary": "Invited to join Rome, four patriarchs reply that the added words \"and the Son\" and papal power are errors. They write that the whole people, not the clergy alone, guards the faith.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1848,
+      "end": 1848
+    },
+    "sequence": 28482,
+    "era": "orthodoxy-nations",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "fener",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "encyclical-1848",
+        "ref": "Sections 5 and 17"
+      }
+    ]
+  },
+  {
+    "id": "quarrel-over-the-holy-places",
+    "title": "The quarrel over the Holy Places",
+    "summary": "France backs Catholic claims and Russia backs Orthodox ones to the churches of Jerusalem and Bethlehem. The sultan freezes things as they are, a rule still in force. The quarrel helps to start the Crimean War.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1852,
+      "end": 1853
+    },
+    "sequence": 28522,
+    "era": "orthodoxy-nations",
+    "region": "holy-land",
+    "place": "Jerusalem and Bethlehem",
+    "locations": [
+      {
+        "place": "golgotha",
+        "certainty": "known"
+      },
+      {
+        "place": "bethlehem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "status-quo-firman",
+        "ref": "Firman of 1852"
+      }
+    ]
+  },
+  {
+    "id": "nicholas-of-japan",
+    "title": "Nicholas builds a Japanese church",
+    "summary": "The Russian priest Nicholas Kasatkin comes to Hakodate, learns Japanese and baptises a samurai who had meant to kill him. He leaves behind some 33,000 believers and a cathedral in Tokyo.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1861,
+      "end": 1912
+    },
+    "sequence": 28613,
+    "era": "orthodoxy-nations",
+    "region": "japan",
+    "place": "Hakodate and Tokyo",
+    "locations": [
+      {
+        "place": "hakodate",
+        "certainty": "known"
+      },
+      {
+        "place": "edo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy",
+      "japan"
+    ],
+    "sources": [
+      {
+        "work": "nicholas-of-japan-diaries",
+        "ref": "Diaries"
+      }
+    ]
+  },
+  {
+    "id": "bulgarian-exarchate",
+    "title": "A national church is condemned",
+    "summary": "The sultan grants Bulgarians a church of their own. A council in Constantinople condemns the idea of dividing the Church by nation. The break lasts until 1945.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1870,
+      "end": 1872
+    },
+    "sequence": 28703,
+    "era": "orthodoxy-nations",
+    "region": "balkans",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "fener",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "bulgarian-exarchate-firman",
+        "ref": "Firman of 1870"
+      },
+      {
+        "work": "councils",
+        "ref": "Constantinople 1872, on ethno-phyletism"
+      }
+    ]
+  },
+  {
+    "id": "way-of-a-pilgrim",
+    "title": "The Way of a Pilgrim",
+    "summary": "A book printed at Kazan tells of a wanderer who learns to repeat the Jesus Prayer without ceasing. Translations carry the prayer around the world.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1884,
+      "end": 1884
+    },
+    "sequence": 28842,
+    "era": "orthodoxy-nations",
+    "region": "eastern-europe",
+    "place": "Kazan",
+    "locations": [
+      {
+        "place": "kazan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "way-of-a-pilgrim-book",
+        "ref": "First tale"
+      }
+    ]
+  },
+  {
+    "id": "armenian-genocide",
+    "title": "The Armenian genocide",
+    "summary": "The Ottoman government deports and kills the Armenians of the empire. Between about 600,000 and 1.5 million die, and Assyrian and Greek Christians are massacred too. The Armenian Church made the victims saints in 2015.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1915,
+      "end": 1923
+    },
+    "sequence": 29152,
+    "era": "orthodoxy-modern",
+    "region": "asia-minor",
+    "place": "Ottoman Empire",
+    "locations": [
+      {
+        "place": "byzantium",
+        "certainty": "known"
+      },
+      {
+        "place": "deir-ez-zor",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "morgenthau-story",
+        "ref": "Chapters 23–27"
+      },
+      {
+        "work": "bryce-toynbee",
+        "ref": "The Treatment of Armenians in the Ottoman Empire"
+      }
+    ],
+    "note": "Turkey accepts that many died but rejects the word genocide, which most historians use."
+  },
+  {
+    "id": "moscow-council-1917",
+    "title": "Russia has a patriarch again",
+    "summary": "A great council of bishops, clergy and lay people meets as revolution breaks out. After 200 years it restores the patriarchate, and the lot falls on Tikhon.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1917,
+      "end": 1918
+    },
+    "sequence": 29174,
+    "era": "orthodoxy-modern",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "moscow",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "moscow-council-1917-acts",
+        "ref": "Acts"
+      }
+    ]
+  },
+  {
+    "id": "soviet-persecution",
+    "title": "The Soviet attack on the Church",
+    "summary": "The state seizes church property, closes nearly all monasteries and most churches, and shoots or imprisons tens of thousands of clergy and believers. About a thousand of those shot at Butovo died for the Church.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1918,
+      "end": 1941
+    },
+    "sequence": 29183,
+    "era": "orthodoxy-modern",
+    "region": "eastern-europe",
+    "place": "Soviet Union",
+    "locations": [
+      {
+        "place": "butovo",
+        "certainty": "known"
+      },
+      {
+        "place": "solovetsky",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "soviet-decree-1918",
+        "ref": "Decree on the separation of Church and state"
+      },
+      {
+        "work": "butovo-records",
+        "ref": "Execution lists 1937–1938"
+      }
+    ]
+  },
+  {
+    "id": "greek-turkish-exchange",
+    "title": "The Christians of Asia Minor leave",
+    "summary": "Greece and Turkey agree to exchange over a million Orthodox Christians for several hundred thousand Muslims. Orthodox life ends in most of the lands where Paul and Basil had preached.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1923,
+      "end": 1923
+    },
+    "sequence": 29233,
+    "era": "orthodoxy-modern",
+    "region": "asia-minor",
+    "place": "Asia Minor and Greece",
+    "locations": [
+      {
+        "place": "smyrna",
+        "certainty": "known"
+      },
+      {
+        "place": "caesarea-cappadocia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "treaty-texts",
+        "ref": "Convention on the Exchange of Greek and Turkish Populations (1923)"
+      }
+    ]
+  },
+  {
+    "id": "new-calendar",
+    "title": "Two calendars in one Church",
+    "summary": "A meeting in Constantinople adopts a corrected calendar. Some churches now keep Christmas on 25 December, others 13 days later, but nearly all share one date for Easter. Old Calendarists break away in protest.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1923,
+      "end": 1924
+    },
+    "sequence": 29234,
+    "era": "orthodoxy-modern",
+    "region": "asia-minor",
+    "place": "Constantinople",
+    "locations": [
+      {
+        "place": "fener",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "councils",
+        "ref": "Constantinople 1923, on the calendar"
+      }
+    ]
+  },
+  {
+    "id": "saint-sergius-paris",
+    "title": "Russian exiles open a school in Paris",
+    "summary": "Refugees from the Revolution found the Saint Sergius Institute. Thinkers such as Sergei Bulgakov, Georges Florovsky and Vladimir Lossky make Orthodoxy known in the West.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1925,
+      "end": 1925
+    },
+    "sequence": 29252,
+    "era": "orthodoxy-modern",
+    "region": "western-europe",
+    "place": "Paris",
+    "locations": [
+      {
+        "place": "saint-serge-paris",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "saint-serge-records",
+        "ref": "Foundation, 1925"
+      }
+    ],
+    "note": "Lossky worked in Paris but was a critic of the school."
+  },
+  {
+    "id": "christ-the-saviour-destroyed",
+    "title": "Stalin blows up a cathedral",
+    "summary": "The Cathedral of Christ the Saviour is dynamited for a Palace of Soviets that is never built. A swimming pool takes its place. The cathedral is rebuilt and consecrated in 2000.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1931,
+      "end": 1931
+    },
+    "sequence": 29312,
+    "era": "orthodoxy-modern",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "christ-the-saviour",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "soviet-press",
+        "ref": "Newsreel and reports, December 1931"
+      }
+    ]
+  },
+  {
+    "id": "stalin-and-the-church",
+    "title": "Stalin lets the Church return",
+    "summary": "In the middle of the war Stalin calls three bishops to the Kremlin at night and allows them to elect a patriarch, Sergius. Churches reopen, under close state control.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1943,
+      "end": 1943
+    },
+    "sequence": 29433,
+    "era": "orthodoxy-modern",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "moscow",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "karpov-memorandum",
+        "ref": "Meeting of 4 September 1943"
+      }
+    ]
+  },
+  {
+    "id": "maria-skobtsova",
+    "title": "Mother Maria dies at Ravensbruck",
+    "summary": "Maria Skobtsova, a nun who ran a house for the poor in Paris and helped to hide Jews, is killed in a Nazi camp. She is made a saint in 2004.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1945,
+      "end": 1945
+    },
+    "sequence": 29455,
+    "era": "orthodoxy-modern",
+    "region": "western-europe",
+    "place": "Ravensbruck",
+    "locations": [
+      {
+        "place": "ravensbruck",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "skobtsova-writings",
+        "ref": "Essential Writings; survivors' testimony"
+      }
+    ]
+  },
+  {
+    "id": "orthodox-in-uganda",
+    "title": "African Orthodox join Alexandria",
+    "summary": "Ugandans led by Reuben Spartas, who had sought a church free of colonial rule, are received by the Patriarchate of Alexandria. Similar churches grow in Kenya.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1946,
+      "end": 1946
+    },
+    "sequence": 29463,
+    "era": "orthodoxy-modern",
+    "region": "sub-saharan-africa",
+    "place": "Uganda",
+    "locations": [
+      {
+        "place": "kampala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "alexandria-patriarchate-records",
+        "ref": "Recognition, 1946"
+      }
+    ]
+  },
+  {
+    "id": "ethiopian-patriarch",
+    "title": "The Ethiopian Church has its own patriarch",
+    "summary": "For some 1,600 years Ethiopia's bishops had come from Egypt. The Coptic pope now crowns Basilios as the first patriarch of Ethiopia.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1959,
+      "end": 1959
+    },
+    "sequence": 29593,
+    "era": "orthodoxy-modern",
+    "region": "sub-saharan-africa",
+    "place": "Addis Ababa",
+    "locations": [
+      {
+        "place": "addis-ababa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "coptic-ethiopian-agreement",
+        "ref": "Agreement of 1959"
+      }
+    ]
+  },
+  {
+    "id": "orthodox-join-wcc",
+    "title": "The Russian Church joins the world council",
+    "summary": "At New Delhi the churches of Russia, Romania, Bulgaria and Poland join the World Council of Churches, where Constantinople, Greece and Cyprus already work with Protestants.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1961,
+      "end": 1961
+    },
+    "sequence": 29613,
+    "era": "orthodoxy-modern",
+    "region": "india",
+    "place": "New Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy",
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "wcc-records",
+        "ref": "New Delhi Assembly, 1961"
+      }
+    ]
+  },
+  {
+    "id": "orthodox-church-in-america",
+    "title": "An Orthodox Church in America",
+    "summary": "Moscow grants independence to its old mission in America. Constantinople does not recognise the step, and most American Orthodox still belong to churches based overseas.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1970,
+      "end": 1970
+    },
+    "sequence": 29702,
+    "era": "orthodoxy-modern",
+    "region": "americas",
+    "place": "New York",
+    "locations": [
+      {
+        "place": "syosset",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "oca-tomos",
+        "ref": "Tomos of autocephaly (1970)"
+      }
+    ]
+  },
+  {
+    "id": "shenouda-coptic-revival",
+    "title": "Shenouda III and the Coptic revival",
+    "summary": "Pope Shenouda leads a renewal of monasteries and Sunday schools and founds churches around the world. President Sadat banishes him to a desert monastery from 1981 to 1985.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1971,
+      "end": 2012
+    },
+    "sequence": 29712,
+    "era": "orthodoxy-modern",
+    "region": "egypt",
+    "place": "Cairo and Wadi Natrun",
+    "locations": [
+      {
+        "place": "cairo",
+        "certainty": "known"
+      },
+      {
+        "place": "wadi-natrun",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "shenouda-writings",
+        "ref": "Sermons and books"
+      }
+    ]
+  },
+  {
+    "id": "millennium-of-rus",
+    "title": "A thousand years of Christianity in Rus",
+    "summary": "With Gorbachev's approval the Church celebrates in public. In the years that follow, thousands of churches and hundreds of monasteries reopen across the Soviet Union.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1988,
+      "end": 1988
+    },
+    "sequence": 29883,
+    "era": "orthodoxy-modern",
+    "region": "eastern-europe",
+    "place": "Moscow and Kyiv",
+    "locations": [
+      {
+        "place": "moscow",
+        "certainty": "known"
+      },
+      {
+        "place": "kyiv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "soviet-press",
+        "ref": "Reports, June 1988"
+      }
+    ]
+  },
+  {
+    "id": "chalcedon-dialogue",
+    "title": "Two Orthodox families agree about Christ",
+    "summary": "Theologians of the Eastern and Oriental Orthodox churches find that they share the same faith about Christ in different words, after 1,500 years. Full communion has not followed.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1989,
+      "end": 1990
+    },
+    "sequence": 29894,
+    "era": "orthodoxy-modern",
+    "region": "western-europe",
+    "place": "Anba Bishoy, Egypt, and Chambesy, Switzerland",
+    "locations": [
+      {
+        "place": "wadi-natrun",
+        "certainty": "known"
+      },
+      {
+        "place": "chambesy",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "orthodox-joint-commission",
+        "ref": "Agreed Statements of 1989 and 1990"
+      }
+    ]
+  },
+  {
+    "id": "albanian-church-revived",
+    "title": "A church returns from nothing in Albania",
+    "summary": "After 23 years in which all religion was banned, the Greek scholar Anastasios finds only a few old priests alive. He rebuilds the Orthodox Church of Albania.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1991,
+      "end": 1992
+    },
+    "sequence": 29912,
+    "era": "orthodoxy-modern",
+    "region": "balkans",
+    "place": "Tirana",
+    "locations": [
+      {
+        "place": "tirana",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "albanian-church-records",
+        "ref": "Election of Anastasios, 1992"
+      }
+    ]
+  },
+  {
+    "id": "russian-church-reunited",
+    "title": "Russians at home and abroad reunite",
+    "summary": "The Russian Church Outside Russia, formed by exiles who refused loyalty to the Soviet state, restores communion with Moscow after some eighty years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2007,
+      "end": 2007
+    },
+    "sequence": 30073,
+    "era": "orthodoxy-modern",
+    "region": "eastern-europe",
+    "place": "Moscow",
+    "locations": [
+      {
+        "place": "christ-the-saviour",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "act-of-canonical-communion",
+        "ref": "17 May 2007"
+      }
+    ]
+  },
+  {
+    "id": "coptic-martyrs-libya",
+    "title": "Twenty-one martyrs on a beach in Libya",
+    "summary": "Islamic State beheads twenty Coptic workers from Egypt and a Ghanaian who would not leave them. The Coptic Church declares them martyrs, and the Catholic Church adds them to its own list in 2023.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2015,
+      "end": 2015
+    },
+    "sequence": 30154,
+    "era": "orthodoxy-modern",
+    "region": "north-africa",
+    "place": "Sirte, Libya",
+    "locations": [
+      {
+        "place": "sirte",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "world-press",
+        "ref": "Reports, February 2015"
+      }
+    ]
+  },
+  {
+    "id": "council-of-crete",
+    "title": "The Holy and Great Council in Crete",
+    "summary": "Ten Orthodox churches meet in a council planned for over fifty years. Russia, Bulgaria, Georgia and Antioch stay away.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2016,
+      "end": 2016
+    },
+    "sequence": 30164,
+    "era": "orthodoxy-modern",
+    "region": "greece",
+    "place": "Kolymbari, Crete",
+    "locations": [
+      {
+        "place": "kolymbari",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "crete-council-documents",
+        "ref": "Encyclical and Message"
+      }
+    ]
+  },
+  {
+    "id": "ukraine-autocephaly",
+    "title": "Ukraine's Church and a new break",
+    "summary": "Patriarch Bartholomew recognises a self-governing Orthodox Church of Ukraine. Moscow, which claims Ukraine as its own, ends communion with Constantinople.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2018,
+      "end": 2019
+    },
+    "sequence": 30183,
+    "era": "orthodoxy-modern",
+    "region": "eastern-europe",
+    "place": "Kyiv and Istanbul",
+    "locations": [
+      {
+        "place": "saint-sophia-kyiv",
+        "certainty": "known"
+      },
+      {
+        "place": "fener",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "ukraine-tomos",
+        "ref": "Tomos of 5 January 2019"
+      }
+    ]
+  },
+  {
+    "id": "orthodox-and-the-ukraine-war",
+    "title": "War between Orthodox nations",
+    "summary": "Russia invades Ukraine, and Patriarch Kirill of Moscow blesses the war. The Ukrainian church that had stayed under Moscow declares itself independent, and hundreds of Orthodox clergy condemn the invasion.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2022,
+      "end": 2022
+    },
+    "sequence": 30223,
+    "era": "orthodoxy-modern",
+    "region": "eastern-europe",
+    "place": "Moscow and Kyiv",
+    "locations": [
+      {
+        "place": "moscow",
+        "certainty": "known"
+      },
+      {
+        "place": "kyiv",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "world-press",
+        "ref": "Reports, 2022"
+      },
+      {
+        "work": "uoc-council-2022",
+        "ref": "Resolutions of 27 May 2022"
+      }
+    ]
+  }
+]

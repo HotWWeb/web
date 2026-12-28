@@ -1,0 +1,2261 @@
+[
+  {
+    "id": "hus-to-constance",
+    "title": "Hus goes to the council",
+    "summary": "Hus trusts the emperor's promise of safety and sets out to defend himself.",
+    "people": [
+      "jan-hus"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1412,
+      "end": 1415
+    },
+    "sequence": 32010,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "council-of-constance",
+    "stops": [
+      {
+        "place": "bethlehem-chapel",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1412,
+          "end": 1412
+        },
+        "summary": "He is banned from preaching and leaves the city to spare it.",
+        "sources": [
+          {
+            "work": "hus-on-the-church",
+            "ref": "On the Church"
+          }
+        ]
+      },
+      {
+        "place": "kozi-hradek",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1413,
+          "end": 1414
+        },
+        "summary": "He preaches in fields and barns and writes in Czech.",
+        "sources": [
+          {
+            "work": "hus-letters",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "nuremberg",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1414,
+          "end": 1414
+        },
+        "summary": "Crowds greet him kindly on the way.",
+        "sources": [
+          {
+            "work": "hus-letters",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "constance",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1414,
+          "end": 1415
+        },
+        "summary": "He is jailed, refuses to take back what he had not taught, and is burned.",
+        "event": "council-of-constance",
+        "sources": [
+          {
+            "work": "peter-of-mladonovice",
+            "ref": "Account of the trial and death of Jan Hus"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "luther-to-worms",
+    "title": "To Worms and into hiding",
+    "summary": "A vow in a thunderstorm makes Luther a monk. Seventeen years later he is an outlaw.",
+    "people": [
+      "martin-luther"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1505,
+      "end": 1522
+    },
+    "sequence": 32020,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "diet-of-worms",
+    "stops": [
+      {
+        "place": "erfurt",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1505,
+          "end": 1511
+        },
+        "summary": "He enters the monastery and agonises over his sins.",
+        "sources": [
+          {
+            "work": "luther-table-talk",
+            "ref": "Nos. 4707 and 5375"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1510,
+          "end": 1511
+        },
+        "summary": "He visits as a pilgrim and is later scornful of what he saw.",
+        "sources": [
+          {
+            "work": "luther-table-talk",
+            "ref": "No. 3478"
+          }
+        ]
+      },
+      {
+        "place": "wittenberg",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1512,
+          "end": 1521
+        },
+        "summary": "He teaches the Bible and writes the Ninety-five Theses.",
+        "event": "ninety-five-theses",
+        "sources": [
+          {
+            "work": "luther-theses",
+            "ref": "1–95"
+          }
+        ]
+      },
+      {
+        "place": "worms",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1521,
+          "end": 1521
+        },
+        "summary": "He refuses to take back his books.",
+        "event": "diet-of-worms",
+        "sources": [
+          {
+            "work": "luther-at-worms",
+            "ref": "Speech of 18 April 1521"
+          }
+        ]
+      },
+      {
+        "place": "wartburg",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1521,
+          "end": 1522
+        },
+        "summary": "His prince stages a kidnapping to hide him. He grows a beard and translates the New Testament.",
+        "event": "luther-bible",
+        "sources": [
+          {
+            "work": "luther-letters",
+            "ref": "Letters from the Wartburg"
+          }
+        ]
+      },
+      {
+        "place": "wittenberg",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1522,
+          "end": 1522
+        },
+        "summary": "He returns to calm the riots of his own followers.",
+        "sources": [
+          {
+            "work": "luther-letters",
+            "ref": "Letter to Elector Frederick, 5 March 1522"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "katharina-leaves-the-convent",
+    "title": "Out of the convent",
+    "summary": "With Luther's help, twelve nuns escape in a merchant's wagon at Easter.",
+    "people": [
+      "katharina-von-bora"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1523,
+      "end": 1552
+    },
+    "sequence": 32030,
+    "traditions": [
+      "protestantism"
+    ],
+    "stops": [
+      {
+        "place": "nimbschen",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1523,
+          "end": 1523
+        },
+        "summary": "Hidden among herring barrels, by later accounts, the nuns get away at night.",
+        "sources": [
+          {
+            "work": "luther-letters",
+            "ref": "Letter to Leonhard Koppe, April 1523"
+          }
+        ]
+      },
+      {
+        "place": "wittenberg",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1523,
+          "end": 1552
+        },
+        "summary": "She marries Luther in 1525, farms, brews beer and brings up six children.",
+        "sources": [
+          {
+            "work": "luther-letters",
+            "ref": "Letters to Katharina"
+          }
+        ]
+      },
+      {
+        "place": "torgau",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1552,
+          "end": 1552
+        },
+        "summary": "Fleeing the plague, she is hurt in a wagon accident and dies here.",
+        "sources": [
+          {
+            "work": "katharina-epitaph",
+            "ref": "Funeral notice by Melanchthon"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tyndale-in-exile",
+    "title": "A translator on the run",
+    "summary": "Refused help in London, Tyndale translates abroad with agents on his trail.",
+    "people": [
+      "william-tyndale"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1523,
+      "end": 1536
+    },
+    "sequence": 32040,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "tyndale-new-testament",
+    "stops": [
+      {
+        "place": "london",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1523,
+          "end": 1524
+        },
+        "summary": "He learns that there is \"no place to do it in all England\".",
+        "sources": [
+          {
+            "work": "tyndale-pentateuch",
+            "ref": "Preface to the Pentateuch"
+          }
+        ]
+      },
+      {
+        "place": "cologne",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1525,
+          "end": 1525
+        },
+        "summary": "The printing is betrayed, and he escapes up the Rhine with the sheets.",
+        "sources": [
+          {
+            "work": "foxe",
+            "ref": "Book 8"
+          }
+        ]
+      },
+      {
+        "place": "worms",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1526,
+          "end": 1526
+        },
+        "summary": "The first complete New Testament in English from Greek is printed.",
+        "event": "tyndale-new-testament",
+        "sources": [
+          {
+            "work": "tyndale-new-testament-text",
+            "ref": "1526 edition"
+          }
+        ]
+      },
+      {
+        "place": "antwerp",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1528,
+          "end": 1535
+        },
+        "summary": "He translates from Hebrew too, until a false friend hands him over.",
+        "sources": [
+          {
+            "work": "tyndale-pentateuch",
+            "ref": "Preface to the Pentateuch"
+          }
+        ]
+      },
+      {
+        "place": "vilvoorde",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1535,
+          "end": 1536
+        },
+        "summary": "He is held in the castle, then strangled and burned.",
+        "sources": [
+          {
+            "work": "foxe",
+            "ref": "Book 8"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "calvin-to-geneva",
+    "title": "A refugee stops for the night",
+    "summary": "Calvin means to spend one night in Geneva and is told that God will curse him if he leaves.",
+    "people": [
+      "john-calvin"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1533,
+      "end": 1564
+    },
+    "sequence": 32050,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "calvin-in-geneva",
+    "stops": [
+      {
+        "place": "paris",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1533,
+          "end": 1533
+        },
+        "summary": "He flees after a friend's daring speech.",
+        "sources": [
+          {
+            "work": "calvin-psalms",
+            "ref": "Preface"
+          }
+        ]
+      },
+      {
+        "place": "basel",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1535,
+          "end": 1536
+        },
+        "summary": "He publishes the Institutes.",
+        "event": "calvin-institutes",
+        "sources": [
+          {
+            "work": "calvin-institutes-text",
+            "ref": "1536 edition"
+          }
+        ]
+      },
+      {
+        "place": "geneva",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1536,
+          "end": 1538
+        },
+        "summary": "Guillaume Farel makes him stay. The city throws both of them out.",
+        "sources": [
+          {
+            "work": "calvin-psalms",
+            "ref": "Preface"
+          }
+        ]
+      },
+      {
+        "place": "strasbourg",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1538,
+          "end": 1541
+        },
+        "summary": "He serves French refugees and marries Idelette de Bure.",
+        "sources": [
+          {
+            "work": "calvin-letters",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "geneva",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1541,
+          "end": 1564
+        },
+        "summary": "He is asked back and stays until he dies.",
+        "event": "calvin-in-geneva",
+        "sources": [
+          {
+            "work": "geneva-ordinances",
+            "ref": "Ecclesiastical Ordinances (1541)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "knox-galley-to-edinburgh",
+    "title": "From a galley to a pulpit",
+    "summary": "Knox goes from bodyguard to galley slave to the most feared voice in Scotland.",
+    "people": [
+      "john-knox"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1547,
+      "end": 1572
+    },
+    "sequence": 32060,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "scottish-reformation",
+    "stops": [
+      {
+        "place": "st-andrews",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1547,
+          "end": 1547
+        },
+        "summary": "He is called to preach in the besieged castle, and the French capture him.",
+        "sources": [
+          {
+            "work": "knox-history",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "rouen",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1547,
+          "end": 1549
+        },
+        "summary": "He rows in the French galleys for nineteen months.",
+        "sources": [
+          {
+            "work": "knox-history",
+            "ref": "Book 1"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1549,
+          "end": 1554
+        },
+        "summary": "He preaches at the court of Edward VI.",
+        "sources": [
+          {
+            "work": "knox-letters",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "geneva",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1554,
+          "end": 1559
+        },
+        "summary": "He calls Calvin's city \"the most perfect school of Christ\".",
+        "sources": [
+          {
+            "work": "knox-letters",
+            "ref": "Letter to Anne Locke, 1556"
+          }
+        ]
+      },
+      {
+        "place": "edinburgh",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1559,
+          "end": 1572
+        },
+        "summary": "He preaches at St Giles and argues with Mary, Queen of Scots.",
+        "event": "scottish-reformation",
+        "sources": [
+          {
+            "work": "knox-history",
+            "ref": "Books 2–4"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bradford-to-plymouth",
+    "title": "The Pilgrims' long way round",
+    "summary": "A farm boy who joined a forbidden congregation follows it to Holland and then across the ocean.",
+    "people": [
+      "william-bradford"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1608,
+      "end": 1621
+    },
+    "sequence": 32070,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "mayflower",
+    "stops": [
+      {
+        "place": "scrooby",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1608,
+          "end": 1608
+        },
+        "summary": "The congregation meets in secret and decides to leave England.",
+        "sources": [
+          {
+            "work": "bradford",
+            "ref": "Chapters 1–2"
+          }
+        ]
+      },
+      {
+        "place": "amsterdam",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1608,
+          "end": 1609
+        },
+        "summary": "They reach the Netherlands after being betrayed and robbed.",
+        "sources": [
+          {
+            "work": "bradford",
+            "ref": "Chapter 3"
+          }
+        ]
+      },
+      {
+        "place": "leiden",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1609,
+          "end": 1620
+        },
+        "summary": "They work in the cloth trade for eleven years.",
+        "sources": [
+          {
+            "work": "bradford",
+            "ref": "Chapters 3–7"
+          }
+        ]
+      },
+      {
+        "place": "plymouth-devon",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1620,
+          "end": 1620
+        },
+        "summary": "A leaking second ship is left behind.",
+        "sources": [
+          {
+            "work": "bradford",
+            "ref": "Chapter 8"
+          }
+        ]
+      },
+      {
+        "place": "plymouth-massachusetts",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1620,
+          "end": 1621
+        },
+        "summary": "Bradford's wife drowns soon after they arrive. He is governor within months.",
+        "event": "mayflower",
+        "sources": [
+          {
+            "work": "bradford",
+            "ref": "Chapters 9–12"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fox-to-america",
+    "title": "\"Walk cheerfully over the world\"",
+    "summary": "Fox walks through England, sleeps under hedges, and later crosses the Atlantic.",
+    "people": [
+      "george-fox"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1647,
+      "end": 1673
+    },
+    "sequence": 32080,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "quakers-begin",
+    "stops": [
+      {
+        "place": "pendle-hill",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1652,
+          "end": 1652
+        },
+        "summary": "From the top he sees \"a great people to be gathered\".",
+        "sources": [
+          {
+            "work": "fox-journal",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "firbank-fell",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1652,
+          "end": 1652
+        },
+        "summary": "He speaks for three hours to about a thousand Seekers.",
+        "event": "quakers-begin",
+        "sources": [
+          {
+            "work": "fox-journal",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "swarthmoor-hall",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1652,
+          "end": 1652
+        },
+        "summary": "Margaret Fell is convinced, and her house becomes the centre of the movement.",
+        "sources": [
+          {
+            "work": "fox-journal",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "lancaster",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1664,
+          "end": 1665
+        },
+        "summary": "He is imprisoned for refusing to swear an oath.",
+        "sources": [
+          {
+            "work": "fox-journal",
+            "ref": "Chapter 13"
+          }
+        ]
+      },
+      {
+        "place": "bridgetown",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1671,
+          "end": 1672
+        },
+        "summary": "He tells planters to treat enslaved people well and hold meetings with them.",
+        "sources": [
+          {
+            "work": "fox-journal",
+            "ref": "Chapter 18"
+          }
+        ]
+      },
+      {
+        "place": "newport",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1672,
+          "end": 1672
+        },
+        "summary": "He attends a great yearly meeting in Rhode Island.",
+        "sources": [
+          {
+            "work": "fox-journal",
+            "ref": "Chapter 18"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "zinzendorf-to-the-caribbean-and-pennsylvania",
+    "title": "A count among the missionaries",
+    "summary": "Zinzendorf lets a few Moravian refugees build on his land and ends up travelling for them.",
+    "people": [
+      "zinzendorf"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1722,
+      "end": 1743
+    },
+    "sequence": 32090,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "herrnhut-and-moravian-missions",
+    "stops": [
+      {
+        "place": "herrnhut",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1722,
+          "end": 1736
+        },
+        "summary": "The village grows into a community of prayer.",
+        "event": "herrnhut-and-moravian-missions",
+        "sources": [
+          {
+            "work": "moravian-records",
+            "ref": "Herrnhut Diary"
+          }
+        ]
+      },
+      {
+        "place": "copenhagen",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1731,
+          "end": 1731
+        },
+        "summary": "He meets Anthony Ulrich, a formerly enslaved man who tells of his people on Saint Thomas.",
+        "sources": [
+          {
+            "work": "oldendorp",
+            "ref": "History of the Mission"
+          }
+        ]
+      },
+      {
+        "place": "saint-thomas",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1739,
+          "end": 1739
+        },
+        "summary": "He finds the missionaries in jail and has them freed.",
+        "sources": [
+          {
+            "work": "oldendorp",
+            "ref": "History of the Mission"
+          }
+        ]
+      },
+      {
+        "place": "philadelphia",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1741,
+          "end": 1742
+        },
+        "summary": "He tries to unite the colony's German churches and visits the Iroquois.",
+        "sources": [
+          {
+            "work": "moravian-records",
+            "ref": "Pennsylvania synods"
+          }
+        ]
+      },
+      {
+        "place": "bethlehem-pennsylvania",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1741,
+          "end": 1742
+        },
+        "summary": "He names the new Moravian town at Christmas.",
+        "sources": [
+          {
+            "work": "moravian-records",
+            "ref": "Bethlehem Diary"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wesley-georgia-and-back",
+    "title": "A failed mission and a warm heart",
+    "summary": "Wesley sails to America to convert others and comes home unsure that he is converted himself.",
+    "people": [
+      "john-wesley"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1735,
+      "end": 1739
+    },
+    "sequence": 32100,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "wesley-aldersgate",
+    "stops": [
+      {
+        "place": "oxford",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1735,
+          "end": 1735
+        },
+        "summary": "He leads a strict student group that others mock as Methodists.",
+        "sources": [
+          {
+            "work": "wesley-journal",
+            "ref": "Preface and 14 October 1735"
+          }
+        ]
+      },
+      {
+        "place": "savannah",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1736,
+          "end": 1737
+        },
+        "summary": "He serves the colony badly. On the voyage the calm of Moravians in a storm impresses him.",
+        "sources": [
+          {
+            "work": "wesley-journal",
+            "ref": "1736–1737"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1738,
+          "end": 1738
+        },
+        "summary": "In Aldersgate Street he feels his heart \"strangely warmed\".",
+        "event": "wesley-aldersgate",
+        "sources": [
+          {
+            "work": "wesley-journal",
+            "ref": "24 May 1738"
+          }
+        ]
+      },
+      {
+        "place": "herrnhut",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1738,
+          "end": 1738
+        },
+        "summary": "He visits the Moravians to learn how they live.",
+        "sources": [
+          {
+            "work": "wesley-journal",
+            "ref": "August 1738"
+          }
+        ]
+      },
+      {
+        "place": "bristol",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1739,
+          "end": 1739
+        },
+        "summary": "He preaches in the open air to miners and labourers.",
+        "sources": [
+          {
+            "work": "wesley-journal",
+            "ref": "2 April 1739"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "whitefield-through-the-colonies",
+    "title": "The preacher who filled the fields",
+    "summary": "Whitefield's tour of 1739 and 1740 is the first news story shared by all the American colonies.",
+    "people": [
+      "george-whitefield"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1738,
+      "end": 1740
+    },
+    "sequence": 32110,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "great-awakening",
+    "stops": [
+      {
+        "place": "bristol",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1739,
+          "end": 1739
+        },
+        "summary": "He preaches to coal miners outdoors at Kingswood.",
+        "sources": [
+          {
+            "work": "whitefield-journals",
+            "ref": "February 1739"
+          }
+        ]
+      },
+      {
+        "place": "philadelphia",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1739,
+          "end": 1739
+        },
+        "summary": "Benjamin Franklin works out that 30,000 people could hear him.",
+        "sources": [
+          {
+            "work": "franklin-autobiography",
+            "ref": "Part 3"
+          }
+        ]
+      },
+      {
+        "place": "savannah",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1740,
+          "end": 1740
+        },
+        "summary": "He starts an orphan house.",
+        "sources": [
+          {
+            "work": "whitefield-journals",
+            "ref": "January 1740"
+          }
+        ]
+      },
+      {
+        "place": "boston",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1740,
+          "end": 1740
+        },
+        "summary": "Crowds on Boston Common are larger than the town.",
+        "sources": [
+          {
+            "work": "whitefield-journals",
+            "ref": "September–October 1740"
+          }
+        ]
+      },
+      {
+        "place": "northampton",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1740,
+          "end": 1740
+        },
+        "summary": "He preaches in Jonathan Edwards' church, and Edwards weeps.",
+        "event": "great-awakening",
+        "sources": [
+          {
+            "work": "whitefield-journals",
+            "ref": "October 1740"
+          }
+        ]
+      }
+    ],
+    "note": "He crossed the Atlantic thirteen times. He also bought enslaved people for his orphanage."
+  },
+  {
+    "id": "liele-to-jamaica",
+    "title": "From Georgia to Kingston",
+    "summary": "Liele preaches along the Savannah River, then leaves with the British to stay free.",
+    "people": [
+      "george-liele-person"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1773,
+      "end": 1791
+    },
+    "sequence": 32120,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "george-liele-jamaica",
+    "stops": [
+      {
+        "place": "silver-bluff",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1773,
+          "end": 1775
+        },
+        "summary": "He preaches to the enslaved Baptists here.",
+        "event": "black-churches-in-america",
+        "sources": [
+          {
+            "work": "liele-letters",
+            "ref": "Baptist Annual Register (1790–1793)"
+          }
+        ]
+      },
+      {
+        "place": "savannah",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1778,
+          "end": 1782
+        },
+        "summary": "He gathers a church in the city while the British hold it.",
+        "sources": [
+          {
+            "work": "liele-letters",
+            "ref": "Baptist Annual Register (1790–1793)"
+          }
+        ]
+      },
+      {
+        "place": "kingston",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1783,
+          "end": 1791
+        },
+        "summary": "He preaches at the race course and builds a chapel. He is jailed for a time for his words.",
+        "event": "george-liele-jamaica",
+        "sources": [
+          {
+            "work": "liele-letters",
+            "ref": "Baptist Annual Register (1790–1793)"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "carey-to-serampore",
+    "title": "A shoemaker goes to Bengal",
+    "summary": "Carey teaches himself languages at his cobbler's bench and spends forty-one years in India without a visit home.",
+    "people": [
+      "william-carey"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1792,
+      "end": 1834
+    },
+    "sequence": 32130,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "serampore-mission",
+    "stops": [
+      {
+        "place": "kettering",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1792,
+          "end": 1792
+        },
+        "summary": "He and a few friends found the Baptist Missionary Society.",
+        "sources": [
+          {
+            "work": "carey-enquiry",
+            "ref": "An Enquiry (1792)"
+          }
+        ]
+      },
+      {
+        "place": "kolkata",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1793,
+          "end": 1793
+        },
+        "summary": "He arrives without a permit from the East India Company.",
+        "sources": [
+          {
+            "work": "carey-letters",
+            "ref": "Letters and journal"
+          }
+        ]
+      },
+      {
+        "place": "mudnabati",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1794,
+          "end": 1799
+        },
+        "summary": "He runs an indigo works. His son Peter dies, and his wife Dorothy loses her mind.",
+        "sources": [
+          {
+            "work": "carey-letters",
+            "ref": "Letters and journal"
+          }
+        ]
+      },
+      {
+        "place": "serampore",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1800,
+          "end": 1834
+        },
+        "summary": "He translates and prints Bibles, campaigns against widow burning and founds a college.",
+        "event": "serampore-mission",
+        "sources": [
+          {
+            "work": "serampore-letters",
+            "ref": "Letters of Carey, Marshman and Ward"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "judsons-to-burma",
+    "title": "Newlyweds bound for Asia",
+    "summary": "The Judsons leave as Congregationalists, become Baptists on the way and are turned out of India.",
+    "people": [
+      "adoniram-and-ann-judson"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1812,
+      "end": 1826
+    },
+    "sequence": 32140,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "judsons-in-burma",
+    "stops": [
+      {
+        "place": "salem-massachusetts",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1812,
+          "end": 1812
+        },
+        "summary": "They sail two weeks after their wedding.",
+        "sources": [
+          {
+            "work": "judson-letters",
+            "ref": "Knowles, Memoir of Ann H. Judson"
+          }
+        ]
+      },
+      {
+        "place": "kolkata",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1812,
+          "end": 1812
+        },
+        "summary": "They are baptised as believers, and the Company orders them to leave.",
+        "sources": [
+          {
+            "work": "judson-letters",
+            "ref": "Knowles, Memoir of Ann H. Judson"
+          }
+        ]
+      },
+      {
+        "place": "yangon",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1813,
+          "end": 1823
+        },
+        "summary": "They learn Burmese and wait six years for the first convert.",
+        "event": "judsons-in-burma",
+        "sources": [
+          {
+            "work": "judson-letters",
+            "ref": "Knowles, Memoir of Ann H. Judson"
+          }
+        ]
+      },
+      {
+        "place": "ava",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1824,
+          "end": 1826
+        },
+        "summary": "He is chained in a death prison during war with Britain. Ann, with a new baby, keeps him alive.",
+        "sources": [
+          {
+            "work": "judson-letters",
+            "ref": "Knowles, Memoir of Ann H. Judson"
+          }
+        ]
+      },
+      {
+        "place": "amherst-burma",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1826,
+          "end": 1826
+        },
+        "summary": "Ann dies here of fever at thirty-six.",
+        "sources": [
+          {
+            "work": "judson-letters",
+            "ref": "Knowles, Memoir of Ann H. Judson"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "crowther-from-slavery-to-bishop",
+    "title": "Captive, scholar, bishop",
+    "summary": "Taken by slave raiders at about twelve, Ajayi returns to the Niger as a missionary.",
+    "people": [
+      "samuel-ajayi-crowther"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1821,
+      "end": 1891
+    },
+    "sequence": 32150,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "bishop-crowther",
+    "stops": [
+      {
+        "place": "osogun",
+        "certainty": "known",
+        "summary": "Raiders burn his town and sell him six times. His mother and he meet again twenty-five years later.",
+        "sources": [
+          {
+            "work": "crowther-journals",
+            "ref": "Letter to William Jowett, 1837"
+          }
+        ]
+      },
+      {
+        "place": "lagos",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1822,
+          "end": 1822
+        },
+        "summary": "He is put on a Portuguese slave ship, which the British navy stops.",
+        "sources": [
+          {
+            "work": "crowther-journals",
+            "ref": "Letter to William Jowett, 1837"
+          }
+        ]
+      },
+      {
+        "place": "freetown",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1822,
+          "end": 1841
+        },
+        "summary": "He learns to read in six months, is baptised and becomes a teacher.",
+        "sources": [
+          {
+            "work": "crowther-journals",
+            "ref": "Letter to William Jowett, 1837"
+          }
+        ]
+      },
+      {
+        "place": "abeokuta",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1846,
+          "end": 1857
+        },
+        "summary": "He helps to found a mission and translates the Bible into Yoruba.",
+        "sources": [
+          {
+            "work": "crowther-journals",
+            "ref": "Journals"
+          }
+        ]
+      },
+      {
+        "place": "canterbury",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1864,
+          "end": 1864
+        },
+        "summary": "He is made bishop in the cathedral.",
+        "event": "bishop-crowther",
+        "sources": [
+          {
+            "work": "crowther-journals",
+            "ref": "Consecration, 29 June 1864"
+          }
+        ]
+      },
+      {
+        "place": "onitsha",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1864,
+          "end": 1890
+        },
+        "summary": "He leads an all-African mission until young Europeans take over.",
+        "sources": [
+          {
+            "work": "crowther-journals",
+            "ref": "Journals of the Niger Mission"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "livingstone-coast-to-coast",
+    "title": "Coast to coast",
+    "summary": "Livingstone makes few converts but walks further than any European before him.",
+    "people": [
+      "david-livingstone"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1841,
+      "end": 1856
+    },
+    "sequence": 32160,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "livingstone-crosses-africa",
+    "stops": [
+      {
+        "place": "kuruman",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1841,
+          "end": 1843
+        },
+        "summary": "He joins Robert Moffat's mission among the Tswana and later marries Mary Moffat.",
+        "sources": [
+          {
+            "work": "livingstone-travels",
+            "ref": "Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "linyanti",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1853,
+          "end": 1853
+        },
+        "summary": "The Kololo chief Sekeletu gives him men and supplies.",
+        "sources": [
+          {
+            "work": "livingstone-travels",
+            "ref": "Chapters 9–12"
+          }
+        ]
+      },
+      {
+        "place": "luanda",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1854,
+          "end": 1854
+        },
+        "summary": "He reaches the Atlantic very ill and turns back to bring his men home.",
+        "sources": [
+          {
+            "work": "livingstone-travels",
+            "ref": "Chapter 19"
+          }
+        ]
+      },
+      {
+        "place": "victoria-falls",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1855,
+          "end": 1855
+        },
+        "summary": "He sees Mosi-oa-Tunya and names it after the queen.",
+        "sources": [
+          {
+            "work": "livingstone-travels",
+            "ref": "Chapter 26"
+          }
+        ]
+      },
+      {
+        "place": "quelimane",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1856,
+          "end": 1856
+        },
+        "summary": "He reaches the Indian Ocean.",
+        "event": "livingstone-crosses-africa",
+        "sources": [
+          {
+            "work": "livingstone-travels",
+            "ref": "Chapter 32"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "livingstone-last-journey",
+    "title": "The last journey",
+    "summary": "He looks for the source of the Nile and dies on the road.",
+    "people": [
+      "david-livingstone"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1866,
+      "end": 1874
+    },
+    "sequence": 32170,
+    "traditions": [
+      "protestantism"
+    ],
+    "stops": [
+      {
+        "place": "zanzibar",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1866,
+          "end": 1866
+        },
+        "summary": "He starts out with about sixty porters.",
+        "sources": [
+          {
+            "work": "livingstone-last-journals",
+            "ref": "Volume 1"
+          }
+        ]
+      },
+      {
+        "place": "ujiji",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1871,
+          "end": 1871
+        },
+        "summary": "The reporter Stanley finds him: \"Dr Livingstone, I presume?\"",
+        "sources": [
+          {
+            "work": "stanley",
+            "ref": "How I Found Livingstone, chapter 11"
+          }
+        ]
+      },
+      {
+        "place": "chitambo",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1873,
+          "end": 1873
+        },
+        "summary": "He dies in a hut. James Chuma, Abdullah Susi and others bury his heart here.",
+        "sources": [
+          {
+            "work": "livingstone-last-journals",
+            "ref": "Volume 2"
+          }
+        ]
+      },
+      {
+        "place": "bagamoyo",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1874,
+          "end": 1874
+        },
+        "summary": "His companions carry his body to the coast.",
+        "sources": [
+          {
+            "work": "livingstone-last-journals",
+            "ref": "Volume 2"
+          }
+        ]
+      },
+      {
+        "place": "westminster",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1874,
+          "end": 1874
+        },
+        "summary": "He is buried in the Abbey.",
+        "sources": [
+          {
+            "work": "livingstone-last-journals",
+            "ref": "Volume 2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "taylor-to-china",
+    "title": "Into inland China",
+    "summary": "Taylor's first years in China convince him that the coast is not enough.",
+    "people": [
+      "hudson-taylor"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1853,
+      "end": 1866
+    },
+    "sequence": 32180,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "china-inland-mission",
+    "stops": [
+      {
+        "place": "liverpool",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1853,
+          "end": 1853
+        },
+        "summary": "He sails at twenty-one.",
+        "sources": [
+          {
+            "work": "taylor-retrospect",
+            "ref": "Chapter 6"
+          }
+        ]
+      },
+      {
+        "place": "shanghai",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1854,
+          "end": 1855
+        },
+        "summary": "He arrives in the middle of a rebellion and puts on Chinese dress.",
+        "sources": [
+          {
+            "work": "taylor-retrospect",
+            "ref": "Chapters 7–8"
+          }
+        ]
+      },
+      {
+        "place": "ningbo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1856,
+          "end": 1860
+        },
+        "summary": "He works in a hospital and marries Maria Dyer.",
+        "sources": [
+          {
+            "work": "taylor-retrospect",
+            "ref": "Chapters 11–17"
+          }
+        ]
+      },
+      {
+        "place": "brighton",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1865,
+          "end": 1865
+        },
+        "summary": "On the beach he prays for twenty-four fellow workers.",
+        "event": "china-inland-mission",
+        "sources": [
+          {
+            "work": "taylor-retrospect",
+            "ref": "Chapter 19"
+          }
+        ]
+      },
+      {
+        "place": "hangzhou",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1866,
+          "end": 1866
+        },
+        "summary": "The first large party settles inland from the coast.",
+        "sources": [
+          {
+            "work": "taylor-letters",
+            "ref": "Letters, 1866–1867"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "harris-along-the-coast",
+    "title": "The walk of the prophet Harris",
+    "summary": "Harris says that the angel Gabriel called him in prison. He goes barefoot with a cross, a Bible and a bowl.",
+    "people": [
+      "william-wade-harris"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1910,
+      "end": 1915
+    },
+    "sequence": 32190,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "prophet-harris",
+    "stops": [
+      {
+        "place": "cape-palmas",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1910,
+          "end": 1913
+        },
+        "summary": "Jailed for a revolt, he has his vision and sets out.",
+        "sources": [
+          {
+            "work": "platt-harris",
+            "ref": "An African Prophet"
+          }
+        ]
+      },
+      {
+        "place": "grand-lahou",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1913,
+          "end": 1914
+        },
+        "summary": "Whole villages burn their shrines and are baptised.",
+        "sources": [
+          {
+            "work": "platt-harris",
+            "ref": "An African Prophet"
+          }
+        ]
+      },
+      {
+        "place": "axim",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1914,
+          "end": 1914
+        },
+        "summary": "Thousands come to him in the Gold Coast.",
+        "sources": [
+          {
+            "work": "casely-hayford",
+            "ref": "William Waddy Harris (1915)"
+          }
+        ]
+      },
+      {
+        "place": "grand-bassam",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1914,
+          "end": 1915
+        },
+        "summary": "The French beat him and send him back to Liberia.",
+        "event": "prophet-harris",
+        "sources": [
+          {
+            "work": "platt-harris",
+            "ref": "An African Prophet"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bonhoeffer-to-flossenburg",
+    "title": "He goes back",
+    "summary": "Safe in America in 1939, Bonhoeffer returns to share his people's trials.",
+    "people": [
+      "dietrich-bonhoeffer"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1930,
+      "end": 1945
+    },
+    "sequence": 32200,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "bonhoeffer-executed",
+    "stops": [
+      {
+        "place": "new-york",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1930,
+          "end": 1931
+        },
+        "summary": "He teaches Sunday school in a Black church in Harlem and never forgets it.",
+        "sources": [
+          {
+            "work": "bonhoeffer",
+            "ref": "Letters, 1930–1931"
+          }
+        ]
+      },
+      {
+        "place": "finkenwalde",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1935,
+          "end": 1937
+        },
+        "summary": "He trains pastors for the Confessing Church until the Gestapo closes the school.",
+        "sources": [
+          {
+            "work": "bonhoeffer",
+            "ref": "Life Together"
+          }
+        ]
+      },
+      {
+        "place": "new-york",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1939,
+          "end": 1939
+        },
+        "summary": "He stays less than a month and decides that he must go home.",
+        "sources": [
+          {
+            "work": "bonhoeffer",
+            "ref": "Letter to Reinhold Niebuhr, July 1939"
+          }
+        ]
+      },
+      {
+        "place": "berlin",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1939,
+          "end": 1945
+        },
+        "summary": "He works with the resistance, is arrested in 1943 and writes from Tegel prison.",
+        "sources": [
+          {
+            "work": "bonhoeffer",
+            "ref": "Letters and Papers from Prison"
+          }
+        ]
+      },
+      {
+        "place": "flossenburg",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1945,
+          "end": 1945
+        },
+        "summary": "He is hanged on 9 April.",
+        "event": "bonhoeffer-executed",
+        "sources": [
+          {
+            "work": "bethge",
+            "ref": "Dietrich Bonhoeffer: A Biography, chapter 14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "king-montgomery-to-memphis",
+    "title": "From Montgomery to Memphis",
+    "summary": "A young pastor is asked to lead a bus boycott and is killed thirteen years later.",
+    "people": [
+      "martin-luther-king"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1954,
+      "end": 1968
+    },
+    "sequence": 32210,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "king-and-civil-rights",
+    "stops": [
+      {
+        "place": "montgomery",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1954,
+          "end": 1960
+        },
+        "summary": "From a church near the state capitol he leads the bus boycott.",
+        "sources": [
+          {
+            "work": "king-works",
+            "ref": "Stride Toward Freedom"
+          }
+        ]
+      },
+      {
+        "place": "atlanta",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1960,
+          "end": 1963
+        },
+        "summary": "He joins his father at Ebenezer Baptist Church.",
+        "sources": [
+          {
+            "work": "king-works",
+            "ref": "Sermons at Ebenezer"
+          }
+        ]
+      },
+      {
+        "place": "birmingham-alabama",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1963,
+          "end": 1963
+        },
+        "summary": "He writes to white clergy from a cell.",
+        "sources": [
+          {
+            "work": "king-works",
+            "ref": "Letter from Birmingham Jail"
+          }
+        ]
+      },
+      {
+        "place": "washington",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1963,
+          "end": 1963
+        },
+        "summary": "He speaks to a quarter of a million people.",
+        "sources": [
+          {
+            "work": "king-works",
+            "ref": "I Have a Dream"
+          }
+        ]
+      },
+      {
+        "place": "selma",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1965,
+          "end": 1965
+        },
+        "summary": "Clergy of many faiths march with him for the right to vote.",
+        "sources": [
+          {
+            "work": "king-works",
+            "ref": "Our God Is Marching On"
+          }
+        ]
+      },
+      {
+        "place": "memphis-tennessee",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1968,
+          "end": 1968
+        },
+        "summary": "He comes to support striking refuse workers and is shot.",
+        "event": "king-and-civil-rights",
+        "sources": [
+          {
+            "work": "king-works",
+            "ref": "I've Been to the Mountaintop"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tutu-to-the-commission",
+    "title": "The laughing archbishop",
+    "summary": "From the pulpit, at funerals and before the world's cameras, Tutu insists that all people are made in God's image.",
+    "people": [
+      "desmond-tutu-person"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1975,
+      "end": 2021
+    },
+    "sequence": 32220,
+    "traditions": [
+      "protestantism"
+    ],
+    "event": "desmond-tutu",
+    "stops": [
+      {
+        "place": "johannesburg",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1975,
+          "end": 1985
+        },
+        "summary": "He is the city's first Black Anglican dean, later leads the Council of Churches and becomes bishop.",
+        "sources": [
+          {
+            "work": "tutu",
+            "ref": "The Rainbow People of God"
+          }
+        ]
+      },
+      {
+        "place": "oslo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1984,
+          "end": 1984
+        },
+        "summary": "He receives the Nobel Peace Prize.",
+        "sources": [
+          {
+            "work": "tutu",
+            "ref": "Nobel lecture (1984)"
+          }
+        ]
+      },
+      {
+        "place": "cape-town",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1986,
+          "end": 1996
+        },
+        "summary": "He is archbishop, and in 1989 leads 30,000 people in a march for peace.",
+        "event": "desmond-tutu",
+        "sources": [
+          {
+            "work": "tutu",
+            "ref": "The Rainbow People of God"
+          }
+        ]
+      },
+      {
+        "place": "east-london-south-africa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1996,
+          "end": 1996
+        },
+        "summary": "The Truth and Reconciliation Commission holds its first hearing here, and he weeps.",
+        "sources": [
+          {
+            "work": "tutu",
+            "ref": "No Future Without Forgiveness"
+          }
+        ]
+      },
+      {
+        "place": "cape-town",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 2021,
+          "end": 2021
+        },
+        "summary": "He dies on 26 December. For his funeral he had asked for the cheapest coffin there was.",
+        "sources": [
+          {
+            "work": "world-press",
+            "ref": "Reports, December 2021"
+          }
+        ]
+      }
+    ]
+  }
+]

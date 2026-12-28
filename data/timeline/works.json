@@ -6183,5 +6183,1215 @@
     "id": "nova-roma",
     "name": "Nova Roma",
     "kind": "modern record"
+  },
+  {
+    "id": "passion-of-george",
+    "name": "Passion of Saint George",
+    "kind": "martyr acts"
+  },
+  {
+    "id": "life-of-pachomius",
+    "name": "Life of Pachomius",
+    "kind": "ancient biography"
+  },
+  {
+    "id": "conversion-of-kartli",
+    "name": "The Conversion of Kartli",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "life-of-nicholas",
+    "name": "Lives of Saint Nicholas",
+    "kind": "medieval text"
+  },
+  {
+    "id": "basil-letters",
+    "name": "Basil of Caesarea, Letters",
+    "kind": "letters"
+  },
+  {
+    "id": "gregory-nazianzen-orations",
+    "name": "Gregory of Nazianzus, Orations",
+    "kind": "early Christian text"
+  },
+  {
+    "id": "palladius-dialogue",
+    "name": "Palladius, Dialogue on the Life of John Chrysostom",
+    "kind": "early Church history"
+  },
+  {
+    "id": "koriun",
+    "name": "Koriun, Life of Mashtots",
+    "kind": "Armenian text"
+  },
+  {
+    "id": "theodoret-religious-history",
+    "name": "Theodoret, History of the Monks of Syria",
+    "kind": "early Church history"
+  },
+  {
+    "id": "cyril-of-scythopolis",
+    "name": "Cyril of Scythopolis, Lives of the Monks of Palestine",
+    "kind": "early Church history"
+  },
+  {
+    "id": "nine-saints-lives",
+    "name": "Ethiopian Lives of the Nine Saints",
+    "kind": "medieval text"
+  },
+  {
+    "id": "book-of-letters",
+    "name": "Book of Letters (Girk T'ght'ots)",
+    "kind": "Armenian text"
+  },
+  {
+    "id": "romanos-kontakia",
+    "name": "Romanos the Melodist, Kontakia",
+    "kind": "Christian text"
+  },
+  {
+    "id": "climacus-ladder",
+    "name": "John Climacus, The Ladder of Divine Ascent",
+    "kind": "Christian text"
+  },
+  {
+    "id": "chronicon-paschale",
+    "name": "Chronicon Paschale",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "akathist",
+    "name": "Akathist Hymn",
+    "kind": "Christian text"
+  },
+  {
+    "id": "maximus-trial",
+    "name": "Documents on the trial and exile of Maximus the Confessor",
+    "kind": "Church document"
+  },
+  {
+    "id": "john-damascene-images",
+    "name": "John of Damascus, On the Divine Images",
+    "kind": "Christian text"
+  },
+  {
+    "id": "john-damascene-faith",
+    "name": "John of Damascus, On the Orthodox Faith",
+    "kind": "Christian text"
+  },
+  {
+    "id": "theodore-studite",
+    "name": "Theodore the Studite, Letters and Testament",
+    "kind": "letters"
+  },
+  {
+    "id": "synodikon-of-orthodoxy",
+    "name": "Synodikon of Orthodoxy",
+    "kind": "Church document"
+  },
+  {
+    "id": "kassia-hymns",
+    "name": "Kassia, Hymns",
+    "kind": "Christian text"
+  },
+  {
+    "id": "theophylact-life-of-clement",
+    "name": "Theophylact of Ohrid, Life of Clement",
+    "kind": "medieval text"
+  },
+  {
+    "id": "theophanes-continuatus",
+    "name": "Theophanes Continuatus",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "synodikon-of-boril",
+    "name": "Synodikon of Tsar Boril",
+    "kind": "Church document"
+  },
+  {
+    "id": "life-of-john-of-rila",
+    "name": "Life of John of Rila",
+    "kind": "medieval text"
+  },
+  {
+    "id": "skylitzes",
+    "name": "John Skylitzes, Synopsis of Histories",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "athos-typika",
+    "name": "Founding documents of Mount Athos",
+    "kind": "Church document"
+  },
+  {
+    "id": "symeon-hymns",
+    "name": "Symeon the New Theologian, Hymns",
+    "kind": "Christian text"
+  },
+  {
+    "id": "symeon-discourses",
+    "name": "Symeon the New Theologian, Discourses",
+    "kind": "Christian text"
+  },
+  {
+    "id": "tale-of-boris-and-gleb",
+    "name": "Tale of Boris and Gleb",
+    "kind": "medieval text"
+  },
+  {
+    "id": "kyiv-caves-patericon",
+    "name": "Patericon of the Kyiv Caves Monastery",
+    "kind": "medieval text"
+  },
+  {
+    "id": "nikephoros-translation",
+    "name": "Nikephoros of Bari, Translation of Saint Nicholas",
+    "kind": "medieval text"
+  },
+  {
+    "id": "life-of-david-georgia",
+    "name": "Georgian Chronicles, Life of David",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "gadla-lalibela",
+    "name": "Gadla Lalibela",
+    "kind": "medieval text"
+  },
+  {
+    "id": "hilandar-charter",
+    "name": "Imperial charter for Hilandar",
+    "kind": "medieval document"
+  },
+  {
+    "id": "domentijan",
+    "name": "Domentijan, Life of Saint Sava",
+    "kind": "medieval text"
+  },
+  {
+    "id": "hypatian-chronicle",
+    "name": "Galician-Volhynian Chronicle (Hypatian Codex)",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "novgorod-first-chronicle",
+    "name": "Novgorod First Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "pachymeres",
+    "name": "George Pachymeres, History",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "chora-inscriptions",
+    "name": "Mosaics and inscriptions of the Chora church",
+    "kind": "inscription"
+  },
+  {
+    "id": "life-of-metropolitan-peter",
+    "name": "Life of Metropolitan Peter",
+    "kind": "medieval text"
+  },
+  {
+    "id": "life-of-athanasios-meteora",
+    "name": "Life of Athanasios of Meteora",
+    "kind": "medieval text"
+  },
+  {
+    "id": "palamas-triads",
+    "name": "Gregory Palamas, Triads",
+    "kind": "Christian text"
+  },
+  {
+    "id": "dusan-code",
+    "name": "Code of Stefan Dusan",
+    "kind": "law code"
+  },
+  {
+    "id": "epiphanius-life-of-sergius",
+    "name": "Epiphanius the Wise, Life of Sergius of Radonezh",
+    "kind": "medieval text"
+  },
+  {
+    "id": "epiphanius-life-of-stephen",
+    "name": "Epiphanius the Wise, Life of Stephen of Perm",
+    "kind": "medieval text"
+  },
+  {
+    "id": "rublev-icon",
+    "name": "Andrei Rublev, icon of the Trinity",
+    "kind": "work of art"
+  },
+  {
+    "id": "russian-chronicles",
+    "name": "Russian chronicles",
+    "kind": "chronicle"
+  },
+  {
+    "id": "zara-yaqob-works",
+    "name": "Works and chronicle of Emperor Zara Yaqob",
+    "kind": "African history"
+  },
+  {
+    "id": "sphrantzes",
+    "name": "Chronicle of George Sphrantzes, longer version",
+    "kind": "Byzantine history"
+  },
+  {
+    "id": "filofei-letter",
+    "name": "Filofei of Pskov, Letters",
+    "kind": "letter"
+  },
+  {
+    "id": "nil-sorsky-rule",
+    "name": "Nil Sorsky, Rule and Tradition",
+    "kind": "Christian text"
+  },
+  {
+    "id": "joseph-volotsky-rule",
+    "name": "Joseph Volotsky, Monastic Rule",
+    "kind": "Christian text"
+  },
+  {
+    "id": "acta-wirtembergensium",
+    "name": "Acts and Writings of the Wurttemberg Theologians and Patriarch Jeremias (1584)",
+    "kind": "letters"
+  },
+  {
+    "id": "ostrog-bible-book",
+    "name": "Ostrog Bible",
+    "kind": "printed book"
+  },
+  {
+    "id": "moscow-patriarchate-charter",
+    "name": "Charter founding the Patriarchate of Moscow",
+    "kind": "Church document"
+  },
+  {
+    "id": "union-of-brest-articles",
+    "name": "Articles of the Union of Brest",
+    "kind": "Church document"
+  },
+  {
+    "id": "arakel",
+    "name": "Arakel of Tabriz, Book of Histories",
+    "kind": "Armenian history"
+  },
+  {
+    "id": "lucaris-confession-text",
+    "name": "Confession of Cyril Lucaris",
+    "kind": "religious statement"
+  },
+  {
+    "id": "almeida-ethiopia",
+    "name": "Manuel de Almeida, History of Ethiopia",
+    "kind": "history"
+  },
+  {
+    "id": "susenyos-chronicle",
+    "name": "Chronicle of Emperor Susenyos",
+    "kind": "royal chronicle"
+  },
+  {
+    "id": "mohyla-confession",
+    "name": "Petro Mohyla, Orthodox Confession",
+    "kind": "religious statement"
+  },
+  {
+    "id": "avvakum-life",
+    "name": "The Life of the Archpriest Avvakum",
+    "kind": "autobiography"
+  },
+  {
+    "id": "moscow-council-1667",
+    "name": "Acts of the Moscow Council of 1666–1667",
+    "kind": "Church document"
+  },
+  {
+    "id": "dositheus-confession",
+    "name": "Confession of Dositheus",
+    "kind": "religious statement"
+  },
+  {
+    "id": "spiritual-regulation",
+    "name": "Ecclesiastical Regulation of Peter the Great",
+    "kind": "law"
+  },
+  {
+    "id": "melkite-histories",
+    "name": "Histories of the Church of Antioch",
+    "kind": "history"
+  },
+  {
+    "id": "kosmas-teachings",
+    "name": "Kosmas of Aetolia, Teachings and Prophecies",
+    "kind": "sermon"
+  },
+  {
+    "id": "philokalia-book",
+    "name": "The Philokalia",
+    "kind": "Christian text"
+  },
+  {
+    "id": "valaam-mission-letters",
+    "name": "Letters of the Valaam mission to Alaska",
+    "kind": "letters"
+  },
+  {
+    "id": "walsh-residence",
+    "name": "Robert Walsh, A Residence at Constantinople",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "motovilov-conversation",
+    "name": "Conversation of Seraphim of Sarov with Nicholas Motovilov",
+    "kind": "Christian text"
+  },
+  {
+    "id": "greek-church-tomos",
+    "name": "Synodal Tomos on the Church of Greece",
+    "kind": "Church document"
+  },
+  {
+    "id": "optina-letters",
+    "name": "Letters of the Elders of Optina",
+    "kind": "letters"
+  },
+  {
+    "id": "encyclical-1848",
+    "name": "Encyclical of the Eastern Patriarchs",
+    "kind": "Church document"
+  },
+  {
+    "id": "status-quo-firman",
+    "name": "Ottoman firman on the Holy Places",
+    "kind": "royal decree"
+  },
+  {
+    "id": "nicholas-of-japan-diaries",
+    "name": "Diaries of Nicholas of Japan",
+    "kind": "diary"
+  },
+  {
+    "id": "bulgarian-exarchate-firman",
+    "name": "Ottoman firman on the Bulgarian Exarchate",
+    "kind": "royal decree"
+  },
+  {
+    "id": "way-of-a-pilgrim-book",
+    "name": "The Way of a Pilgrim",
+    "kind": "Christian text"
+  },
+  {
+    "id": "morgenthau-story",
+    "name": "Henry Morgenthau, Ambassador Morgenthau's Story",
+    "kind": "memoir"
+  },
+  {
+    "id": "bryce-toynbee",
+    "name": "James Bryce and Arnold Toynbee, The Treatment of Armenians in the Ottoman Empire",
+    "kind": "report"
+  },
+  {
+    "id": "moscow-council-1917-acts",
+    "name": "Acts of the Moscow Council of 1917–1918",
+    "kind": "Church document"
+  },
+  {
+    "id": "soviet-decree-1918",
+    "name": "Soviet decree on Church and state",
+    "kind": "law"
+  },
+  {
+    "id": "butovo-records",
+    "name": "Records of the Butovo firing range",
+    "kind": "state record"
+  },
+  {
+    "id": "saint-serge-records",
+    "name": "Records of the Saint Sergius Institute",
+    "kind": "institutional record"
+  },
+  {
+    "id": "soviet-press",
+    "name": "Soviet press and newsreels",
+    "kind": "newspaper"
+  },
+  {
+    "id": "karpov-memorandum",
+    "name": "Georgy Karpov, Note on Stalin's meeting with the metropolitans",
+    "kind": "government document"
+  },
+  {
+    "id": "skobtsova-writings",
+    "name": "Maria Skobtsova, Essential Writings",
+    "kind": "modern text"
+  },
+  {
+    "id": "alexandria-patriarchate-records",
+    "name": "Records of the Patriarchate of Alexandria",
+    "kind": "church record"
+  },
+  {
+    "id": "coptic-ethiopian-agreement",
+    "name": "Agreement of the Coptic and Ethiopian Churches",
+    "kind": "Church document"
+  },
+  {
+    "id": "wcc-records",
+    "name": "Records of the World Council of Churches",
+    "kind": "institutional record"
+  },
+  {
+    "id": "oca-tomos",
+    "name": "Tomos of the Orthodox Church in America",
+    "kind": "Church document"
+  },
+  {
+    "id": "shenouda-writings",
+    "name": "Shenouda III, Sermons and books",
+    "kind": "sermon"
+  },
+  {
+    "id": "orthodox-joint-commission",
+    "name": "Joint Commission of the Orthodox and Oriental Orthodox Churches",
+    "kind": "Church document"
+  },
+  {
+    "id": "albanian-church-records",
+    "name": "Records of the Orthodox Church of Albania",
+    "kind": "church record"
+  },
+  {
+    "id": "act-of-canonical-communion",
+    "name": "Act of Canonical Communion",
+    "kind": "Church document"
+  },
+  {
+    "id": "crete-council-documents",
+    "name": "Documents of the Holy and Great Council",
+    "kind": "Church document"
+  },
+  {
+    "id": "ukraine-tomos",
+    "name": "Tomos of the Orthodox Church of Ukraine",
+    "kind": "Church document"
+  },
+  {
+    "id": "uoc-council-2022",
+    "name": "Council of the Ukrainian Orthodox Church (2022)",
+    "kind": "Church document"
+  },
+  {
+    "id": "chrysostom-letters",
+    "name": "John Chrysostom, Letters",
+    "kind": "letters"
+  },
+  {
+    "id": "maximus-letters",
+    "name": "Maximus the Confessor, Letters",
+    "kind": "letters"
+  },
+  {
+    "id": "life-of-john-of-damascus",
+    "name": "Life of John of Damascus",
+    "kind": "medieval text"
+  },
+  {
+    "id": "de-ceremoniis",
+    "name": "Constantine VII, Book of Ceremonies",
+    "kind": "Byzantine text"
+  },
+  {
+    "id": "life-of-athanasius-athonite",
+    "name": "Life of Athanasius the Athonite",
+    "kind": "medieval text"
+  },
+  {
+    "id": "teodosije",
+    "name": "Teodosije, Life of Saint Sava",
+    "kind": "medieval text"
+  },
+  {
+    "id": "kokkinos-life-of-palamas",
+    "name": "Philotheos Kokkinos, Encomium of Gregory Palamas",
+    "kind": "medieval text"
+  },
+  {
+    "id": "palamas-captivity",
+    "name": "Gregory Palamas, Letters from captivity",
+    "kind": "letters"
+  },
+  {
+    "id": "paisius-autobiography",
+    "name": "Paisius Velichkovsky, Autobiography",
+    "kind": "autobiography"
+  },
+  {
+    "id": "paisius-life",
+    "name": "Lives of Paisius Velichkovsky",
+    "kind": "biography"
+  },
+  {
+    "id": "herman-life",
+    "name": "Recollections of Herman of Alaska",
+    "kind": "testimony"
+  },
+  {
+    "id": "innocent-writings",
+    "name": "Writings of Innocent of Alaska",
+    "kind": "modern text"
+  },
+  {
+    "id": "tikhon-writings",
+    "name": "Writings of Patriarch Tikhon",
+    "kind": "letters"
+  },
+  {
+    "id": "anonymous-of-laon",
+    "name": "Chronicle of the Anonymous of Laon",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "walter-map",
+    "name": "Walter Map, De nugis curialium",
+    "kind": "medieval text"
+  },
+  {
+    "id": "wycliffe-works",
+    "name": "Works of John Wycliffe",
+    "kind": "Christian text"
+  },
+  {
+    "id": "wycliffe-bible-text",
+    "name": "The Wycliffite Bible",
+    "kind": "translation"
+  },
+  {
+    "id": "hus-on-the-church",
+    "name": "Jan Hus, On the Church",
+    "kind": "Christian text"
+  },
+  {
+    "id": "hus-letters",
+    "name": "Letters of Jan Hus",
+    "kind": "letters"
+  },
+  {
+    "id": "laurence-of-brezova",
+    "name": "Laurence of Brezova, Hussite Chronicle",
+    "kind": "medieval chronicle"
+  },
+  {
+    "id": "unitas-fratrum-records",
+    "name": "Records of the Unity of the Brethren",
+    "kind": "church record"
+  },
+  {
+    "id": "erasmus-novum-instrumentum",
+    "name": "Erasmus, Novum Instrumentum",
+    "kind": "printed book"
+  },
+  {
+    "id": "luther-at-worms",
+    "name": "Luther at the Diet of Worms",
+    "kind": "Reformation text"
+  },
+  {
+    "id": "luther-bible-text",
+    "name": "The Luther Bible",
+    "kind": "translation"
+  },
+  {
+    "id": "luther-peasants",
+    "name": "Luther, writings on the Peasants' War",
+    "kind": "Reformation text"
+  },
+  {
+    "id": "luther-table-talk",
+    "name": "Luther, Table Talk",
+    "kind": "Reformation text"
+  },
+  {
+    "id": "luther-letters",
+    "name": "Luther, Letters",
+    "kind": "letters"
+  },
+  {
+    "id": "katharina-epitaph",
+    "name": "Notices on the death of Katharina von Bora",
+    "kind": "Reformation text"
+  },
+  {
+    "id": "zwingli-articles",
+    "name": "Zwingli, Sixty-seven Articles",
+    "kind": "Reformation text"
+  },
+  {
+    "id": "twelve-articles",
+    "name": "The Twelve Articles of the Peasants",
+    "kind": "petition"
+  },
+  {
+    "id": "hutterite-chronicle",
+    "name": "Chronicle of the Hutterian Brethren",
+    "kind": "chronicle"
+  },
+  {
+    "id": "schleitheim-confession",
+    "name": "Schleitheim Confession",
+    "kind": "religious statement"
+  },
+  {
+    "id": "tyndale-new-testament-text",
+    "name": "Tyndale's New Testament",
+    "kind": "translation"
+  },
+  {
+    "id": "tyndale-pentateuch",
+    "name": "Tyndale's Pentateuch",
+    "kind": "translation"
+  },
+  {
+    "id": "foxe",
+    "name": "John Foxe, Acts and Monuments",
+    "kind": "history"
+  },
+  {
+    "id": "vasteras-recess",
+    "name": "Recess of Vasteras",
+    "kind": "law"
+  },
+  {
+    "id": "marburg-articles",
+    "name": "Marburg Articles",
+    "kind": "religious statement"
+  },
+  {
+    "id": "augsburg-confession-text",
+    "name": "Augsburg Confession",
+    "kind": "religious statement"
+  },
+  {
+    "id": "gresbeck",
+    "name": "Heinrich Gresbeck, Account of the Anabaptist Kingdom at Munster",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "calvin-institutes-text",
+    "name": "Calvin, Institutes of the Christian Religion",
+    "kind": "Reformation text"
+  },
+  {
+    "id": "calvin-letters",
+    "name": "Calvin, Letters",
+    "kind": "letters"
+  },
+  {
+    "id": "calvin-psalms",
+    "name": "Calvin, Commentary on the Psalms",
+    "kind": "commentary"
+  },
+  {
+    "id": "geneva-ordinances",
+    "name": "Ecclesiastical Ordinances of Geneva",
+    "kind": "Church document"
+  },
+  {
+    "id": "danish-church-ordinance",
+    "name": "Danish Church Ordinance",
+    "kind": "law"
+  },
+  {
+    "id": "book-of-common-prayer-text",
+    "name": "Book of Common Prayer",
+    "kind": "prayer book"
+  },
+  {
+    "id": "scots-confession",
+    "name": "Scots Confession",
+    "kind": "religious statement"
+  },
+  {
+    "id": "knox-history",
+    "name": "John Knox, History of the Reformation in Scotland",
+    "kind": "history"
+  },
+  {
+    "id": "knox-letters",
+    "name": "John Knox, Letters",
+    "kind": "letters"
+  },
+  {
+    "id": "heidelberg-catechism-text",
+    "name": "Heidelberg Catechism",
+    "kind": "religious statement"
+  },
+  {
+    "id": "act-of-abjuration",
+    "name": "Act of Abjuration",
+    "kind": "political document"
+  },
+  {
+    "id": "belgic-confession",
+    "name": "Belgic Confession",
+    "kind": "religious statement"
+  },
+  {
+    "id": "book-of-concord",
+    "name": "Book of Concord",
+    "kind": "religious statement"
+  },
+  {
+    "id": "smyth-works",
+    "name": "Works of John Smyth",
+    "kind": "Christian text"
+  },
+  {
+    "id": "helwys-mystery",
+    "name": "Thomas Helwys, The Mystery of Iniquity",
+    "kind": "Christian text"
+  },
+  {
+    "id": "king-james-bible-text",
+    "name": "King James Bible",
+    "kind": "translation"
+  },
+  {
+    "id": "canons-of-dort",
+    "name": "Canons of Dort",
+    "kind": "religious statement"
+  },
+  {
+    "id": "bradford",
+    "name": "William Bradford, Of Plymouth Plantation",
+    "kind": "history"
+  },
+  {
+    "id": "winthrop",
+    "name": "John Winthrop, Sermon and Journal",
+    "kind": "sermon"
+  },
+  {
+    "id": "roger-williams-tenent",
+    "name": "Roger Williams, The Bloudy Tenent",
+    "kind": "treatise"
+  },
+  {
+    "id": "westminster-confession-text",
+    "name": "Westminster Confession",
+    "kind": "religious statement"
+  },
+  {
+    "id": "van-riebeeck",
+    "name": "Journal of Jan van Riebeeck",
+    "kind": "journal"
+  },
+  {
+    "id": "cape-church-records",
+    "name": "Records of the Dutch Reformed Church at the Cape",
+    "kind": "church record"
+  },
+  {
+    "id": "fox-journal",
+    "name": "Journal of George Fox",
+    "kind": "journal"
+  },
+  {
+    "id": "spener",
+    "name": "Philipp Spener, Pia Desideria",
+    "kind": "Christian text"
+  },
+  {
+    "id": "bunyan",
+    "name": "John Bunyan, The Pilgrim's Progress",
+    "kind": "literature"
+  },
+  {
+    "id": "penn-frame",
+    "name": "Frame of Government of Pennsylvania",
+    "kind": "law"
+  },
+  {
+    "id": "salem-records",
+    "name": "Records of the Salem witch trials",
+    "kind": "court record"
+  },
+  {
+    "id": "bach-works",
+    "name": "Johann Sebastian Bach, church music",
+    "kind": "work of art"
+  },
+  {
+    "id": "moravian-records",
+    "name": "Records of the Moravian Church",
+    "kind": "church record"
+  },
+  {
+    "id": "oldendorp",
+    "name": "C. G. A. Oldendorp, History of the Caribbean Mission",
+    "kind": "history"
+  },
+  {
+    "id": "edwards",
+    "name": "Jonathan Edwards, A Faithful Narrative",
+    "kind": "Christian text"
+  },
+  {
+    "id": "schmidt-diary",
+    "name": "Diary and letters of Georg Schmidt",
+    "kind": "diary"
+  },
+  {
+    "id": "wesley-journal",
+    "name": "Journal of John Wesley",
+    "kind": "journal"
+  },
+  {
+    "id": "whitefield-journals",
+    "name": "Journals of George Whitefield",
+    "kind": "journal"
+  },
+  {
+    "id": "franklin-autobiography",
+    "name": "Benjamin Franklin, Autobiography",
+    "kind": "autobiography"
+  },
+  {
+    "id": "messiah",
+    "name": "Handel and Jennens, Messiah",
+    "kind": "work of art"
+  },
+  {
+    "id": "woolman",
+    "name": "John Woolman, Journal",
+    "kind": "journal"
+  },
+  {
+    "id": "olney-hymns",
+    "name": "Newton and Cowper, Olney Hymns",
+    "kind": "printed book"
+  },
+  {
+    "id": "allen",
+    "name": "Richard Allen, Life",
+    "kind": "autobiography"
+  },
+  {
+    "id": "liele-letters",
+    "name": "Letters of George Liele",
+    "kind": "letters"
+  },
+  {
+    "id": "equiano",
+    "name": "Olaudah Equiano, Interesting Narrative",
+    "kind": "autobiography"
+  },
+  {
+    "id": "lms-records",
+    "name": "Records of the London Missionary Society",
+    "kind": "institutional record"
+  },
+  {
+    "id": "pomare-code",
+    "name": "Pomare Code of Tahiti",
+    "kind": "law code"
+  },
+  {
+    "id": "schleiermacher",
+    "name": "Friedrich Schleiermacher, On Religion",
+    "kind": "philosophy"
+  },
+  {
+    "id": "stone-biography",
+    "name": "Barton W. Stone, Biography",
+    "kind": "autobiography"
+  },
+  {
+    "id": "bible-society-records",
+    "name": "Records of the British and Foreign Bible Society",
+    "kind": "institutional record"
+  },
+  {
+    "id": "carey-enquiry",
+    "name": "William Carey, An Enquiry",
+    "kind": "treatise"
+  },
+  {
+    "id": "carey-letters",
+    "name": "William Carey, Letters and journal",
+    "kind": "letters"
+  },
+  {
+    "id": "morrison-memoirs",
+    "name": "Memoirs of Robert Morrison",
+    "kind": "memoir"
+  },
+  {
+    "id": "judson-letters",
+    "name": "Letters of Ann and Adoniram Judson",
+    "kind": "letters"
+  },
+  {
+    "id": "marsden-journals",
+    "name": "Journals of Samuel Marsden",
+    "kind": "journal"
+  },
+  {
+    "id": "book-of-mormon",
+    "name": "The Book of Mormon",
+    "kind": "new religious scripture"
+  },
+  {
+    "id": "doctrine-and-covenants",
+    "name": "Doctrine and Covenants",
+    "kind": "new religious scripture"
+  },
+  {
+    "id": "tracts-for-the-times",
+    "name": "Tracts for the Times",
+    "kind": "Christian text"
+  },
+  {
+    "id": "miller-lectures",
+    "name": "William Miller, Lectures",
+    "kind": "sermon"
+  },
+  {
+    "id": "adventist-records",
+    "name": "Records of the Seventh-day Adventist Church",
+    "kind": "church record"
+  },
+  {
+    "id": "free-church-claim",
+    "name": "Claim of Right of the Church of Scotland",
+    "kind": "religious statement"
+  },
+  {
+    "id": "sbc-records",
+    "name": "Records of the Southern Baptist Convention",
+    "kind": "church record"
+  },
+  {
+    "id": "douglass",
+    "name": "Frederick Douglass, Narrative",
+    "kind": "autobiography"
+  },
+  {
+    "id": "brown-ordination",
+    "name": "Sermon at the ordination of Antoinette Brown",
+    "kind": "sermon"
+  },
+  {
+    "id": "livingstone-travels",
+    "name": "David Livingstone, Missionary Travels",
+    "kind": "travel account"
+  },
+  {
+    "id": "livingstone-last-journals",
+    "name": "David Livingstone, Last Journals",
+    "kind": "journal"
+  },
+  {
+    "id": "stanley",
+    "name": "Henry Morton Stanley, How I Found Livingstone",
+    "kind": "travel account"
+  },
+  {
+    "id": "nommensen-letters",
+    "name": "Letters of Ludwig Nommensen",
+    "kind": "letters"
+  },
+  {
+    "id": "crowther-journals",
+    "name": "Journals and letters of Samuel Crowther",
+    "kind": "journal"
+  },
+  {
+    "id": "taylor-retrospect",
+    "name": "Hudson Taylor, A Retrospect",
+    "kind": "memoir"
+  },
+  {
+    "id": "taylor-letters",
+    "name": "Hudson Taylor, Letters",
+    "kind": "letters"
+  },
+  {
+    "id": "booth-darkest-england",
+    "name": "William Booth, In Darkest England",
+    "kind": "modern text"
+  },
+  {
+    "id": "apostolic-faith",
+    "name": "The Apostolic Faith (Los Angeles)",
+    "kind": "newspaper"
+  },
+  {
+    "id": "bartleman",
+    "name": "Frank Bartleman, How Pentecost Came to Los Angeles",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "edinburgh-1910-reports",
+    "name": "World Missionary Conference, Reports",
+    "kind": "report"
+  },
+  {
+    "id": "the-fundamentals",
+    "name": "The Fundamentals",
+    "kind": "modern text"
+  },
+  {
+    "id": "scopes-trial",
+    "name": "State of Tennessee v. Scopes",
+    "kind": "court record"
+  },
+  {
+    "id": "vingren-diary",
+    "name": "Diary of Gunnar Vingren",
+    "kind": "diary"
+  },
+  {
+    "id": "platt-harris",
+    "name": "W. J. Platt, An African Prophet",
+    "kind": "biography"
+  },
+  {
+    "id": "casely-hayford",
+    "name": "J. E. Casely Hayford, William Waddy Harris",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "barth-romans-text",
+    "name": "Karl Barth, The Epistle to the Romans",
+    "kind": "commentary"
+  },
+  {
+    "id": "kimbangu-trial",
+    "name": "Trial of Simon Kimbangu",
+    "kind": "court record"
+  },
+  {
+    "id": "zcc-histories",
+    "name": "Histories of the Zion Christian Church",
+    "kind": "modern history"
+  },
+  {
+    "id": "barmen-text",
+    "name": "Barmen Declaration",
+    "kind": "religious statement"
+  },
+  {
+    "id": "li-tim-oi-memoir",
+    "name": "Florence Li Tim-Oi, Much Beloved Daughter",
+    "kind": "memoir"
+  },
+  {
+    "id": "bonhoeffer",
+    "name": "Works of Dietrich Bonhoeffer",
+    "kind": "modern text"
+  },
+  {
+    "id": "bethge",
+    "name": "Eberhard Bethge, Dietrich Bonhoeffer",
+    "kind": "biography"
+  },
+  {
+    "id": "stuttgart-text",
+    "name": "Stuttgart Declaration of Guilt",
+    "kind": "religious statement"
+  },
+  {
+    "id": "csi-basis",
+    "name": "Church of South India, Basis of Union",
+    "kind": "Church document"
+  },
+  {
+    "id": "graham-autobiography",
+    "name": "Billy Graham, Just As I Am",
+    "kind": "autobiography"
+  },
+  {
+    "id": "christian-manifesto",
+    "name": "The Christian Manifesto (China)",
+    "kind": "religious statement"
+  },
+  {
+    "id": "yoido-records",
+    "name": "Records of Yoido Full Gospel Church",
+    "kind": "church record"
+  },
+  {
+    "id": "king-works",
+    "name": "Works of Martin Luther King Jr.",
+    "kind": "letters and talks"
+  },
+  {
+    "id": "bennett",
+    "name": "Dennis Bennett, Nine O'Clock in the Morning",
+    "kind": "memoir"
+  },
+  {
+    "id": "lausanne-covenant",
+    "name": "Lausanne Covenant",
+    "kind": "religious statement"
+  },
+  {
+    "id": "moral-majority",
+    "name": "Documents of the Moral Majority",
+    "kind": "political document"
+  },
+  {
+    "id": "belhar-text",
+    "name": "Belhar Confession",
+    "kind": "religious statement"
+  },
+  {
+    "id": "tutu",
+    "name": "Desmond Tutu, speeches and books",
+    "kind": "letters and talks"
+  },
+  {
+    "id": "rustenburg-text",
+    "name": "Rustenburg Declaration",
+    "kind": "religious statement"
+  },
+  {
+    "id": "episcopal-records",
+    "name": "Records of the Episcopal Church",
+    "kind": "church record"
+  },
+  {
+    "id": "joint-declaration-text",
+    "name": "Joint Declaration on the Doctrine of Justification",
+    "kind": "religious statement"
+  },
+  {
+    "id": "gafcon-text",
+    "name": "GAFCON, Jerusalem Declaration",
+    "kind": "religious statement"
+  },
+  {
+    "id": "lund-statement",
+    "name": "Joint Statement on the Catholic-Lutheran Commemoration of the Reformation",
+    "kind": "religious statement"
+  },
+  {
+    "id": "church-of-england-press",
+    "name": "Church of England announcements",
+    "kind": "modern record"
+  },
+  {
+    "id": "orthodox-bible",
+    "name": "Orthodox Bible (chapter and verse numbers as in the Catholic NABRE)",
+    "kind": "scripture"
+  },
+  {
+    "id": "protestant-bible",
+    "name": "Protestant Bible (66 books; a few verse numbers may differ by one)",
+    "kind": "scripture"
   }
 ]

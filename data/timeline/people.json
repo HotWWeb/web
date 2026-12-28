@@ -6,7 +6,9 @@
     "sequence": 10,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Called by God to leave his homeland for Canaan, and honoured as the father of God's people."
   },
@@ -17,7 +19,9 @@
     "sequence": 20,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Abraham's grandson, renamed Israel, whose twelve sons gave their names to the tribes."
   },
@@ -28,7 +32,9 @@
     "sequence": 30,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Sold into Egypt by his brothers, where he rose to govern the land."
   },
@@ -39,7 +45,9 @@
     "sequence": 40,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Led Israel out of Egypt and received the Law at Mount Sinai."
   },
@@ -50,7 +58,9 @@
     "sequence": 50,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Moses' successor, who led Israel into Canaan."
   },
@@ -61,7 +71,9 @@
     "sequence": 60,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "A Moabite widow who followed her mother-in-law to Bethlehem and became David's great-grandmother."
   },
@@ -72,7 +84,9 @@
     "sequence": 70,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Shepherd, fugitive and then king, who made Jerusalem his capital."
   },
@@ -83,7 +97,9 @@
     "sequence": 80,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Prophet in the northern kingdom who opposed the worship of Baal."
   },
@@ -94,7 +110,9 @@
     "sequence": 90,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Elijah's disciple and successor."
   },
@@ -105,7 +123,9 @@
     "sequence": 100,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "The prophet sent to Nineveh who first fled the other way."
   },
@@ -116,7 +136,9 @@
     "sequence": 110,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Prophet who lived through the fall of Jerusalem and was taken to Egypt."
   },
@@ -127,7 +149,9 @@
     "sequence": 120,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Priest and prophet among the exiles in Babylonia."
   },
@@ -138,7 +162,9 @@
     "sequence": 130,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "A young exile who served at the courts of Babylon and Persia."
   },
@@ -149,7 +175,9 @@
     "sequence": 140,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Priest and scribe who led a group home from Babylon and taught the Law."
   },
@@ -160,7 +188,9 @@
     "sequence": 150,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Cupbearer to the Persian king who rebuilt Jerusalem's walls."
   },
@@ -170,7 +200,9 @@
     "group": "the-twelve",
     "sequence": 160,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Simon, the fisherman Jesus named Peter, who led the apostles."
   },
@@ -180,7 +212,9 @@
     "group": "the-twelve",
     "sequence": 170,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Peter's brother and a former disciple of John the Baptist."
   },
@@ -190,7 +224,9 @@
     "group": "the-twelve",
     "sequence": 180,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Also called James the Greater, John's brother and the first of the Twelve to be martyred."
   },
@@ -200,7 +236,9 @@
     "group": "the-twelve",
     "sequence": 190,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "James's brother, traditionally the beloved disciple and author of the fourth Gospel."
   },
@@ -210,7 +248,9 @@
     "group": "the-twelve",
     "sequence": 200,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "One of the Twelve, from Bethsaida. Early writers often confuse him with Philip the Evangelist."
   },
@@ -220,7 +260,9 @@
     "group": "the-twelve",
     "sequence": 210,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Often identified with the Nathanael of John's Gospel."
   },
@@ -230,7 +272,9 @@
     "group": "the-twelve",
     "sequence": 220,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "A tax collector called by Jesus, traditionally the author of the first Gospel."
   },
@@ -240,7 +284,9 @@
     "group": "the-twelve",
     "sequence": 230,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "The apostle who doubted and then believed, linked by tradition with Parthia and India."
   },
@@ -250,7 +296,9 @@
     "group": "the-twelve",
     "sequence": 240,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Often called James the Less. Catholic tradition has usually treated him and James, the brother of the Lord, as one man."
   },
@@ -260,7 +308,9 @@
     "group": "the-twelve",
     "sequence": 250,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Called Judas, son of James, by Luke, and Thaddaeus by Mark and Matthew."
   },
@@ -270,7 +320,9 @@
     "group": "the-twelve",
     "sequence": 260,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "One of the Twelve, of whom the New Testament records only his name."
   },
@@ -280,7 +332,9 @@
     "group": "the-twelve",
     "sequence": 270,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Chosen by lot to take the place of Judas Iscariot."
   },
@@ -290,7 +344,9 @@
     "group": "early-church-figures",
     "sequence": 280,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Saul of Tarsus, a persecutor of Christians who became the apostle to the Gentiles."
   },
@@ -300,7 +356,9 @@
     "group": "early-church-figures",
     "sequence": 290,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "A Levite from Cyprus who vouched for Paul and travelled with him."
   },
@@ -310,7 +368,9 @@
     "group": "early-church-figures",
     "sequence": 300,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "John Mark, companion of Barnabas, Paul and Peter, and traditionally the author of the second Gospel."
   },
@@ -320,7 +380,9 @@
     "group": "early-church-figures",
     "sequence": 310,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "The first witness of the risen Jesus."
   },
@@ -330,7 +392,9 @@
     "group": "early-church-figures",
     "sequence": 320,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "The mother of Jesus, present with the disciples in Jerusalem after the Ascension."
   },
@@ -340,7 +404,9 @@
     "group": "early-church-figures",
     "sequence": 330,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Leader of the Jerusalem church. Catholic teaching understands \"brother\" here as a close relative."
   },
@@ -350,7 +416,9 @@
     "group": "early-church-figures",
     "sequence": 340,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "One of the Seven chosen to serve, who took the Gospel to Samaria."
   },
@@ -668,7 +736,8 @@
     "group": "martyrs-and-fathers",
     "sequence": 350,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "summary": "Bishop of Antioch, whose letters written on the way to execution are among the oldest Christian texts outside the Bible."
   },
@@ -678,7 +747,8 @@
     "group": "martyrs-and-fathers",
     "sequence": 360,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "summary": "Mother of Constantine, remembered for her pilgrimage to the Holy Land and, in later accounts, for finding the True Cross."
   },
@@ -688,7 +758,9 @@
     "group": "martyrs-and-fathers",
     "sequence": 370,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "summary": "Bishop of Alexandria and defender of the Council of Nicaea, exiled five times."
   },
@@ -698,7 +770,8 @@
     "group": "martyrs-and-fathers",
     "sequence": 380,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "summary": "Scholar and monk who translated much of the Bible into Latin."
   },
@@ -708,7 +781,8 @@
     "group": "martyrs-and-fathers",
     "sequence": 390,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "summary": "North African bishop whose writings on grace, sin and the Church shaped western Christianity more than any since Paul."
   },
@@ -718,7 +792,8 @@
     "group": "missionaries-to-europe",
     "sequence": 400,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "summary": "Romano-British missionary, honoured as the apostle of Ireland."
   },
@@ -738,7 +813,8 @@
     "group": "missionaries-to-europe",
     "sequence": 420,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "summary": "Roman monk sent by Gregory the Great, and first archbishop of Canterbury."
   },
@@ -748,7 +824,8 @@
     "group": "missionaries-to-europe",
     "sequence": 430,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "summary": "English monk who organised the Church in Germany and died a martyr in Frisia."
   },
@@ -768,7 +845,8 @@
     "group": "missionaries-to-europe",
     "sequence": 450,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "summary": "Scholar of Thessalonica who devised the first Slavic alphabet."
   },
@@ -778,7 +856,8 @@
     "group": "missionaries-to-europe",
     "sequence": 460,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "summary": "Cyril's brother, who became archbishop for the Slavs."
   },
@@ -3455,7 +3534,8 @@
     "sequence": 6120,
     "traditions": [
       "roman",
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "summary": "The first emperor to follow Christ, who had honoured Apollo and the Sun before."
   },
@@ -3468,5 +3548,415 @@
       "roman"
     ],
     "summary": "A pagan nobleman of Gaul whose poem describes one of the last pagan views of Rome."
+  },
+  {
+    "id": "basil-the-great",
+    "name": "Basil the Great",
+    "group": "orthodoxy-fathers",
+    "sequence": 11010,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "Bishop of Caesarea who built a town for the poor and wrote a rule that Orthodox monks still follow."
+  },
+  {
+    "id": "john-chrysostom",
+    "name": "John Chrysostom",
+    "group": "orthodoxy-fathers",
+    "sequence": 11020,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "The \"Golden Mouth\", a preacher of Antioch who became archbishop of Constantinople and died in exile."
+  },
+  {
+    "id": "nino",
+    "name": "Nino",
+    "group": "orthodoxy-missionaries",
+    "sequence": 11030,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "The captive woman honoured as Equal to the Apostles for the conversion of Georgia."
+  },
+  {
+    "id": "mesrop-mashtots",
+    "name": "Mesrop Mashtots",
+    "group": "orthodoxy-missionaries",
+    "sequence": 11040,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "Armenian monk who gave his people an alphabet and a Bible in their own language."
+  },
+  {
+    "id": "jacob-baradaeus-person",
+    "name": "Jacob Baradaeus",
+    "group": "orthodoxy-fathers",
+    "sequence": 11050,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "The bishop in rags who kept the Syriac Orthodox Church alive."
+  },
+  {
+    "id": "maximus-confessor",
+    "name": "Maximus the Confessor",
+    "group": "orthodoxy-fathers",
+    "sequence": 11060,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "The monk who was maimed for teaching that Christ has a human will."
+  },
+  {
+    "id": "john-of-damascus-person",
+    "name": "John of Damascus",
+    "group": "orthodoxy-fathers",
+    "sequence": 11070,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "A Christian official's son in the caliph's capital who became a monk, a poet and the defender of icons."
+  },
+  {
+    "id": "clement-of-ohrid",
+    "name": "Clement of Ohrid",
+    "group": "orthodoxy-missionaries",
+    "sequence": 11080,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "A pupil of Methodius who made Ohrid a school for the Slavs."
+  },
+  {
+    "id": "olga-of-kyiv",
+    "name": "Olga of Kyiv",
+    "group": "orthodoxy-missionaries",
+    "sequence": 11090,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "Ruler of the Rus who avenged her husband, then became a Christian before her people did."
+  },
+  {
+    "id": "athanasius-the-athonite",
+    "name": "Athanasius the Athonite",
+    "group": "orthodoxy-saints",
+    "sequence": 11100,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "The teacher from Trebizond who turned the hermits' mountain of Athos into a land of monasteries."
+  },
+  {
+    "id": "sava-of-serbia",
+    "name": "Sava of Serbia",
+    "group": "orthodoxy-saints",
+    "sequence": 11110,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "A prince who ran away to be a monk and came back as the first archbishop of the Serbs."
+  },
+  {
+    "id": "gregory-palamas",
+    "name": "Gregory Palamas",
+    "group": "orthodoxy-saints",
+    "sequence": 11120,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "Monk of Athos and archbishop of Thessalonica, who explained how people can truly meet God."
+  },
+  {
+    "id": "stephen-of-perm-person",
+    "name": "Stephen of Perm",
+    "group": "orthodoxy-missionaries",
+    "sequence": 11130,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "Missionary who gave the Komi people an alphabet."
+  },
+  {
+    "id": "avvakum-person",
+    "name": "Avvakum",
+    "group": "orthodoxy-saints",
+    "sequence": 11140,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "The Old Believer priest whose own story is one of the first great books in everyday Russian."
+  },
+  {
+    "id": "paisius-velichkovsky",
+    "name": "Paisius Velichkovsky",
+    "group": "orthodoxy-saints",
+    "sequence": 11150,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "The monk from Ukraine whose translations brought the prayer of the heart back to the Slavs."
+  },
+  {
+    "id": "herman-of-alaska",
+    "name": "Herman of Alaska",
+    "group": "orthodoxy-missionaries",
+    "sequence": 11160,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "The first Orthodox saint of the Americas."
+  },
+  {
+    "id": "innocent-of-alaska",
+    "name": "Innocent of Alaska",
+    "group": "orthodoxy-missionaries",
+    "sequence": 11170,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "A Siberian priest who learned the languages of Alaska and ended his life as metropolitan of Moscow."
+  },
+  {
+    "id": "nicholas-kasatkin",
+    "name": "Nicholas of Japan",
+    "group": "orthodoxy-missionaries",
+    "sequence": 11180,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "The Russian priest who founded the Orthodox Church of Japan."
+  },
+  {
+    "id": "tikhon-of-moscow",
+    "name": "Tikhon of Moscow",
+    "group": "orthodoxy-modern",
+    "sequence": 11190,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "Bishop in America, then the first patriarch of Russia in two hundred years."
+  },
+  {
+    "id": "mother-maria-skobtsova",
+    "name": "Maria Skobtsova",
+    "group": "orthodoxy-modern",
+    "sequence": 11200,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "summary": "Poet, mayor, refugee and nun, who died in a Nazi camp for helping Jews."
+  },
+  {
+    "id": "jan-hus",
+    "name": "Jan Hus",
+    "group": "protestantism-forerunners",
+    "sequence": 12010,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "Czech preacher and reformer, burned a century before Luther."
+  },
+  {
+    "id": "martin-luther",
+    "name": "Martin Luther",
+    "group": "protestantism-reformers",
+    "sequence": 12020,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "The monk and professor whose protest began the Protestant Reformation."
+  },
+  {
+    "id": "katharina-von-bora",
+    "name": "Katharina von Bora",
+    "group": "protestantism-reformers",
+    "sequence": 12030,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "The runaway nun who married Luther and ran his crowded household."
+  },
+  {
+    "id": "william-tyndale",
+    "name": "William Tyndale",
+    "group": "protestantism-reformers",
+    "sequence": 12040,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "Translator who gave the English Bible many of its best known words."
+  },
+  {
+    "id": "john-calvin",
+    "name": "John Calvin",
+    "group": "protestantism-reformers",
+    "sequence": 12050,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "French lawyer and theologian who made Geneva the model city of the Reformed churches."
+  },
+  {
+    "id": "john-knox",
+    "name": "John Knox",
+    "group": "protestantism-reformers",
+    "sequence": 12060,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "The preacher who led Scotland's Reformation."
+  },
+  {
+    "id": "william-bradford",
+    "name": "William Bradford",
+    "group": "protestantism-dissenters",
+    "sequence": 12070,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "Governor of Plymouth and chronicler of the Pilgrims."
+  },
+  {
+    "id": "george-fox",
+    "name": "George Fox",
+    "group": "protestantism-dissenters",
+    "sequence": 12080,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "Shoemaker's apprentice, prisoner and founder of the Quakers."
+  },
+  {
+    "id": "zinzendorf",
+    "name": "Nikolaus von Zinzendorf",
+    "group": "protestantism-dissenters",
+    "sequence": 12090,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "The count who gave refugees a home and sent out the Moravian missions."
+  },
+  {
+    "id": "john-wesley",
+    "name": "John Wesley",
+    "group": "protestantism-dissenters",
+    "sequence": 12100,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "Anglican priest who rode about 250,000 miles and founded Methodism."
+  },
+  {
+    "id": "george-whitefield",
+    "name": "George Whitefield",
+    "group": "protestantism-dissenters",
+    "sequence": 12110,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "The actor's voice of the Great Awakening, heard on both sides of the Atlantic."
+  },
+  {
+    "id": "george-liele-person",
+    "name": "George Liele",
+    "group": "protestantism-missionaries",
+    "sequence": 12120,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "A freed slave from Georgia and one of the first Protestant missionaries from America."
+  },
+  {
+    "id": "william-carey",
+    "name": "William Carey",
+    "group": "protestantism-missionaries",
+    "sequence": 12130,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "The cobbler whose call to \"attempt great things\" started the modern missionary societies."
+  },
+  {
+    "id": "adoniram-and-ann-judson",
+    "name": "Adoniram and Ann Judson",
+    "group": "protestantism-missionaries",
+    "sequence": 12140,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "American Baptists whose letters from Burma made missions a popular cause."
+  },
+  {
+    "id": "samuel-ajayi-crowther",
+    "name": "Samuel Ajayi Crowther",
+    "group": "protestantism-missionaries",
+    "sequence": 12150,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "From captive boy to first African bishop of the Anglican Church."
+  },
+  {
+    "id": "david-livingstone",
+    "name": "David Livingstone",
+    "group": "protestantism-missionaries",
+    "sequence": 12160,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "Scottish missionary and explorer who made Europe look at the African slave trade."
+  },
+  {
+    "id": "hudson-taylor",
+    "name": "Hudson Taylor",
+    "group": "protestantism-missionaries",
+    "sequence": 12170,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "Founder of the China Inland Mission, who dressed as the Chinese did."
+  },
+  {
+    "id": "william-wade-harris",
+    "name": "William Wadé Harris",
+    "group": "protestantism-missionaries",
+    "sequence": 12180,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "The Liberian prophet whose walk changed the religion of a coast."
+  },
+  {
+    "id": "dietrich-bonhoeffer",
+    "name": "Dietrich Bonhoeffer",
+    "group": "protestantism-modern",
+    "sequence": 12190,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "German pastor and theologian, hanged for his part in the plot against Hitler."
+  },
+  {
+    "id": "martin-luther-king",
+    "name": "Martin Luther King Jr.",
+    "group": "protestantism-modern",
+    "sequence": 12200,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "Baptist pastor who led the campaign against segregation in the United States."
+  },
+  {
+    "id": "desmond-tutu-person",
+    "name": "Desmond Tutu",
+    "group": "protestantism-modern",
+    "sequence": 12210,
+    "traditions": [
+      "protestantism"
+    ],
+    "summary": "South African archbishop who fought apartheid and then led the hearings on its crimes."
   }
 ]
