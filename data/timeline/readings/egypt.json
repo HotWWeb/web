@@ -125,6 +125,54 @@
     {
       "event": "theodosius-bans-sacrifice",
       "era": "egypt-last-temples"
+    },
+    {
+      "event": "isis-comes-to-italy",
+      "era": "egypt-ptolemies",
+      "sequence": 935,
+      "title": "Isis and Serapis reach Italy",
+      "summary": "Traders and freed slaves carry the gods of Egypt to Puteoli and then Rome, where Isis soon has her own priests."
+    },
+    {
+      "event": "isis-altars-torn-down",
+      "era": "egypt-ptolemies",
+      "sequence": 945,
+      "title": "Rome’s senate pulls down altars of Isis",
+      "summary": "The senate orders private shrines of the Egyptian gods to be destroyed. Worshippers keep building new ones."
+    },
+    {
+      "event": "isis-driven-from-rome",
+      "era": "egypt-rome",
+      "sequence": 972,
+      "title": "Isis is thrown into the Tiber",
+      "summary": "After a scandal the emperor Tiberius has priests of Isis killed and her statue thrown into the river."
+    },
+    {
+      "event": "iseum-of-rome",
+      "era": "egypt-rome",
+      "sequence": 974,
+      "title": "Isis gets a great temple in Rome",
+      "summary": "A temple of Isis and Serapis stands in the middle of Rome, decorated with obelisks and statues brought from Egypt."
+    },
+    {
+      "event": "vespasian-and-serapis",
+      "era": "egypt-rome",
+      "sequence": 976,
+      "title": "Serapis names an emperor",
+      "summary": "Vespasian visits the temple of Serapis at Alexandria and is said to heal two men in the god’s name. The story helps his claim to the throne."
+    },
+    {
+      "event": "pompeii-buried",
+      "era": "egypt-rome",
+      "sequence": 978,
+      "title": "Vesuvius buries a temple of Isis",
+      "summary": "The eruption covers Pompeii and its temple of Isis, with its paintings and statues. Its discovery in 1764 helps to start Europe’s fascination with Egypt."
+    },
+    {
+      "event": "golden-ass",
+      "era": "egypt-rome",
+      "title": "Isis saves a man turned into a donkey",
+      "summary": "In the novel The Golden Ass, by Apuleius, Isis appears as the one goddess behind all others and receives the hero into her mysteries."
     }
   ],
   "people": [

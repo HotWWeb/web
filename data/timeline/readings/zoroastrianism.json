@@ -150,6 +150,66 @@
           "ref": "Articles 13 and 64"
         }
       ]
+    },
+    {
+      "event": "mitanni-gods",
+      "era": "zoroastrianism-beginnings",
+      "sequence": 45,
+      "title": "Mitra and Varuna named in a treaty",
+      "summary": "A king of Mitanni, in northern Syria, swears by Mitra, Varuna, Indra and the Nasatya twins. Mitra is the god whom Iranians call Mithra.",
+      "note": "The names are closer to the Indian forms than to the Iranian ones. In the Avesta, Indra and the Nasatya appear as demons."
+    },
+    {
+      "event": "cyrus-cylinder",
+      "era": "zoroastrianism-achaemenids",
+      "sequence": 1060,
+      "summary": "A clay cylinder says that Marduk, god of Babylon, chose Cyrus of Persia as a just king. Cyrus sends captured gods back to their temples.",
+      "note": "It does not mention Ahura Mazda. Cyrus honoured the gods of the peoples he ruled, and his own faith is uncertain."
+    },
+    {
+      "event": "cambyses-in-egypt",
+      "era": "zoroastrianism-achaemenids",
+      "sequence": 1085,
+      "summary": "Cyrus's son conquers Egypt and takes the titles of a pharaoh. He honours the goddess Neith, as Persian kings often did with the gods of the lands they ruled."
+    },
+    {
+      "event": "persians-on-the-indus",
+      "era": "zoroastrianism-achaemenids",
+      "sequence": 1095
+    },
+    {
+      "event": "darius-temple-at-hibis",
+      "era": "zoroastrianism-achaemenids",
+      "sequence": 1098,
+      "summary": "Darius, who thanks Ahura Mazda at home, is shown on the walls of an Egyptian temple as a pharaoh among hundreds of gods.",
+      "note": "It shows how the Persian kings worked with local religion. It says little about what Darius himself believed."
+    },
+    {
+      "event": "babylon-revolts-against-xerxes",
+      "era": "zoroastrianism-achaemenids",
+      "sequence": 1103,
+      "note": "Some have linked this with the unnamed place in Xerxes's inscription against the daivas. The link is not proved, and how much damage he did in Babylon is debated."
+    },
+    {
+      "event": "pirates-and-mithras",
+      "era": "zoroastrianism-parthians",
+      "sequence": 1290,
+      "note": "Mithras is the Greek and Latin form of Mithra, the Iranian god of covenants. Plutarch wrote about 150 years later, and it is debated whether these rites had anything to do with Iranian worship or with the later Roman mysteries."
+    },
+    {
+      "event": "mithras-mysteries-begin",
+      "era": "zoroastrianism-parthians",
+      "sequence": 1460,
+      "note": "The god's name comes from the Iranian Mithra. The bull-killing scene and the seven grades are not known from Iran, and many scholars now think that the cult took shape in the Roman world."
+    },
+    {
+      "event": "diocletian-against-the-manichaeans",
+      "era": "zoroastrianism-sasanians",
+      "note": "Manichaeism is a separate religion. Zoroastrian priests in Persia had also turned against it and its founder."
+    },
+    {
+      "event": "cumont-on-mithras",
+      "era": "zoroastrianism-reform"
     }
   ]
 }

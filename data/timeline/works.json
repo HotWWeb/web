@@ -5270,11 +5270,6 @@
     "kind": "inscription"
   },
   {
-    "id": "apuleius",
-    "name": "Apuleius, The Golden Ass (Metamorphoses)",
-    "kind": "ancient novel"
-  },
-  {
     "id": "corpus-hermeticum",
     "name": "Corpus Hermeticum",
     "kind": "ancient religious text"
