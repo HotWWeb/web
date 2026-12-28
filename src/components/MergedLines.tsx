@@ -47,10 +47,18 @@ export function MergedLines({ merged, scale, lineOf }: Props) {
         const joins = joinOf(scale, lane);
         const dated = within(toPixel(scale, laneOf(chain.at(-1)!.host).firstDated));
         const undated = [lane.dawn && curve(joins - CURVE, joins, own, stretches[0]), `M ${within(joins)} ${stretches[0]} H ${dated}`];
-        const path = stretches.flatMap((y, i) => {
-          const start = i ? within(curves[i - 1].to) : dated;
-          const end = i < curves.length ? within(curves[i].from) : right;
-          return [end > start && `M ${start} ${y} H ${end}`, i < curves.length && curve(curves[i].from, curves[i].to, y, stretches[i + 1])];
+        // Two partings too close together to draw apart become one.
+        const partings: { from: number; to: number; y: number }[] = [];
+        curves.forEach(({ from, to }, i) => {
+          const last = partings.at(-1);
+          if (last && from < last.to) Object.assign(last, { to, y: stretches[i + 1] });
+          else partings.push({ from, to, y: stretches[i + 1] });
+        });
+        const starts = [{ to: dated, y: stretches[0] }, ...partings];
+        const path = starts.flatMap(({ to, y }, i) => {
+          const next = partings[i];
+          const [start, end] = [within(to), next ? within(next.from) : right];
+          return [end > start && `M ${start} ${y} H ${end}`, next && curve(next.from, next.to, y, next.y)];
         });
         return (
           <g key={tradition} data-tradition={tradition}>
