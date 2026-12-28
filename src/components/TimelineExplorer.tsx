@@ -8,7 +8,7 @@ import { carryView, toggleOpen } from "@/timeline/layout";
 import { groupByPlace } from "@/timeline/map";
 import { formatYear, positionToYear, SQUEEZED_BEFORE, yearToPosition } from "@/timeline/dates";
 import { buildTellings, tellOnce } from "@/timeline/readings";
-import { buildLane, sharedPrologue, type Range } from "@/timeline/placement";
+import { buildLane, shareOpenings, type Openings, type Range } from "@/timeline/placement";
 import type { Journey, Named, TimelineData, TimelineEvent } from "@/timeline/types";
 import { BasisLine } from "./BasisLine";
 import { EventList } from "./EventList";
@@ -48,9 +48,10 @@ const nameById = (items: Named[]) => new Map(items.map(({ id, name }) => [id, na
 
 function indexData(data: TimelineData) {
   const tellings = buildTellings(data);
-  const place = (prologue?: Range) => {
+  const eventsOf = (id: string) => [...tellings.byTradition.get(id)!.events.values()].filter(({ traditions }) => traditions.includes(id));
+  const place = (openings?: Openings) => {
     const lanes = data.traditions
-      .map(({ id, beginning }) => buildLane(id, [...tellings.byTradition.get(id)!.events.values()], data.eras, prologue, beginning))
+      .map(({ id, beginning }) => buildLane(id, eventsOf(id), data.eras, openings, beginning))
       .filter((lane) => lane !== null);
     // By telling, since traditions can place a shared event differently.
     const extents = new Map<TimelineEvent, Range>();
@@ -58,15 +59,15 @@ function indexData(data: TimelineData) {
       for (const { event, position } of lane.points) extents.set(event, { start: position, end: position });
       for (const { event, start, end } of lane.spans) extents.set(event, { start, end });
     }
-    return { lanes, extents };
+    const eraRanges = new Map<string, Range>(lanes.flatMap((lane) => lane.eras.map(({ era, start, end }) => [era.id, { start, end }])));
+    return { lanes, extents, eraRanges };
   };
-  // Closed bands line up their undated openings. An open tradition keeps them beside its own first date.
-  const aligned = place(sharedPrologue(data.events));
-  const { lanes } = aligned;
-  const separate = place();
+  // Traditions shown together line up their undated openings. One shown alone keeps them beside its own first date.
+  const together = place(shareOpenings(data.traditions.map(({ id }) => eventsOf(id))));
+  const { lanes } = together;
   return {
-    aligned,
-    separate,
+    together,
+    alone: place(),
     places: new Map(data.places.map((place) => [place.id, place])),
     placeNames: nameById(data.places),
     firstDated: Math.min(...lanes.map((lane) => lane.firstDated)),
@@ -76,7 +77,6 @@ function indexData(data: TimelineData) {
       start: Math.min(...lanes.map(({ range }) => range.start)),
       end: Math.max(...lanes.map(({ range }) => range.end), ...data.journeys.map((journey) => journeyRange(journey).end)),
     }),
-    eraRanges: new Map<string, Range>(separate.lanes.flatMap((lane) => lane.eras.map(({ era, start, end }) => [era.id, { start, end }]))),
     tellings,
     people: data.traditions.flatMap(({ id }) =>
       [...tellings.byTradition.get(id)!.people.values()].filter((person) => tellings.tellerOf(person) === id).sort((a, b) => a.sequence - b.sequence),
@@ -104,20 +104,17 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   const [openedIds, setOpenedIds] = useState<string[]>([]);
   const chosen = filters.traditions;
   /** The traditions shown in full. A single one has nothing to share the timeline with, so it is always open. */
-  const openAmong = (chosen: string[]) => {
-    const shown = data.traditions.filter(({ id }) => isTold([id], chosen));
-    return shown.length === 1 ? [shown[0].id] : openedIds.filter((id) => isTold([id], chosen));
-  };
-  const openIds = openAmong(chosen);
-  const { lanes: allLanes, extents } = openIds.length ? index.separate : index.aligned;
+  const openIds = chosen.length === 1 ? chosen : openedIds.filter((id) => isTold([id], chosen));
+  const placedFor = (chosen: string[]) => (chosen.length === 1 ? index.alone : index.together);
+  const { lanes: allLanes, extents } = placedFor(chosen);
   const lanes = useMemo(() => allLanes.filter(({ tradition }) => isTold([tradition], chosen)), [allLanes, chosen]);
   const single = lanes.length === 1;
-  /** The years of everything open, or of the whole timeline. */
-  const yearsOf = (ids: string[]) => {
-    const range = coveringRange(index.separate.lanes.filter(({ tradition }) => ids.includes(tradition)).map((lane) => lane.range));
-    return range ? frameRange(range) : index.limits;
+  /** The years of a tradition shown alone, or of the whole timeline, so that every one shown starts from the same point. */
+  const yearsOf = (chosen: string[]) => {
+    const lane = chosen.length === 1 && index.alone.lanes.find(({ tradition }) => tradition === chosen[0]);
+    return lane ? frameRange(lane.range) : index.limits;
   };
-  const home = yearsOf(openIds);
+  const home = yearsOf(chosen);
   const shownJourneys = useMemo(() => data.journeys.filter(({ traditions }) => isTold(traditions, chosen)), [data, chosen]);
   const { followed, setFollowed, bases, toggleBasis, journeys, journeysOf, include } = useFollowedPeople(shownJourneys, index.tellings);
   const following = followed.length > 0;
@@ -165,11 +162,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   const placeGroup = mode === "map" ? groups.find(({ place }) => place.id === placeId) : undefined;
   const yearAt = (position: number) => (position < index.firstDated ? "undated beginnings" : formatYear(positionToYear(position)));
 
-  const toggleTradition = (id: string, alongside: boolean) => {
-    const next = toggleOpen(openIds, id, alongside);
-    setOpenedIds(next);
-    glide((from) => carryView(from, home, yearsOf(next)));
-  };
+  const toggleTradition = (id: string, alongside: boolean) => setOpenedIds(toggleOpen(openIds, id, alongside));
 
   /** Moves the timeline only as far as it takes to bring an event into view, after moving to `years` if given. */
   const reveal = (extent: Range | undefined, years?: Range) => {
@@ -184,21 +177,23 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     });
   };
 
+  const withTradition = (chosen: string[], tradition: string) => (isTold([tradition], chosen) ? chosen : [...chosen, tradition]);
   /** Adds a tradition to those chosen, so that what it tells can be shown. */
   const allow = (tradition: string) =>
-    setFilters((current) => (isTold([tradition], current.traditions) ? current : { ...current, traditions: [...current.traditions, tradition] }));
+    setFilters((current) => ({ ...current, traditions: withTradition(current.traditions, tradition) }));
 
   /** Opens an event, and the tradition telling it if that is closed. */
   const select = (event: TimelineEvent) => {
     allow(tellerOf(event));
     setSelected(event);
     window.history.replaceState(null, "", `#${linkTo(event)}`);
-    const extent = index.separate.extents.get(event);
     const teller = tellerOf(event);
+    const next = withTradition(chosen, teller);
+    const extent = placedFor(next).extents.get(event);
     if (openIds.includes(teller)) return reveal(extent);
     setOpenedIds([teller]);
     // The map shows the events of the years in view, so there the years stay as they are.
-    reveal(extent, mode === "map" ? undefined : yearsOf([teller]));
+    reveal(extent, mode === "map" ? undefined : yearsOf(next));
   };
 
   const selectJourney = (next: Journey) => {
@@ -283,12 +278,12 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
       saveReligions(traditions);
       setFollowed(keepFollowed(followed, traditions, (id) => data.people.find((person) => person.id === id)?.traditions ?? []));
       if (journey && !isTold(journey.traditions, traditions)) setJourney(null);
-      if (next.era === filters.era) return glide((from) => carryView(from, home, yearsOf(openAmong(traditions))));
+      if (next.era === filters.era) return glide((from) => carryView(from, home, yearsOf(traditions)));
     }
     if (next.era === filters.era) return;
-    const range = index.eraRanges.get(next.era);
+    const range = placedFor(traditions).eraRanges.get(next.era);
     if (next.era && tradition && !openIds.includes(tradition)) setOpenedIds([tradition]);
-    glide(() => (range ? frameRange(range) : yearsOf(openAmong(traditions))));
+    glide(() => (range ? frameRange(range) : yearsOf(traditions)));
   };
 
   const place = selected ? matches.indexOf(selected) : -1;

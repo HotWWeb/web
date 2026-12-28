@@ -87,9 +87,10 @@ export function TimelineStage(props: Props) {
   const bottoms = merged.lanes.map((lane) => lineOf(lane.tradition) - band.line + (isOpen(lane) ? openHeight(lane) : band.height));
   /** How many traditions are further down than the part in view. */
   const below = bottoms.filter((bottom) => bottom > scrolled + size.height + band.height / 2).length;
-  const firstDated = Math.min(...lanes.map((lane) => lane.firstDated));
-  // Every story of the beginning is at one point while all bands are closed.
-  const dawnAt = opened ? undefined : lanes.find((lane) => lane.dawn)?.dawn?.position;
+  /** Where the years begin, after the undated openings. */
+  const firstDated = Math.min(...lanes.map((lane) => lane.prologue?.end ?? lane.firstDated));
+  // Every story of the beginning is at one point.
+  const dawnAt = lanes.find((lane) => lane.dawn)?.dawn?.position;
   const dawnX = dawnAt === undefined ? -Infinity : toPixel(scale, dawnAt);
   const ticks = buildTicks(scale, 84).filter(({ position }) => position >= firstDated && toPixel(scale, position) > dawnX + DAWN_LABEL);
   const squeezed = { start: firstDated, end: yearToPosition(SQUEEZED_BEFORE) };
