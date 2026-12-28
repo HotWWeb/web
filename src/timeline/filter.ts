@@ -13,7 +13,13 @@ export const NO_FILTERS: Filters = { traditions: [], era: "", region: "", query:
 /** Whether these leave out some of a tradition's own events. */
 export const isNarrowing = ({ era, region, query }: Filters) => Boolean(era || region || query.trim());
 
-export const isFiltering = (filters: Filters) => filters.traditions.length > 0 || isNarrowing(filters);
+/** Shows or hides a tradition. Showing them all is no limit, and the last one shown stays. */
+export function toggleShown(chosen: string[], id: string, all: string[]): string[] {
+  const shown = (other: string) => isTold([other], chosen);
+  const next = all.filter((other) => shown(other) !== (other === id));
+  if (!next.length) return chosen;
+  return next.length === all.length ? [] : next;
+}
 
 /** Whether something is told by any of the chosen traditions. */
 export const isTold = (tellers: string[], chosen: string[]) => !chosen.length || tellers.some((id) => chosen.includes(id));

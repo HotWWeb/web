@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useEffectEvent, useMemo, useState } from "react";
-import { filterEvents, isFiltering, isNarrowing, isTold, NO_FILTERS, type Filters } from "@/timeline/filter";
+import { filterEvents, isNarrowing, isTold, NO_FILTERS, type Filters } from "@/timeline/filter";
 import { coveringRange, journeyRange, BASES, keepFollowed, toggleFollowed } from "@/timeline/journeys";
 import { carryView, toggleOpen } from "@/timeline/layout";
 import { groupByPlace } from "@/timeline/map";
@@ -19,6 +19,8 @@ import { BASIS_NOTES } from "./notes";
 import { PeoplePanel } from "./PeoplePanel";
 import { buildTrack } from "./PeopleTracks";
 import { PlacePanel } from "./PlacePanel";
+import { ReligionFilter } from "./ReligionFilter";
+import { readReligions, saveReligions } from "./savedReligions";
 import { TimelineControls } from "./TimelineControls";
 import { TimelineStage, frameRange } from "./TimelineStage";
 import { useFollowedPeople } from "./useFollowedPeople";
@@ -89,7 +91,7 @@ function indexData(data: TimelineData) {
 
 export function TimelineExplorer({ data }: { data: TimelineData }) {
   const index = useMemo(() => indexData(data), [data]);
-  const [filters, setFilters] = useState<Filters>(NO_FILTERS);
+  const [filters, setFilters] = useState<Filters>(() => ({ ...NO_FILTERS, traditions: data.traditions.filter(({ shownFirst }) => shownFirst).map(({ id }) => id) }));
   const { byTradition, tellerOf, linkTo, find } = index.tellings;
   // Kept as told by the tradition they were opened from.
   const [selected, setSelected] = useState<TimelineEvent | null>(null);
@@ -126,6 +128,12 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   const matches = useMemo(() => filterEvents(lanes.flatMap((lane) => lane.events), filters), [lanes, filters]);
   const visible = useMemo(() => new Set(matches), [matches]);
   const events = useMemo(() => tellOnce(matches, openedIds, tellerOf), [matches, openedIds, tellerOf]);
+  /** How many more events pass the filters in the traditions that are not shown. */
+  const hidden = useMemo(() => {
+    if (!isNarrowing(filters)) return 0;
+    const shown = new Set(matches.map(({ id }) => id));
+    return new Set(filterEvents(allLanes.flatMap((lane) => lane.events), filters).map(({ id }) => id).filter((id) => !shown.has(id))).size;
+  }, [allLanes, filters, matches]);
   const tracks = useMemo(
     () => followed.flatMap(({ id, slot, teller }) => {
       const person = byTradition.get(teller)?.people.get(id);
@@ -234,6 +242,10 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     glide(() => (range ? frameRange(range) : home));
   };
 
+  const restore = useEffectEvent(() => {
+    const traditions = readReligions(data.traditions.map(({ id }) => id));
+    if (traditions) setFilters((current) => ({ ...current, traditions }));
+  });
   // A link such as /#pentecost or /#paul-to-rome opens that event or journey.
   const openLinked = useEffectEvent(() => {
     const { event, journey: linkedJourney } = find(window.location.hash.slice(1));
@@ -246,7 +258,12 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   });
   useEffect(() => {
     const onHashChange = () => openLinked();
-    onHashChange();
+    const onOpen = () => {
+      // First, because a link can add a religion to those shown.
+      restore();
+      openLinked();
+    };
+    onOpen();
     window.addEventListener("hashchange", onHashChange);
     return () => window.removeEventListener("hashchange", onHashChange);
   }, []);
@@ -263,6 +280,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     const next = tradition && !isTold([tradition], traditions) ? { ...changed, era: "" } : changed;
     setFilters(next);
     if (traditions !== chosen) {
+      saveReligions(traditions);
       setFollowed(keepFollowed(followed, traditions, (id) => data.people.find((person) => person.id === id)?.traditions ?? []));
       if (journey && !isTold(journey.traditions, traditions)) setJourney(null);
       if (next.era === filters.era) return glide((from) => carryView(from, home, yearsOf(openAmong(traditions))));
@@ -303,11 +321,14 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
 
       <main className={styles.main}>
         <div className={styles.content}>
-          <p className={styles.status} role="status">
-            {isFiltering(filters) ? `${events.length} of ${data.events.length} events` : `${events.length} events`}
-            {single ? "" : ` in ${lanes.length} traditions`}
-            {!events.length && ". Nothing matches. Try fewer words or clear the filters."}
-          </p>
+          <div className={styles.above}>
+            <ReligionFilter traditions={data.traditions} chosen={chosen} onChange={(traditions) => changeFilters({ ...filters, traditions })} />
+            <p className={styles.status} role="status">
+              {chosen.length ? `${chosen.length} of ${data.traditions.length}` : `All ${data.traditions.length}`} shown, with {events.length} {events.length === 1 ? "event" : "events"}
+              {hidden > 0 && `. ${hidden} more ${hidden === 1 ? "matches" : "match"} in religions not shown`}
+              {!events.length && !hidden && ". Nothing matches. Try fewer words or clear the filters."}
+            </p>
+          </div>
           {mode === "map" && (
             <>
               <EventMap groups={groups} chosen={chosen} places={index.places} framePlaces={framePlaces} selectedEvent={selected ?? undefined} selectedPlaceId={placeId} onSelectPlace={selectPlace}

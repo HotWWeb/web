@@ -16,7 +16,7 @@ const MAX_MARK = 22;
 const OVERLAP = 2;
 /** A band at least this high has room for a second row of periods. */
 const TWO_ROWS = 40;
-const MAX_BAND = 44;
+const MAX_BAND = 62;
 
 const CAPTION_LEFT = 12;
 /** Half the height of a caption and a little more, and about how wide one is. */

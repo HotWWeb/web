@@ -3,7 +3,7 @@
 | File | Holds |
 | --- | --- |
 | `events/<tradition>.json` | Events, one file per tradition that introduces them |
-| `traditions.json` | Religions and beliefs, in the order of their bands |
+| `traditions.json` | Religions and beliefs, in the order of their bands. Those marked `shownFirst` are what a new visitor sees |
 | `eras.json` | Eras, each belonging to one tradition |
 | `regions.json` | Broad regions for filtering |
 | `places.json` | Map points: WGS84 `lat` and `lng` in decimal degrees |

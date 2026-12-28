@@ -1,7 +1,6 @@
 import type { ReactNode } from "react";
-import { isFiltering, isTold, NO_FILTERS, type Filters } from "@/timeline/filter";
+import { isNarrowing, isTold, NO_FILTERS, type Filters } from "@/timeline/filter";
 import type { Era, Named } from "@/timeline/types";
-import { ReligionFilter } from "./ReligionFilter";
 import styles from "./TimelineExplorer.module.css";
 
 interface Props {
@@ -24,7 +23,6 @@ export function FilterBar({ filters, traditions, eras, regions, onChange, childr
         value={filters.query}
         onChange={(event) => onChange({ ...filters, query: event.target.value })}
       />
-      <ReligionFilter traditions={traditions} chosen={filters.traditions} onChange={(chosen) => onChange({ ...filters, traditions: chosen })} />
       <select id="era-filter" aria-label="Era" value={filters.era} onChange={(event) => onChange({ ...filters, era: event.target.value })}>
         <option value="">All eras</option>
         {traditions.filter(({ id }) => isTold([id], filters.traditions)).map((tradition) => (
@@ -37,7 +35,7 @@ export function FilterBar({ filters, traditions, eras, regions, onChange, childr
         <option value="">All regions</option>
         {regions.map((region) => <option key={region.id} value={region.id}>{region.name}</option>)}
       </select>
-      {isFiltering(filters) && <button type="button" onClick={() => onChange(NO_FILTERS)}>Clear</button>}
+      {isNarrowing(filters) && <button type="button" onClick={() => onChange({ ...NO_FILTERS, traditions: filters.traditions })}>Clear</button>}
       {children}
     </div>
   );

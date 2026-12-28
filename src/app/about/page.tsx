@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 // Everything here has to match what the site does. Check it again when adding a host, analytics, accounts or forms.
-const UPDATED = "27 December 2026";
+const UPDATED = "28 December 2026";
 const OWNER = "Kinetic Dragon";
 const EMAIL = "hotw@kineticdragon.co.za";
 
@@ -241,7 +241,8 @@ export default function About() {
           <p>
             {OWNER} is responsible for personal information collected through this site. The site has no accounts, forms,
             advertising or analytics, and sets no cookies. What you search for and choose stays in your browser and is
-            not sent to us.
+            not sent to us. The religions you choose to show are saved there for your next visit, until you clear this
+            site&apos;s data.
           </p>
           <h3>When you open the map</h3>
           <p>
