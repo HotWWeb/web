@@ -6,7 +6,7 @@ import { BASES, followedJourneys, journeyLegs, keepFollowed, MAX_FOLLOWED, toggl
 import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels, stackSpans, toggleOpen, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
 import { boundsOf, eventPlaces, groupByPlace, mapLine } from "./map.ts";
-import { chainOf, mergeBands } from "./merge.ts";
+import { mergeBands, stretchesOf } from "./merge.ts";
 import { buildLane, sharedPrologue } from "./placement.ts";
 import { buildTellings, tellOnce } from "./readings.ts";
 import type { EventDate, Journey, TimelineData, TimelineEvent } from "./types.ts";
@@ -77,9 +77,19 @@ test("a joined band can have another joined to it, which hands on what they all 
   const { branches, guests, lanes: drawn } = mergeBands(lanes, [link("u", "t", "c"), link("w", "u", "d")], [], new Set(all));
   assert.deepEqual(drawn.map(({ points }) => points.map((point) => point.event.id).join("")), ["abc", "d", "e"]);
   assert.equal(guests.get(all[1]), "w", "an event handed on twice keeps its teller");
-  assert.deepEqual(chainOf(branches, "w").map(({ host }) => host), ["u", "t"]);
+  // The bands are 10 apart, from the last up.
+  const heights = { t: 20, u: 10, w: 0 };
+  const way = (shown: typeof branches, id: string) => stretchesOf(shown, id, (other) => heights[other as keyof typeof heights]).map(({ middle, strand }) => [middle, strand]);
+  assert.deepEqual(way(branches, "w"), [[20, -2], [10, -1], [0, 0]]);
   const early = mergeBands(lanes, [link("u", "t", "c"), link("w", "u", "a")], [], new Set(all)).branches;
-  assert.deepEqual(chainOf(early, "w").map(({ host }) => host), ["t"], "it leaves the first line itself when it parts before its neighbour does");
+  assert.deepEqual(way(early, "w"), [[20, -2], [0, 0]], "it leaves the first line itself when it parts before its neighbour does");
+  const both = mergeBands(lanes, [link("u", "t", "a"), { ...link("w", "u", "d"), mutual: true }], [], new Set(all)).branches;
+  assert.deepEqual(way(both, "u"), [[20, -1], [5, 0.5], [10, 0]], "a line both part from is between them");
+  assert.deepEqual(way(both, "w"), [[20, -2], [5, -0.5], [0, 0]]);
+  const either = [link("w", "u", "d"), link("w", "t", "a"), link("u", "t", "c")];
+  const hostOfW = (shown: typeof lanes) => mergeBands(shown, either, [], new Set(all)).branches.get("w")?.host;
+  assert.equal(hostOfW(lanes), "u");
+  assert.equal(hostOfW([lanes[0], lanes[2]]), "t", "it joins another when its first choice is not shown");
 });
 
 test("an event whose date contradicts the story order keeps its date", () => {

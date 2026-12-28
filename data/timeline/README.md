@@ -12,7 +12,7 @@
 | `people-groups.json` | Headings that people are listed under, each belonging to one tradition |
 | `journeys/<tradition>.json` | Journeys, one file per tradition that introduces them |
 | `readings/<tradition>.json` | How a tradition tells events, people and journeys that another tradition introduced |
-| `links.json` | Traditions whose closed bands run along one line for a time |
+| `links.json` | Traditions whose closed bands run along one line for a time. A tradition can be listed with more than one other: its line joins the first that is next to it on the timeline |
 
 ## Event fields
 
@@ -75,6 +75,7 @@ A link joins a tradition's closed band to its neighbour's line from the beginnin
 
 - `tradition` and `with`: the tradition that branches off, and the one it runs along with. They must be next to each other in `traditions.json`, or the link is not drawn.
 - `until`: the last event of the shared stretch. It must be a `point` event told by both.
+- `mutual` (optional): `true` when neither broke away from the other. The shared line then runs between the two bands and both curve away from it.
 - `label`: a few words shown in the empty part of the band. `note`: one or two sentences shown when it is pointed at.
 - `certainty`: `accepted` if historians broadly agree, `debated` if they do not.
 - `sources`: as for events.

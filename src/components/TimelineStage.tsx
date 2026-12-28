@@ -5,6 +5,7 @@ import { buildTicks, padRange, toPixel } from "@/timeline/layout";
 import type { Lane, Range } from "@/timeline/placement";
 import type { Journey, Link, TimelineEvent } from "@/timeline/types";
 import { rangeBox } from "./laneGeometry";
+import { buildPaths } from "./joinedPaths";
 import { MergedLines } from "./MergedLines";
 import { PeopleTracks, tracksHeight, type Track } from "./PeopleTracks";
 import { layOutBands, TimelineBand } from "./TimelineBand";
@@ -81,6 +82,7 @@ export function TimelineStage(props: Props) {
     const heights = above.map((lane) => (isOpen(lane) ? openHeight(lane) : band.height) + GAP);
     return heights.reduce((sum, height) => sum + height, tracksHeight(tracks)) + band.line;
   };
+  const paths = buildPaths(merged, scale, lineOf);
   const bottoms = merged.lanes.map((lane) => lineOf(lane.tradition) - band.line + (isOpen(lane) ? openHeight(lane) : band.height));
   /** How many traditions are further down than the part in view. */
   const below = bottoms.filter((bottom) => bottom > scrolled + size.height + band.height / 2).length;
@@ -168,12 +170,12 @@ export function TimelineStage(props: Props) {
                 <div className={styles.plot}>
                   {open
                     ? <TimelineLane {...shared} height={openHeight(lane)} onSelectEra={onSelectEra} />
-                    : <TimelineBand {...shared} layout={band} lane={merged.lanes[i]} dawnAt={dawnAt} merged={merged} traditionNames={traditionNames} filtering={filtering} />}
+                    : <TimelineBand {...shared} layout={band} lane={merged.lanes[i]} dawnAt={dawnAt} merged={merged} path={paths.get(tradition)} top={lineOf(tradition) - band.line} traditionNames={traditionNames} filtering={filtering} />}
                 </div>
               </section>
             );
           })}
-          <MergedLines merged={merged} scale={scale} lineOf={lineOf} />
+          <MergedLines merged={merged} paths={paths} scale={scale} lineOf={lineOf} />
         </div>
         {tip && (
           <div className={styles.tip} data-below={tip.below} style={{ left: tip.x, top: tip.y }} aria-hidden="true">

@@ -161,6 +161,12 @@
   pointer-events: none;
 }
 
+/* Marks on a line between two bands reach over the band above. */
+.plot:has(> .band),
+.band {
+  overflow: clip visible;
+}
+
 .band button {
   pointer-events: auto;
 }
@@ -361,6 +367,31 @@
   width: 19px;
   height: 19px;
   background: radial-gradient(circle, var(--tone) 4px, var(--bg) 5px);
+}
+
+/* Half in the colour of each tradition. */
+.marker span:has(i) {
+  position: relative;
+  isolation: isolate;
+}
+
+.marker i {
+  position: absolute;
+  z-index: -1;
+  inset: -2px;
+  border: 2px solid var(--tone);
+  border-radius: 50%;
+  background: var(--tone);
+  clip-path: inset(0 0 50%);
+}
+
+.marker[data-precision="traditional"] i,
+.marker[data-precision="undated"] i {
+  background: none;
+}
+
+.marker[data-precision="undated"] i {
+  border-style: dotted;
 }
 
 .marker:hover span,
