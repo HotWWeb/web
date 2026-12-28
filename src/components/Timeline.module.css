@@ -24,7 +24,7 @@
   position: relative;
   display: flex;
   flex-direction: column;
-  overflow: hidden;
+  overflow: clip;
 }
 
 .lanes > * {
@@ -38,27 +38,44 @@
 }
 
 .tradition + .tradition {
-  border-top: 4px solid var(--bg);
+  border-top: 2px solid var(--bg);
+}
+
+/* Everything on the scale sits right of the column of names. */
+.plot {
+  position: relative;
+  margin-left: var(--gutter);
+  overflow: hidden;
 }
 
 .heading {
+  float: left;
   display: flex;
   align-items: center;
-  gap: 10px;
-  width: 100%;
-  padding: 0 20px;
+  gap: 8px;
+  width: var(--gutter);
+  padding: 0 8px 0 20px;
   border: 0;
   background: none;
-  font-size: 15px;
+  font-size: 14px;
+  line-height: 1.2;
   text-align: left;
-  white-space: nowrap;
 }
 
-.heading::before {
+/* The name of an open tradition stays in view, with its count below. */
+.heading:not([aria-expanded="false"]) {
+  position: sticky;
+  top: 0;
+  flex-wrap: wrap;
+  padding-block: 9px;
+  font-size: 15px;
+}
+
+.heading[aria-expanded]::before {
   content: "";
   flex: none;
-  width: 8px;
-  height: 8px;
+  width: 7px;
+  height: 7px;
   border: solid var(--tone);
   border-width: 0 3px 3px 0;
   transform: rotate(-45deg);
@@ -75,25 +92,16 @@
   inset: 0;
 }
 
-/* Joining lines pass behind the names. */
-.heading strong,
-.heading span {
-  position: relative;
-  z-index: 1;
-  background: var(--band);
-}
-
 .heading strong {
-  font-size: 17px;
-}
-
-.heading[aria-expanded="false"] {
-  font-size: 14px;
-  line-height: 1;
+  flex: 1;
 }
 
 .heading[aria-expanded="false"] strong {
-  font-size: 15px;
+  position: relative;
+  z-index: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .heading:hover strong {
@@ -103,29 +111,40 @@
 }
 
 .heading:focus-visible {
-  outline-offset: -4px;
+  outline-offset: -3px;
 }
-
 
 .heading span {
   color: var(--ink-soft);
 }
 
+.heading:not([aria-expanded="false"]) span {
+  flex-basis: 100%;
+}
+
 .alongside {
   position: absolute;
-  top: 1px;
-  right: 12px;
-  height: 24px;
-  padding: 0 10px;
+  z-index: 1;
+  top: 50%;
+  left: calc(var(--gutter) - 26px);
+  width: 22px;
+  height: 22px;
+  padding: 0;
   border: 1px solid var(--tone);
-  border-radius: 6px;
+  border-radius: 5px;
   background: var(--bg);
-  font-size: 14px;
+  font-size: 16px;
+  line-height: 1;
+  transform: translateY(-50%);
 }
 
 .alongside:hover {
   background: var(--tone);
   color: var(--on-tone);
+}
+
+.heading:has(+ .alongside) {
+  padding-right: 32px;
 }
 
 .tradition:has(> .heading[aria-expanded="false"]:hover) {
@@ -148,12 +167,25 @@
 
 .band .marker {
   z-index: 1;
-  height: 26px;
+  width: calc(var(--mark) + 4px);
+  height: calc(var(--mark) + 4px);
 }
 
-.band .marker[data-precision="cluster"] span {
-  width: 22px;
-  height: 22px;
+.band .marker span {
+  width: min(13px, var(--mark) - 5px);
+  height: min(13px, var(--mark) - 5px);
+}
+
+.band .marker[data-precision="cluster"] span,
+.band .marker[data-precision="dawn"] span {
+  width: var(--mark);
+  height: var(--mark);
+  font-size: max(11px, var(--mark) * 0.63);
+}
+
+.band .marker[data-precision="dawn"] span {
+  max-width: 19px;
+  max-height: 19px;
 }
 
 .era {
@@ -211,8 +243,8 @@
 
 .merged {
   position: absolute;
-  inset: 0;
-  width: 100%;
+  inset: 0 0 0 var(--gutter);
+  width: calc(100% - var(--gutter));
   height: 100%;
   pointer-events: none;
 }
@@ -229,7 +261,6 @@
 
 .caption {
   position: absolute;
-  top: 2px;
   margin: 0;
   overflow: hidden;
   color: var(--ink-soft);
@@ -353,9 +384,17 @@
 }
 
 .span[data-slim="true"] {
-  height: 9px;
+  height: 5px;
   padding: 0;
-  border-radius: 2px;
+  border-radius: 1px;
+  overflow: visible;
+}
+
+/* Easier to point at than it looks. */
+.span[data-slim="true"]::after {
+  content: "";
+  position: absolute;
+  inset: -4px 0 -2px;
 }
 
 .span[data-traditional="true"] {
@@ -388,11 +427,32 @@
   transform: translate(-50%, 6px);
 }
 
+.foot {
+  position: relative;
+}
+
+.below {
+  position: absolute;
+  top: 3px;
+  left: 14px;
+  height: 24px;
+  padding: 0 8px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: var(--bg);
+  font-size: 14px;
+  line-height: 1;
+}
+
+.below:hover {
+  border-color: var(--ink);
+}
+
 .axis {
   position: relative;
   height: 30px;
+  margin-left: var(--gutter);
   overflow: hidden;
-  border-bottom: 1px solid var(--line);
 }
 
 .axis i {
@@ -416,7 +476,7 @@
 
 .axis em {
   position: absolute;
-  left: 20px;
+  left: 6px;
   top: 7px;
   color: var(--ink-soft);
   font-size: 15px;
@@ -428,6 +488,7 @@
   display: flex;
   gap: 8px;
   padding: 10px 20px 0;
+  border-top: 1px solid var(--line);
 }
 
 .controls button {
@@ -479,9 +540,32 @@
 }
 
 @media (max-width: 700px) {
-  /* There is only room for part of the timeline, so the people being followed come first. */
-  .lanes > .track {
-    order: -1;
+  .heading,
+  .track h3 {
+    padding-left: 10px;
+    font-size: 13px;
+  }
+
+  .heading[aria-expanded="false"] strong {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    font-size: 12px;
+    line-height: 13px;
+    white-space: normal;
+  }
+
+  /* Leaves the room to the name. */
+  .heading[aria-expanded="false"]::before {
+    display: none;
+  }
+
+  .heading:not([aria-expanded="false"]) {
+    font-size: 14px;
+  }
+
+  .below {
+    left: 8px;
   }
 
   .controls {
@@ -497,21 +581,34 @@
 .track {
   position: relative;
   overflow: hidden;
-  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
   background: var(--bg);
 }
 
 .track h3 {
+  float: left;
   display: flex;
   align-items: center;
   gap: 8px;
-  height: 28px;
-  padding-left: 20px;
-  font: 700 15px/1 var(--font-text), system-ui, sans-serif;
+  width: var(--gutter);
+  height: 36px;
+  padding: 0 8px 0 18px;
+  font: 700 14px/1.2 var(--font-text), system-ui, sans-serif;
+}
+
+.track h3 span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.track .plot {
+  height: 100%;
 }
 
 .track h3::before {
   content: "";
+  flex: none;
   width: 12px;
   height: 12px;
   border-radius: 50%;

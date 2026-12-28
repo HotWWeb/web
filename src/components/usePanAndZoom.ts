@@ -4,8 +4,8 @@ import type { Range } from "@/timeline/placement";
 
 const DRAG_THRESHOLD = 5;
 
-/** Drag or scroll sideways to move; pinch, or Ctrl/⌘ and scroll, to zoom. Vertical scrolling is left alone. */
-export function usePanAndZoom(ref: RefObject<HTMLElement | null>, jump: (change: (view: Range) => Range) => void) {
+/** Works on the part of an element right of its names. Drag or scroll sideways to move; pinch, or Ctrl/⌘ and scroll, to zoom. Vertical scrolling is left alone. */
+export function usePanAndZoom(ref: RefObject<HTMLElement | null>, jump: (change: (view: Range) => Range) => void, gutter: number) {
   useEffect(() => {
     const element = ref.current;
     if (!element) return;
@@ -13,14 +13,15 @@ export function usePanAndZoom(ref: RefObject<HTMLElement | null>, jump: (change:
     let travelled = 0;
     let dragging = false;
 
-    const localX = (clientX: number) => clientX - element.getBoundingClientRect().left;
+    const localX = (clientX: number) => clientX - element.getBoundingClientRect().left - gutter;
+    const width = () => element.clientWidth - gutter;
     const pan = (pixels: number) =>
       jump((view) => {
-        const shift = (pixels / element.clientWidth) * (view.end - view.start);
+        const shift = (pixels / width()) * (view.end - view.start);
         return { start: view.start - shift, end: view.end - shift };
       });
     const zoom = (factor: number, x: number) =>
-      jump((view) => zoomView(view, factor, toPosition({ view, width: element.clientWidth }, x)));
+      jump((view) => zoomView(view, factor, toPosition({ view, width: width() }, x)));
 
     const onWheel = (event: WheelEvent) => {
       if (event.ctrlKey || event.metaKey) {
@@ -83,5 +84,5 @@ export function usePanAndZoom(ref: RefObject<HTMLElement | null>, jump: (change:
       window.removeEventListener("pointercancel", onPointerEnd);
       element.removeEventListener("click", onClick, true);
     };
-  }, [ref, jump]);
+  }, [ref, jump, gutter]);
 }

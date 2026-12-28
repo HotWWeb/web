@@ -8366,6 +8366,7 @@
     ],
     "traditions": [
       "catholicism",
+      "africa",
       "orthodoxy"
     ],
     "sources": [
@@ -12819,7 +12820,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "africa"
     ],
     "sources": [
       {
@@ -12849,7 +12851,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "north-america"
     ],
     "sources": [
       {
@@ -12944,7 +12947,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "north-america"
     ],
     "sources": [
       {
@@ -13010,7 +13014,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "aztec"
     ],
     "sources": [
       {
@@ -13926,6 +13931,7 @@
     ],
     "traditions": [
       "catholicism",
+      "africa",
       "protestantism"
     ],
     "sources": [
@@ -14720,7 +14726,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "north-america"
     ],
     "sources": [
       {

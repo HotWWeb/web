@@ -1,0 +1,355 @@
+[
+  {
+    "id": "biraban-goes-home",
+    "title": "Biraban returns to his people",
+    "summary": "Raised in a Sydney barracks, he goes home and becomes a leader and teacher.",
+    "people": [
+      "biraban"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1820,
+      "end": 1841
+    },
+    "sequence": 28200,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "event": "biraban-and-threlkeld",
+    "stops": [
+      {
+        "place": "sydney",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1820,
+          "end": 1821
+        },
+        "summary": "Taken as a child, he learns English from soldiers.",
+        "sources": [
+          {
+            "work": "threlkeld",
+            "ref": "The language of the Awabakal"
+          }
+        ]
+      },
+      {
+        "place": "newcastle-nsw",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1825,
+          "end": 1841
+        },
+        "summary": "He is initiated in 1826, and works with Threlkeld on the Gospel of Luke.",
+        "event": "biraban-and-threlkeld",
+        "sources": [
+          {
+            "work": "threlkeld",
+            "ref": "The language of the Awabakal"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "truganini-life",
+    "title": "Truganini’s exile",
+    "summary": "She leaves her island in the hope of saving her people.",
+    "people": [
+      "truganini"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1830,
+      "end": 1876
+    },
+    "sequence": 28300,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "event": "wybalenna",
+    "stops": [
+      {
+        "place": "bruny-island",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1830,
+          "end": 1830
+        },
+        "summary": "She sets out with George Augustus Robinson to persuade others to lay down their spears.",
+        "sources": [
+          {
+            "work": "ryan-tasmania",
+            "ref": "The friendly mission"
+          }
+        ]
+      },
+      {
+        "place": "wybalenna",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1835,
+          "end": 1838
+        },
+        "summary": "She sees people sicken and die.",
+        "event": "wybalenna",
+        "sources": [
+          {
+            "work": "ryan-tasmania",
+            "ref": "Wybalenna"
+          }
+        ]
+      },
+      {
+        "place": "melbourne",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1839,
+          "end": 1842
+        },
+        "summary": "She joins four others in a war of their own against settlers. Two are hanged.",
+        "sources": [
+          {
+            "work": "ryan-tasmania",
+            "ref": "Port Phillip"
+          }
+        ]
+      },
+      {
+        "place": "oyster-cove",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1847,
+          "end": 1873
+        },
+        "summary": "She lives close to her own country again. After her death in 1876 her skeleton is put on show. Her ashes were scattered near Bruny Island in 1976.",
+        "sources": [
+          {
+            "work": "ryan-tasmania",
+            "ref": "Oyster Cove"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "barak-walks-to-melbourne",
+    "title": "Barak walks for Coranderrk",
+    "summary": "He walks some 60 kilometres to Parliament, more than once, to plead for his people’s home.",
+    "people": [
+      "william-barak"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1863,
+      "end": 1903
+    },
+    "sequence": 28630,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "event": "coranderrk",
+    "stops": [
+      {
+        "place": "coranderrk-station",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1863,
+          "end": 1863
+        },
+        "summary": "He helps to found the settlement.",
+        "event": "coranderrk",
+        "sources": [
+          {
+            "work": "barwick-coranderrk",
+            "ref": "The founding"
+          }
+        ]
+      },
+      {
+        "place": "melbourne",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1881,
+          "end": 1886
+        },
+        "summary": "He leads marches to speak with ministers.",
+        "sources": [
+          {
+            "work": "barwick-coranderrk",
+            "ref": "The fight for the land"
+          }
+        ]
+      },
+      {
+        "place": "coranderrk-station",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1886,
+          "end": 1903
+        },
+        "summary": "He paints ceremonies in ochre and dies here in 1903.",
+        "sources": [
+          {
+            "work": "barwick-coranderrk",
+            "ref": "Barak’s last years"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "unaipon-travels",
+    "title": "Unaipon on the road",
+    "summary": "For fifty years he walks the southeast selling books, preaching and collecting stories.",
+    "people": [
+      "david-unaipon"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1909,
+      "end": 1967
+    },
+    "sequence": 29090,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "event": "unaipon-tells-the-legends",
+    "stops": [
+      {
+        "place": "raukkan",
+        "certainty": "known",
+        "summary": "He grows up at the Point McLeay mission.",
+        "sources": [
+          {
+            "work": "unaipon",
+            "ref": "Introduction to the 2001 edition"
+          }
+        ]
+      },
+      {
+        "place": "adelaide",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1909,
+          "end": 1930
+        },
+        "summary": "He patents a shearing tool here and publishes his first legends.",
+        "sources": [
+          {
+            "work": "unaipon",
+            "ref": "Introduction to the 2001 edition"
+          }
+        ]
+      },
+      {
+        "place": "raukkan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1950,
+          "end": 1967
+        },
+        "summary": "He comes home and works on a machine to run for ever until he dies.",
+        "sources": [
+          {
+            "work": "unaipon",
+            "ref": "Introduction to the 2001 edition"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mabo-from-mer-to-the-court",
+    "title": "Eddie Mabo’s long case",
+    "summary": "Sent away from his island as a young man, he goes to law to prove that it is his.",
+    "people": [
+      "eddie-mabo"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1957,
+      "end": 1995
+    },
+    "sequence": 29570,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "event": "mabo-decision",
+    "stops": [
+      {
+        "place": "mer",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1957,
+          "end": 1957
+        },
+        "summary": "He leaves for the mainland.",
+        "sources": [
+          {
+            "work": "australia-courts",
+            "ref": "Mabo v Queensland (No 2), 3 June 1992"
+          }
+        ]
+      },
+      {
+        "place": "townsville",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1974,
+          "end": 1992
+        },
+        "summary": "While a gardener at the university he learns that the state claims his land. He dies five months before the judgment.",
+        "sources": [
+          {
+            "work": "press-australia",
+            "ref": "Eddie Mabo"
+          }
+        ]
+      },
+      {
+        "place": "mer",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1995,
+          "end": 1995
+        },
+        "summary": "After vandals attack his grave, he is buried at home with a rite not seen for 80 years.",
+        "sources": [
+          {
+            "work": "press-australia",
+            "ref": "The reburial of Eddie Mabo"
+          }
+        ]
+      }
+    ]
+  }
+]

@@ -18,7 +18,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -252,7 +253,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -360,7 +362,9 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism",
+      "buddhism"
     ],
     "sources": [
       {
@@ -391,7 +395,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -426,7 +431,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "zoroastrianism"
     ],
     "sources": [
       {
@@ -456,7 +462,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -631,7 +638,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -730,7 +738,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -822,7 +831,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -990,7 +1000,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1177,7 +1188,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1237,7 +1249,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1335,7 +1348,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1374,37 +1388,6 @@
         "ref": "Group of Monuments at Mahabalipuram (site 249)"
       }
     ]
-  },
-  {
-    "id": "parsis-reach-india",
-    "title": "The Parsis find a home",
-    "summary": "Zoroastrians leave Persia after the Muslim conquest and land in Gujarat. The king lets them stay if they speak his language and wear local dress, and they light a sacred fire.",
-    "kind": "point",
-    "date": {
-      "precision": "traditional",
-      "start": 716,
-      "end": 936
-    },
-    "sequence": 17160,
-    "era": "india-regional",
-    "region": "india",
-    "place": "Sanjan, Gujarat",
-    "locations": [
-      {
-        "place": "sanjan",
-        "certainty": "known"
-      }
-    ],
-    "traditions": [
-      "india"
-    ],
-    "sources": [
-      {
-        "work": "qissa-i-sanjan",
-        "ref": "Whole poem"
-      }
-    ],
-    "note": "The story was written down in 1599. Dates between 716 and 936 have been proposed."
   },
   {
     "id": "martand-temple",
@@ -1521,7 +1504,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1552,7 +1536,8 @@
     ],
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {
@@ -1586,7 +1571,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1681,7 +1667,8 @@
     ],
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {
@@ -1711,7 +1698,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1806,7 +1794,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1872,7 +1861,8 @@
     ],
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {
@@ -1902,7 +1892,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -2001,7 +1992,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -2166,7 +2158,8 @@
     ],
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {
@@ -2265,7 +2258,8 @@
     ],
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "sikhism"
     ],
     "sources": [
       {
@@ -2330,7 +2324,9 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism",
+      "hinduism"
     ],
     "sources": [
       {
@@ -2554,7 +2550,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -2619,7 +2616,9 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism",
+      "islam"
     ],
     "sources": [
       {
@@ -2749,7 +2748,9 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism",
+      "hinduism"
     ],
     "sources": [
       {
@@ -2815,7 +2816,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -2876,7 +2878,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -3001,7 +3004,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -3258,7 +3262,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -3292,7 +3297,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -3363,7 +3369,8 @@
     "route": true,
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {

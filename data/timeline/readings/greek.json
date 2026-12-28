@@ -88,6 +88,20 @@
       "event": "antiochus-of-commagene",
       "era": "greek-roman",
       "sequence": 1680
+    },
+    {
+      "event": "isis-crosses-the-sea",
+      "era": "greek-hellenistic",
+      "sequence": 1545,
+      "title": "Isis comes to Greece",
+      "summary": "Egyptians at Piraeus, the port of Athens, already have a temple of Isis. Her worship spreads through the islands, and Delos becomes one of its main centres."
+    },
+    {
+      "event": "plutarch-on-isis",
+      "era": "greek-roman",
+      "sequence": 1705,
+      "title": "Plutarch explains Isis and Osiris",
+      "summary": "The philosopher, himself a priest of Apollo at Delphi, retells the Egyptian myth. He argues that all peoples honour the same gods under different names."
     }
   ]
 }

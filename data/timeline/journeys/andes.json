@@ -1,0 +1,545 @@
+[
+  {
+    "id": "naymlap-lands",
+    "title": "Naymlap comes by raft",
+    "summary": "He arrives with his court from an unknown land to the south.",
+    "people": [
+      "naymlap-of-lambayeque"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 800,
+      "end": 1000
+    },
+    "sequence": 18000,
+    "traditions": [
+      "andes"
+    ],
+    "event": "naymlap",
+    "stops": [
+      {
+        "place": "batan-grande",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He builds a temple for the green idol Yampallec, whose name lives on in Lambayeque.",
+        "sources": [
+          {
+            "work": "cabello-balboa",
+            "ref": "Book 3, chapter 17"
+          }
+        ]
+      }
+    ],
+    "note": "Legend, written down in 1586."
+  },
+  {
+    "id": "manco-capac-to-cusco",
+    "title": "From the cave to Cusco",
+    "summary": "He leads his brothers and sisters to a valley where a golden rod sinks into the earth.",
+    "people": [
+      "manco-capac"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1200,
+      "end": 1200
+    },
+    "sequence": 22000,
+    "traditions": [
+      "andes"
+    ],
+    "event": "manco-capac-founds-cusco",
+    "stops": [
+      {
+        "place": "pacaritambo",
+        "certainty": "traditional",
+        "summary": "They step out of a window in the rock.",
+        "event": "inca-ancestors-emerge",
+        "sources": [
+          {
+            "work": "sarmiento",
+            "ref": "Chapter 11"
+          }
+        ]
+      },
+      {
+        "place": "cusco",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He settles where the Temple of the Sun will stand.",
+        "event": "manco-capac-founds-cusco",
+        "sources": [
+          {
+            "work": "sarmiento",
+            "ref": "Chapter 13"
+          }
+        ]
+      }
+    ],
+    "note": "Legend, written down after 1550. In Garcilaso’s version he comes from Lake Titicaca."
+  },
+  {
+    "id": "topa-inca-at-titicaca",
+    "title": "Topa Inca visits the Island of the Sun",
+    "summary": "The emperor makes the lake’s sacred rock a shrine for the whole empire.",
+    "people": [
+      "topa-inca"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1471,
+      "end": 1493
+    },
+    "sequence": 24710,
+    "traditions": [
+      "andes"
+    ],
+    "event": "sun-island-pilgrimage",
+    "stops": [
+      {
+        "place": "cusco",
+        "certainty": "known",
+        "summary": "He rules from Cusco.",
+        "sources": [
+          {
+            "work": "cobo",
+            "ref": "Book 12, chapter 13"
+          }
+        ]
+      },
+      {
+        "place": "copacabana",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He settles people from many provinces here to serve the pilgrims.",
+        "sources": [
+          {
+            "work": "cobo",
+            "ref": "Book 13, chapter 18"
+          }
+        ]
+      },
+      {
+        "place": "lake-titicaca-sun-island",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He fasts and prays at the rock.",
+        "sources": [
+          {
+            "work": "cobo",
+            "ref": "Book 13, chapter 18"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maiden-to-the-summit",
+    "title": "The Maiden walks to the mountain",
+    "summary": "Study of her hair suggests that she was chosen about a year before and fed on finer food.",
+    "people": [
+      "llullaillaco-maiden"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1480,
+      "end": 1532
+    },
+    "sequence": 24800,
+    "traditions": [
+      "andes"
+    ],
+    "event": "llullaillaco-children",
+    "stops": [
+      {
+        "place": "cusco",
+        "certainty": "approximate",
+        "summary": "Children chosen for sacrifice were blessed in the capital.",
+        "sources": [
+          {
+            "work": "reinhard-ceruti",
+            "ref": "Llullaillaco"
+          }
+        ]
+      },
+      {
+        "place": "llullaillaco",
+        "certainty": "known",
+        "by": "land",
+        "summary": "She is left near the summit with two younger children.",
+        "event": "llullaillaco-children",
+        "sources": [
+          {
+            "work": "reinhard-ceruti",
+            "ref": "Llullaillaco"
+          }
+        ]
+      }
+    ],
+    "note": "No written account tells of these children. Their route is worked out from their hair, clothes and Inca roads."
+  },
+  {
+    "id": "atahualpa-to-cajamarca",
+    "title": "Atahualpa’s last year",
+    "summary": "Victorious over his brother, he meets the Spaniards on the way south.",
+    "people": [
+      "atahualpa"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1532,
+      "end": 1533
+    },
+    "sequence": 25320,
+    "traditions": [
+      "andes"
+    ],
+    "event": "atahualpa-captured",
+    "stops": [
+      {
+        "place": "quito",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1532,
+          "end": 1532
+        },
+        "summary": "He has ruled the north from here.",
+        "sources": [
+          {
+            "work": "xerez",
+            "ref": "Atahualpa’s own account"
+          }
+        ]
+      },
+      {
+        "place": "huamachuco",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1532,
+          "end": 1532
+        },
+        "summary": "He destroys the oracle that spoke against him.",
+        "event": "atahualpa-destroys-an-oracle",
+        "sources": [
+          {
+            "work": "betanzos",
+            "ref": "Part Two, chapter 16"
+          }
+        ]
+      },
+      {
+        "place": "cajamarca",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1532,
+          "end": 1533
+        },
+        "summary": "He is captured in November 1532 and strangled in July 1533, after baptism.",
+        "event": "atahualpa-captured",
+        "sources": [
+          {
+            "work": "xerez",
+            "ref": "Cajamarca"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hernando-pizarro-to-pachacamac",
+    "title": "A ride to the oracle",
+    "summary": "He rides with about twenty horsemen to find the temple’s gold.",
+    "people": [
+      "hernando-pizarro"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1533,
+      "end": 1533
+    },
+    "sequence": 25330,
+    "traditions": [
+      "andes"
+    ],
+    "event": "pachacamac-idol-broken",
+    "stops": [
+      {
+        "place": "cajamarca",
+        "certainty": "known",
+        "summary": "He leaves on 5 January.",
+        "sources": [
+          {
+            "work": "estete",
+            "ref": "The departure from Cajamarca"
+          }
+        ]
+      },
+      {
+        "place": "pachacamac",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He breaks the idol, but finds that the priests have hidden most of the gold.",
+        "event": "pachacamac-idol-broken",
+        "sources": [
+          {
+            "work": "estete",
+            "ref": "Pachacamac"
+          }
+        ]
+      },
+      {
+        "place": "jauja",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He meets Atahualpa’s general and brings him back to Cajamarca.",
+        "sources": [
+          {
+            "work": "estete",
+            "ref": "The return through Jauja"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "manco-inca-to-vilcabamba",
+    "title": "Manco Inca leaves for the forest",
+    "summary": "From puppet king to leader of a free Inca state.",
+    "people": [
+      "manco-inca"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1536,
+      "end": 1545
+    },
+    "sequence": 25360,
+    "traditions": [
+      "andes"
+    ],
+    "event": "manco-inca-rises",
+    "stops": [
+      {
+        "place": "cusco",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1536,
+          "end": 1536
+        },
+        "summary": "He besieges the city for ten months.",
+        "event": "manco-inca-rises",
+        "sources": [
+          {
+            "work": "titu-cusi",
+            "ref": "The siege of Cusco"
+          }
+        ]
+      },
+      {
+        "place": "ollantaytambo",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1536,
+          "end": 1537
+        },
+        "summary": "He floods the plain and beats back Hernando Pizarro.",
+        "sources": [
+          {
+            "work": "titu-cusi",
+            "ref": "The siege of Cusco"
+          }
+        ]
+      },
+      {
+        "place": "vitcos",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1537,
+          "end": 1545
+        },
+        "summary": "He rules in the hills until Spanish guests murder him.",
+        "sources": [
+          {
+            "work": "titu-cusi",
+            "ref": "The death of Manco Inca"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tupac-amaru-brought-to-cusco",
+    "title": "The last Inca is brought to Cusco",
+    "summary": "He is chased down the rivers with his wife, who is about to give birth.",
+    "people": [
+      "tupac-amaru"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1572,
+      "end": 1572
+    },
+    "sequence": 25720,
+    "traditions": [
+      "andes"
+    ],
+    "event": "tupac-amaru-beheaded",
+    "stops": [
+      {
+        "place": "vilcabamba",
+        "certainty": "known",
+        "summary": "He flees as Spanish troops come near.",
+        "sources": [
+          {
+            "work": "sarmiento",
+            "ref": "The end of the Incas of Vilcabamba"
+          }
+        ]
+      },
+      {
+        "place": "cusco",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He is led in with a golden chain about his neck, baptised and beheaded.",
+        "event": "tupac-amaru-beheaded",
+        "sources": [
+          {
+            "work": "guaman-poma-text",
+            "ref": "The death of Tupac Amaru"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tito-yupanqui-carves-mary",
+    "title": "An Inca sculptor learns his craft",
+    "summary": "Laughed at for his first statue, he goes to the silver city to learn.",
+    "people": [
+      "tito-yupanqui"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1580,
+      "end": 1583
+    },
+    "sequence": 25800,
+    "traditions": [
+      "andes"
+    ],
+    "event": "copacabana-virgin",
+    "stops": [
+      {
+        "place": "copacabana",
+        "certainty": "known",
+        "summary": "His first clay Mary is thrown out of the church.",
+        "sources": [
+          {
+            "work": "ramos-gavilan",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "potosi",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He studies carving and makes a new image.",
+        "sources": [
+          {
+            "work": "ramos-gavilan",
+            "ref": "Book 2"
+          }
+        ]
+      },
+      {
+        "place": "copacabana",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1583,
+          "end": 1583
+        },
+        "summary": "She is carried into the town on 2 February.",
+        "event": "copacabana-virgin",
+        "sources": [
+          {
+            "work": "ramos-gavilan",
+            "ref": "Book 2"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "avila-hunts-idols",
+    "title": "Ávila’s campaign",
+    "summary": "A parish priest accused by his own people turns to hunting their gods.",
+    "people": [
+      "francisco-de-avila"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1597,
+      "end": 1609
+    },
+    "sequence": 25970,
+    "traditions": [
+      "andes"
+    ],
+    "event": "extirpation-begins",
+    "stops": [
+      {
+        "place": "huarochiri",
+        "certainty": "known",
+        "summary": "He serves in San Damián and collects word of huacas and mummies.",
+        "event": "huarochiri-manuscript",
+        "sources": [
+          {
+            "work": "arriaga",
+            "ref": "The beginning of the visits"
+          }
+        ]
+      },
+      {
+        "place": "lima",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1609,
+          "end": 1609
+        },
+        "summary": "He brings cartloads of images to be burned.",
+        "event": "extirpation-begins",
+        "sources": [
+          {
+            "work": "arriaga",
+            "ref": "The beginning of the visits"
+          }
+        ]
+      }
+    ]
+  }
+]

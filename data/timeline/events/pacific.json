@@ -1,0 +1,1652 @@
+[
+  {
+    "id": "many-beginnings-of-the-pacific",
+    "title": "Many islands, many beginnings",
+    "summary": "The Pacific has thousands of inhabited islands and more than a thousand languages. Some peoples tell of gods who part the sky from the earth or sea, others of a shell, an octopus or a pair of ancestors. Many ancestors arrive by canoe.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "pacific-beginnings",
+    "region": "oceania",
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "grey-polynesian",
+        "ref": "The children of heaven and earth"
+      },
+      {
+        "work": "henry-ancient-tahiti",
+        "ref": "The creation"
+      },
+      {
+        "work": "grimble-gilbert",
+        "ref": "Nareau"
+      }
+    ],
+    "note": "Each entry here names the people whose belief it is. The islands of Polynesia share many gods, because their peoples share ancestors. Those of Melanesia and Micronesia are far more varied."
+  },
+  {
+    "id": "rangi-and-papa",
+    "title": "Sky and earth are pushed apart",
+    "summary": "Māori tell that Ranginui, the sky, and Papatūānuku, the earth, held each other so tightly that their children lived in the dark. Tāne, god of forests, lay on his back and pushed them apart with his feet. Rain is the sky’s grief and mist is the earth’s.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "pacific-beginnings",
+    "region": "oceania",
+    "place": "Aotearoa New Zealand",
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "grey-polynesian",
+        "ref": "The children of heaven and earth"
+      }
+    ]
+  },
+  {
+    "id": "taaroa-in-the-shell",
+    "title": "Taʻaroa breaks out of his shell",
+    "summary": "In the Society Islands, Taʻaroa sits alone in a shell in endless dark. He calls and no one answers, so he cracks the shell. One half becomes the sky and the other the rock and sand of the earth.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "pacific-beginnings",
+    "region": "oceania",
+    "place": "Raiatea, French Polynesia",
+    "locations": [
+      {
+        "place": "taputapuatea",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "henry-ancient-tahiti",
+        "ref": "The creation"
+      }
+    ]
+  },
+  {
+    "id": "maui-fishes-up-the-islands",
+    "title": "Māui fishes up the islands",
+    "summary": "From Tonga to Hawaiʻi and New Zealand people tell of a trickster who pulls land out of the sea with a magic hook, slows the sun with ropes and steals fire. He dies trying to win endless life from the goddess of death.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "pacific-beginnings",
+    "region": "oceania",
+    "place": "Hikurangi, New Zealand",
+    "locations": [
+      {
+        "place": "te-ika-a-maui",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "grey-polynesian",
+        "ref": "The legend of Maui"
+      },
+      {
+        "work": "westervelt-maui",
+        "ref": "Maui the trickster"
+      }
+    ]
+  },
+  {
+    "id": "kumulipo",
+    "title": "The Kumulipo",
+    "summary": "A Hawaiian chant of over 2,000 lines starts in deep darkness with the coral polyp. Creatures of sea and land come forth in pairs, then gods, then people, then the line of a chief.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "pacific-beginnings",
+    "region": "oceania",
+    "place": "Hawaiʻi",
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "kumulipo-text",
+        "ref": "First to eighth ages"
+      }
+    ],
+    "note": "By tradition it was composed for a chief born about 1700. King Kalākaua had it printed in 1889."
+  },
+  {
+    "id": "pele-comes-to-hawaii",
+    "title": "Pele looks for a home",
+    "summary": "Hawaiians tell of Pele, goddess of fire, who digs a pit on island after island, chased by her sister the sea. At last she finds rest in the crater of Kīlauea. People still bring her gifts and prayers.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "pacific-beginnings",
+    "region": "oceania",
+    "place": "Kīlauea, Hawaiʻi",
+    "locations": [
+      {
+        "place": "kilauea",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "westervelt-maui",
+        "ref": "The Pele myth"
+      }
+    ]
+  },
+  {
+    "id": "nareau-makes-the-world",
+    "title": "Nareau the Wise parts the sky",
+    "summary": "In Kiribati they tell of Nareau, who walks on a sky stuck fast to the earth. He sends an eel to heave it up, and makes the sun and moon from his father’s eyes. From his spine grows the ancestor tree of Samoa.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "pacific-beginnings",
+    "region": "oceania",
+    "place": "Kiribati",
+    "locations": [
+      {
+        "place": "kiribati",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "grimble-gilbert",
+        "ref": "The creation"
+      }
+    ]
+  },
+  {
+    "id": "puntan-and-fuuna",
+    "title": "Puntan and Fuʻuna",
+    "summary": "The CHamoru of the Mariana Islands tell of a brother and sister. When he dies she makes the earth from his back and the sun and moon from his eyes. She turns to stone in Fouha Bay, and people come from the rock.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "pacific-beginnings",
+    "region": "oceania",
+    "place": "Fouha Bay, Guam",
+    "locations": [
+      {
+        "place": "guam",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "safford-guam",
+        "ref": "Beliefs of the Marianas"
+      }
+    ]
+  },
+  {
+    "id": "asmat-drum",
+    "title": "People carved from wood",
+    "summary": "The Asmat of southwest New Guinea tell of Fumeripits, who carves figures out of wood to ease his loneliness. When he beats a drum, they begin to dance and live. Carving still ties the living to their dead.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 90,
+    "era": "pacific-beginnings",
+    "region": "oceania",
+    "place": "Asmat, New Guinea",
+    "locations": [
+      {
+        "place": "asmat",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "zegwaard-asmat",
+        "ref": "The myth of Fumeripits"
+      }
+    ]
+  },
+  {
+    "id": "kuk-gardens",
+    "title": "The gardens of Kuk",
+    "summary": "People of the New Guinea highlands dig ditches and grow taro and bananas, on their own and as early as farmers almost anywhere. Garden magic and ancestors who guard the soil remain at the heart of highland religion.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -7000,
+      "end": -4000
+    },
+    "sequence": 100,
+    "era": "pacific-voyagers",
+    "region": "oceania",
+    "place": "Kuk Swamp, Papua New Guinea",
+    "locations": [
+      {
+        "place": "kuk-swamp",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "golson-kuk",
+        "ref": "Main findings"
+      }
+    ],
+    "note": "Nothing direct is known of the beliefs of these first gardeners."
+  },
+  {
+    "id": "ambum-stone",
+    "title": "The Ambum Stone",
+    "summary": "Someone shapes a small animal with a long snout, perhaps a young echidna, out of hard stone. Enga people who found such things thousands of years later kept them as homes of ancestral spirits.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1500,
+      "end": -1500
+    },
+    "sequence": 110,
+    "era": "pacific-voyagers",
+    "region": "oceania",
+    "place": "Ambum valley, Papua New Guinea",
+    "locations": [
+      {
+        "place": "ambum",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "kirch-road",
+        "ref": "New Guinea before Lapita"
+      }
+    ]
+  },
+  {
+    "id": "lapita",
+    "title": "The Lapita voyagers",
+    "summary": "Seafarers settle islands from New Guinea to Tonga and Samoa. Their pots bear patterned faces, which may be ancestors or gods. The peoples of Polynesia descend from them.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1350,
+      "end": -550
+    },
+    "sequence": 120,
+    "era": "pacific-voyagers",
+    "region": "oceania",
+    "place": "Bismarck Islands to Samoa",
+    "locations": [
+      {
+        "place": "mussau",
+        "certainty": "known"
+      },
+      {
+        "place": "teouma",
+        "certainty": "known"
+      },
+      {
+        "place": "nukuleka",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "kirch-road",
+        "ref": "Lapita"
+      }
+    ]
+  },
+  {
+    "id": "teouma-cemetery",
+    "title": "A cemetery without heads",
+    "summary": "In the oldest cemetery known in the Pacific islands, the heads have been taken from the graves after burial. Some lie in pots, and three rest on one man’s chest. Honour for skulls lasted in Vanuatu until recent times.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1000,
+      "end": -1000
+    },
+    "sequence": 130,
+    "era": "pacific-voyagers",
+    "region": "oceania",
+    "place": "Teouma, Vanuatu",
+    "locations": [
+      {
+        "place": "teouma",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "bedford-teouma",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "tongan-kings",
+    "title": "The Tuʻi Tonga, sons of the sky",
+    "summary": "Tongans tell that the god Tangaloa climbs down a tree and has a son with a woman of the island. The boy, ʻAhoʻeitu, becomes the first sacred king. His line lasts for 39 rulers, and the present king descends from it.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 950,
+      "end": 950
+    },
+    "sequence": 19500,
+    "era": "pacific-sacred-islands",
+    "region": "oceania",
+    "place": "Muʻa, Tonga",
+    "locations": [
+      {
+        "place": "mua-tonga",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "campbell-tonga",
+        "ref": "The Tuʻi Tonga"
+      }
+    ]
+  },
+  {
+    "id": "taputapuatea",
+    "title": "Taputapuātea, the sacred meeting place",
+    "summary": "On Raiatea stands a paved temple, a marae, from which others were founded across eastern Polynesia, each with a stone from here. Priests of many islands come for the rites of ʻOro, god of war and fertility.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1000,
+      "end": 1350
+    },
+    "sequence": 20000,
+    "era": "pacific-sacred-islands",
+    "region": "oceania",
+    "place": "Raiatea, French Polynesia",
+    "locations": [
+      {
+        "place": "taputapuatea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "henry-ancient-tahiti",
+        "ref": "Taputapuatea"
+      },
+      {
+        "work": "unesco-whl",
+        "ref": "Taputapuātea"
+      }
+    ],
+    "note": "The worship of ʻOro is later, perhaps from the 17th century."
+  },
+  {
+    "id": "haamonga-trilithon",
+    "title": "A gateway of coral stone",
+    "summary": "King Tuʻitātui raises three stones of up to 40 tonnes. By tradition they stand for the bond between his two sons. A later king found that marks on top point to the sun at midsummer and midwinter.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1200,
+      "end": 1200
+    },
+    "sequence": 22000,
+    "era": "pacific-sacred-islands",
+    "region": "oceania",
+    "place": "Tongatapu, Tonga",
+    "locations": [
+      {
+        "place": "haamonga",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "campbell-tonga",
+        "ref": "The Tuʻi Tonga"
+      }
+    ]
+  },
+  {
+    "id": "paao-in-hawaii",
+    "title": "Paʻao brings new gods to Hawaiʻi",
+    "summary": "A priest from Kahiki, far to the south, is said to have brought strict laws of kapu, a new line of chiefs and temples where people are sacrificed to Kū.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1100,
+      "end": 1300
+    },
+    "sequence": 21000,
+    "era": "pacific-sacred-islands",
+    "region": "oceania",
+    "place": "Island of Hawaiʻi",
+    "locations": [
+      {
+        "place": "wahaula",
+        "certainty": "known"
+      },
+      {
+        "place": "mookini",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "malo-antiquities",
+        "ref": "The coming of Paao"
+      },
+      {
+        "work": "kamakau",
+        "ref": "Ruling chiefs"
+      }
+    ],
+    "note": "Many Hawaiians today question the story, which was much retold by missionaries’ pupils."
+  },
+  {
+    "id": "maori-settlement",
+    "title": "The canoes reach Aotearoa",
+    "summary": "Voyagers from eastern Polynesia, remembered as Hawaiki, land in the last large country to be settled. Each tribe traces itself to a canoe such as Tainui or Te Arawa. The spirits of the dead return to Hawaiki by the far northern cape.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1250,
+      "end": 1350
+    },
+    "sequence": 22501,
+    "era": "pacific-sacred-islands",
+    "region": "oceania",
+    "place": "Aotearoa New Zealand",
+    "locations": [
+      {
+        "place": "wairau-bar",
+        "certainty": "known"
+      },
+      {
+        "place": "kawhia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "smith-tainui",
+        "ref": "The great canoes"
+      },
+      {
+        "work": "wilmshurst-2011",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "moai",
+    "title": "The great statues of Rapa Nui",
+    "summary": "Islanders carve nearly a thousand figures from the side of a volcano. Set on platforms with their backs to the sea, the moai are ancestors watching over their families. White coral eyes wake their power.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1250,
+      "end": 1500
+    },
+    "sequence": 22500,
+    "era": "pacific-sacred-islands",
+    "region": "oceania",
+    "place": "Rapa Nui (Easter Island)",
+    "locations": [
+      {
+        "place": "rano-raraku",
+        "certainty": "known"
+      },
+      {
+        "place": "anakena",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "van-tilburg",
+        "ref": "The statues"
+      },
+      {
+        "work": "hunt-lipo",
+        "ref": "The whole work"
+      }
+    ],
+    "note": "How they were moved is debated. Tradition says that they walked."
+  },
+  {
+    "id": "nan-madol",
+    "title": "Nan Madol",
+    "summary": "Two brothers, Olisihpa and Olosohpa, are said to have flown the stones into place by magic to build an altar. On nearly a hundred islets the Saudeleur kings feed turtle to a sacred eel. The hero Isokelekel ends their harsh rule.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1180,
+      "end": 1628
+    },
+    "sequence": 21800,
+    "era": "pacific-sacred-islands",
+    "region": "oceania",
+    "place": "Pohnpei, Micronesia",
+    "locations": [
+      {
+        "place": "nan-madol",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "hanlon-pohnpei",
+        "ref": "The Saudeleur"
+      },
+      {
+        "work": "unesco-whl",
+        "ref": "Nan Madol"
+      }
+    ]
+  },
+  {
+    "id": "roi-mata",
+    "title": "Chief Roi Mata is buried with his people",
+    "summary": "A chief who ended a long war by sorting everyone into clans is buried on a small island. More than 50 people lie with him, some perhaps willing. No one has lived there since.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1600,
+      "end": 1600
+    },
+    "sequence": 26001,
+    "era": "pacific-sacred-islands",
+    "region": "oceania",
+    "place": "Eretoka, Vanuatu",
+    "locations": [
+      {
+        "place": "eretoka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "garanger-roi-mata",
+        "ref": "Eretoka"
+      },
+      {
+        "work": "unesco-whl",
+        "ref": "Chief Roi Mata’s Domain"
+      }
+    ],
+    "note": "In 1967 digs found the grave where oral tradition had placed it."
+  },
+  {
+    "id": "birdman",
+    "title": "The race for the first egg",
+    "summary": "As the age of statues ends, clans send men to swim through sharks to an islet and bring back the first egg of the sooty tern. The winner’s chief is sacred for a year as the birdman of the god Makemake.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1600,
+      "end": 1867
+    },
+    "sequence": 26000,
+    "era": "pacific-sacred-islands",
+    "region": "oceania",
+    "place": "Orongo, Rapa Nui",
+    "locations": [
+      {
+        "place": "orongo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "routledge-easter",
+        "ref": "The bird cult"
+      },
+      {
+        "work": "van-tilburg",
+        "ref": "Orongo"
+      }
+    ],
+    "note": "When it began is uncertain."
+  },
+  {
+    "id": "arioi",
+    "title": "The Arioi travel for ʻOro",
+    "summary": "Tattooed men and women sail between the islands to dance, feast and act plays in honour of ʻOro. While they belong to the order they may not raise children, and babies born to them are often killed.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1700,
+      "end": 1815
+    },
+    "sequence": 27000,
+    "era": "pacific-sacred-islands",
+    "region": "oceania",
+    "place": "Society Islands",
+    "locations": [
+      {
+        "place": "tahiti",
+        "certainty": "known"
+      },
+      {
+        "place": "taputapuatea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "ellis-researches",
+        "ref": "The Areoi society"
+      },
+      {
+        "work": "henry-ancient-tahiti",
+        "ref": "The Arioi"
+      }
+    ]
+  },
+  {
+    "id": "san-vitores-in-guam",
+    "title": "War over the ancestors’ skulls",
+    "summary": "Spanish Jesuits come to the CHamoru and break the skulls of ancestors that families keep at home. Chief Matåʻpang kills the priest Diego Luis de San Vitores, who had baptised his baby against his will. War and disease nearly destroy the people.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1668,
+      "end": 1672
+    },
+    "sequence": 26680,
+    "era": "pacific-contact",
+    "region": "oceania",
+    "place": "Tumon, Guam",
+    "locations": [
+      {
+        "place": "tumon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "garcia-san-vitores",
+        "ref": "The mission"
+      }
+    ]
+  },
+  {
+    "id": "mahaiatea",
+    "title": "Purea builds the greatest marae",
+    "summary": "The chiefess Purea and the priest Tupaia raise a stepped pyramid 13 metres high for her son and for ʻOro. Rivals crush them, and it is left among bones. Its stones are later used for a bridge.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1766,
+      "end": 1768
+    },
+    "sequence": 27660,
+    "era": "pacific-contact",
+    "region": "oceania",
+    "place": "Mahaiatea, Tahiti",
+    "locations": [
+      {
+        "place": "mahaiatea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "cook-journals",
+        "ref": "Banks, June 1769"
+      },
+      {
+        "work": "salmond-tupaia",
+        "ref": "Purea and Tupaia"
+      }
+    ]
+  },
+  {
+    "id": "tupaia-joins-cook",
+    "title": "Tupaia sails with Cook",
+    "summary": "A priest of ʻOro from Raiatea guides the Endeavour and draws a map of over 70 islands. At Taputapuātea he prays with Banks. In New Zealand he can talk with Māori and debate religion with their priests. They mourn when they hear of his death.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1769,
+      "end": 1769
+    },
+    "sequence": 27690,
+    "era": "pacific-contact",
+    "region": "oceania",
+    "place": "Tahiti to New Zealand",
+    "locations": [
+      {
+        "place": "tahiti",
+        "certainty": "known"
+      },
+      {
+        "place": "taputapuatea",
+        "certainty": "known"
+      },
+      {
+        "place": "gisborne",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "cook-journals",
+        "ref": "July to October 1769"
+      },
+      {
+        "work": "salmond-tupaia",
+        "ref": "Tupaia"
+      }
+    ]
+  },
+  {
+    "id": "cook-killed",
+    "title": "Captain Cook is killed at Kealakekua",
+    "summary": "Cook comes ashore in the season of Lono, god of peace and harvest, and is honoured in his temple. He returns at the wrong time with a broken mast, a boat is stolen, and he is killed trying to seize the king.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1779,
+      "end": 1779
+    },
+    "sequence": 27790,
+    "era": "pacific-contact",
+    "region": "oceania",
+    "place": "Kealakekua Bay, Hawaiʻi",
+    "locations": [
+      {
+        "place": "kealakekua",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "cook-journals",
+        "ref": "King, January and February 1779"
+      },
+      {
+        "work": "obeyesekere-sahlins",
+        "ref": "The debate"
+      }
+    ],
+    "note": "Whether Hawaiians took him for Lono himself has been fiercely debated."
+  },
+  {
+    "id": "pomare-turns-to-christ",
+    "title": "Tahiti gives up ʻOro",
+    "summary": "Missionaries had come in 1797 and won no one for years. After Pōmare II wins a battle in November he spares the losers, burns the image of ʻOro and has the temples pulled down. He sends his family gods to London.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1815,
+      "end": 1815
+    },
+    "sequence": 28150,
+    "era": "pacific-contact",
+    "region": "oceania",
+    "place": "Tahiti",
+    "locations": [
+      {
+        "place": "tahiti",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "ellis-researches",
+        "ref": "The battle of Te Feipi"
+      },
+      {
+        "work": "salmond-tupaia",
+        "ref": "After Cook"
+      }
+    ]
+  },
+  {
+    "id": "marsden-christmas-sermon",
+    "title": "A Christmas sermon in New Zealand",
+    "summary": "Samuel Marsden preaches on the beach at the invitation of the chief Ruatara. Māori listen, puzzled, and answer with a haka. It will be over ten years before the mission baptises anyone.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1814,
+      "end": 1814
+    },
+    "sequence": 28140,
+    "era": "pacific-contact",
+    "region": "oceania",
+    "place": "Oihi, Bay of Islands",
+    "locations": [
+      {
+        "place": "bay-of-islands",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific",
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "marsden-journals",
+        "ref": "December 1814"
+      }
+    ]
+  },
+  {
+    "id": "kapu-ended",
+    "title": "Hawaiʻi ends the kapu",
+    "summary": "Months after Kamehameha dies, the young king sits down to eat with women, urged on by the queens Kaʻahumanu and Keōpūolani. The gods do not punish him. Temples and images are burned, and those who fight for them lose. The first missionaries land the next spring.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1819,
+      "end": 1819
+    },
+    "sequence": 28190,
+    "era": "pacific-contact",
+    "region": "oceania",
+    "place": "Kailua-Kona, Hawaiʻi",
+    "locations": [
+      {
+        "place": "kailua-kona",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "kamakau",
+        "ref": "The end of the kapu"
+      },
+      {
+        "work": "malo-antiquities",
+        "ref": "The kapu"
+      }
+    ]
+  },
+  {
+    "id": "aa-of-rurutu",
+    "title": "The god full of little gods",
+    "summary": "Islanders who have become Christians hand over the wooden figure Aʻa, with 30 small figures growing from his body and more hidden inside. Now in the British Museum, he is one of the most admired carvings of Polynesia.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1821,
+      "end": 1821
+    },
+    "sequence": 28210,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Rurutu, Austral Islands",
+    "locations": [
+      {
+        "place": "rurutu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "williams-narrative",
+        "ref": "The gods of Rurutu"
+      }
+    ]
+  },
+  {
+    "id": "williams-reaches-samoa",
+    "title": "John Williams reaches Samoa",
+    "summary": "He lands Tahitian and Cook Island teachers, who do much of the work. Samoans recall that the war goddess Nafanua had foretold that a new kingdom would come from the heavens.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1830,
+      "end": 1830
+    },
+    "sequence": 28300,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Sapapaliʻi, Samoa",
+    "locations": [
+      {
+        "place": "sapapalii",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "williams-narrative",
+        "ref": "The Samoan Islands"
+      }
+    ]
+  },
+  {
+    "id": "tonga-turns-christian",
+    "title": "A Tongan chief tests his gods",
+    "summary": "Tāufaʻāhau strikes the priestess of his god with a club of banana stalk, and nothing happens. He is baptised, has the shrines burned and later becomes the king of all Tonga, George Tupou I.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1831,
+      "end": 1831
+    },
+    "sequence": 28310,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Haʻapai, Tonga",
+    "locations": [
+      {
+        "place": "haapai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "campbell-tonga",
+        "ref": "The coming of Christianity"
+      }
+    ]
+  },
+  {
+    "id": "papahurihia",
+    "title": "Papahurihia, the first Māori prophet",
+    "summary": "A tohunga of Ngāpuhi teaches that Māori are Hurai, Jews, and keep Saturday holy. A serpent spirit speaks through him at night. He warns that the missionaries’ heaven has room only for themselves.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1833,
+      "end": 1833
+    },
+    "sequence": 28330,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Hokianga and Bay of Islands, New Zealand",
+    "locations": [
+      {
+        "place": "hokianga",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "elsmore-mana",
+        "ref": "Papahurihia"
+      }
+    ]
+  },
+  {
+    "id": "pai-marire",
+    "title": "Te Ua founds Pai Mārire",
+    "summary": "During the wars over land the angel Gabriel appears to Te Ua Haumēne. His followers circle a tall mast, chanting in new tongues for goodness and peace. Some turn to war, and settlers fear them as “Hauhau”.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1862,
+      "end": 1862
+    },
+    "sequence": 28620,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Taranaki, New Zealand",
+    "locations": [
+      {
+        "place": "taranaki",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "elsmore-mana",
+        "ref": "Te Ua Haumēne"
+      }
+    ]
+  },
+  {
+    "id": "last-birdman",
+    "title": "Rapa Nui loses its priests",
+    "summary": "Slavers from Peru carry off about 1,500 people, among them the king and those who could read rongorongo. Smallpox and Catholic missionaries follow. British sailors take the statue Hoa Hakananaiʻa from Orongo.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1862,
+      "end": 1868
+    },
+    "sequence": 28621,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Rapa Nui (Easter Island)",
+    "locations": [
+      {
+        "place": "orongo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "routledge-easter",
+        "ref": "The last of the old ways"
+      }
+    ]
+  },
+  {
+    "id": "ringatu",
+    "title": "Te Kooti founds the Ringatū faith",
+    "summary": "Held without trial on a remote island, Te Kooti has visions as he reads of Israel in Egypt. He leads nearly 300 people home on a captured ship. They thank God with raised hands, which gives the faith its name. War follows.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1868,
+      "end": 1868
+    },
+    "sequence": 28680,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Chatham Islands to Gisborne, New Zealand",
+    "locations": [
+      {
+        "place": "chatham-islands",
+        "certainty": "known"
+      },
+      {
+        "place": "whareongaonga",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "binney-redemption",
+        "ref": "Exile and return"
+      }
+    ]
+  },
+  {
+    "id": "parihaka",
+    "title": "Soldiers enter Parihaka",
+    "summary": "The prophets Te Whiti and Tohu teach their people to plough up stolen land and never to fight back. On 5 November some 1,600 troops march in. Children singing and dancing meet them, and women bring bread.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1881,
+      "end": 1881
+    },
+    "sequence": 28810,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Parihaka, New Zealand",
+    "locations": [
+      {
+        "place": "parihaka-pa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "scott-parihaka",
+        "ref": "The invasion"
+      }
+    ]
+  },
+  {
+    "id": "tuka-movement",
+    "title": "The Tuka prophet of Fiji",
+    "summary": "Navosavakadua says that the biblical gods are really those of the Kauvadra mountains, and will turn the colonial world upside down. The British send him away to Rotuma and move his village.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1885,
+      "end": 1885
+    },
+    "sequence": 28850,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Drauniivi, Fiji",
+    "locations": [
+      {
+        "place": "drauniivi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "kaplan-tuka",
+        "ref": "Navosavakadua"
+      }
+    ]
+  },
+  {
+    "id": "kalakaua-revives-hula",
+    "title": "The king brings back the hula",
+    "summary": "Hula, both prayer and history, had been banned or taxed since 1830. King Kalākaua has it danced for two weeks at his jubilee and prints the Kumulipo. In prison in 1895, his sister Liliʻuokalani works on turning it into English.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1886,
+      "end": 1886
+    },
+    "sequence": 28860,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Honolulu",
+    "locations": [
+      {
+        "place": "honolulu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "silva-aloha",
+        "ref": "Kalākaua"
+      },
+      {
+        "work": "kumulipo-text",
+        "ref": "The edition of 1889"
+      }
+    ]
+  },
+  {
+    "id": "tohunga-suppression",
+    "title": "A law against the tohunga",
+    "summary": "New Zealand makes it a crime to draw people together by claiming spiritual power. It is aimed at the prophet Rua Kēnana. Many healers and teachers go underground until the law ends in 1962.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1907,
+      "end": 1907
+    },
+    "sequence": 29070,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Wellington",
+    "locations": [
+      {
+        "place": "wellington",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "nz-laws",
+        "ref": "Tohunga Suppression Act 1907"
+      }
+    ]
+  },
+  {
+    "id": "ratana",
+    "title": "Rātana sees a vision",
+    "summary": "As influenza kills thousands of Māori, a farmer, T. W. Rātana, sees a cloud rise from the sea and hears a voice. He heals crowds and founds a church. In 1936 he makes a pact with the Labour Party.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1918,
+      "end": 1918
+    },
+    "sequence": 29180,
+    "era": "pacific-missions",
+    "region": "oceania",
+    "place": "Rātana, New Zealand",
+    "locations": [
+      {
+        "place": "ratana-pa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "newman-ratana",
+        "ref": "The vision"
+      }
+    ]
+  },
+  {
+    "id": "vailala-movement",
+    "title": "The Vailala movement",
+    "summary": "People expect a steamer steered by their own dead and filled with goods. They tremble, speak in tongues and burn their masks. Officials call it madness. Similar movements, later named cargo cults, spring up all over Melanesia.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1919,
+      "end": 1919
+    },
+    "sequence": 29190,
+    "era": "pacific-revival",
+    "region": "oceania",
+    "place": "Gulf of Papua, Papua New Guinea",
+    "locations": [
+      {
+        "place": "vailala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "williams-vailala",
+        "ref": "The whole work"
+      }
+    ],
+    "note": "The name “cargo cult” is now often seen as an insult."
+  },
+  {
+    "id": "john-frum",
+    "title": "John Frum on Tanna",
+    "summary": "A figure called John Frum tells people on Tanna to leave the missions, take up their dances and kava again and wait for a new age. American soldiers arrive soon after. On 15 February each year villagers march with USA painted on their chests.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1940,
+      "end": 1941
+    },
+    "sequence": 29400,
+    "era": "pacific-revival",
+    "region": "oceania",
+    "place": "Tanna, Vanuatu",
+    "locations": [
+      {
+        "place": "tanna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "lindstrom-frum",
+        "ref": "John Frum"
+      }
+    ]
+  },
+  {
+    "id": "merrie-monarch",
+    "title": "A festival for the hula",
+    "summary": "A festival named for King Kalākaua begins in Hilo, and from 1971 holds a contest that brings the old temple style of hula back to the centre.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1964,
+      "end": 1971
+    },
+    "sequence": 29640,
+    "era": "pacific-revival",
+    "region": "oceania",
+    "place": "Hilo, Hawaiʻi",
+    "locations": [
+      {
+        "place": "hilo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "press-pacific",
+        "ref": "The Merrie Monarch Festival"
+      }
+    ]
+  },
+  {
+    "id": "melanesia-2000",
+    "title": "Kanak culture steps forward",
+    "summary": "Jean-Marie Tjibaou, once a Catholic priest, gathers some 2,000 Kanak to dance and tell the story of the first ancestor, Téâ Kanaké, before the French of Nouméa.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1975,
+      "end": 1975
+    },
+    "sequence": 29750,
+    "era": "pacific-revival",
+    "region": "oceania",
+    "place": "Nouméa, New Caledonia",
+    "locations": [
+      {
+        "place": "noumea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "mclaren-tjibaou",
+        "ref": "The Melanesia 2000 festival"
+      }
+    ]
+  },
+  {
+    "id": "hokulea",
+    "title": "Hōkūleʻa sails by the stars",
+    "summary": "A double canoe sails 4,000 kilometres without instruments, guided by Mau Piailug of Satawal in Micronesia. He had learned the stars, swells and prayers from his grandfather. Over 17,000 people meet it in Tahiti. In 1995 canoes from across Polynesia gather again at Taputapuātea.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1976,
+      "end": 1976
+    },
+    "sequence": 29760,
+    "era": "pacific-revival",
+    "region": "oceania",
+    "place": "Hawaiʻi to Tahiti",
+    "locations": [
+      {
+        "place": "honolulu",
+        "certainty": "known"
+      },
+      {
+        "place": "papeete",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "finney-hokulea",
+        "ref": "The voyage"
+      }
+    ]
+  },
+  {
+    "id": "kahoolawe",
+    "title": "The island of Kanaloa is won back",
+    "summary": "Hawaiians land on an island that the US Navy uses for bombing. Two are lost at sea. The bombing stops in 1990 and the island is returned in 1994. The rites of Lono are held there again.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1976,
+      "end": 1994
+    },
+    "sequence": 29761,
+    "era": "pacific-revival",
+    "region": "oceania",
+    "place": "Kahoʻolawe, Hawaiʻi",
+    "locations": [
+      {
+        "place": "kahoolawe",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "press-pacific",
+        "ref": "Protect Kahoʻolawe ʻOhana"
+      }
+    ]
+  },
+  {
+    "id": "taputapuatea-listed",
+    "title": "Taputapuātea becomes a World Heritage Site",
+    "summary": "The marae is listed as a meeting place of the world of the living and that of the ancestors and gods.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2017,
+      "end": 2017
+    },
+    "sequence": 30170,
+    "era": "pacific-revival",
+    "region": "oceania",
+    "place": "Raiatea, French Polynesia",
+    "locations": [
+      {
+        "place": "taputapuatea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "unesco-whl",
+        "ref": "Taputapuātea"
+      }
+    ]
+  },
+  {
+    "id": "whanganui-river-person",
+    "title": "A river becomes a person in law",
+    "summary": "After 140 years of claims Parliament accepts what the Whanganui tribes have always said: “I am the river, and the river is me.” The forest of Te Urewera had been recognised in 2014.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2017,
+      "end": 2017
+    },
+    "sequence": 30171,
+    "era": "pacific-revival",
+    "region": "oceania",
+    "place": "Whanganui River, New Zealand",
+    "locations": [
+      {
+        "place": "whanganui",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "nz-laws",
+        "ref": "Te Awa Tupua Act 2017"
+      },
+      {
+        "work": "waitangi-tribunal",
+        "ref": "Whanganui River Report"
+      }
+    ]
+  },
+  {
+    "id": "mauna-kea-protest",
+    "title": "Elders block the road up Mauna Kea",
+    "summary": "Hawaiian elders are arrested to stop a giant telescope on the mountain where sky and earth meet. Thousands join them, with prayer and hula three times a day for months.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2019,
+      "end": 2019
+    },
+    "sequence": 30190,
+    "era": "pacific-revival",
+    "region": "oceania",
+    "place": "Mauna Kea, Hawaiʻi",
+    "locations": [
+      {
+        "place": "mauna-kea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "press-pacific",
+        "ref": "Mauna Kea, July 2019"
+      }
+    ]
+  },
+  {
+    "id": "matariki-holiday",
+    "title": "A holiday for Matariki",
+    "summary": "New Zealand makes the midwinter rising of the Pleiades a public holiday, the first based on Māori belief. People remember those who have died in the year and offer food in steam to the stars.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2022,
+      "end": 2022
+    },
+    "sequence": 30220,
+    "era": "pacific-revival",
+    "region": "oceania",
+    "place": "Wellington",
+    "locations": [
+      {
+        "place": "wellington",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "pacific"
+    ],
+    "sources": [
+      {
+        "work": "nz-laws",
+        "ref": "Te Kāhui o Matariki Public Holiday Act 2022"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1423 @@
+[
+  {
+    "id": "rishabha-path",
+    "title": "Rishabha's path",
+    "summary": "From the throne of Ayodhya to freedom on Mount Kailash.",
+    "people": [
+      "rishabha"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -5100,
+      "end": -1000
+    },
+    "sequence": 10,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "rishabhanatha",
+    "stops": [
+      {
+        "place": "ayodhya",
+        "certainty": "traditional",
+        "summary": "He is born a prince, teaches people their crafts and gives up his kingdom.",
+        "event": "rishabhanatha",
+        "sources": [
+          {
+            "work": "adipurana",
+            "ref": "Adipurana, Chapters 12–17"
+          }
+        ]
+      },
+      {
+        "place": "hastinapur",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "After more than a year without food he takes sugar cane juice from Prince Shreyansa.",
+        "event": "first-alms",
+        "sources": [
+          {
+            "work": "adipurana",
+            "ref": "Adipurana, Chapter 20"
+          }
+        ]
+      },
+      {
+        "place": "prayagraj",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "Under a banyan tree at Purimatala, which tradition places here, he comes to know all things.",
+        "sources": [
+          {
+            "work": "adipurana",
+            "ref": "Adipurana, Chapters 20–24"
+          }
+        ]
+      },
+      {
+        "place": "kailash",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "He dies on Mount Ashtapada, which many take to be Kailash.",
+        "sources": [
+          {
+            "work": "adipurana",
+            "ref": "Adipurana, Chapter 47"
+          }
+        ]
+      }
+    ],
+    "note": "Jain tradition places this countless ages ago. The dates here only give the line a place on the timeline."
+  },
+  {
+    "id": "nemi-turns-back",
+    "title": "Nemi turns back from his wedding",
+    "summary": "Nemi leaves Dwarka for Mount Girnar.",
+    "people": [
+      "nemi"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -5000,
+      "end": -900
+    },
+    "sequence": 20,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "neminatha-renounces",
+    "stops": [
+      {
+        "place": "dwarka",
+        "certainty": "traditional",
+        "summary": "He hears the animals cry on his way to the wedding, and frees them.",
+        "event": "neminatha-renounces",
+        "sources": [
+          {
+            "work": "uttaradhyayana",
+            "ref": "Chapter 22"
+          }
+        ]
+      },
+      {
+        "place": "girnar",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "He becomes a monk. Rajimati follows him as a nun, and both are freed.",
+        "event": "neminatha-renounces",
+        "sources": [
+          {
+            "work": "uttaradhyayana",
+            "ref": "Chapter 22"
+          },
+          {
+            "work": "kalpa-sutra",
+            "ref": "Life of Arishtanemi"
+          }
+        ]
+      }
+    ],
+    "note": "Jain tradition gives an age long before history. The dates only give the line a place on the timeline."
+  },
+  {
+    "id": "parshva-path",
+    "title": "Parshva from Varanasi to Parasnath",
+    "summary": "A prince of Varanasi becomes a monk, and teaches for 70 years.",
+    "people": [
+      "parshva"
+    ],
+    "basis": "scripture",
+    "date": {
+      "precision": "traditional",
+      "start": -877,
+      "end": -777
+    },
+    "sequence": 30,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "parshvanatha",
+    "stops": [
+      {
+        "place": "varanasi",
+        "certainty": "traditional",
+        "summary": "He is born to a king of Varanasi, leaves home at 30 and comes to full knowledge 83 days later.",
+        "event": "parshvanatha",
+        "sources": [
+          {
+            "work": "kalpa-sutra",
+            "ref": "Life of Parshva"
+          }
+        ]
+      },
+      {
+        "place": "shikharji",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "He dies on the hill at 100. It is now named after him.",
+        "event": "twenty-on-parasnath",
+        "sources": [
+          {
+            "work": "kalpa-sutra",
+            "ref": "Life of Parshva"
+          }
+        ]
+      }
+    ],
+    "note": "The dates are traditional. The Kalpa Sutra names only the beginning and the end."
+  },
+  {
+    "id": "gautama-follows-mahavira",
+    "title": "Gautama's years with Mahavira",
+    "summary": "A learned Brahmin comes to argue with Mahavira, and stays for 30 years.",
+    "people": [
+      "gautama-indrabhuti"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -557,
+      "end": -515
+    },
+    "sequence": 40,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "gautama-weeps",
+    "stops": [
+      {
+        "place": "pawapuri",
+        "certainty": "traditional",
+        "date": {
+          "precision": "traditional",
+          "start": -557,
+          "end": -557
+        },
+        "summary": "He comes to win a debate, and Mahavira answers the doubt that he had not spoken.",
+        "event": "first-disciples-of-mahavira",
+        "sources": [
+          {
+            "work": "avashyaka-niryukti",
+            "ref": "The eleven ganadharas"
+          }
+        ]
+      },
+      {
+        "place": "rajagriha",
+        "certainty": "traditional",
+        "by": "land",
+        "date": {
+          "precision": "traditional",
+          "start": -527,
+          "end": -515
+        },
+        "summary": "Freed by his grief, he lives twelve more years, and dies here at 92.",
+        "event": "gautama-weeps",
+        "sources": [
+          {
+            "work": "kalpa-sutra",
+            "ref": "List of the elders"
+          }
+        ]
+      }
+    ],
+    "note": "The dates are traditional. His last days are set at Rajagriha or at Gunava, near Nawada."
+  },
+  {
+    "id": "sthulabhadra-to-nepal",
+    "title": "Sthulabhadra goes to learn the last book",
+    "summary": "Sthulabhadra walks to Nepal to learn the twelfth book, which only Bhadrabahu still knows.",
+    "people": [
+      "sthulabhadra"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -367,
+      "end": -290
+    },
+    "sequence": 50,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "council-of-pataliputra",
+    "stops": [
+      {
+        "place": "pataliputra",
+        "certainty": "known",
+        "summary": "A minister's son, he had lived for twelve years with the dancer Kosha. The council sends him with 500 monks.",
+        "event": "council-of-pataliputra",
+        "sources": [
+          {
+            "work": "parishishtaparvan",
+            "ref": "Books 8–9"
+          }
+        ]
+      },
+      {
+        "place": "kathmandu",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "All the others give up. Bhadrabahu teaches him in the pauses of his own long practice.",
+        "sources": [
+          {
+            "work": "parishishtaparvan",
+            "ref": "Book 9"
+          }
+        ]
+      },
+      {
+        "place": "pataliputra",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He shows off by turning into a lion for his sisters. Bhadrabahu will teach him the last four parts only on condition that he never passes them on.",
+        "sources": [
+          {
+            "work": "parishishtaparvan",
+            "ref": "Book 9"
+          }
+        ]
+      }
+    ],
+    "note": "Shvetambara accounts written much later. They conflict with the Digambara story that Bhadrabahu was in the south."
+  },
+  {
+    "id": "kalaka-to-the-shakas",
+    "title": "Kalaka crosses the Indus",
+    "summary": "The monk Kalaka goes to the Shakas for help, and brings them to Ujjain.",
+    "people": [
+      "kalaka"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": -74,
+      "end": -57
+    },
+    "sequence": 60,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "kalaka-and-the-shakas",
+    "stops": [
+      {
+        "place": "ujjain",
+        "certainty": "traditional",
+        "summary": "King Gardabhilla refuses to give back his sister, a nun.",
+        "event": "kalaka-and-the-shakas",
+        "sources": [
+          {
+            "work": "kalaka-story",
+            "ref": "Whole story"
+          }
+        ]
+      },
+      {
+        "place": "sistan",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He wins the trust of the Shaka chiefs with his skill in reading the future.",
+        "sources": [
+          {
+            "work": "kalaka-story",
+            "ref": "Whole story"
+          }
+        ]
+      },
+      {
+        "place": "somnath",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "They wait out the rains in Saurashtra, and he pays them in bricks turned into gold.",
+        "sources": [
+          {
+            "work": "kalaka-story",
+            "ref": "Whole story"
+          }
+        ]
+      },
+      {
+        "place": "ujjain",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "The Shakas take the city, and his sister goes back to her vows.",
+        "event": "kalaka-and-the-shakas",
+        "sources": [
+          {
+            "work": "kalaka-story",
+            "ref": "Whole story"
+          }
+        ]
+      }
+    ],
+    "note": "A legend first recorded centuries later. The land of the Shakas is marked in Sistan, though the story only says that it lay beyond the Indus."
+  },
+  {
+    "id": "umasvati-at-pataliputra",
+    "title": "Umasvati writes at Pataliputra",
+    "summary": "Umasvati writes the Tattvartha Sutra in the old capital.",
+    "people": [
+      "umasvati"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 500
+    },
+    "sequence": 12000,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "tattvartha-sutra",
+    "stops": [
+      {
+        "place": "pataliputra",
+        "certainty": "traditional",
+        "summary": "Born at Nyagrodhika, he writes the book here \"out of pity for a suffering world\".",
+        "event": "tattvartha-sutra",
+        "sources": [
+          {
+            "work": "tattvartha",
+            "ref": "Closing verses of the commentary"
+          }
+        ]
+      }
+    ],
+    "note": "The verses at the end of the Shvetambara version say this. Digambaras connect him with the south."
+  },
+  {
+    "id": "haribhadra-at-chittor",
+    "title": "Haribhadra of Chittor",
+    "summary": "A court priest of Chittor becomes a Jain monk.",
+    "people": [
+      "haribhadra"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 700,
+      "end": 770
+    },
+    "sequence": 17000,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "haribhadra-and-yoga",
+    "stops": [
+      {
+        "place": "chittorgarh",
+        "certainty": "traditional",
+        "summary": "He vows to become the pupil of anyone whose words he cannot understand, and hears the nun Yakini recite. He calls himself her son ever after.",
+        "event": "haribhadra-and-yoga",
+        "sources": [
+          {
+            "work": "gaccha-chronicles",
+            "ref": "Lives of eminent monks"
+          }
+        ]
+      }
+    ],
+    "note": "The stories of his life are from the 12th century and later."
+  },
+  {
+    "id": "hemachandra-life",
+    "title": "Hemachandra from Dhandhuka to Patan",
+    "summary": "A merchant's son becomes the greatest scholar of Gujarat.",
+    "people": [
+      "hemachandra-monk"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1088,
+      "end": 1173
+    },
+    "sequence": 20880,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "hemachandra",
+    "stops": [
+      {
+        "place": "dhandhuka",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1088,
+          "end": 1097
+        },
+        "summary": "He is born here. The monk Devachandra sees great signs in the child and asks his mother for him.",
+        "sources": [
+          {
+            "work": "kumarapala-lives",
+            "ref": "Life of Hemachandra"
+          }
+        ]
+      },
+      {
+        "place": "khambhat",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1097,
+          "end": 1110
+        },
+        "summary": "He is made a monk while still a boy.",
+        "sources": [
+          {
+            "work": "kumarapala-lives",
+            "ref": "Life of Hemachandra"
+          }
+        ]
+      },
+      {
+        "place": "patan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1125,
+          "end": 1173
+        },
+        "summary": "He writes a grammar for King Jayasimha and turns King Kumarapala to the Jain way. He dies here, fasting.",
+        "event": "hemachandra",
+        "sources": [
+          {
+            "work": "kumarapala-lives",
+            "ref": "Life of Hemachandra"
+          },
+          {
+            "work": "parishishtaparvan",
+            "ref": "Whole work"
+          }
+        ]
+      }
+    ],
+    "note": "Sources differ on some of the years."
+  },
+  {
+    "id": "hemachandra-at-somnath",
+    "title": "Hemachandra and the king at Somnath",
+    "summary": "The monk goes with King Kumarapala to the temple of Shiva.",
+    "people": [
+      "hemachandra-monk"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1143,
+      "end": 1172
+    },
+    "sequence": 21430,
+    "traditions": [
+      "jainism"
+    ],
+    "stops": [
+      {
+        "place": "patan",
+        "certainty": "known",
+        "summary": "Brahmins say that he will not bow to Shiva.",
+        "sources": [
+          {
+            "work": "kumarapala-lives",
+            "ref": "Life of Hemachandra"
+          }
+        ]
+      },
+      {
+        "place": "somnath",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He bows, and praises any god who has overcome passion, \"be he Brahma, Vishnu, Shiva or Jina\".",
+        "sources": [
+          {
+            "work": "kumarapala-lives",
+            "ref": "Life of Hemachandra"
+          }
+        ]
+      }
+    ],
+    "note": "Told by later Jain writers."
+  },
+  {
+    "id": "jinaprabha-to-delhi",
+    "title": "Jinaprabha at the court of Delhi",
+    "summary": "Jinaprabha wins the favour of the sultan and visits holy places.",
+    "people": [
+      "jinaprabha"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1328,
+      "end": 1333
+    },
+    "sequence": 23280,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "jinaprabha-at-delhi",
+    "stops": [
+      {
+        "place": "delhi",
+        "certainty": "known",
+        "summary": "The sultan gives him blankets, orders of protection and a captured image of Mahavira.",
+        "event": "jinaprabha-at-delhi",
+        "sources": [
+          {
+            "work": "vividha-tirtha-kalpa",
+            "ref": "Chapters on Delhi and Kannanaya"
+          }
+        ]
+      },
+      {
+        "place": "mathura",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He describes the old stupa, \"built by the gods\".",
+        "sources": [
+          {
+            "work": "vividha-tirtha-kalpa",
+            "ref": "Chapter on Mathura"
+          }
+        ]
+      },
+      {
+        "place": "hastinapur",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He leads pilgrims to the town of three tirthankaras.",
+        "sources": [
+          {
+            "work": "vividha-tirtha-kalpa",
+            "ref": "Chapter on Hastinapura"
+          }
+        ]
+      },
+      {
+        "place": "devagiri",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He spends about three years in the sultan's new capital in the south.",
+        "sources": [
+          {
+            "work": "vividha-tirtha-kalpa",
+            "ref": "Chapters on the Deccan"
+          }
+        ]
+      }
+    ],
+    "note": "Only some stops are shown."
+  },
+  {
+    "id": "hiravijaya-to-akbar",
+    "title": "Hiravijaya walks to Akbar",
+    "summary": "The old monk walks from the coast of Gujarat to the capital, and refuses the emperor's elephants.",
+    "people": [
+      "hiravijaya"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1582,
+      "end": 1595
+    },
+    "sequence": 25820,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "hiravijaya-and-akbar",
+    "stops": [
+      {
+        "place": "gandhar",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1582,
+          "end": 1582
+        },
+        "summary": "He is spending the rains here when the emperor's call comes.",
+        "sources": [
+          {
+            "work": "hiravijaya-lives",
+            "ref": "Meeting with Akbar"
+          }
+        ]
+      },
+      {
+        "place": "ahmedabad",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1582,
+          "end": 1582
+        },
+        "summary": "The governor offers him horses and money, and he takes neither.",
+        "sources": [
+          {
+            "work": "hiravijaya-lives",
+            "ref": "Meeting with Akbar"
+          }
+        ]
+      },
+      {
+        "place": "fatehpur-sikri",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1583,
+          "end": 1586
+        },
+        "summary": "He will not step on the carpet, in case there are ants beneath it. Akbar lifts it, and there are.",
+        "event": "hiravijaya-and-akbar",
+        "sources": [
+          {
+            "work": "hiravijaya-lives",
+            "ref": "Meeting with Akbar"
+          }
+        ]
+      },
+      {
+        "place": "palitana",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1593,
+          "end": 1594
+        },
+        "summary": "With the emperor's leave he leads a great pilgrimage up the restored hill.",
+        "sources": [
+          {
+            "work": "shatrunjaya-records",
+            "ref": "Inscription of 1593"
+          }
+        ]
+      },
+      {
+        "place": "una-gujarat",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1595,
+          "end": 1595
+        },
+        "summary": "He dies here, fasting.",
+        "sources": [
+          {
+            "work": "hiravijaya-lives",
+            "ref": "His last days"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "banarasidas-trades",
+    "title": "Banarasidas the merchant",
+    "summary": "A trader's life between three cities, told by himself.",
+    "people": [
+      "banarasidas-merchant"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1586,
+      "end": 1643
+    },
+    "sequence": 25860,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "banarasidas",
+    "stops": [
+      {
+        "place": "jaunpur",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1586,
+          "end": 1610
+        },
+        "summary": "He is born here, loves poetry more than trade, and later throws his book of love poems into the river Gomti.",
+        "sources": [
+          {
+            "work": "ardhakathanaka",
+            "ref": "Verses on his youth"
+          }
+        ]
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1587,
+          "end": 1610
+        },
+        "summary": "His parents bring him to the temple of Parshva and name him after the city.",
+        "sources": [
+          {
+            "work": "ardhakathanaka",
+            "ref": "Verses on his childhood"
+          }
+        ]
+      },
+      {
+        "place": "agra",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1610,
+          "end": 1643
+        },
+        "summary": "He loses his money again and again. He outlives nine children, and writes his life at 55.",
+        "event": "banarasidas",
+        "sources": [
+          {
+            "work": "ardhakathanaka",
+            "ref": "Verses on Agra"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yashovijaya-studies",
+    "title": "Yashovijaya goes to study at Varanasi",
+    "summary": "A monk of Gujarat goes to learn logic where only Brahmins are taught.",
+    "people": [
+      "yashovijaya-monk"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1642,
+      "end": 1688
+    },
+    "sequence": 26420,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "yashovijaya",
+    "stops": [
+      {
+        "place": "ahmedabad",
+        "certainty": "known",
+        "summary": "He shows such memory that a merchant pays for his studies.",
+        "sources": [
+          {
+            "work": "yashovijaya-works",
+            "ref": "Praise poems on his life"
+          }
+        ]
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He wins a debate, and is called \"expert in logic\".",
+        "event": "yashovijaya",
+        "sources": [
+          {
+            "work": "yashovijaya-works",
+            "ref": "Praise poems on his life"
+          }
+        ]
+      },
+      {
+        "place": "agra",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He studies for four years more.",
+        "sources": [
+          {
+            "work": "yashovijaya-works",
+            "ref": "Praise poems on his life"
+          }
+        ]
+      },
+      {
+        "place": "dabhoi",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1687,
+          "end": 1688
+        },
+        "summary": "He dies here. His footprints in stone are worshipped.",
+        "event": "yashovijaya",
+        "sources": [
+          {
+            "work": "yashovijaya-works",
+            "ref": "Praise poems on his life"
+          }
+        ]
+      }
+    ],
+    "note": "Later accounts add the disguise, and the years are uncertain."
+  },
+  {
+    "id": "bhikshu-leaves",
+    "title": "Bhikshu leaves his teacher",
+    "summary": "Bhikshu breaks with the Sthanakvasi monks and starts again.",
+    "people": [
+      "bhikshu"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1760,
+      "end": 1803
+    },
+    "sequence": 27600,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "terapanth-founded",
+    "stops": [
+      {
+        "place": "bagri-nagar",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1760,
+          "end": 1760
+        },
+        "summary": "He walks out with four companions. No one will give them a roof, and they sleep in a cremation ground.",
+        "sources": [
+          {
+            "work": "bhikshu-works",
+            "ref": "Life of Bhikshu"
+          }
+        ]
+      },
+      {
+        "place": "kelwa",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1760,
+          "end": 1760
+        },
+        "summary": "He takes his vows anew in a dark, feared room of an old temple.",
+        "event": "terapanth-founded",
+        "sources": [
+          {
+            "work": "bhikshu-works",
+            "ref": "Life of Bhikshu"
+          }
+        ]
+      },
+      {
+        "place": "siriyari",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1803,
+          "end": 1803
+        },
+        "summary": "He dies here, fasting, with a growing order under one rule.",
+        "sources": [
+          {
+            "work": "bhikshu-works",
+            "ref": "Life of Bhikshu"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "rajchandra-life",
+    "title": "Rajchandra from Vavaniya to Rajkot",
+    "summary": "A jeweller seeks the freedom of the soul between shop and forest.",
+    "people": [
+      "rajchandra"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1867,
+      "end": 1901
+    },
+    "sequence": 28670,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "rajchandra-and-gandhi",
+    "stops": [
+      {
+        "place": "vavaniya",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1867,
+          "end": 1887
+        },
+        "summary": "Aged seven, he sees a body burned and remembers his former lives.",
+        "sources": [
+          {
+            "work": "atmasiddhi",
+            "ref": "Letters"
+          },
+          {
+            "work": "wikipedia",
+            "ref": "Shrimad Rajchandra"
+          }
+        ]
+      },
+      {
+        "place": "mumbai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1887,
+          "end": 1899
+        },
+        "summary": "Gandhi sees him close a deal in pearls and turn straight to his book of the spirit.",
+        "event": "rajchandra-and-gandhi",
+        "sources": [
+          {
+            "work": "gandhi-autobiography",
+            "ref": "Part 2, Chapter 1"
+          }
+        ]
+      },
+      {
+        "place": "nadiad",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1896,
+          "end": 1896
+        },
+        "summary": "He writes the 142 verses of the Atmasiddhi in under two hours, by lamplight.",
+        "event": "rajchandra-and-gandhi",
+        "sources": [
+          {
+            "work": "atmasiddhi",
+            "ref": "Atmasiddhi"
+          }
+        ]
+      },
+      {
+        "place": "rajkot",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1901,
+          "end": 1901
+        },
+        "summary": "Worn out by illness, he dies at 33.",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Shrimad Rajchandra"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "virchand-to-chicago",
+    "title": "Virchand Gandhi in the West",
+    "summary": "A young lawyer takes the Jain teaching to America and Britain.",
+    "people": [
+      "virchand-gandhi"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1893,
+      "end": 1901
+    },
+    "sequence": 28930,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "parliament-of-religions",
+    "stops": [
+      {
+        "place": "mumbai",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1893,
+          "end": 1893
+        },
+        "summary": "He sails with a cook, so as to keep to Jain food.",
+        "sources": [
+          {
+            "work": "parliament-1893",
+            "ref": "Speech of Virchand Gandhi"
+          },
+          {
+            "work": "wikipedia",
+            "ref": "Virchand Gandhi"
+          }
+        ]
+      },
+      {
+        "place": "chicago",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1893,
+          "end": 1893
+        },
+        "summary": "He speaks on Jain ethics, and defends Hindus too against the missionaries.",
+        "event": "parliament-of-religions",
+        "sources": [
+          {
+            "work": "parliament-1893",
+            "ref": "Speech of Virchand Gandhi"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1895,
+          "end": 1901
+        },
+        "summary": "He lectures and qualifies as a barrister.",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Virchand Gandhi"
+          }
+        ]
+      },
+      {
+        "place": "mumbai",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1901,
+          "end": 1901
+        },
+        "summary": "He comes home ill, and dies at 36.",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Virchand Gandhi"
+          }
+        ]
+      }
+    ],
+    "note": "He went back to India more than once in these years. Only some stops are shown."
+  },
+  {
+    "id": "shantisagar-walks",
+    "title": "Shantisagar walks north",
+    "summary": "The first Digambara monk in centuries to walk through the north of India.",
+    "people": [
+      "shantisagar"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1920,
+      "end": 1955
+    },
+    "sequence": 29200,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "digambara-monks-return",
+    "stops": [
+      {
+        "place": "yarnal",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1920,
+          "end": 1922
+        },
+        "summary": "He takes the full vows of a naked monk.",
+        "event": "digambara-monks-return",
+        "sources": [
+          {
+            "work": "dundas-jains",
+            "ref": "Chapter 7"
+          },
+          {
+            "work": "wikipedia",
+            "ref": "Shantisagar"
+          }
+        ]
+      },
+      {
+        "place": "shravanabelagola",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1925,
+          "end": 1925
+        },
+        "summary": "He attends the great anointing of Bahubali.",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Shantisagar"
+          }
+        ]
+      },
+      {
+        "place": "shikharji",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1927,
+          "end": 1928
+        },
+        "summary": "He leads monks and lay people to the holy hill.",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Shantisagar"
+          }
+        ]
+      },
+      {
+        "place": "delhi",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1930,
+          "end": 1931
+        },
+        "summary": "He walks through the capital, where officials had tried to keep naked monks off the streets.",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Shantisagar"
+          }
+        ]
+      },
+      {
+        "place": "kunthalgiri",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1955,
+          "end": 1955
+        },
+        "summary": "Going blind, he can no longer see the lives at his feet, and fasts to death over five weeks.",
+        "event": "digambara-monks-return",
+        "sources": [
+          {
+            "work": "dundas-jains",
+            "ref": "Chapter 7"
+          },
+          {
+            "work": "wikipedia",
+            "ref": "Shantisagar"
+          }
+        ]
+      }
+    ],
+    "note": "Only some stops are shown."
+  },
+  {
+    "id": "tulsi-walks",
+    "title": "Acharya Tulsi walks across India",
+    "summary": "Tulsi carries his small vows from Rajasthan to the far south.",
+    "people": [
+      "tulsi-acharya"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1949,
+      "end": 1997
+    },
+    "sequence": 29490,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "anuvrat-movement",
+    "stops": [
+      {
+        "place": "sardarshahar",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1949,
+          "end": 1949
+        },
+        "summary": "He starts the Anuvrat movement.",
+        "event": "anuvrat-movement",
+        "sources": [
+          {
+            "work": "anuvrat-code",
+            "ref": "Whole code"
+          }
+        ]
+      },
+      {
+        "place": "delhi",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1950,
+          "end": 1950
+        },
+        "summary": "Hundreds take the vows in public.",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Acharya Tulsi"
+          }
+        ]
+      },
+      {
+        "place": "cape-comorin",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1967,
+          "end": 1970
+        },
+        "summary": "He reaches the southern tip of India on foot.",
+        "sources": [
+          {
+            "work": "anuvrat-code",
+            "ref": "Accounts of the southern walk"
+          }
+        ]
+      },
+      {
+        "place": "ladnun",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1980,
+          "end": 1991
+        },
+        "summary": "In his birthplace he founds the saman order, and a university follows in 1991.",
+        "event": "saman-order",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Acharya Tulsi"
+          }
+        ]
+      },
+      {
+        "place": "gangashahar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1997,
+          "end": 1997
+        },
+        "summary": "He had already handed over his office. He dies here.",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Acharya Tulsi"
+          }
+        ]
+      }
+    ],
+    "note": "Only some stops are shown."
+  },
+  {
+    "id": "sushil-kumar-flies",
+    "title": "Sushil Kumar takes the plane",
+    "summary": "A monk breaks the rule against vehicles to teach abroad.",
+    "people": [
+      "sushil-kumar"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1975,
+      "end": 1994
+    },
+    "sequence": 29750,
+    "traditions": [
+      "jainism"
+    ],
+    "event": "jain-monks-go-west",
+    "stops": [
+      {
+        "place": "delhi",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1975,
+          "end": 1975
+        },
+        "summary": "He flies out in June 1975 against strong protest.",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Acharya Sushil Kumar"
+          }
+        ]
+      },
+      {
+        "place": "new-york",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1975,
+          "end": 1980
+        },
+        "summary": "He teaches meditation and the sounds of the Jain prayer.",
+        "event": "jain-monks-go-west",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Acharya Sushil Kumar"
+          }
+        ]
+      },
+      {
+        "place": "siddhachalam",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1983,
+          "end": 1994
+        },
+        "summary": "He turns an old summer camp into a place of pilgrimage.",
+        "event": "jain-monks-go-west",
+        "sources": [
+          {
+            "work": "wikipedia",
+            "ref": "Acharya Sushil Kumar"
+          }
+        ]
+      }
+    ]
+  }
+]

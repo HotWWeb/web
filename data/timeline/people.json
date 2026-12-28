@@ -1098,7 +1098,9 @@
     "group": "missionaries-to-the-world",
     "sequence": 700,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "north-america",
+      "maya"
     ],
     "summary": "Settler turned friar who fought for the rights of Native Americans."
   },
@@ -2529,7 +2531,8 @@
     "group": "india-teachers",
     "sequence": 7010,
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "summary": "The 24th tirthankara of the Jains, who taught non-violence to all living beings."
   },
@@ -2539,7 +2542,8 @@
     "group": "india-teachers",
     "sequence": 7020,
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "summary": "Jain teacher said to have led monks to the south to escape a famine."
   },
@@ -2560,7 +2564,8 @@
     "group": "india-rulers",
     "sequence": 7040,
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "summary": "Founder of the Maurya Empire, who in Jain tradition died as a monk."
   },
@@ -2620,7 +2625,8 @@
     "group": "india-sikh-gurus",
     "sequence": 7100,
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "summary": "First Sikh Guru, who taught one God and the equality of all people."
   },
@@ -2630,7 +2636,8 @@
     "group": "india-sikh-gurus",
     "sequence": 7110,
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "summary": "Ninth Sikh Guru, beheaded in Delhi in 1675."
   },
@@ -2640,7 +2647,8 @@
     "group": "india-sikh-gurus",
     "sequence": 7120,
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "summary": "Tenth Sikh Guru, who founded the Khalsa and made the scripture his successor."
   },
@@ -2673,7 +2681,8 @@
     "sequence": 7150,
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "summary": "Leader of the struggle for independence through non-violence."
   },
@@ -3083,7 +3092,8 @@
     "group": "egypt-kings",
     "sequence": 9080,
     "traditions": [
-      "egypt"
+      "egypt",
+      "africa"
     ],
     "summary": "King of Kush who conquered Egypt in the name of Amun."
   },
@@ -3550,6 +3560,887 @@
     "summary": "A pagan nobleman of Gaul whose poem describes one of the last pagan views of Rome."
   },
   {
+    "id": "rishabha",
+    "name": "Rishabha",
+    "group": "jainism-tirthankaras",
+    "sequence": 12010,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "First of the 24 tirthankaras, also called Adinatha."
+  },
+  {
+    "id": "nemi",
+    "name": "Neminatha",
+    "group": "jainism-tirthankaras",
+    "sequence": 12020,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "The 22nd tirthankara, cousin of Krishna, who left his own wedding out of pity for animals."
+  },
+  {
+    "id": "parshva",
+    "name": "Parshva",
+    "group": "jainism-tirthankaras",
+    "sequence": 12030,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "The 23rd tirthankara, shown with a hood of snakes over his head."
+  },
+  {
+    "id": "gautama-indrabhuti",
+    "name": "Indrabhuti Gautama",
+    "group": "jainism-early",
+    "sequence": 12040,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "First disciple of Mahavira and leader of his monks."
+  },
+  {
+    "id": "sthulabhadra",
+    "name": "Sthulabhadra",
+    "group": "jainism-early",
+    "sequence": 12050,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Minister's son who gave up a dancer's love, and the last to learn all the old books."
+  },
+  {
+    "id": "kalaka",
+    "name": "Kalaka",
+    "group": "jainism-early",
+    "sequence": 12060,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Monk of legend who went beyond the Indus to rescue his sister."
+  },
+  {
+    "id": "umasvati",
+    "name": "Umasvati",
+    "group": "jainism-early",
+    "sequence": 12070,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Author of the Tattvartha Sutra, honoured by both branches."
+  },
+  {
+    "id": "haribhadra",
+    "name": "Haribhadra",
+    "group": "jainism-scholars",
+    "sequence": 12080,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Scholar of Chittor, known for fairness to his rivals."
+  },
+  {
+    "id": "hemachandra-monk",
+    "name": "Hemachandra",
+    "group": "jainism-scholars",
+    "sequence": 12090,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Scholar and adviser to the kings of Gujarat."
+  },
+  {
+    "id": "jinaprabha",
+    "name": "Jinaprabha",
+    "group": "jainism-scholars",
+    "sequence": 12100,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Monk at the court of Muhammad bin Tughluq, and author of a guide to holy places."
+  },
+  {
+    "id": "hiravijaya",
+    "name": "Hiravijaya",
+    "group": "jainism-scholars",
+    "sequence": 12110,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Head of the Tapa Gaccha, who walked to Akbar's court."
+  },
+  {
+    "id": "banarasidas-merchant",
+    "name": "Banarasidas",
+    "group": "jainism-scholars",
+    "sequence": 12120,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Merchant and poet of Agra who wrote the first autobiography in Hindi."
+  },
+  {
+    "id": "yashovijaya-monk",
+    "name": "Yashovijaya",
+    "group": "jainism-scholars",
+    "sequence": 12130,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Philosopher, logician and writer of hymns."
+  },
+  {
+    "id": "bhikshu",
+    "name": "Acharya Bhikshu",
+    "group": "jainism-reformers",
+    "sequence": 12140,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Founder of the Shvetambara Terapanth."
+  },
+  {
+    "id": "virchand-gandhi",
+    "name": "Virchand Gandhi",
+    "group": "jainism-modern",
+    "sequence": 12150,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Lawyer who spoke for the Jains in Chicago in 1893."
+  },
+  {
+    "id": "rajchandra",
+    "name": "Shrimad Rajchandra",
+    "group": "jainism-modern",
+    "sequence": 12160,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Jeweller, poet and mystic, spiritual guide of Mohandas Gandhi."
+  },
+  {
+    "id": "shantisagar",
+    "name": "Shantisagar",
+    "group": "jainism-modern",
+    "sequence": 12170,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Digambara monk who brought back the wandering life of naked monks."
+  },
+  {
+    "id": "tulsi-acharya",
+    "name": "Acharya Tulsi",
+    "group": "jainism-modern",
+    "sequence": 12180,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Ninth head of the Terapanth and founder of the Anuvrat movement."
+  },
+  {
+    "id": "sushil-kumar",
+    "name": "Sushil Kumar",
+    "group": "jainism-modern",
+    "sequence": 12190,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Sthanakvasi monk who flew to America and founded Siddhachalam."
+  },
+  {
+    "id": "angad",
+    "name": "Guru Angad",
+    "group": "sikhism-gurus",
+    "sequence": 13010,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Second Guru, who gave the Gurmukhi script its settled form."
+  },
+  {
+    "id": "amar-das",
+    "name": "Guru Amar Das",
+    "group": "sikhism-gurus",
+    "sequence": 13020,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Third Guru, who fought caste and widow burning."
+  },
+  {
+    "id": "ram-das",
+    "name": "Guru Ram Das",
+    "group": "sikhism-gurus",
+    "sequence": 13030,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Fourth Guru, founder of Amritsar."
+  },
+  {
+    "id": "arjan",
+    "name": "Guru Arjan",
+    "group": "sikhism-gurus",
+    "sequence": 13040,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Fifth Guru, who gathered the scripture and died in Mughal hands."
+  },
+  {
+    "id": "hargobind",
+    "name": "Guru Hargobind",
+    "group": "sikhism-gurus",
+    "sequence": 13050,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Sixth Guru, who wore two swords."
+  },
+  {
+    "id": "har-krishan",
+    "name": "Guru Har Krishan",
+    "group": "sikhism-gurus",
+    "sequence": 13060,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Eighth Guru, who died as a child in Delhi."
+  },
+  {
+    "id": "gurdas-bhalla",
+    "name": "Bhai Gurdas",
+    "group": "sikhism-companions",
+    "sequence": 13070,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Poet and theologian who wrote out the first copy of the scripture."
+  },
+  {
+    "id": "mani-singh-scribe",
+    "name": "Bhai Mani Singh",
+    "group": "sikhism-companions",
+    "sequence": 13080,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Scribe of the scripture and keeper of the temple at Amritsar."
+  },
+  {
+    "id": "deep-singh",
+    "name": "Baba Deep Singh",
+    "group": "sikhism-companions",
+    "sequence": 13090,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Scholar and martyr of 1757."
+  },
+  {
+    "id": "banda-singh",
+    "name": "Banda Singh Bahadur",
+    "group": "sikhism-leaders",
+    "sequence": 13100,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Hermit turned general who led the first Sikh rule."
+  },
+  {
+    "id": "ahluwalia",
+    "name": "Jassa Singh Ahluwalia",
+    "group": "sikhism-leaders",
+    "sequence": 13110,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Commander of the joined Sikh misls."
+  },
+  {
+    "id": "ranjit-singh",
+    "name": "Ranjit Singh",
+    "group": "sikhism-leaders",
+    "sequence": 13120,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Maharaja of the Punjab, founder of the Sikh Empire."
+  },
+  {
+    "id": "duleep-singh",
+    "name": "Duleep Singh",
+    "group": "sikhism-leaders",
+    "sequence": 13130,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Last Maharaja of the Punjab, sent into exile in England."
+  },
+  {
+    "id": "ram-singh-kuka",
+    "name": "Ram Singh",
+    "group": "sikhism-modern",
+    "sequence": 13140,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Leader of the Namdharis, sent into exile in Burma."
+  },
+  {
+    "id": "gurdit-singh",
+    "name": "Gurdit Singh",
+    "group": "sikhism-modern",
+    "sequence": 13150,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Contractor who hired the Komagata Maru."
+  },
+  {
+    "id": "biraban",
+    "name": "Biraban",
+    "group": "aboriginal-australia-knowledge-holders",
+    "sequence": 10,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "summary": "The Awabakal leader who taught Lancelot Threlkeld his language."
+  },
+  {
+    "id": "truganini",
+    "name": "Truganini",
+    "group": "aboriginal-australia-knowledge-holders",
+    "sequence": 20,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "summary": "A Nuenonne woman of Bruny Island who lived through the war in Tasmania and the exile that followed."
+  },
+  {
+    "id": "william-barak",
+    "name": "William Barak",
+    "group": "aboriginal-australia-knowledge-holders",
+    "sequence": 30,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "summary": "The Wurundjeri leader of Coranderrk, who painted the ceremonies he had seen as a boy."
+  },
+  {
+    "id": "david-unaipon",
+    "name": "David Unaipon",
+    "group": "aboriginal-australia-knowledge-holders",
+    "sequence": 40,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "summary": "Ngarrindjeri writer, preacher and inventor."
+  },
+  {
+    "id": "eddie-mabo",
+    "name": "Eddie Koiki Mabo",
+    "group": "aboriginal-australia-knowledge-holders",
+    "sequence": 50,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "summary": "The Meriam man whose case won recognition of native title."
+  },
+  {
+    "id": "kupe",
+    "name": "Kupe",
+    "group": "pacific-navigators",
+    "sequence": 10,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "The voyager who, in many Māori traditions, found Aotearoa."
+  },
+  {
+    "id": "hotu-matua",
+    "name": "Hotu Matuʻa",
+    "group": "pacific-navigators",
+    "sequence": 20,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "The first king of Rapa Nui in legend."
+  },
+  {
+    "id": "paao",
+    "name": "Paʻao",
+    "group": "pacific-navigators",
+    "sequence": 30,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "The priest said to have brought new gods and laws to Hawaiʻi."
+  },
+  {
+    "id": "tupaia",
+    "name": "Tupaia",
+    "group": "pacific-navigators",
+    "sequence": 40,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "Priest and navigator of Raiatea who sailed with Captain Cook."
+  },
+  {
+    "id": "mau-piailug",
+    "name": "Mau Piailug",
+    "group": "pacific-navigators",
+    "sequence": 50,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "The Micronesian master who taught Hawaiians to sail by the stars again."
+  },
+  {
+    "id": "john-williams",
+    "name": "John Williams",
+    "group": "pacific-prophets",
+    "sequence": 60,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "The missionary who sailed the South Seas with island teachers."
+  },
+  {
+    "id": "te-kooti",
+    "name": "Te Kooti Arikirangi",
+    "group": "pacific-prophets",
+    "sequence": 70,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "Founder of the Ringatū faith, and a feared war leader."
+  },
+  {
+    "id": "peacemaker",
+    "name": "The Peacemaker",
+    "group": "north-america-prophets",
+    "sequence": 10,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "The founder of the Haudenosaunee Confederacy. Many Haudenosaunee avoid saying his name outside ceremony."
+  },
+  {
+    "id": "hiawatha",
+    "name": "Hiawatha",
+    "group": "north-america-prophets",
+    "sequence": 20,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "The grieving man who carried the Peacemaker’s message with strings of shells."
+  },
+  {
+    "id": "hatuey",
+    "name": "Hatuey",
+    "group": "north-america-defenders",
+    "sequence": 30,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "A Taíno leader from Hispaniola who warned Cuba of the Spaniards."
+  },
+  {
+    "id": "popay",
+    "name": "Po’pay",
+    "group": "north-america-defenders",
+    "sequence": 40,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "The Tewa religious leader of the Pueblo Revolt."
+  },
+  {
+    "id": "kateri-tekakwitha",
+    "name": "Kateri Tekakwitha",
+    "group": "north-america-prophets",
+    "sequence": 50,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "A Mohawk and Algonquin convert, now a Catholic saint."
+  },
+  {
+    "id": "handsome-lake-seneca",
+    "name": "Handsome Lake",
+    "group": "north-america-prophets",
+    "sequence": 60,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "The Seneca prophet whose Good Message is still recited."
+  },
+  {
+    "id": "tenskwatawa-prophet",
+    "name": "Tenskwatawa",
+    "group": "north-america-prophets",
+    "sequence": 70,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "The Shawnee Prophet, brother of Tecumseh."
+  },
+  {
+    "id": "tecumseh",
+    "name": "Tecumseh",
+    "group": "north-america-defenders",
+    "sequence": 80,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "The Shawnee leader who tried to join all Native nations in one alliance."
+  },
+  {
+    "id": "sitting-bull",
+    "name": "Sitting Bull",
+    "group": "north-america-defenders",
+    "sequence": 90,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "The Hunkpapa Lakota holy man and leader."
+  },
+  {
+    "id": "wovoka",
+    "name": "Wovoka",
+    "group": "north-america-prophets",
+    "sequence": 100,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "The Northern Paiute prophet of the Ghost Dance."
+  },
+  {
+    "id": "kicking-bear",
+    "name": "Kicking Bear and Short Bull",
+    "group": "north-america-prophets",
+    "sequence": 110,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "Lakota who travelled to Wovoka and brought the Ghost Dance home."
+  },
+  {
+    "id": "black-elk",
+    "name": "Black Elk",
+    "group": "north-america-prophets",
+    "sequence": 120,
+    "traditions": [
+      "north-america"
+    ],
+    "summary": "The Lakota holy man of Black Elk Speaks."
+  },
+  {
+    "id": "topiltzin-quetzalcoatl",
+    "name": "Topiltzin Quetzalcoatl",
+    "group": "aztec-rulers",
+    "sequence": 10,
+    "traditions": [
+      "aztec"
+    ],
+    "summary": "The priest king of Tula in Toltec legend, joined in memory with the feathered serpent god."
+  },
+  {
+    "id": "eight-deer-jaguar-claw",
+    "name": "Eight Deer Jaguar Claw",
+    "group": "aztec-rulers",
+    "sequence": 20,
+    "traditions": [
+      "aztec"
+    ],
+    "summary": "The Mixtec conqueror whose life fills several painted books."
+  },
+  {
+    "id": "tenoch",
+    "name": "Tenoch and the Mexica",
+    "group": "aztec-rulers",
+    "sequence": 30,
+    "traditions": [
+      "aztec"
+    ],
+    "summary": "The leader for whom Tenochtitlan is named, and the people who walked from Aztlan with their god."
+  },
+  {
+    "id": "nezahualcoyotl",
+    "name": "Nezahualcoyotl",
+    "group": "aztec-rulers",
+    "sequence": 40,
+    "traditions": [
+      "aztec"
+    ],
+    "summary": "King of Texcoco, remembered as a poet, builder and thinker."
+  },
+  {
+    "id": "hernan-cortes",
+    "name": "Hernán Cortés",
+    "group": "aztec-witnesses",
+    "sequence": 50,
+    "traditions": [
+      "aztec"
+    ],
+    "summary": "The Spaniard who led the conquest of Mexico."
+  },
+  {
+    "id": "malintzin",
+    "name": "Malintzin (Malinche)",
+    "group": "aztec-witnesses",
+    "sequence": 60,
+    "traditions": [
+      "aztec"
+    ],
+    "summary": "The enslaved Nahua woman who became Cortés’ interpreter."
+  },
+  {
+    "id": "cuauhtemoc",
+    "name": "Cuauhtemoc",
+    "group": "aztec-witnesses",
+    "sequence": 70,
+    "traditions": [
+      "aztec"
+    ],
+    "summary": "The last ruler of independent Tenochtitlan."
+  },
+  {
+    "id": "martin-de-valencia",
+    "name": "Martín de Valencia and the Twelve",
+    "group": "aztec-witnesses",
+    "sequence": 80,
+    "traditions": [
+      "aztec"
+    ],
+    "summary": "The Franciscans who began the mission to central Mexico."
+  },
+  {
+    "id": "bernardino-de-sahagun",
+    "name": "Bernardino de Sahagún",
+    "group": "aztec-witnesses",
+    "sequence": 90,
+    "traditions": [
+      "aztec"
+    ],
+    "summary": "The friar who, with Nahua scholars, recorded Aztec religion in the Florentine Codex."
+  },
+  {
+    "id": "sihyaj-kahk",
+    "name": "Sihyaj K’ahk’",
+    "group": "maya-classic",
+    "sequence": 10,
+    "traditions": [
+      "maya"
+    ],
+    "summary": "A lord linked with Teotihuacan whose arrival in 378 brought a new line of kings to Tikal."
+  },
+  {
+    "id": "yax-kuk-mo",
+    "name": "K’inich Yax K’uk’ Mo’",
+    "group": "maya-classic",
+    "sequence": 20,
+    "traditions": [
+      "maya"
+    ],
+    "summary": "Founder of the royal line of Copán, who came from elsewhere."
+  },
+  {
+    "id": "lady-six-sky-of-naranjo",
+    "name": "Lady Six Sky",
+    "group": "maya-classic",
+    "sequence": 30,
+    "traditions": [
+      "maya"
+    ],
+    "summary": "A princess of Dos Pilas who restored the kingdom of Naranjo and ruled it in all but name."
+  },
+  {
+    "id": "kan-bahlam",
+    "name": "K’inich Kan Bahlam II",
+    "group": "maya-classic",
+    "sequence": 40,
+    "traditions": [
+      "maya"
+    ],
+    "summary": "Pakal’s son, who built Palenque’s Temples of the Cross."
+  },
+  {
+    "id": "gonzalo-guerrero",
+    "name": "Gonzalo Guerrero",
+    "group": "maya-conquest-people",
+    "sequence": 50,
+    "traditions": [
+      "maya"
+    ],
+    "summary": "A shipwrecked Spanish sailor who became a Maya war leader."
+  },
+  {
+    "id": "pedro-de-alvarado",
+    "name": "Pedro de Alvarado",
+    "group": "maya-conquest-people",
+    "sequence": 60,
+    "traditions": [
+      "maya",
+      "aztec"
+    ],
+    "summary": "The conqueror of Guatemala, who also led the killing at the Great Temple of Mexico."
+  },
+  {
+    "id": "diego-de-landa",
+    "name": "Diego de Landa",
+    "group": "maya-conquest-people",
+    "sequence": 70,
+    "traditions": [
+      "maya"
+    ],
+    "summary": "A Franciscan who burned the Maya books and then wrote the main account of Maya religion."
+  },
+  {
+    "id": "francisco-ximenez",
+    "name": "Francisco Ximénez",
+    "group": "maya-conquest-people",
+    "sequence": 80,
+    "traditions": [
+      "maya"
+    ],
+    "summary": "The Dominican priest whose copy preserved the Popol Vuh."
+  },
+  {
+    "id": "jacinto-canek",
+    "name": "Jacinto Canek",
+    "group": "maya-conquest-people",
+    "sequence": 90,
+    "traditions": [
+      "maya"
+    ],
+    "summary": "Leader of a Maya rising in 1761, crowned with the name of the last Itza kings."
+  },
+  {
+    "id": "manco-capac",
+    "name": "Manco Capac",
+    "group": "andes-inca-rulers",
+    "sequence": 10,
+    "traditions": [
+      "andes"
+    ],
+    "summary": "The first Inca in legend, who founded Cusco with Mama Ocllo."
+  },
+  {
+    "id": "naymlap-of-lambayeque",
+    "name": "Naymlap",
+    "group": "andes-inca-rulers",
+    "sequence": 20,
+    "traditions": [
+      "andes"
+    ],
+    "summary": "The legendary bird lord who came to Lambayeque by sea."
+  },
+  {
+    "id": "topa-inca",
+    "name": "Topa Inca Yupanqui",
+    "group": "andes-inca-rulers",
+    "sequence": 30,
+    "traditions": [
+      "andes"
+    ],
+    "summary": "Pachacuti’s son, who took the empire to its widest and gave the Island of the Sun its shrine."
+  },
+  {
+    "id": "llullaillaco-maiden",
+    "name": "The Maiden of Llullaillaco",
+    "group": "andes-inca-rulers",
+    "sequence": 40,
+    "traditions": [
+      "andes"
+    ],
+    "summary": "A girl of about 13 who was offered on a high mountain. Her name is not known."
+  },
+  {
+    "id": "atahualpa",
+    "name": "Atahualpa",
+    "group": "andes-inca-rulers",
+    "sequence": 50,
+    "traditions": [
+      "andes"
+    ],
+    "summary": "The Inca who won a civil war and was then captured by Pizarro."
+  },
+  {
+    "id": "hernando-pizarro",
+    "name": "Hernando Pizarro",
+    "group": "andes-colonial-people",
+    "sequence": 60,
+    "traditions": [
+      "andes"
+    ],
+    "summary": "The conqueror’s brother, who broke the idol of Pachacamac."
+  },
+  {
+    "id": "manco-inca",
+    "name": "Manco Inca",
+    "group": "andes-colonial-people",
+    "sequence": 70,
+    "traditions": [
+      "andes"
+    ],
+    "summary": "The Inca who rebelled in 1536 and set up a free court at Vilcabamba."
+  },
+  {
+    "id": "tupac-amaru",
+    "name": "Túpac Amaru",
+    "group": "andes-colonial-people",
+    "sequence": 80,
+    "traditions": [
+      "andes"
+    ],
+    "summary": "The last Inca of Vilcabamba, executed in 1572."
+  },
+  {
+    "id": "tito-yupanqui",
+    "name": "Francisco Tito Yupanqui",
+    "group": "andes-colonial-people",
+    "sequence": 90,
+    "traditions": [
+      "andes"
+    ],
+    "summary": "The sculptor of the Virgin of Copacabana."
+  },
+  {
+    "id": "francisco-de-avila",
+    "name": "Francisco de Ávila",
+    "group": "andes-colonial-people",
+    "sequence": 100,
+    "traditions": [
+      "andes"
+    ],
+    "summary": "The priest of Huarochirí who began the campaigns against idols."
+  },
+  {
+    "id": "oranmiyan-of-ife",
+    "name": "Oranmiyan",
+    "group": "yoruba-ancestors",
+    "sequence": 10,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "The warrior prince to whom Benin and Oyo trace their kings."
+  },
+  {
+    "id": "shango-of-oyo",
+    "name": "Shango",
+    "group": "yoruba-ancestors",
+    "sequence": 20,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "The king of Oyo who is worshipped as the god of thunder."
+  },
+  {
     "id": "basil-the-great",
     "name": "Basil the Great",
     "group": "orthodoxy-fathers",
@@ -3892,12 +4783,133 @@
   {
     "id": "samuel-ajayi-crowther",
     "name": "Samuel Ajayi Crowther",
-    "group": "protestantism-missionaries",
-    "sequence": 12150,
+    "group": "yoruba-keepers",
+    "sequence": 30,
     "traditions": [
+      "yoruba",
       "protestantism"
     ],
-    "summary": "From captive boy to first African bishop of the Anglican Church."
+    "summary": "Sold as a boy, he became the first African Anglican bishop and gave Yoruba its Bible."
+  },
+  {
+    "id": "iya-nasso",
+    "name": "Iyá Nassô",
+    "group": "yoruba-keepers",
+    "sequence": 40,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "The African priestess remembered as founder of the Casa Branca in Bahia."
+  },
+  {
+    "id": "adechina",
+    "name": "Adechina (Remigio Herrera)",
+    "group": "yoruba-keepers",
+    "sequence": 50,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "One of the first Ifá priests in Cuba."
+  },
+  {
+    "id": "mae-aninha",
+    "name": "Mãe Aninha",
+    "group": "yoruba-keepers",
+    "sequence": 60,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "Eugênia Anna dos Santos, founder of Ilê Axé Opô Afonjá."
+  },
+  {
+    "id": "oba-adefunmi",
+    "name": "Oba Adefunmi (Walter King)",
+    "group": "yoruba-keepers",
+    "sequence": 70,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "Founder of Oyotunji, the Yoruba village in South Carolina."
+  },
+  {
+    "id": "osei-tutu-and-anokye",
+    "name": "Osei Tutu and Okomfo Anokye",
+    "group": "africa-founders",
+    "sequence": 10,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The king and the priest who founded the Asante nation."
+  },
+  {
+    "id": "kimpa-vita-of-kongo",
+    "name": "Kimpa Vita",
+    "group": "africa-prophets",
+    "sequence": 20,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The young prophet of Kongo who spoke as St Anthony."
+  },
+  {
+    "id": "olaudah-equiano",
+    "name": "Olaudah Equiano",
+    "group": "africa-prophets",
+    "sequence": 30,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The writer whose life story recalls Igbo religion and slavery."
+  },
+  {
+    "id": "makhanda-nxele",
+    "name": "Makhanda (Nxele)",
+    "group": "africa-prophets",
+    "sequence": 40,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The Xhosa prophet and war leader."
+  },
+  {
+    "id": "nehanda",
+    "name": "Nehanda (Charwe)",
+    "group": "africa-prophets",
+    "sequence": 50,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The Shona medium hanged in 1898, now honoured as a mother of Zimbabwe."
+  },
+  {
+    "id": "mekatilili-wa-menza",
+    "name": "Mekatilili wa Menza",
+    "group": "africa-prophets",
+    "sequence": 60,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The Giriama woman who led an oath against the British."
+  },
+  {
+    "id": "isaiah-shembe",
+    "name": "Isaiah Shembe",
+    "group": "africa-prophets",
+    "sequence": 70,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "Zulu prophet and founder of the Nazareth Baptist Church."
+  },
+  {
+    "id": "simon-kimbangu",
+    "name": "Simon Kimbangu",
+    "group": "africa-prophets",
+    "sequence": 80,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "Kongo healer and founder of the largest African independent church."
   },
   {
     "id": "david-livingstone",

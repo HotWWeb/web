@@ -183,6 +183,24 @@
     {
       "event": "dunhuang-library-cave",
       "era": "buddhism-modern"
+    },
+    {
+      "event": "mahavira",
+      "era": "buddhism-buddha",
+      "sequence": 165,
+      "title": "The Buddha's rival, Nigantha Nataputta",
+      "summary": "The Buddhist discourses know Mahavira as Nigantha Nataputta, one of six rival teachers. They tell how some of his lay followers go over to the Buddha, and how his disciples quarrel after his death at Pava.",
+      "note": "These are the traditional Jain dates. The discourses say that he died before the Buddha, and the dates of both are debated.",
+      "sources": [
+        {
+          "work": "digha-nikaya",
+          "ref": "2 and 29"
+        },
+        {
+          "work": "majjhima-nikaya",
+          "ref": "56 and 104"
+        }
+      ]
     }
   ],
   "people": [

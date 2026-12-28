@@ -1,0 +1,31 @@
+{
+  "events": [
+    {
+      "event": "columbus-reaches-the-americas",
+      "era": "north-america-contact",
+      "title": "Columbus lands among the Taíno",
+      "summary": "On 12 October Taíno people meet strangers on the beach of an island they call Guanahani. Columbus writes that they could easily be made Christians and servants. Within fifty years war, forced work and disease destroy most of them. Their descendants live on in the Caribbean.",
+      "note": "Which island he landed on is disputed. Las Casas’ copy of the logbook is the source for his words.",
+      "sequence": 24920
+    },
+    {
+      "event": "montesinos-sermon",
+      "era": "north-america-contact",
+      "sequence": 25110
+    },
+    {
+      "event": "apology-in-canada",
+      "era": "north-america-revival",
+      "title": "The pope apologises to Native peoples",
+      "summary": "Pope Francis travels to Maskwacis, home of four Cree nations, and asks forgiveness for the part Catholics played in the residential schools. Many survivors welcome it, and others ask for more than words.",
+      "sequence": 30220
+    }
+  ],
+  "people": [
+    {
+      "person": "bartolome-de-las-casas",
+      "group": "north-america-defenders",
+      "summary": "Settler turned friar, whose books made known the killing of the Taíno."
+    }
+  ]
+}

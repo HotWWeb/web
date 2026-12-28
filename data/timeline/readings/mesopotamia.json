@@ -212,6 +212,20 @@
         }
       ],
       "sequence": 860
+    },
+    {
+      "event": "mitanni-gods",
+      "era": "mesopotamia-kassite",
+      "sequence": 465,
+      "title": "Gods of many peoples guard a treaty",
+      "summary": "A king of Mitanni, whose land includes northern Mesopotamia, swears peace with the Hittites. Alongside gods such as Sin of Harran, the treaty names Mitra, Varuna and Indra, who belong to the Vedas of India."
+    },
+    {
+      "event": "mani-founds-a-religion",
+      "era": "mesopotamia-last-temples",
+      "title": "Mani of Babylonia founds a new religion",
+      "summary": "Born near Ctesiphon, Mani calls himself the last prophet after Zoroaster, the Buddha and Jesus. He teaches that light and darkness are at war.",
+      "note": "His teaching drew mainly on Christian, Jewish and Persian ideas, not on the old temples."
     }
   ],
   "people": [

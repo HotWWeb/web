@@ -2013,7 +2013,8 @@
       }
     ],
     "traditions": [
-      "egypt"
+      "egypt",
+      "africa"
     ],
     "sources": [
       {
@@ -2060,7 +2061,8 @@
     ],
     "route": true,
     "traditions": [
-      "egypt"
+      "egypt",
+      "africa"
     ],
     "sources": [
       {
@@ -2307,7 +2309,8 @@
       }
     ],
     "traditions": [
-      "egypt"
+      "egypt",
+      "zoroastrianism"
     ],
     "sources": [
       {
@@ -2342,7 +2345,8 @@
       }
     ],
     "traditions": [
-      "egypt"
+      "egypt",
+      "zoroastrianism"
     ],
     "sources": [
       {
@@ -2464,7 +2468,8 @@
       }
     ],
     "traditions": [
-      "egypt"
+      "egypt",
+      "greek"
     ],
     "sources": [
       {
@@ -2746,7 +2751,8 @@
       }
     ],
     "traditions": [
-      "egypt"
+      "egypt",
+      "roman"
     ],
     "sources": [
       {
@@ -2780,7 +2786,8 @@
       }
     ],
     "traditions": [
-      "egypt"
+      "egypt",
+      "greek"
     ],
     "sources": [
       {
@@ -2813,36 +2820,6 @@
       {
         "work": "clement-stromata",
         "ref": "6.4"
-      }
-    ]
-  },
-  {
-    "id": "apuleius-golden-ass",
-    "title": "Isis saves a man turned into a donkey",
-    "summary": "In the novel The Golden Ass, by Apuleius, Isis appears as the one goddess behind all others and receives the hero into her mysteries.",
-    "kind": "point",
-    "date": {
-      "precision": "approximate",
-      "start": 155,
-      "end": 180
-    },
-    "sequence": 11552,
-    "era": "egypt-rome",
-    "region": "north-africa",
-    "place": "Madauros",
-    "locations": [
-      {
-        "place": "madauros",
-        "certainty": "approximate"
-      }
-    ],
-    "traditions": [
-      "egypt"
-    ],
-    "sources": [
-      {
-        "work": "apuleius",
-        "ref": "book 11"
       }
     ]
   },

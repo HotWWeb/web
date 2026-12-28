@@ -1,0 +1,121 @@
+{
+  "events": [
+    {
+      "event": "kabir",
+      "era": "sikhism-beginnings",
+      "summary": "A weaver from a Muslim family sings that God is found in neither temple nor mosque, but in the heart. More of the Sikh scripture is his than any other poet's outside the line of the Gurus.",
+      "sources": [
+        {
+          "work": "adi-granth",
+          "ref": "Hymns of Kabir"
+        }
+      ]
+    },
+    {
+      "event": "ravidas",
+      "era": "sikhism-beginnings",
+      "summary": "A leather worker, of a caste called untouchable, sings of Begampura, a city without sorrow, taxes or rank. Forty of his hymns are in the Sikh scripture."
+    },
+    {
+      "event": "guru-nanak",
+      "era": "sikhism-first-gurus",
+      "title": "\"There is no Hindu, there is no Muslim\"",
+      "summary": "Nanak goes to bathe in the river at Sultanpur and is gone for three days. He comes back with the words \"There is no Hindu, there is no Muslim.\" He teaches one God for all, honest work, sharing and the remembering of God's name. Sikhs count their faith from him, as the first of ten Gurus.",
+      "note": "The dates run from the traditional year of his call to his death."
+    },
+    {
+      "event": "mughal-empire",
+      "era": "sikhism-first-gurus",
+      "summary": "Babur's descendants rule the north of India while the ten Gurus teach. Akbar is remembered as a friend. Jahangir and Aurangzeb each put a Guru to death."
+    },
+    {
+      "event": "golden-temple",
+      "era": "sikhism-first-gurus"
+    },
+    {
+      "event": "guru-arjan-killed",
+      "era": "sikhism-mughal-gurus",
+      "title": "Guru Arjan, the first martyr",
+      "summary": "The emperor Jahangir, angry that Muslims too follow the Guru and that he blessed a rebel prince, has him arrested. Sikhs tell that he is seated on a hot plate and burning sand is poured over him, and that he says, \"Your will is sweet to me.\" Every summer Sikhs hand out cool drinks to all in his memory.",
+      "note": "Jahangir's memoir gives his order. How the Guru died is told in later Sikh accounts."
+    },
+    {
+      "event": "guru-tegh-bahadur",
+      "era": "sikhism-mughal-gurus"
+    },
+    {
+      "event": "khalsa",
+      "era": "sikhism-mughal-gurus",
+      "title": "The Khalsa is born",
+      "summary": "At Baisakhi Guru Gobind Singh stands with a drawn sword and asks who will give their head. Five men of different castes step forward, and he baptises them with sweetened water stirred by a sword. Then he kneels and asks them to baptise him. Men take the name Singh, \"lion\", and women Kaur, \"princess\". They keep five signs: uncut hair, a comb, a steel bangle, a sword and short breeches."
+    },
+    {
+      "event": "granth-becomes-guru",
+      "era": "sikhism-mughal-gurus"
+    },
+    {
+      "event": "sikh-empire",
+      "era": "sikhism-empire"
+    },
+    {
+      "event": "indian-rebellion-1857",
+      "era": "sikhism-british",
+      "title": "Sikhs fight for the British against the rebels",
+      "summary": "Soldiers and princes in north India rise against British rule. Most Sikh chiefs and soldiers, beaten only eight years before and with no love for the Mughals, help the British to retake Delhi. Afterwards the army recruits Sikhs in great numbers.",
+      "note": null,
+      "sources": [
+        {
+          "work": "british-punjab-records",
+          "ref": "Reports on 1857"
+        }
+      ]
+    },
+    {
+      "event": "amritsar-massacre",
+      "era": "sikhism-british"
+    },
+    {
+      "event": "sikhs-win-their-shrines",
+      "era": "sikhism-british"
+    },
+    {
+      "event": "pakistan-created",
+      "era": "sikhism-modern",
+      "title": "The Punjab is cut in two",
+      "summary": "The new border runs through the heart of the Sikh land. Nanak's birthplace is left in Pakistan. Almost all Sikhs flee east and Muslims flee west, amid massacres on every side. Hundreds of thousands are killed, and many women are taken or die by their own families' hands.",
+      "note": null,
+      "sources": [
+        {
+          "work": "independence-act",
+          "ref": "Indian Independence Act, 1947"
+        },
+        {
+          "work": "india-press",
+          "ref": "Reports of August to November 1947"
+        }
+      ]
+    },
+    {
+      "event": "uganda-expulsion",
+      "era": "sikhism-modern",
+      "summary": "Idi Amin gives Asians 90 days to leave Uganda. Sikhs, many of whose families had come to build the railway, are among them. Large numbers settle in Britain."
+    }
+  ],
+  "people": [
+    {
+      "person": "nanak",
+      "group": "sikhism-gurus",
+      "summary": "First Guru and founder of the Sikh faith."
+    },
+    {
+      "person": "tegh-bahadur",
+      "group": "sikhism-gurus",
+      "summary": "Ninth Guru, beheaded in Delhi in 1675."
+    },
+    {
+      "person": "gobind-singh",
+      "group": "sikhism-gurus",
+      "summary": "Tenth Guru, who founded the Khalsa and named the scripture as Guru after him."
+    }
+  ]
+}

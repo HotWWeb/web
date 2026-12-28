@@ -272,6 +272,31 @@
       "era": "hinduism-modern",
       "title": "Ambedkar leaves Hinduism",
       "summary": "\"I was born a Hindu, but I will not die a Hindu,\" Ambedkar had said in 1935. On 14 October 1956 he becomes a Buddhist with several hundred thousand fellow Dalits, in protest against caste."
+    },
+    {
+      "event": "indo-iranian-religion",
+      "era": "hinduism-vedic",
+      "sequence": 265,
+      "title": "Gods and rites shared with ancient Iran",
+      "summary": "Before the Vedas were composed, the ancestors of Vedic Indians and Iranians worshipped with fire and a sacred drink, called soma in India and haoma in Iran. They shared gods such as Mitra."
+    },
+    {
+      "event": "rajchandra-and-gandhi",
+      "era": "hinduism-colonial"
+    },
+    {
+      "event": "namdev-hymns",
+      "era": "hinduism-sultanates",
+      "title": "Namdev sings to Vitthal",
+      "summary": "A tailor of Pandharpur sings to Vitthal in Marathi, and sees God in everyone, even in a dog that steals his bread. By tradition he spent his last years in the Punjab. Some of his hymns are in the Sikh scripture."
+    },
+    {
+      "event": "guru-nanak",
+      "era": "hinduism-sultanates"
+    },
+    {
+      "event": "guru-tegh-bahadur",
+      "era": "hinduism-mughal"
     }
   ],
   "people": [
@@ -291,5 +316,6 @@
       "person": "gandhi",
       "group": "hinduism-modern"
     }
-  ]
+  ],
+  "journeys": []
 }

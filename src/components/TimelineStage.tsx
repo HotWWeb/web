@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState, type MouseEvent, type SyntheticEvent } from "react";
+import { useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type SyntheticEvent } from "react";
 import { formatYear, positionToYear, SQUEEZED_BEFORE, yearToPosition } from "@/timeline/dates";
 import { mergeBands } from "@/timeline/merge";
 import { buildTicks, padRange, toPixel } from "@/timeline/layout";
@@ -7,7 +7,7 @@ import type { Journey, Link, TimelineEvent } from "@/timeline/types";
 import { rangeBox } from "./laneGeometry";
 import { MergedLines } from "./MergedLines";
 import { PeopleTracks, tracksHeight, type Track } from "./PeopleTracks";
-import { BAND_LINE, bandHeight, TimelineBand } from "./TimelineBand";
+import { layOutBands, TimelineBand } from "./TimelineBand";
 import { TimelineLane, laneMinHeight } from "./TimelineLane";
 import { TimelineControls } from "./TimelineControls";
 import { useElementSize } from "./useElementSize";
@@ -37,10 +37,12 @@ interface Props {
   onSelectJourney: (journey: Journey) => void;
 }
 
-const HEADING = 34;
-const BAND_HEADING = 24;
+/** The width of the column of names, and what it is on a phone. */
+const GUTTER = 214;
+const NARROW_GUTTER = 112;
+const NARROW = 700;
 /** The border between traditions. */
-const GAP = 4;
+const GAP = 2;
 /** The room the name of the dawn takes on the scale. */
 const DAWN_LABEL = 100;
 const LABELS = { less: "−", lessHint: "Zoom out", more: "+", moreHint: "Zoom in", all: "Show all" };
@@ -55,24 +57,33 @@ interface Tip {
 export function TimelineStage(props: Props) {
   const { lanes, limits, view, jump, glide, traditionNames, openTraditions, links, onToggleTradition, visible, filtering, ranks, selectedId, onSelect, onSelectEra, tracks, selectedJourneyId, onSelectJourney } = props;
   const viewport = useRef<HTMLDivElement>(null);
-  const { width, height } = useElementSize(viewport);
+  const size = useElementSize(viewport);
+  const narrow = size.width <= NARROW;
+  const gutter = narrow ? NARROW_GUTTER : GUTTER;
+  const width = size.width - gutter;
+  const [scrolled, setScrolled] = useState(0);
   const [tip, setTip] = useState<Tip | null>(null);
-  usePanAndZoom(viewport, jump);
+  usePanAndZoom(viewport, jump, gutter);
 
   const scale = { view, width };
   const merged = useMemo(() => mergeBands(lanes, links, openTraditions, visible), [lanes, links, openTraditions, visible]);
   const bands = merged.lanes.filter(({ tradition }) => !openTraditions.includes(tradition));
   const opened = lanes.length - bands.length;
-  const headings = onToggleTradition ? HEADING * opened + BAND_HEADING * bands.length + GAP * (lanes.length - 1) : 0;
-  const openSpace = height - tracksHeight(tracks) - headings - bands.reduce((sum, lane) => sum + bandHeight(lane, ranks), 0);
+  const space = size.height - tracksHeight(tracks) - GAP * (lanes.length - 1);
+  // Closed bands make way for what is open.
+  const band = layOutBands(opened ? 0 : space, bands.length, narrow);
+  const openSpace = space - bands.length * band.height;
   const openHeight = (lane: Lane) => Math.max(laneMinHeight(lane), openSpace / opened);
   const isOpen = ({ tradition }: Lane) => openTraditions.includes(tradition);
-  /** The middle of a closed band's line, from the top of all the traditions. */
+  /** The middle of a closed band's line, from the top of everything that scrolls. */
   const lineOf = (tradition: string) => {
     const above = merged.lanes.slice(0, merged.lanes.findIndex((lane) => lane.tradition === tradition));
-    const heights = above.map((lane) => (isOpen(lane) ? HEADING + openHeight(lane) : BAND_HEADING + bandHeight(lane, ranks)) + GAP);
-    return heights.reduce((sum, height) => sum + height, 0) + BAND_HEADING + BAND_LINE;
+    const heights = above.map((lane) => (isOpen(lane) ? openHeight(lane) : band.height) + GAP);
+    return heights.reduce((sum, height) => sum + height, tracksHeight(tracks)) + band.line;
   };
+  const bottoms = merged.lanes.map((lane) => lineOf(lane.tradition) - band.line + (isOpen(lane) ? openHeight(lane) : band.height));
+  /** How many traditions are further down than the part in view. */
+  const below = bottoms.filter((bottom) => bottom > scrolled + size.height + band.height / 2).length;
   const firstDated = Math.min(...lanes.map((lane) => lane.firstDated));
   // Every story of the beginning is at one point while all bands are closed.
   const dawnAt = opened ? undefined : lanes.find((lane) => lane.dawn)?.dawn?.position;
@@ -115,10 +126,11 @@ export function TimelineStage(props: Props) {
   };
 
   return (
-    <div className={styles.stage}>
+    <div className={styles.stage} style={{ "--gutter": `${gutter}px` } as CSSProperties}>
       <div
         ref={viewport}
         className={styles.viewport}
+        onScroll={({ currentTarget }) => setScrolled(currentTarget.scrollTop)}
         onPointerOver={showTip}
         onPointerLeave={({ pointerType }) => pointerType !== "touch" && setTip(null)}
         onClickCapture={nameFirst}
@@ -126,6 +138,7 @@ export function TimelineStage(props: Props) {
         onBlur={() => setTip(null)}
       >
         <div className={styles.lanes}>
+          <PeopleTracks tracks={tracks} scale={scale} selectedId={selectedJourneyId} onSelect={onSelectJourney} />
           {lanes.map((lane, i) => {
             const { tradition } = lane;
             const name = traditionNames.get(tradition) ?? tradition;
@@ -133,27 +146,34 @@ export function TimelineStage(props: Props) {
             const shared = { lane, scale, visible, ranks, selectedId, onSelect, onZoomTo: (range: Range) => glide(() => range) };
             const events = [...lane.points, ...lane.spans];
             const matches = events.filter(({ event }) => visible.has(event)).length;
+            const count = filtering ? `${matches} of ${events.length} events` : `${events.length} events`;
+            const heading = (
+              <>
+                <strong data-tip={open ? undefined : `${name}\n${count}`}>{name}</strong>
+                {open ? <span>{count}</span> : filtering && <span aria-label={count}>{matches}</span>}
+              </>
+            );
             return (
               <section key={tradition} className={styles.tradition} data-tradition={tradition} aria-label={`${name} timeline`}>
-                {onToggleTradition && (
-                  <button type="button" className={styles.heading} style={{ height: open ? HEADING : BAND_HEADING }} aria-expanded={open} onClick={({ metaKey, ctrlKey }) => onToggleTradition(tradition, metaKey || ctrlKey)}>
-                    <strong>{name}</strong>
-                    <span>{filtering ? `${matches} of ${events.length} events` : `${events.length} events`}</span>
-                  </button>
+                {onToggleTradition ? (
+                  <button type="button" className={styles.heading} style={{ height: open ? undefined : 2 * band.line }} aria-expanded={open} onClick={({ metaKey, ctrlKey }) => onToggleTradition(tradition, metaKey || ctrlKey)}>{heading}</button>
+                ) : (
+                  <div className={styles.heading}>{heading}</div>
                 )}
                 {onToggleTradition && !open && opened > 0 && (
-                  <button type="button" className={styles.alongside} aria-label={`Open ${name} alongside`} title="⌘-click or Ctrl-click a band does the same" onClick={() => onToggleTradition(tradition, true)}>
-                    Open alongside
+                  <button type="button" className={styles.alongside} aria-label={`Open ${name} alongside`} title="Open alongside. ⌘-click or Ctrl-click a band does the same." onClick={() => onToggleTradition(tradition, true)}>
+                    +
                   </button>
                 )}
-                {open
-                  ? <TimelineLane {...shared} height={openHeight(lane)} onSelectEra={onSelectEra} />
-                  : <TimelineBand {...shared} lane={merged.lanes[i]} dawnAt={dawnAt} merged={merged} traditionNames={traditionNames} filtering={filtering} />}
+                <div className={styles.plot}>
+                  {open
+                    ? <TimelineLane {...shared} height={openHeight(lane)} onSelectEra={onSelectEra} />
+                    : <TimelineBand {...shared} layout={band} lane={merged.lanes[i]} dawnAt={dawnAt} merged={merged} traditionNames={traditionNames} filtering={filtering} />}
+                </div>
               </section>
             );
           })}
           <MergedLines merged={merged} scale={scale} lineOf={lineOf} />
-          <PeopleTracks tracks={tracks} scale={scale} selectedId={selectedJourneyId} onSelect={onSelectJourney} />
         </div>
         {tip && (
           <div className={styles.tip} data-below={tip.below} style={{ left: tip.x, top: tip.y }} aria-hidden="true">
@@ -162,13 +182,20 @@ export function TimelineStage(props: Props) {
         )}
       </div>
 
-      <div className={styles.axis} aria-hidden="true">
-        {squeezedBox.to > squeezedBox.from && <i style={{ left: squeezedBox.from, width: squeezedBox.to - squeezedBox.from }} />}
-        {needsStart && <em>{startLabel}</em>}
-        {dawnX >= 0 && <span style={{ left: dawnX }}>Dawn of time</span>}
-        {ticks.filter(({ position }) => !needsStart || toPixel(scale, position) >= 0).map(({ position, label }) => (
-          <span key={position} style={{ left: toPixel(scale, position) }}>{label}</span>
-        ))}
+      <div className={styles.foot}>
+        {below > 0 && (
+          <button type="button" className={styles.below} onClick={() => viewport.current?.scrollBy({ top: size.height - band.height, behavior: "smooth" })}>
+            ↓ {below} more
+          </button>
+        )}
+        <div className={styles.axis} aria-hidden="true">
+          {squeezedBox.to > squeezedBox.from && <i style={{ left: squeezedBox.from, width: squeezedBox.to - squeezedBox.from }} />}
+          {needsStart && <em>{startLabel}</em>}
+          {dawnX >= 0 && <span style={{ left: dawnX }}>Dawn of time</span>}
+          {ticks.filter(({ position }) => !needsStart || toPixel(scale, position) >= 0).map(({ position, label }) => (
+            <span key={position} style={{ left: toPixel(scale, position) }}>{label}</span>
+          ))}
+        </div>
       </div>
 
       <TimelineControls lanes={lanes} limits={limits} view={view} jump={jump} glide={glide} labels={LABELS} />

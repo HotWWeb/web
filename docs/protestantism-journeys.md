@@ -1488,6 +1488,23 @@ _He crossed the Atlantic thirteen times. He also bought enslaved people for his 
 
 ## Missionaries and prophets
 
+### Samuel Ajayi Crowther
+
+From captive boy to first African bishop of the Anglican Church.
+
+#### Captive, scholar, bishop
+
+**AD 1821–1891. Early account.** Taken by slave raiders at about twelve, Ajayi returns to the Niger as a missionary.
+
+| Stop | Date | What happened | Source |
+| --- | --- | --- | --- |
+| Osogun, near Iseyin |  | Raiders burn his town and sell him six times. His mother and he meet again twenty-five years later. | Journals and letters of Samuel Crowther, Letter to William Jowett, 1837 |
+| Lagos, by sea | AD 1822 | He is put on a Portuguese slave ship, which the British navy stops. | Journals and letters of Samuel Crowther, Letter to William Jowett, 1837 |
+| Freetown, by sea | AD 1822–1841 | He learns to read in six months, is baptised and becomes a teacher. | Journals and letters of Samuel Crowther, Letter to William Jowett, 1837 |
+| Abeokuta | AD 1846–1857 | He helps to found a mission and translates the Bible into Yoruba. | Journals and letters of Samuel Crowther, Journals |
+| Canterbury, by sea | AD 1864 | He is made bishop in the cathedral. | Journals and letters of Samuel Crowther, Consecration, 29 June 1864 |
+| Onitsha, by sea | AD 1864–1890 | He leads an all-African mission until young Europeans take over. | Journals and letters of Samuel Crowther, Journals of the Niger Mission |
+
 ### George Liele
 
 A freed slave from Georgia and one of the first Protestant missionaries from America.
@@ -1532,23 +1549,6 @@ American Baptists whose letters from Burma made missions a popular cause.
 | Yangon (Rangoon), by sea | AD 1813–1823 | They learn Burmese and wait six years for the first convert. | Letters of Ann and Adoniram Judson, Knowles, Memoir of Ann H. Judson |
 | Ava (Inwa), by land | AD 1824–1826 | He is chained in a death prison during war with Britain. Ann, with a new baby, keeps him alive. | Letters of Ann and Adoniram Judson, Knowles, Memoir of Ann H. Judson |
 | Amherst (Kyaikkami) | AD 1826 | Ann dies here of fever at thirty-six. | Letters of Ann and Adoniram Judson, Knowles, Memoir of Ann H. Judson |
-
-### Samuel Ajayi Crowther
-
-From captive boy to first African bishop of the Anglican Church.
-
-#### Captive, scholar, bishop
-
-**AD 1821–1891. Early account.** Taken by slave raiders at about twelve, Ajayi returns to the Niger as a missionary.
-
-| Stop | Date | What happened | Source |
-| --- | --- | --- | --- |
-| Osogun, near Iseyin |  | Raiders burn his town and sell him six times. His mother and he meet again twenty-five years later. | Journals and letters of Samuel Crowther, Letter to William Jowett, 1837 |
-| Lagos, by sea | AD 1822 | He is put on a Portuguese slave ship, which the British navy stops. | Journals and letters of Samuel Crowther, Letter to William Jowett, 1837 |
-| Freetown, by sea | AD 1822–1841 | He learns to read in six months, is baptised and becomes a teacher. | Journals and letters of Samuel Crowther, Letter to William Jowett, 1837 |
-| Abeokuta | AD 1846–1857 | He helps to found a mission and translates the Bible into Yoruba. | Journals and letters of Samuel Crowther, Journals |
-| Canterbury, by sea | AD 1864 | He is made bishop in the cathedral. | Journals and letters of Samuel Crowther, Consecration, 29 June 1864 |
-| Onitsha, by sea | AD 1864–1890 | He leads an all-African mission until young Europeans take over. | Journals and letters of Samuel Crowther, Journals of the Niger Mission |
 
 ### David Livingstone
 

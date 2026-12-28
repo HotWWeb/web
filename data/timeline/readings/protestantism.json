@@ -1216,6 +1216,30 @@
     {
       "event": "orthodox-join-wcc",
       "era": "protestantism-modern"
+    },
+    {
+      "event": "kimbangu",
+      "era": "protestantism-modern",
+      "title": "Simon Kimbangu heals and is jailed",
+      "summary": "The Baptist teacher Kimbangu draws crowds in the Belgian Congo for five months. He is sentenced to death, then held in prison until he dies in 1951. His church has millions of members.",
+      "sources": [
+        {
+          "work": "kimbangu-trial",
+          "ref": "Judgment of 3 October 1921"
+        }
+      ]
+    },
+    {
+      "event": "marsden-christmas-sermon",
+      "era": "protestantism-missions",
+      "title": "Christmas in the Bay of Islands",
+      "summary": "Invited by the chief Ruatara, Samuel Marsden preaches the first recorded Christian sermon in New Zealand. Maori teachers later spread the faith themselves.",
+      "sources": [
+        {
+          "work": "marsden-journals",
+          "ref": "25 December 1814"
+        }
+      ]
     }
   ],
   "people": [
@@ -1381,6 +1405,11 @@
     {
       "person": "boniface",
       "group": "protestantism-early-church"
+    },
+    {
+      "person": "samuel-ajayi-crowther",
+      "group": "protestantism-missionaries",
+      "summary": "From captive boy to first African bishop of the Anglican Church."
     }
   ],
   "journeys": [

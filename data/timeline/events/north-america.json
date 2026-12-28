@@ -1,0 +1,1741 @@
+[
+  {
+    "id": "many-beginnings-of-turtle-island",
+    "title": "Many peoples, many beginnings",
+    "summary": "North America has hundreds of nations, each with its own account of how the world began. In some an animal dives for mud to make land on a turtle’s back. In others people climb up from worlds below, or Raven brings the light.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "north-america-beginnings",
+    "region": "world",
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "haudenosaunee-tradition",
+        "ref": "The beginning"
+      },
+      {
+        "work": "dine-bahane",
+        "ref": "Part One"
+      },
+      {
+        "work": "swanton-haida",
+        "ref": "Raven stories"
+      }
+    ],
+    "note": "Each entry here names the people whose story or ceremony it is. Many stories belong to families or seasons, and only versions that have been openly published are used."
+  },
+  {
+    "id": "sky-woman",
+    "title": "Sky Woman falls onto the turtle’s back",
+    "summary": "Haudenosaunee people tell of a woman who falls through a hole in the sky. Geese catch her, a muskrat brings up mud, and she dances the earth into being on a turtle. Her grandsons, one gentle and one hard, shape the world.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "north-america-beginnings",
+    "region": "americas",
+    "place": "Haudenosaunee lands, New York and Ontario",
+    "locations": [
+      {
+        "place": "onondaga",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "haudenosaunee-tradition",
+        "ref": "Sky Woman"
+      }
+    ]
+  },
+  {
+    "id": "earth-diver-of-the-ojibwe",
+    "title": "Nanabozho and the muskrat",
+    "summary": "Ojibwe people tell how Nanabozho floats on a raft after a great flood. Loon and otter dive in vain, but muskrat comes up dead with a pawful of soil, enough to grow the land anew.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "north-america-beginnings",
+    "region": "americas",
+    "place": "Great Lakes",
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "schoolcraft-ojibwe",
+        "ref": "Nanabozho"
+      },
+      {
+        "work": "schoolcraft-ojibwe",
+        "ref": "The migration of the Ojibwe"
+      }
+    ]
+  },
+  {
+    "id": "dine-emergence",
+    "title": "The Diné climb into this world",
+    "summary": "The Diné (Navajo) come up through lower worlds, each spoiled by quarrels, into the Glittering World between four sacred mountains. Changing Woman is born there and gives birth to twins who kill the monsters.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "north-america-beginnings",
+    "region": "americas",
+    "place": "Dinétah, New Mexico",
+    "locations": [
+      {
+        "place": "dinetah",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "dine-bahane",
+        "ref": "Parts One and Two"
+      }
+    ]
+  },
+  {
+    "id": "raven-steals-the-light",
+    "title": "Raven steals the light",
+    "summary": "On the northwest coast, Haida, Tlingit and other peoples tell how an old man keeps the light in nested boxes. Raven is born as his grandchild, cries for the boxes and flies off with the sun.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "north-america-beginnings",
+    "region": "americas",
+    "place": "Haida Gwaii, Canada",
+    "locations": [
+      {
+        "place": "haida-gwaii",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "swanton-haida",
+        "ref": "Raven stories"
+      }
+    ]
+  },
+  {
+    "id": "selu-the-corn-mother",
+    "title": "Selu, the Corn Mother",
+    "summary": "Cherokee people tell of Selu, who makes corn from her own body. Her sons take her for a witch and kill her, and corn springs up where her blood touches the ground.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "north-america-beginnings",
+    "region": "americas",
+    "place": "Kituwah, North Carolina",
+    "locations": [
+      {
+        "place": "kituwah",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "mooney-cherokee",
+        "ref": "Kana’ti and Selu"
+      }
+    ]
+  },
+  {
+    "id": "sedna",
+    "title": "The woman at the bottom of the sea",
+    "summary": "Inuit tell of a girl thrown from a kayak whose cut fingers become seals and whales. When people break the rules she holds the animals back, and a shaman must go down to comb her hair.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "north-america-beginnings",
+    "region": "americas",
+    "place": "Arctic Canada",
+    "locations": [
+      {
+        "place": "igloolik",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "rasmussen-inuit",
+        "ref": "The Mother of the Sea Beasts"
+      }
+    ],
+    "note": "She has many names, among them Sedna, Nuliajuk and Takannaaluk."
+  },
+  {
+    "id": "taino-cave-of-origin",
+    "title": "The Taíno come out of a cave",
+    "summary": "Taíno people on Hispaniola tell that their ancestors came from the cave Cacibajagua. The sea poured out of a gourd that held the bones of a god’s son.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "north-america-beginnings",
+    "region": "americas",
+    "place": "Hispaniola, Dominican Republic",
+    "locations": [
+      {
+        "place": "la-isabela",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "pane-account",
+        "ref": "Chapters 1 to 11"
+      }
+    ]
+  },
+  {
+    "id": "white-buffalo-calf-woman",
+    "title": "White Buffalo Calf Woman brings the pipe",
+    "summary": "In a time of hunger a holy woman brings the Lakota a sacred pipe and teaches them seven rites, among them the sun dance and the vision quest. As she leaves she turns into a white buffalo calf.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 90,
+    "era": "north-america-beginnings",
+    "region": "americas",
+    "place": "Northern plains",
+    "locations": [
+      {
+        "place": "bear-butte",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "black-elk-pipe",
+        "ref": "The gift of the sacred pipe"
+      }
+    ],
+    "note": "Lakota people often say that this was 19 generations ago, so it is far more recent than its place on the timeline. The spot is not certain. The pipe is still kept at Green Grass, South Dakota."
+  },
+  {
+    "id": "anzick-child",
+    "title": "A child is buried with red ochre",
+    "summary": "About 12,800 years ago a small boy is buried with more than a hundred tools covered in red ochre. It is the oldest known burial in North America. His people are ancestors of many Native nations, who laid him to rest again in 2014.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 100,
+    "era": "north-america-beginnings",
+    "region": "americas",
+    "place": "Anzick site, Montana",
+    "locations": [
+      {
+        "place": "anzick",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "rasmussen-anzick",
+        "ref": "Main findings"
+      }
+    ],
+    "note": "Given without a year because it is far older than the rest of the timeline."
+  },
+  {
+    "id": "watson-brake",
+    "title": "The first mounds",
+    "summary": "People who live by fishing and hunting raise eleven mounds in a ring, older than the pyramids of Egypt. Why is not known.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -3500,
+      "end": -2800
+    },
+    "sequence": 110,
+    "era": "north-america-mounds",
+    "region": "americas",
+    "place": "Watson Brake, Louisiana",
+    "locations": [
+      {
+        "place": "watson-brake",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "milner-moundbuilders",
+        "ref": "The first mounds"
+      }
+    ]
+  },
+  {
+    "id": "poverty-point",
+    "title": "Poverty Point",
+    "summary": "Hunters and gatherers build six great curved ridges and a mound shaped perhaps like a bird. Stone comes here from places over 1,000 kilometres away.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1700,
+      "end": -1100
+    },
+    "sequence": 120,
+    "era": "north-america-mounds",
+    "region": "americas",
+    "place": "Poverty Point, Louisiana",
+    "locations": [
+      {
+        "place": "poverty-point",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "milner-moundbuilders",
+        "ref": "Poverty Point"
+      },
+      {
+        "work": "unesco-whl",
+        "ref": "Monumental Earthworks of Poverty Point"
+      }
+    ]
+  },
+  {
+    "id": "hopewell",
+    "title": "The Hopewell ceremonies",
+    "summary": "Communities far apart share burial rites and fine offerings: copper birds, mica hands, shells and stone pipes in animal shapes. They meet at huge earthworks of circles and squares.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -100,
+      "end": 500
+    },
+    "sequence": 130,
+    "era": "north-america-mounds",
+    "region": "americas",
+    "place": "Ohio valley",
+    "locations": [
+      {
+        "place": "hopewell-mounds",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "milner-moundbuilders",
+        "ref": "Hopewell"
+      },
+      {
+        "work": "unesco-whl",
+        "ref": "Hopewell Ceremonial Earthworks"
+      }
+    ]
+  },
+  {
+    "id": "newark-earthworks",
+    "title": "An earthwork for the moon",
+    "summary": "A circle and an octagon enclose 20 hectares. Their line points to where the moon rises farthest north, once in 18.6 years. After years as a golf course, the site was returned to the public in 2025.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 100,
+      "end": 400
+    },
+    "sequence": 11000,
+    "era": "north-america-mounds",
+    "region": "americas",
+    "place": "Newark, Ohio",
+    "locations": [
+      {
+        "place": "newark-earthworks",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "milner-moundbuilders",
+        "ref": "Hopewell"
+      }
+    ]
+  },
+  {
+    "id": "chaco",
+    "title": "The great houses of Chaco",
+    "summary": "Ancestors of the Pueblo peoples build houses of hundreds of rooms and great round kivas for ceremony. Straight roads run to them across the desert, and some walls follow the sun and moon.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 850,
+      "end": 1150
+    },
+    "sequence": 18500,
+    "era": "north-america-towns",
+    "region": "americas",
+    "place": "Chaco Canyon, New Mexico",
+    "locations": [
+      {
+        "place": "chaco-canyon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "lekson-chaco",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "cahokia",
+    "title": "Cahokia",
+    "summary": "The largest city north of Mexico raises 120 mounds near today’s St Louis. The greatest, over 30 metres high, holds a temple or the house of a chief. Circles of posts track the sun.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1050,
+      "end": 1350
+    },
+    "sequence": 20500,
+    "era": "north-america-towns",
+    "region": "americas",
+    "place": "Cahokia, Illinois",
+    "locations": [
+      {
+        "place": "cahokia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "pauketat-cahokia",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "mound-72",
+    "title": "The burials of Mound 72",
+    "summary": "People of high rank lie on a cloak of 20,000 shell beads shaped like a bird. Around them are the bodies of over 200 others, many of them young women who were sacrificed.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 950,
+      "end": 1050
+    },
+    "sequence": 19500,
+    "era": "north-america-towns",
+    "region": "americas",
+    "place": "Cahokia, Illinois",
+    "locations": [
+      {
+        "place": "cahokia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "pauketat-cahokia",
+        "ref": "Mound 72"
+      }
+    ]
+  },
+  {
+    "id": "serpent-mound",
+    "title": "The Serpent Mound",
+    "summary": "An earthen snake over 400 metres long winds along a ridge with an oval at its jaws. Its head faces the midsummer sunset.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1070,
+      "end": 1070
+    },
+    "sequence": 20700,
+    "era": "north-america-towns",
+    "region": "americas",
+    "place": "Serpent Mound, Ohio",
+    "locations": [
+      {
+        "place": "serpent-mound",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "milner-moundbuilders",
+        "ref": "Effigy mounds"
+      }
+    ],
+    "note": "Some researchers date it more than a thousand years earlier."
+  },
+  {
+    "id": "medicine-wheel",
+    "title": "The Bighorn Medicine Wheel",
+    "summary": "A wheel of stones with 28 spokes lies near a mountain top. Crow, Cheyenne, Lakota and other peoples still come to fast, pray and leave offerings.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1200,
+      "end": 1700
+    },
+    "sequence": 22001,
+    "era": "north-america-towns",
+    "region": "americas",
+    "place": "Bighorn Mountains, Wyoming",
+    "locations": [
+      {
+        "place": "medicine-wheel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "mcnally-defend",
+        "ref": "Sacred places"
+      }
+    ],
+    "note": "Its age and builders are uncertain."
+  },
+  {
+    "id": "kachina-religion",
+    "title": "The kachinas come to the Pueblos",
+    "summary": "After great droughts, Pueblo peoples gather in larger towns and honour the katsinam, spirits of ancestors, clouds and animals who bring rain. Masked dances still mark half of the Hopi year.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1300,
+      "end": 1400
+    },
+    "sequence": 23000,
+    "era": "north-america-towns",
+    "region": "americas",
+    "place": "Homolovi, Arizona",
+    "locations": [
+      {
+        "place": "homolovi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "adams-katsina",
+        "ref": "The whole work"
+      }
+    ],
+    "note": "Pueblo communities ask that the masks not be shown or copied, and that much about the rites stay private."
+  },
+  {
+    "id": "taino-ceremonial-centre",
+    "title": "The ball courts of Caguana",
+    "summary": "Taíno people play ball and dance in stone lined plazas carved with ancestors. Leaders breathe in cohoba powder to speak with cemís, spirits that live in carved figures.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1200,
+      "end": 1500
+    },
+    "sequence": 22000,
+    "era": "north-america-towns",
+    "region": "americas",
+    "place": "Caguana, Puerto Rico",
+    "locations": [
+      {
+        "place": "caguana",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "rouse-tainos",
+        "ref": "Religion"
+      }
+    ]
+  },
+  {
+    "id": "spiro-spirit-lodge",
+    "title": "The spirit chamber of Spiro",
+    "summary": "Caddoan leaders fill a hollow mound with carved shells, copper plates and statues, perhaps to bring back a dying world. Looters sold much of it in the 1930s.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1400,
+      "end": 1400
+    },
+    "sequence": 24000,
+    "era": "north-america-towns",
+    "region": "americas",
+    "place": "Spiro, Oklahoma",
+    "locations": [
+      {
+        "place": "spiro",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "milner-moundbuilders",
+        "ref": "Mississippian chiefdoms"
+      }
+    ]
+  },
+  {
+    "id": "great-law-of-peace",
+    "title": "The Great Law of Peace",
+    "summary": "A man called the Peacemaker, with Hiawatha and Jigonsaseh, ends the blood feuds of five nations. They bury their weapons under a white pine and form the Haudenosaunee, or Iroquois, Confederacy.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1142,
+      "end": 1500
+    },
+    "sequence": 21420,
+    "era": "north-america-towns",
+    "region": "americas",
+    "place": "Onondaga, New York",
+    "locations": [
+      {
+        "place": "onondaga",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "great-law-text",
+        "ref": "The whole work"
+      }
+    ],
+    "note": "One estimate ties it to an eclipse in 1142. Many scholars prefer about 1450."
+  },
+  {
+    "id": "pane-among-the-taino",
+    "title": "The first book about Native American religion",
+    "summary": "Columbus sends the friar Ramón Pané to live with the Taíno and learn their beliefs. He writes of their cemís and dead spirits who come out at night to eat guavas.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1494,
+      "end": 1498
+    },
+    "sequence": 24940,
+    "era": "north-america-contact",
+    "region": "americas",
+    "place": "La Isabela, Dominican Republic",
+    "locations": [
+      {
+        "place": "la-isabela",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "pane-account",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "hatuey-burned",
+    "title": "Hatuey refuses heaven",
+    "summary": "The Taíno leader Hatuey is burned for fighting the Spaniards. Offered baptism, he asks if there are Christians in heaven. Told yes, he says that he would rather go to hell.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1512,
+      "end": 1512
+    },
+    "sequence": 25120,
+    "era": "north-america-contact",
+    "region": "americas",
+    "place": "Yara, Cuba",
+    "locations": [
+      {
+        "place": "yara",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "las-casas-short",
+        "ref": "Cuba"
+      }
+    ]
+  },
+  {
+    "id": "coronado-at-zuni",
+    "title": "Coronado attacks a Zuni town",
+    "summary": "Zuni people draw a line of sacred cornmeal that strangers must not cross during a ceremony. Spanish soldiers looking for cities of gold ride over it and storm the town.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1540,
+      "end": 1540
+    },
+    "sequence": 25400,
+    "era": "north-america-contact",
+    "region": "americas",
+    "place": "Hawikku, New Mexico",
+    "locations": [
+      {
+        "place": "hawikuh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "hackett-revolt",
+        "ref": "The background to the revolt"
+      }
+    ]
+  },
+  {
+    "id": "massasoit-and-winslow",
+    "title": "Harvest at Plymouth",
+    "summary": "Wampanoag men led by Massasoit feast for three days with English settlers. Edward Winslow later writes of their creator, Kiehtan, and of Hobbamock, who heals. Since 1970 many of their descendants keep Thanksgiving as a day of mourning.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1621,
+      "end": 1621
+    },
+    "sequence": 26210,
+    "era": "north-america-contact",
+    "region": "americas",
+    "place": "Plymouth, Massachusetts",
+    "locations": [
+      {
+        "place": "plymouth-massachusetts",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "winslow-relation",
+        "ref": "Religion of the Wampanoag"
+      }
+    ]
+  },
+  {
+    "id": "huron-missions",
+    "title": "Jesuits among the Wendat",
+    "summary": "Jesuits live with the Wendat (Huron) and describe their Feast of the Dead, when the bones of a whole nation are laid in one grave. Smallpox kills half the people. Many blame the priests. War ends the mission.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1634,
+      "end": 1649
+    },
+    "sequence": 26340,
+    "era": "north-america-contact",
+    "region": "americas",
+    "place": "Wendake (Huronia), Ontario",
+    "locations": [
+      {
+        "place": "sainte-marie-huron",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "jesuit-relations",
+        "ref": "Jean de Brébeuf, Relation of 1636"
+      }
+    ]
+  },
+  {
+    "id": "eliot-indian-bible",
+    "title": "A Bible in Massachusett",
+    "summary": "John Eliot and Native translators, among them Cockenoe, John Sassamon and James Printer, produce the first Bible printed in America. The Wampanoag use it today to bring back their language.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1663,
+      "end": 1663
+    },
+    "sequence": 26630,
+    "era": "north-america-contact",
+    "region": "americas",
+    "place": "Cambridge and Natick, Massachusetts",
+    "locations": [
+      {
+        "place": "natick",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "eliot-bible",
+        "ref": "The whole book"
+      }
+    ]
+  },
+  {
+    "id": "pueblo-revolt",
+    "title": "The Pueblo Revolt",
+    "summary": "Po’pay, a religious leader whipped for his ceremonies, unites the Pueblos with runners who carry knotted cords. They kill 21 missionaries and drive out the Spaniards. People wash off their baptism in the rivers. Spain returns in 1692, but bans the ceremonies less harshly.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1680,
+      "end": 1680
+    },
+    "sequence": 26800,
+    "era": "north-america-contact",
+    "region": "americas",
+    "place": "New Mexico",
+    "locations": [
+      {
+        "place": "taos-pueblo",
+        "certainty": "known"
+      },
+      {
+        "place": "santa-fe",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "hackett-revolt",
+        "ref": "Testimony of 1680 and 1681"
+      }
+    ]
+  },
+  {
+    "id": "kateri-tekakwitha-dies",
+    "title": "Kateri Tekakwitha",
+    "summary": "A Mohawk and Algonquin woman, scarred by smallpox, becomes a Christian against her family’s wishes and dies at 24. In 2012 she becomes the first Native American saint of the United States and Canada.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1680,
+      "end": 1680
+    },
+    "sequence": 26801,
+    "era": "north-america-contact",
+    "region": "americas",
+    "place": "Kahnawake, Quebec",
+    "locations": [
+      {
+        "place": "kahnawake",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "chauchetiere",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "natchez-great-sun",
+    "title": "The sacred fire of the Natchez",
+    "summary": "The Great Sun, brother of the sun, rules from a mound beside a temple where a fire never goes out. When the French demand the land, the Natchez kill over 200 of them. France destroys the nation in return, and survivors join other peoples.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1729,
+      "end": 1729
+    },
+    "sequence": 27290,
+    "era": "north-america-contact",
+    "region": "americas",
+    "place": "Natchez, Mississippi",
+    "locations": [
+      {
+        "place": "natchez-grand-village",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "du-pratz",
+        "ref": "Religion of the Natchez"
+      }
+    ]
+  },
+  {
+    "id": "neolin",
+    "title": "Neolin, the Delaware prophet",
+    "summary": "In a vision the Master of Life tells Neolin that Native people must give up rum and European goods. His message helps to join many nations in Pontiac’s war against the British.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1761,
+      "end": 1763
+    },
+    "sequence": 27610,
+    "era": "north-america-prophets",
+    "region": "americas",
+    "place": "Ohio country",
+    "locations": [
+      {
+        "place": "newcomerstown",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "dowd-spirited",
+        "ref": "Neolin"
+      }
+    ]
+  },
+  {
+    "id": "handsome-lake",
+    "title": "Handsome Lake’s visions",
+    "summary": "A Seneca leader thought dead from drink wakes and tells of messengers who showed him the way to live. His Good Message, the Gaiwiio, is still recited in longhouses.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1799,
+      "end": 1799
+    },
+    "sequence": 27990,
+    "era": "north-america-prophets",
+    "region": "americas",
+    "place": "Allegany, New York",
+    "locations": [
+      {
+        "place": "allegany",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "code-of-handsome-lake",
+        "ref": "The whole work"
+      },
+      {
+        "work": "wallace-seneca",
+        "ref": "The visions"
+      }
+    ]
+  },
+  {
+    "id": "tenskwatawa",
+    "title": "Tenskwatawa, the Shawnee Prophet",
+    "summary": "After a vision he tells all Native peoples to live as one and leave the ways of the Americans. He foretells an eclipse in 1806. His brother Tecumseh builds an alliance, until its town is burned in 1811.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1805,
+      "end": 1811
+    },
+    "sequence": 28050,
+    "era": "north-america-prophets",
+    "region": "americas",
+    "place": "Prophetstown, Indiana",
+    "locations": [
+      {
+        "place": "greenville-ohio",
+        "certainty": "known"
+      },
+      {
+        "place": "prophetstown",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "dowd-spirited",
+        "ref": "Tenskwatawa"
+      }
+    ]
+  },
+  {
+    "id": "trail-of-tears",
+    "title": "The Trail of Tears",
+    "summary": "Soldiers force the Cherokee from the land of their ancestors to Indian Territory. Some 4,000 die. By tradition they carry coals from their sacred fire, which is still kept burning in Oklahoma.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1838,
+      "end": 1839
+    },
+    "sequence": 28380,
+    "era": "north-america-prophets",
+    "region": "americas",
+    "place": "Georgia to Oklahoma",
+    "locations": [
+      {
+        "place": "new-echota",
+        "certainty": "known"
+      },
+      {
+        "place": "tahlequah",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "perdue-green",
+        "ref": "Removal"
+      }
+    ]
+  },
+  {
+    "id": "smohalla",
+    "title": "Smohalla the Dreamer",
+    "summary": "A Wanapum prophet teaches people to dance, keep the salmon feast and refuse to farm. “You ask me to plough the ground,” he says. “Shall I take a knife and tear my mother’s breast?” The Washat religion on the Columbia River carries on his way.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1850,
+      "end": 1895
+    },
+    "sequence": 28500,
+    "era": "north-america-prophets",
+    "region": "americas",
+    "place": "Priest Rapids, Washington",
+    "locations": [
+      {
+        "place": "priest-rapids",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "mooney-ghost-dance",
+        "ref": "Smohalla and his doctrine"
+      }
+    ]
+  },
+  {
+    "id": "first-ghost-dance",
+    "title": "The first Ghost Dance",
+    "summary": "The Northern Paiute prophet Wodziwob dances in a circle to bring back the dead and the old life. The dance spreads through California and Oregon.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1870,
+      "end": 1870
+    },
+    "sequence": 28700,
+    "era": "north-america-prophets",
+    "region": "americas",
+    "place": "Walker River, Nevada",
+    "locations": [
+      {
+        "place": "walker-lake",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "mooney-ghost-dance",
+        "ref": "The earlier Ghost Dance"
+      }
+    ]
+  },
+  {
+    "id": "sitting-bull-sun-dance",
+    "title": "Sitting Bull’s vision at the sun dance",
+    "summary": "The Lakota holy man gives a hundred pieces of flesh and sees soldiers falling upside down into camp. Weeks later the Lakota and Cheyenne destroy Custer’s troops at the Little Bighorn. The United States then takes the sacred Black Hills.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1876,
+      "end": 1876
+    },
+    "sequence": 28760,
+    "era": "north-america-prophets",
+    "region": "americas",
+    "place": "Rosebud Creek, Montana",
+    "locations": [
+      {
+        "place": "little-bighorn",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "utley-sitting-bull",
+        "ref": "The sun dance of 1876"
+      }
+    ]
+  },
+  {
+    "id": "carlisle-school",
+    "title": "The Carlisle boarding school",
+    "summary": "Children are taken from their nations, given new names and punished for speaking their languages or keeping their faith. Over 400 such schools follow in the United States. Nearly a thousand children are known to have died in them.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1879,
+      "end": 1918
+    },
+    "sequence": 28790,
+    "era": "north-america-banned",
+    "region": "americas",
+    "place": "Carlisle, Pennsylvania",
+    "locations": [
+      {
+        "place": "carlisle",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "us-boarding-report",
+        "ref": "The federal schools"
+      }
+    ]
+  },
+  {
+    "id": "indian-shaker-church",
+    "title": "The Indian Shaker Church",
+    "summary": "John Slocum, of the Squaxin Island people, returns from death with a message. His wife Mary’s trembling prayer heals him when he falls ill again. Their church, with bells, candles and shaking, is still active.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1881,
+      "end": 1881
+    },
+    "sequence": 28810,
+    "era": "north-america-banned",
+    "region": "americas",
+    "place": "Puget Sound, Washington",
+    "locations": [
+      {
+        "place": "skookum-bay",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "barnett-shaker",
+        "ref": "The beginning"
+      }
+    ]
+  },
+  {
+    "id": "ceremonies-outlawed",
+    "title": "The United States outlaws Native ceremonies",
+    "summary": "New courts on the reservations punish the sun dance, the work of medicine men and gifts to mourners with loss of food or prison. The rules stay in force until 1934.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1883,
+      "end": 1883
+    },
+    "sequence": 28830,
+    "era": "north-america-banned",
+    "region": "americas",
+    "place": "Washington, D.C.",
+    "locations": [
+      {
+        "place": "washington",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "indian-offenses",
+        "ref": "Rules 4 to 6"
+      }
+    ]
+  },
+  {
+    "id": "potlatch-banned",
+    "title": "Canada bans the potlatch",
+    "summary": "Peoples of the northwest coast, such as the Kwakwaka’wakw, mark births, names and deaths with feasts at which a chief gives wealth away. The ban lasts until 1951. The sun dance is restricted in 1895.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1885,
+      "end": 1885
+    },
+    "sequence": 28850,
+    "era": "north-america-banned",
+    "region": "americas",
+    "place": "British Columbia, Canada",
+    "locations": [
+      {
+        "place": "alert-bay",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "canada-indian-act",
+        "ref": "Amendment of 1884"
+      },
+      {
+        "work": "cole-chaikin",
+        "ref": "The law"
+      }
+    ]
+  },
+  {
+    "id": "ghost-dance",
+    "title": "Wovoka and the Ghost Dance",
+    "summary": "During an eclipse of the sun on New Year’s Day, the Paiute prophet Wovoka visits God. He is told to live in peace and to dance, and the dead will return. The dance reaches some thirty nations.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1889,
+      "end": 1889
+    },
+    "sequence": 28890,
+    "era": "north-america-banned",
+    "region": "americas",
+    "place": "Mason Valley, Nevada",
+    "locations": [
+      {
+        "place": "mason-valley",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "mooney-ghost-dance",
+        "ref": "Wovoka"
+      }
+    ]
+  },
+  {
+    "id": "wounded-knee",
+    "title": "The massacre at Wounded Knee",
+    "summary": "Officials fear the Ghost Dance. Police kill Sitting Bull on 15 December. Two weeks later soldiers kill 250 to 300 Lakota, many of them women and children.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1890,
+      "end": 1890
+    },
+    "sequence": 28900,
+    "era": "north-america-banned",
+    "region": "americas",
+    "place": "Wounded Knee, South Dakota",
+    "locations": [
+      {
+        "place": "standing-rock",
+        "certainty": "known"
+      },
+      {
+        "place": "wounded-knee",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "mooney-ghost-dance",
+        "ref": "The Sioux outbreak"
+      },
+      {
+        "work": "black-elk-speaks-text",
+        "ref": "The butchering at Wounded Knee"
+      }
+    ]
+  },
+  {
+    "id": "native-american-church",
+    "title": "The Native American Church",
+    "summary": "Members of several nations found a church to protect the prayer meetings at which peyote is taken as a sacrament. It becomes the largest Native religious body of the United States.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1918,
+      "end": 1918
+    },
+    "sequence": 29180,
+    "era": "north-america-banned",
+    "region": "americas",
+    "place": "El Reno, Oklahoma",
+    "locations": [
+      {
+        "place": "el-reno",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "stewart-peyote",
+        "ref": "The founding of the church"
+      }
+    ]
+  },
+  {
+    "id": "cranmer-potlatch",
+    "title": "Masks are seized after a potlatch",
+    "summary": "Police arrest 45 people after Dan Cranmer’s great potlatch. Those who hand over their masks go free, and others go to prison. The masks went to museums, and most have since come home.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1921,
+      "end": 1921
+    },
+    "sequence": 29210,
+    "era": "north-america-banned",
+    "region": "americas",
+    "place": "Village Island, British Columbia",
+    "locations": [
+      {
+        "place": "village-island",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "cole-chaikin",
+        "ref": "The Cranmer potlatch"
+      }
+    ]
+  },
+  {
+    "id": "black-elk-speaks",
+    "title": "Black Elk tells his vision",
+    "summary": "A Lakota holy man, who is also a Catholic teacher, tells a poet of the vision that he had at nine years old. The book finds readers all over the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1932,
+      "end": 1932
+    },
+    "sequence": 29320,
+    "era": "north-america-revival",
+    "region": "americas",
+    "place": "Manderson, South Dakota",
+    "locations": [
+      {
+        "place": "manderson",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "black-elk-speaks-text",
+        "ref": "The great vision"
+      }
+    ],
+    "note": "How much is Black Elk and how much his editor is debated."
+  },
+  {
+    "id": "collier-lifts-ban",
+    "title": "The ban on ceremonies ends",
+    "summary": "John Collier, who heads the Office of Indian Affairs, orders that Native religious life is no longer to be interfered with.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1934,
+      "end": 1934
+    },
+    "sequence": 29340,
+    "era": "north-america-revival",
+    "region": "americas",
+    "place": "Washington, D.C.",
+    "locations": [
+      {
+        "place": "washington",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "us-laws",
+        "ref": "Office of Indian Affairs, Circular 2970"
+      }
+    ]
+  },
+  {
+    "id": "blue-lake-returned",
+    "title": "Taos Pueblo wins back Blue Lake",
+    "summary": "After 64 years of protest the United States returns a sacred lake and forest. It is the first land given back for religious reasons.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1970,
+      "end": 1970
+    },
+    "sequence": 29700,
+    "era": "north-america-revival",
+    "region": "americas",
+    "place": "Taos Pueblo, New Mexico",
+    "locations": [
+      {
+        "place": "blue-lake-taos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "us-laws",
+        "ref": "Public Law 91-550"
+      }
+    ]
+  },
+  {
+    "id": "wounded-knee-1973",
+    "title": "The occupation of Wounded Knee",
+    "summary": "Lakota people and the American Indian Movement hold the village for 71 days. The medicine man Leonard Crow Dog leads a Ghost Dance there, and open sun dances return to the plains.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1973,
+      "end": 1973
+    },
+    "sequence": 29730,
+    "era": "north-america-revival",
+    "region": "americas",
+    "place": "Wounded Knee, South Dakota",
+    "locations": [
+      {
+        "place": "wounded-knee",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "press-north-america",
+        "ref": "Wounded Knee, 1973"
+      }
+    ]
+  },
+  {
+    "id": "religious-freedom-act",
+    "title": "A law for Native religious freedom",
+    "summary": "Congress says that Native Americans may use their sacred sites and objects and hold their ceremonies. In 1988 and 1990 the Supreme Court rules that this gives little protection to holy land or to peyote. Congress protects peyote in 1994.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1978,
+      "end": 1978
+    },
+    "sequence": 29780,
+    "era": "north-america-revival",
+    "region": "americas",
+    "place": "Washington, D.C.",
+    "locations": [
+      {
+        "place": "washington",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "us-laws",
+        "ref": "American Indian Religious Freedom Act"
+      }
+    ]
+  },
+  {
+    "id": "nagpra",
+    "title": "The dead begin to come home",
+    "summary": "A new law tells museums to return ancestors’ bones and sacred things to their nations. Tens of thousands have since been given back.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1990,
+      "end": 1990
+    },
+    "sequence": 29900,
+    "era": "north-america-revival",
+    "region": "americas",
+    "place": "Washington, D.C.",
+    "locations": [
+      {
+        "place": "washington",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "us-laws",
+        "ref": "Native American Graves Protection and Repatriation Act"
+      }
+    ]
+  },
+  {
+    "id": "white-buffalo-born",
+    "title": "A white buffalo calf named Miracle",
+    "summary": "Thousands travel to a farm to see her. Many Lakota take her as a sign from White Buffalo Calf Woman that the peoples will be mended.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1994,
+      "end": 1994
+    },
+    "sequence": 29940,
+    "era": "north-america-revival",
+    "region": "americas",
+    "place": "Janesville, Wisconsin",
+    "locations": [
+      {
+        "place": "janesville",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "press-north-america",
+        "ref": "The white buffalo calf Miracle"
+      }
+    ]
+  },
+  {
+    "id": "truth-commission-canada",
+    "title": "Canada hears the survivors",
+    "summary": "A commission calls the church run residential schools, where some 150,000 children were sent, “cultural genocide”. Thousands never came home.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2015,
+      "end": 2015
+    },
+    "sequence": 30150,
+    "era": "north-america-revival",
+    "region": "americas",
+    "place": "Ottawa",
+    "locations": [
+      {
+        "place": "ottawa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "trc-canada",
+        "ref": "Summary"
+      }
+    ]
+  },
+  {
+    "id": "standing-rock",
+    "title": "Water is life at Standing Rock",
+    "summary": "Thousands from over 300 nations camp in prayer to stop an oil pipeline near the Missouri River. Lakota people link it with a prophecy of a black snake. The pipeline opens in 2017.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2016,
+      "end": 2016
+    },
+    "sequence": 30160,
+    "era": "north-america-revival",
+    "region": "americas",
+    "place": "Standing Rock, North Dakota",
+    "locations": [
+      {
+        "place": "standing-rock",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "press-north-america",
+        "ref": "The Dakota Access Pipeline protests"
+      }
+    ]
+  },
+  {
+    "id": "oak-flat",
+    "title": "Apache prayers at Oak Flat",
+    "summary": "The Supreme Court will not hear the case of Apaches whose holy place, Chi’chil Biłdagoteel, is to be given to a copper mine. Girls come of age there with the help of the mountain spirits.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2025,
+      "end": 2025
+    },
+    "sequence": 30250,
+    "era": "north-america-revival",
+    "region": "americas",
+    "place": "Oak Flat, Arizona",
+    "locations": [
+      {
+        "place": "oak-flat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "north-america"
+    ],
+    "sources": [
+      {
+        "work": "us-supreme-court",
+        "ref": "Apache Stronghold v. United States, certiorari denied, 27 May 2025"
+      },
+      {
+        "work": "mcnally-defend",
+        "ref": "Oak Flat"
+      }
+    ]
+  }
+]

@@ -1,0 +1,655 @@
+[
+  {
+    "id": "peacemaker-and-hiawatha",
+    "title": "The road to the great peace",
+    "summary": "The Peacemaker crosses Lake Ontario, and with Hiawatha he wins over the five nations one by one.",
+    "people": [
+      "peacemaker",
+      "hiawatha"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1142,
+      "end": 1500
+    },
+    "sequence": 21420,
+    "traditions": [
+      "north-america"
+    ],
+    "event": "great-law-of-peace",
+    "stops": [
+      {
+        "place": "onondaga",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They comb the snakes from the hair of the Onondaga chief Atotarho, the last to agree, and plant the Tree of Peace.",
+        "sources": [
+          {
+            "work": "great-law-text",
+            "ref": "Atotarho is healed"
+          }
+        ]
+      }
+    ],
+    "note": "Passed on by word of mouth and written down in the 19th and 20th centuries. The map shows only the last stop."
+  },
+  {
+    "id": "hatuey-to-cuba",
+    "title": "Hatuey crosses to Cuba",
+    "summary": "He goes ahead of the Spaniards to warn the island.",
+    "people": [
+      "hatuey"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1511,
+      "end": 1512
+    },
+    "sequence": 25110,
+    "traditions": [
+      "north-america"
+    ],
+    "event": "hatuey-burned",
+    "stops": [
+      {
+        "place": "baracoa",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He shows a basket of gold and says, “This is the God that the Christians worship.”",
+        "sources": [
+          {
+            "work": "las-casas-short",
+            "ref": "Cuba"
+          }
+        ]
+      },
+      {
+        "place": "yara",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1512,
+          "end": 1512
+        },
+        "summary": "He is captured and burned.",
+        "event": "hatuey-burned",
+        "sources": [
+          {
+            "work": "las-casas-short",
+            "ref": "Cuba"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "popay-leads-the-revolt",
+    "title": "Po’pay plans the revolt",
+    "summary": "From prisoner to leader of all the Pueblos.",
+    "people": [
+      "popay"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1675,
+      "end": 1681
+    },
+    "sequence": 26750,
+    "traditions": [
+      "north-america"
+    ],
+    "event": "pueblo-revolt",
+    "stops": [
+      {
+        "place": "ohkay-owingeh",
+        "certainty": "known",
+        "summary": "His home, then called San Juan.",
+        "assumed": true
+      },
+      {
+        "place": "santa-fe",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1675,
+          "end": 1675
+        },
+        "summary": "The governor has 47 religious leaders whipped or enslaved, until warriors demand their release.",
+        "sources": [
+          {
+            "work": "hackett-revolt",
+            "ref": "Testimony of 1680 and 1681"
+          }
+        ]
+      },
+      {
+        "place": "taos-pueblo",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1676,
+          "end": 1680
+        },
+        "summary": "He plans the rising in a kiva at Taos.",
+        "sources": [
+          {
+            "work": "hackett-revolt",
+            "ref": "Testimony of 1680 and 1681"
+          }
+        ]
+      },
+      {
+        "place": "santa-fe",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1680,
+          "end": 1680
+        },
+        "summary": "The Spaniards are besieged and leave.",
+        "event": "pueblo-revolt",
+        "sources": [
+          {
+            "work": "hackett-revolt",
+            "ref": "Testimony of 1680 and 1681"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kateri-to-kahnawake",
+    "title": "Kateri leaves home",
+    "summary": "Mocked for her new faith, she goes some 300 kilometres to a Christian Mohawk village.",
+    "people": [
+      "kateri-tekakwitha"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1676,
+      "end": 1680
+    },
+    "sequence": 26760,
+    "traditions": [
+      "north-america"
+    ],
+    "event": "kateri-tekakwitha-dies",
+    "stops": [
+      {
+        "place": "ossernenon",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1676,
+          "end": 1677
+        },
+        "summary": "She is baptised in a village near here at Easter 1676.",
+        "sources": [
+          {
+            "work": "chauchetiere",
+            "ref": "Baptism and flight"
+          }
+        ]
+      },
+      {
+        "place": "kahnawake",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1677,
+          "end": 1680
+        },
+        "summary": "She lives in prayer and dies on 17 April 1680.",
+        "event": "kateri-tekakwitha-dies",
+        "sources": [
+          {
+            "work": "chauchetiere",
+            "ref": "Baptism and flight"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "handsome-lake-teaches",
+    "title": "Handsome Lake carries the Good Message",
+    "summary": "For sixteen years he goes from village to village.",
+    "people": [
+      "handsome-lake-seneca"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1799,
+      "end": 1815
+    },
+    "sequence": 27990,
+    "traditions": [
+      "north-america"
+    ],
+    "event": "handsome-lake",
+    "stops": [
+      {
+        "place": "allegany",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1799,
+          "end": 1799
+        },
+        "summary": "He falls as if dead in June and wakes with a message.",
+        "event": "handsome-lake",
+        "sources": [
+          {
+            "work": "wallace-seneca",
+            "ref": "The visions"
+          }
+        ]
+      },
+      {
+        "place": "washington",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1802,
+          "end": 1802
+        },
+        "summary": "He meets President Jefferson, who praises his teaching against drink.",
+        "sources": [
+          {
+            "work": "wallace-seneca",
+            "ref": "The visit to Washington"
+          }
+        ]
+      },
+      {
+        "place": "tonawanda",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1809,
+          "end": 1815
+        },
+        "summary": "He makes his home here.",
+        "sources": [
+          {
+            "work": "wallace-seneca",
+            "ref": "The last years"
+          }
+        ]
+      },
+      {
+        "place": "onondaga",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1815,
+          "end": 1815
+        },
+        "summary": "He dies on a visit and is buried here.",
+        "sources": [
+          {
+            "work": "code-of-handsome-lake",
+            "ref": "The death of Handsome Lake"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "brothers-build-an-alliance",
+    "title": "The Prophet and Tecumseh",
+    "summary": "Two brothers build a town for all Native peoples.",
+    "people": [
+      "tenskwatawa-prophet",
+      "tecumseh"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1805,
+      "end": 1813
+    },
+    "sequence": 28050,
+    "traditions": [
+      "north-america"
+    ],
+    "event": "tenskwatawa",
+    "stops": [
+      {
+        "place": "greenville-ohio",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1805,
+          "end": 1808
+        },
+        "summary": "Followers come from many nations to hear the Prophet.",
+        "event": "tenskwatawa",
+        "sources": [
+          {
+            "work": "dowd-spirited",
+            "ref": "Tenskwatawa"
+          }
+        ]
+      },
+      {
+        "place": "prophetstown",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1808,
+          "end": 1811
+        },
+        "summary": "They found a new town. American troops burn it after the Battle of Tippecanoe.",
+        "event": "tenskwatawa",
+        "sources": [
+          {
+            "work": "dowd-spirited",
+            "ref": "Tenskwatawa"
+          }
+        ]
+      },
+      {
+        "place": "fort-malden",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1812,
+          "end": 1813
+        },
+        "summary": "They join the British. Tecumseh is killed in October 1813.",
+        "sources": [
+          {
+            "work": "dowd-spirited",
+            "ref": "Tecumseh"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sitting-bull-from-vision-to-exile",
+    "title": "From the sun dance to Standing Rock",
+    "summary": "Victory, exile, return and death.",
+    "people": [
+      "sitting-bull"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1876,
+      "end": 1890
+    },
+    "sequence": 28760,
+    "traditions": [
+      "north-america"
+    ],
+    "event": "sitting-bull-sun-dance",
+    "stops": [
+      {
+        "place": "little-bighorn",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1876,
+          "end": 1876
+        },
+        "summary": "He sees the soldiers falling.",
+        "event": "sitting-bull-sun-dance",
+        "sources": [
+          {
+            "work": "utley-sitting-bull",
+            "ref": "The sun dance of 1876"
+          }
+        ]
+      },
+      {
+        "place": "wood-mountain",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1877,
+          "end": 1881
+        },
+        "summary": "He takes his people to Canada and stays for four hungry years.",
+        "sources": [
+          {
+            "work": "utley-sitting-bull",
+            "ref": "Canada"
+          }
+        ]
+      },
+      {
+        "place": "standing-rock",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1883,
+          "end": 1890
+        },
+        "summary": "He lives near his birthplace, where police shoot him on 15 December 1890.",
+        "event": "wounded-knee",
+        "sources": [
+          {
+            "work": "utley-sitting-bull",
+            "ref": "The death of Sitting Bull"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "black-elk-in-europe",
+    "title": "Black Elk sees the other world",
+    "summary": "He joins Buffalo Bill’s show to learn the ways of the white people, and gets left behind.",
+    "people": [
+      "black-elk"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1886,
+      "end": 1932
+    },
+    "sequence": 28860,
+    "traditions": [
+      "north-america"
+    ],
+    "event": "black-elk-speaks",
+    "stops": [
+      {
+        "place": "new-york",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1886,
+          "end": 1887
+        },
+        "summary": "He performs through the winter.",
+        "sources": [
+          {
+            "work": "black-elk-speaks-text",
+            "ref": "Across the Big Water"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1887,
+          "end": 1888
+        },
+        "summary": "He dances for Queen Victoria.",
+        "sources": [
+          {
+            "work": "black-elk-speaks-text",
+            "ref": "Across the Big Water"
+          }
+        ]
+      },
+      {
+        "place": "paris",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1888,
+          "end": 1889
+        },
+        "summary": "Ill and homesick, he sees his home in a vision and soon sails back.",
+        "sources": [
+          {
+            "work": "black-elk-speaks-text",
+            "ref": "The Spirit Journey"
+          }
+        ]
+      },
+      {
+        "place": "wounded-knee",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1890,
+          "end": 1890
+        },
+        "summary": "He rides out against the soldiers with only a sacred bow.",
+        "event": "wounded-knee",
+        "sources": [
+          {
+            "work": "black-elk-speaks-text",
+            "ref": "The butchering at Wounded Knee"
+          }
+        ]
+      },
+      {
+        "place": "manderson",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1931,
+          "end": 1932
+        },
+        "summary": "He tells his life to John Neihardt.",
+        "event": "black-elk-speaks",
+        "sources": [
+          {
+            "work": "black-elk-speaks-text",
+            "ref": "The great vision"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "kicking-bear-visits-wovoka",
+    "title": "A journey to the prophet",
+    "summary": "Lakota delegates go by train and horse to hear Wovoka for themselves.",
+    "people": [
+      "kicking-bear"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1889,
+      "end": 1890
+    },
+    "sequence": 28890,
+    "traditions": [
+      "north-america"
+    ],
+    "event": "ghost-dance",
+    "stops": [
+      {
+        "place": "wounded-knee",
+        "certainty": "approximate",
+        "summary": "They leave from the Lakota reservations in South Dakota.",
+        "assumed": true
+      },
+      {
+        "place": "walker-lake",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They meet Wovoka, who tells them to do no harm to anyone.",
+        "sources": [
+          {
+            "work": "mooney-ghost-dance",
+            "ref": "The Ghost Dance west of the Rockies"
+          }
+        ]
+      },
+      {
+        "place": "standing-rock",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1890,
+          "end": 1890
+        },
+        "summary": "In October Kicking Bear teaches the dance in Sitting Bull’s camp.",
+        "sources": [
+          {
+            "work": "utley-sitting-bull",
+            "ref": "The Ghost Dance"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "wovoka-in-mason-valley",
+    "title": "Wovoka stays at home",
+    "summary": "The prophet never travels to the nations that dance. They come to him.",
+    "people": [
+      "wovoka"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1889,
+      "end": 1932
+    },
+    "sequence": 28891,
+    "traditions": [
+      "north-america"
+    ],
+    "event": "ghost-dance",
+    "stops": [
+      {
+        "place": "mason-valley",
+        "certainty": "known",
+        "summary": "He has his vision here, and lives in the area until his death in 1932.",
+        "event": "ghost-dance",
+        "sources": [
+          {
+            "work": "mooney-ghost-dance",
+            "ref": "Wovoka"
+          }
+        ]
+      }
+    ]
+  }
+]

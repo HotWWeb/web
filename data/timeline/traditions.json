@@ -70,6 +70,16 @@
     "beginning": "no-first-beginning"
   },
   {
+    "id": "jainism",
+    "name": "Jainism",
+    "beginning": "universe-without-a-maker"
+  },
+  {
+    "id": "sikhism",
+    "name": "Sikhism",
+    "beginning": "one-maker-of-all"
+  },
+  {
     "id": "china",
     "name": "China: dynasties and beliefs",
     "beginning": "pangu"
@@ -83,5 +93,45 @@
     "id": "japan",
     "name": "Japan: ages and beliefs",
     "beginning": "izanagi-and-izanami"
+  },
+  {
+    "id": "aboriginal-australia",
+    "name": "Aboriginal Australia: peoples and beliefs",
+    "beginning": "many-dreamings"
+  },
+  {
+    "id": "pacific",
+    "name": "Pacific islands: peoples and beliefs",
+    "beginning": "many-beginnings-of-the-pacific"
+  },
+  {
+    "id": "north-america",
+    "name": "North America: peoples and beliefs",
+    "beginning": "many-beginnings-of-turtle-island"
+  },
+  {
+    "id": "aztec",
+    "name": "Aztec religion and its forerunners",
+    "beginning": "aztec-first-gods"
+  },
+  {
+    "id": "maya",
+    "name": "Maya religion",
+    "beginning": "maya-gods-make-the-earth"
+  },
+  {
+    "id": "andes",
+    "name": "Andean religion and the Inca",
+    "beginning": "viracocha-makes-the-world"
+  },
+  {
+    "id": "yoruba",
+    "name": "Yoruba religion and its branches",
+    "beginning": "yoruba-earth-at-ife"
+  },
+  {
+    "id": "africa",
+    "name": "Africa: peoples and beliefs",
+    "beginning": "many-beginnings-of-africa"
   }
 ]

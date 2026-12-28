@@ -1548,7 +1548,8 @@
     ],
     "route": true,
     "traditions": [
-      "roman"
+      "roman",
+      "egypt"
     ],
     "sources": [
       {
@@ -1652,7 +1653,8 @@
       }
     ],
     "traditions": [
-      "roman"
+      "roman",
+      "zoroastrianism"
     ],
     "sources": [
       {
@@ -1771,7 +1773,8 @@
       }
     ],
     "traditions": [
-      "roman"
+      "roman",
+      "egypt"
     ],
     "sources": [
       {
@@ -2305,7 +2308,8 @@
       }
     ],
     "traditions": [
-      "roman"
+      "roman",
+      "egypt"
     ],
     "sources": [
       {
@@ -2343,7 +2347,8 @@
       }
     ],
     "traditions": [
-      "roman"
+      "roman",
+      "egypt"
     ],
     "sources": [
       {
@@ -2620,7 +2625,8 @@
       }
     ],
     "traditions": [
-      "roman"
+      "roman",
+      "egypt"
     ],
     "sources": [
       {
@@ -2658,7 +2664,8 @@
       }
     ],
     "traditions": [
-      "roman"
+      "roman",
+      "egypt"
     ],
     "sources": [
       {
@@ -2700,7 +2707,8 @@
       }
     ],
     "traditions": [
-      "roman"
+      "roman",
+      "zoroastrianism"
     ],
     "sources": [
       {
@@ -2916,7 +2924,8 @@
       }
     ],
     "traditions": [
-      "roman"
+      "roman",
+      "egypt"
     ],
     "sources": [
       {
@@ -3268,7 +3277,8 @@
       }
     ],
     "traditions": [
-      "roman"
+      "roman",
+      "zoroastrianism"
     ],
     "sources": [
       {
@@ -3958,7 +3968,8 @@
     "region": "western-europe",
     "place": "Ghent",
     "traditions": [
-      "roman"
+      "roman",
+      "zoroastrianism"
     ],
     "sources": [
       {

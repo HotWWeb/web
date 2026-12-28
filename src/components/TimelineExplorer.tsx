@@ -2,8 +2,8 @@
 
 import dynamic from "next/dynamic";
 import { useCallback, useEffect, useEffectEvent, useMemo, useState } from "react";
-import { filterEvents, isFiltering, NO_FILTERS, type Filters } from "@/timeline/filter";
-import { coveringRange, journeyRange, BASES, toggleFollowed } from "@/timeline/journeys";
+import { filterEvents, isFiltering, isNarrowing, isTold, NO_FILTERS, type Filters } from "@/timeline/filter";
+import { coveringRange, journeyRange, BASES, keepFollowed, toggleFollowed } from "@/timeline/journeys";
 import { carryView, toggleOpen } from "@/timeline/layout";
 import { groupByPlace } from "@/timeline/map";
 import { formatYear, positionToYear, SQUEEZED_BEFORE, yearToPosition } from "@/timeline/dates";
@@ -75,8 +75,6 @@ function indexData(data: TimelineData) {
       end: Math.max(...lanes.map(({ range }) => range.end), ...data.journeys.map((journey) => journeyRange(journey).end)),
     }),
     eraRanges: new Map<string, Range>(separate.lanes.flatMap((lane) => lane.eras.map(({ era, start, end }) => [era.id, { start, end }]))),
-    // Sequence is only comparable within a tradition, so the lanes follow one another.
-    storyOrder: lanes.flatMap((lane) => lane.events),
     tellings,
     people: data.traditions.flatMap(({ id }) =>
       [...tellings.byTradition.get(id)!.people.values()].filter((person) => tellings.tellerOf(person) === id).sort((a, b) => a.sequence - b.sequence),
@@ -102,22 +100,30 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   const [peopleOpen, setPeopleOpen] = useState(false);
   const [mode, setMode] = useState<Mode>("timeline");
   const [openedIds, setOpenedIds] = useState<string[]>([]);
-  // A single tradition has nothing to share the timeline with, so it is always open.
-  const single = index.aligned.lanes.length === 1;
-  const openIds = single ? [index.aligned.lanes[0].tradition] : openedIds;
-  const { lanes, extents } = openIds.length ? index.separate : index.aligned;
+  const chosen = filters.traditions;
+  /** The traditions shown in full. A single one has nothing to share the timeline with, so it is always open. */
+  const openAmong = (chosen: string[]) => {
+    const shown = data.traditions.filter(({ id }) => isTold([id], chosen));
+    return shown.length === 1 ? [shown[0].id] : openedIds.filter((id) => isTold([id], chosen));
+  };
+  const openIds = openAmong(chosen);
+  const { lanes: allLanes, extents } = openIds.length ? index.separate : index.aligned;
+  const lanes = useMemo(() => allLanes.filter(({ tradition }) => isTold([tradition], chosen)), [allLanes, chosen]);
+  const single = lanes.length === 1;
   /** The years of everything open, or of the whole timeline. */
   const yearsOf = (ids: string[]) => {
     const range = coveringRange(index.separate.lanes.filter(({ tradition }) => ids.includes(tradition)).map((lane) => lane.range));
-    return range && !single ? frameRange(range) : index.limits;
+    return range ? frameRange(range) : index.limits;
   };
   const home = yearsOf(openIds);
-  const { followed, setFollowed, bases, toggleBasis, journeys, journeysOf, include } = useFollowedPeople(data.journeys, index.tellings);
+  const shownJourneys = useMemo(() => data.journeys.filter(({ traditions }) => isTold(traditions, chosen)), [data, chosen]);
+  const { followed, setFollowed, bases, toggleBasis, journeys, journeysOf, include } = useFollowedPeople(shownJourneys, index.tellings);
   const following = followed.length > 0;
   const { view, jump, glide } = useTimelineView(index.limits);
 
   /** Every telling that passes the filters. */
-  const matches = useMemo(() => filterEvents(index.storyOrder, filters), [index, filters]);
+  // Sequence is only comparable within a tradition, so the lanes follow one another.
+  const matches = useMemo(() => filterEvents(lanes.flatMap((lane) => lane.events), filters), [lanes, filters]);
   const visible = useMemo(() => new Set(matches), [matches]);
   const events = useMemo(() => tellOnce(matches, openedIds, tellerOf), [matches, openedIds, tellerOf]);
   const tracks = useMemo(
@@ -170,8 +176,13 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     });
   };
 
+  /** Adds a tradition to those chosen, so that what it tells can be shown. */
+  const allow = (tradition: string) =>
+    setFilters((current) => (isTold([tradition], current.traditions) ? current : { ...current, traditions: [...current.traditions, tradition] }));
+
   /** Opens an event, and the tradition telling it if that is closed. */
   const select = (event: TimelineEvent) => {
+    allow(tellerOf(event));
     setSelected(event);
     window.history.replaceState(null, "", `#${linkTo(event)}`);
     const extent = index.separate.extents.get(event);
@@ -183,6 +194,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   };
 
   const selectJourney = (next: Journey) => {
+    allow(tellerOf(next));
     include(next);
     setSelected(null);
     setJourney(next);
@@ -240,18 +252,25 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   }, []);
 
   useEffect(() => {
-    const onKey = (event: KeyboardEvent) => event.key === "Escape" && close();
+    const onKey = (event: KeyboardEvent) => event.key === "Escape" && !document.querySelector(":popover-open") && close();
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   }, [close]);
 
-  const changeFilters = (next: Filters) => {
+  const changeFilters = (changed: Filters) => {
+    const { traditions } = changed;
+    const tradition = data.eras.find(({ id }) => id === changed.era)?.tradition;
+    const next = tradition && !isTold([tradition], traditions) ? { ...changed, era: "" } : changed;
     setFilters(next);
+    if (traditions !== chosen) {
+      setFollowed(keepFollowed(followed, traditions, (id) => data.people.find((person) => person.id === id)?.traditions ?? []));
+      if (journey && !isTold(journey.traditions, traditions)) setJourney(null);
+      if (next.era === filters.era) return glide((from) => carryView(from, home, yearsOf(openAmong(traditions))));
+    }
     if (next.era === filters.era) return;
     const range = index.eraRanges.get(next.era);
-    const tradition = data.eras.find(({ id }) => id === next.era)?.tradition;
-    if (tradition && !openIds.includes(tradition)) setOpenedIds([tradition]);
-    glide(() => (range ? frameRange(range) : home));
+    if (next.era && tradition && !openIds.includes(tradition)) setOpenedIds([tradition]);
+    glide(() => (range ? frameRange(range) : yearsOf(openAmong(traditions))));
   };
 
   const place = selected ? matches.indexOf(selected) : -1;
@@ -286,12 +305,12 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
         <div className={styles.content}>
           <p className={styles.status} role="status">
             {isFiltering(filters) ? `${events.length} of ${data.events.length} events` : `${events.length} events`}
-            {single ? "" : ` in ${data.traditions.length} traditions`}
+            {single ? "" : ` in ${lanes.length} traditions`}
             {!events.length && ". Nothing matches. Try fewer words or clear the filters."}
           </p>
           {mode === "map" && (
             <>
-              <EventMap groups={groups} places={index.places} framePlaces={framePlaces} selectedEvent={selected ?? undefined} selectedPlaceId={placeId} onSelectPlace={selectPlace}
+              <EventMap groups={groups} chosen={chosen} places={index.places} framePlaces={framePlaces} selectedEvent={selected ?? undefined} selectedPlaceId={placeId} onSelectPlace={selectPlace}
                 journeys={mapJourneys}
                 selectedJourneyId={journeyId}
                 onSelectJourney={(id) => {
@@ -323,7 +342,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 links={data.links}
                 onToggleTradition={single ? undefined : toggleTradition}
                 visible={visible}
-                filtering={isFiltering(filters)}
+                filtering={isNarrowing(filters)}
                 ranks={index.ranks}
                 selectedId={selectedId}
                 onSelect={select}
@@ -341,8 +360,8 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 <li><i data-precision="traditional" />Traditional date</li>
                 <li><i data-precision="undated" />No agreed date</li>
                 <li>Faint line: no dated events yet</li>
-                <li>Same-date events are spread in story order</li>
-                {index.firstDated < yearToPosition(SQUEEZED_BEFORE) && <li>Years before {formatYear(SQUEEZED_BEFORE)} are squeezed</li>}
+                <li>Same dates spread in story order</li>
+                {index.firstDated < yearToPosition(SQUEEZED_BEFORE) && <li>Squeezed before {formatYear(SQUEEZED_BEFORE)}</li>}
                 {openIds.length < lanes.length && <li>Point at or tap a mark for its name</li>}
               </ul>
             </>
@@ -387,7 +406,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
           <PeoplePanel
             people={index.people}
             personOf={({ id, teller }) => byTradition.get(teller)?.people.get(id)}
-            groups={data.peopleGroups}
+            groups={data.peopleGroups.filter(({ tradition }) => isTold([tradition], chosen))}
             followed={followed}
             journeys={journeys}
             bases={bases}

@@ -1877,36 +1877,6 @@
     ]
   },
   {
-    "id": "maori-christmas-1814",
-    "title": "Christmas in the Bay of Islands",
-    "summary": "Invited by the chief Ruatara, Samuel Marsden preaches the first recorded Christian sermon in New Zealand. Maori teachers later spread the faith themselves.",
-    "kind": "point",
-    "date": {
-      "precision": "exact",
-      "start": 1814,
-      "end": 1814
-    },
-    "sequence": 28142,
-    "era": "protestantism-missions",
-    "region": "oceania",
-    "place": "Oihi, Bay of Islands",
-    "locations": [
-      {
-        "place": "oihi",
-        "certainty": "known"
-      }
-    ],
-    "traditions": [
-      "protestantism"
-    ],
-    "sources": [
-      {
-        "work": "marsden-journals",
-        "ref": "25 December 1814"
-      }
-    ]
-  },
-  {
     "id": "latter-day-saints",
     "title": "Joseph Smith founds a new church",
     "summary": "Joseph Smith publishes the Book of Mormon as new scripture. After he is killed in 1844, most followers go with Brigham Young to Utah.",
@@ -2490,36 +2460,6 @@
       {
         "work": "barth-romans-text",
         "ref": "First edition 1919, second edition 1922"
-      }
-    ]
-  },
-  {
-    "id": "kimbangu",
-    "title": "Simon Kimbangu heals and is jailed",
-    "summary": "The Baptist teacher Kimbangu draws crowds in the Belgian Congo for five months. He is sentenced to death, then held in prison until he dies in 1951. His church has millions of members.",
-    "kind": "point",
-    "date": {
-      "precision": "exact",
-      "start": 1921,
-      "end": 1921
-    },
-    "sequence": 29212,
-    "era": "protestantism-modern",
-    "region": "sub-saharan-africa",
-    "place": "Nkamba, Congo",
-    "locations": [
-      {
-        "place": "nkamba",
-        "certainty": "known"
-      }
-    ],
-    "traditions": [
-      "protestantism"
-    ],
-    "sources": [
-      {
-        "work": "kimbangu-trial",
-        "ref": "Judgment of 3 October 1921"
       }
     ]
   },

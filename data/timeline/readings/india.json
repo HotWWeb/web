@@ -185,6 +185,70 @@
     {
       "event": "mahad-satyagraha",
       "era": "india-british"
+    },
+    {
+      "event": "settling-at-sanjan",
+      "era": "india-regional"
+    },
+    {
+      "event": "nirvana-of-mahavira",
+      "era": "india-kingdoms",
+      "sequence": 194
+    },
+    {
+      "event": "council-of-pataliputra",
+      "era": "india-kingdoms",
+      "sequence": 201
+    },
+    {
+      "event": "tamil-jain-caves",
+      "era": "india-maurya",
+      "sequence": 301
+    },
+    {
+      "event": "silappatikaram",
+      "era": "india-gupta"
+    },
+    {
+      "event": "shatrunjaya-sacked",
+      "era": "india-sultans"
+    },
+    {
+      "event": "ranakpur",
+      "era": "india-sultans"
+    },
+    {
+      "event": "hiravijaya-and-akbar",
+      "era": "india-mughal"
+    },
+    {
+      "event": "rajchandra-and-gandhi",
+      "era": "india-british",
+      "sequence": 28911
+    },
+    {
+      "event": "banda-takes-sirhind",
+      "era": "india-mughal"
+    },
+    {
+      "event": "sikh-misls",
+      "era": "india-mughal"
+    },
+    {
+      "event": "great-holocaust-1762",
+      "era": "india-mughal"
+    },
+    {
+      "event": "punjab-annexed",
+      "era": "india-british"
+    },
+    {
+      "event": "singh-sabha",
+      "era": "india-british"
+    },
+    {
+      "event": "komagata-maru",
+      "era": "india-british"
     }
   ],
   "people": [
@@ -216,5 +280,6 @@
       "person": "dharmapala",
       "group": "india-modern"
     }
-  ]
+  ],
+  "journeys": []
 }
