@@ -195,7 +195,7 @@ Last queen of the Ptolemies, who presented herself as the goddess Isis.
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Alexandria |  | She holds the throne with Caesar’s help. | Plutarch, Parallel Lives, Caesar 48–49 |
-| Rome, by sea | 46–44 BC | She stays in Rome. Caesar puts a golden statue of her in the temple of Venus. | Cassius Dio, Roman History, 43.27 |
+| Rome, by sea | 46–44 BC | She stays in Rome. Caesar puts a golden statue of her in the temple of Venus. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 43.27 |
 | Tarsus, by sea | 41 BC | She meets Antony, sailing up the river dressed as Aphrodite. | Plutarch, Parallel Lives, Antony 26 |
 | Actium, by sea | 31 BC | Octavian’s fleet defeats them, and she escapes. | Plutarch, Parallel Lives, Antony 61–66 |
 | Alexandria, by sea | 30 BC | She takes her own life, and is buried beside Antony. | Plutarch, Parallel Lives, Antony 84–86 |

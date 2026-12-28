@@ -140,11 +140,11 @@ The emperor who travelled more than any other, and built temples wherever he wen
 | Eleusis | c. AD 124–125 | He is initiated into the Mysteries, following Hercules and Philip, people say. | Historia Augusta, Hadrian 13 |
 | Mount Etna, by sea | c. AD 125–126 | He climbs the volcano to watch the sunrise. | Historia Augusta, Hadrian 13 |
 | Mount Casius (Jebel Aqra) | c. AD 129–130 | On Mount Casius lightning strikes the victim and the attendant as he is about to sacrifice. | Historia Augusta, Hadrian 14 |
-| Jerusalem, by land | AD 130 | He plans a Roman city with a temple of Jupiter on the ruins. | Cassius Dio, Roman History, 69.12 |
-| Antinoöpolis, by land | AD 130 | Antinous drowns, and he founds a city where the young man is worshipped. | Cassius Dio, Roman History, 69.11 |
+| Jerusalem, by land | AD 130 | He plans a Roman city with a temple of Jupiter on the ruins. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 69.12 |
+| Antinoöpolis, by land | AD 130 | Antinous drowns, and he founds a city where the young man is worshipped. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 69.11 |
 | Thebes, Egypt (Luxor) | AD 130 | He and his wife Sabina hear the statue of Memnon sing. A poet in their party carves verses on its leg. | Ancient Greek inscriptions, Poems of Julia Balbilla, Colossus of Memnon |
-| Athens | AD 131–132 | He dedicates the vast temple of Olympian Zeus. | Cassius Dio, Roman History, 69.16; Historia Augusta, Hadrian 13 |
-| Temple of Venus and Roma | c. AD 134–135 | Back in Rome, he dedicates the temple of Venus and Rome. | Cassius Dio, Roman History, 69.4 |
+| Athens | AD 131–132 | He dedicates the vast temple of Olympian Zeus. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 69.16; Historia Augusta, Hadrian 13 |
+| Temple of Venus and Roma | c. AD 134–135 | Back in Rome, he dedicates the temple of Venus and Rome. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 69.4 |
 
 _This joins several journeys and leaves out many stops. The Historia Augusta is unreliable in places, and some of the order and dates are worked out by modern scholars._
 
@@ -160,10 +160,10 @@ The first emperor from Africa, devoted to Serapis and to omens.
 | --- | --- | --- | --- |
 | Leptis Magna | AD 145–146 | He is born in a city whose chief gods are Bacchus and Hercules. | Historia Augusta, Severus 1 |
 | Carnuntum | AD 193 | His troops proclaim him emperor. | Historia Augusta, Severus 5 |
-| Rome, by land | AD 193 | He enters the city and gives the murdered emperor Pertinax a funeral as a god. | Cassius Dio, Roman History, 75.4; Historia Augusta, Severus 7 |
+| Rome, by land | AD 193 | He enters the city and gives the murdered emperor Pertinax a funeral as a god. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 75.4; Historia Augusta, Severus 7 |
 | Alexandria | c. AD 199–201 | He tours Egypt and says that he most enjoyed the worship of Serapis. | Historia Augusta, Severus 17 |
 | Field of Mars (Campus Martius), Rome | AD 204 | He holds the Secular Games. | Herodian, History of the Empire, 3.8.10 |
-| York | c. AD 208–211 | Bad omens greet him at a temple in the north of Britain, and he dies at York. | Historia Augusta, Severus 19; Historia Augusta, Severus 22; Cassius Dio, Roman History, 76.15 |
+| York | c. AD 208–211 | Bad omens greet him at a temple in the north of Britain, and he dies at York. | Historia Augusta, Severus 19; Historia Augusta, Severus 22; Cassius Dio, Roman History (books as numbered in the Loeb edition), 77.15 |
 
 _The Historia Augusta tells many omens that may be invented._
 
@@ -178,8 +178,8 @@ The teenage priest of the Syrian sun god who became emperor.
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Homs | AD 218 | Soldiers who come to watch him dance at the altar help to make him emperor. | Herodian, History of the Empire, 5.3 |
-| Antioch | AD 218 | He enters the city after his rival is defeated. | Cassius Dio, Roman History, 80.1 |
-| Nicomedia, by land | AD 218–219 | He spends the winter here in a priest’s robes, and sends a painting of himself to Rome to prepare the senate. | Herodian, History of the Empire, 5.5; Cassius Dio, Roman History, 80.6 |
+| Antioch | AD 218 | He enters the city after his rival is defeated. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 80.1 |
+| Nicomedia, by land | AD 218–219 | He spends the winter here in a priest’s robes, and sends a painting of himself to Rome to prepare the senate. | Herodian, History of the Empire, 5.5; Cassius Dio, Roman History (books as numbered in the Loeb edition), 80.6 |
 | Temple of Elagabalus, Palatine Hill | AD 219 | He builds the god a temple on the Palatine and takes it through the streets each summer in a chariot. | Herodian, History of the Empire, 5.5–6 |
 
 ### Constantine

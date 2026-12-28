@@ -126,10 +126,10 @@ King and magus who went to Rome by land so as not to pollute the sea.
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
 | Artaxata (Artashat) |  | He sets out from Armenia with his family, magi and 3,000 horsemen. |  |
-| Naples, by land | AD 66 | Nero receives him. | Cassius Dio, Roman History, 63.2 |
-| Rome, by land | AD 66 | He kneels to Nero in the Forum and is crowned. | Cassius Dio, Roman History, 63.4–5 |
-| Brindisi, by land | AD 66 | He leaves Italy by a different road. | Cassius Dio, Roman History, 63.7 |
-| Dyrrachium (Durres), by sea | AD 66 | He takes the short crossing by ship. | Cassius Dio, Roman History, 63.7 |
+| Naples, by land | AD 66 | Nero receives him. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 63.2 |
+| Rome, by land | AD 66 | He kneels to Nero in the Forum and is crowned. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 63.4–5 |
+| Brindisi, by land | AD 66 | He leaves Italy by a different road. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 63.7 |
+| Dyrrachium (Durres), by sea | AD 66 | He takes the short crossing by ship. | Cassius Dio, Roman History (books as numbered in the Loeb edition), 63.7 |
 
 _Pliny says that he refused to sail because magi must not pollute the sea. Dio nevertheless has him cross the Adriatic on the way home._
 

@@ -1429,12 +1429,12 @@ Shoemaker's apprentice, prisoner and founder of the Quakers.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Pendle Hill, by land | AD 1652 | From the top he sees "a great people to be gathered". | Journal of George Fox, Chapter 6 |
-| Firbank Fell, by land | AD 1652 | He speaks for three hours to about a thousand Seekers. | Journal of George Fox, Chapter 6 |
-| Swarthmoor Hall, by land | AD 1652 | Margaret Fell is convinced, and her house becomes the centre of the movement. | Journal of George Fox, Chapter 6 |
-| Lancaster, by land | AD 1664–1665 | He is imprisoned for refusing to swear an oath. | Journal of George Fox, Chapter 13 |
-| Bridgetown, by sea | AD 1671–1672 | He tells planters to treat enslaved people well and hold meetings with them. | Journal of George Fox, Chapter 18 |
-| Newport, Rhode Island, by sea | AD 1672 | He attends a great yearly meeting in Rhode Island. | Journal of George Fox, Chapter 18 |
+| Pendle Hill, by land | AD 1652 | From the top he sees "a great people to be gathered". | Journal of George Fox, Year 1652 |
+| Firbank Fell, by land | AD 1652 | He speaks for three hours to about a thousand Seekers. | Journal of George Fox, Year 1652 |
+| Swarthmoor Hall, by land | AD 1652 | Margaret Fell is convinced, and her house becomes the centre of the movement. | Journal of George Fox, Year 1652 |
+| Lancaster, by land | AD 1664–1665 | He is imprisoned for refusing to swear an oath. | Journal of George Fox, Years 1664–1665 |
+| Bridgetown, by sea | AD 1671–1672 | He tells planters to treat enslaved people well and hold meetings with them. | Journal of George Fox, Years 1671–1672 |
+| Newport, Rhode Island, by sea | AD 1672 | He attends a great yearly meeting in Rhode Island. | Journal of George Fox, Year 1672 |
 
 ### Nikolaus von Zinzendorf
 
@@ -1588,10 +1588,10 @@ Founder of the China Inland Mission, who dressed as the Chinese did.
 
 | Stop | Date | What happened | Source |
 | --- | --- | --- | --- |
-| Liverpool | AD 1853 | He sails at twenty-one. | Hudson Taylor, A Retrospect, Chapter 6 |
-| Shanghai, by sea | AD 1854–1855 | He arrives in the middle of a rebellion and puts on Chinese dress. | Hudson Taylor, A Retrospect, Chapters 7–8 |
-| Ningbo (Mingzhou) | AD 1856–1860 | He works in a hospital and marries Maria Dyer. | Hudson Taylor, A Retrospect, Chapters 11–17 |
-| Brighton, by sea | AD 1865 | On the beach he prays for twenty-four fellow workers. | Hudson Taylor, A Retrospect, Chapter 19 |
+| Liverpool | AD 1853 | He sails at twenty-one. | Hudson Taylor, A Retrospect, Chapter 8 |
+| Shanghai, by sea | AD 1854–1855 | He arrives in the middle of a rebellion and puts on Chinese dress. | Hudson Taylor, A Retrospect, Chapters 9–11 |
+| Ningbo (Mingzhou) | AD 1856–1860 | He works in a hospital and marries Maria Dyer. | Hudson Taylor, A Retrospect, Chapters 15–17 |
+| Brighton, by sea | AD 1865 | On the beach he prays for twenty-four fellow workers. | Hudson Taylor, A Retrospect, Chapter 18 |
 | Hangzhou, by sea | AD 1866 | The first large party settles inland from the coast. | Hudson Taylor, Letters, Letters, 1866–1867 |
 
 ### William Wadé Harris
