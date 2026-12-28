@@ -1472,7 +1472,8 @@
       }
     ],
     "traditions": [
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {
@@ -2257,7 +2258,8 @@
       }
     ],
     "traditions": [
-      "hinduism"
+      "hinduism",
+      "sikhism"
     ],
     "sources": [
       {
@@ -3612,7 +3614,9 @@
       }
     ],
     "traditions": [
-      "hinduism"
+      "hinduism",
+      "jainism",
+      "sikhism"
     ],
     "sources": [
       {

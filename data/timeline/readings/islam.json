@@ -822,6 +822,36 @@
     {
       "event": "zoroastrian-echoes-in-islam",
       "era": "islam-first-caliphs"
+    },
+    {
+      "event": "farid-hymns",
+      "era": "islam-crusades",
+      "title": "Baba Farid of Pakpattan",
+      "summary": "Farid al-Din Ganj-i Shakar leads the Chishti order after Qutb al-Din Bakhtiyar Kaki. He lives in poverty by a river crossing in the Punjab, and Nizam al-Din of Delhi is his pupil. Verses under his name are the oldest known in Punjabi.",
+      "note": "He died around 1265. Some scholars think that a later saint of his line wrote part of the verses, which the Sikh scripture preserves.",
+      "sources": [
+        {
+          "work": "siyar-al-awliya",
+          "ref": "Life of Farid al-Din"
+        }
+      ]
+    },
+    {
+      "event": "guru-arjan-killed",
+      "era": "islam-empires",
+      "title": "Jahangir has Guru Arjan put to death",
+      "summary": "The emperor writes in his memoirs that many Hindus, and some ignorant Muslims, follow the Guru, and that he blessed a rebel prince. He orders his death. The scholar Ahmad Sirhindi welcomes it. The Muslim saint Mian Mir is remembered by Sikhs as the Guru's friend.",
+      "note": "The story of Mian Mir is later Sikh tradition.",
+      "sources": [
+        {
+          "work": "jahangirnama",
+          "ref": "First year of the reign"
+        },
+        {
+          "work": "maktubat",
+          "ref": "Letters on the death of the Guru"
+        }
+      ]
     }
   ],
   "people": [

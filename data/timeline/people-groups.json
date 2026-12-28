@@ -373,5 +373,50 @@
     "id": "roman-writers",
     "name": "Poets and writers",
     "tradition": "roman"
+  },
+  {
+    "id": "jainism-tirthankaras",
+    "name": "Tirthankaras and their age",
+    "tradition": "jainism"
+  },
+  {
+    "id": "jainism-early",
+    "name": "First monks and nuns",
+    "tradition": "jainism"
+  },
+  {
+    "id": "jainism-scholars",
+    "name": "Scholars, monks and patrons",
+    "tradition": "jainism"
+  },
+  {
+    "id": "jainism-reformers",
+    "name": "Reformers",
+    "tradition": "jainism"
+  },
+  {
+    "id": "jainism-modern",
+    "name": "Modern teachers",
+    "tradition": "jainism"
+  },
+  {
+    "id": "sikhism-gurus",
+    "name": "The ten Gurus",
+    "tradition": "sikhism"
+  },
+  {
+    "id": "sikhism-companions",
+    "name": "Companions, scholars and martyrs",
+    "tradition": "sikhism"
+  },
+  {
+    "id": "sikhism-leaders",
+    "name": "War leaders and rulers",
+    "tradition": "sikhism"
+  },
+  {
+    "id": "sikhism-modern",
+    "name": "Reformers and modern Sikhs",
+    "tradition": "sikhism"
   }
 ]

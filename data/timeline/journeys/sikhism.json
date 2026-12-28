@@ -1,0 +1,1688 @@
+[
+  {
+    "id": "nanak-first-years",
+    "title": "Nanak from Talwandi to Sultanpur",
+    "summary": "The village boy becomes a keeper of stores for a Muslim governor.",
+    "people": [
+      "nanak"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1469,
+      "end": 1499
+    },
+    "sequence": 24690,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "birth-of-nanak",
+    "stops": [
+      {
+        "place": "nankana-sahib",
+        "certainty": "known",
+        "summary": "He is born here, and feeds holy men with the money for his first trade.",
+        "event": "birth-of-nanak",
+        "sources": [
+          {
+            "work": "janamsakhis",
+            "ref": "Birth and childhood of Guru Nanak"
+          }
+        ]
+      },
+      {
+        "place": "sultanpur-lodhi",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He weighs out grain, and gets stuck on the word for thirteen, tera, which also means \"yours\".",
+        "event": "guru-nanak",
+        "sources": [
+          {
+            "work": "janamsakhis",
+            "ref": "Sultanpur"
+          }
+        ]
+      }
+    ],
+    "note": "Told in the janamsakhis, whose oldest copies date from the 17th century."
+  },
+  {
+    "id": "angad-comes-to-nanak",
+    "title": "Lehna meets Nanak and becomes Angad",
+    "summary": "A devotee of the goddess Durga, on his way to her shrine, stops at Kartarpur and stays.",
+    "people": [
+      "angad"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1532,
+      "end": 1552
+    },
+    "sequence": 25320,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "nanak-dies",
+    "stops": [
+      {
+        "place": "khadur-sahib",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1532,
+          "end": 1532
+        },
+        "summary": "He sets out every year from here with pilgrims to the shrine of Jwalamukhi.",
+        "sources": [
+          {
+            "work": "janamsakhis",
+            "ref": "Lehna"
+          },
+          {
+            "work": "mahima-prakash",
+            "ref": "Life of Guru Angad"
+          }
+        ]
+      },
+      {
+        "place": "kartarpur",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1532,
+          "end": 1539
+        },
+        "summary": "He serves Nanak for seven years and is named the second Guru.",
+        "event": "nanak-dies",
+        "sources": [
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 1, Verse 45"
+          }
+        ]
+      },
+      {
+        "place": "khadur-sahib",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1539,
+          "end": 1552
+        },
+        "summary": "He makes Khadur the centre of the Sikhs, and dies here.",
+        "event": "gurmukhi-script",
+        "sources": [
+          {
+            "work": "adi-granth",
+            "ref": "Pages 966–968"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ram-das-to-amritsar",
+    "title": "From selling boiled grain to founding a city",
+    "summary": "Jetha, an orphan of Lahore, becomes Guru Ram Das.",
+    "people": [
+      "ram-das"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1534,
+      "end": 1581
+    },
+    "sequence": 25340,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "amritsar-founded",
+    "stops": [
+      {
+        "place": "lahore",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1534,
+          "end": 1541
+        },
+        "summary": "He is born here, and loses both parents by the age of seven.",
+        "sources": [
+          {
+            "work": "mahima-prakash",
+            "ref": "Life of Guru Ram Das"
+          }
+        ]
+      },
+      {
+        "place": "goindwal",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1552,
+          "end": 1574
+        },
+        "summary": "He sells boiled grain, works on the stepped well and marries the Guru's daughter Bhani.",
+        "event": "amar-das-reforms",
+        "sources": [
+          {
+            "work": "mahima-prakash",
+            "ref": "Life of Guru Ram Das"
+          }
+        ]
+      },
+      {
+        "place": "amritsar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1574,
+          "end": 1581
+        },
+        "summary": "He digs the pool and founds the town.",
+        "event": "amritsar-founded",
+        "sources": [
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 1, Verse 47"
+          }
+        ]
+      },
+      {
+        "place": "goindwal",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1581,
+          "end": 1581
+        },
+        "summary": "He names his youngest son, Arjan, and dies here.",
+        "sources": [
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 1, Verse 47"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "amar-das-carries-water",
+    "title": "Amar Das carries water by night",
+    "summary": "A man past sixty finds his Guru, and serves him for twelve years.",
+    "people": [
+      "amar-das"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1539,
+      "end": 1574
+    },
+    "sequence": 25390,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "amar-das-reforms",
+    "stops": [
+      {
+        "place": "haridwar",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1539,
+          "end": 1540
+        },
+        "summary": "Coming home from a pilgrimage to the Ganges, one of about twenty, he is asked who his guru is, and has no answer.",
+        "sources": [
+          {
+            "work": "mahima-prakash",
+            "ref": "Life of Guru Amar Das"
+          }
+        ]
+      },
+      {
+        "place": "khadur-sahib",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1540,
+          "end": 1552
+        },
+        "summary": "Each night he carries water from the river for Guru Angad's bath.",
+        "sources": [
+          {
+            "work": "mahima-prakash",
+            "ref": "Life of Guru Amar Das"
+          }
+        ]
+      },
+      {
+        "place": "goindwal",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1552,
+          "end": 1574
+        },
+        "summary": "He leads the Sikhs from this town on the river Beas until he dies at 95.",
+        "event": "amar-das-reforms",
+        "sources": [
+          {
+            "work": "adi-granth",
+            "ref": "Page 923"
+          },
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 1, Verse 46"
+          }
+        ]
+      }
+    ],
+    "note": "Some sources make him much younger."
+  },
+  {
+    "id": "arjan-life",
+    "title": "Guru Arjan, from Goindwal to Lahore",
+    "summary": "The first Guru born to a Sikh family builds, writes and dies for it.",
+    "people": [
+      "arjan"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1563,
+      "end": 1606
+    },
+    "sequence": 25630,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "guru-arjan-killed",
+    "stops": [
+      {
+        "place": "goindwal",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1563,
+          "end": 1581
+        },
+        "summary": "He is born here, the grandson of Guru Amar Das.",
+        "sources": [
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 1, Verse 47"
+          }
+        ]
+      },
+      {
+        "place": "amritsar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1581,
+          "end": 1604
+        },
+        "summary": "He completes the temple and places the scripture in it.",
+        "event": "golden-temple",
+        "sources": [
+          {
+            "work": "adi-granth",
+            "ref": "Whole work"
+          },
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 24"
+          }
+        ]
+      },
+      {
+        "place": "tarn-taran",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1590,
+          "end": 1596
+        },
+        "summary": "He digs the largest of the Sikh pools.",
+        "event": "tarn-taran",
+        "sources": [
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 24"
+          }
+        ]
+      },
+      {
+        "place": "lahore",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1606,
+          "end": 1606
+        },
+        "summary": "He is held and killed here. By tradition he steps into the river Ravi and is not seen again.",
+        "event": "guru-arjan-killed",
+        "sources": [
+          {
+            "work": "jahangirnama",
+            "ref": "First year of the reign"
+          }
+        ]
+      }
+    ],
+    "note": "Only some stops are shown."
+  },
+  {
+    "id": "gurdas-travels",
+    "title": "Bhai Gurdas on the Guru's errands",
+    "summary": "A poet carries the teaching to Agra and Varanasi, and writes out the scripture.",
+    "people": [
+      "gurdas-bhalla"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1579,
+      "end": 1636
+    },
+    "sequence": 25790,
+    "traditions": [
+      "sikhism"
+    ],
+    "stops": [
+      {
+        "place": "goindwal",
+        "certainty": "known",
+        "summary": "He grows up here as a nephew of Guru Amar Das.",
+        "sources": [
+          {
+            "work": "mahima-prakash",
+            "ref": "Life of Guru Amar Das"
+          }
+        ]
+      },
+      {
+        "place": "agra",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He teaches here for some years.",
+        "sources": [
+          {
+            "work": "mahima-prakash",
+            "ref": "Life of Guru Ram Das"
+          }
+        ]
+      },
+      {
+        "place": "amritsar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1603,
+          "end": 1604
+        },
+        "summary": "He writes out the scripture as Guru Arjan dictates.",
+        "event": "golden-temple",
+        "sources": [
+          {
+            "work": "bhai-gurdas",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He explains Sikh teaching to the scholars of the city.",
+        "sources": [
+          {
+            "work": "suraj-prakash",
+            "ref": "Life of Guru Hargobind"
+          }
+        ]
+      },
+      {
+        "place": "goindwal",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1636,
+          "end": 1636
+        },
+        "summary": "He dies here, and Guru Hargobind himself comes to the cremation.",
+        "sources": [
+          {
+            "work": "suraj-prakash",
+            "ref": "Life of Guru Hargobind"
+          }
+        ]
+      }
+    ],
+    "note": "The years of his travels are not recorded."
+  },
+  {
+    "id": "hargobind-life",
+    "title": "Guru Hargobind between fort and hills",
+    "summary": "A Guru with an army moves from the plains to the hills.",
+    "people": [
+      "hargobind"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1606,
+      "end": 1644
+    },
+    "sequence": 26060,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "two-swords",
+    "stops": [
+      {
+        "place": "akal-takht",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1606,
+          "end": 1609
+        },
+        "summary": "He builds the throne of the Timeless One.",
+        "event": "two-swords",
+        "sources": [
+          {
+            "work": "bhai-gurdas",
+            "ref": "Var 26, Verse 24"
+          }
+        ]
+      },
+      {
+        "place": "gwalior",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "traditional",
+          "start": 1609,
+          "end": 1619
+        },
+        "summary": "He is held in the fort.",
+        "event": "release-from-gwalior",
+        "sources": [
+          {
+            "work": "dabistan",
+            "ref": "On the Sikhs"
+          }
+        ]
+      },
+      {
+        "place": "amritsar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1628,
+          "end": 1634
+        },
+        "summary": "Fighting breaks out with Mughal troops.",
+        "event": "first-battles",
+        "sources": [
+          {
+            "work": "dabistan",
+            "ref": "On the Sikhs"
+          }
+        ]
+      },
+      {
+        "place": "kartarpur-jalandhar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1635,
+          "end": 1635
+        },
+        "summary": "He kills Painde Khan, a Pathan whom he had brought up, in single combat.",
+        "event": "first-battles",
+        "sources": [
+          {
+            "work": "dabistan",
+            "ref": "On the Sikhs"
+          }
+        ]
+      },
+      {
+        "place": "kiratpur",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1635,
+          "end": 1644
+        },
+        "summary": "He settles in the hills, outside direct Mughal rule, and dies here.",
+        "sources": [
+          {
+            "work": "dabistan",
+            "ref": "On the Sikhs"
+          }
+        ]
+      }
+    ],
+    "note": "He travelled widely. Only some stops are shown."
+  },
+  {
+    "id": "har-krishan-to-delhi",
+    "title": "The child Guru goes to Delhi",
+    "summary": "A boy of seven answers the emperor's call.",
+    "people": [
+      "har-krishan"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "exact",
+      "start": 1661,
+      "end": 1664
+    },
+    "sequence": 26610,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "child-guru",
+    "stops": [
+      {
+        "place": "kiratpur",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1661,
+          "end": 1664
+        },
+        "summary": "He becomes Guru at five.",
+        "sources": [
+          {
+            "work": "mahima-prakash",
+            "ref": "Life of Guru Har Krishan"
+          }
+        ]
+      },
+      {
+        "place": "panjokhra",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1664,
+          "end": 1664
+        },
+        "summary": "A Brahmin doubts that a child can explain the Gita. The boy has a water carrier explain it instead.",
+        "sources": [
+          {
+            "work": "suraj-prakash",
+            "ref": "Life of Guru Har Krishan"
+          }
+        ]
+      },
+      {
+        "place": "bangla-sahib",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1664,
+          "end": 1664
+        },
+        "summary": "He stays in the house of Raja Jai Singh, now a gurdwara, and dies of smallpox.",
+        "event": "child-guru",
+        "sources": [
+          {
+            "work": "suraj-prakash",
+            "ref": "Life of Guru Har Krishan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tegh-bahadur-goes-east",
+    "title": "Guru Tegh Bahadur travels to Assam",
+    "summary": "After Bakala the ninth Guru founds a town, then travels far to the east.",
+    "people": [
+      "tegh-bahadur"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1664,
+      "end": 1671
+    },
+    "sequence": 26640,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "anandpur-founded",
+    "stops": [
+      {
+        "place": "bakala",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1664,
+          "end": 1664
+        },
+        "summary": "Makhan Shah finds him here.",
+        "event": "found-at-bakala",
+        "sources": [
+          {
+            "work": "suraj-prakash",
+            "ref": "Life of Guru Tegh Bahadur"
+          }
+        ]
+      },
+      {
+        "place": "anandpur",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1665,
+          "end": 1665
+        },
+        "summary": "He founds the village of Chak Nanki.",
+        "event": "anandpur-founded",
+        "sources": [
+          {
+            "work": "hukamnamas",
+            "ref": "Letters of Guru Tegh Bahadur"
+          }
+        ]
+      },
+      {
+        "place": "patna-sahib",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1665,
+          "end": 1666
+        },
+        "summary": "He leaves his family here, and his son is born while he is away.",
+        "event": "birth-of-gobind",
+        "sources": [
+          {
+            "work": "hukamnamas",
+            "ref": "Letters of Guru Tegh Bahadur"
+          },
+          {
+            "work": "bachittar-natak",
+            "ref": "Chapter 7"
+          }
+        ]
+      },
+      {
+        "place": "dhaka",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1666,
+          "end": 1668
+        },
+        "summary": "He visits Sikh communities in Bengal.",
+        "sources": [
+          {
+            "work": "hukamnamas",
+            "ref": "Letters of Guru Tegh Bahadur"
+          }
+        ]
+      },
+      {
+        "place": "dhubri",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1669,
+          "end": 1670
+        },
+        "summary": "He is with a Mughal army that faces the Ahoms, and helps to make peace.",
+        "sources": [
+          {
+            "work": "suraj-prakash",
+            "ref": "Life of Guru Tegh Bahadur"
+          }
+        ]
+      },
+      {
+        "place": "patna-sahib",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1670,
+          "end": 1671
+        },
+        "summary": "He meets his small son on the way home.",
+        "sources": [
+          {
+            "work": "suraj-prakash",
+            "ref": "Life of Guru Tegh Bahadur"
+          }
+        ]
+      }
+    ],
+    "note": "Only some stops are shown."
+  },
+  {
+    "id": "gobind-singh-youth",
+    "title": "Gobind from Patna to Paonta",
+    "summary": "The boy from Patna grows up in the hills.",
+    "people": [
+      "gobind-singh"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1666,
+      "end": 1699
+    },
+    "sequence": 26660,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "birth-of-gobind",
+    "stops": [
+      {
+        "place": "patna-sahib",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1666,
+          "end": 1671
+        },
+        "summary": "He is born here and plays at battles with his friends.",
+        "event": "birth-of-gobind",
+        "sources": [
+          {
+            "work": "bachittar-natak",
+            "ref": "Chapter 7"
+          }
+        ]
+      },
+      {
+        "place": "anandpur",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1672,
+          "end": 1685
+        },
+        "summary": "He becomes Guru at nine, when his father's head is brought home.",
+        "sources": [
+          {
+            "work": "bachittar-natak",
+            "ref": "Chapter 7"
+          }
+        ]
+      },
+      {
+        "place": "paonta-sahib",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1685,
+          "end": 1688
+        },
+        "summary": "He writes, hunts and fights his first battle.",
+        "event": "paonta-and-bhangani",
+        "sources": [
+          {
+            "work": "bachittar-natak",
+            "ref": "Chapter 8"
+          }
+        ]
+      },
+      {
+        "place": "anandpur",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1688,
+          "end": 1699
+        },
+        "summary": "He goes back, builds forts and founds the Khalsa.",
+        "event": "khalsa",
+        "sources": [
+          {
+            "work": "bachittar-natak",
+            "ref": "Chapter 8"
+          },
+          {
+            "work": "sri-gur-sobha",
+            "ref": "Chapter 5"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mani-singh-life",
+    "title": "Mani Singh, scribe and martyr",
+    "summary": "A companion of the last Guru keeps the faith together after him.",
+    "people": [
+      "mani-singh-scribe"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "exact",
+      "start": 1699,
+      "end": 1738
+    },
+    "sequence": 26990,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "mani-singh",
+    "stops": [
+      {
+        "place": "anandpur",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1699,
+          "end": 1704
+        },
+        "summary": "He serves the Guru as a scholar.",
+        "event": "khalsa",
+        "sources": [
+          {
+            "work": "suraj-prakash",
+            "ref": "Life of Guru Gobind Singh"
+          }
+        ]
+      },
+      {
+        "place": "delhi",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1704,
+          "end": 1705
+        },
+        "summary": "He brings the Guru's wives to safety.",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Story of Mani Singh"
+          }
+        ]
+      },
+      {
+        "place": "talwandi-sabo",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1705,
+          "end": 1706
+        },
+        "summary": "He writes out the scripture.",
+        "event": "damdama-text",
+        "sources": [
+          {
+            "work": "suraj-prakash",
+            "ref": "Life of Guru Gobind Singh"
+          }
+        ]
+      },
+      {
+        "place": "amritsar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1721,
+          "end": 1738
+        },
+        "summary": "Sent by the Guru's widow, he makes peace between two parties of Sikhs and takes charge of the temple.",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Story of Mani Singh"
+          }
+        ]
+      },
+      {
+        "place": "lahore",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1734,
+          "end": 1738
+        },
+        "summary": "He is put to death.",
+        "event": "mani-singh",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Story of Mani Singh"
+          }
+        ]
+      }
+    ],
+    "note": "Sources differ on his birth, his family and the year of his death."
+  },
+  {
+    "id": "banda-campaign",
+    "title": "Banda Singh from Nanded to Delhi",
+    "summary": "A hermit leaves the Godavari with five Sikhs, and two years later rules land from the Yamuna to the Sutlej.",
+    "people": [
+      "banda-singh"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1708,
+      "end": 1716
+    },
+    "sequence": 27080,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "banda-takes-sirhind",
+    "stops": [
+      {
+        "place": "nanded",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1708,
+          "end": 1708
+        },
+        "summary": "He meets Guru Gobind Singh in his hermitage by the river.",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Story of Banda"
+          }
+        ]
+      },
+      {
+        "place": "samana",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1709,
+          "end": 1709
+        },
+        "summary": "He sacks the town where the executioner of Guru Tegh Bahadur lived.",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Story of Banda"
+          }
+        ]
+      },
+      {
+        "place": "sirhind",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1710,
+          "end": 1710
+        },
+        "summary": "He wins at Chappar Chiri and takes the city.",
+        "event": "banda-takes-sirhind",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Story of Banda"
+          }
+        ]
+      },
+      {
+        "place": "lohgarh",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1710,
+          "end": 1710
+        },
+        "summary": "He makes this hill fort his capital.",
+        "event": "banda-takes-sirhind",
+        "sources": [
+          {
+            "work": "hukamnamas",
+            "ref": "Letter of Banda Singh, 1710"
+          }
+        ]
+      },
+      {
+        "place": "gurdas-nangal",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1715,
+          "end": 1715
+        },
+        "summary": "He is starved out after a siege of eight months.",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Story of Banda"
+          }
+        ]
+      },
+      {
+        "place": "delhi",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1716,
+          "end": 1716
+        },
+        "summary": "He is paraded in a cage and put to death.",
+        "event": "banda-executed",
+        "sources": [
+          {
+            "work": "surman-letter",
+            "ref": "Whole letter"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ahluwalia-wars",
+    "title": "Jassa Singh Ahluwalia leads the misls",
+    "summary": "The commander of all the Sikhs fights Afghans and Mughals for 35 years.",
+    "people": [
+      "ahluwalia"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "exact",
+      "start": 1748,
+      "end": 1783
+    },
+    "sequence": 27480,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "sikh-misls",
+    "stops": [
+      {
+        "place": "amritsar",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1748,
+          "end": 1748
+        },
+        "summary": "He is chosen to lead the joined army.",
+        "event": "sikh-misls",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Founding of the Dal Khalsa"
+          }
+        ]
+      },
+      {
+        "place": "lahore",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1761,
+          "end": 1761
+        },
+        "summary": "The Sikhs enter the city, and by some accounts strike a coin in his name.",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Capture of Lahore"
+          },
+          {
+            "work": "sikh-coins",
+            "ref": "Coin of 1761"
+          }
+        ]
+      },
+      {
+        "place": "kup",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1762,
+          "end": 1762
+        },
+        "summary": "He is wounded 22 times guarding the families.",
+        "event": "great-holocaust-1762",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "The Great Holocaust"
+          }
+        ]
+      },
+      {
+        "place": "sirhind",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1764,
+          "end": 1764
+        },
+        "summary": "The Sikhs win the city for good.",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Capture of Sirhind"
+          }
+        ]
+      },
+      {
+        "place": "red-fort",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1783,
+          "end": 1783
+        },
+        "summary": "He is seated on the emperor's throne for a moment, and leaves it when other chiefs object.",
+        "event": "sikhs-in-delhi",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Baghel Singh in Delhi"
+          }
+        ]
+      }
+    ],
+    "note": "Only some stops are shown."
+  },
+  {
+    "id": "deep-singh-last-ride",
+    "title": "Baba Deep Singh's last ride",
+    "summary": "An old scholar leaves his books to free the temple.",
+    "people": [
+      "deep-singh"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "exact",
+      "start": 1757,
+      "end": 1757
+    },
+    "sequence": 27570,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "baba-deep-singh",
+    "stops": [
+      {
+        "place": "talwandi-sabo",
+        "certainty": "known",
+        "summary": "He is copying the scripture at Damdama when the news comes.",
+        "event": "baba-deep-singh",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Stories of the martyrs"
+          }
+        ]
+      },
+      {
+        "place": "tarn-taran",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He draws a line on the ground and asks those who are ready to die to step over it.",
+        "event": "baba-deep-singh",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Stories of the martyrs"
+          }
+        ]
+      },
+      {
+        "place": "amritsar",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He dies at the edge of the pool.",
+        "event": "baba-deep-singh",
+        "sources": [
+          {
+            "work": "panth-prakash",
+            "ref": "Stories of the martyrs"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ranjit-singh-reign",
+    "title": "Ranjit Singh takes Lahore",
+    "summary": "A one-eyed boy from a small misl wins the whole Punjab.",
+    "people": [
+      "ranjit-singh"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1780,
+      "end": 1839
+    },
+    "sequence": 27800,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "sikh-empire",
+    "stops": [
+      {
+        "place": "gujranwala",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1780,
+          "end": 1799
+        },
+        "summary": "He is born here, and smallpox takes his left eye.",
+        "sources": [
+          {
+            "work": "umdat-ut-tawarikh",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "lahore",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1799,
+          "end": 1801
+        },
+        "summary": "He takes the city at 18 and is crowned at 20.",
+        "event": "sikh-empire",
+        "sources": [
+          {
+            "work": "umdat-ut-tawarikh",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "amritsar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1802,
+          "end": 1830
+        },
+        "summary": "He wins the holy city and covers its temple in gold.",
+        "event": "temple-turns-gold",
+        "sources": [
+          {
+            "work": "umdat-ut-tawarikh",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "peshawar",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1834,
+          "end": 1834
+        },
+        "summary": "His armies hold the gate to Afghanistan.",
+        "sources": [
+          {
+            "work": "umdat-ut-tawarikh",
+            "ref": "Whole work"
+          }
+        ]
+      },
+      {
+        "place": "lahore",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1839,
+          "end": 1839
+        },
+        "summary": "He dies here. Four of his queens and seven servant women burn with him, against the Gurus' teaching.",
+        "sources": [
+          {
+            "work": "umdat-ut-tawarikh",
+            "ref": "Whole work"
+          }
+        ]
+      }
+    ],
+    "note": "He campaigned as far as Peshawar and Kashmir. Only some stops are shown."
+  },
+  {
+    "id": "duleep-singh-exile",
+    "title": "Duleep Singh goes into exile",
+    "summary": "The last Maharaja is taken from Lahore to an English country house.",
+    "people": [
+      "duleep-singh"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1849,
+      "end": 1893
+    },
+    "sequence": 28490,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "duleep-singh-converts",
+    "stops": [
+      {
+        "place": "lahore",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1849,
+          "end": 1849
+        },
+        "summary": "At ten he signs away his kingdom.",
+        "event": "punjab-annexed",
+        "sources": [
+          {
+            "work": "login-memoir",
+            "ref": "Whole book"
+          }
+        ]
+      },
+      {
+        "place": "fatehgarh",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1850,
+          "end": 1854
+        },
+        "summary": "He grows up among English guardians and is baptised.",
+        "event": "duleep-singh-converts",
+        "sources": [
+          {
+            "work": "login-memoir",
+            "ref": "Whole book"
+          }
+        ]
+      },
+      {
+        "place": "london",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1854,
+          "end": 1854
+        },
+        "summary": "Queen Victoria is charmed by him.",
+        "sources": [
+          {
+            "work": "login-memoir",
+            "ref": "Whole book"
+          }
+        ]
+      },
+      {
+        "place": "elveden",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1863,
+          "end": 1886
+        },
+        "summary": "He lives as an English squire and shoots pheasants.",
+        "sources": [
+          {
+            "work": "login-memoir",
+            "ref": "Whole book"
+          }
+        ]
+      },
+      {
+        "place": "aden",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1886,
+          "end": 1886
+        },
+        "summary": "Stopped on his way to India, he becomes a Sikh again.",
+        "event": "duleep-singh-converts",
+        "sources": [
+          {
+            "work": "british-punjab-records",
+            "ref": "Papers on Duleep Singh"
+          }
+        ]
+      },
+      {
+        "place": "paris",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1886,
+          "end": 1893
+        },
+        "summary": "After plots with Russia come to nothing, he dies in a hotel here.",
+        "sources": [
+          {
+            "work": "british-punjab-records",
+            "ref": "Papers on Duleep Singh"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ram-singh-exile",
+    "title": "Ram Singh is taken to Burma",
+    "summary": "The leader of the Namdharis is sent as far away as the British can send him.",
+    "people": [
+      "ram-singh-kuka"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1857,
+      "end": 1885
+    },
+    "sequence": 28570,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "namdharis-executed",
+    "stops": [
+      {
+        "place": "bhaini-sahib",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1857,
+          "end": 1872
+        },
+        "summary": "He raises a white flag and starts his movement.",
+        "event": "namdharis-executed",
+        "sources": [
+          {
+            "work": "british-punjab-records",
+            "ref": "Papers on the Kuka outbreak, 1872"
+          }
+        ]
+      },
+      {
+        "place": "prayagraj",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1872,
+          "end": 1872
+        },
+        "summary": "He is held at Allahabad without trial.",
+        "sources": [
+          {
+            "work": "british-punjab-records",
+            "ref": "Papers on the Kuka outbreak, 1872"
+          }
+        ]
+      },
+      {
+        "place": "yangon",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1872,
+          "end": 1880
+        },
+        "summary": "He sends letters home in secret.",
+        "sources": [
+          {
+            "work": "british-punjab-records",
+            "ref": "Papers on the Kuka outbreak, 1872"
+          }
+        ]
+      },
+      {
+        "place": "mergui",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1880,
+          "end": 1885
+        },
+        "summary": "He is moved further south. British records say that he died here.",
+        "sources": [
+          {
+            "work": "british-punjab-records",
+            "ref": "Papers on the Kuka outbreak, 1872"
+          }
+        ]
+      }
+    ],
+    "note": "Many Namdharis do not accept that he died."
+  },
+  {
+    "id": "komagata-maru-voyage",
+    "title": "The voyage of the Komagata Maru",
+    "summary": "Six months at sea, to Canada and back.",
+    "people": [
+      "gurdit-singh"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1914,
+      "end": 1914
+    },
+    "sequence": 29140,
+    "traditions": [
+      "sikhism"
+    ],
+    "event": "komagata-maru",
+    "stops": [
+      {
+        "place": "hong-kong",
+        "certainty": "known",
+        "summary": "The ship sails in April with the first passengers.",
+        "event": "komagata-maru",
+        "sources": [
+          {
+            "work": "komagata-inquiry",
+            "ref": "Canadian and Indian reports"
+          }
+        ]
+      },
+      {
+        "place": "yokohama",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "The last passengers come on board.",
+        "event": "komagata-maru",
+        "sources": [
+          {
+            "work": "komagata-inquiry",
+            "ref": "Canadian and Indian reports"
+          }
+        ]
+      },
+      {
+        "place": "vancouver",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They are kept on the ship in the harbour from 23 May to 23 July, short of food and water.",
+        "event": "komagata-maru",
+        "sources": [
+          {
+            "work": "komagata-inquiry",
+            "ref": "Canadian and Indian reports"
+          }
+        ]
+      },
+      {
+        "place": "budge-budge",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "Police fire on them. Gurdit Singh escapes, and hides for over seven years.",
+        "event": "komagata-maru",
+        "sources": [
+          {
+            "work": "komagata-inquiry",
+            "ref": "Canadian and Indian reports"
+          }
+        ]
+      }
+    ]
+  }
+]

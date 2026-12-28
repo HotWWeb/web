@@ -14,7 +14,8 @@
     },
     "sequence": 10,
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "event": "mahavira",
     "stops": [
@@ -142,7 +143,8 @@
     },
     "sequence": 30,
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "event": "chandragupta-dies-a-jain",
     "stops": [
@@ -459,7 +461,8 @@
     },
     "sequence": 25000,
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "event": "guru-nanak",
     "stops": [
@@ -564,7 +567,8 @@
     },
     "sequence": 25200,
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "event": "guru-nanak",
     "stops": [
@@ -672,7 +676,8 @@
     },
     "sequence": 26750,
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "event": "guru-tegh-bahadur",
     "stops": [
@@ -738,7 +743,8 @@
     },
     "sequence": 26990,
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "event": "khalsa",
     "stops": [
@@ -1051,7 +1057,8 @@
     "sequence": 29300,
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "event": "salt-march",
     "stops": [

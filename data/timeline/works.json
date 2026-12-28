@@ -6183,5 +6183,360 @@
     "id": "nova-roma",
     "name": "Nova Roma",
     "kind": "modern record"
+  },
+  {
+    "id": "acharanga-sutra",
+    "name": "Acharanga Sutra",
+    "kind": "scripture"
+  },
+  {
+    "id": "sutrakritanga",
+    "name": "Sutrakritanga Sutra",
+    "kind": "scripture"
+  },
+  {
+    "id": "uttaradhyayana",
+    "name": "Uttaradhyayana Sutra",
+    "kind": "scripture"
+  },
+  {
+    "id": "jnatadharmakatha",
+    "name": "Jnatadharmakatha Sutra",
+    "kind": "scripture"
+  },
+  {
+    "id": "avashyaka-niryukti",
+    "name": "Avashyaka Niryukti and its commentaries",
+    "kind": "later religious text"
+  },
+  {
+    "id": "adipurana",
+    "name": "Jinasena and Gunabhadra, Mahapurana (Adipurana and Uttarapurana)",
+    "kind": "later religious text"
+  },
+  {
+    "id": "trishashti",
+    "name": "Hemachandra, Lives of the Sixty-Three Great Persons",
+    "kind": "later religious text"
+  },
+  {
+    "id": "paumachariya",
+    "name": "Vimalasuri, Paumachariya",
+    "kind": "later religious text"
+  },
+  {
+    "id": "kalaka-story",
+    "name": "Story of the monk Kalaka (Kalakacharya-katha)",
+    "kind": "later religious text"
+  },
+  {
+    "id": "shatkhandagama-text",
+    "name": "Shatkhandagama, with Virasena's Dhavala commentary",
+    "kind": "scripture"
+  },
+  {
+    "id": "kundakunda-works",
+    "name": "Kundakunda, Samayasara and other works",
+    "kind": "scripture"
+  },
+  {
+    "id": "tattvartha",
+    "name": "Umasvati, Tattvartha Sutra",
+    "kind": "treatise"
+  },
+  {
+    "id": "siddhasena-works",
+    "name": "Siddhasena Divakara, Sanmatitarka",
+    "kind": "treatise"
+  },
+  {
+    "id": "mangulam-inscriptions",
+    "name": "Tamil-Brahmi inscriptions of Mangulam",
+    "kind": "inscription"
+  },
+  {
+    "id": "silappatikaram",
+    "name": "Ilango Adigal, Silappatikaram",
+    "kind": "literature"
+  },
+  {
+    "id": "ganga-inscriptions",
+    "name": "Inscriptions of the Western Ganga kings",
+    "kind": "inscription"
+  },
+  {
+    "id": "bhaktamara",
+    "name": "Manatunga, Bhaktamara Stotra",
+    "kind": "later religious text"
+  },
+  {
+    "id": "haribhadra-works",
+    "name": "Haribhadra, Yogadrishtisamuccaya and Shaddarshanasamuccaya",
+    "kind": "treatise"
+  },
+  {
+    "id": "osian-inscription",
+    "name": "Inscription of the Mahavira temple, Osian (956)",
+    "kind": "inscription"
+  },
+  {
+    "id": "ganita-sara",
+    "name": "Mahaviracharya, Ganitasarasangraha",
+    "kind": "treatise"
+  },
+  {
+    "id": "pampa-works",
+    "name": "Pampa, Adipurana",
+    "kind": "literature"
+  },
+  {
+    "id": "gaccha-chronicles",
+    "name": "Chronicles of the Jain monastic orders (Pattavalis and Gurvavalis)",
+    "kind": "chronicle"
+  },
+  {
+    "id": "shatrunjaya-records",
+    "name": "Inscriptions and restoration accounts of Shatrunjaya",
+    "kind": "inscription"
+  },
+  {
+    "id": "vividha-tirtha-kalpa",
+    "name": "Jinaprabha, Guide to Various Pilgrimage Places (Vividhatirthakalpa)",
+    "kind": "later religious text"
+  },
+  {
+    "id": "karkala-inscription",
+    "name": "Inscription of the Bahubali statue, Karkala (1432)",
+    "kind": "inscription"
+  },
+  {
+    "id": "ranakpur-inscription",
+    "name": "Inscription of the Ranakpur temple (1439)",
+    "kind": "inscription"
+  },
+  {
+    "id": "gwalior-inscriptions",
+    "name": "Inscriptions of the Jain colossi, Gwalior",
+    "kind": "inscription"
+  },
+  {
+    "id": "lonka-records",
+    "name": "Writings on Lonka Shah by followers and opponents",
+    "kind": "later religious text"
+  },
+  {
+    "id": "taran-works",
+    "name": "Taran Svami, Collected works",
+    "kind": "later religious text"
+  },
+  {
+    "id": "hiravijaya-lives",
+    "name": "Lives of Hiravijaya (Jagadgurukavya and Hirasaubhagya)",
+    "kind": "biography"
+  },
+  {
+    "id": "ardhakathanaka",
+    "name": "Banarasidas, Half a Tale (Ardhakathanaka)",
+    "kind": "autobiography"
+  },
+  {
+    "id": "mughal-farmans-jain",
+    "name": "Mughal imperial orders to the Jains of Gujarat",
+    "kind": "document"
+  },
+  {
+    "id": "yashovijaya-works",
+    "name": "Yashovijaya, Jnanasara and other works",
+    "kind": "treatise"
+  },
+  {
+    "id": "bhikshu-works",
+    "name": "Writings of Acharya Bhikshu and his followers",
+    "kind": "later religious text"
+  },
+  {
+    "id": "jaina-sutras-jacobi",
+    "name": "Hermann Jacobi, Jaina Sutras (Sacred Books of the East, 1884 and 1895)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "smith-mathura",
+    "name": "Vincent Smith, The Jain Stupa and Other Antiquities of Mathura (1901)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "atmasiddhi",
+    "name": "Shrimad Rajchandra, Atmasiddhi and letters",
+    "kind": "later religious text"
+  },
+  {
+    "id": "gandhi-autobiography",
+    "name": "Mohandas Gandhi, An Autobiography",
+    "kind": "autobiography"
+  },
+  {
+    "id": "dundas-jains",
+    "name": "Paul Dundas, The Jains (2nd edition, 2002)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "anuvrat-code",
+    "name": "Code of the Anuvrat movement",
+    "kind": "document"
+  },
+  {
+    "id": "saman-suttam-text",
+    "name": "Saman Suttam (1974)",
+    "kind": "later religious text"
+  },
+  {
+    "id": "jaina-org",
+    "name": "Federation of Jain Associations in North America (JAINA)",
+    "kind": "organisation"
+  },
+  {
+    "id": "veerayatan-org",
+    "name": "Veerayatan",
+    "kind": "organisation"
+  },
+  {
+    "id": "gazette-of-india",
+    "name": "Government of India notifications",
+    "kind": "law"
+  },
+  {
+    "id": "rajasthan-high-court",
+    "name": "Judgments of the Rajasthan High Court",
+    "kind": "law"
+  },
+  {
+    "id": "dabistan",
+    "name": "Dabistan-i Mazahib (School of Religions)",
+    "kind": "chronicle"
+  },
+  {
+    "id": "gurbilas",
+    "name": "Lives of the sixth and tenth Gurus (Gurbilas)",
+    "kind": "later religious text"
+  },
+  {
+    "id": "mahima-prakash",
+    "name": "Sarup Das Bhalla, Mahima Prakash",
+    "kind": "later religious text"
+  },
+  {
+    "id": "suraj-prakash",
+    "name": "Santokh Singh, Suraj Prakash",
+    "kind": "later religious text"
+  },
+  {
+    "id": "zafarnama-letter",
+    "name": "Guru Gobind Singh, Zafarnama",
+    "kind": "letter"
+  },
+  {
+    "id": "hukamnamas",
+    "name": "Letters of the Gurus and of Banda Singh to their followers (Hukamnamas)",
+    "kind": "letter"
+  },
+  {
+    "id": "surman-letter",
+    "name": "Letter of the East India Company's envoys from Delhi, March 1716",
+    "kind": "letter"
+  },
+  {
+    "id": "panth-prakash",
+    "name": "Rattan Singh Bhangu, Panth Prakash",
+    "kind": "chronicle"
+  },
+  {
+    "id": "sikh-coins",
+    "name": "Coins of the Sikh misls and of Ranjit Singh",
+    "kind": "inscription"
+  },
+  {
+    "id": "nirankari-records",
+    "name": "Code of the Nirankaris (Hukamnama of Baba Dayal)",
+    "kind": "later religious text"
+  },
+  {
+    "id": "british-punjab-records",
+    "name": "Records of the British government of the Punjab",
+    "kind": "document"
+  },
+  {
+    "id": "login-memoir",
+    "name": "Lena Login, Sir John Login and Duleep Singh (1890)",
+    "kind": "biography"
+  },
+  {
+    "id": "singh-sabha-records",
+    "name": "Records of the Singh Sabhas and the Chief Khalsa Diwan",
+    "kind": "document"
+  },
+  {
+    "id": "nabha-book",
+    "name": "Kahn Singh Nabha, Ham Hindu Nahin (We Are Not Hindus)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "macauliffe",
+    "name": "Max Arthur Macauliffe, The Sikh Religion (1909)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "komagata-inquiry",
+    "name": "Reports on the Komagata Maru (1914)",
+    "kind": "document"
+  },
+  {
+    "id": "rehat-maryada-text",
+    "name": "Sikh Rehat Maryada",
+    "kind": "law"
+  },
+  {
+    "id": "anandpur-resolution",
+    "name": "Anandpur Sahib Resolution (1973)",
+    "kind": "document"
+  },
+  {
+    "id": "punjab-white-paper",
+    "name": "Government of India, White Paper on the Punjab Agitation (1984)",
+    "kind": "document"
+  },
+  {
+    "id": "nanavati-report",
+    "name": "Nanavati Commission, Report on the 1984 anti-Sikh riots (2005)",
+    "kind": "document"
+  },
+  {
+    "id": "air-india-inquiry",
+    "name": "Commission of Inquiry into the Bombing of Air India Flight 182, Canada (2010)",
+    "kind": "document"
+  },
+  {
+    "id": "house-of-lords",
+    "name": "Judgments of the House of Lords, United Kingdom",
+    "kind": "law"
+  },
+  {
+    "id": "nanakshahi",
+    "name": "Nanakshahi calendar",
+    "kind": "document"
+  },
+  {
+    "id": "canada-press",
+    "name": "Canadian press and court reports",
+    "kind": "newspaper"
+  },
+  {
+    "id": "us-justice",
+    "name": "United States Department of Justice",
+    "kind": "document"
+  },
+  {
+    "id": "pakistan-india-agreement",
+    "name": "Kartarpur Corridor agreement (2019)",
+    "kind": "document"
   }
 ]

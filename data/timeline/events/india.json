@@ -18,7 +18,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -252,7 +253,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -360,7 +362,9 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism",
+      "buddhism"
     ],
     "sources": [
       {
@@ -391,7 +395,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -456,7 +461,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -631,7 +637,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -730,7 +737,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -822,7 +830,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -990,7 +999,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1177,7 +1187,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1237,7 +1248,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1335,7 +1347,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1521,7 +1534,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1552,7 +1566,8 @@
     ],
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {
@@ -1586,7 +1601,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1681,7 +1697,8 @@
     ],
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {
@@ -1711,7 +1728,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1806,7 +1824,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -1872,7 +1891,8 @@
     ],
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {
@@ -1902,7 +1922,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -2001,7 +2022,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "sources": [
       {
@@ -2166,7 +2188,8 @@
     ],
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {
@@ -2265,7 +2288,8 @@
     ],
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "sikhism"
     ],
     "sources": [
       {
@@ -2330,7 +2354,9 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism",
+      "hinduism"
     ],
     "sources": [
       {
@@ -2554,7 +2580,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -2619,7 +2646,9 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism",
+      "islam"
     ],
     "sources": [
       {
@@ -2749,7 +2778,9 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism",
+      "hinduism"
     ],
     "sources": [
       {
@@ -2815,7 +2846,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -2875,7 +2907,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -3000,7 +3033,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -3256,7 +3290,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -3290,7 +3325,8 @@
       }
     ],
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "sources": [
       {
@@ -3361,7 +3397,8 @@
     "route": true,
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "sources": [
       {
