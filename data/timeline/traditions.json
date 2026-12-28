@@ -73,5 +73,25 @@
     "id": "japan",
     "name": "Japan: ages and beliefs",
     "beginning": "izanagi-and-izanami"
+  },
+  {
+    "id": "north-america",
+    "name": "North America: peoples and beliefs",
+    "beginning": "many-beginnings-of-turtle-island"
+  },
+  {
+    "id": "aztec",
+    "name": "Aztec religion and its forerunners",
+    "beginning": "aztec-first-gods"
+  },
+  {
+    "id": "maya",
+    "name": "Maya religion",
+    "beginning": "maya-gods-make-the-earth"
+  },
+  {
+    "id": "andes",
+    "name": "Andean religion and the Inca",
+    "beginning": "viracocha-makes-the-world"
   }
 ]

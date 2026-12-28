@@ -6183,5 +6183,685 @@
     "id": "nova-roma",
     "name": "Nova Roma",
     "kind": "modern record"
+  },
+  {
+    "id": "haudenosaunee-tradition",
+    "name": "Haudenosaunee creation story, as told by David Cusick (1827) and John Arthur Gibson (1899)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "great-law-text",
+    "name": "The Great Law of Peace, as told by John Arthur Gibson (1912)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "dine-bahane",
+    "name": "Paul Zolbrod, Diné Bahane’: The Navajo Creation Story",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "swanton-haida",
+    "name": "John Swanton, Haida Texts and Myths and Tlingit Myths and Texts",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "schoolcraft-ojibwe",
+    "name": "William Warren, History of the Ojibway People",
+    "kind": "history"
+  },
+  {
+    "id": "mooney-cherokee",
+    "name": "James Mooney, Myths of the Cherokee (1900)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "rasmussen-inuit",
+    "name": "Knud Rasmussen, Intellectual Culture of the Iglulik Eskimos (1929)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "black-elk-pipe",
+    "name": "Black Elk and Joseph Epes Brown, The Sacred Pipe (1953)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "black-elk-speaks-text",
+    "name": "Black Elk and John Neihardt, Black Elk Speaks (1932)",
+    "kind": "autobiography"
+  },
+  {
+    "id": "pane-account",
+    "name": "Ramón Pané, Account of the Antiquities of the Indians (about 1498)",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "las-casas-short",
+    "name": "Bartolomé de las Casas, A Short Account of the Destruction of the Indies",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "rasmussen-anzick",
+    "name": "Morten Rasmussen and others, The genome of a Clovis burial site in Montana (Nature, 2014)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "milner-moundbuilders",
+    "name": "George Milner, The Moundbuilders",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "pauketat-cahokia",
+    "name": "Timothy Pauketat, Cahokia",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "lekson-chaco",
+    "name": "Stephen Lekson and others, The Archaeology of Chaco Canyon",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "adams-katsina",
+    "name": "E. Charles Adams, The Origin and Development of the Pueblo Katsina Cult",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "rouse-tainos",
+    "name": "Irving Rouse, The Tainos",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "winslow-relation",
+    "name": "Edward Winslow, Good News from New England (1624)",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "jesuit-relations",
+    "name": "Jesuit Relations",
+    "kind": "letters"
+  },
+  {
+    "id": "eliot-bible",
+    "name": "John Eliot, Massachusett Bible (1663)",
+    "kind": "translation"
+  },
+  {
+    "id": "chauchetiere",
+    "name": "Claude Chauchetière, Life of Catherine Tekakwitha",
+    "kind": "biography"
+  },
+  {
+    "id": "hackett-revolt",
+    "name": "Charles Hackett, Revolt of the Pueblo Indians: Spanish documents",
+    "kind": "state record"
+  },
+  {
+    "id": "du-pratz",
+    "name": "Antoine-Simon Le Page du Pratz, History of Louisiana",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "dowd-spirited",
+    "name": "Gregory Dowd, A Spirited Resistance",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "wallace-seneca",
+    "name": "Anthony Wallace, The Death and Rebirth of the Seneca",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "code-of-handsome-lake",
+    "name": "Arthur Parker, The Code of Handsome Lake (1913)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "mooney-ghost-dance",
+    "name": "James Mooney, The Ghost-Dance Religion (1896)",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "utley-sitting-bull",
+    "name": "Robert Utley, The Lance and the Shield: Sitting Bull",
+    "kind": "biography"
+  },
+  {
+    "id": "perdue-green",
+    "name": "Theda Perdue and Michael Green, The Cherokee Nation and the Trail of Tears",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "indian-offenses",
+    "name": "Rules for Indian Courts (Code of Indian Offenses, 1883)",
+    "kind": "law"
+  },
+  {
+    "id": "canada-indian-act",
+    "name": "Indian Act of Canada and its amendments",
+    "kind": "law"
+  },
+  {
+    "id": "trc-canada",
+    "name": "Truth and Reconciliation Commission of Canada, Final Report (2015)",
+    "kind": "report"
+  },
+  {
+    "id": "us-boarding-report",
+    "name": "US Department of the Interior, Federal Indian Boarding School reports (2022 and 2024)",
+    "kind": "report"
+  },
+  {
+    "id": "barnett-shaker",
+    "name": "Homer Barnett, Indian Shakers",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "stewart-peyote",
+    "name": "Omer Stewart, Peyote Religion: A History",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "cole-chaikin",
+    "name": "Douglas Cole and Ira Chaikin, An Iron Hand upon the People",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "us-laws",
+    "name": "Laws of the United States",
+    "kind": "law"
+  },
+  {
+    "id": "us-supreme-court",
+    "name": "Decisions of the United States Supreme Court",
+    "kind": "court judgment"
+  },
+  {
+    "id": "mcnally-defend",
+    "name": "Michael McNally, Defend the Sacred",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "press-north-america",
+    "name": "Press reports from North America",
+    "kind": "newspaper"
+  },
+  {
+    "id": "historia-mexicanos",
+    "name": "History of the Mexicans as Told by Their Paintings (1530s)",
+    "kind": "Nahuatl text"
+  },
+  {
+    "id": "legend-of-the-suns",
+    "name": "Legend of the Suns (1558)",
+    "kind": "Nahuatl text"
+  },
+  {
+    "id": "histoyre-du-mechique",
+    "name": "Histoyre du Mechique (16th century)",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "florentine-codex-text",
+    "name": "Bernardino de Sahagún and Nahua authors, Florentine Codex",
+    "kind": "Nahuatl text"
+  },
+  {
+    "id": "annals-of-cuauhtitlan",
+    "name": "Annals of Cuauhtitlan",
+    "kind": "Nahuatl text"
+  },
+  {
+    "id": "codex-boturini",
+    "name": "Codex Boturini, the pilgrimage strip",
+    "kind": "manuscript"
+  },
+  {
+    "id": "codex-mendoza",
+    "name": "Codex Mendoza (about 1541)",
+    "kind": "manuscript"
+  },
+  {
+    "id": "codex-zouche-nuttall",
+    "name": "Codex Zouche-Nuttall and other Mixtec books",
+    "kind": "manuscript"
+  },
+  {
+    "id": "codex-borgia-text",
+    "name": "Codex Borgia",
+    "kind": "manuscript"
+  },
+  {
+    "id": "codex-telleriano",
+    "name": "Codex Telleriano-Remensis",
+    "kind": "manuscript"
+  },
+  {
+    "id": "duran-history",
+    "name": "Diego Durán, History of the Indies of New Spain",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "duran-gods",
+    "name": "Diego Durán, Book of the Gods and Rites",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "chimalpahin-annals",
+    "name": "Chimalpahin, Annals and Eight Relations",
+    "kind": "Nahuatl text"
+  },
+  {
+    "id": "ixtlilxochitl",
+    "name": "Fernando de Alva Ixtlilxochitl, Historical works",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "cortes-letters",
+    "name": "Hernán Cortés, Letters to Charles V",
+    "kind": "letters"
+  },
+  {
+    "id": "motolinia-history",
+    "name": "Toribio de Motolinía, History of the Indians of New Spain",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "coloquios-1564",
+    "name": "Bernardino de Sahagún, Dialogues of the Twelve (1564)",
+    "kind": "Nahuatl text"
+  },
+  {
+    "id": "don-carlos-trial",
+    "name": "Inquisition trial of Don Carlos of Texcoco (1539)",
+    "kind": "court record"
+  },
+  {
+    "id": "ruiz-de-alarcon",
+    "name": "Hernando Ruiz de Alarcón, Treatise on Heathen Superstitions (1629)",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "inquisition-peyote",
+    "name": "Edict of the Mexican Inquisition against peyote (1620)",
+    "kind": "legal record"
+  },
+  {
+    "id": "leon-y-gama",
+    "name": "Antonio de León y Gama, Description of the Two Stones (1792)",
+    "kind": "treatise"
+  },
+  {
+    "id": "coe-koontz",
+    "name": "Michael Coe and Rex Koontz, Mexico: From the Olmecs to the Aztecs",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "pool-olmec",
+    "name": "Christopher Pool, Olmec Archaeology and Early Mesoamerica",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "cowgill-teotihuacan",
+    "name": "George Cowgill, Ancient Teotihuacan",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "marcus-flannery",
+    "name": "Joyce Marcus and Kent Flannery, Zapotec Civilization",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "smith-aztecs",
+    "name": "Michael Smith, The Aztecs",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "piperno-2009",
+    "name": "Dolores Piperno and others, Early maize in the Balsas valley (PNAS, 2009)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "lopez-lujan",
+    "name": "Leonardo López Luján, The Offerings of the Templo Mayor of Tenochtitlan",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "wasson-1957",
+    "name": "Gordon Wasson, Seeking the Magic Mushroom (Life, 1957)",
+    "kind": "modern publication"
+  },
+  {
+    "id": "unesco-whl",
+    "name": "UNESCO World Heritage List",
+    "kind": "modern record"
+  },
+  {
+    "id": "popol-vuh",
+    "name": "Popol Vuh, the K’iche’ book of beginnings",
+    "kind": "Maya text"
+  },
+  {
+    "id": "title-of-totonicapan",
+    "name": "Title of Totonicapan (1554)",
+    "kind": "Maya text"
+  },
+  {
+    "id": "annals-of-the-kaqchikels",
+    "name": "Annals of the Kaqchikels",
+    "kind": "Maya text"
+  },
+  {
+    "id": "chilam-balam",
+    "name": "Books of Chilam Balam",
+    "kind": "Maya text"
+  },
+  {
+    "id": "dresden-codex-text",
+    "name": "Dresden Codex",
+    "kind": "Maya text"
+  },
+  {
+    "id": "maya-codex-text",
+    "name": "Maya Codex of Mexico (Grolier Codex)",
+    "kind": "Maya text"
+  },
+  {
+    "id": "maya-inscriptions",
+    "name": "Maya inscriptions and monuments",
+    "kind": "inscription"
+  },
+  {
+    "id": "san-bartolo-paintings",
+    "name": "Wall paintings of San Bartolo",
+    "kind": "archaeology"
+  },
+  {
+    "id": "bonampak-paintings",
+    "name": "Wall paintings of Bonampak",
+    "kind": "archaeology"
+  },
+  {
+    "id": "rabinal-achi-text",
+    "name": "Rabinal Achi",
+    "kind": "Maya text"
+  },
+  {
+    "id": "landa-relacion-text",
+    "name": "Diego de Landa, Account of the Things of Yucatan",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "bernal-diaz",
+    "name": "Bernal Díaz del Castillo, The True History of the Conquest of New Spain",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "alvarado-letters",
+    "name": "Pedro de Alvarado, Letters to Hernán Cortés (1524)",
+    "kind": "letters"
+  },
+  {
+    "id": "ferdinand-columbus",
+    "name": "Ferdinand Columbus, The Life of the Admiral",
+    "kind": "biography"
+  },
+  {
+    "id": "ximenez-history",
+    "name": "Francisco Ximénez, History of the Province of San Vicente de Chiapa and Guatemala",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "villagutierre",
+    "name": "Juan de Villagutierre, History of the Conquest of the Itza (1701)",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "coe-maya",
+    "name": "Michael Coe and Stephen Houston, The Maya",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "martin-grube",
+    "name": "Simon Martin and Nikolai Grube, Chronicle of the Maya Kings and Queens",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "sharer-traxler",
+    "name": "Robert Sharer and Loa Traxler, The Ancient Maya",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "inomata-2020",
+    "name": "Takeshi Inomata and others, Monumental architecture at Aguada Fénix (Nature, 2020)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "stuart-2022",
+    "name": "David Stuart and others, An early Maya calendar record from San Bartolo (Science Advances, 2022)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "clendinnen-ambivalent",
+    "name": "Inga Clendinnen, Ambivalent Conquests: Maya and Spaniard in Yucatan",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "reed-caste-war",
+    "name": "Nelson Reed, The Caste War of Yucatan",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "stephens-travels",
+    "name": "John Lloyd Stephens, Incidents of Travel in Central America, Chiapas and Yucatan (1841)",
+    "kind": "travel account"
+  },
+  {
+    "id": "coe-breaking",
+    "name": "Michael Coe, Breaking the Maya Code",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "tedlock-time",
+    "name": "Barbara Tedlock, Time and the Highland Maya",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "ceh-memory-of-silence",
+    "name": "Guatemala: Memory of Silence, report of the truth commission (1999)",
+    "kind": "report"
+  },
+  {
+    "id": "guatemala-accords",
+    "name": "Agreement on the Identity and Rights of Indigenous Peoples (Guatemala, 1995)",
+    "kind": "modern document"
+  },
+  {
+    "id": "unesco-ich",
+    "name": "UNESCO, Lists of Intangible Cultural Heritage",
+    "kind": "modern record"
+  },
+  {
+    "id": "press-americas",
+    "name": "Press reports from the Americas",
+    "kind": "newspaper"
+  },
+  {
+    "id": "cieza-de-leon",
+    "name": "Pedro Cieza de León, Chronicle of Peru",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "betanzos",
+    "name": "Juan de Betanzos, Narrative of the Incas",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "molina-cusco",
+    "name": "Cristóbal de Molina, Account of the Fables and Rites of the Incas",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "sarmiento",
+    "name": "Pedro Sarmiento de Gamboa, History of the Incas (1572)",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "polo-ondegardo",
+    "name": "Juan Polo de Ondegardo, Reports on Inca religion",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "huarochiri-text",
+    "name": "Huarochirí Manuscript",
+    "kind": "Quechua text"
+  },
+  {
+    "id": "garcilaso",
+    "name": "Garcilaso de la Vega, Royal Commentaries of the Incas (1609)",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "guaman-poma-text",
+    "name": "Felipe Guaman Poma de Ayala, First New Chronicle and Good Government",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "calancha",
+    "name": "Antonio de la Calancha, Moral Chronicle of the Order of St Augustine in Peru",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "cobo",
+    "name": "Bernabé Cobo, History of the New World (1653)",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "xerez",
+    "name": "Francisco de Xerez, True Account of the Conquest of Peru (1534)",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "estete",
+    "name": "Miguel de Estete, The Journey to Pachacamac",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "titu-cusi",
+    "name": "Titu Cusi Yupanqui, Account of the Conquest of Peru (1570)",
+    "kind": "Inca account"
+  },
+  {
+    "id": "albornoz",
+    "name": "Cristóbal de Albornoz, Instruction on finding the huacas of Peru",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "arriaga",
+    "name": "Pablo José de Arriaga, The Extirpation of Idolatry in Peru (1621)",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "lima-council",
+    "name": "Third Council of Lima (1582–1583)",
+    "kind": "Church document"
+  },
+  {
+    "id": "ramos-gavilan",
+    "name": "Alonso Ramos Gavilán, History of the Sanctuary of Our Lady of Copacabana (1621)",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "cabello-balboa",
+    "name": "Miguel Cabello Balboa, Miscelánea Antártica",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "rodriguez-freyle",
+    "name": "Juan Rodríguez Freyle, El Carnero",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "moseley",
+    "name": "Michael Moseley, The Incas and Their Ancestors",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "shady-2001",
+    "name": "Ruth Shady and others, Dating Caral (Science, 2001)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "burger-chavin",
+    "name": "Richard Burger, Chavín and the Origins of Andean Civilization",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "arriaza-chinchorro",
+    "name": "Bernardo Arriaza, Beyond Death: The Chinchorro Mummies of Ancient Chile",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "izumi-kotosh",
+    "name": "Seiichi Izumi and others, Excavations at Kotosh, Peru",
+    "kind": "archaeology"
+  },
+  {
+    "id": "aveni-nazca",
+    "name": "Anthony Aveni, Nasca: Eighth Wonder of the World?",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "sakai-2024",
+    "name": "Masato Sakai and others, New Nazca geoglyphs found with AI (PNAS, 2024)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "alva-donnan",
+    "name": "Walter Alva and Christopher Donnan, Royal Tombs of Sipán",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "janusek",
+    "name": "John Janusek, Ancient Tiwanaku",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "prieto-2019",
+    "name": "Gabriel Prieto and others, A mass sacrifice of children and camelids (PLOS ONE, 2019)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "reinhard-ceruti",
+    "name": "Johan Reinhard and María Constanza Ceruti, Inca Rituals and Sacred Mountains",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "burger-2021",
+    "name": "Richard Burger and others, New dates for Machu Picchu (Antiquity, 2021)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "maccormack",
+    "name": "Sabine MacCormack, Religion in the Andes",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "bauer-ceque",
+    "name": "Brian Bauer, The Sacred Landscape of the Inca: The Cusco Ceque System",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "walker-tupac-amaru",
+    "name": "Charles Walker, The Tupac Amaru Rebellion",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "bingham",
+    "name": "Hiram Bingham, Inca Land",
+    "kind": "travel account"
+  },
+  {
+    "id": "andean-constitutions",
+    "name": "Constitutions of Ecuador (2008) and Bolivia (2009)",
+    "kind": "law"
   }
 ]

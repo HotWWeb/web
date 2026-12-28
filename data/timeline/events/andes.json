@@ -1,0 +1,1971 @@
+[
+  {
+    "id": "viracocha-makes-the-world",
+    "title": "Viracocha makes the world at Lake Titicaca",
+    "summary": "Out of the lake in a dark land comes the maker, Viracocha. He sends the sun, moon and stars up from an island. At Tiwanaku he shapes the peoples from stone and clay, paints on their clothes and sends them underground to come out in their own lands.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "andes-beginnings",
+    "region": "americas",
+    "place": "Lake Titicaca and Tiwanaku, Bolivia",
+    "locations": [
+      {
+        "place": "lake-titicaca-sun-island",
+        "certainty": "traditional"
+      },
+      {
+        "place": "tiwanaku",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "betanzos",
+        "ref": "Chapters 1 and 2"
+      },
+      {
+        "work": "cieza-de-leon",
+        "ref": "Part Two, chapter 5"
+      },
+      {
+        "work": "sarmiento",
+        "ref": "Chapters 6 and 7"
+      }
+    ],
+    "note": "The Andes had no writing. All these stories were set down by Spaniards and Andean Christians after the conquest, and they differ."
+  },
+  {
+    "id": "stone-giants-and-flood",
+    "title": "The first people are drowned or turned to stone",
+    "summary": "Viracocha first makes giants who live without light. They displease him, and he turns some to stone and sends a flood on the rest. The great statues of Tiwanaku were pointed out as the proof.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "andes-beginnings",
+    "region": "americas",
+    "place": "Lake Titicaca and Tiwanaku, Bolivia",
+    "locations": [
+      {
+        "place": "tiwanaku",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "sarmiento",
+        "ref": "Chapter 6"
+      },
+      {
+        "work": "molina-cusco",
+        "ref": "The origin of the Incas"
+      }
+    ]
+  },
+  {
+    "id": "viracocha-walks-to-the-sea",
+    "title": "Viracocha walks away over the sea",
+    "summary": "Dressed as an old man with a staff, he goes north teaching and healing. At Cacha people try to stone him and fire falls from the sky. At last he walks off across the ocean.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "andes-beginnings",
+    "region": "americas",
+    "place": "Lake Titicaca to the coast of Ecuador",
+    "locations": [
+      {
+        "place": "tiwanaku",
+        "certainty": "traditional"
+      },
+      {
+        "place": "raqchi",
+        "certainty": "traditional"
+      },
+      {
+        "place": "cusco",
+        "certainty": "traditional"
+      },
+      {
+        "place": "manta",
+        "certainty": "traditional"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "betanzos",
+        "ref": "Chapter 2"
+      },
+      {
+        "work": "cieza-de-leon",
+        "ref": "Part Two, chapter 5"
+      }
+    ],
+    "note": "Spanish writers liked to see an apostle in him, and may have coloured the story."
+  },
+  {
+    "id": "pachacamac-and-the-first-plants",
+    "title": "Pachacamac and the first food plants",
+    "summary": "On the desert coast, Pachacamac makes a man and a woman but no food. When the Sun gives the woman a son, he kills the child and plants him. Maize grows from the teeth and manioc from the bones.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "andes-beginnings",
+    "region": "americas",
+    "place": "Pachacamac, Peru",
+    "locations": [
+      {
+        "place": "pachacamac",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "calancha",
+        "ref": "Book 2, chapter 19"
+      }
+    ]
+  },
+  {
+    "id": "pariacaca-defeats-huallallo",
+    "title": "Pariacaca defeats the fire god",
+    "summary": "Born from five eggs on a mountain, Pariacaca fights Huallallo Carhuincho, who eats children. Rain and lightning put out his fire. The people of Huarochirí owe their valleys and water to him.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "andes-beginnings",
+    "region": "americas",
+    "place": "Pariacaca, Peru",
+    "locations": [
+      {
+        "place": "pariacaca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "huarochiri-text",
+        "ref": "Chapters 6 to 9"
+      }
+    ]
+  },
+  {
+    "id": "inca-ancestors-emerge",
+    "title": "The Ayar brothers come out of the cave",
+    "summary": "Four brothers and four sisters step out of a window in the rock and walk in search of good soil. On the way one is walled up in the cave and others turn to stone.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "andes-beginnings",
+    "region": "americas",
+    "place": "Pacaritambo, Peru",
+    "locations": [
+      {
+        "place": "pacaritambo",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "betanzos",
+        "ref": "Chapter 3"
+      },
+      {
+        "work": "sarmiento",
+        "ref": "Chapters 11 and 12"
+      }
+    ]
+  },
+  {
+    "id": "chinchorro-mummies",
+    "title": "The Chinchorro make the first mummies",
+    "summary": "Fishing people of the desert coast take apart their dead, rebuild them with sticks and clay, and give them masks and wigs. Even babies are kept in this way. It begins 2,000 years before the mummies of Egypt.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -5050,
+      "end": -1500
+    },
+    "sequence": 70,
+    "era": "andes-early",
+    "region": "americas",
+    "place": "Arica, Chile",
+    "locations": [
+      {
+        "place": "arica",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "arriaza-chinchorro",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "sechin-bajo",
+    "title": "A round plaza at Sechín Bajo",
+    "summary": "A sunken circular court of stone and mud is one of the oldest known gathering places of the Andes. Such courts are built for 3,000 years.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -3500,
+      "end": -3500
+    },
+    "sequence": 80,
+    "era": "andes-early",
+    "region": "americas",
+    "place": "Sechín Bajo, Peru",
+    "locations": [
+      {
+        "place": "sechin-bajo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "moseley",
+        "ref": "The first monuments"
+      }
+    ]
+  },
+  {
+    "id": "caral",
+    "title": "Caral",
+    "summary": "One of the oldest cities of the Americas raises six pyramids and two round plazas, with sacred fires fed by underground air ducts. Flutes of pelican bone are found, but almost no weapons.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -2600,
+      "end": -2000
+    },
+    "sequence": 90,
+    "era": "andes-early",
+    "region": "americas",
+    "place": "Caral, Peru",
+    "locations": [
+      {
+        "place": "caral",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "shady-2001",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "kotosh-crossed-hands",
+    "title": "The Temple of the Crossed Hands",
+    "summary": "In a small temple with a fire pit in the floor, two pairs of crossed arms are modelled in clay below niches for offerings. The builders later bury the room with care under clean sand.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2000,
+      "end": -1800
+    },
+    "sequence": 100,
+    "era": "andes-early",
+    "region": "americas",
+    "place": "Kotosh, Peru",
+    "locations": [
+      {
+        "place": "kotosh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "izumi-kotosh",
+        "ref": "The Temple of the Crossed Hands"
+      }
+    ]
+  },
+  {
+    "id": "chavin-de-huantar",
+    "title": "Chavín de Huántar",
+    "summary": "Pilgrims cross the mountains to a temple full of dark passages. Conch trumpets, rushing water and mind changing plants help its priests to turn into jaguars and eagles.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1200,
+      "end": -400
+    },
+    "sequence": 110,
+    "era": "andes-chavin",
+    "region": "americas",
+    "place": "Chavín de Huántar, Peru",
+    "locations": [
+      {
+        "place": "chavin-de-huantar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "burger-chavin",
+        "ref": "Chavín de Huántar"
+      }
+    ],
+    "note": "Its dates are still debated."
+  },
+  {
+    "id": "lanzon",
+    "title": "The Smiling God in the dark",
+    "summary": "At a crossing of tunnels stands a carved stone 4.5 metres high, half human and half jaguar, with snakes for hair. It may have been an oracle, whose voice came through a hole above.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -900,
+      "end": -500
+    },
+    "sequence": 120,
+    "era": "andes-chavin",
+    "region": "americas",
+    "place": "Chavín de Huántar, Peru",
+    "locations": [
+      {
+        "place": "chavin-de-huantar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "burger-chavin",
+        "ref": "The Lanzón"
+      }
+    ]
+  },
+  {
+    "id": "paracas-mantles",
+    "title": "The wrapped dead of Paracas",
+    "summary": "The honoured dead sit in baskets, wrapped in layer upon layer of bright cloth. The mantles show flying figures that carry knives and heads.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -200,
+      "end": 1
+    },
+    "sequence": 130,
+    "era": "andes-chavin",
+    "region": "americas",
+    "place": "Paracas, Peru",
+    "locations": [
+      {
+        "place": "paracas",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "moseley",
+        "ref": "Paracas"
+      }
+    ]
+  },
+  {
+    "id": "nazca-lines",
+    "title": "The Nazca Lines",
+    "summary": "People clear dark stones from the desert to draw birds, a monkey, a spider and hundreds of straight lines. Many were walked in procession, most likely to ask for water. In 2024, 303 more figures were reported.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -200,
+      "end": 500
+    },
+    "sequence": 140,
+    "era": "andes-chavin",
+    "region": "americas",
+    "place": "Nazca, Peru",
+    "locations": [
+      {
+        "place": "nazca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "aveni-nazca",
+        "ref": "The whole work"
+      },
+      {
+        "work": "sakai-2024",
+        "ref": "Main findings"
+      }
+    ],
+    "note": "Their purpose is still debated."
+  },
+  {
+    "id": "cahuachi",
+    "title": "Pilgrims gather at Cahuachi",
+    "summary": "Few people live among its forty mounds, but crowds come for feasts and music. When it is given up, the temples are covered with earth.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1,
+      "end": 400
+    },
+    "sequence": 150,
+    "era": "andes-chavin",
+    "region": "americas",
+    "place": "Cahuachi, Peru",
+    "locations": [
+      {
+        "place": "cahuachi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "moseley",
+        "ref": "Nazca"
+      }
+    ]
+  },
+  {
+    "id": "moche",
+    "title": "The Moche",
+    "summary": "Potters paint a ceremony in which captives’ throats are cut and a goblet is handed to a rayed lord. Tombs show that priests and priestesses really took these parts.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 100,
+      "end": 800
+    },
+    "sequence": 11000,
+    "era": "andes-middle",
+    "region": "americas",
+    "place": "Moche valley, Peru",
+    "locations": [
+      {
+        "place": "huaca-de-la-luna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "moseley",
+        "ref": "The Moche"
+      },
+      {
+        "work": "alva-donnan",
+        "ref": "Moche ceremony"
+      }
+    ]
+  },
+  {
+    "id": "lord-of-sipan",
+    "title": "The Lord of Sipán",
+    "summary": "A ruler is buried in gold and silver, dressed as the warrior priest of the painted sacrifices, with guards, women and a dog around him. The tomb is found in 1987, just ahead of looters.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 250,
+      "end": 250
+    },
+    "sequence": 12500,
+    "era": "andes-middle",
+    "region": "americas",
+    "place": "Sipán, Peru",
+    "locations": [
+      {
+        "place": "sipan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "alva-donnan",
+        "ref": "Tomb 1"
+      }
+    ]
+  },
+  {
+    "id": "lady-of-cao",
+    "title": "The Lady of Cao",
+    "summary": "A young woman tattooed with snakes and spiders is buried with crowns, war clubs and nose rings. She was probably a ruler and priestess. Her mummy was announced in 2006.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 400,
+      "end": 450
+    },
+    "sequence": 14000,
+    "era": "andes-middle",
+    "region": "americas",
+    "place": "El Brujo, Peru",
+    "locations": [
+      {
+        "place": "el-brujo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "moseley",
+        "ref": "The Moche"
+      }
+    ]
+  },
+  {
+    "id": "sacrifices-at-huaca-de-la-luna",
+    "title": "Sacrifice in the rain",
+    "summary": "Dozens of young warriors are killed and left in mud beneath the painted face of a fanged god. Heavy rains of El Niño may have been the reason.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 550,
+      "end": 650
+    },
+    "sequence": 15500,
+    "era": "andes-middle",
+    "region": "americas",
+    "place": "Huaca de la Luna, Peru",
+    "locations": [
+      {
+        "place": "huaca-de-la-luna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "moseley",
+        "ref": "The Moche"
+      }
+    ]
+  },
+  {
+    "id": "tiwanaku",
+    "title": "Tiwanaku",
+    "summary": "High beside Lake Titicaca, a holy city draws pilgrims to its stepped mound and sunken court. The Incas will say that the world was made here.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 500,
+      "end": 1000
+    },
+    "sequence": 15000,
+    "era": "andes-middle",
+    "region": "americas",
+    "place": "Tiwanaku, Bolivia",
+    "locations": [
+      {
+        "place": "tiwanaku",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "janusek",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "gateway-of-the-sun",
+    "title": "The Gateway of the Sun",
+    "summary": "A god with rays about the face holds a staff in each hand, with rows of winged figures running towards him. Images like this are found from Chavín to the Incas.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 500,
+      "end": 950
+    },
+    "sequence": 15001,
+    "era": "andes-middle",
+    "region": "americas",
+    "place": "Tiwanaku, Bolivia",
+    "locations": [
+      {
+        "place": "tiwanaku",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "janusek",
+        "ref": "Tiwanaku’s monuments"
+      }
+    ]
+  },
+  {
+    "id": "wari",
+    "title": "The Wari Empire",
+    "summary": "A state in the highlands of Peru spreads its roads and its art of the staff god. Great painted jars are smashed as offerings, and the dead sit in stone chambers.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 600,
+      "end": 1000
+    },
+    "sequence": 16000,
+    "era": "andes-middle",
+    "region": "americas",
+    "place": "Wari, near Ayacucho, Peru",
+    "locations": [
+      {
+        "place": "wari",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "moseley",
+        "ref": "Wari"
+      }
+    ]
+  },
+  {
+    "id": "pachacamac-oracle",
+    "title": "The oracle of Pachacamac",
+    "summary": "Pilgrims fast for weeks to question a carved wooden post in a dark room. The god who “moves the world” is feared as the sender of earthquakes. The Incas leave his temple in place and build one to the Sun above it.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 600,
+      "end": 1533
+    },
+    "sequence": 16001,
+    "era": "andes-middle",
+    "region": "americas",
+    "place": "Pachacamac, Peru",
+    "locations": [
+      {
+        "place": "pachacamac",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "estete",
+        "ref": "Pachacamac"
+      },
+      {
+        "work": "cieza-de-leon",
+        "ref": "Part One, chapter 72"
+      }
+    ]
+  },
+  {
+    "id": "naymlap",
+    "title": "Naymlap lands from the sea",
+    "summary": "A lord comes ashore with a fleet of rafts, a green stone idol and a servant who scatters shell dust before his feet. When he dies his sons say that he grew wings and flew away.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 800,
+      "end": 1000
+    },
+    "sequence": 18000,
+    "era": "andes-late",
+    "region": "americas",
+    "place": "Lambayeque, Peru",
+    "locations": [
+      {
+        "place": "batan-grande",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "cabello-balboa",
+        "ref": "Book 3, chapter 17"
+      }
+    ],
+    "note": "A legend. Gold masks of a winged lord from Sicán, of about the same time, look like him."
+  },
+  {
+    "id": "chimu",
+    "title": "The Chimú kingdom",
+    "summary": "From a vast city of mud brick the Chimú rule the north coast. The Moon, who can be seen by day and by night, stands above the Sun. Each dead king keeps his palace.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 900,
+      "end": 1470
+    },
+    "sequence": 19000,
+    "era": "andes-late",
+    "region": "americas",
+    "place": "Chan Chan, Peru",
+    "locations": [
+      {
+        "place": "chan-chan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "moseley",
+        "ref": "Chimor"
+      }
+    ]
+  },
+  {
+    "id": "muisca-gold-raft",
+    "title": "The golden man of Lake Guatavita",
+    "summary": "A new Muisca ruler, covered in gold dust, goes out on a raft and offers gold and emeralds to the lake. Spaniards turn the tale into El Dorado. A small gold raft that shows such a scene was found in 1969.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1295,
+      "end": 1410
+    },
+    "sequence": 22950,
+    "era": "andes-late",
+    "region": "americas",
+    "place": "Lake Guatavita, Colombia",
+    "locations": [
+      {
+        "place": "guatavita",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "rodriguez-freyle",
+        "ref": "Chapter 2"
+      }
+    ],
+    "note": "The dates are for the gold raft. The rite is known from a book of 1638."
+  },
+  {
+    "id": "chimu-child-sacrifice",
+    "title": "The children of Huanchaquito",
+    "summary": "More than 140 children and 200 young llamas are killed with a cut across the chest and buried facing the sea and the mountains. A layer of mud suggests that it followed terrible rains.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1450,
+      "end": 1450
+    },
+    "sequence": 24500,
+    "era": "andes-late",
+    "region": "americas",
+    "place": "Huanchaco, Peru",
+    "locations": [
+      {
+        "place": "huanchaco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "prieto-2019",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "manco-capac-founds-cusco",
+    "title": "Manco Capac founds Cusco",
+    "summary": "A golden rod sinks into rich soil, and the first Inca and his sister Mama Ocllo know that they have found their home. They teach the people to farm and weave.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1200,
+      "end": 1200
+    },
+    "sequence": 22000,
+    "era": "andes-inca",
+    "region": "americas",
+    "place": "Cusco, Peru",
+    "locations": [
+      {
+        "place": "pacaritambo",
+        "certainty": "traditional"
+      },
+      {
+        "place": "cusco",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "garcilaso",
+        "ref": "Book 1, chapters 15 to 17"
+      },
+      {
+        "work": "sarmiento",
+        "ref": "Chapter 13"
+      }
+    ],
+    "note": "In one version the pair come from Lake Titicaca as children of the Sun."
+  },
+  {
+    "id": "pachacuti",
+    "title": "Pachacuti remakes the world",
+    "summary": "Prince Yupanqui saves Cusco from the Chanka. It is said that the stones of the field rose to fight for him. As Pachacuti, “turner of the world”, he builds an empire, its temples and its yearly feasts.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1438,
+      "end": 1471
+    },
+    "sequence": 24380,
+    "era": "andes-inca",
+    "region": "americas",
+    "place": "Cusco, Peru",
+    "locations": [
+      {
+        "place": "cusco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "betanzos",
+        "ref": "Chapters 6 to 32"
+      },
+      {
+        "work": "sarmiento",
+        "ref": "Chapters 27 to 47"
+      }
+    ],
+    "note": "These dates are the usual ones. Newer evidence suggests that he began earlier."
+  },
+  {
+    "id": "coricancha",
+    "title": "The Golden Enclosure",
+    "summary": "Pachacuti rebuilds the Temple of the Sun and covers its walls in gold. It holds the image of the Sun, shrines to the Moon, Thunder and stars, and a garden of golden maize.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1438,
+      "end": 1471
+    },
+    "sequence": 24381,
+    "era": "andes-inca",
+    "region": "americas",
+    "place": "Coricancha, Cusco",
+    "locations": [
+      {
+        "place": "cusco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "betanzos",
+        "ref": "Chapter 11"
+      },
+      {
+        "work": "garcilaso",
+        "ref": "Book 3, chapters 20 to 24"
+      }
+    ]
+  },
+  {
+    "id": "machu-picchu",
+    "title": "Machu Picchu",
+    "summary": "A royal estate is built on a ridge between holy peaks. Its Temple of the Sun has a window that catches the sunrise in June.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1420,
+      "end": 1450
+    },
+    "sequence": 24200,
+    "era": "andes-inca",
+    "region": "americas",
+    "place": "Machu Picchu, Peru",
+    "locations": [
+      {
+        "place": "machu-picchu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "burger-2021",
+        "ref": "Main findings"
+      },
+      {
+        "work": "reinhard-ceruti",
+        "ref": "Sacred mountains"
+      }
+    ]
+  },
+  {
+    "id": "inti-raymi-begins",
+    "title": "Inti Raymi, the feast of the Sun",
+    "summary": "At the winter solstice in June the Inca drinks to his father the Sun, and hundreds of llamas are offered. The feast calls back the light on the shortest days.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1438,
+      "end": 1471
+    },
+    "sequence": 24382,
+    "era": "andes-inca",
+    "region": "americas",
+    "place": "Cusco, Peru",
+    "locations": [
+      {
+        "place": "cusco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "molina-cusco",
+        "ref": "The month of May"
+      },
+      {
+        "work": "garcilaso",
+        "ref": "Book 6, chapters 20 to 23"
+      }
+    ]
+  },
+  {
+    "id": "ceque-lines",
+    "title": "Lines of holy places around Cusco",
+    "summary": "Some 41 lines run out from the Temple of the Sun and join at least 328 shrines: springs, rocks, caves and tombs. Families of the city each care for their own. Anything holy is called a huaca.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1450,
+      "end": 1532
+    },
+    "sequence": 24501,
+    "era": "andes-inca",
+    "region": "americas",
+    "place": "Cusco, Peru",
+    "locations": [
+      {
+        "place": "cusco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "cobo",
+        "ref": "Book 13, chapters 13 to 16"
+      },
+      {
+        "work": "bauer-ceque",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "sun-island-pilgrimage",
+    "title": "Pilgrimage to the Island of the Sun",
+    "summary": "The Incas take over the rock from which the sun first rose, cover it with gold and fine cloth, and send pilgrims through three gates to see it from a distance.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1470,
+      "end": 1470
+    },
+    "sequence": 24700,
+    "era": "andes-inca",
+    "region": "americas",
+    "place": "Isla del Sol, Bolivia",
+    "locations": [
+      {
+        "place": "copacabana",
+        "certainty": "known"
+      },
+      {
+        "place": "lake-titicaca-sun-island",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "ramos-gavilan",
+        "ref": "Book 1"
+      },
+      {
+        "work": "cobo",
+        "ref": "Book 13, chapter 18"
+      }
+    ]
+  },
+  {
+    "id": "llullaillaco-children",
+    "title": "The children of Llullaillaco",
+    "summary": "Three children are taken in procession from Cusco to a peak 6,700 metres high, given maize beer and coca, and left to die in the cold as messengers to the gods. Found in 1999, they look as if asleep.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1480,
+      "end": 1532
+    },
+    "sequence": 24800,
+    "era": "andes-inca",
+    "region": "americas",
+    "place": "Llullaillaco, Argentina",
+    "locations": [
+      {
+        "place": "llullaillaco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "reinhard-ceruti",
+        "ref": "Llullaillaco"
+      },
+      {
+        "work": "betanzos",
+        "ref": "Chapter 11"
+      }
+    ],
+    "note": "Showing the bodies in a museum in Salta is opposed by some Native groups."
+  },
+  {
+    "id": "huayna-capac-dies",
+    "title": "A plague and two heirs",
+    "summary": "The emperor Huayna Capac dies, perhaps of a European disease that ran ahead of the Spaniards. His mummy goes home to Cusco, where dead kings keep their houses and are fed. His sons Huascar and Atahualpa go to war.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1524,
+      "end": 1528
+    },
+    "sequence": 25240,
+    "era": "andes-inca",
+    "region": "americas",
+    "place": "Quito, Ecuador",
+    "locations": [
+      {
+        "place": "quito",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "betanzos",
+        "ref": "Chapter 48"
+      },
+      {
+        "work": "cieza-de-leon",
+        "ref": "Part Two, chapter 69"
+      }
+    ]
+  },
+  {
+    "id": "atahualpa-destroys-an-oracle",
+    "title": "Atahualpa destroys an oracle",
+    "summary": "The huaca Catequil foretells a bad end for Atahualpa. He strikes the head off the image and the old priest, and has fire kept burning about the hill for months.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1531,
+      "end": 1532
+    },
+    "sequence": 25310,
+    "era": "andes-inca",
+    "region": "americas",
+    "place": "Huamachuco, Peru",
+    "locations": [
+      {
+        "place": "huamachuco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "betanzos",
+        "ref": "Part Two, chapter 16"
+      },
+      {
+        "work": "sarmiento",
+        "ref": "Chapter 64"
+      }
+    ]
+  },
+  {
+    "id": "atahualpa-captured",
+    "title": "Atahualpa is taken at Cajamarca",
+    "summary": "The friar Vicente de Valverde holds out a book and calls on the Inca to accept Christ. Atahualpa throws it down, hidden soldiers open fire and thousands die. He pays a room full of gold, and is strangled the next year.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1532,
+      "end": 1532
+    },
+    "sequence": 25320,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Cajamarca, Peru",
+    "locations": [
+      {
+        "place": "cajamarca",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "xerez",
+        "ref": "Cajamarca"
+      },
+      {
+        "work": "titu-cusi",
+        "ref": "The first meeting with the Spaniards"
+      }
+    ],
+    "note": "Accounts of what was said differ widely."
+  },
+  {
+    "id": "pachacamac-idol-broken",
+    "title": "The idol of Pachacamac is broken",
+    "summary": "Hernando Pizarro comes for gold, enters the dark room and has the image broken before the people, who had expected the earth to swallow him. A carved post found in 1938 may be the idol or one like it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1533,
+      "end": 1533
+    },
+    "sequence": 25330,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Pachacamac, Peru",
+    "locations": [
+      {
+        "place": "pachacamac",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "estete",
+        "ref": "Pachacamac"
+      }
+    ]
+  },
+  {
+    "id": "coricancha-stripped",
+    "title": "The Temple of the Sun becomes a church",
+    "summary": "The gold plates are prised off the walls for Atahualpa’s ransom, and the building goes to the Dominicans. Its curved Inca wall still stands beneath their church.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1533,
+      "end": 1534
+    },
+    "sequence": 25331,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Cusco, Peru",
+    "locations": [
+      {
+        "place": "cusco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "xerez",
+        "ref": "The gold of Cusco"
+      },
+      {
+        "work": "garcilaso",
+        "ref": "Book 3, chapter 20"
+      }
+    ]
+  },
+  {
+    "id": "manco-inca-rises",
+    "title": "Manco Inca rises against the Spaniards",
+    "summary": "The Inca whom the Spaniards had crowned surrounds Cusco with a huge army. Christians tell that Mary and St James came to save them. Manco withdraws to the forests of Vilcabamba and keeps the worship of the Sun alive.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1536,
+      "end": 1536
+    },
+    "sequence": 25360,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Cusco, Peru",
+    "locations": [
+      {
+        "place": "cusco",
+        "certainty": "known"
+      },
+      {
+        "place": "ollantaytambo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "titu-cusi",
+        "ref": "The siege of Cusco"
+      }
+    ]
+  },
+  {
+    "id": "sun-temple-of-sogamoso",
+    "title": "The Muisca Temple of the Sun burns",
+    "summary": "Spanish soldiers looking for gold by torchlight set fire to the wooden temple where the Muisca honoured the sun god Sué. It is said to have burned for years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1537,
+      "end": 1537
+    },
+    "sequence": 25370,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Sogamoso, Colombia",
+    "locations": [
+      {
+        "place": "sogamoso",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "rodriguez-freyle",
+        "ref": "The conquest of the Muisca"
+      }
+    ]
+  },
+  {
+    "id": "royal-mummies-seized",
+    "title": "The royal mummies are taken",
+    "summary": "The magistrate Polo de Ondegardo hunts down the bodies of the Inca kings, which their families have hidden and still feed. Several are sent to Lima, where they decay and are buried.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1559,
+      "end": 1559
+    },
+    "sequence": 25590,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Cusco, Peru",
+    "locations": [
+      {
+        "place": "cusco",
+        "certainty": "known"
+      },
+      {
+        "place": "lima",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "polo-ondegardo",
+        "ref": "The royal mummies"
+      },
+      {
+        "work": "garcilaso",
+        "ref": "Book 5, chapter 29"
+      }
+    ]
+  },
+  {
+    "id": "taki-unquy",
+    "title": "The dancing sickness",
+    "summary": "Preachers say that the huacas are coming back to life to defeat the God of the Christians. People shake and dance as the old gods enter them, and refuse Spanish food, clothes and churches. Some 8,000 are punished.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1564,
+      "end": 1572
+    },
+    "sequence": 25640,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Ayacucho, Peru",
+    "locations": [
+      {
+        "place": "ayacucho",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "molina-cusco",
+        "ref": "The Taqui Onqoy"
+      },
+      {
+        "work": "albornoz",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "white-rock-destroyed",
+    "title": "Friars burn the White Rock",
+    "summary": "Two friars and their converts burn the Temple of the Sun around a great carved stone and spring called Yurac Rumi, near the last Inca court.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1570,
+      "end": 1570
+    },
+    "sequence": 25700,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Vitcos, Peru",
+    "locations": [
+      {
+        "place": "vitcos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "calancha",
+        "ref": "Book 4"
+      }
+    ]
+  },
+  {
+    "id": "tupac-amaru-beheaded",
+    "title": "The last Inca is beheaded",
+    "summary": "Spanish troops take Vilcabamba and its golden image of the Sun. Tupac Amaru is killed before a weeping crowd in the square of Cusco. Later stories say that the head of the Inca is growing a new body underground and he will return.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1572,
+      "end": 1572
+    },
+    "sequence": 25720,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Cusco, Peru",
+    "locations": [
+      {
+        "place": "vilcabamba",
+        "certainty": "known"
+      },
+      {
+        "place": "cusco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "sarmiento",
+        "ref": "The end of the Incas of Vilcabamba"
+      },
+      {
+        "work": "guaman-poma-text",
+        "ref": "The death of Tupac Amaru"
+      }
+    ]
+  },
+  {
+    "id": "copacabana-virgin",
+    "title": "The Virgin of Copacabana",
+    "summary": "Francisco Tito Yupanqui, of Inca descent, carves a dark Mary for his town beside the old pilgrim road to the Island of the Sun. A famous beach in Brazil takes its name from her shrine.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1583,
+      "end": 1583
+    },
+    "sequence": 25830,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Copacabana, Bolivia",
+    "locations": [
+      {
+        "place": "copacabana",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "ramos-gavilan",
+        "ref": "Book 2"
+      }
+    ]
+  },
+  {
+    "id": "council-of-lima",
+    "title": "A catechism in Quechua and Aymara",
+    "summary": "Bishops order that Andeans be taught in their own languages. Quipus, the knotted cords that hold records, are to be burned when they are used for the old rites.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1583,
+      "end": 1583
+    },
+    "sequence": 25831,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Lima, Peru",
+    "locations": [
+      {
+        "place": "lima",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "lima-council",
+        "ref": "Decrees and catechism"
+      }
+    ]
+  },
+  {
+    "id": "huarochiri-manuscript",
+    "title": "The Huarochirí Manuscript",
+    "summary": "Someone writes down in Quechua the gods and feasts of one mountain province. It is the only book of its kind from the Andes. The priest Francisco de Ávila uses such knowledge to hunt out shrines.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1598,
+      "end": 1608
+    },
+    "sequence": 25980,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Huarochirí, Peru",
+    "locations": [
+      {
+        "place": "huarochiri",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "huarochiri-text",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "extirpation-begins",
+    "title": "Idols burn in Lima",
+    "summary": "Before the viceroy, Ávila burns images and mummies of ancestors and has a native priest whipped. For half a century judges go from village to village with questions and fire.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1609,
+      "end": 1609
+    },
+    "sequence": 26090,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Lima, Peru",
+    "locations": [
+      {
+        "place": "lima",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "arriaga",
+        "ref": "The beginning of the visits"
+      }
+    ]
+  },
+  {
+    "id": "guaman-poma-letter",
+    "title": "A letter of 1,200 pages to the king",
+    "summary": "Felipe Guaman Poma de Ayala draws the Inca feasts and Spanish cruelties in nearly 400 pictures, and begs for good government. The book is lost until 1908, when it is found in Copenhagen.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1600,
+      "end": 1615
+    },
+    "sequence": 26000,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Ayacucho, Peru",
+    "locations": [
+      {
+        "place": "ayacucho",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "guaman-poma-text",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "juan-santos-atahualpa",
+    "title": "Juan Santos Atahualpa in the forest",
+    "summary": "A man from the highlands calls himself Inca and son of God, and unites Asháninka and other forest peoples. They drive out the missionaries for a century. His tomb is visited as a shrine.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1742,
+      "end": 1752
+    },
+    "sequence": 27420,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Cerro de la Sal, Peru",
+    "locations": [
+      {
+        "place": "cerro-de-la-sal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "maccormack",
+        "ref": "The return of the Inca"
+      }
+    ],
+    "note": "What he taught is known mainly from his enemies."
+  },
+  {
+    "id": "qoyllur-riti",
+    "title": "The Lord of the Snow Star",
+    "summary": "A herder boy’s mysterious friend turns into an image of Christ on a rock. Each year tens of thousands climb to it below a glacier. Dancers dressed as bears used to carry home ice, holy water of the mountain.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1780,
+      "end": 1780
+    },
+    "sequence": 27800,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Sinakara, Cusco region, Peru",
+    "locations": [
+      {
+        "place": "qoyllur-riti",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "unesco-ich",
+        "ref": "Pilgrimage to the sanctuary of the Lord of Qoyllurit’i"
+      }
+    ],
+    "note": "The feast falls when the Pleiades return to the sky, and is often thought to be older than the story."
+  },
+  {
+    "id": "tupac-amaru-rebellion",
+    "title": "Túpac Amaru II rebels",
+    "summary": "José Gabriel Condorcanqui, a descendant of the last Inca, leads the largest rising against Spain in the Andes. After his execution, Inca clothes, plays and portraits are banned, and so is the reading of Garcilaso.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1780,
+      "end": 1781
+    },
+    "sequence": 27801,
+    "era": "andes-conquest",
+    "region": "americas",
+    "place": "Tungasuca and Cusco, Peru",
+    "locations": [
+      {
+        "place": "tinta",
+        "certainty": "known"
+      },
+      {
+        "place": "cusco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "walker-tupac-amaru",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "bingham-at-machu-picchu",
+    "title": "Machu Picchu is shown to the world",
+    "summary": "A farm boy leads Hiram Bingham to ruins that local families had never lost. He takes thousands of objects to Yale. They come home a century later.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1911,
+      "end": 1911
+    },
+    "sequence": 29110,
+    "era": "andes-modern",
+    "region": "americas",
+    "place": "Machu Picchu, Peru",
+    "locations": [
+      {
+        "place": "machu-picchu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "bingham",
+        "ref": "The search for the last Inca capital"
+      }
+    ]
+  },
+  {
+    "id": "inti-raymi-revived",
+    "title": "Inti Raymi returns",
+    "summary": "Artists in Cusco stage the feast of the Sun again, following Garcilaso’s account. It is held each 24 June and draws great crowds.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1944,
+      "end": 1944
+    },
+    "sequence": 29440,
+    "era": "andes-modern",
+    "region": "americas",
+    "place": "Cusco, Peru",
+    "locations": [
+      {
+        "place": "cusco",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "garcilaso",
+        "ref": "Book 6, chapters 20 to 23"
+      },
+      {
+        "work": "press-americas",
+        "ref": "Inti Raymi in Cusco"
+      }
+    ]
+  },
+  {
+    "id": "kallawaya-listed",
+    "title": "The healers of Charazani",
+    "summary": "UNESCO honours the Kallawaya, travelling doctors who know hundreds of plants and make offerings to the mountains and to Pachamama, Mother Earth.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2003,
+      "end": 2003
+    },
+    "sequence": 30030,
+    "era": "andes-modern",
+    "region": "americas",
+    "place": "Charazani, Bolivia",
+    "locations": [
+      {
+        "place": "charazani",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "unesco-ich",
+        "ref": "Andean cosmovision of the Kallawaya"
+      }
+    ]
+  },
+  {
+    "id": "rights-of-pachamama",
+    "title": "Mother Earth has rights",
+    "summary": "Ecuador’s constitution celebrates Pachamama and gives nature the right to exist. Bolivia’s, in 2009, drops the Catholic Church as the state religion and also names Pachamama.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2008,
+      "end": 2008
+    },
+    "sequence": 30080,
+    "era": "andes-modern",
+    "region": "americas",
+    "place": "Quito, Ecuador",
+    "locations": [
+      {
+        "place": "quito",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "andean-constitutions",
+        "ref": "Ecuador, preamble and article 71"
+      }
+    ]
+  },
+  {
+    "id": "aymara-new-year",
+    "title": "The Aymara new year",
+    "summary": "Bolivia makes the June solstice a national holiday. Before dawn people raise their hands at Tiwanaku to receive the first rays of the sun.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2009,
+      "end": 2009
+    },
+    "sequence": 30090,
+    "era": "andes-modern",
+    "region": "americas",
+    "place": "Tiwanaku, Bolivia",
+    "locations": [
+      {
+        "place": "tiwanaku",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "press-americas",
+        "ref": "Willkakuti at Tiwanaku"
+      }
+    ]
+  },
+  {
+    "id": "qeswachaka-bridge",
+    "title": "A bridge of grass with a priest",
+    "summary": "UNESCO lists the skill of four Quechua communities, who weave a new rope bridge each June. A ritual specialist first asks leave of the mountain spirits.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2013,
+      "end": 2013
+    },
+    "sequence": 30130,
+    "era": "andes-modern",
+    "region": "americas",
+    "place": "Q’eswachaka, Peru",
+    "locations": [
+      {
+        "place": "qeswachaka",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "unesco-ich",
+        "ref": "Knowledge, skills and rituals related to the annual renewal of the Q’eswachaka bridge"
+      }
+    ]
+  },
+  {
+    "id": "pachamama-in-rome",
+    "title": "Statues from the Amazon in Rome",
+    "summary": "Wooden figures of a pregnant woman are shown at a Church meeting on the Amazon. Some Catholics call them idols and throw them into the Tiber. Pope Francis asks forgiveness and calls them “pachamama”.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2019,
+      "end": 2019
+    },
+    "sequence": 30190,
+    "era": "andes-modern",
+    "region": "italy",
+    "place": "Rome",
+    "locations": [
+      {
+        "place": "rome",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "andes"
+    ],
+    "sources": [
+      {
+        "work": "press-americas",
+        "ref": "The Amazon synod, October 2019"
+      }
+    ],
+    "note": "What the figures stood for was disputed at the time."
+  }
+]

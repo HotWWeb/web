@@ -1,0 +1,588 @@
+[
+  {
+    "id": "topiltzin-to-the-east",
+    "title": "Quetzalcoatl goes to the sea",
+    "summary": "Shamed in Tula, he walks east and leaves the world.",
+    "people": [
+      "topiltzin-quetzalcoatl"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 987,
+      "end": 999
+    },
+    "sequence": 19870,
+    "traditions": [
+      "aztec"
+    ],
+    "event": "topiltzin-leaves-tula",
+    "stops": [
+      {
+        "place": "tula-hidalgo",
+        "certainty": "known",
+        "summary": "He burns his houses and hides his treasures.",
+        "sources": [
+          {
+            "work": "florentine-codex-text",
+            "ref": "Book 3"
+          }
+        ]
+      },
+      {
+        "place": "cholula",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Some say he stayed here for years. The city honours him above all gods.",
+        "sources": [
+          {
+            "work": "duran-gods",
+            "ref": "Quetzalcoatl of Cholula"
+          }
+        ]
+      },
+      {
+        "place": "coatzacoalcos",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "At the shore he burns himself and becomes the morning star, or sails away on a raft of serpents.",
+        "sources": [
+          {
+            "work": "annals-of-cuauhtitlan",
+            "ref": "Ce Acatl Topiltzin"
+          },
+          {
+            "work": "florentine-codex-text",
+            "ref": "Book 3"
+          }
+        ]
+      }
+    ],
+    "note": "Legend, written down some 600 years later. The stops come from different tellings."
+  },
+  {
+    "id": "mexica-migration",
+    "title": "The Mexica search for a home",
+    "summary": "For more than a century and a half they follow their god’s voice south.",
+    "people": [
+      "tenoch"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 1064,
+      "end": 1325
+    },
+    "sequence": 20640,
+    "traditions": [
+      "aztec"
+    ],
+    "event": "leaving-aztlan",
+    "stops": [
+      {
+        "place": "mexcaltitan",
+        "certainty": "traditional",
+        "summary": "They leave the island of Aztlan. This site is only a popular guess.",
+        "event": "leaving-aztlan",
+        "sources": [
+          {
+            "work": "codex-boturini",
+            "ref": "First pages"
+          }
+        ]
+      },
+      {
+        "place": "coatepec",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "They stop at Snake Mountain, near Tula, and part of the people wants to stay.",
+        "sources": [
+          {
+            "work": "duran-history",
+            "ref": "Coatepec"
+          }
+        ]
+      },
+      {
+        "place": "tula-hidalgo",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They pass through the old Toltec city.",
+        "sources": [
+          {
+            "work": "codex-boturini",
+            "ref": "Tula"
+          }
+        ]
+      },
+      {
+        "place": "chapultepec",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They settle on Grasshopper Hill, until enemies defeat them and kill their chief.",
+        "sources": [
+          {
+            "work": "duran-history",
+            "ref": "Chapultepec"
+          }
+        ]
+      },
+      {
+        "place": "culhuacan",
+        "certainty": "known",
+        "by": "land",
+        "summary": "They live as servants of Culhuacan and are driven out.",
+        "event": "flayed-princess-of-culhuacan",
+        "sources": [
+          {
+            "work": "duran-history",
+            "ref": "The daughter of the king of Culhuacan"
+          }
+        ]
+      },
+      {
+        "place": "tenochtitlan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "traditional",
+          "start": 1325,
+          "end": 1325
+        },
+        "summary": "They see the eagle on the cactus.",
+        "event": "tenochtitlan-founded",
+        "sources": [
+          {
+            "work": "duran-history",
+            "ref": "The founding of Mexico"
+          }
+        ]
+      }
+    ],
+    "note": "Written down after the conquest. Early stops are legend and later ones near Mexico City are more likely history."
+  },
+  {
+    "id": "eight-deer-is-crowned",
+    "title": "Eight Deer seeks a crown",
+    "summary": "The Mixtec lord travels to have his nose pierced, the mark of a king.",
+    "people": [
+      "eight-deer-jaguar-claw"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 1097,
+      "end": 1099
+    },
+    "sequence": 20970,
+    "traditions": [
+      "aztec"
+    ],
+    "event": "eight-deer",
+    "stops": [
+      {
+        "place": "tilantongo",
+        "certainty": "known",
+        "summary": "He sets out from his town in the Mixtec hills.",
+        "sources": [
+          {
+            "work": "codex-zouche-nuttall",
+            "ref": "The life of Eight Deer"
+          }
+        ]
+      },
+      {
+        "place": "cholula",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "A priest pierces his nose at a “Place of Reeds”, thought by many to be Cholula.",
+        "sources": [
+          {
+            "work": "codex-zouche-nuttall",
+            "ref": "The nose piercing of Eight Deer"
+          }
+        ]
+      }
+    ],
+    "note": "The painted books do not name the place in a way that all scholars read alike."
+  },
+  {
+    "id": "nezahualcoyotl-exile",
+    "title": "Nezahualcoyotl flees and returns",
+    "summary": "As a boy he sees his father killed, and lives for years in hiding.",
+    "people": [
+      "nezahualcoyotl"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1418,
+      "end": 1431
+    },
+    "sequence": 24180,
+    "traditions": [
+      "aztec"
+    ],
+    "stops": [
+      {
+        "place": "texcoco",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1418,
+          "end": 1418
+        },
+        "summary": "Hidden in a tree, he watches enemies kill his father, the king.",
+        "sources": [
+          {
+            "work": "ixtlilxochitl",
+            "ref": "History of the Chichimec nation"
+          }
+        ]
+      },
+      {
+        "place": "tlaxcala",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1418,
+          "end": 1422
+        },
+        "summary": "He takes refuge beyond the mountains.",
+        "sources": [
+          {
+            "work": "ixtlilxochitl",
+            "ref": "History of the Chichimec nation"
+          }
+        ]
+      },
+      {
+        "place": "tenochtitlan",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1422,
+          "end": 1428
+        },
+        "summary": "His Mexica relatives shelter him, and he helps them to overthrow Azcapotzalco.",
+        "event": "triple-alliance",
+        "sources": [
+          {
+            "work": "ixtlilxochitl",
+            "ref": "History of the Chichimec nation"
+          }
+        ]
+      },
+      {
+        "place": "texcoco",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1431,
+          "end": 1431
+        },
+        "summary": "He is crowned king.",
+        "sources": [
+          {
+            "work": "ixtlilxochitl",
+            "ref": "History of the Chichimec nation"
+          }
+        ]
+      }
+    ],
+    "note": "Told by his descendant Ixtlilxochitl, who praises him."
+  },
+  {
+    "id": "cortes-marches-inland",
+    "title": "Cortés marches to Tenochtitlan",
+    "summary": "From the coast to the capital in under three months.",
+    "people": [
+      "hernan-cortes",
+      "malintzin"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1519,
+      "end": 1519
+    },
+    "sequence": 25190,
+    "traditions": [
+      "aztec"
+    ],
+    "event": "cortes-meets-moctezuma",
+    "stops": [
+      {
+        "place": "cozumel",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "Cortés breaks the images at the shrine. Malintzin joins him a few weeks later, in Tabasco.",
+        "sources": [
+          {
+            "work": "bernal-diaz",
+            "ref": "Cozumel"
+          }
+        ]
+      },
+      {
+        "place": "veracruz",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He lands and founds a town. Malintzin’s gift for languages is discovered.",
+        "sources": [
+          {
+            "work": "cortes-letters",
+            "ref": "First letter"
+          }
+        ]
+      },
+      {
+        "place": "tlaxcala",
+        "certainty": "known",
+        "by": "land",
+        "summary": "After hard fighting the Tlaxcalans become his allies.",
+        "sources": [
+          {
+            "work": "cortes-letters",
+            "ref": "Second letter"
+          }
+        ]
+      },
+      {
+        "place": "cholula",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He has thousands killed in the holy city.",
+        "sources": [
+          {
+            "work": "cortes-letters",
+            "ref": "Second letter"
+          }
+        ]
+      },
+      {
+        "place": "tenochtitlan",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Moctezuma receives him on 8 November.",
+        "event": "cortes-meets-moctezuma",
+        "sources": [
+          {
+            "work": "cortes-letters",
+            "ref": "Second letter"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "cuauhtemoc-last-march",
+    "title": "Cuauhtemoc’s last journey",
+    "summary": "The defeated king is taken south and hanged.",
+    "people": [
+      "cuauhtemoc"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1521,
+      "end": 1525
+    },
+    "sequence": 25210,
+    "traditions": [
+      "aztec"
+    ],
+    "stops": [
+      {
+        "place": "tlatelolco",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1521,
+          "end": 1521
+        },
+        "summary": "He surrenders after the siege.",
+        "event": "fall-of-tenochtitlan",
+        "sources": [
+          {
+            "work": "florentine-codex-text",
+            "ref": "Book 12"
+          }
+        ]
+      },
+      {
+        "place": "itzamkanac",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1525,
+          "end": 1525
+        },
+        "summary": "On the way to Honduras, Cortés accuses him of a plot and has him hanged.",
+        "sources": [
+          {
+            "work": "cortes-letters",
+            "ref": "Fifth letter"
+          },
+          {
+            "work": "bernal-diaz",
+            "ref": "The death of Cuauhtemoc"
+          }
+        ]
+      }
+    ],
+    "note": "Where he was buried is disputed."
+  },
+  {
+    "id": "the-twelve-walk-to-mexico",
+    "title": "The Twelve walk to Mexico City",
+    "summary": "They walk barefoot from the coast, about 400 kilometres.",
+    "people": [
+      "martin-de-valencia"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1524,
+      "end": 1524
+    },
+    "sequence": 25240,
+    "traditions": [
+      "aztec"
+    ],
+    "event": "twelve-franciscans",
+    "stops": [
+      {
+        "place": "veracruz",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "They land on 13 May.",
+        "sources": [
+          {
+            "work": "motolinia-history",
+            "ref": "The coming of the Twelve"
+          }
+        ]
+      },
+      {
+        "place": "tlaxcala",
+        "certainty": "known",
+        "by": "land",
+        "summary": "People pity them as “motolinia”, poor. One friar takes the word as his name.",
+        "sources": [
+          {
+            "work": "motolinia-history",
+            "ref": "The coming of the Twelve"
+          }
+        ]
+      },
+      {
+        "place": "mexico-city",
+        "certainty": "known",
+        "by": "land",
+        "summary": "Cortés kneels to kiss their hands before the Aztec nobles.",
+        "event": "twelve-franciscans",
+        "sources": [
+          {
+            "work": "bernal-diaz",
+            "ref": "The coming of the Twelve"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sahagun-gathers-knowledge",
+    "title": "Sahagún gathers the old knowledge",
+    "summary": "He spends sixty years in Mexico and writes in the language of its people.",
+    "people": [
+      "bernardino-de-sahagun"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1529,
+      "end": 1590
+    },
+    "sequence": 25290,
+    "traditions": [
+      "aztec"
+    ],
+    "event": "florentine-codex",
+    "stops": [
+      {
+        "place": "mexico-city",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1529,
+          "end": 1529
+        },
+        "summary": "He arrives from Spain.",
+        "sources": [
+          {
+            "work": "florentine-codex-text",
+            "ref": "Prologues"
+          }
+        ]
+      },
+      {
+        "place": "tlatelolco",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1536,
+          "end": 1540
+        },
+        "summary": "He teaches Latin to sons of nobles at the new college.",
+        "sources": [
+          {
+            "work": "florentine-codex-text",
+            "ref": "Prologues"
+          }
+        ]
+      },
+      {
+        "place": "tepeapulco",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1558,
+          "end": 1561
+        },
+        "summary": "He questions a dozen elders, who answer with paintings.",
+        "sources": [
+          {
+            "work": "florentine-codex-text",
+            "ref": "Book 2, prologue"
+          }
+        ]
+      },
+      {
+        "place": "tlatelolco",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1561,
+          "end": 1590
+        },
+        "summary": "He revises the work with his former students, and dies in the city in 1590.",
+        "event": "florentine-codex",
+        "sources": [
+          {
+            "work": "florentine-codex-text",
+            "ref": "Prologues"
+          }
+        ]
+      }
+    ]
+  }
+]

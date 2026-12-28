@@ -373,5 +373,45 @@
     "id": "roman-writers",
     "name": "Poets and writers",
     "tradition": "roman"
+  },
+  {
+    "id": "north-america-prophets",
+    "name": "Prophets and holy people",
+    "tradition": "north-america"
+  },
+  {
+    "id": "north-america-defenders",
+    "name": "Leaders and defenders",
+    "tradition": "north-america"
+  },
+  {
+    "id": "aztec-rulers",
+    "name": "Rulers and founders",
+    "tradition": "aztec"
+  },
+  {
+    "id": "aztec-witnesses",
+    "name": "The conquest and its witnesses",
+    "tradition": "aztec"
+  },
+  {
+    "id": "maya-classic",
+    "name": "Kings and queens of the great cities",
+    "tradition": "maya"
+  },
+  {
+    "id": "maya-conquest-people",
+    "name": "The Spanish conquest and after",
+    "tradition": "maya"
+  },
+  {
+    "id": "andes-inca-rulers",
+    "name": "Ancestors and Inca rulers",
+    "tradition": "andes"
+  },
+  {
+    "id": "andes-colonial-people",
+    "name": "Under Spanish rule",
+    "tradition": "andes"
   }
 ]
