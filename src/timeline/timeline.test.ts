@@ -6,7 +6,7 @@ import { BASES, followedJourneys, journeyLegs, keepFollowed, MAX_FOLLOWED, toggl
 import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels, stackSpans, toggleOpen, toPixel } from "./layout.ts";
 import { loadTimeline } from "./load.ts";
 import { boundsOf, eventPlaces, groupByPlace, mapLine } from "./map.ts";
-import { mergeBands } from "./merge.ts";
+import { chainOf, mergeBands } from "./merge.ts";
 import { buildLane, sharedPrologue } from "./placement.ts";
 import { buildTellings, tellOnce } from "./readings.ts";
 import type { EventDate, Journey, TimelineData, TimelineEvent } from "./types.ts";
@@ -68,6 +68,18 @@ test("closed neighbours share a line until they part, with nothing lost or drawn
   const withDawn = lanes.map((lane) => ({ ...lane, dawn: lane.points[0] }));
   assert.deepEqual(idsOf(mergeBands(withDawn, [link], [], new Set(all))), ["abcd", "ad", "v"], "each band keeps its own beginning");
   assert.equal(merge([], [{ ...link, tradition: "t", with: "v", until: "a" }]).branches.size, 0, "lines never cross a band between them");
+});
+
+test("a joined band can have another joined to it, which hands on what they all tell", () => {
+  const all = [event("a", 1, exact(-900), { traditions: ["t", "u", "w"] }), event("b", 2, exact(-800), { traditions: ["w"] }), event("c", 3, exact(-700), { traditions: ["t", "u"] }), event("d", 4, exact(-600), { traditions: ["u", "w"] }), event("e", 5, exact(-500), { traditions: ["w"] })];
+  const lanes = ["t", "u", "w"].map((id) => buildLane(id, all, eras)!);
+  const link = (tradition: string, other: string, until: string) => ({ tradition, with: other, until, label: "", note: "", certainty: "accepted" as const, sources: [] });
+  const { branches, guests, lanes: drawn } = mergeBands(lanes, [link("u", "t", "c"), link("w", "u", "d")], [], new Set(all));
+  assert.deepEqual(drawn.map(({ points }) => points.map((point) => point.event.id).join("")), ["abc", "d", "e"]);
+  assert.equal(guests.get(all[1]), "w", "an event handed on twice keeps its teller");
+  assert.deepEqual(chainOf(branches, "w").map(({ host }) => host), ["u", "t"]);
+  const early = mergeBands(lanes, [link("u", "t", "c"), link("w", "u", "a")], [], new Set(all)).branches;
+  assert.deepEqual(chainOf(early, "w").map(({ host }) => host), ["t"], "it leaves the first line itself when it parts before its neighbour does");
 });
 
 test("an event whose date contradicts the story order keeps its date", () => {

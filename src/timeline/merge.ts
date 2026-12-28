@@ -19,18 +19,33 @@ export interface MergedBands {
   guests: ReadonlyMap<TimelineEvent, string>;
 }
 
-/** Joins the lines of closed neighbours for as long as they tell one story. */
+/** The branches a tradition's line follows, from its own back to the first line it starts out on. A branch it has left by then is skipped. */
+export function chainOf(branches: MergedBands["branches"], tradition: string): Branch[] {
+  const chain: Branch[] = [];
+  for (let next = branches.get(tradition); next; next = branches.get(next.host)) {
+    if (chain.length && next.end >= chain.at(-1)!.end) chain[chain.length - 1] = { ...chain.at(-1)!, host: next.host };
+    else chain.push(next);
+  }
+  return chain;
+}
+
+/** Joins the lines of closed neighbours for as long as they tell one story. A joined band can have others joined to it. */
 export function mergeBands(lanes: Lane[], links: Link[], openTraditions: string[], visible: ReadonlySet<TimelineEvent>): MergedBands {
   const drawn = [...lanes];
   const branches = new Map<string, Branch>();
   const guests = new Map<TimelineEvent, string>();
   const placeOf = (id: string) => (openTraditions.includes(id) ? -1 : lanes.findIndex(({ tradition }) => tradition === id));
 
-  for (const link of links) {
+  const depthOf = (id: string): number => {
+    const link = links.find(({ tradition }) => tradition === id);
+    return link ? 1 + depthOf(link.with) : 0;
+  };
+  // The furthest branches first, so that a band hands on what has joined it.
+  for (const link of [...links].sort((a, b) => depthOf(b.tradition) - depthOf(a.tradition))) {
     const from = placeOf(link.tradition);
     const to = placeOf(link.with);
     if (from < 0 || to < 0 || Math.abs(from - to) !== 1) continue;
-    const branch = lanes[from];
+    const branch = drawn[from];
     const until = branch.points.find(({ event }) => event.id === link.until);
     if (!until) continue;
     const end = until.position;
@@ -50,7 +65,7 @@ export function mergeBands(lanes: Lane[], links: Link[], openTraditions: string[
     const isDawn = ({ event }: PlacedPoint) => event === branch.dawn?.event;
     const points = branch.points.filter((point) => point.position <= end && !isDawn(point));
     const spans = branch.spans.filter(({ start }) => start <= end);
-    for (const { event } of [...points, ...spans]) guests.set(event, link.tradition);
+    for (const { event } of [...points, ...spans]) if (!guests.has(event)) guests.set(event, link.tradition);
     drawn[to] = {
       ...host,
       points: join(host.points, points, ({ position }) => position),

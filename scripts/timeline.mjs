@@ -92,7 +92,7 @@ function formatDate({ precision, start, end }) {
   return { exact: text, approximate: `c. ${text}`, traditional: `${text} (traditional)` }[precision];
 }
 
-const SCRIPTURES = new Set(["bible", "hebrew-bible"]);
+const SCRIPTURES = new Set(["bible", "hebrew-bible", "orthodox-bible", "protestant-bible"]);
 const formatSource = ({ work, ref }) => (SCRIPTURES.has(work) ? ref : `${lookup.work.get(work).name}, ${ref}`);
 
 function formatLocations({ locations, route }) {
@@ -161,12 +161,21 @@ const checks = { ID, lookup, errors, validateSources, validateTraditions, valida
 validatePeople(people, groups, checks);
 validateJourneys(journeys, checks);
 validateReadings(readings, { events, people, journeys }, checks);
-for (const link of load("links")) {
+const links = load("links");
+/** Whether following a link from band to band leads back to where it started. */
+function goesRound({ tradition }) {
+  const seen = new Set();
+  for (let at = tradition; at && !seen.has(at); at = links.find((link) => link.tradition === at)?.with) seen.add(at);
+  return links.some((link) => seen.has(link.tradition) && link.with === tradition);
+}
+for (const link of links) {
   const fail = (message) => errors.push(`link ${link.tradition} with ${link.with}: ${message}`);
   validateTraditions([link.tradition, link.with], fail);
   const until = lookup.event.get(link.until);
   if (until?.kind !== "point") fail(`until must be a point event, not "${link.until}"`);
   else if (![link.tradition, link.with].every((id) => until.traditions.includes(id))) fail("until must be told by both");
+  if (links.filter(({ tradition }) => tradition === link.tradition).length > 1) fail("a tradition can only join one other");
+  if (goesRound(link)) fail("the links go round in a circle");
   if (!link.label || !link.note) fail("label and note are required");
   if (!["accepted", "debated"].includes(link.certainty)) fail(`unknown certainty "${link.certainty}"`);
   validateSources(link.sources, fail);
