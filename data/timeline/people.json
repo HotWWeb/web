@@ -2450,7 +2450,8 @@
     "group": "india-teachers",
     "sequence": 7010,
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "summary": "The 24th tirthankara of the Jains, who taught non-violence to all living beings."
   },
@@ -2460,7 +2461,8 @@
     "group": "india-teachers",
     "sequence": 7020,
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "summary": "Jain teacher said to have led monks to the south to escape a famine."
   },
@@ -2481,7 +2483,8 @@
     "group": "india-rulers",
     "sequence": 7040,
     "traditions": [
-      "india"
+      "india",
+      "jainism"
     ],
     "summary": "Founder of the Maurya Empire, who in Jain tradition died as a monk."
   },
@@ -2541,7 +2544,8 @@
     "group": "india-sikh-gurus",
     "sequence": 7100,
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "summary": "First Sikh Guru, who taught one God and the equality of all people."
   },
@@ -2551,7 +2555,8 @@
     "group": "india-sikh-gurus",
     "sequence": 7110,
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "summary": "Ninth Sikh Guru, beheaded in Delhi in 1675."
   },
@@ -2561,7 +2566,8 @@
     "group": "india-sikh-gurus",
     "sequence": 7120,
     "traditions": [
-      "india"
+      "india",
+      "sikhism"
     ],
     "summary": "Tenth Sikh Guru, who founded the Khalsa and made the scripture his successor."
   },
@@ -2594,7 +2600,8 @@
     "sequence": 7150,
     "traditions": [
       "india",
-      "hinduism"
+      "hinduism",
+      "jainism"
     ],
     "summary": "Leader of the struggle for independence through non-violence."
   },
@@ -3468,5 +3475,345 @@
       "roman"
     ],
     "summary": "A pagan nobleman of Gaul whose poem describes one of the last pagan views of Rome."
+  },
+  {
+    "id": "rishabha",
+    "name": "Rishabha",
+    "group": "jainism-tirthankaras",
+    "sequence": 12010,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "First of the 24 tirthankaras, also called Adinatha."
+  },
+  {
+    "id": "nemi",
+    "name": "Neminatha",
+    "group": "jainism-tirthankaras",
+    "sequence": 12020,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "The 22nd tirthankara, cousin of Krishna, who left his own wedding out of pity for animals."
+  },
+  {
+    "id": "parshva",
+    "name": "Parshva",
+    "group": "jainism-tirthankaras",
+    "sequence": 12030,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "The 23rd tirthankara, shown with a hood of snakes over his head."
+  },
+  {
+    "id": "gautama-indrabhuti",
+    "name": "Indrabhuti Gautama",
+    "group": "jainism-early",
+    "sequence": 12040,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "First disciple of Mahavira and leader of his monks."
+  },
+  {
+    "id": "sthulabhadra",
+    "name": "Sthulabhadra",
+    "group": "jainism-early",
+    "sequence": 12050,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Minister's son who gave up a dancer's love, and the last to learn all the old books."
+  },
+  {
+    "id": "kalaka",
+    "name": "Kalaka",
+    "group": "jainism-early",
+    "sequence": 12060,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Monk of legend who went beyond the Indus to rescue his sister."
+  },
+  {
+    "id": "umasvati",
+    "name": "Umasvati",
+    "group": "jainism-early",
+    "sequence": 12070,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Author of the Tattvartha Sutra, honoured by both branches."
+  },
+  {
+    "id": "haribhadra",
+    "name": "Haribhadra",
+    "group": "jainism-scholars",
+    "sequence": 12080,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Scholar of Chittor, known for fairness to his rivals."
+  },
+  {
+    "id": "hemachandra-monk",
+    "name": "Hemachandra",
+    "group": "jainism-scholars",
+    "sequence": 12090,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Scholar and adviser to the kings of Gujarat."
+  },
+  {
+    "id": "jinaprabha",
+    "name": "Jinaprabha",
+    "group": "jainism-scholars",
+    "sequence": 12100,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Monk at the court of Muhammad bin Tughluq, and author of a guide to holy places."
+  },
+  {
+    "id": "hiravijaya",
+    "name": "Hiravijaya",
+    "group": "jainism-scholars",
+    "sequence": 12110,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Head of the Tapa Gaccha, who walked to Akbar's court."
+  },
+  {
+    "id": "banarasidas-merchant",
+    "name": "Banarasidas",
+    "group": "jainism-scholars",
+    "sequence": 12120,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Merchant and poet of Agra who wrote the first autobiography in Hindi."
+  },
+  {
+    "id": "yashovijaya-monk",
+    "name": "Yashovijaya",
+    "group": "jainism-scholars",
+    "sequence": 12130,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Philosopher, logician and writer of hymns."
+  },
+  {
+    "id": "bhikshu",
+    "name": "Acharya Bhikshu",
+    "group": "jainism-reformers",
+    "sequence": 12140,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Founder of the Shvetambara Terapanth."
+  },
+  {
+    "id": "virchand-gandhi",
+    "name": "Virchand Gandhi",
+    "group": "jainism-modern",
+    "sequence": 12150,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Lawyer who spoke for the Jains in Chicago in 1893."
+  },
+  {
+    "id": "rajchandra",
+    "name": "Shrimad Rajchandra",
+    "group": "jainism-modern",
+    "sequence": 12160,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Jeweller, poet and mystic, spiritual guide of Mohandas Gandhi."
+  },
+  {
+    "id": "shantisagar",
+    "name": "Shantisagar",
+    "group": "jainism-modern",
+    "sequence": 12170,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Digambara monk who brought back the wandering life of naked monks."
+  },
+  {
+    "id": "tulsi-acharya",
+    "name": "Acharya Tulsi",
+    "group": "jainism-modern",
+    "sequence": 12180,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Ninth head of the Terapanth and founder of the Anuvrat movement."
+  },
+  {
+    "id": "sushil-kumar",
+    "name": "Sushil Kumar",
+    "group": "jainism-modern",
+    "sequence": 12190,
+    "traditions": [
+      "jainism"
+    ],
+    "summary": "Sthanakvasi monk who flew to America and founded Siddhachalam."
+  },
+  {
+    "id": "angad",
+    "name": "Guru Angad",
+    "group": "sikhism-gurus",
+    "sequence": 13010,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Second Guru, who gave the Gurmukhi script its settled form."
+  },
+  {
+    "id": "amar-das",
+    "name": "Guru Amar Das",
+    "group": "sikhism-gurus",
+    "sequence": 13020,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Third Guru, who fought caste and widow burning."
+  },
+  {
+    "id": "ram-das",
+    "name": "Guru Ram Das",
+    "group": "sikhism-gurus",
+    "sequence": 13030,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Fourth Guru, founder of Amritsar."
+  },
+  {
+    "id": "arjan",
+    "name": "Guru Arjan",
+    "group": "sikhism-gurus",
+    "sequence": 13040,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Fifth Guru, who gathered the scripture and died in Mughal hands."
+  },
+  {
+    "id": "hargobind",
+    "name": "Guru Hargobind",
+    "group": "sikhism-gurus",
+    "sequence": 13050,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Sixth Guru, who wore two swords."
+  },
+  {
+    "id": "har-krishan",
+    "name": "Guru Har Krishan",
+    "group": "sikhism-gurus",
+    "sequence": 13060,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Eighth Guru, who died as a child in Delhi."
+  },
+  {
+    "id": "gurdas-bhalla",
+    "name": "Bhai Gurdas",
+    "group": "sikhism-companions",
+    "sequence": 13070,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Poet and theologian who wrote out the first copy of the scripture."
+  },
+  {
+    "id": "mani-singh-scribe",
+    "name": "Bhai Mani Singh",
+    "group": "sikhism-companions",
+    "sequence": 13080,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Scribe of the scripture and keeper of the temple at Amritsar."
+  },
+  {
+    "id": "deep-singh",
+    "name": "Baba Deep Singh",
+    "group": "sikhism-companions",
+    "sequence": 13090,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Scholar and martyr of 1757."
+  },
+  {
+    "id": "banda-singh",
+    "name": "Banda Singh Bahadur",
+    "group": "sikhism-leaders",
+    "sequence": 13100,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Hermit turned general who led the first Sikh rule."
+  },
+  {
+    "id": "ahluwalia",
+    "name": "Jassa Singh Ahluwalia",
+    "group": "sikhism-leaders",
+    "sequence": 13110,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Commander of the joined Sikh misls."
+  },
+  {
+    "id": "ranjit-singh",
+    "name": "Ranjit Singh",
+    "group": "sikhism-leaders",
+    "sequence": 13120,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Maharaja of the Punjab, founder of the Sikh Empire."
+  },
+  {
+    "id": "duleep-singh",
+    "name": "Duleep Singh",
+    "group": "sikhism-leaders",
+    "sequence": 13130,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Last Maharaja of the Punjab, sent into exile in England."
+  },
+  {
+    "id": "ram-singh-kuka",
+    "name": "Ram Singh",
+    "group": "sikhism-modern",
+    "sequence": 13140,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Leader of the Namdharis, sent into exile in Burma."
+  },
+  {
+    "id": "gurdit-singh",
+    "name": "Gurdit Singh",
+    "group": "sikhism-modern",
+    "sequence": 13150,
+    "traditions": [
+      "sikhism"
+    ],
+    "summary": "Contractor who hired the Komagata Maru."
   }
 ]

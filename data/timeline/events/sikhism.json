@@ -1,0 +1,2272 @@
+[
+  {
+    "id": "one-maker-of-all",
+    "title": "One God, before there was anything",
+    "summary": "\"For endless ages there was only darkness.\" There was no earth or sky, no day or night, no Hindu or Muslim, and God sat alone in deep silence. With one word the whole vast creation came to be. When it happened no one knows, Guru Nanak sings, except the One who made it.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "sikhism-beginnings",
+    "region": "world",
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "adi-granth",
+        "ref": "Pages 1, 3–4 and 1035–1036"
+      }
+    ],
+    "note": "The scripture opens with Ik Onkar, \"there is one God\". It says that there are countless worlds."
+  },
+  {
+    "id": "farid-hymns",
+    "title": "Baba Farid sings in Punjabi",
+    "summary": "The Sufi saint Farid lives simply by a river crossing in the Punjab. Verses under his name, about death, longing and a humble heart, are placed in the Sikh scripture more than three centuries later.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1188,
+      "end": 1266
+    },
+    "sequence": 21880,
+    "era": "sikhism-beginnings",
+    "region": "india",
+    "place": "Pakpattan",
+    "locations": [
+      {
+        "place": "pakpattan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism",
+      "islam"
+    ],
+    "sources": [
+      {
+        "work": "adi-granth",
+        "ref": "Pages 488 and 1377–1384"
+      }
+    ],
+    "note": "Some scholars think that a later saint of his line wrote part of them."
+  },
+  {
+    "id": "namdev-hymns",
+    "title": "Namdev, the tailor",
+    "summary": "A tailor of low caste is turned out of a temple, and the temple turns round to face him. Sixty of his hymns are in the Sikh scripture. By tradition he spent his last years at Ghuman in the Punjab.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1270,
+      "end": 1350
+    },
+    "sequence": 22700,
+    "era": "sikhism-beginnings",
+    "region": "india",
+    "place": "Pandharpur and Ghuman",
+    "locations": [
+      {
+        "place": "pandharpur",
+        "certainty": "known"
+      },
+      {
+        "place": "ghuman",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "sikhism",
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "adi-granth",
+        "ref": "Hymns of Namdev"
+      }
+    ]
+  },
+  {
+    "id": "birth-of-nanak",
+    "title": "Birth of Guru Nanak",
+    "summary": "Nanak is born to a village accountant's family. Stories tell that a cobra shades his face as he sleeps, and that he spends the money meant for trade on food for hungry holy men, and calls it the best bargain.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1469,
+      "end": 1469
+    },
+    "sequence": 24690,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "Talwandi, now Nankana Sahib",
+    "locations": [
+      {
+        "place": "nankana-sahib",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "janamsakhis",
+        "ref": "Birth of Guru Nanak"
+      },
+      {
+        "work": "bhai-gurdas",
+        "ref": "Var 1, Verse 27"
+      }
+    ],
+    "note": "Early accounts give April. Most Sikhs celebrate his birth on the full moon of autumn, in October or November."
+  },
+  {
+    "id": "nanak-refuses-the-thread",
+    "title": "Nanak will not wear the thread",
+    "summary": "When the priest comes to tie on the sacred thread of the upper castes, the boy asks for one that will never break or burn: mercy for its cotton, contentment for its yarn and truth for its twist.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1478,
+      "end": 1480
+    },
+    "sequence": 24780,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "Talwandi, now Nankana Sahib",
+    "locations": [
+      {
+        "place": "nankana-sahib",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "adi-granth",
+        "ref": "Page 471"
+      },
+      {
+        "work": "janamsakhis",
+        "ref": "Childhood of Guru Nanak"
+      }
+    ],
+    "note": "The hymn is his. That he sang it as a boy is later tradition."
+  },
+  {
+    "id": "nanak-travels-far",
+    "title": "Guru Nanak's long journeys",
+    "summary": "With Mardana, a Muslim musician, Nanak walks to holy places of Hindus, Buddhists and Muslims. At Mecca, it is told, he lies with his feet towards the Kaaba. Scolded for it, he asks to have his feet turned to where God is not.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1500,
+      "end": 1524
+    },
+    "sequence": 25000,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "From Assam to Mecca, in tradition",
+    "locations": [
+      {
+        "place": "haridwar",
+        "certainty": "traditional"
+      },
+      {
+        "place": "varanasi",
+        "certainty": "traditional"
+      },
+      {
+        "place": "puri",
+        "certainty": "traditional"
+      },
+      {
+        "place": "mecca",
+        "certainty": "traditional"
+      },
+      {
+        "place": "baghdad",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "janamsakhis",
+        "ref": "Journeys of Guru Nanak"
+      },
+      {
+        "work": "bhai-gurdas",
+        "ref": "Var 1, Verses 24–44"
+      }
+    ],
+    "note": "How far he went is debated. An inscription once seen in Baghdad has been read in different ways."
+  },
+  {
+    "id": "babur-sacks-eminabad",
+    "title": "Nanak sees Babur's army",
+    "summary": "Babur's soldiers sack the town of Saidpur. \"There was such slaughter, such crying,\" Nanak asks God. \"Did you not feel pain?\" His four hymns on it are a rare record from those who suffered. By tradition he was made to grind corn in the prison there.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1520,
+      "end": 1521
+    },
+    "sequence": 25200,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "Saidpur, now Eminabad",
+    "locations": [
+      {
+        "place": "eminabad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "adi-granth",
+        "ref": "Pages 360, 417–418 and 722–723"
+      },
+      {
+        "work": "baburnama",
+        "ref": "Expedition of 1519–1520"
+      }
+    ]
+  },
+  {
+    "id": "kartarpur-founded",
+    "title": "A village where all work and eat together",
+    "summary": "Nanak settles down as a farmer. People of every caste join him to work the fields, sing at dawn and dusk and share one kitchen, the langar. It is the first Sikh community.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1520,
+      "end": 1524
+    },
+    "sequence": 25201,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "Kartarpur, on the Ravi",
+    "locations": [
+      {
+        "place": "kartarpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "bhai-gurdas",
+        "ref": "Var 1, Verse 38"
+      },
+      {
+        "work": "janamsakhis",
+        "ref": "Kartarpur"
+      }
+    ]
+  },
+  {
+    "id": "nanak-dies",
+    "title": "Hindus and Muslims both claim Nanak",
+    "summary": "Nanak passes over his own sons and bows to his follower Lehna, whom he names Angad, \"my own limb\". When he dies, it is told, Hindus want to burn his body and Muslims to bury it. Under the sheet they find only flowers, and share them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1539,
+      "end": 1539
+    },
+    "sequence": 25390,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "Kartarpur",
+    "locations": [
+      {
+        "place": "kartarpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "bhai-gurdas",
+        "ref": "Var 1, Verse 45"
+      },
+      {
+        "work": "janamsakhis",
+        "ref": "Death of Guru Nanak"
+      }
+    ]
+  },
+  {
+    "id": "gurmukhi-script",
+    "title": "A script and a kitchen",
+    "summary": "Guru Angad has Nanak's hymns written in Gurmukhi, \"from the Guru's mouth\", the script of Punjabi in India today. His wife, Khivi, runs the free kitchen. The scripture praises her rice pudding with butter, the only wife of a Guru whom it names.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1539,
+      "end": 1552
+    },
+    "sequence": 25391,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "Khadur Sahib",
+    "locations": [
+      {
+        "place": "khadur-sahib",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "adi-granth",
+        "ref": "Pages 966–968"
+      },
+      {
+        "work": "mahima-prakash",
+        "ref": "Life of Guru Angad"
+      }
+    ],
+    "note": "He gave the script its settled form. Letters like it are older."
+  },
+  {
+    "id": "amar-das-reforms",
+    "title": "Guru Amar Das: first eat together",
+    "summary": "The third Guru, chosen at 73, asks all visitors to sit in a row and eat before they see him. He speaks against widow burning and the veil, sends out local leaders, some of them women, and digs a well with 84 steps for pilgrims.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1552,
+      "end": 1574
+    },
+    "sequence": 25520,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "Goindwal",
+    "locations": [
+      {
+        "place": "goindwal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "adi-granth",
+        "ref": "Pages 787 and 917–922"
+      },
+      {
+        "work": "mahima-prakash",
+        "ref": "Life of Guru Amar Das"
+      }
+    ]
+  },
+  {
+    "id": "akbar-at-goindwal",
+    "title": "Akbar eats with the Sikhs",
+    "summary": "Sikhs tell that the emperor Akbar visits Goindwal and sits on the ground to eat in the common kitchen. He offers land, which the Guru gives to his daughter Bhani.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1567,
+      "end": 1571
+    },
+    "sequence": 25670,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "Goindwal",
+    "locations": [
+      {
+        "place": "goindwal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "mahima-prakash",
+        "ref": "Life of Guru Amar Das"
+      },
+      {
+        "work": "suraj-prakash",
+        "ref": "Life of Guru Amar Das"
+      }
+    ],
+    "note": "Mughal chronicles record only a visit in 1598, to Guru Arjan."
+  },
+  {
+    "id": "amritsar-founded",
+    "title": "Guru Ram Das digs the pool of Amritsar",
+    "summary": "The fourth Guru founds a town around a pool, and invites traders of 52 crafts. The pool, Amritsar, \"pool of nectar\", gives the town its name. Sikhs marry to his hymn of four verses, walking round the scripture once for each.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1574,
+      "end": 1577
+    },
+    "sequence": 25740,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "Amritsar",
+    "locations": [
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "adi-granth",
+        "ref": "Pages 305–306 and 773–774"
+      },
+      {
+        "work": "bhai-gurdas",
+        "ref": "Var 1, Verse 47"
+      }
+    ]
+  },
+  {
+    "id": "tarn-taran",
+    "title": "Guru Arjan builds towns, and Sikhs give a tenth",
+    "summary": "Guru Arjan digs another great pool at Tarn Taran, where people with leprosy are cared for. Sikhs now give a tenth of what they earn, and agents bring it in from as far as Kabul.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1590,
+      "end": 1596
+    },
+    "sequence": 25900,
+    "era": "sikhism-first-gurus",
+    "region": "india",
+    "place": "Tarn Taran",
+    "locations": [
+      {
+        "place": "tarn-taran",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "bhai-gurdas",
+        "ref": "Var 24"
+      },
+      {
+        "work": "dabistan",
+        "ref": "On the Sikhs"
+      }
+    ],
+    "note": "Sources give 1590 or 1596."
+  },
+  {
+    "id": "two-swords",
+    "title": "The Guru puts on two swords",
+    "summary": "Aged about eleven, Guru Hargobind wears one sword for the spirit and one for the world. Facing the temple he builds the Akal Takht, \"throne of the Timeless One\", where he hears disputes, and keeps horses, hawks and soldiers. Decisions for all Sikhs are still announced there.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1606,
+      "end": 1606
+    },
+    "sequence": 26061,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Akal Takht, Amritsar",
+    "locations": [
+      {
+        "place": "akal-takht",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "bhai-gurdas",
+        "ref": "Var 26, Verse 24"
+      },
+      {
+        "work": "gurbilas",
+        "ref": "Life of the sixth Guru"
+      }
+    ],
+    "note": "Some date the platform to 1609."
+  },
+  {
+    "id": "release-from-gwalior",
+    "title": "Fifty-two princes hold on to the Guru's cloak",
+    "summary": "Jahangir locks Guru Hargobind in Gwalior Fort. Told that he may go with as many princes as can hold his cloak, he has one made with 52 tassels, and all go free. Sikhs light lamps for this at Diwali, and call the day Bandi Chhor, \"release of the prisoners\".",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1609,
+      "end": 1619
+    },
+    "sequence": 26090,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Gwalior Fort",
+    "locations": [
+      {
+        "place": "gwalior",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "dabistan",
+        "ref": "On the Sikhs"
+      },
+      {
+        "work": "gurbilas",
+        "ref": "Life of the sixth Guru"
+      }
+    ],
+    "note": "The length of his time in prison is debated, from about two years to twelve. The story of the cloak is later."
+  },
+  {
+    "id": "first-battles",
+    "title": "The first battles with the Mughals",
+    "summary": "A quarrel over a hawk, it is told, sets off fighting with Shah Jahan's men. Guru Hargobind wins several battles, some with Muslim Pathans at his side, then withdraws to the hills at Kiratpur. No Guru will live at Amritsar again.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1628,
+      "end": 1635
+    },
+    "sequence": 26280,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Amritsar and Kartarpur, Jalandhar",
+    "locations": [
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      },
+      {
+        "place": "kartarpur-jalandhar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "dabistan",
+        "ref": "On the Sikhs"
+      },
+      {
+        "work": "gurbilas",
+        "ref": "Life of the sixth Guru"
+      }
+    ]
+  },
+  {
+    "id": "har-rai",
+    "title": "Guru Har Rai's garden of medicine",
+    "summary": "The seventh Guru keeps soldiers but fights no war. He grows healing herbs, and it is told that they cured Prince Dara Shukoh. When Aurangzeb asks questions, the Guru sends his son Ram Rai, who changes a word of scripture to please him. The Guru never sees Ram Rai again.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1644,
+      "end": 1661
+    },
+    "sequence": 26440,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Kiratpur",
+    "locations": [
+      {
+        "place": "kiratpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "dabistan",
+        "ref": "On the Sikhs"
+      },
+      {
+        "work": "mahima-prakash",
+        "ref": "Life of Guru Har Rai"
+      }
+    ]
+  },
+  {
+    "id": "child-guru",
+    "title": "The child Guru",
+    "summary": "Har Krishan becomes the eighth Guru at five. Called to Delhi by Aurangzeb, he helps the sick in an epidemic, catches smallpox and dies at seven. His last words are \"Baba, at Bakala\", a clue to the next Guru.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1661,
+      "end": 1664
+    },
+    "sequence": 26610,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Gurdwara Bangla Sahib, Delhi",
+    "locations": [
+      {
+        "place": "bangla-sahib",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "mahima-prakash",
+        "ref": "Life of Guru Har Krishan"
+      },
+      {
+        "work": "suraj-prakash",
+        "ref": "Life of Guru Har Krishan"
+      }
+    ]
+  },
+  {
+    "id": "found-at-bakala",
+    "title": "\"I have found the Guru!\"",
+    "summary": "At Bakala 22 men claim to be the Guru. The merchant Makhan Shah, saved from a storm at sea, bows to each with two coins. The quiet Tegh Bahadur alone asks for the 500 that he had promised in his prayer. Makhan Shah shouts it from a rooftop.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1664,
+      "end": 1664
+    },
+    "sequence": 26640,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Baba Bakala",
+    "locations": [
+      {
+        "place": "bakala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "suraj-prakash",
+        "ref": "Life of Guru Tegh Bahadur"
+      },
+      {
+        "work": "gurbilas",
+        "ref": "Life of the tenth Guru"
+      }
+    ],
+    "note": "The story is told in later books."
+  },
+  {
+    "id": "anandpur-founded",
+    "title": "A new town in the hills",
+    "summary": "Rivals bar Guru Tegh Bahadur from the temple at Amritsar. He buys land below the Himalayas and founds a village, later called Anandpur, \"city of bliss\". Then he travels east as far as Assam.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1665,
+      "end": 1665
+    },
+    "sequence": 26650,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Anandpur Sahib",
+    "locations": [
+      {
+        "place": "anandpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "hukamnamas",
+        "ref": "Letters of Guru Tegh Bahadur"
+      },
+      {
+        "work": "bachittar-natak",
+        "ref": "Chapter 7"
+      }
+    ]
+  },
+  {
+    "id": "birth-of-gobind",
+    "title": "Birth of Guru Gobind Singh",
+    "summary": "Gobind is born at Patna while his father is away in the east. In his own poem he tells how God called him from deep meditation to \"spread the faith\" and \"destroy tyrants\". The place is now one of the five seats of Sikh authority.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1666,
+      "end": 1666
+    },
+    "sequence": 26660,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Patna",
+    "locations": [
+      {
+        "place": "patna-sahib",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "bachittar-natak",
+        "ref": "Chapter 7"
+      }
+    ],
+    "note": "Some early sources give 1661."
+  },
+  {
+    "id": "paonta-and-bhangani",
+    "title": "Poets and a battle at Paonta",
+    "summary": "At Paonta on the river Yamuna the young Guru gathers 52 poets and writes himself. The kings of the hills attack him at Bhangani. He wins, and sings of how he aimed his arrows.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1685,
+      "end": 1688
+    },
+    "sequence": 26850,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Paonta Sahib and Bhangani",
+    "locations": [
+      {
+        "place": "paonta-sahib",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "bachittar-natak",
+        "ref": "Chapter 8"
+      }
+    ],
+    "note": "The battle is dated to 1686 or 1688."
+  },
+  {
+    "id": "siege-of-anandpur",
+    "title": "The Guru loses his home and his four sons",
+    "summary": "After months of siege, Mughals and hill kings swear on the Qur'an and the cow to let the Sikhs leave Anandpur, and then attack. Two sons die in battle at Chamkaur. The two youngest, about nine and six, will not change their faith, and are bricked up at Sirhind.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1704,
+      "end": 1705
+    },
+    "sequence": 27040,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Anandpur, Chamkaur and Sirhind",
+    "locations": [
+      {
+        "place": "anandpur",
+        "certainty": "known"
+      },
+      {
+        "place": "chamkaur",
+        "certainty": "known"
+      },
+      {
+        "place": "sirhind",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "zafarnama-letter",
+        "ref": "Verses 13–45 and 78"
+      },
+      {
+        "work": "sri-gur-sobha",
+        "ref": "Chapters 11–12"
+      }
+    ],
+    "note": "Tradition gives December 1704. Many historians prefer December 1705."
+  },
+  {
+    "id": "muktsar",
+    "title": "The forty who came back",
+    "summary": "Forty Sikhs had signed a paper giving up the Guru during the siege. A woman, Mai Bhago, shames them into turning back, and leads them against the army that is hunting him. The Guru tears up the paper as the last of them dies. They are called the forty freed ones.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1705,
+      "end": 1705
+    },
+    "sequence": 27050,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Muktsar",
+    "locations": [
+      {
+        "place": "muktsar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "sri-gur-sobha",
+        "ref": "Later chapters"
+      },
+      {
+        "work": "suraj-prakash",
+        "ref": "Life of Guru Gobind Singh"
+      }
+    ]
+  },
+  {
+    "id": "zafarnama",
+    "title": "A letter of victory to Aurangzeb",
+    "summary": "In Persian verse Guru Gobind Singh tells the emperor that he has broken his oath. \"When all other ways have failed, it is right to draw the sword.\" Aurangzeb asks him to come, but dies before they can meet.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1705,
+      "end": 1706
+    },
+    "sequence": 27051,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Dina",
+    "locations": [
+      {
+        "place": "dina",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "zafarnama-letter",
+        "ref": "Whole letter"
+      }
+    ]
+  },
+  {
+    "id": "damdama-text",
+    "title": "The scripture is made complete",
+    "summary": "By tradition Guru Gobind Singh dictates the whole scripture at Damdama to Mani Singh, and adds the hymns of his father. Every copy today has the same 1,430 pages.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1705,
+      "end": 1706
+    },
+    "sequence": 27052,
+    "era": "sikhism-mughal-gurus",
+    "region": "india",
+    "place": "Damdama Sahib, Talwandi Sabo",
+    "locations": [
+      {
+        "place": "talwandi-sabo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "suraj-prakash",
+        "ref": "Life of Guru Gobind Singh"
+      },
+      {
+        "work": "adi-granth",
+        "ref": "Hymns of Guru Tegh Bahadur"
+      }
+    ],
+    "note": "Scholars know of copies with his father's hymns from before this. The page numbers were settled later, in print."
+  },
+  {
+    "id": "banda-takes-sirhind",
+    "title": "Banda Singh takes Sirhind",
+    "summary": "A hermit whom the Guru met at Nanded comes to the Punjab with five arrows and his letter. Peasants flock to him. They kill the governor who had the Guru's sons put to death, and sack Sirhind. Banda gives land to those who plough it, and strikes coins in the Gurus' names.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1709,
+      "end": 1710
+    },
+    "sequence": 27090,
+    "era": "sikhism-persecution",
+    "region": "india",
+    "place": "Sirhind and Lohgarh",
+    "locations": [
+      {
+        "place": "sirhind",
+        "certainty": "known"
+      },
+      {
+        "place": "lohgarh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "hukamnamas",
+        "ref": "Letter of Banda Singh, 1710"
+      },
+      {
+        "work": "panth-prakash",
+        "ref": "Story of Banda"
+      }
+    ]
+  },
+  {
+    "id": "banda-executed",
+    "title": "Banda and 700 Sikhs are put to death",
+    "summary": "Starved out after eight months, Banda is taken to Delhi in an iron cage. A hundred of his men are beheaded each day. English envoys write that \"not one\" gave up his faith to be spared. Banda is made to hold his small son as the boy is killed, and is then torn apart.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1716,
+      "end": 1716
+    },
+    "sequence": 27160,
+    "era": "sikhism-persecution",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "surman-letter",
+        "ref": "Whole letter"
+      }
+    ]
+  },
+  {
+    "id": "mani-singh",
+    "title": "Mani Singh is cut apart, joint by joint",
+    "summary": "Mani Singh, keeper of the temple at Amritsar, promises the governor a payment for leave to hold the Diwali fair. When troops frighten the pilgrims away and he cannot pay, he is sentenced to be cut limb from limb. He tells the man with the blade not to skip a joint.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1734,
+      "end": 1738
+    },
+    "sequence": 27340,
+    "era": "sikhism-persecution",
+    "region": "india",
+    "place": "Lahore",
+    "locations": [
+      {
+        "place": "lahore",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "panth-prakash",
+        "ref": "Story of Mani Singh"
+      }
+    ],
+    "note": "Sources give 1734, 1737 or 1738."
+  },
+  {
+    "id": "small-holocaust-1746",
+    "title": "The Small Holocaust",
+    "summary": "A Mughal minister at Lahore, whose brother was killed by Sikhs, swears to wipe them out. His army hunts them through marshes and forest. About 7,000 are killed, and 3,000 more are taken to Lahore and beheaded.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1746,
+      "end": 1746
+    },
+    "sequence": 27460,
+    "era": "sikhism-persecution",
+    "region": "india",
+    "place": "Kahnuwan marshes",
+    "locations": [
+      {
+        "place": "kahnuwan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "panth-prakash",
+        "ref": "The Small Holocaust"
+      }
+    ]
+  },
+  {
+    "id": "sikh-misls",
+    "title": "The Sikh misls",
+    "summary": "Sikh bands join in one army, the Dal Khalsa, under Jassa Singh Ahluwalia. Some twelve misls each hold their own land. Twice a year they meet at Amritsar and decide together, with the scripture before them.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1748,
+      "end": 1799
+    },
+    "sequence": 27480,
+    "era": "sikhism-persecution",
+    "region": "india",
+    "place": "Punjab",
+    "locations": [
+      {
+        "place": "punjab",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "sikhism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "panth-prakash",
+        "ref": "Founding of the Dal Khalsa"
+      },
+      {
+        "work": "sikh-coins",
+        "ref": "Coins of Lahore and Amritsar, from 1765"
+      }
+    ]
+  },
+  {
+    "id": "baba-deep-singh",
+    "title": "Baba Deep Singh rides for the temple",
+    "summary": "Afghans under Ahmad Shah Durrani wreck the temple at Amritsar and fill the pool with rubbish. Deep Singh, a scholar of 75, vows to free it. It is told that his head is cut off, and that he holds it in one hand and fights on until he falls beside the pool.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1757,
+      "end": 1757
+    },
+    "sequence": 27570,
+    "era": "sikhism-persecution",
+    "region": "india",
+    "place": "Tarn Taran to Amritsar",
+    "locations": [
+      {
+        "place": "talwandi-sabo",
+        "certainty": "known"
+      },
+      {
+        "place": "tarn-taran",
+        "certainty": "known"
+      },
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "panth-prakash",
+        "ref": "Stories of the martyrs"
+      },
+      {
+        "work": "suraj-prakash",
+        "ref": "Later tradition"
+      }
+    ]
+  },
+  {
+    "id": "great-holocaust-1762",
+    "title": "The Great Holocaust",
+    "summary": "Ahmad Shah Durrani overtakes a long column of Sikh families. Fighters form a moving wall around them, but many thousands die in one day. The Afghans then blow up the temple at Amritsar. The Sikhs meet in the ruins that autumn, and start to rebuild it by 1764.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1762,
+      "end": 1762
+    },
+    "sequence": 27620,
+    "era": "sikhism-persecution",
+    "region": "india",
+    "place": "Kup, near Malerkotla",
+    "locations": [
+      {
+        "place": "kup",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "panth-prakash",
+        "ref": "The Great Holocaust"
+      }
+    ],
+    "note": "Estimates run from 5,000 to 50,000 dead."
+  },
+  {
+    "id": "sikhs-in-delhi",
+    "title": "Baghel Singh builds the gurdwaras of Delhi",
+    "summary": "Sikhs ride into the Red Fort. The powerless emperor makes peace, and lets Baghel Singh stay with his men to build seven gurdwaras, one of them where Guru Tegh Bahadur was beheaded.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1783,
+      "end": 1783
+    },
+    "sequence": 27830,
+    "era": "sikhism-persecution",
+    "region": "india",
+    "place": "Red Fort, Delhi",
+    "locations": [
+      {
+        "place": "red-fort",
+        "certainty": "known"
+      },
+      {
+        "place": "chandni-chowk",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "panth-prakash",
+        "ref": "Baghel Singh in Delhi"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Baghel Singh"
+      }
+    ]
+  },
+  {
+    "id": "temple-turns-gold",
+    "title": "The temple at Amritsar is covered in gold",
+    "summary": "Ranjit Singh has the temple rebuilt in marble and copper, and its upper floors covered in gold leaf. He strikes coins in Guru Nanak's name, not his own. He also builds the shrine at Nanded, where the last Guru died.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1809,
+      "end": 1830
+    },
+    "sequence": 28090,
+    "era": "sikhism-empire",
+    "region": "india",
+    "place": "Amritsar",
+    "locations": [
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "umdat-ut-tawarikh",
+        "ref": "Whole work"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Golden Temple"
+      }
+    ]
+  },
+  {
+    "id": "punjab-annexed",
+    "title": "Britain takes the Punjab",
+    "summary": "After Ranjit Singh's death four rulers fall in six years. The Sikhs lose two hard wars with the East India Company. The boy king Duleep Singh signs away his kingdom and the Koh-i-Noor diamond.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1845,
+      "end": 1849
+    },
+    "sequence": 28450,
+    "era": "sikhism-empire",
+    "region": "india",
+    "place": "Lahore",
+    "locations": [
+      {
+        "place": "lahore",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "treaty-texts",
+        "ref": "Treaties of Lahore, 1846 and 1849"
+      }
+    ]
+  },
+  {
+    "id": "nirankaris",
+    "title": "Baba Dayal calls Sikhs back to a formless God",
+    "summary": "Dayal Das of Rawalpindi speaks out against idols and Brahmin rites in Sikh homes. His followers, the Nirankaris, marry before the scripture alone, a custom that all Sikhs later take up.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1851,
+      "end": 1855
+    },
+    "sequence": 28510,
+    "era": "sikhism-british",
+    "region": "india",
+    "place": "Rawalpindi",
+    "locations": [
+      {
+        "place": "rawalpindi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "nirankari-records",
+        "ref": "Whole code"
+      }
+    ]
+  },
+  {
+    "id": "duleep-singh-converts",
+    "title": "The last Maharaja becomes a Christian",
+    "summary": "Cut off from his mother and his people, Duleep Singh is baptised at 14 and sent to England. Many Sikhs fear for their faith. In 1886 he takes Sikh initiation again, on his way to India, but Britain never lets him back into the Punjab.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1853,
+      "end": 1854
+    },
+    "sequence": 28530,
+    "era": "sikhism-british",
+    "region": "india",
+    "place": "Fatehgarh, Uttar Pradesh",
+    "locations": [
+      {
+        "place": "fatehgarh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "login-memoir",
+        "ref": "Whole book"
+      }
+    ]
+  },
+  {
+    "id": "namdharis-executed",
+    "title": "Namdharis are blown from cannons",
+    "summary": "Ram Singh teaches plain white clothes, simple weddings and the boycott of British cloth, courts and schools. After some of his Namdharis attack Malerkotla over the killing of cows, a British officer has more than 60 shot from cannons without trial. Ram Singh is sent to Burma for life.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1857,
+      "end": 1872
+    },
+    "sequence": 28570,
+    "era": "sikhism-british",
+    "region": "india",
+    "place": "Bhaini Sahib and Malerkotla",
+    "locations": [
+      {
+        "place": "bhaini-sahib",
+        "certainty": "known"
+      },
+      {
+        "place": "malerkotla",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "british-punjab-records",
+        "ref": "Papers on the Kuka outbreak, 1872"
+      }
+    ],
+    "note": "Namdharis hold that the line of living Gurus did not end, and that Ram Singh is one of them."
+  },
+  {
+    "id": "singh-sabha",
+    "title": "The Singh Sabha reform",
+    "summary": "After four Sikh schoolboys say that they will become Christians, Sikhs found the Singh Sabha. Such societies spread across the Punjab. They open schools and presses, and teach a clear Sikh way of life. Khalsa College opens at Amritsar in 1892.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1873,
+      "end": 1892
+    },
+    "sequence": 28730,
+    "era": "sikhism-british",
+    "region": "india",
+    "place": "Amritsar and Lahore",
+    "locations": [
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      },
+      {
+        "place": "lahore",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "singh-sabha-records",
+        "ref": "Rules of the Amritsar and Lahore Sabhas"
+      }
+    ]
+  },
+  {
+    "id": "saragarhi",
+    "title": "Twenty-one men at Saragarhi",
+    "summary": "The British count Sikhs among their \"martial races\", and recruit many. At a signal post on the Afghan frontier 21 Sikhs hold out against thousands of tribesmen until the last is dead. Sikhs still mark the day.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1897,
+      "end": 1897
+    },
+    "sequence": 28970,
+    "era": "sikhism-british",
+    "region": "india",
+    "place": "Saragarhi, now in Pakistan",
+    "locations": [
+      {
+        "place": "saragarhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "british-punjab-records",
+        "ref": "Dispatches of the Tirah campaign, 1897"
+      }
+    ]
+  },
+  {
+    "id": "ham-hindu-nahin",
+    "title": "\"We are not Hindus\"",
+    "summary": "Kahn Singh of Nabha answers those who call Sikhs a kind of Hindu. In 1905 the images of Hindu gods are taken out of the Golden Temple's grounds. In 1909 the law accepts Sikh weddings, and Macauliffe prints his great English work on the Gurus.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1898,
+      "end": 1909
+    },
+    "sequence": 28980,
+    "era": "sikhism-british",
+    "region": "india",
+    "place": "Nabha and Amritsar",
+    "locations": [
+      {
+        "place": "nabha",
+        "certainty": "known"
+      },
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "nabha-book",
+        "ref": "Whole book"
+      },
+      {
+        "work": "macauliffe",
+        "ref": "Whole work"
+      },
+      {
+        "work": "raj-documents",
+        "ref": "Anand Marriage Act, 1909"
+      }
+    ]
+  },
+  {
+    "id": "first-western-gurdwaras",
+    "title": "Gurdwaras in North America",
+    "summary": "Farm and sawmill workers build the first Sikh houses of worship on the Pacific coast. The one at Abbotsford still stands. Stockton feeds anyone who comes, and becomes a base of the Ghadar party, which wants to throw the British out of India.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1905,
+      "end": 1912
+    },
+    "sequence": 29050,
+    "era": "sikhism-british",
+    "region": "americas",
+    "place": "Vancouver, Abbotsford and Stockton",
+    "locations": [
+      {
+        "place": "vancouver",
+        "certainty": "known"
+      },
+      {
+        "place": "abbotsford",
+        "certainty": "known"
+      },
+      {
+        "place": "stockton",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Gur Sikh Temple"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Gurdwara Sahib of Stockton"
+      }
+    ]
+  },
+  {
+    "id": "komagata-maru",
+    "title": "The Komagata Maru is turned away",
+    "summary": "Gurdit Singh brings 376 passengers, most of them Sikhs, to Vancouver. Canada keeps them on the ship for two months and sends almost all of them back. Near Calcutta police fire on them, and about 20 are killed. Canada apologises in 2016.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1914,
+      "end": 1914
+    },
+    "sequence": 29140,
+    "era": "sikhism-british",
+    "region": "americas",
+    "place": "Vancouver and Budge Budge",
+    "locations": [
+      {
+        "place": "hong-kong",
+        "certainty": "known"
+      },
+      {
+        "place": "yokohama",
+        "certainty": "known"
+      },
+      {
+        "place": "vancouver",
+        "certainty": "known"
+      },
+      {
+        "place": "budge-budge",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "sikhism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "komagata-inquiry",
+        "ref": "Canadian and Indian reports"
+      }
+    ]
+  },
+  {
+    "id": "nankana-massacre",
+    "title": "Killings at Guru Nanak's birthplace",
+    "summary": "Sikh volunteers go unarmed to take back the shrine of Nanak's birth from its corrupt keeper. His hired men shut the gates and kill at least 140 of them. The keys are given to the Sikhs within days.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1921,
+      "end": 1921
+    },
+    "sequence": 29210,
+    "era": "sikhism-british",
+    "region": "india",
+    "place": "Nankana Sahib",
+    "locations": [
+      {
+        "place": "nankana-sahib",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of February and March 1921"
+      }
+    ],
+    "note": "Figures run from 140 to 260."
+  },
+  {
+    "id": "sikh-code-of-conduct",
+    "title": "One code for Sikh life",
+    "summary": "After years of drafts the elected committee that runs the shrines approves the Rehat Maryada. It sets out who is a Sikh, the daily prayers, naming, weddings and funerals, and gives women and men the same part.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1945,
+      "end": 1950
+    },
+    "sequence": 29450,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Amritsar",
+    "locations": [
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "rehat-maryada-text",
+        "ref": "Whole code"
+      }
+    ],
+    "note": "It was approved in 1945 and changed slightly in 1950."
+  },
+  {
+    "id": "punjabi-suba",
+    "title": "A state where Punjabi is spoken",
+    "summary": "After years of marches, fasts and tens of thousands of arrests, India draws a new Punjab around the Punjabi language. It is the only state with a Sikh majority. Quarrels over its capital and rivers stay open.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1966,
+      "end": 1966
+    },
+    "sequence": 29660,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Chandigarh",
+    "locations": [
+      {
+        "place": "chandigarh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "india-acts",
+        "ref": "Punjab Reorganisation Act, 1966"
+      }
+    ]
+  },
+  {
+    "id": "american-sikhs",
+    "title": "Americans become Sikhs",
+    "summary": "A customs officer from Delhi, known as Yogi Bhajan, teaches yoga to young people in Los Angeles. Many put on white turbans and take Sikh vows, though other Sikhs doubt his mix. In 2020, after his death, an inquiry finds that he had probably abused women in his care.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1969,
+      "end": 1969
+    },
+    "sequence": 29690,
+    "era": "sikhism-modern",
+    "region": "americas",
+    "place": "Los Angeles",
+    "locations": [
+      {
+        "place": "los-angeles",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Harbhajan Singh Khalsa"
+      }
+    ]
+  },
+  {
+    "id": "anandpur-resolution-1973",
+    "title": "The Anandpur Sahib Resolution",
+    "summary": "The Akali party asks for much more power for Punjab, and for Sikhs to be honoured as a nation of their own. Its supporters call it a plan for a fairer federation. The government sees a step towards breaking away.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1973,
+      "end": 1973
+    },
+    "sequence": 29730,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Anandpur Sahib",
+    "locations": [
+      {
+        "place": "anandpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "anandpur-resolution",
+        "ref": "Whole resolution"
+      }
+    ]
+  },
+  {
+    "id": "nirankari-clash-1978",
+    "title": "Blood on Baisakhi",
+    "summary": "Sikhs march against a meeting of the Sant Nirankaris, whose living guru they see as an insult to the scripture. Thirteen of them and three Nirankaris are killed. The anger lifts a village preacher, Jarnail Singh Bhindranwale, to fame.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1978,
+      "end": 1978
+    },
+    "sequence": 29780,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Amritsar",
+    "locations": [
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of April 1978"
+      }
+    ],
+    "note": "The Sant Nirankari Mission is a different body from the older Nirankaris."
+  },
+  {
+    "id": "turban-case",
+    "title": "A school must accept the turban",
+    "summary": "A school in Birmingham turns away a boy because he will not cut his hair or take off his turban. Britain's highest court rules that Sikhs are protected by law as a people with a shared history as well as a faith.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1983,
+      "end": 1983
+    },
+    "sequence": 29830,
+    "era": "sikhism-modern",
+    "region": "western-europe",
+    "place": "Birmingham and London",
+    "locations": [
+      {
+        "place": "birmingham",
+        "certainty": "known"
+      },
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "house-of-lords",
+        "ref": "Mandla v Dowell-Lee, 24 March 1983"
+      }
+    ]
+  },
+  {
+    "id": "operation-blue-star",
+    "title": "The army storms the Golden Temple",
+    "summary": "Bhindranwale and armed men have fortified the temple grounds, amid killings across Punjab. Indira Gandhi sends in the army on a holy day, with pilgrims inside. Tanks shatter the Akal Takht, the library burns, and hundreds or more die, Bhindranwale among them. The shock runs through Sikhs everywhere.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1984,
+      "end": 1984
+    },
+    "sequence": 29840,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Amritsar",
+    "locations": [
+      {
+        "place": "amritsar",
+        "certainty": "known"
+      },
+      {
+        "place": "akal-takht",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "punjab-white-paper",
+        "ref": "Whole report"
+      },
+      {
+        "work": "india-press",
+        "ref": "Reports of June 1984"
+      }
+    ],
+    "note": "The army first counted 554 civilians and militants and 83 soldiers dead. Other estimates are in the thousands."
+  },
+  {
+    "id": "anti-sikh-killings-1984",
+    "title": "Thousands of Sikhs are murdered",
+    "summary": "Two Sikh bodyguards shoot Indira Gandhi. For days mobs hunt Sikhs in Delhi and other cities, burning men alive while police stand by. The official count is about 2,800 dead in Delhi and 3,350 in all. An inquiry finds that politicians of the ruling party took part. Most of the killers are never punished.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1984,
+      "end": 1984
+    },
+    "sequence": 29841,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "nanavati-report",
+        "ref": "Whole report"
+      }
+    ],
+    "note": "Other estimates are much higher."
+  },
+  {
+    "id": "punjab-insurgency",
+    "title": "Years of terror in Punjab",
+    "summary": "Militants who want a Sikh state, Khalistan, murder officials, Hindus, and Sikhs who disagree. Police answer with torture and secret killings. Jaswant Singh Khalra, who finds records of thousands of bodies burned in secret, is himself taken and killed in 1995. More than 20,000 people die.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1984,
+      "end": 1995
+    },
+    "sequence": 29842,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Punjab",
+    "locations": [
+      {
+        "place": "punjab",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of 1984 to 1995"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Insurgency in Punjab, India"
+      }
+    ],
+    "note": "The number of dead is an estimate."
+  },
+  {
+    "id": "air-india-182",
+    "title": "A bomb on Air India Flight 182",
+    "summary": "A bomb in a suitcase loaded at Vancouver destroys a flight from Canada, and all 329 people on board die. It was the work of Sikh militants based in Canada. One man is convicted, for making the bomb.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1985,
+      "end": 1985
+    },
+    "sequence": 29850,
+    "era": "sikhism-modern",
+    "region": "western-europe",
+    "place": "Off the coast of Ireland",
+    "locations": [
+      {
+        "place": "air-india-memorial",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "air-india-inquiry",
+        "ref": "Whole report"
+      }
+    ],
+    "note": "The point on the map is the memorial at Ahakista."
+  },
+  {
+    "id": "khalsa-300",
+    "title": "Three hundred years of the Khalsa, and a new calendar",
+    "summary": "Millions come to Anandpur for the 300th birthday of the Khalsa. A solar calendar that counts from Nanak's birth is brought in to fix the feast days. It is argued over and changed ever since.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1999,
+      "end": 2003
+    },
+    "sequence": 29990,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Anandpur Sahib",
+    "locations": [
+      {
+        "place": "anandpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "nanakshahi",
+        "ref": "Editions of 1999 and 2003"
+      }
+    ]
+  },
+  {
+    "id": "sodhi-killed",
+    "title": "Killed for his turban",
+    "summary": "Four days after the attacks of 11 September, a man who wants to \"shoot some towelheads\" kills Balbir Singh Sodhi, who is planting flowers outside his petrol station. Attacks on Sikhs who are taken for Muslims follow in several countries.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2001,
+      "end": 2001
+    },
+    "sequence": 30010,
+    "era": "sikhism-modern",
+    "region": "americas",
+    "place": "Mesa, Arizona",
+    "locations": [
+      {
+        "place": "mesa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "us-justice",
+        "ref": "Hate crimes after 11 September 2001"
+      },
+      {
+        "work": "world-press",
+        "ref": "Reports of September 2001"
+      }
+    ]
+  },
+  {
+    "id": "manmohan-singh",
+    "title": "A Sikh prime minister",
+    "summary": "Manmohan Singh, an economist born in a village that is now in Pakistan, is the first Sikh to lead India. In 2005 he tells parliament that he bows his head in shame for the killings of 1984.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2004,
+      "end": 2014
+    },
+    "sequence": 30040,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "New Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of May 2004 and August 2005"
+      }
+    ]
+  },
+  {
+    "id": "ravidassias-break-away",
+    "title": "Ravidassias found their own religion",
+    "summary": "Militants attack a temple in Vienna that honours the saint Ravidas as Guru, and kill a preacher. Many of his followers, most of them Dalits, had long felt looked down on by higher castes. A large group declares a separate religion, with a scripture of Ravidas's hymns alone.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2009,
+      "end": 2010
+    },
+    "sequence": 30090,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Vienna and Varanasi",
+    "locations": [
+      {
+        "place": "vienna",
+        "certainty": "known"
+      },
+      {
+        "place": "varanasi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Ravidassia"
+      }
+    ],
+    "note": "Others who honour Ravidas remain Sikhs."
+  },
+  {
+    "id": "oak-creek",
+    "title": "A shooting in a Wisconsin gurdwara",
+    "summary": "A white supremacist kills six worshippers as they prepare the Sunday meal. A seventh dies of his wounds in 2020. The words \"We are one\", put up at the gurdwara, answer him.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2012,
+      "end": 2012
+    },
+    "sequence": 30120,
+    "era": "sikhism-modern",
+    "region": "americas",
+    "place": "Oak Creek, Wisconsin",
+    "locations": [
+      {
+        "place": "oak-creek",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "us-justice",
+        "ref": "Statement on Oak Creek, 2012"
+      },
+      {
+        "work": "world-press",
+        "ref": "Reports of August 2012"
+      }
+    ]
+  },
+  {
+    "id": "kartarpur-corridor",
+    "title": "A path across the border to Nanak's last home",
+    "summary": "For 72 years Sikhs in India could only look at the shrine through field glasses. For Nanak's 550th birthday the two countries open a corridor of about four kilometres that needs no visa. India closes it again after the fighting of May 2025.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2019,
+      "end": 2019
+    },
+    "sequence": 30190,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Kartarpur",
+    "locations": [
+      {
+        "place": "kartarpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "pakistan-india-agreement",
+        "ref": "Whole agreement"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Kartarpur Corridor"
+      }
+    ],
+    "note": "In November 2026 Pakistan had opened its side, and India's was still shut."
+  },
+  {
+    "id": "sikhs-today",
+    "title": "Twenty-five to thirty million Sikhs",
+    "summary": "India counted 20.8 million Sikhs in 2011, three quarters of them in Punjab. Large communities live in Canada, Britain and the United States. Canada has the highest share, about 2 in every 100 people. The kitchen at Amritsar feeds some 100,000 people a day, free of charge.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 2020,
+      "end": 2020
+    },
+    "sequence": 30200,
+    "era": "sikhism-modern",
+    "region": "india",
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Sikhism"
+      },
+      {
+        "work": "india-census",
+        "ref": "Census of 2011, Religion"
+      }
+    ]
+  },
+  {
+    "id": "farmers-protest",
+    "title": "Farmers camp outside Delhi",
+    "summary": "Farmers, many of them Sikhs from Punjab, block the roads into Delhi for a year against new farm laws. Langars feed everyone, the police too. Hundreds die in the cold and heat. The government withdraws the laws on Guru Nanak's birthday.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2020,
+      "end": 2021
+    },
+    "sequence": 30201,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Singhu, on the edge of Delhi",
+    "locations": [
+      {
+        "place": "singhu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of November 2020 to November 2021"
+      }
+    ]
+  },
+  {
+    "id": "kabul-gurdwara",
+    "title": "The Sikhs leave Afghanistan",
+    "summary": "Gunmen of Islamic State kill 25 people in a gurdwara in Kabul. Another attack follows in 2022, under the Taliban. A community that dates back to the time of the Gurus, once tens of thousands strong, is almost gone.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2020,
+      "end": 2022
+    },
+    "sequence": 30202,
+    "era": "sikhism-modern",
+    "region": "western-regions",
+    "place": "Kabul",
+    "locations": [
+      {
+        "place": "kabul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "world-press",
+        "ref": "Reports of March 2020 and June 2022"
+      }
+    ]
+  },
+  {
+    "id": "nijjar-killed",
+    "title": "A killing in Canada divides two countries",
+    "summary": "Hardeep Singh Nijjar, who works for a separate Sikh state, is shot dead outside his gurdwara. India had called him a terrorist. Canada says that agents of India were involved, which India denies, and both send diplomats home.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2023,
+      "end": 2023
+    },
+    "sequence": 30230,
+    "era": "sikhism-modern",
+    "region": "americas",
+    "place": "Surrey, British Columbia",
+    "locations": [
+      {
+        "place": "surrey-canada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "canada-press",
+        "ref": "Reports of June 2023 to 2026"
+      }
+    ],
+    "note": "Four Indian citizens have been charged in Canada, and in 2026 the United States charged others. No case had been decided when this was checked."
+  },
+  {
+    "id": "sacrilege-law-2026",
+    "title": "A dispute over protecting the scripture",
+    "summary": "Torn copies of the scripture have led to protests in Punjab since 2015. A new state law punishes such acts with prison for up to life. The Akal Takht says that it was not asked, and calls Sikh ministers and lawmakers before it to explain.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2026,
+      "end": 2026
+    },
+    "sequence": 30260,
+    "era": "sikhism-modern",
+    "region": "india",
+    "place": "Chandigarh and Amritsar",
+    "locations": [
+      {
+        "place": "chandigarh",
+        "certainty": "known"
+      },
+      {
+        "place": "akal-takht",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "sikhism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of April to June 2026"
+      }
+    ],
+    "note": "How the dispute ended was not checked."
+  }
+]

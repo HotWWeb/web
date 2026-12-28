@@ -1,0 +1,183 @@
+{
+  "events": [
+    {
+      "event": "rishabhanatha",
+      "era": "jainism-beginnings",
+      "title": "Rishabha teaches people how to live",
+      "summary": "In an age when wishing trees no longer feed everyone, Rishabha, the first tirthankara, teaches farming, writing, crafts and marriage. Then he gives up his throne and shows the way to freedom. He is also called Adinatha, \"the first lord\".",
+      "sequence": 30
+    },
+    {
+      "event": "parshvanatha",
+      "era": "jainism-mahavira",
+      "title": "Parshva, the 23rd tirthankara",
+      "note": "The dates are traditional, 250 years before Mahavira. He is the first tirthankara whom many historians accept as a real person. Mahavira's parents are said to have followed him.",
+      "sequence": 90
+    },
+    {
+      "event": "mahavira",
+      "era": "jainism-mahavira",
+      "title": "Mahavira, the 24th tirthankara",
+      "summary": "Mahavira teaches that every living being has a soul, down to those in earth, water, fire and air, and that harming none is the highest duty. He adds a vow of chastity to Parshva's four. Jains do not see him as their founder, but as the last of 24 teachers in this age.",
+      "sequence": 110
+    },
+    {
+      "event": "bimbisara",
+      "era": "jainism-mahavira",
+      "title": "King Shrenika follows Mahavira",
+      "summary": "Jains call King Bimbisara of Magadha Shrenika, and tell that he asked Mahavira thousands of questions. He is to be born again as the first tirthankara of the next age. Buddhists claim him as a follower of the Buddha.",
+      "note": "If Mahavira lived later, as many historians think, so did he.",
+      "sources": [
+        {
+          "work": "uttaradhyayana",
+          "ref": "Chapter 20"
+        },
+        {
+          "work": "adipurana",
+          "ref": "Uttarapurana, Chapter 74"
+        }
+      ],
+      "sequence": 170
+    },
+    {
+      "event": "ajivikas",
+      "era": "jainism-mahavira",
+      "title": "Gosala turns against Mahavira",
+      "summary": "Makkhali Gosala wanders with Mahavira for six years, then leaves and says that fate rules everything. Jain books tell that he later attacks Mahavira with inner fire at Shravasti, and dies of it himself. His order, the Ajivikas, lasts over a thousand years.",
+      "sequence": 200
+    },
+    {
+      "event": "chandragupta-dies-a-jain",
+      "era": "jainism-spread",
+      "sequence": 240
+    },
+    {
+      "event": "kharavela",
+      "era": "jainism-spread",
+      "sequence": 270
+    },
+    {
+      "event": "jains-of-mathura",
+      "era": "jainism-spread",
+      "sequence": 280
+    },
+    {
+      "event": "jains-divide",
+      "era": "jainism-spread",
+      "title": "Sky-clad and white-clad",
+      "summary": "The \"sky-clad\" Digambaras hold that monks must own nothing, not even clothes. The \"white-clad\" Shvetambaras hold that robes do no harm, and that women can reach freedom as women. The two still differ on this, on their scriptures and on the life of Mahavira.",
+      "note": "Digambaras date the split to AD 79 and Shvetambaras to AD 82. Each says that the other left. It was probably slow.",
+      "sequence": 300
+    },
+    {
+      "event": "jain-canon-at-valabhi",
+      "era": "jainism-spread"
+    },
+    {
+      "event": "chalukya-dynasty",
+      "era": "jainism-kingdoms"
+    },
+    {
+      "event": "shaiva-poet-saints",
+      "era": "jainism-kingdoms",
+      "title": "The Jains lose the Tamil kings",
+      "summary": "The Shaiva saints Appar, who had been a Jain monk, and Sambandar win over kings in the Tamil land. Their hymns mock the Jains. A later story says that 8,000 Jains were impaled at Madurai, but no source of the time records it. Jain life in the south moves mostly to Karnataka.",
+      "note": "Tamil Jains, a community of some tens of thousands, live in the region to this day."
+    },
+    {
+      "event": "mahendravarman",
+      "era": "jainism-kingdoms"
+    },
+    {
+      "event": "rashtrakuta-dynasty",
+      "era": "jainism-kingdoms"
+    },
+    {
+      "event": "kailasa-at-ellora",
+      "era": "jainism-kingdoms",
+      "title": "Ellora, a cliff shared by three faiths",
+      "summary": "Beside the great temple of Shiva and the Buddhist caves, Jains cut five caves of their own, mostly in the 9th and 10th centuries. In the finest, the Indra Sabha, Mahavira sits among gods, lions and mango trees."
+    },
+    {
+      "event": "amoghavarsha",
+      "era": "jainism-kingdoms"
+    },
+    {
+      "event": "khajuraho",
+      "era": "jainism-kingdoms"
+    },
+    {
+      "event": "gommateshwara",
+      "era": "jainism-kingdoms"
+    },
+    {
+      "event": "dilwara-temples",
+      "era": "jainism-kingdoms"
+    },
+    {
+      "event": "hoysaleswara",
+      "era": "jainism-kingdoms"
+    },
+    {
+      "event": "hemachandra",
+      "era": "jainism-kingdoms"
+    },
+    {
+      "event": "qutb-minar",
+      "era": "jainism-sultanates"
+    },
+    {
+      "event": "vijayanagara-empire",
+      "era": "jainism-sultanates",
+      "summary": "A Hindu empire holds the south. In 1368 King Bukka settles a quarrel between Jains and Vaishnavas: he takes the hands of both and rules that there is no difference between them. Vaishnavas are to pay for guards at Shravanabelagola."
+    },
+    {
+      "event": "akbar-house-of-worship",
+      "era": "jainism-sultanates"
+    },
+    {
+      "event": "parliament-of-religions",
+      "era": "jainism-reform",
+      "title": "A Jain speaks in Chicago",
+      "summary": "Virchand Gandhi, a lawyer aged 29, speaks for the Jains at the World's Parliament of Religions. The monk Atmaram was invited, but monks may not cross the sea. He stays to lecture, and collects grain for famine in India.",
+      "note": null,
+      "sources": [
+        {
+          "work": "parliament-1893",
+          "ref": "Speech of Virchand Gandhi"
+        }
+      ]
+    },
+    {
+      "event": "salt-march",
+      "era": "jainism-reform",
+      "summary": "Gandhi walks some 390 kilometres to make salt against the law. He grew up among Jains in Gujarat, and his way of non-violence owes much to their teaching and to Rajchandra."
+    },
+    {
+      "event": "uganda-expulsion",
+      "era": "jainism-modern",
+      "summary": "Idi Amin gives Asians 90 days to leave Uganda. Jains, whose traders had come to East Africa from Gujarat around 1900, are among them. Many settle in Britain."
+    }
+  ],
+  "people": [
+    {
+      "person": "mahavira",
+      "group": "jainism-tirthankaras",
+      "summary": "The 24th tirthankara, who taught non-violence to every living being."
+    },
+    {
+      "person": "bhadrabahu",
+      "group": "jainism-early"
+    },
+    {
+      "person": "chandragupta-maurya",
+      "group": "jainism-early",
+      "summary": "Founder of the Maurya Empire, who by Jain tradition ended his life as a monk."
+    },
+    {
+      "person": "gandhi",
+      "group": "jainism-modern",
+      "summary": "Leader of India's struggle for freedom, a Hindu whose guide in matters of the soul was the Jain Rajchandra."
+    }
+  ]
+}

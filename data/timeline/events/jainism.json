@@ -1,0 +1,2393 @@
+[
+  {
+    "id": "universe-without-a-maker",
+    "title": "A universe with no maker",
+    "summary": "Jains hold that no god made the world. It has always been, and will always be. Countless souls move through it, in people, animals, plants, water and stones, bound by the matter of their own deeds. Each can break free by its own effort.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "jainism-beginnings",
+    "region": "world",
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "acharanga-sutra",
+        "ref": "Book 1"
+      },
+      {
+        "work": "adipurana",
+        "ref": "Adipurana, Chapter 4"
+      },
+      {
+        "work": "tattvartha",
+        "ref": "Chapters 3–5"
+      }
+    ]
+  },
+  {
+    "id": "wheel-of-time",
+    "title": "The wheel of time turns",
+    "summary": "Time turns like a wheel, for ever. In the upward half life grows longer and better, and in the downward half it grows shorter and worse. In each half 24 tirthankaras, \"makers of the crossing\", show the way across. We live in the fifth of the six ages going down.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "jainism-beginnings",
+    "region": "world",
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "adipurana",
+        "ref": "Adipurana, Chapter 3"
+      },
+      {
+        "work": "trishashti",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "bharata-and-bahubali",
+    "title": "Two brothers fight for the world",
+    "summary": "Rishabha's sons Bharata and Bahubali settle a war by a duel, so that no soldier need die. Bahubali is winning when he sees how empty victory is. He gives up everything and stands so still that vines climb his legs. Many Jains hold that India's name, Bharat, comes from his brother.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "jainism-beginnings",
+    "region": "india",
+    "place": "Podanapura and Mount Kailash in tradition",
+    "locations": [
+      {
+        "place": "kailash",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "adipurana",
+        "ref": "Adipurana, Chapters 34–36"
+      },
+      {
+        "work": "trishashti",
+        "ref": "Book 1"
+      }
+    ],
+    "note": "Digambaras honour Bahubali as the first person of this age to reach freedom. For Shvetambaras that was his grandmother, Marudevi."
+  },
+  {
+    "id": "first-alms",
+    "title": "The first gift of food to a monk",
+    "summary": "After Rishabha becomes a monk, people offer him gold and horses, and no one thinks to give him food. After more than a year Prince Shreyansa pours sugar cane juice into his hands. Jains who fast on alternate days for a year still end with this juice, on the day called Akshaya Tritiya.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "jainism-beginnings",
+    "region": "india",
+    "place": "Hastinapur",
+    "locations": [
+      {
+        "place": "hastinapur",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "adipurana",
+        "ref": "Adipurana, Chapter 20"
+      },
+      {
+        "work": "trishashti",
+        "ref": "Book 1"
+      }
+    ]
+  },
+  {
+    "id": "malli",
+    "title": "Malli, the nineteenth tirthankara",
+    "summary": "Shvetambaras tell of a princess, Malli, who shows six kings who want to marry her that beauty is a thin skin over decay. All seven give up the world. Digambaras tell of Malli as a man, since they hold that a soul must be born male to reach freedom.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "jainism-beginnings",
+    "region": "india",
+    "place": "Mithila",
+    "locations": [
+      {
+        "place": "mithila",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "jnatadharmakatha",
+        "ref": "Chapter 8"
+      },
+      {
+        "work": "trishashti",
+        "ref": "Book 6"
+      }
+    ]
+  },
+  {
+    "id": "twenty-on-parasnath",
+    "title": "Twenty tirthankaras reach freedom on one hill",
+    "summary": "Jains hold that 20 of the 24 tirthankaras left their last bodies on this hill in Jharkhand. Pilgrims climb it barefoot, some 27 kilometres round, and it is the holiest place of the faith for most Jains.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "jainism-beginnings",
+    "region": "india",
+    "place": "Shikharji, Parasnath Hill",
+    "locations": [
+      {
+        "place": "shikharji",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Lives of the Jinas"
+      },
+      {
+        "work": "trishashti",
+        "ref": "Books 2–9"
+      }
+    ]
+  },
+  {
+    "id": "neminatha-renounces",
+    "title": "Neminatha hears the animals cry",
+    "summary": "On the way to his wedding Nemi, a cousin of Krishna, hears animals penned up for the feast. He turns his chariot round, gives away his jewels and becomes a monk on Mount Girnar. Rajimati, his bride, becomes a nun. He is the 22nd tirthankara.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "jainism-beginnings",
+    "region": "india",
+    "place": "Dwarka and Girnar",
+    "locations": [
+      {
+        "place": "dwarka",
+        "certainty": "traditional"
+      },
+      {
+        "place": "girnar",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "uttaradhyayana",
+        "ref": "Chapter 22"
+      },
+      {
+        "work": "trishashti",
+        "ref": "Book 8"
+      }
+    ],
+    "note": "Jain tradition places him many thousands of years before Parshva."
+  },
+  {
+    "id": "birth-of-mahavira",
+    "title": "Birth of Mahavira",
+    "summary": "Queen Trishala sees a white elephant, a lion, the moon and other signs in her dreams, and bears a son, Vardhamana. As wealth grows in the house from that day, they name him \"the one who increases\". Shvetambaras count 14 dreams, and Digambaras 16.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -599,
+      "end": -599
+    },
+    "sequence": 100,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "Kundagrama, near Vaishali",
+    "locations": [
+      {
+        "place": "vaishali",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Life of Mahavira"
+      },
+      {
+        "work": "acharanga-sutra",
+        "ref": "Book 2, Lecture 15"
+      }
+    ],
+    "note": "The date is traditional, and the place is disputed. Others put his birth at Kundalpur or Lachhuar. Many historians date his whole life about a century later."
+  },
+  {
+    "id": "mahavira-leaves-home",
+    "title": "Mahavira leaves home",
+    "summary": "At 30 he gives away all that he has, pulls out his hair in five handfuls and walks off alone. For twelve years he goes hungry and nearly silent. People set dogs on him and beat him, and he does not strike back.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -569,
+      "end": -569
+    },
+    "sequence": 120,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "Near Vaishali",
+    "locations": [
+      {
+        "place": "vaishali",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Life of Mahavira"
+      },
+      {
+        "work": "acharanga-sutra",
+        "ref": "Book 1, Lecture 8"
+      }
+    ],
+    "note": "Digambaras hold that he never married. Shvetambaras hold that he left a wife and a daughter."
+  },
+  {
+    "id": "mahavira-omniscient",
+    "title": "Mahavira knows all things",
+    "summary": "After two and a half days without food or water, squatting in the sun beside a sal tree, he comes to know everything there is. From now on he is a Jina, a victor. That word gives the Jains their name.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -557,
+      "end": -557
+    },
+    "sequence": 130,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "The river Rijuvalika, in Bihar or Jharkhand",
+    "locations": [
+      {
+        "place": "rijuvalika",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Life of Mahavira"
+      },
+      {
+        "work": "acharanga-sutra",
+        "ref": "Book 2, Lecture 15"
+      }
+    ]
+  },
+  {
+    "id": "first-disciples-of-mahavira",
+    "title": "Mahavira wins eleven Brahmins",
+    "summary": "At a great sacrifice eleven learned Brahmins come to argue with him, and each in turn becomes his disciple. They lead his monks and pass on his words. Digambaras place the first sermon on a hill at Rajagriha.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -557,
+      "end": -557
+    },
+    "sequence": 140,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "Pava",
+    "locations": [
+      {
+        "place": "pawapuri",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "avashyaka-niryukti",
+        "ref": "The eleven ganadharas"
+      },
+      {
+        "work": "kalpa-sutra",
+        "ref": "List of the elders"
+      }
+    ]
+  },
+  {
+    "id": "fourfold-community",
+    "title": "Monks, nuns, laymen and laywomen",
+    "summary": "Mahavira's community has four parts, and nuns outnumber monks by more than two to one. Chandana leads the nuns. She had been sold as a slave, and gave him food after a fast of nearly six months. Monks and nuns take five great vows, and lay people keep lighter ones.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -557,
+      "end": -557
+    },
+    "sequence": 150,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "Kosambi and Pava",
+    "locations": [
+      {
+        "place": "kosambi",
+        "certainty": "traditional"
+      },
+      {
+        "place": "pawapuri",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Life of Mahavira"
+      },
+      {
+        "work": "avashyaka-niryukti",
+        "ref": "The story of Chandana"
+      }
+    ]
+  },
+  {
+    "id": "jamali-disagrees",
+    "title": "A son-in-law leaves Mahavira",
+    "summary": "Jamali, by tradition husband of Mahavira's daughter, argues that a thing being done is not yet done. He walks away with his followers. Shvetambaras count him as the first of seven who broke from the teaching. Digambaras do not tell this story.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -543,
+      "end": -543
+    },
+    "sequence": 160,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "Shravasti",
+    "locations": [
+      {
+        "place": "shravasti",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "bhagavati-sutra",
+        "ref": "Book 9, Chapter 33"
+      },
+      {
+        "work": "avashyaka-niryukti",
+        "ref": "The seven schisms"
+      }
+    ]
+  },
+  {
+    "id": "nirvana-of-mahavira",
+    "title": "Mahavira reaches nirvana",
+    "summary": "He preaches through the night and dies alone before dawn, never to be born again. Kings light lamps because \"the light of knowledge is gone\". Jains keep Diwali for this, and count their years from it.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -527,
+      "end": -527
+    },
+    "sequence": 180,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "Pawapuri",
+    "locations": [
+      {
+        "place": "pawapuri",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Life of Mahavira"
+      }
+    ],
+    "note": "A Jain calendar begins in the autumn of 527 BC. Digambaras in the south once used other dates, and many historians place his death around 425 BC."
+  },
+  {
+    "id": "gautama-weeps",
+    "title": "Gautama weeps, and is free",
+    "summary": "Indrabhuti Gautama, the first disciple, had loved his teacher too much to let go. When he hears of the death he weeps, then sees that even this love is a tie, and at once he knows all things. Sudharman leads the community after them.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -527,
+      "end": -515
+    },
+    "sequence": 190,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "Near Pawapuri",
+    "locations": [
+      {
+        "place": "pawapuri",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "Life of Mahavira"
+      },
+      {
+        "work": "uttaradhyayana",
+        "ref": "Chapter 10"
+      }
+    ]
+  },
+  {
+    "id": "last-omniscient-one",
+    "title": "Jambu, the last to be freed",
+    "summary": "Jambu, a rich merchant's son, talks all night with his new brides, and by morning they and a gang of robbers choose the monk's life with him. When he dies, 64 years after Mahavira, the way to full freedom closes until the wheel of time turns again.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -463,
+      "end": -463
+    },
+    "sequence": 210,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "Mathura in tradition",
+    "locations": [
+      {
+        "place": "mathura",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "kalpa-sutra",
+        "ref": "List of the elders"
+      },
+      {
+        "work": "parishishtaparvan",
+        "ref": "Books 1–4"
+      }
+    ],
+    "note": "Some sources give 449 BC."
+  },
+  {
+    "id": "oldest-jain-books",
+    "title": "The oldest Jain books",
+    "summary": "\"All breathing, existing, living creatures should not be slain.\" The first part of the Acharanga Sutra, in terse old Prakrit, tells monks how to walk, beg and lie down without harming anything. The monks learn it by heart, as writing is thought to harm small lives and lead to owning things.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -400,
+      "end": -100
+    },
+    "sequence": 220,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "Eastern India",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "acharanga-sutra",
+        "ref": "Book 1"
+      },
+      {
+        "work": "sutrakritanga",
+        "ref": "Book 1"
+      },
+      {
+        "work": "uttaradhyayana",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Its age is judged from its language and metre."
+  },
+  {
+    "id": "council-of-pataliputra",
+    "title": "Famine and the lost books",
+    "summary": "Twelve years of famine scatter the monks. Those who live meet at Pataliputra and gather eleven of the twelve books from memory. Only Bhadrabahu, away in Nepal, knows the twelfth, and he teaches part of it to Sthulabhadra. Digambaras do not accept the council's texts.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -367,
+      "end": -300
+    },
+    "sequence": 230,
+    "era": "jainism-mahavira",
+    "region": "india",
+    "place": "Pataliputra",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "parishishtaparvan",
+        "ref": "Book 9"
+      },
+      {
+        "work": "avashyaka-niryukti",
+        "ref": "Commentaries on the council"
+      }
+    ],
+    "note": "Tradition gives a date near 367 BC. Most modern accounts say about 300 BC."
+  },
+  {
+    "id": "tamil-jain-caves",
+    "title": "Stone beds for monks in the Tamil land",
+    "summary": "A general of the Pandya king has beds cut into the rock for the monk Nanda. The short texts beside them are among the oldest writing in Tamil. More than thirty hills of the region have such shelters, most of them for Jains.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -250,
+      "end": -100
+    },
+    "sequence": 250,
+    "era": "jainism-spread",
+    "region": "india",
+    "place": "Mangulam, near Madurai",
+    "locations": [
+      {
+        "place": "mangulam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "mangulam-inscriptions",
+        "ref": "Whole group"
+      }
+    ]
+  },
+  {
+    "id": "samprati",
+    "title": "Samprati, a Jain Ashoka",
+    "summary": "Ashoka's grandson Samprati becomes a Jain through the monk Suhastin. Jains tell that he fills India with temples, and sends men dressed as monks to teach far-off peoples how to feed real ones.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -224,
+      "end": -215
+    },
+    "sequence": 260,
+    "era": "jainism-spread",
+    "region": "india",
+    "place": "Ujjain",
+    "locations": [
+      {
+        "place": "ujjain",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "parishishtaparvan",
+        "ref": "Book 11"
+      }
+    ],
+    "note": "Almost all of this comes from Jain books written much later. His rule itself is lightly recorded."
+  },
+  {
+    "id": "kalaka-and-the-shakas",
+    "title": "Kalaka fetches the Shakas",
+    "summary": "King Gardabhilla of Ujjain carries off a nun, the sister of the monk Kalaka. Kalaka goes beyond the Indus, returns with Shaka chiefs and brings the king down. The story is a favourite in painted Jain manuscripts.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": -74,
+      "end": -57
+    },
+    "sequence": 290,
+    "era": "jainism-spread",
+    "region": "india",
+    "place": "Ujjain",
+    "locations": [
+      {
+        "place": "ujjain",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "kalaka-story",
+        "ref": "Whole story"
+      }
+    ],
+    "note": "A legend, though Shakas did come into western India around this time. There may have been several monks called Kalaka."
+  },
+  {
+    "id": "shatkhandagama",
+    "title": "A dying monk passes on what is left",
+    "summary": "In a cave on Girnar old Dharasena fears that the last of the scriptures will die with him. He teaches two younger monks, Pushpadanta and Bhutabali, and they write it down on palm leaves. This is the oldest scripture of the Digambaras.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 150,
+      "end": 200
+    },
+    "sequence": 11500,
+    "era": "jainism-spread",
+    "region": "india",
+    "place": "Girnar",
+    "locations": [
+      {
+        "place": "girnar",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "shatkhandagama-text",
+        "ref": "Whole work, with the introduction to the Dhavala"
+      }
+    ],
+    "note": "Tradition counts 683 years from Mahavira's death. Some give the first century."
+  },
+  {
+    "id": "paumachariya",
+    "title": "A Rama who does not kill",
+    "summary": "Vimalasuri tells the story of Rama for Jains. Ravana is no demon but a learned king, and the monkeys are a clan with a monkey on its flag. Lakshmana, not Rama, kills Ravana. Rama does no killing, becomes a monk and is freed.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 475
+    },
+    "sequence": 12000,
+    "era": "jainism-spread",
+    "region": "india",
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "paumachariya",
+        "ref": "Whole work"
+      },
+      {
+        "work": "adipurana",
+        "ref": "Uttarapurana, Chapters 67–68"
+      }
+    ],
+    "note": "Dates from the first to the fifth century have been given."
+  },
+  {
+    "id": "tattvartha-sutra",
+    "title": "One book for all Jains",
+    "summary": "Umasvati sums up the whole teaching in some 350 short lines: right faith, right knowledge and right conduct are the way to freedom. Both great branches accept it. One line, \"souls exist to help one another\", is now the motto of all Jains.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 500
+    },
+    "sequence": 12001,
+    "era": "jainism-spread",
+    "region": "india",
+    "place": "Pataliputra in tradition",
+    "locations": [
+      {
+        "place": "pataliputra",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "tattvartha",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "kundakunda",
+    "title": "Kundakunda looks to the pure soul",
+    "summary": "Kundakunda teaches that the soul is pure knowledge, never truly touched by what it does. Digambaras name him in prayer straight after Mahavira and Gautama.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 200,
+      "end": 800
+    },
+    "sequence": 12002,
+    "era": "jainism-spread",
+    "region": "india",
+    "place": "Konakondla in tradition",
+    "locations": [
+      {
+        "place": "konakondla",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "kundakunda-works",
+        "ref": "Samayasara"
+      }
+    ],
+    "note": "Tradition places him in the first centuries AD. Some scholars date the works under his name as late as the 8th century."
+  },
+  {
+    "id": "council-of-mathura",
+    "title": "Two councils save the texts",
+    "summary": "After another famine Skandila gathers the northern monks at Mathura, and Nagarjuna gathers others at Valabhi. Each group recites what it remembers. The two versions differ a little, and the differences are noted down later.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 300,
+      "end": 343
+    },
+    "sequence": 13000,
+    "era": "jainism-spread",
+    "region": "india",
+    "place": "Mathura and Valabhi",
+    "locations": [
+      {
+        "place": "mathura",
+        "certainty": "known"
+      },
+      {
+        "place": "valabhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "avashyaka-niryukti",
+        "ref": "Commentaries on the councils"
+      },
+      {
+        "work": "kalpa-sutra",
+        "ref": "Closing dates in the Life of Mahavira"
+      }
+    ]
+  },
+  {
+    "id": "silappatikaram",
+    "title": "A Tamil epic with a Jain nun",
+    "summary": "Kannagi's husband is killed for a theft that he did not commit, and she burns down Madurai with her anger. A Jain nun, Kavundi, walks with the couple and warns them against harming even an insect. By tradition the poet, Ilango Adigal, was a prince who became a Jain monk.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 300,
+      "end": 600
+    },
+    "sequence": 13001,
+    "era": "jainism-spread",
+    "region": "india",
+    "place": "Puhar, Madurai and the Chera land",
+    "locations": [
+      {
+        "place": "madurai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "silappatikaram",
+        "ref": "Whole work"
+      }
+    ],
+    "note": "Estimates run from the 2nd to the 6th century."
+  },
+  {
+    "id": "western-gangas",
+    "title": "Western Ganga dynasty",
+    "summary": "Kings of southern Karnataka give land to Jain temples for some 600 years. Later stories tell that a Jain monk, Simhanandi, set up the dynasty.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 350,
+      "end": 1004
+    },
+    "sequence": 13500,
+    "era": "jainism-spread",
+    "region": "india",
+    "place": "Talakad",
+    "locations": [
+      {
+        "place": "talakad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "ganga-inscriptions",
+        "ref": "Copper plates and stone inscriptions"
+      }
+    ],
+    "note": "The story of Simhanandi is recorded only centuries afterwards."
+  },
+  {
+    "id": "many-sidedness",
+    "title": "Truth has many sides",
+    "summary": "Jain thinkers such as Siddhasena and Samantabhadra work out anekanta, \"not one-sided\". Any statement is true only from some point of view, so each should begin with \"in some way\". Their story of blind men and an elephant is told by Hindus and Buddhists too.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 450,
+      "end": 650
+    },
+    "sequence": 14500,
+    "era": "jainism-spread",
+    "region": "india",
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "siddhasena-works",
+        "ref": "Whole work"
+      },
+      {
+        "work": "sutrakritanga",
+        "ref": "Book 1"
+      }
+    ],
+    "note": "The dates of both are uncertain."
+  },
+  {
+    "id": "akota-bronzes",
+    "title": "The bronzes of Akota",
+    "summary": "Families of western India give small bronze Jinas to a temple. Buried for centuries, they are dug up in 1951. One is among the oldest images of Mahavira as a prince, crowned but already deep in thought.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 450,
+      "end": 1000
+    },
+    "sequence": 14501,
+    "era": "jainism-spread",
+    "region": "india",
+    "place": "Akota, Vadodara",
+    "locations": [
+      {
+        "place": "akota",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Akota hoard, Vadodara"
+      }
+    ]
+  },
+  {
+    "id": "bhaktamara-stotra",
+    "title": "The hymn that opens locks",
+    "summary": "A king locks the monk Manatunga in chains, and with each verse that he sings a lock falls open. His 48 verses to Rishabha are still recited daily by Jains of both branches. Shvetambaras keep 44 of them.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 600,
+      "end": 700
+    },
+    "sequence": 16000,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Ujjain or Dhar in tradition",
+    "locations": [
+      {
+        "place": "ujjain",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "bhaktamara",
+        "ref": "Whole hymn"
+      }
+    ],
+    "note": "His date is debated, and the story of the locks is legend."
+  },
+  {
+    "id": "aihole-temple",
+    "title": "Ravikirti's temple at Aihole",
+    "summary": "The poet Ravikirti builds a stone temple for a Jina and carves his own poem on the wall. It praises his king, Pulakeshin II, and gives a firm date that historians of India still lean on.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 634,
+      "end": 634
+    },
+    "sequence": 16340,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Meguti temple, Aihole",
+    "locations": [
+      {
+        "place": "aihole",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "aihole-inscription",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "haribhadra-and-yoga",
+    "title": "Haribhadra listens to his rivals",
+    "summary": "Haribhadra, once a proud Brahmin, was defeated by a verse that he heard a nun recite. As a monk he writes fairly about Hindus and Buddhists, and compares their yogas with his own. \"I am not partial to Mahavira, nor hostile to Kapila,\" he says. \"One should accept whoever speaks with reason.\"",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 700,
+      "end": 770
+    },
+    "sequence": 17000,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Chittor",
+    "locations": [
+      {
+        "place": "chittorgarh",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "haribhadra-works",
+        "ref": "Whole works"
+      }
+    ],
+    "note": "Some scholars think that there were two writers of this name, one of them earlier."
+  },
+  {
+    "id": "osian-temple",
+    "title": "A temple in the desert",
+    "summary": "Under King Vatsaraja a temple to Mahavira goes up in the desert town of Osian. It is among the oldest Jain temples of western India that still stand. The great merchant clan of the Oswals takes its name from the town.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 783,
+      "end": 783
+    },
+    "sequence": 17830,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Osian, Rajasthan",
+    "locations": [
+      {
+        "place": "osian",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "osian-inscription",
+        "ref": "Whole inscription"
+      }
+    ],
+    "note": "The year comes from later tradition. The inscription of 956 names Vatsaraja, and much of the building is later."
+  },
+  {
+    "id": "sittanavasal",
+    "title": "A lotus pond on a cave ceiling",
+    "summary": "Painters fill a small Jain cave with a pond of lotuses, fish, elephants and men gathering flowers. Few paintings in the Tamil land are older.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 900
+    },
+    "sequence": 18000,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Sittanavasal, Tamil Nadu",
+    "locations": [
+      {
+        "place": "sittanavasal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "excavations",
+        "ref": "Sittanavasal cave temple"
+      }
+    ],
+    "note": "Some date the first paintings to the 7th century."
+  },
+  {
+    "id": "dhavala",
+    "title": "The Dhavala is finished",
+    "summary": "Virasena completes a vast commentary on the oldest Digambara scripture. For centuries the only copies lie at Mudabidri in the south, shown to pilgrims but not read. They are copied out and printed only in the 20th century.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 816,
+      "end": 816
+    },
+    "sequence": 18160,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Vatagrama, perhaps Vadnagar or Vadner",
+    "locations": [
+      {
+        "place": "vadner",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "shatkhandagama-text",
+        "ref": "Closing verses of the Dhavala"
+      }
+    ],
+    "note": "Some work out the year as 780. Where Vatagrama lay is not certain."
+  },
+  {
+    "id": "jain-mathematics",
+    "title": "A Jain book of numbers",
+    "summary": "Mahaviracharya, at the court of Amoghavarsha, writes the first Indian book that is only about mathematics. Jains had long loved huge numbers, and sorted infinity into several kinds.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 850,
+      "end": 850
+    },
+    "sequence": 18500,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Malkhed",
+    "locations": [
+      {
+        "place": "malkhed",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "ganita-sara",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "pampa",
+    "title": "Pampa sings of Rishabha in Kannada",
+    "summary": "The poet Pampa tells the lives of Rishabha, Bharata and Bahubali in Kannada. He, Ponna and Ranna, all Jains, are called the three jewels of early Kannada poetry.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 941,
+      "end": 941
+    },
+    "sequence": 19410,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Vemulavada",
+    "locations": [
+      {
+        "place": "vemulavada",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "pampa-works",
+        "ref": "Closing verses"
+      }
+    ]
+  },
+  {
+    "id": "indra-fasts-to-death",
+    "title": "The last Rashtrakuta fasts to death",
+    "summary": "His empire gone, King Indra IV goes to the holy hill of Shravanabelagola and stops eating. Many hundreds of stones there remember monks, nuns and lay people who chose this death, called sallekhana, in calm and with vows.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 982,
+      "end": 982
+    },
+    "sequence": 19820,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Shravanabelagola",
+    "locations": [
+      {
+        "place": "shravanabelagola",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "shravanabelagola-inscriptions",
+        "ref": "Inscription of Indra IV"
+      }
+    ]
+  },
+  {
+    "id": "kharatara-debate",
+    "title": "A debate over monks who live in temples",
+    "summary": "Many monks have settled down in temples and live well from them. Before the king at Patan, Jineshvara argues that monks must wander. By tradition the king calls him kharatara, \"sharp\", and his order still has that name.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1024,
+      "end": 1024
+    },
+    "sequence": 20240,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Patan",
+    "locations": [
+      {
+        "place": "patan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "gaccha-chronicles",
+        "ref": "Kharatara Gaccha chronicle"
+      }
+    ],
+    "note": "The order's own chronicles tell this, and the date is doubted."
+  },
+  {
+    "id": "shatrunjaya-temples",
+    "title": "A city of temples on Shatrunjaya",
+    "summary": "A minister of King Kumarapala rebuilds the old wooden temple of Rishabha in stone. Over the centuries Jains cover the hill with more than 800 shrines. No one may stay overnight, and the summit is left to the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1155,
+      "end": 1157
+    },
+    "sequence": 21550,
+    "era": "jainism-kingdoms",
+    "region": "india",
+    "place": "Shatrunjaya, Palitana",
+    "locations": [
+      {
+        "place": "palitana",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "shatrunjaya-records",
+        "ref": "Restoration under Kumarapala"
+      },
+      {
+        "work": "vividha-tirtha-kalpa",
+        "ref": "Chapter on Shatrunjaya"
+      }
+    ],
+    "note": "The year is given a little differently by different sources."
+  },
+  {
+    "id": "tapa-gaccha",
+    "title": "Jagacchandra's long fast",
+    "summary": "The monk Jagacchandra finds the monks of his day lax, and fasts for years. The ruler of Mewar calls him tapa, \"the one who burns with penance\". Most Shvetambara monks and nuns today belong to his order.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1228,
+      "end": 1228
+    },
+    "sequence": 22280,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Aghata, Udaipur",
+    "locations": [
+      {
+        "place": "udaipur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "gaccha-chronicles",
+        "ref": "Tapa Gaccha chronicle"
+      }
+    ]
+  },
+  {
+    "id": "shatrunjaya-sacked",
+    "title": "Shatrunjaya is sacked and restored",
+    "summary": "Soldiers of the Delhi sultan Ala al-Din Khalji break the images on the holy hill. Within a few years the merchant Samara Shah gets leave from the sultan's own governor to repair it, and leads a great pilgrimage there.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1311,
+      "end": 1315
+    },
+    "sequence": 23110,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Shatrunjaya, Palitana",
+    "locations": [
+      {
+        "place": "palitana",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "vividha-tirtha-kalpa",
+        "ref": "Chapter on Shatrunjaya"
+      },
+      {
+        "work": "shatrunjaya-records",
+        "ref": "Restoration of Samara Shah"
+      }
+    ]
+  },
+  {
+    "id": "jinaprabha-at-delhi",
+    "title": "A Jain monk at the sultan's court",
+    "summary": "Sultan Muhammad bin Tughluq sits the monk Jinaprabha beside him, talks half the night and gives back a captured image of Mahavira. Jinaprabha writes a guide to the holy places of the Jains, whole and ruined.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1328,
+      "end": 1333
+    },
+    "sequence": 23280,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "vividha-tirtha-kalpa",
+        "ref": "Chapters on Delhi and Kannanaya"
+      }
+    ]
+  },
+  {
+    "id": "karkala-bahubali",
+    "title": "A second giant at Karkala",
+    "summary": "King Vira Pandya sets up a Bahubali of about 13 metres on a bare rock at Karkala. Another follows at Venur in 1604, and near by at Mudabidri merchants build a temple of a thousand pillars.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1432,
+      "end": 1432
+    },
+    "sequence": 24320,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Karkala, Karnataka",
+    "locations": [
+      {
+        "place": "karkala",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "karkala-inscription",
+        "ref": "Whole inscription"
+      }
+    ]
+  },
+  {
+    "id": "ranakpur",
+    "title": "The forest of pillars at Ranakpur",
+    "summary": "The merchant Dharna Shah builds a white marble temple in a quiet valley, open to all four sides of the world. It is said to have 1,444 pillars, no two alike.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1439,
+      "end": 1458
+    },
+    "sequence": 24390,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Ranakpur, Rajasthan",
+    "locations": [
+      {
+        "place": "ranakpur",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "ranakpur-inscription",
+        "ref": "Whole inscription"
+      }
+    ],
+    "note": "The ground floor was in use by 1441. Some sources say that work went on until 1496."
+  },
+  {
+    "id": "gwalior-colossi",
+    "title": "Giants in the cliffs of Gwalior",
+    "summary": "Under the Tomar kings Jains carve huge standing Jinas into the cliffs below the fort. Some decades later Babur orders the naked figures destroyed. His men mostly break the faces, and Jains later mend some of them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1440,
+      "end": 1473
+    },
+    "sequence": 24400,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Gwalior Fort",
+    "locations": [
+      {
+        "place": "gwalior",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "gwalior-inscriptions",
+        "ref": "Inscriptions of 1440–1473"
+      },
+      {
+        "work": "baburnama",
+        "ref": "Year 935 (1528)"
+      }
+    ]
+  },
+  {
+    "id": "lonka-shah-rejects-images",
+    "title": "Lonka Shah rejects images",
+    "summary": "A scribe of Ahmedabad, copying old scriptures, finds no temples or images in them. He speaks out against both, and against the easy life of the monks. Followers take up his cause without any teacher to ordain them.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1451,
+      "end": 1476
+    },
+    "sequence": 24510,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Ahmedabad",
+    "locations": [
+      {
+        "place": "ahmedabad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "lonka-records",
+        "ref": "Accounts of Lonka Shah"
+      }
+    ],
+    "note": "Little is certain about him, and most of it was written by his opponents."
+  },
+  {
+    "id": "taran-svami",
+    "title": "Taran Svami puts the book on the altar",
+    "summary": "In central India the Digambara teacher Taran Svami rejects images as well, and turns people to the soul within. His followers worship before books, not statues. Among them are people of low caste and a Muslim, Ruiya Raman.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1505,
+      "end": 1515
+    },
+    "sequence": 25050,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Malhargarh, near Bina",
+    "locations": [
+      {
+        "place": "malhargarh",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "taran-works",
+        "ref": "Whole works"
+      }
+    ],
+    "note": "The dates mark the last part of his life, 1448 to 1515, and are approximate."
+  },
+  {
+    "id": "hiravijaya-and-akbar",
+    "title": "A Jain monk teaches Akbar",
+    "summary": "Akbar sends for the monk Hiravijaya, who walks all the way from Gujarat. The emperor asks him about God and karma. He bans the killing of animals on Jain holy days, frees caged birds and eats less meat himself.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1582,
+      "end": 1586
+    },
+    "sequence": 25820,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Fatehpur Sikri",
+    "locations": [
+      {
+        "place": "fatehpur-sikri",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism",
+      "india"
+    ],
+    "sources": [
+      {
+        "work": "hiravijaya-lives",
+        "ref": "Meeting with Akbar"
+      },
+      {
+        "work": "akbarnama",
+        "ref": "The Ain-i Akbari, list of the learned"
+      }
+    ]
+  },
+  {
+    "id": "banarasidas",
+    "title": "The first life story in Hindi",
+    "summary": "The merchant Banarasidas writes of his failed deals, his lost children, his love affairs and his doubts, at 55, half of the 110 years that he thinks a life should last. In Agra he and his friends read Kundakunda and look for the soul rather than for ritual.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1641,
+      "end": 1641
+    },
+    "sequence": 26410,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Agra",
+    "locations": [
+      {
+        "place": "agra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "ardhakathanaka",
+        "ref": "Whole work"
+      }
+    ]
+  },
+  {
+    "id": "yashovijaya",
+    "title": "Yashovijaya, the last great logician",
+    "summary": "By tradition he studies the new Hindu logic at Varanasi in the dress of a Brahmin. He writes over a hundred books that defend the many-sidedness of truth, and hymns that lay people still sing. He dies at Dabhoi.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1642,
+      "end": 1688
+    },
+    "sequence": 26420,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Varanasi and Dabhoi",
+    "locations": [
+      {
+        "place": "varanasi",
+        "certainty": "known"
+      },
+      {
+        "place": "dabhoi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "yashovijaya-works",
+        "ref": "Whole works"
+      }
+    ]
+  },
+  {
+    "id": "sthanakvasis",
+    "title": "Monks with a cloth over the mouth",
+    "summary": "Lavji and other reformers in Gujarat return to the strict life and to Lonka's rejection of images. They meet in plain halls, not temples, and always wear a cloth over the mouth so as not to harm life in the air. They come to be called Sthanakvasis.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1644,
+      "end": 1665
+    },
+    "sequence": 26440,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Surat and Gujarat",
+    "locations": [
+      {
+        "place": "surat",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "lonka-records",
+        "ref": "Accounts of Lavji and Dharmasimha"
+      },
+      {
+        "work": "dundas-jains",
+        "ref": "Chapter 9"
+      }
+    ],
+    "note": "Sources give different years for the start."
+  },
+  {
+    "id": "shantidas-temple",
+    "title": "A temple becomes a mosque, and is given back",
+    "summary": "Prince Aurangzeb, governor of Gujarat, turns the great temple of the jeweller Shantidas into a mosque. Shantidas writes to the emperor. Shah Jahan orders it to be handed back, but it is never used as a temple again.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1645,
+      "end": 1648
+    },
+    "sequence": 26450,
+    "era": "jainism-sultanates",
+    "region": "india",
+    "place": "Ahmedabad",
+    "locations": [
+      {
+        "place": "ahmedabad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "mughal-farmans-jain",
+        "ref": "Order of 1648"
+      }
+    ]
+  },
+  {
+    "id": "terapanth-founded",
+    "title": "Bhikshu and the way of the Terapanth",
+    "summary": "The monk Bhikshu leaves the Sthanakvasis with a handful of companions. He puts all monks and nuns under one teacher, one rule and one way of thinking. That teacher names the next, and the order has never split in two for long.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1760,
+      "end": 1760
+    },
+    "sequence": 27600,
+    "era": "jainism-reform",
+    "region": "india",
+    "place": "Kelwa, Rajasthan",
+    "locations": [
+      {
+        "place": "kelwa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "bhikshu-works",
+        "ref": "Whole works"
+      },
+      {
+        "work": "dundas-jains",
+        "ref": "Chapter 9"
+      }
+    ],
+    "note": "A Digambara movement of the 17th century is also called Terapanth. The two are not related."
+  },
+  {
+    "id": "hutheesing-temple",
+    "title": "A widow finishes a great temple",
+    "summary": "The merchant Hutheesing starts a temple to Dharmanatha to give work in a time of famine, and dies while it is being built. His widow, Harkunvar, takes charge and completes it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1848,
+      "end": 1848
+    },
+    "sequence": 28480,
+    "era": "jainism-reform",
+    "region": "india",
+    "place": "Hutheesing temple, Ahmedabad",
+    "locations": [
+      {
+        "place": "hutheesing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Hutheesing Jain Temple"
+      }
+    ]
+  },
+  {
+    "id": "jacobi-jaina-sutras",
+    "title": "Scholars see that Jainism is no branch of Buddhism",
+    "summary": "European scholars had taken the Jains for a sect of Buddhists. Hermann Jacobi compares the books of both, and shows that Mahavira was a separate teacher and that the Jains of Parshva's line were older still. His translations open the scriptures to the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1879,
+      "end": 1884
+    },
+    "sequence": 28790,
+    "era": "jainism-reform",
+    "region": "western-europe",
+    "place": "Leipzig and Oxford",
+    "locations": [
+      {
+        "place": "leipzig",
+        "certainty": "known"
+      },
+      {
+        "place": "oxford",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "jaina-sutras-jacobi",
+        "ref": "Volume 1, Introduction"
+      }
+    ]
+  },
+  {
+    "id": "mathura-stupa-dug-up",
+    "title": "The lost stupa of Mathura is dug up",
+    "summary": "Digging at a mound in Mathura, Alois Führer finds hundreds of Jain statues and inscriptions. They name the same orders of monks as the Kalpa Sutra does, and so show that its lists are old.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1888,
+      "end": 1891
+    },
+    "sequence": 28880,
+    "era": "jainism-reform",
+    "region": "india",
+    "place": "Kankali Tila, Mathura",
+    "locations": [
+      {
+        "place": "mathura",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "smith-mathura",
+        "ref": "Whole book"
+      }
+    ],
+    "note": "Führer was later found to have forged finds elsewhere. These are accepted as real."
+  },
+  {
+    "id": "rajchandra-and-gandhi",
+    "title": "Shrimad Rajchandra and the young Gandhi",
+    "summary": "A jeweller in Bombay, famous for doing a hundred things at once from memory, cares only for freeing the soul. Gandhi meets him in 1891, writes to him from South Africa with his doubts, and later says that no one else moved him so much. In 1896 Rajchandra writes his poem on the soul in one sitting.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1891,
+      "end": 1901
+    },
+    "sequence": 28910,
+    "era": "jainism-reform",
+    "region": "india",
+    "place": "Mumbai and Nadiad",
+    "locations": [
+      {
+        "place": "mumbai",
+        "certainty": "known"
+      },
+      {
+        "place": "nadiad",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism",
+      "india",
+      "hinduism"
+    ],
+    "sources": [
+      {
+        "work": "atmasiddhi",
+        "ref": "Atmasiddhi (1896) and letters to Gandhi"
+      },
+      {
+        "work": "gandhi-autobiography",
+        "ref": "Part 2, Chapter 1"
+      }
+    ]
+  },
+  {
+    "id": "digambara-monks-return",
+    "title": "Naked monks walk again",
+    "summary": "Few Digambara monks are left when Shantisagar gives up his last piece of cloth, around 1920. He walks from the far south to Delhi and back, facing laws and stares, and hundreds follow his way of life. In 1955, going blind, he fasts to death at Kunthalgiri.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1920,
+      "end": 1955
+    },
+    "sequence": 29200,
+    "era": "jainism-reform",
+    "region": "india",
+    "place": "Yarnal, Karnataka",
+    "locations": [
+      {
+        "place": "yarnal",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "dundas-jains",
+        "ref": "Chapter 7"
+      }
+    ]
+  },
+  {
+    "id": "kanji-svami",
+    "title": "A monk changes sides",
+    "summary": "Kanji Svami, a well-known Sthanakvasi monk, has read Kundakunda and can no longer teach as before. He takes off his mouth cloth and calls himself a Digambara layman. His talks on the soul win a large following among merchants.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1934,
+      "end": 1934
+    },
+    "sequence": 29340,
+    "era": "jainism-reform",
+    "region": "india",
+    "place": "Songadh, Gujarat",
+    "locations": [
+      {
+        "place": "songadh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "kundakunda-works",
+        "ref": "Samayasara"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Kanji Swami"
+      }
+    ]
+  },
+  {
+    "id": "anuvrat-movement",
+    "title": "Small vows for everyone",
+    "summary": "Acharya Tulsi of the Terapanth asks people of any faith to take small vows: not to kill the innocent, cheat, give bribes or treat anyone as untouchable. He walks across India to spread them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1949,
+      "end": 1949
+    },
+    "sequence": 29490,
+    "era": "jainism-modern",
+    "region": "india",
+    "place": "Sardarshahar, Rajasthan",
+    "locations": [
+      {
+        "place": "sardarshahar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "anuvrat-code",
+        "ref": "Whole code"
+      }
+    ]
+  },
+  {
+    "id": "jain-monks-go-west",
+    "title": "Jain teachers board an aeroplane",
+    "summary": "Monks may only walk, so none has crossed the sea. In 1970 Chitrabhanu flies to Geneva and gives up his monkhood. In 1975 Sushil Kumar goes to America and stays a monk, though many at home object. He founds Siddhachalam, the first Jain place of pilgrimage outside India, in 1983.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1970,
+      "end": 1983
+    },
+    "sequence": 29700,
+    "era": "jainism-modern",
+    "region": "americas",
+    "place": "New York and Blairstown, New Jersey",
+    "locations": [
+      {
+        "place": "new-york",
+        "certainty": "known"
+      },
+      {
+        "place": "siddhachalam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "jaina-org",
+        "ref": "History"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Chitrabhanu"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Acharya Sushil Kumar"
+      }
+    ]
+  },
+  {
+    "id": "saman-suttam",
+    "title": "One book and one symbol",
+    "summary": "For the 2,500th year since Mahavira's death monks of every branch agree on one book of teachings and one symbol: an open hand with a wheel, and in it the word ahimsa.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1974,
+      "end": 1975
+    },
+    "sequence": 29740,
+    "era": "jainism-modern",
+    "region": "india",
+    "place": "Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "saman-suttam-text",
+        "ref": "Whole work"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Jain symbols"
+      }
+    ]
+  },
+  {
+    "id": "saman-order",
+    "title": "Half-monks who may travel",
+    "summary": "Acharya Tulsi starts an order, the samans and samanis, who live nearly as monks and nuns but may fly and drive. Most are women, and they teach Jains and others in many countries.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1980,
+      "end": 1980
+    },
+    "sequence": 29800,
+    "era": "jainism-modern",
+    "region": "india",
+    "place": "Ladnun, Rajasthan",
+    "locations": [
+      {
+        "place": "ladnun",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Acharya Tulsi"
+      }
+    ]
+  },
+  {
+    "id": "jaina-federation",
+    "title": "Jains of North America join hands",
+    "summary": "Far from home, Jains of every branch share temples, and Shvetambara and Digambara images stand side by side. Their first joint meeting in Los Angeles leads to a federation, JAINA.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1981,
+      "end": 1983
+    },
+    "sequence": 29810,
+    "era": "jainism-modern",
+    "region": "americas",
+    "place": "Los Angeles and New York",
+    "locations": [
+      {
+        "place": "los-angeles",
+        "certainty": "known"
+      },
+      {
+        "place": "new-york",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "jaina-org",
+        "ref": "History"
+      }
+    ]
+  },
+  {
+    "id": "first-woman-acharya",
+    "title": "The first woman acharya",
+    "summary": "Amar Muni names the nun Chandana an acharya, a rank that no Jain woman had held. Some Jains object. At Rajgir she had founded Veerayatan, where nuns run an eye hospital and schools. She dies in 2026.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1987,
+      "end": 1987
+    },
+    "sequence": 29870,
+    "era": "jainism-modern",
+    "region": "india",
+    "place": "Rajgir",
+    "locations": [
+      {
+        "place": "rajagriha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "veerayatan-org",
+        "ref": "Acharya Chandana"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Acharya Chandana"
+      }
+    ]
+  },
+  {
+    "id": "leicester-jain-centre",
+    "title": "A marble temple in Leicester",
+    "summary": "Jains, many of whom had left East Africa, turn an old chapel in Leicester into a temple with carved marble and sandstone pillars. It is described as the first consecrated Jain temple in the Western world, and serves all branches.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1988,
+      "end": 1988
+    },
+    "sequence": 29880,
+    "era": "jainism-modern",
+    "region": "western-europe",
+    "place": "Jain Centre, Leicester",
+    "locations": [
+      {
+        "place": "leicester",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Jainism in Europe"
+      }
+    ]
+  },
+  {
+    "id": "jains-today",
+    "title": "Four to five million Jains",
+    "summary": "India counts 4.45 million Jains, fewer than one person in 200. They are among its best educated communities, and strong in trade, in animal shelters and in the vegetarian food of western India. Perhaps a few hundred thousand live abroad.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2011,
+      "end": 2011
+    },
+    "sequence": 30110,
+    "era": "jainism-modern",
+    "region": "india",
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "india-census",
+        "ref": "Census of 2011, Religion"
+      },
+      {
+        "work": "wikipedia",
+        "ref": "Jainism"
+      }
+    ],
+    "note": "India's next census had not published figures on religion when this was checked."
+  },
+  {
+    "id": "jains-a-minority",
+    "title": "India recognises the Jains as a minority",
+    "summary": "After decades of asking, Jains get the legal status of a religious minority in all of India, as Sikhs, Muslims, Christians, Buddhists and Parsis have. Some Jains had been against it, as they see themselves as part of Hindu society.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2014,
+      "end": 2014
+    },
+    "sequence": 30140,
+    "era": "jainism-modern",
+    "region": "india",
+    "place": "New Delhi",
+    "locations": [
+      {
+        "place": "delhi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "gazette-of-india",
+        "ref": "Notification of 27 January 2014"
+      }
+    ]
+  },
+  {
+    "id": "palitana-meat-free",
+    "title": "A town without meat",
+    "summary": "Some 200 monks fast to demand that no animal be killed at the foot of Shatrunjaya. The state of Gujarat bans slaughter and the sale of meat and eggs around the hill. Fishermen and Muslims of the town complain that they lose their living.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2014,
+      "end": 2014
+    },
+    "sequence": 30141,
+    "era": "jainism-modern",
+    "region": "india",
+    "place": "Palitana",
+    "locations": [
+      {
+        "place": "palitana",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Palitana"
+      }
+    ]
+  },
+  {
+    "id": "sallekhana-in-court",
+    "title": "Is a holy death a suicide?",
+    "summary": "A court in Rajasthan rules that fasting to death, called santhara or sallekhana, is suicide and a crime. Jains march in silence in many cities. They say that the fast is a calm farewell, without any wish to die. The Supreme Court suspends the ruling within weeks.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2015,
+      "end": 2015
+    },
+    "sequence": 30150,
+    "era": "jainism-modern",
+    "region": "india",
+    "place": "Jaipur and Delhi",
+    "locations": [
+      {
+        "place": "jaipur",
+        "certainty": "known"
+      },
+      {
+        "place": "supreme-court-of-india",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "rajasthan-high-court",
+        "ref": "Nikhil Soni v. Union of India, 10 August 2015"
+      },
+      {
+        "work": "india-courts",
+        "ref": "Order of 31 August 2015"
+      }
+    ],
+    "note": "The Supreme Court had not given a final ruling when this was checked."
+  },
+  {
+    "id": "head-anointing-2018",
+    "title": "Milk and saffron for Bahubali",
+    "summary": "For the 88th time by the temple's count, pilgrims climb a scaffold and pour water, milk, sugar cane juice and saffron over the giant of Shravanabelagola. The next anointing is due in 2030.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2018,
+      "end": 2018
+    },
+    "sequence": 30180,
+    "era": "jainism-modern",
+    "region": "india",
+    "place": "Shravanabelagola",
+    "locations": [
+      {
+        "place": "shravanabelagola",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "wikipedia",
+        "ref": "Mahamastakabhisheka"
+      }
+    ]
+  },
+  {
+    "id": "shikharji-protests",
+    "title": "Jains defend their holiest hill",
+    "summary": "Plans for tourism on Parasnath Hill bring Jains onto the streets across India, for fear of meat and alcohol there. A monk in Jaipur fasts to death in protest. The government halts the plans. Santals, for whom the hill is also holy, demand their own rights to it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2022,
+      "end": 2023
+    },
+    "sequence": 30220,
+    "era": "jainism-modern",
+    "region": "india",
+    "place": "Shikharji, Parasnath Hill",
+    "locations": [
+      {
+        "place": "shikharji",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "jainism"
+    ],
+    "sources": [
+      {
+        "work": "india-press",
+        "ref": "Reports of December 2022 and January 2023"
+      }
+    ]
+  }
+]

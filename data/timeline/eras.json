@@ -753,5 +753,75 @@
     "id": "roman-afterlife",
     "tradition": "roman",
     "name": "Afterlife and revival"
+  },
+  {
+    "id": "jainism-beginnings",
+    "tradition": "jainism",
+    "name": "The wheel of time and the first tirthankaras"
+  },
+  {
+    "id": "jainism-mahavira",
+    "tradition": "jainism",
+    "name": "Parshva, Mahavira and the first monks"
+  },
+  {
+    "id": "jainism-spread",
+    "tradition": "jainism",
+    "name": "Monks go south and west"
+  },
+  {
+    "id": "jainism-kingdoms",
+    "tradition": "jainism",
+    "name": "Kings, poets and temples"
+  },
+  {
+    "id": "jainism-sultanates",
+    "tradition": "jainism",
+    "name": "Under sultans and Mughals"
+  },
+  {
+    "id": "jainism-reform",
+    "tradition": "jainism",
+    "name": "New orders and British rule"
+  },
+  {
+    "id": "jainism-modern",
+    "tradition": "jainism",
+    "name": "Jains in the modern world"
+  },
+  {
+    "id": "sikhism-beginnings",
+    "tradition": "sikhism",
+    "name": "The One, and the poets before Nanak"
+  },
+  {
+    "id": "sikhism-first-gurus",
+    "tradition": "sikhism",
+    "name": "Guru Nanak and the first Gurus"
+  },
+  {
+    "id": "sikhism-mughal-gurus",
+    "tradition": "sikhism",
+    "name": "The Gurus and the Mughal emperors"
+  },
+  {
+    "id": "sikhism-persecution",
+    "tradition": "sikhism",
+    "name": "War bands and holocausts"
+  },
+  {
+    "id": "sikhism-empire",
+    "tradition": "sikhism",
+    "name": "The Sikh Empire"
+  },
+  {
+    "id": "sikhism-british",
+    "tradition": "sikhism",
+    "name": "British rule, reform and migration"
+  },
+  {
+    "id": "sikhism-modern",
+    "tradition": "sikhism",
+    "name": "Partition to the present"
   }
 ]

@@ -60,6 +60,16 @@
     "beginning": "no-first-beginning"
   },
   {
+    "id": "jainism",
+    "name": "Jainism",
+    "beginning": "universe-without-a-maker"
+  },
+  {
+    "id": "sikhism",
+    "name": "Sikhism",
+    "beginning": "one-maker-of-all"
+  },
+  {
     "id": "china",
     "name": "China: dynasties and beliefs",
     "beginning": "pangu"
