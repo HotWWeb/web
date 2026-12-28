@@ -4,6 +4,7 @@ import { mergeBands } from "@/timeline/merge";
 import { buildTicks, padRange, toPixel } from "@/timeline/layout";
 import type { Lane, Range } from "@/timeline/placement";
 import type { Journey, Link, TimelineEvent } from "@/timeline/types";
+import { Columns } from "./Columns";
 import { rangeBox } from "./laneGeometry";
 import { buildPaths } from "./joinedPaths";
 import { MergedLines } from "./MergedLines";
@@ -175,6 +176,7 @@ export function TimelineStage(props: Props) {
               </section>
             );
           })}
+          <Columns ticks={ticks} scale={scale} />
           <MergedLines merged={merged} paths={paths} scale={scale} lineOf={lineOf} />
         </div>
         {tip && (
