@@ -15,11 +15,15 @@ export const toPosition = ({ view, width }: Scale, pixel: number) =>
 
 const MIN_VIEW_YEARS = 1;
 
-/** Keeps a view inside the limits, without letting it shrink below one year. */
-export function clampView(view: Range, limits: Range): Range {
-  const size = Math.min(Math.max(view.end - view.start, MIN_VIEW_YEARS), limits.end - limits.start);
+/** Shows everything inside the limits. `margin` is the share of the view left free at each end. */
+export const wholeView = (limits: Range, margin: number): Range => padRange(limits, margin / (1 - 2 * margin));
+
+/** Keeps a view inside the limits, give or take the margin, without letting it shrink below one year. */
+export function clampView(view: Range, limits: Range, margin = 0): Range {
+  const whole = wholeView(limits, margin);
+  const size = Math.min(Math.max(view.end - view.start, MIN_VIEW_YEARS), whole.end - whole.start);
   const middle = (view.start + view.end) / 2;
-  const start = Math.min(Math.max(middle - size / 2, limits.start), limits.end - size);
+  const start = Math.min(Math.max(middle - size / 2, limits.start - margin * size), limits.end - (1 - margin) * size);
   return { start, end: start + size };
 }
 
@@ -192,7 +196,7 @@ export function fitSpans<T extends Range>(spans: T[], rank: (span: T) => number,
 /** Moves from showing `from` to showing `to`, unless the view is already a closer look at part of both. */
 export function carryView(view: Range, from: Range, to: Range): Range {
   const closeUp = (whole: Range) =>
-    view.end - view.start < (whole.end - whole.start) * 0.98 && view.start >= whole.start && view.end <= whole.end;
+    view.end - view.start < (whole.end - whole.start) * 0.93 && view.start >= whole.start && view.end <= whole.end;
   return closeUp(from) && closeUp(to) ? view : to;
 }
 

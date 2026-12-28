@@ -221,6 +221,10 @@ test("the earliest years are squeezed, in order and without crowding the ticks",
 test("a view stays inside the limits", () => {
   assert.deepEqual(clampView({ start: -50, end: 50 }, { start: 0, end: 1000 }), { start: 0, end: 100 });
   assert.deepEqual(clampView({ start: -50, end: 5000 }, { start: 0, end: 1000 }), { start: 0, end: 1000 });
+  const close = (actual: { start: number; end: number }, start: number, end: number) => assert.ok(Math.abs(actual.start - start) + Math.abs(actual.end - end) < 1e-6, JSON.stringify(actual));
+  close(clampView({ start: -50, end: 50 }, { start: 0, end: 1000 }, 0.1), -10, 90);
+  close(clampView({ start: 990, end: 1000.5 + 9.5 }, { start: 0, end: 1000 }, 0.1), 982, 1002);
+  close(clampView({ start: -5000, end: 5000 }, { start: 0, end: 800 }, 0.1), -100, 900);
 });
 
 test("markers keep their distance and lose no events, and labels never overlap", () => {
