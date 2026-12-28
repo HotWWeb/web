@@ -182,6 +182,13 @@ test("ticks never show a year 0", () => {
   }
 });
 
+test("every second tick stays the same one as the timeline is dragged", () => {
+  const ticks = [-900, -780, 300].flatMap((start) => buildTicks({ view: { start, end: start + 1000 }, width: 800 }, 80));
+  const odd = new Map(ticks.map(({ label, odd }) => [label, odd]));
+  assert.ok(ticks.every((tick) => tick.odd === odd.get(tick.label)));
+  assert.notEqual(odd.get("AD 1"), odd.get("AD 100"));
+});
+
 test("the earliest years are squeezed, in order and without crowding the ticks", () => {
   assert.ok(yearToPosition(-3500) - yearToPosition(-5400) < 200);
   assert.equal(yearEndToPosition(-3501), yearToPosition(-3500));

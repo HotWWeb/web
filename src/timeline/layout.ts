@@ -35,6 +35,8 @@ export function padRange(range: Range, share: number): Range {
 export interface Tick {
   position: number;
   label: string;
+  /** Every second one, whatever part of the timeline is in view. */
+  odd: boolean;
 }
 
 const TICK_STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000];
@@ -60,7 +62,7 @@ function ticksBetween(range: Range, yearsPerGap: number): Tick[] {
     // There is no year 0. AD 1 stands in for it, unless every year already has a tick.
     if (i === 0 && step === 1) continue;
     const year = i === 0 ? 1 : i * step;
-    ticks.push({ position: yearToPosition(year), label: formatYear(year) });
+    ticks.push({ position: yearToPosition(year), label: formatYear(year), odd: i % 2 !== 0 });
   }
   return ticks;
 }
