@@ -15,7 +15,9 @@
     "sequence": 10,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "call-of-abraham",
     "stops": [
@@ -115,7 +117,9 @@
     "sequence": 20,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -181,7 +185,9 @@
     "sequence": 30,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -263,7 +269,9 @@
     "sequence": 40,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -323,7 +331,9 @@
     "sequence": 50,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -444,7 +454,9 @@
     "sequence": 60,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "jacob-family-to-egypt",
     "stops": [
@@ -499,7 +511,9 @@
     "sequence": 70,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -570,7 +584,9 @@
     "sequence": 80,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -624,7 +640,9 @@
     "sequence": 90,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -667,7 +685,9 @@
     "sequence": 100,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -734,7 +754,9 @@
     "sequence": 110,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -907,7 +929,9 @@
     "sequence": 120,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "twelve-scouts",
     "stops": [
@@ -963,7 +987,9 @@
     "sequence": 130,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -1124,7 +1150,9 @@
     "sequence": 140,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "ruth",
     "stops": [
@@ -1172,7 +1200,9 @@
     "sequence": 150,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -1329,7 +1359,9 @@
     "sequence": 160,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -1388,7 +1420,9 @@
     "sequence": 170,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "absaloms-revolt",
     "stops": [
@@ -1476,7 +1510,9 @@
     "sequence": 180,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -1588,7 +1624,9 @@
     "sequence": 190,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "elijah-taken-up",
     "stops": [
@@ -1656,7 +1694,9 @@
     "sequence": 200,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "ministry-of-elisha",
     "stops": [
@@ -1750,7 +1790,9 @@
     "sequence": 210,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "jonah",
     "stops": [
@@ -1807,7 +1849,9 @@
     "sequence": 220,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -1856,7 +1900,9 @@
     "sequence": 230,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -1922,7 +1968,9 @@
     "sequence": 240,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -1976,7 +2024,9 @@
     "sequence": 250,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -2036,7 +2086,9 @@
     "sequence": 260,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "ezra-returns",
     "stops": [
@@ -2086,7 +2138,9 @@
     "sequence": 270,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -2185,7 +2239,9 @@
     },
     "sequence": 280,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -2259,7 +2315,9 @@
     },
     "sequence": 290,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -2312,7 +2370,9 @@
     },
     "sequence": 300,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -2381,7 +2441,9 @@
     },
     "sequence": 310,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -2452,7 +2514,9 @@
     },
     "sequence": 320,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -2520,7 +2584,9 @@
     },
     "sequence": 330,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -2561,7 +2627,9 @@
     },
     "sequence": 340,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -2685,7 +2753,8 @@
     },
     "sequence": 350,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -2776,7 +2845,9 @@
     },
     "sequence": 360,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -2926,7 +2997,9 @@
     },
     "sequence": 390,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -3017,7 +3090,9 @@
     },
     "sequence": 400,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -3055,7 +3130,8 @@
     },
     "sequence": 410,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3102,7 +3178,9 @@
     },
     "sequence": 420,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -3143,7 +3221,8 @@
     },
     "sequence": 430,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3188,7 +3267,9 @@
     },
     "sequence": 440,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -3224,7 +3305,8 @@
     },
     "sequence": 450,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3269,7 +3351,8 @@
     },
     "sequence": 460,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3319,7 +3402,9 @@
     },
     "sequence": 470,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -3358,7 +3443,9 @@
     "sequence": 480,
     "traditions": [
       "catholicism",
-      "india"
+      "india",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -3420,7 +3507,9 @@
     },
     "sequence": 490,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -3464,7 +3553,8 @@
     "sequence": 500,
     "traditions": [
       "catholicism",
-      "india"
+      "india",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3521,7 +3611,8 @@
     },
     "sequence": 510,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3556,7 +3647,8 @@
     },
     "sequence": 520,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3597,7 +3689,8 @@
     },
     "sequence": 530,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3650,7 +3743,8 @@
     },
     "sequence": 540,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3698,7 +3792,8 @@
     },
     "sequence": 550,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3746,7 +3841,8 @@
     },
     "sequence": 560,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3815,7 +3911,9 @@
     },
     "sequence": 570,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -3847,7 +3945,8 @@
     },
     "sequence": 580,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3882,7 +3981,8 @@
     },
     "sequence": 590,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -3928,7 +4028,9 @@
     },
     "sequence": 600,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -4079,7 +4181,9 @@
     },
     "sequence": 610,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -4149,7 +4253,9 @@
     },
     "sequence": 620,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -4202,7 +4308,9 @@
     },
     "sequence": 630,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -4292,7 +4400,9 @@
     },
     "sequence": 640,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "pauls-first-journey",
     "stops": [
@@ -4493,7 +4603,9 @@
     },
     "sequence": 650,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -4573,7 +4685,9 @@
     },
     "sequence": 660,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -4616,7 +4730,8 @@
     },
     "sequence": 670,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -4665,7 +4780,9 @@
     },
     "sequence": 680,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "pauls-second-journey",
     "stops": [
@@ -4917,7 +5034,9 @@
     },
     "sequence": 690,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "pauls-third-journey",
     "stops": [
@@ -5188,7 +5307,9 @@
     },
     "sequence": 700,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -5449,7 +5570,9 @@
     },
     "sequence": 710,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -5557,7 +5680,9 @@
     },
     "sequence": 720,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -5625,7 +5750,9 @@
     },
     "sequence": 730,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -5665,7 +5792,9 @@
     },
     "sequence": 740,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -5709,7 +5838,8 @@
     },
     "sequence": 750,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -5779,7 +5909,9 @@
     },
     "sequence": 760,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -5827,7 +5959,8 @@
     },
     "sequence": 770,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -5922,7 +6055,9 @@
     },
     "sequence": 790,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -5965,7 +6100,8 @@
     },
     "sequence": 800,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -6001,7 +6137,8 @@
     },
     "sequence": 810,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {
@@ -6042,7 +6179,9 @@
     },
     "sequence": 820,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -6111,7 +6250,9 @@
     },
     "sequence": 830,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -6147,7 +6288,9 @@
     },
     "sequence": 840,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "stops": [
       {
@@ -6253,7 +6396,8 @@
     },
     "sequence": 850,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "event": "ignatius-to-rome",
     "stops": [
@@ -6344,7 +6488,8 @@
     },
     "sequence": 860,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "event": "helena-and-the-holy-sepulchre",
     "stops": [
@@ -6406,7 +6551,9 @@
     },
     "sequence": 870,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "event": "athanasius-exiled",
     "stops": [
@@ -6575,7 +6722,8 @@
     },
     "sequence": 880,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "event": "jerome-translates-the-bible",
     "stops": [
@@ -6678,7 +6826,8 @@
     },
     "sequence": 890,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "event": "conversion-of-augustine",
     "stops": [
@@ -6819,7 +6968,8 @@
     },
     "sequence": 900,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "event": "patrick-in-ireland",
     "stops": [
@@ -6978,7 +7128,8 @@
     },
     "sequence": 920,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "event": "augustine-of-canterbury",
     "stops": [
@@ -7066,7 +7217,8 @@
     },
     "sequence": 930,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "event": "martyrdom-of-boniface",
     "stops": [
@@ -7309,7 +7461,8 @@
     },
     "sequence": 950,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "event": "cyril-and-methodius",
     "stops": [
@@ -7398,7 +7551,8 @@
     },
     "sequence": 960,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "stops": [
       {

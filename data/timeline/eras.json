@@ -1103,5 +1103,120 @@
     "id": "africa-modern",
     "tradition": "africa",
     "name": "Independence and return"
+  },
+  {
+    "id": "orthodoxy-beginnings",
+    "tradition": "orthodoxy",
+    "name": "Creation and the patriarchs"
+  },
+  {
+    "id": "orthodoxy-israel",
+    "tradition": "orthodoxy",
+    "name": "Israel from Moses to the exile"
+  },
+  {
+    "id": "orthodoxy-return",
+    "tradition": "orthodoxy",
+    "name": "Return, the Maccabees and Rome"
+  },
+  {
+    "id": "orthodoxy-christ",
+    "tradition": "orthodoxy",
+    "name": "The life of Christ"
+  },
+  {
+    "id": "orthodoxy-apostles",
+    "tradition": "orthodoxy",
+    "name": "The apostles"
+  },
+  {
+    "id": "orthodoxy-martyrs",
+    "tradition": "orthodoxy",
+    "name": "Martyrs and desert monks"
+  },
+  {
+    "id": "orthodoxy-councils",
+    "tradition": "orthodoxy",
+    "name": "The age of the councils"
+  },
+  {
+    "id": "orthodoxy-slavs",
+    "tradition": "orthodoxy",
+    "name": "Icons, Byzantium and the Slavs"
+  },
+  {
+    "id": "orthodoxy-late-byzantium",
+    "tradition": "orthodoxy",
+    "name": "Schism, crusade and hesychasm"
+  },
+  {
+    "id": "orthodoxy-ottoman",
+    "tradition": "orthodoxy",
+    "name": "Under sultans and tsars"
+  },
+  {
+    "id": "orthodoxy-nations",
+    "tradition": "orthodoxy",
+    "name": "New nations and missions"
+  },
+  {
+    "id": "orthodoxy-modern",
+    "tradition": "orthodoxy",
+    "name": "Revolution, exile and revival"
+  },
+  {
+    "id": "protestantism-beginnings",
+    "tradition": "protestantism",
+    "name": "Creation and the patriarchs"
+  },
+  {
+    "id": "protestantism-israel",
+    "tradition": "protestantism",
+    "name": "Israel from Moses to the exile"
+  },
+  {
+    "id": "protestantism-return",
+    "tradition": "protestantism",
+    "name": "Return, the Maccabees and Rome"
+  },
+  {
+    "id": "protestantism-christ",
+    "tradition": "protestantism",
+    "name": "The life of Christ"
+  },
+  {
+    "id": "protestantism-apostles",
+    "tradition": "protestantism",
+    "name": "The apostles"
+  },
+  {
+    "id": "protestantism-early-church",
+    "tradition": "protestantism",
+    "name": "The early Church"
+  },
+  {
+    "id": "protestantism-medieval",
+    "tradition": "protestantism",
+    "name": "The Middle Ages and the first reformers"
+  },
+  {
+    "id": "protestantism-reformation",
+    "tradition": "protestantism",
+    "name": "The Reformation"
+  },
+  {
+    "id": "protestantism-dissent",
+    "tradition": "protestantism",
+    "name": "Puritans, Pietists and awakenings"
+  },
+  {
+    "id": "protestantism-missions",
+    "tradition": "protestantism",
+    "name": "Missions and social reform"
+  },
+  {
+    "id": "protestantism-modern",
+    "tradition": "protestantism",
+    "name": "Wars, freedom and a worldwide faith"
   }
 ]

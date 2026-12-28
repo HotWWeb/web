@@ -1,0 +1,1814 @@
+[
+  {
+    "id": "basil-studies-and-returns",
+    "title": "A student, a pilgrim among monks, a bishop",
+    "summary": "Basil studies with pagan teachers, visits the monks of the East and comes home to serve.",
+    "people": [
+      "basil-the-great"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 350,
+      "end": 379
+    },
+    "sequence": 31010,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "basil-of-caesarea",
+    "stops": [
+      {
+        "place": "caesarea-cappadocia",
+        "certainty": "known",
+        "summary": "He grows up in Cappadocia and goes to school here.",
+        "sources": [
+          {
+            "work": "gregory-nazianzen-orations",
+            "ref": "43.12–13"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "summary": "He studies with the best teachers of the new capital.",
+        "sources": [
+          {
+            "work": "gregory-nazianzen-orations",
+            "ref": "43.14"
+          }
+        ]
+      },
+      {
+        "place": "athens",
+        "certainty": "known",
+        "summary": "He shares rooms and ideals with Gregory of Nazianzus.",
+        "sources": [
+          {
+            "work": "gregory-nazianzen-orations",
+            "ref": "43.15–24"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "summary": "He travels to see the monks of Egypt, Palestine and Syria.",
+        "sources": [
+          {
+            "work": "basil-letters",
+            "ref": "Letter 223.2"
+          }
+        ]
+      },
+      {
+        "place": "caesarea-cappadocia",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 370,
+          "end": 379
+        },
+        "summary": "He becomes bishop and builds a hospital and hostel outside the city.",
+        "event": "basil-of-caesarea",
+        "sources": [
+          {
+            "work": "gregory-nazianzen-orations",
+            "ref": "43.37, 63"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "chrysostom-to-exile",
+    "title": "From Antioch to a road in Pontus",
+    "summary": "Taken from Antioch to the capital, John is loved by the crowds and hated at court.",
+    "people": [
+      "john-chrysostom"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 397,
+      "end": 407
+    },
+    "sequence": 31020,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "chrysostom-exiled",
+    "stops": [
+      {
+        "place": "antioch",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 397,
+          "end": 397
+        },
+        "summary": "He is a famous preacher here when he is fetched away in secret.",
+        "sources": [
+          {
+            "work": "socrates-church-history",
+            "ref": "6.2"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 398,
+          "end": 404
+        },
+        "summary": "He becomes archbishop, sells church luxuries to feed the poor and is twice banished.",
+        "event": "chrysostom-exiled",
+        "sources": [
+          {
+            "work": "palladius-dialogue",
+            "ref": "5–10"
+          }
+        ]
+      },
+      {
+        "place": "nicaea",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 404,
+          "end": 404
+        },
+        "summary": "Soldiers bring him here on the way to exile.",
+        "sources": [
+          {
+            "work": "chrysostom-letters",
+            "ref": "Letters to Olympias"
+          }
+        ]
+      },
+      {
+        "place": "cucusus",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 404,
+          "end": 407
+        },
+        "summary": "He writes over two hundred letters from a remote mountain town.",
+        "sources": [
+          {
+            "work": "chrysostom-letters",
+            "ref": "Letters to Olympias"
+          }
+        ]
+      },
+      {
+        "place": "comana-pontica",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 407,
+          "end": 407
+        },
+        "summary": "Marched on towards the Black Sea, he dies saying \"Glory to God for all things\".",
+        "sources": [
+          {
+            "work": "palladius-dialogue",
+            "ref": "11"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nino-to-mtskheta",
+    "title": "Nino's road to Georgia",
+    "summary": "Georgian tradition sends Nino from Jerusalem to the royal city of Mtskheta with a cross of vine branches.",
+    "people": [
+      "nino"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "traditional",
+      "start": 320,
+      "end": 340
+    },
+    "sequence": 31030,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "nino-in-georgia",
+    "stops": [
+      {
+        "place": "jerusalem",
+        "certainty": "traditional",
+        "summary": "She learns of Christ's robe, said to have been taken to Georgia.",
+        "sources": [
+          {
+            "work": "conversion-of-kartli",
+            "ref": "Life of Nino"
+          }
+        ]
+      },
+      {
+        "place": "etchmiadzin",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "She escapes when the king of Armenia kills her companions.",
+        "sources": [
+          {
+            "work": "conversion-of-kartli",
+            "ref": "Life of Nino"
+          }
+        ]
+      },
+      {
+        "place": "paravani-lake",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "She rests by a high lake and follows the river that flows from it.",
+        "sources": [
+          {
+            "work": "conversion-of-kartli",
+            "ref": "Life of Nino"
+          }
+        ]
+      },
+      {
+        "place": "mtskheta",
+        "certainty": "known",
+        "by": "land",
+        "summary": "She heals the queen, and King Mirian builds the first church.",
+        "event": "nino-in-georgia",
+        "sources": [
+          {
+            "work": "conversion-of-kartli",
+            "ref": "Life of Nino"
+          },
+          {
+            "work": "rufinus-church-history",
+            "ref": "10.11"
+          }
+        ]
+      },
+      {
+        "place": "bodbe",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "She dies in the east of the country, where a convent guards her grave.",
+        "sources": [
+          {
+            "work": "conversion-of-kartli",
+            "ref": "Life of Nino"
+          }
+        ]
+      }
+    ],
+    "note": "Rufinus, the oldest source, says only that a captive woman converted the Georgians. The road and the name come from Georgian tradition."
+  },
+  {
+    "id": "mashtots-seeks-an-alphabet",
+    "title": "The search for an alphabet",
+    "summary": "Mashtots and his pupils travel through Syria to find letters that fit the sounds of Armenian.",
+    "people": [
+      "mesrop-mashtots"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 400,
+      "end": 405
+    },
+    "sequence": 31040,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "armenian-alphabet",
+    "stops": [
+      {
+        "place": "etchmiadzin",
+        "certainty": "known",
+        "summary": "With the head of the Church and the king, he decides that Armenian needs its own script.",
+        "sources": [
+          {
+            "work": "koriun",
+            "ref": "3–6"
+          }
+        ]
+      },
+      {
+        "place": "edessa",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He studies in the libraries, and tradition says that the letters came to him here.",
+        "sources": [
+          {
+            "work": "koriun",
+            "ref": "7"
+          }
+        ]
+      },
+      {
+        "place": "samosata",
+        "certainty": "known",
+        "by": "land",
+        "summary": "A Greek scribe named Rufinus gives the letters their final shape.",
+        "sources": [
+          {
+            "work": "koriun",
+            "ref": "8"
+          }
+        ]
+      },
+      {
+        "place": "etchmiadzin",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He returns in triumph and starts to teach and translate.",
+        "event": "armenian-alphabet",
+        "sources": [
+          {
+            "work": "koriun",
+            "ref": "9–11"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jacob-in-disguise",
+    "title": "A bishop on the run",
+    "summary": "For more than thirty years Jacob walks through the eastern provinces in torn horse blankets, one step ahead of the police.",
+    "people": [
+      "jacob-baradaeus-person"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 527,
+      "end": 578
+    },
+    "sequence": 31050,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "jacob-baradaeus",
+    "stops": [
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "summary": "He lives as a monk in the capital, protected by the empress Theodora, and is made bishop.",
+        "sources": [
+          {
+            "work": "john-of-ephesus",
+            "ref": "Lives of the Eastern Saints 49"
+          }
+        ]
+      },
+      {
+        "place": "edessa",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He is bishop of this city in name but rarely sleeps here.",
+        "sources": [
+          {
+            "work": "john-of-ephesus",
+            "ref": "Lives of the Eastern Saints 49"
+          }
+        ]
+      },
+      {
+        "place": "antioch",
+        "certainty": "approximate",
+        "by": "land",
+        "summary": "He ordains clergy in secret across Syria.",
+        "sources": [
+          {
+            "work": "john-of-ephesus",
+            "ref": "Lives of the Eastern Saints 49"
+          }
+        ]
+      },
+      {
+        "place": "alexandria",
+        "certainty": "known",
+        "summary": "He goes to Egypt to help settle quarrels among those who reject Chalcedon.",
+        "sources": [
+          {
+            "work": "john-of-ephesus",
+            "ref": "Ecclesiastical History, part 3, book 4"
+          }
+        ]
+      },
+      {
+        "place": "pelusium",
+        "certainty": "approximate",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 578,
+          "end": 578
+        },
+        "summary": "He dies at a monastery near the border on a last journey to Egypt.",
+        "sources": [
+          {
+            "work": "john-of-ephesus",
+            "ref": "Ecclesiastical History, part 3, book 4.33"
+          }
+        ]
+      }
+    ],
+    "note": "The stops stand for regions that he crossed many times. Their order is not known."
+  },
+  {
+    "id": "maximus-road-to-lazica",
+    "title": "Maximus against an empire",
+    "summary": "A former palace secretary, Maximus takes his argument across the Mediterranean and pays for it.",
+    "people": [
+      "maximus-confessor"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 626,
+      "end": 662
+    },
+    "sequence": 31060,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "maximus-the-confessor",
+    "stops": [
+      {
+        "place": "cyzicus",
+        "certainty": "known",
+        "summary": "He lives as a monk near the capital until war drives him away.",
+        "sources": [
+          {
+            "work": "maximus-trial",
+            "ref": "Relatio Motionis"
+          },
+          {
+            "work": "maximus-letters",
+            "ref": "Letters to John Cubicularius"
+          }
+        ]
+      },
+      {
+        "place": "carthage",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 630,
+          "end": 645
+        },
+        "summary": "He defeats a former patriarch in a public debate.",
+        "sources": [
+          {
+            "work": "maximus-trial",
+            "ref": "Disputation with Pyrrhus"
+          }
+        ]
+      },
+      {
+        "place": "rome",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 646,
+          "end": 653
+        },
+        "summary": "He helps Pope Martin's council condemn the teaching of one will.",
+        "sources": [
+          {
+            "work": "liber-pontificalis",
+            "ref": "Life of Martin"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 653,
+          "end": 662
+        },
+        "summary": "He is arrested, tried and finally mutilated.",
+        "sources": [
+          {
+            "work": "maximus-trial",
+            "ref": "Record of the Trial"
+          }
+        ]
+      },
+      {
+        "place": "tsageri",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 662,
+          "end": 662
+        },
+        "summary": "He dies in a fortress in the Caucasus.",
+        "event": "maximus-the-confessor",
+        "sources": [
+          {
+            "work": "maximus-trial",
+            "ref": "Letter of Anastasius"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "john-to-mar-saba",
+    "title": "From the caliph's city to the desert",
+    "summary": "John gives up a career in Damascus for a monastery near Jerusalem.",
+    "people": [
+      "john-of-damascus-person"
+    ],
+    "basis": "later",
+    "date": {
+      "precision": "approximate",
+      "start": 700,
+      "end": 749
+    },
+    "sequence": 31070,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "john-of-damascus",
+    "stops": [
+      {
+        "place": "damascus",
+        "certainty": "known",
+        "summary": "His family serves the Muslim rulers in the tax office.",
+        "sources": [
+          {
+            "work": "life-of-john-of-damascus",
+            "ref": "Chapters 5–14"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "land",
+        "summary": "He gives away his wealth and is ordained a priest here.",
+        "sources": [
+          {
+            "work": "life-of-john-of-damascus",
+            "ref": "Chapters 21–24"
+          }
+        ]
+      },
+      {
+        "place": "mar-saba",
+        "certainty": "traditional",
+        "by": "land",
+        "summary": "By tradition he writes his books and hymns in this monastery.",
+        "event": "john-of-damascus",
+        "sources": [
+          {
+            "work": "life-of-john-of-damascus",
+            "ref": "Chapters 24–34"
+          }
+        ]
+      }
+    ],
+    "note": "Little is certain about his life. The surviving Lives were written centuries later."
+  },
+  {
+    "id": "clement-from-moravia-to-ohrid",
+    "title": "Driven from Moravia to Ohrid",
+    "summary": "After Methodius dies, his pupils are thrown out, and Bulgaria takes them in.",
+    "people": [
+      "clement-of-ohrid"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 885,
+      "end": 916
+    },
+    "sequence": 31080,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "clement-in-ohrid",
+    "stops": [
+      {
+        "place": "great-moravia",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 885,
+          "end": 886
+        },
+        "summary": "German clergy have the Slavonic teachers jailed and expelled.",
+        "sources": [
+          {
+            "work": "theophylact-life-of-clement",
+            "ref": "Chapters 7–13"
+          }
+        ]
+      },
+      {
+        "place": "belgrade",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 885,
+          "end": 886
+        },
+        "summary": "He crosses the Danube on a raft, and the Bulgarian governor welcomes him.",
+        "sources": [
+          {
+            "work": "theophylact-life-of-clement",
+            "ref": "Chapter 14"
+          }
+        ]
+      },
+      {
+        "place": "pliska",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 886,
+          "end": 886
+        },
+        "summary": "Prince Boris asks him to train Slavonic clergy.",
+        "sources": [
+          {
+            "work": "theophylact-life-of-clement",
+            "ref": "Chapters 15–16"
+          }
+        ]
+      },
+      {
+        "place": "ohrid",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 886,
+          "end": 916
+        },
+        "summary": "He teaches thousands, becomes a bishop and is buried in his own monastery.",
+        "event": "clement-in-ohrid",
+        "sources": [
+          {
+            "work": "theophylact-life-of-clement",
+            "ref": "Chapters 17–29"
+          }
+        ]
+      }
+    ],
+    "note": "The main Life was written in the 11th century by Theophylact, from an older Slavonic one."
+  },
+  {
+    "id": "olga-to-constantinople",
+    "title": "Olga visits the emperor",
+    "summary": "The widow who rules the Rus sails to the greatest Christian city.",
+    "people": [
+      "olga-of-kyiv"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 946,
+      "end": 957
+    },
+    "sequence": 31090,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "olga-baptised",
+    "stops": [
+      {
+        "place": "kyiv",
+        "certainty": "known",
+        "summary": "She sets out down the Dnieper with a large company.",
+        "sources": [
+          {
+            "work": "primary-chronicle",
+            "ref": "Year 6463 (955)"
+          }
+        ]
+      },
+      {
+        "place": "hagia-sophia",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "The emperor receives her in the palace. The chronicle says that the patriarch baptises her.",
+        "event": "olga-baptised",
+        "sources": [
+          {
+            "work": "primary-chronicle",
+            "ref": "Year 6463 (955)"
+          },
+          {
+            "work": "de-ceremoniis",
+            "ref": "2.15"
+          }
+        ]
+      },
+      {
+        "place": "kyiv",
+        "certainty": "known",
+        "summary": "She comes home a Christian but cannot persuade her son.",
+        "sources": [
+          {
+            "work": "primary-chronicle",
+            "ref": "Year 6463 (955)"
+          }
+        ]
+      }
+    ],
+    "note": "The Byzantine account of her visit does not mention a baptism."
+  },
+  {
+    "id": "athanasius-to-athos",
+    "title": "To the Holy Mountain",
+    "summary": "Athanasius runs from fame and ends up founding the first great house on Athos.",
+    "people": [
+      "athanasius-the-athonite"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 940,
+      "end": 1000
+    },
+    "sequence": 31100,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "great-lavra-athos",
+    "stops": [
+      {
+        "place": "trebizond",
+        "certainty": "known",
+        "summary": "He is born here as Abraham and orphaned early.",
+        "sources": [
+          {
+            "work": "life-of-athanasius-athonite",
+            "ref": "Life A 1–8"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "sea",
+        "summary": "He becomes an admired teacher and tires of it.",
+        "sources": [
+          {
+            "work": "life-of-athanasius-athonite",
+            "ref": "Life A 9–20"
+          }
+        ]
+      },
+      {
+        "place": "great-lavra",
+        "certainty": "known",
+        "summary": "He hides on Athos under a false name, until his friend, the general Nikephoros Phokas, finds him.",
+        "sources": [
+          {
+            "work": "life-of-athanasius-athonite",
+            "ref": "Life A 37–50"
+          }
+        ]
+      },
+      {
+        "place": "crete",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 960,
+          "end": 961
+        },
+        "summary": "He joins Nikephoros on the campaign that takes the island back from the Arabs.",
+        "sources": [
+          {
+            "work": "life-of-athanasius-athonite",
+            "ref": "Life A 65–70"
+          }
+        ]
+      },
+      {
+        "place": "great-lavra",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 963,
+          "end": 1000
+        },
+        "summary": "With the spoils he builds the Lavra. He dies when part of the church roof falls on him.",
+        "event": "great-lavra-athos",
+        "sources": [
+          {
+            "work": "athos-typika",
+            "ref": "Typikon of Athanasius"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "sava-to-athos-and-jerusalem",
+    "title": "Prince, monk and pilgrim",
+    "summary": "Rastko, youngest son of Serbia's ruler, slips away to Athos and spends his life on the road for his people's Church.",
+    "people": [
+      "sava-of-serbia"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1192,
+      "end": 1236
+    },
+    "sequence": 31110,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "serbian-church-independent",
+    "stops": [
+      {
+        "place": "hilandar",
+        "certainty": "known",
+        "summary": "He takes the name Sava, and with his father rebuilds this monastery.",
+        "event": "hilandar-monastery",
+        "sources": [
+          {
+            "work": "domentijan",
+            "ref": "Life of Saint Sava"
+          }
+        ]
+      },
+      {
+        "place": "studenica",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1207,
+          "end": 1208
+        },
+        "summary": "He carries his father's body home and makes peace between his brothers.",
+        "sources": [
+          {
+            "work": "domentijan",
+            "ref": "Life of Saint Sava"
+          }
+        ]
+      },
+      {
+        "place": "nicaea",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1219,
+          "end": 1219
+        },
+        "summary": "The exiled patriarch makes him archbishop.",
+        "event": "serbian-church-independent",
+        "sources": [
+          {
+            "work": "domentijan",
+            "ref": "Life of Saint Sava"
+          }
+        ]
+      },
+      {
+        "place": "zica",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "approximate",
+          "start": 1220,
+          "end": 1221
+        },
+        "summary": "He makes Zica the seat of the new Church.",
+        "sources": [
+          {
+            "work": "domentijan",
+            "ref": "Life of Saint Sava"
+          }
+        ]
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1229,
+          "end": 1235
+        },
+        "summary": "He goes twice on pilgrimage to the holy places.",
+        "sources": [
+          {
+            "work": "domentijan",
+            "ref": "Life of Saint Sava"
+          }
+        ]
+      },
+      {
+        "place": "tarnovo",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1235,
+          "end": 1236
+        },
+        "summary": "On the way home he falls ill and dies as a guest of the Bulgarian tsar.",
+        "sources": [
+          {
+            "work": "teodosije",
+            "ref": "Life of Saint Sava"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "palamas-from-athos-to-captivity",
+    "title": "Monk, prisoner, archbishop",
+    "summary": "Palamas leaves the court for the Holy Mountain and is drawn back into the quarrels of his age.",
+    "people": [
+      "gregory-palamas"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1316,
+      "end": 1357
+    },
+    "sequence": 31120,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "hesychast-councils",
+    "stops": [
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "summary": "He grows up at the imperial court.",
+        "sources": [
+          {
+            "work": "kokkinos-life-of-palamas",
+            "ref": "Encomium"
+          }
+        ]
+      },
+      {
+        "place": "great-lavra",
+        "certainty": "approximate",
+        "by": "sea",
+        "summary": "He learns the prayer of the heart on Athos.",
+        "sources": [
+          {
+            "work": "kokkinos-life-of-palamas",
+            "ref": "Encomium"
+          }
+        ]
+      },
+      {
+        "place": "hagia-sophia",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1341,
+          "end": 1351
+        },
+        "summary": "Councils accept his teaching, though in between he spends four years in prison.",
+        "event": "hesychast-councils",
+        "sources": [
+          {
+            "work": "councils",
+            "ref": "Constantinople 1341, 1347 and 1351, Synodal Tome"
+          }
+        ]
+      },
+      {
+        "place": "thessalonica",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1350,
+          "end": 1354
+        },
+        "summary": "He enters his city as archbishop after years of civil strife.",
+        "sources": [
+          {
+            "work": "kokkinos-life-of-palamas",
+            "ref": "Encomium"
+          }
+        ]
+      },
+      {
+        "place": "bursa",
+        "certainty": "approximate",
+        "date": {
+          "precision": "exact",
+          "start": 1354,
+          "end": 1355
+        },
+        "summary": "Captured at sea by the Ottomans, he debates religion with his captors.",
+        "sources": [
+          {
+            "work": "palamas-captivity",
+            "ref": "Letter to his Church"
+          }
+        ]
+      },
+      {
+        "place": "thessalonica",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1355,
+          "end": 1357
+        },
+        "summary": "Ransomed, he returns and dies here.",
+        "sources": [
+          {
+            "work": "kokkinos-life-of-palamas",
+            "ref": "Encomium"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "stephen-to-the-komi",
+    "title": "Into the northern forest",
+    "summary": "A young monk trains for years to take the Gospel to his forest neighbours in their own words.",
+    "people": [
+      "stephen-of-perm-person"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1365,
+      "end": 1396
+    },
+    "sequence": 31130,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "stephen-of-perm",
+    "stops": [
+      {
+        "place": "veliky-ustyug",
+        "certainty": "known",
+        "summary": "He grows up beside Komi people and learns their language.",
+        "sources": [
+          {
+            "work": "epiphanius-life-of-stephen",
+            "ref": "Life of Stephen"
+          }
+        ]
+      },
+      {
+        "place": "rostov",
+        "certainty": "known",
+        "summary": "He becomes a monk here, learns Greek and designs a Komi alphabet.",
+        "sources": [
+          {
+            "work": "epiphanius-life-of-stephen",
+            "ref": "Life of Stephen"
+          }
+        ]
+      },
+      {
+        "place": "ust-vym",
+        "certainty": "known",
+        "date": {
+          "precision": "approximate",
+          "start": 1379,
+          "end": 1396
+        },
+        "summary": "He builds a church, cuts down a sacred birch and debates with the shaman Pam.",
+        "event": "stephen-of-perm",
+        "sources": [
+          {
+            "work": "epiphanius-life-of-stephen",
+            "ref": "Life of Stephen"
+          }
+        ]
+      },
+      {
+        "place": "moscow",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1396,
+          "end": 1396
+        },
+        "summary": "He dies on a visit to the capital.",
+        "sources": [
+          {
+            "work": "epiphanius-life-of-stephen",
+            "ref": "Life of Stephen"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "avvakum-to-siberia-and-the-arctic",
+    "title": "Siberia and the pit",
+    "summary": "For refusing Nikon's changes, Avvakum is dragged across Siberia with his wife and children and finally burned.",
+    "people": [
+      "avvakum-person"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1653,
+      "end": 1682
+    },
+    "sequence": 31140,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "avvakum-burned",
+    "stops": [
+      {
+        "place": "moscow",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1653,
+          "end": 1653
+        },
+        "summary": "He refuses to cross himself in the new way and is arrested.",
+        "sources": [
+          {
+            "work": "avvakum-life",
+            "ref": "Life"
+          }
+        ]
+      },
+      {
+        "place": "tobolsk",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1653,
+          "end": 1655
+        },
+        "summary": "He is exiled here with his family.",
+        "sources": [
+          {
+            "work": "avvakum-life",
+            "ref": "Life"
+          }
+        ]
+      },
+      {
+        "place": "nerchinsk",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1656,
+          "end": 1662
+        },
+        "summary": "He is forced to join an expedition whose leader beats him. Two of his sons die.",
+        "sources": [
+          {
+            "work": "avvakum-life",
+            "ref": "Life"
+          }
+        ]
+      },
+      {
+        "place": "moscow",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1664,
+          "end": 1666
+        },
+        "summary": "Called back in hope of peace, he refuses again and is cursed by a council.",
+        "sources": [
+          {
+            "work": "avvakum-life",
+            "ref": "Life"
+          },
+          {
+            "work": "moscow-council-1667",
+            "ref": "Acts"
+          }
+        ]
+      },
+      {
+        "place": "pustozersk",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1667,
+          "end": 1682
+        },
+        "summary": "He writes his Life in an underground cell and is burned with three companions.",
+        "event": "avvakum-burned",
+        "sources": [
+          {
+            "work": "avvakum-life",
+            "ref": "Life"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "paisius-to-neamt",
+    "title": "In search of a teacher",
+    "summary": "Finding no guide in life, Paisius looks for one in old books and gathers hundreds of monks around him.",
+    "people": [
+      "paisius-velichkovsky"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "approximate",
+      "start": 1739,
+      "end": 1794
+    },
+    "sequence": 31150,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "philokalia",
+    "stops": [
+      {
+        "place": "poltava",
+        "certainty": "known",
+        "summary": "He is born here into a family of priests.",
+        "sources": [
+          {
+            "work": "paisius-autobiography",
+            "ref": "Autobiography"
+          }
+        ]
+      },
+      {
+        "place": "kyiv",
+        "certainty": "known",
+        "summary": "He leaves the academy because he wants to pray, not to read pagan poets.",
+        "sources": [
+          {
+            "work": "paisius-autobiography",
+            "ref": "Autobiography"
+          }
+        ]
+      },
+      {
+        "place": "great-lavra",
+        "certainty": "approximate",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1746,
+          "end": 1763
+        },
+        "summary": "On Athos he collects and corrects old Greek texts on prayer.",
+        "sources": [
+          {
+            "work": "paisius-life",
+            "ref": "Life by Mitrofan"
+          }
+        ]
+      },
+      {
+        "place": "dragomirna",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1763,
+          "end": 1775
+        },
+        "summary": "He leads a large community in Moldavia.",
+        "sources": [
+          {
+            "work": "paisius-life",
+            "ref": "Life by Mitrofan"
+          }
+        ]
+      },
+      {
+        "place": "neamt",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1779,
+          "end": 1794
+        },
+        "summary": "He translates the Philokalia with a team of scribes, and dies here.",
+        "sources": [
+          {
+            "work": "paisius-life",
+            "ref": "Life by Mitrofan"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "herman-to-alaska",
+    "title": "From Valaam to Spruce Island",
+    "summary": "A simple monk crosses the whole of Russia and the sea, and never goes home.",
+    "people": [
+      "herman-of-alaska"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1793,
+      "end": 1836
+    },
+    "sequence": 31160,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "orthodox-in-alaska",
+    "stops": [
+      {
+        "place": "valaam",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1793,
+          "end": 1793
+        },
+        "summary": "He is chosen as one of the monks sent to America.",
+        "sources": [
+          {
+            "work": "valaam-mission-letters",
+            "ref": "Letters of Archimandrite Ioasaph and Herman"
+          }
+        ]
+      },
+      {
+        "place": "okhotsk",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1794,
+          "end": 1794
+        },
+        "summary": "The party crosses Siberia to the Pacific.",
+        "sources": [
+          {
+            "work": "valaam-mission-letters",
+            "ref": "Letters of Archimandrite Ioasaph and Herman"
+          }
+        ]
+      },
+      {
+        "place": "kodiak",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1794,
+          "end": 1794
+        },
+        "summary": "They land in September. Thousands are baptised, but the traders are cruel.",
+        "event": "orthodox-in-alaska",
+        "sources": [
+          {
+            "work": "valaam-mission-letters",
+            "ref": "Letters of Archimandrite Ioasaph and Herman"
+          }
+        ]
+      },
+      {
+        "place": "spruce-island",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "approximate",
+          "start": 1811,
+          "end": 1836
+        },
+        "summary": "He keeps a garden and a school for orphans, and nurses people through an epidemic.",
+        "sources": [
+          {
+            "work": "herman-life",
+            "ref": "Recollections of Yanovsky and Constantine Larionov"
+          }
+        ]
+      }
+    ],
+    "note": "He may have died in 1837. The sources disagree."
+  },
+  {
+    "id": "innocent-across-the-pacific",
+    "title": "By kayak and dog sled",
+    "summary": "John Veniaminov takes his wife and children to the Aleutian Islands, and later becomes Bishop Innocent.",
+    "people": [
+      "innocent-of-alaska"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1823,
+      "end": 1879
+    },
+    "sequence": 31170,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "stops": [
+      {
+        "place": "irkutsk",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1823,
+          "end": 1823
+        },
+        "summary": "He is the only priest willing to go.",
+        "sources": [
+          {
+            "work": "innocent-writings",
+            "ref": "Autobiographical notes"
+          }
+        ]
+      },
+      {
+        "place": "unalaska",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1824,
+          "end": 1834
+        },
+        "summary": "He builds a church with the Aleuts and writes in their language.",
+        "sources": [
+          {
+            "work": "innocent-writings",
+            "ref": "Notes on the Islands of the Unalaska District"
+          }
+        ]
+      },
+      {
+        "place": "sitka",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1834,
+          "end": 1838
+        },
+        "summary": "He learns from the Tlingit and vaccinates them against smallpox.",
+        "sources": [
+          {
+            "work": "innocent-writings",
+            "ref": "Notes on the Kolosh"
+          }
+        ]
+      },
+      {
+        "place": "moscow",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1839,
+          "end": 1840
+        },
+        "summary": "After his wife's death he becomes a monk and bishop.",
+        "sources": [
+          {
+            "work": "innocent-writings",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "yakutsk",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1853,
+          "end": 1860
+        },
+        "summary": "He has the liturgy sung in Yakut for the first time.",
+        "sources": [
+          {
+            "work": "innocent-writings",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "moscow",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1868,
+          "end": 1879
+        },
+        "summary": "He leads the Russian Church and founds its missionary society.",
+        "sources": [
+          {
+            "work": "innocent-writings",
+            "ref": "Letters"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "nicholas-to-japan",
+    "title": "Eight years of study, fifty of teaching",
+    "summary": "Nicholas answers an advertisement for a consulate chaplain and stays for life.",
+    "people": [
+      "nicholas-kasatkin"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1860,
+      "end": 1912
+    },
+    "sequence": 31180,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "nicholas-of-japan",
+    "stops": [
+      {
+        "place": "saint-petersburg",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1860,
+          "end": 1860
+        },
+        "summary": "A student at the academy, he volunteers for Japan.",
+        "sources": [
+          {
+            "work": "nicholas-of-japan-diaries",
+            "ref": "Diaries"
+          }
+        ]
+      },
+      {
+        "place": "hakodate",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1861,
+          "end": 1871
+        },
+        "summary": "He studies the language and history and baptises Sawabe Takuma.",
+        "sources": [
+          {
+            "work": "nicholas-of-japan-diaries",
+            "ref": "Diaries"
+          }
+        ]
+      },
+      {
+        "place": "edo",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1872,
+          "end": 1912
+        },
+        "summary": "He builds the Resurrection Cathedral. In the war with Russia he stays and lets his flock pray for Japan.",
+        "event": "nicholas-of-japan",
+        "sources": [
+          {
+            "work": "nicholas-of-japan-diaries",
+            "ref": "Diaries"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tikhon-america-to-moscow",
+    "title": "From New York to a Moscow prison",
+    "summary": "Tikhon builds a Church of many peoples in America and is called home to lead one under attack.",
+    "people": [
+      "tikhon-of-moscow"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1898,
+      "end": 1925
+    },
+    "sequence": 31190,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "moscow-council-1917",
+    "stops": [
+      {
+        "place": "san-francisco",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1898,
+          "end": 1905
+        },
+        "summary": "He becomes bishop for all North America.",
+        "sources": [
+          {
+            "work": "tikhon-writings",
+            "ref": "American sermons and letters"
+          }
+        ]
+      },
+      {
+        "place": "new-york",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1905,
+          "end": 1907
+        },
+        "summary": "He moves his seat to the city's new cathedral.",
+        "sources": [
+          {
+            "work": "tikhon-writings",
+            "ref": "American sermons and letters"
+          }
+        ]
+      },
+      {
+        "place": "vilnius",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1914,
+          "end": 1915
+        },
+        "summary": "He leads the diocese until the war drives him out.",
+        "sources": [
+          {
+            "work": "tikhon-writings",
+            "ref": "Letters"
+          }
+        ]
+      },
+      {
+        "place": "christ-the-saviour",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1917,
+          "end": 1917
+        },
+        "summary": "An old monk draws his name from three, and he is patriarch.",
+        "event": "moscow-council-1917",
+        "sources": [
+          {
+            "work": "moscow-council-1917-acts",
+            "ref": "Acts"
+          }
+        ]
+      },
+      {
+        "place": "donskoy",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1922,
+          "end": 1925
+        },
+        "summary": "He is held under arrest, later freed, and dies here.",
+        "sources": [
+          {
+            "work": "tikhon-writings",
+            "ref": "Letters and testament"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "maria-to-ravensbruck",
+    "title": "From Anapa to Ravensbruck",
+    "summary": "Twice married and a mother of three, she becomes a nun whose convent is the city.",
+    "people": [
+      "mother-maria-skobtsova"
+    ],
+    "basis": "early",
+    "date": {
+      "precision": "exact",
+      "start": 1918,
+      "end": 1945
+    },
+    "sequence": 31200,
+    "traditions": [
+      "orthodoxy"
+    ],
+    "event": "maria-skobtsova",
+    "stops": [
+      {
+        "place": "anapa",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1918,
+          "end": 1918
+        },
+        "summary": "In the Russian Revolution she is deputy mayor of this town.",
+        "sources": [
+          {
+            "work": "skobtsova-writings",
+            "ref": "Essential Writings; survivors' testimony"
+          }
+        ]
+      },
+      {
+        "place": "byzantium",
+        "certainty": "known",
+        "by": "sea",
+        "date": {
+          "precision": "exact",
+          "start": 1920,
+          "end": 1921
+        },
+        "summary": "She flees with other refugees.",
+        "sources": [
+          {
+            "work": "skobtsova-writings",
+            "ref": "Essential Writings; survivors' testimony"
+          }
+        ]
+      },
+      {
+        "place": "paris",
+        "certainty": "known",
+        "date": {
+          "precision": "exact",
+          "start": 1923,
+          "end": 1943
+        },
+        "summary": "She opens a house for the poor and gives Jews false baptism papers.",
+        "sources": [
+          {
+            "work": "skobtsova-writings",
+            "ref": "Essential Writings; survivors' testimony"
+          }
+        ]
+      },
+      {
+        "place": "ravensbruck",
+        "certainty": "known",
+        "by": "land",
+        "date": {
+          "precision": "exact",
+          "start": 1943,
+          "end": 1945
+        },
+        "summary": "She is killed a month before the camp is freed.",
+        "event": "maria-skobtsova",
+        "sources": [
+          {
+            "work": "skobtsova-writings",
+            "ref": "Essential Writings; survivors' testimony"
+          }
+        ]
+      }
+    ]
+  }
+]

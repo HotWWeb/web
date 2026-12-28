@@ -1184,7 +1184,8 @@
     "traditions": [
       "islam",
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -1261,7 +1262,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -2895,7 +2897,8 @@
     ],
     "traditions": [
       "islam",
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -3181,7 +3184,8 @@
     ],
     "traditions": [
       "islam",
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -4260,7 +4264,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -4352,7 +4357,8 @@
     ],
     "traditions": [
       "islam",
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -4679,7 +4685,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -6131,7 +6138,8 @@
       }
     ],
     "traditions": [
-      "islam"
+      "islam",
+      "orthodoxy"
     ],
     "sources": [
       {

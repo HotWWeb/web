@@ -13,7 +13,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "islam"
+      "islam",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -38,7 +40,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -62,7 +66,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -85,7 +91,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -108,7 +116,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -138,7 +148,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -168,7 +180,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "mesopotamia"
+      "mesopotamia",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -192,7 +206,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -239,7 +255,9 @@
       "catholicism",
       "islam",
       "judaism",
-      "mesopotamia"
+      "mesopotamia",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -271,7 +289,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -305,7 +325,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -339,7 +361,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -375,7 +399,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -405,7 +431,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -437,7 +465,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -468,7 +498,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -498,7 +530,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -533,7 +567,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -564,7 +600,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -595,7 +633,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -631,7 +671,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -662,7 +704,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "egypt"
+      "egypt",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -698,7 +742,9 @@
     "route": true,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -729,7 +775,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "egypt"
+      "egypt",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -762,7 +810,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -795,7 +845,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -825,7 +877,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -859,7 +913,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -897,7 +953,9 @@
       "catholicism",
       "islam",
       "judaism",
-      "egypt"
+      "egypt",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -933,7 +991,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -965,7 +1025,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1000,7 +1062,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1035,7 +1099,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1070,7 +1136,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1101,7 +1169,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1131,7 +1201,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1165,7 +1237,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1200,7 +1274,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1231,7 +1307,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1262,7 +1340,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1293,7 +1373,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1336,7 +1418,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1367,7 +1451,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1397,7 +1483,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1428,7 +1516,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1459,7 +1549,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1490,7 +1582,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1521,7 +1615,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1552,7 +1648,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1583,7 +1681,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1618,7 +1718,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1649,7 +1751,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1684,7 +1788,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1716,7 +1822,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1747,7 +1855,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1783,7 +1893,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1822,7 +1934,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1857,7 +1971,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1888,7 +2004,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1927,7 +2045,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1959,7 +2079,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -1998,7 +2120,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2034,7 +2158,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2065,7 +2191,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2100,7 +2228,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2135,7 +2265,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2174,7 +2306,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2206,7 +2340,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "egypt"
+      "egypt",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2238,7 +2374,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2269,7 +2407,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2300,7 +2440,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2335,7 +2477,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2366,7 +2510,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2397,7 +2543,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2427,7 +2575,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2462,7 +2612,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2494,7 +2646,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2526,7 +2680,9 @@
     "traditions": [
       "catholicism",
       "islam",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2562,7 +2718,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2600,7 +2758,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2635,7 +2795,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2666,7 +2828,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2705,7 +2869,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2745,7 +2911,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "mesopotamia"
+      "mesopotamia",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2775,7 +2943,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -2807,7 +2976,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2844,7 +3015,9 @@
       "catholicism",
       "judaism",
       "egypt",
-      "mesopotamia"
+      "mesopotamia",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2880,7 +3053,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2912,7 +3087,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -2944,7 +3120,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -2979,7 +3157,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3010,7 +3190,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3042,7 +3224,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "mesopotamia"
+      "mesopotamia",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3073,7 +3257,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3114,7 +3300,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "mesopotamia"
+      "mesopotamia",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3146,7 +3334,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3178,7 +3368,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "mesopotamia"
+      "mesopotamia",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3215,7 +3407,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "mesopotamia"
+      "mesopotamia",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3250,7 +3444,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3285,7 +3481,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3320,7 +3518,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3351,7 +3551,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3382,7 +3584,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -3414,7 +3617,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3447,7 +3652,9 @@
       "catholicism",
       "judaism",
       "mesopotamia",
-      "zoroastrianism"
+      "zoroastrianism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3479,7 +3686,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3511,7 +3720,9 @@
       "catholicism",
       "judaism",
       "mesopotamia",
-      "zoroastrianism"
+      "zoroastrianism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3551,7 +3762,9 @@
     "route": true,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3582,7 +3795,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3621,7 +3836,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3652,7 +3869,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3697,7 +3916,9 @@
     "route": true,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3734,7 +3955,9 @@
     "route": true,
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3769,7 +3992,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3800,7 +4025,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3851,7 +4078,9 @@
       "judaism",
       "egypt",
       "mesopotamia",
-      "zoroastrianism"
+      "zoroastrianism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3882,7 +4111,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3914,7 +4145,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -3945,7 +4178,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -3975,7 +4209,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -4006,7 +4241,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4042,7 +4279,9 @@
     "traditions": [
       "catholicism",
       "greek",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4076,7 +4315,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -4107,7 +4347,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4145,7 +4387,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4180,7 +4424,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4214,7 +4460,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -4245,7 +4492,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4276,7 +4525,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4311,7 +4562,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4341,7 +4594,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -4376,7 +4630,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4407,7 +4663,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4443,7 +4701,9 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4477,7 +4737,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -4508,7 +4769,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4539,7 +4802,9 @@
     ],
     "traditions": [
       "catholicism",
-      "islam"
+      "islam",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4569,7 +4834,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4599,7 +4866,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4630,7 +4899,9 @@
     ],
     "traditions": [
       "catholicism",
-      "islam"
+      "islam",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4665,7 +4936,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4696,7 +4969,9 @@
     ],
     "traditions": [
       "catholicism",
-      "zoroastrianism"
+      "zoroastrianism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4734,7 +5009,9 @@
     ],
     "route": true,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4764,7 +5041,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4794,7 +5073,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4829,7 +5110,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4863,7 +5146,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4897,7 +5182,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4927,7 +5214,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4957,7 +5246,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -4987,7 +5278,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5017,7 +5310,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5051,7 +5346,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5081,7 +5378,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5115,7 +5414,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5145,7 +5446,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5175,7 +5478,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5205,7 +5510,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5240,7 +5547,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5274,7 +5583,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5304,7 +5615,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5334,7 +5647,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5364,7 +5679,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5397,7 +5714,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5420,7 +5739,9 @@
     "era": "ministry-of-jesus",
     "region": "holy-land",
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5450,7 +5771,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5480,7 +5803,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5510,7 +5835,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5544,7 +5871,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5579,7 +5908,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5609,7 +5940,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5647,7 +5980,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5677,7 +6012,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5707,7 +6044,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5742,7 +6081,9 @@
     ],
     "traditions": [
       "catholicism",
-      "islam"
+      "islam",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5777,7 +6118,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5811,7 +6154,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5854,7 +6199,9 @@
     ],
     "route": true,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5884,7 +6231,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5914,7 +6263,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5944,7 +6295,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -5974,7 +6327,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6008,7 +6363,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6038,7 +6395,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6068,7 +6427,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6098,7 +6459,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6128,7 +6491,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6158,7 +6523,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6192,7 +6559,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6222,7 +6591,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6252,7 +6623,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6282,7 +6655,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6345,7 +6720,9 @@
     ],
     "route": true,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6375,7 +6752,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6451,7 +6830,9 @@
     "route": true,
     "traditions": [
       "catholicism",
-      "greek"
+      "greek",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6481,7 +6862,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6515,7 +6898,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6580,7 +6965,9 @@
     "route": true,
     "traditions": [
       "catholicism",
-      "greek"
+      "greek",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6614,7 +7001,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6652,7 +7041,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6686,7 +7077,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6716,7 +7109,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6759,7 +7154,9 @@
     ],
     "route": true,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6789,7 +7186,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6819,7 +7218,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6851,7 +7252,9 @@
     ],
     "traditions": [
       "catholicism",
-      "roman"
+      "roman",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6882,7 +7285,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6917,7 +7322,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6951,7 +7358,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -6987,7 +7396,9 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "roman"
+      "roman",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7024,7 +7435,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7055,7 +7467,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7094,7 +7508,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7132,7 +7548,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7167,7 +7585,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7214,7 +7634,9 @@
     ],
     "route": true,
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7254,7 +7676,9 @@
     ],
     "traditions": [
       "catholicism",
-      "roman"
+      "roman",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7284,7 +7708,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7314,7 +7740,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7344,7 +7772,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7379,7 +7809,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7409,7 +7840,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7439,7 +7872,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7469,7 +7904,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7499,7 +7936,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7538,7 +7976,8 @@
     ],
     "traditions": [
       "catholicism",
-      "roman"
+      "roman",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7573,7 +8012,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7603,7 +8043,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7635,7 +8076,8 @@
     ],
     "traditions": [
       "catholicism",
-      "zoroastrianism"
+      "zoroastrianism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7667,7 +8109,9 @@
     ],
     "traditions": [
       "catholicism",
-      "roman"
+      "roman",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7703,7 +8147,8 @@
     ],
     "traditions": [
       "catholicism",
-      "roman"
+      "roman",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7738,7 +8183,9 @@
     ],
     "traditions": [
       "catholicism",
-      "roman"
+      "roman",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7775,7 +8222,9 @@
     "traditions": [
       "catholicism",
       "greek",
-      "roman"
+      "roman",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7840,7 +8289,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -7878,7 +8329,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7914,7 +8366,8 @@
     ],
     "traditions": [
       "catholicism",
-      "africa"
+      "africa",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7948,7 +8401,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -7986,7 +8440,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8020,7 +8476,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -8082,7 +8539,9 @@
     "traditions": [
       "catholicism",
       "greek",
-      "roman"
+      "roman",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8112,7 +8571,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8146,7 +8607,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8180,7 +8642,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8252,7 +8715,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8283,7 +8747,8 @@
     ],
     "traditions": [
       "catholicism",
-      "roman"
+      "roman",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8318,7 +8783,8 @@
     ],
     "traditions": [
       "catholicism",
-      "roman"
+      "roman",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8352,7 +8818,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8382,7 +8849,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8412,7 +8880,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -8442,7 +8911,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8477,7 +8947,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8576,7 +9048,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -8672,7 +9145,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -8702,7 +9176,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -8797,7 +9272,8 @@
     ],
     "traditions": [
       "catholicism",
-      "norse"
+      "norse",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8829,7 +9305,8 @@
     "traditions": [
       "catholicism",
       "judaism",
-      "zoroastrianism"
+      "zoroastrianism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -8863,7 +9340,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -8893,7 +9371,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -8924,7 +9403,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -8958,7 +9438,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -9026,7 +9507,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -9156,7 +9638,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -9194,7 +9677,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -9228,7 +9712,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -9359,7 +9844,8 @@
     ],
     "traditions": [
       "catholicism",
-      "norse"
+      "norse",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -9450,7 +9936,9 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy",
+      "protestantism"
     ],
     "sources": [
       {
@@ -11005,7 +11493,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -11187,7 +11676,8 @@
     ],
     "traditions": [
       "catholicism",
-      "judaism"
+      "judaism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -11696,7 +12186,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -12039,7 +12530,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -12138,7 +12630,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -12202,7 +12695,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -12233,7 +12727,8 @@
     ],
     "traditions": [
       "catholicism",
-      "islam"
+      "islam",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -12263,7 +12758,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -12482,7 +12978,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -12549,7 +13046,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -12643,7 +13141,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -12862,7 +13361,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -13030,7 +13530,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "protestantism"
     ],
     "sources": [
       {
@@ -13430,7 +13931,8 @@
     ],
     "traditions": [
       "catholicism",
-      "africa"
+      "africa",
+      "protestantism"
     ],
     "sources": [
       {
@@ -13735,7 +14237,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -13991,7 +14494,8 @@
     "route": true,
     "traditions": [
       "catholicism",
-      "islam"
+      "islam",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -14120,7 +14624,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {
@@ -14282,7 +14787,8 @@
       }
     ],
     "traditions": [
-      "catholicism"
+      "catholicism",
+      "orthodoxy"
     ],
     "sources": [
       {

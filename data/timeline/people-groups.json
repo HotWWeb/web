@@ -493,5 +493,75 @@
     "id": "africa-prophets",
     "name": "Prophets and resisters",
     "tradition": "africa"
+  },
+  {
+    "id": "orthodoxy-old-testament",
+    "name": "Patriarchs, kings and prophets",
+    "tradition": "orthodoxy"
+  },
+  {
+    "id": "orthodoxy-apostles",
+    "name": "Apostles and first disciples",
+    "tradition": "orthodoxy"
+  },
+  {
+    "id": "orthodoxy-fathers",
+    "name": "Church Fathers and early monks",
+    "tradition": "orthodoxy"
+  },
+  {
+    "id": "orthodoxy-missionaries",
+    "name": "Apostles of the nations",
+    "tradition": "orthodoxy"
+  },
+  {
+    "id": "orthodoxy-saints",
+    "name": "Monks, saints and teachers",
+    "tradition": "orthodoxy"
+  },
+  {
+    "id": "orthodoxy-modern",
+    "name": "Modern lives",
+    "tradition": "orthodoxy"
+  },
+  {
+    "id": "protestantism-old-testament",
+    "name": "Patriarchs, kings and prophets",
+    "tradition": "protestantism"
+  },
+  {
+    "id": "protestantism-apostles",
+    "name": "Apostles and first disciples",
+    "tradition": "protestantism"
+  },
+  {
+    "id": "protestantism-early-church",
+    "name": "The early Church",
+    "tradition": "protestantism"
+  },
+  {
+    "id": "protestantism-forerunners",
+    "name": "Before the Reformation",
+    "tradition": "protestantism"
+  },
+  {
+    "id": "protestantism-reformers",
+    "name": "Reformers",
+    "tradition": "protestantism"
+  },
+  {
+    "id": "protestantism-dissenters",
+    "name": "Dissenters and revival preachers",
+    "tradition": "protestantism"
+  },
+  {
+    "id": "protestantism-missionaries",
+    "name": "Missionaries and prophets",
+    "tradition": "protestantism"
+  },
+  {
+    "id": "protestantism-modern",
+    "name": "Modern lives",
+    "tradition": "protestantism"
   }
 ]

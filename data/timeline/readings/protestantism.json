@@ -1,0 +1,1421 @@
+{
+  "works": {
+    "bible": "protestant-bible"
+  },
+  "events": [
+    {
+      "event": "creation",
+      "era": "protestantism-beginnings",
+      "note": "In 1650 the Irish Protestant archbishop James Ussher worked out a date of 4004 BC, which was long printed in English Bibles."
+    },
+    {
+      "event": "adam-and-eve",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "the-fall",
+      "era": "protestantism-beginnings",
+      "summary": "Adam and Eve disobey God and are sent out of Eden. The reformers taught that every part of human life has been bent by sin since then, so that only God's grace can save."
+    },
+    {
+      "event": "cain-and-abel",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "the-flood",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "covenant-with-noah",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "tower-of-babel",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "job",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "call-of-abraham",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "melchizedek",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "covenant-with-abraham",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "hagar-and-ishmael",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "sodom-and-gomorrah",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "birth-of-isaac",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "sacrifice-of-isaac",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "isaac-and-rebekah",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "jacob-and-esau",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "jacobs-ladder",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "jacob-in-haran",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "jacob-named-israel",
+      "era": "protestantism-beginnings",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Genesis 32:22–32"
+        }
+      ]
+    },
+    {
+      "event": "joseph-sold",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "joseph-governor",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "jacob-family-to-egypt",
+      "era": "protestantism-beginnings"
+    },
+    {
+      "event": "slavery-in-egypt",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "birth-of-moses",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "burning-bush",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "ten-plagues",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "first-passover",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "exodus-and-red-sea",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "manna-in-the-desert",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "ten-commandments",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "golden-calf",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "tabernacle",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "aaronic-priesthood",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "twelve-scouts",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "wilderness-years",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "bronze-serpent",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "balaam",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "death-of-moses",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "crossing-the-jordan",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "fall-of-jericho",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "settlement-of-canaan",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "covenant-at-shechem",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "time-of-the-judges",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "deborah",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "gideon",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "ruth",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "jephthah",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "samson",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "call-of-samuel",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "ark-captured",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "reign-of-saul",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "david-anointed",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "david-and-goliath",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "death-of-saul",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "reign-of-david",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "jerusalem-captured",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "covenant-with-david",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "david-and-bathsheba",
+      "era": "protestantism-israel",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "2 Samuel 11:1–12:25"
+        },
+        {
+          "work": "bible",
+          "ref": "Psalm 51:1–19"
+        }
+      ]
+    },
+    {
+      "event": "absaloms-revolt",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "reign-of-solomon",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "first-temple",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "queen-of-sheba",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "kingdom-divides",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "kingdom-of-israel",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "kingdom-of-judah",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "jeroboams-golden-calves",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "shishak-invades",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "reign-of-asa",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "omri-founds-samaria",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "reign-of-ahab",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "elijah-at-carmel",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "elijah-at-horeb",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "elijah-taken-up",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "ministry-of-elisha",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "jehus-revolt",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "athaliah-and-joash",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "jonah",
+      "era": "protestantism-israel",
+      "note": "The date comes from the prophet Jonah in 2 Kings 14:25. Many Protestant scholars read the book as a parable written later, and others as history."
+    },
+    {
+      "event": "amos",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "hosea",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "call-of-isaiah",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "immanuel-prophecy",
+      "era": "protestantism-israel",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Isaiah 7:1–17"
+        },
+        {
+          "work": "bible",
+          "ref": "Isaiah 9:2–7"
+        },
+        {
+          "work": "bible",
+          "ref": "Matthew 1:22–23"
+        }
+      ]
+    },
+    {
+      "event": "micah",
+      "era": "protestantism-israel",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Micah 5:2–5"
+        },
+        {
+          "work": "bible",
+          "ref": "Micah 6:6–8"
+        },
+        {
+          "work": "bible",
+          "ref": "Matthew 2:3–6"
+        }
+      ]
+    },
+    {
+      "event": "fall-of-samaria",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "reign-of-hezekiah",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "sennacheribs-siege",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "reign-of-manasseh",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "reign-of-josiah",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "call-of-jeremiah",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "book-of-the-law-found",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "fall-of-nineveh",
+      "era": "protestantism-israel",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Nahum 1:15–3:19"
+        }
+      ]
+    },
+    {
+      "event": "new-covenant-prophecy",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "first-deportation",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "call-of-ezekiel",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "fall-of-jerusalem",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "babylonian-exile",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "gedaliah-murdered",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "lamentations",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "valley-of-dry-bones",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "fiery-furnace",
+      "era": "protestantism-israel",
+      "summary": "Three Jews refuse to worship a golden statue and are kept safe in the fire.",
+      "note": "This is the setting of the story. Most scholars date the Book of Daniel to about 165 BC. The song of the three is in the Greek text, and Protestant Bibles leave it out or place it in the Apocrypha.",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Daniel 3"
+        }
+      ]
+    },
+    {
+      "event": "jehoiachin-released",
+      "era": "protestantism-israel"
+    },
+    {
+      "event": "belshazzars-feast",
+      "era": "protestantism-israel",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Daniel 5:1–31"
+        }
+      ]
+    },
+    {
+      "event": "daniel-lions-den",
+      "era": "protestantism-israel",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Daniel 6:1–28"
+        }
+      ]
+    },
+    {
+      "event": "edict-of-cyrus",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "first-return",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "haggai-and-zechariah",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "second-temple",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "esther",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "ezra-returns",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "nehemiah-rebuilds-walls",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "reading-of-the-law",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "malachi",
+      "era": "protestantism-return",
+      "sources": [
+        {
+          "work": "bible",
+          "ref": "Malachi 3:1–5"
+        },
+        {
+          "work": "bible",
+          "ref": "Malachi 4:5–6"
+        }
+      ]
+    },
+    {
+      "event": "alexander-the-great",
+      "era": "protestantism-return",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "1:1–9"
+        }
+      ]
+    },
+    {
+      "event": "septuagint",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "seleucids-take-judea",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "antiochus-iv",
+      "era": "protestantism-return",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "1:10–15"
+        },
+        {
+          "work": "first-maccabees",
+          "ref": "6:1–17"
+        }
+      ]
+    },
+    {
+      "event": "temple-desecrated",
+      "era": "protestantism-return",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "1:41–64"
+        },
+        {
+          "work": "second-maccabees",
+          "ref": "6:1–11"
+        }
+      ]
+    },
+    {
+      "event": "maccabean-revolt",
+      "era": "protestantism-return",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "2:1–70"
+        }
+      ]
+    },
+    {
+      "event": "judas-maccabeus",
+      "era": "protestantism-return",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "3:1–4:35"
+        },
+        {
+          "work": "first-maccabees",
+          "ref": "9:1–22"
+        }
+      ]
+    },
+    {
+      "event": "temple-rededicated",
+      "era": "protestantism-return",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "4:36–61"
+        },
+        {
+          "work": "second-maccabees",
+          "ref": "10:1–8"
+        }
+      ]
+    },
+    {
+      "event": "jonathan-high-priest",
+      "era": "protestantism-return",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "10:1–21"
+        }
+      ]
+    },
+    {
+      "event": "simon-independence",
+      "era": "protestantism-return",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "13:31–53"
+        },
+        {
+          "work": "first-maccabees",
+          "ref": "14:25–49"
+        }
+      ]
+    },
+    {
+      "event": "death-of-simon",
+      "era": "protestantism-return",
+      "sources": [
+        {
+          "work": "first-maccabees",
+          "ref": "16:11–24"
+        }
+      ]
+    },
+    {
+      "event": "pompey-takes-jerusalem",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "reign-of-herod",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "herod-rebuilds-temple",
+      "era": "protestantism-return"
+    },
+    {
+      "event": "john-the-baptist-announced",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "annunciation",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "visitation",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "birth-of-john-the-baptist",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "birth-of-jesus",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "presentation-in-the-temple",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "visit-of-the-magi",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "flight-into-egypt",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "finding-in-the-temple",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "john-the-baptist-preaches",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "baptism-of-jesus",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "temptation-of-jesus",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "wedding-at-cana",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "nicodemus",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "samaritan-woman",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "rejection-at-nazareth",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "first-disciples",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "healing-the-paralytic",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "twelve-apostles",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "sermon-on-the-mount",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "calming-the-storm",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "jairus-daughter",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "death-of-john-the-baptist",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "feeding-the-five-thousand",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "walking-on-water",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "bread-of-life",
+      "era": "protestantism-christ",
+      "summary": "Jesus calls himself the living bread from heaven. Luther and Zwingli later argue over what this says about the Lord's Supper."
+    },
+    {
+      "event": "peters-confession",
+      "era": "protestantism-christ",
+      "summary": "Peter calls Jesus the Messiah, and Jesus gives him the keys of the kingdom. Protestants see the rock in Peter's faith or in Peter himself, but not in later popes."
+    },
+    {
+      "event": "transfiguration",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "good-samaritan",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "prodigal-son",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "raising-of-lazarus",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "zacchaeus",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "palm-sunday",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "cleansing-the-temple",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "judas-betrays",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "last-supper",
+      "era": "protestantism-christ",
+      "summary": "Jesus shares bread and wine as his body and blood, and washes his disciples' feet. Most Protestant churches keep two sacraments, this meal and baptism."
+    },
+    {
+      "event": "agony-in-the-garden",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "trial-before-sanhedrin",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "trial-before-pilate",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "crucifixion",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "burial-of-jesus",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "resurrection",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "road-to-emmaus",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "doubting-thomas",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "feed-my-sheep",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "great-commission",
+      "era": "protestantism-christ",
+      "summary": "Jesus sends the disciples to baptise and teach all nations. In 1792 William Carey argues that the command still stands, and Protestant missions take it as their charter."
+    },
+    {
+      "event": "ascension",
+      "era": "protestantism-christ"
+    },
+    {
+      "event": "matthias-chosen",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "pentecost",
+      "era": "protestantism-apostles",
+      "summary": "The Holy Spirit comes upon the disciples, Peter preaches, and about three thousand people are baptised. Pentecostal churches look for the same gifts today."
+    },
+    {
+      "event": "first-deacons",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "martyrdom-of-stephen",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "philip-and-the-ethiopian",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "conversion-of-paul",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "cornelius-baptised",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "christians-at-antioch",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "james-killed-peter-freed",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "death-of-herod-agrippa",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "pauls-first-journey",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "council-of-jerusalem",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "pauls-second-journey",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "first-thessalonians",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "paul-before-gallio",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "pauls-third-journey",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "letters-to-corinth",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "letter-to-romans",
+      "era": "protestantism-apostles",
+      "summary": "Paul sets out his teaching on faith and grace. Luther later finds here that God makes people right through faith, and Wesley and Barth also start from this letter."
+    },
+    {
+      "event": "paul-arrested",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "paul-in-caesarea",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "paul-shipwrecked",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "paul-in-rome",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "james-of-jerusalem-killed",
+      "era": "protestantism-apostles",
+      "note": "Not told in the New Testament. Most Protestants take \"brother\" to mean a son of Mary and Joseph."
+    },
+    {
+      "event": "neros-persecution",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "martyrdom-of-peter",
+      "era": "protestantism-apostles",
+      "summary": "Peter is crucified in Rome under Nero, according to early Church tradition."
+    },
+    {
+      "event": "martyrdom-of-paul",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "gospel-of-mark",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "destruction-of-second-temple",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "gospels-of-matthew-and-luke",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "gospel-of-john",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "book-of-revelation",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "death-of-john",
+      "era": "protestantism-apostles"
+    },
+    {
+      "event": "ignatius-to-rome",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "pliny-and-trajan",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "marcion-expelled",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "justin-describes-the-eucharist",
+      "era": "protestantism-early-church",
+      "summary": "Justin Martyr's defence of Christians to the emperor describes readings, a sermon, prayers, bread and wine, and a collection for the poor."
+    },
+    {
+      "event": "martyrdom-of-polycarp",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "irenaeus-against-heresies",
+      "era": "protestantism-early-church",
+      "summary": "Bishop Irenaeus answers the Gnostics by pointing to the four Gospels and to the teaching passed down openly in the churches since the apostles."
+    },
+    {
+      "event": "perpetua-and-felicity",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "origen-at-caesarea",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "great-persecution",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "milvian-bridge",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "edict-of-milan",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "council-of-nicaea",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "athanasius-exiled",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "edict-of-thessalonica",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "council-of-constantinople",
+      "era": "protestantism-early-church",
+      "summary": "The council affirms the divinity of the Holy Spirit. The creed linked with it is still said in many Protestant churches."
+    },
+    {
+      "event": "jerome-translates-the-bible",
+      "era": "protestantism-early-church",
+      "summary": "Jerome translates most of the Old Testament from Hebrew for his Latin Bible. He calls the books found only in Greek \"apocrypha\", a view the reformers later take up."
+    },
+    {
+      "event": "conversion-of-augustine",
+      "era": "protestantism-early-church",
+      "summary": "In a garden in Milan, Augustine hears a child say \"take and read\", and opens Paul's letters. His writings on grace shape Luther, once an Augustinian friar, and Calvin."
+    },
+    {
+      "event": "canon-of-scripture",
+      "era": "protestantism-early-church",
+      "summary": "Councils at Hippo and Carthage list the books read as scripture. Protestants accept the same New Testament, but place some of the Old Testament books on the list in the Apocrypha."
+    },
+    {
+      "event": "sack-of-rome-410",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "city-of-god",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "council-of-carthage-418",
+      "era": "protestantism-early-church",
+      "summary": "African bishops reject the view that people can live without sin by their own effort. The reformers later build on this teaching of grace."
+    },
+    {
+      "event": "death-of-augustine",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "patrick-in-ireland",
+      "era": "protestantism-early-church"
+    },
+    {
+      "event": "council-of-chalcedon",
+      "era": "protestantism-early-church",
+      "summary": "The council teaches that Christ is one person in two natures, divine and human. Most Protestant confessions follow it."
+    },
+    {
+      "event": "augustine-of-canterbury",
+      "era": "protestantism-medieval"
+    },
+    {
+      "event": "synod-of-whitby",
+      "era": "protestantism-medieval"
+    },
+    {
+      "event": "donars-oak",
+      "era": "protestantism-medieval"
+    },
+    {
+      "event": "martyrdom-of-boniface",
+      "era": "protestantism-medieval"
+    },
+    {
+      "event": "east-west-schism",
+      "era": "protestantism-medieval",
+      "note": "The churches of the Reformation grew out of the western side of this split."
+    },
+    {
+      "event": "fourth-lateran-council",
+      "era": "protestantism-medieval",
+      "summary": "Innocent III's council defines the change of bread and wine as transubstantiation and asks everyone to confess to a priest each year. The reformers later reject both."
+    },
+    {
+      "event": "western-schism",
+      "era": "protestantism-medieval",
+      "summary": "Two and later three men claim to be pope. The scandal strengthens those, such as Wycliffe, who say that scripture ranks above the pope."
+    },
+    {
+      "event": "council-of-constance",
+      "era": "protestantism-medieval",
+      "title": "Jan Hus is burned at Constance",
+      "summary": "Promised safe passage, the Czech preacher Hus comes to the council and is burned in 1415 for refusing to take back his teaching. The council also orders Wycliffe's bones to be dug up and burned."
+    },
+    {
+      "event": "gutenberg-bible",
+      "era": "protestantism-medieval",
+      "summary": "The Latin Vulgate is the first major book printed in Europe with movable metal type. Sixty years later the press carries Luther's words across Germany in weeks."
+    },
+    {
+      "event": "ninety-five-theses",
+      "era": "protestantism-reformation",
+      "title": "The Ninety-five Theses",
+      "summary": "The professor and friar Martin Luther attacks the sale of indulgences. The protest grows into a new understanding of faith, scripture and the Church. The pope excommunicates him in 1521."
+    },
+    {
+      "event": "act-of-supremacy",
+      "era": "protestantism-reformation",
+      "summary": "Refused an annulment by the pope, Henry VIII has Parliament name him head of the Church of England. The king keeps most Catholic beliefs, and others push for further reform."
+    },
+    {
+      "event": "luther-against-the-jews",
+      "era": "protestantism-reformation",
+      "note": "The Nazis printed and quoted this text. Many Lutheran churches have since rejected it."
+    },
+    {
+      "event": "council-of-trent",
+      "era": "protestantism-reformation",
+      "summary": "The Catholic Church answers the reformers. It affirms seven sacraments and tradition beside scripture, condemns the Protestant teaching on faith alone, and corrects many of the abuses they had attacked."
+    },
+    {
+      "event": "st-bartholomews-day",
+      "era": "protestantism-reformation"
+    },
+    {
+      "event": "jeremias-and-the-lutherans",
+      "era": "protestantism-reformation",
+      "title": "Lutherans write to the patriarch"
+    },
+    {
+      "event": "thirty-years-war",
+      "era": "protestantism-reformation"
+    },
+    {
+      "event": "lucaris-confession",
+      "era": "protestantism-reformation"
+    },
+    {
+      "event": "tranquebar-mission",
+      "era": "protestantism-dissent"
+    },
+    {
+      "event": "serampore-mission",
+      "era": "protestantism-missions"
+    },
+    {
+      "event": "taiping-rebellion",
+      "era": "protestantism-missions"
+    },
+    {
+      "event": "protestants-arrive",
+      "era": "protestantism-missions"
+    },
+    {
+      "event": "uganda-martyrs",
+      "era": "protestantism-missions",
+      "summary": "Kabaka Mwanga II of Buganda has 23 Anglican and 22 Catholic converts killed. Many die together at Namugongo in June 1886. Anglican Christianity grows quickly after them.",
+      "sources": [
+        {
+          "work": "uganda-martyrs-canonization",
+          "ref": "Paul VI, homily of 18 October 1964, which also honours the Anglican dead"
+        }
+      ]
+    },
+    {
+      "event": "boxer-uprising",
+      "era": "protestantism-missions",
+      "summary": "The Boxers attack missionaries and Chinese Christians. Nearly 200 Protestant missionaries and their children are killed, and some 2,000 Chinese Protestants."
+    },
+    {
+      "event": "pyongyang-revival",
+      "era": "protestantism-missions"
+    },
+    {
+      "event": "holocaust",
+      "era": "protestantism-modern",
+      "summary": "Nazi Germany, most of whose people were Protestants, murders about six million Jews. Most church leaders say nothing in public. Some Protestants hide Jews, such as the French village of Le Chambon."
+    },
+    {
+      "event": "orthodox-join-wcc",
+      "era": "protestantism-modern"
+    },
+    {
+      "event": "kimbangu",
+      "era": "protestantism-modern",
+      "title": "Simon Kimbangu heals and is jailed",
+      "summary": "The Baptist teacher Kimbangu draws crowds in the Belgian Congo for five months. He is sentenced to death, then held in prison until he dies in 1951. His church has millions of members.",
+      "sources": [
+        {
+          "work": "kimbangu-trial",
+          "ref": "Judgment of 3 October 1921"
+        }
+      ]
+    },
+    {
+      "event": "marsden-christmas-sermon",
+      "era": "protestantism-missions",
+      "title": "Christmas in the Bay of Islands",
+      "summary": "Invited by the chief Ruatara, Samuel Marsden preaches the first recorded Christian sermon in New Zealand. Maori teachers later spread the faith themselves.",
+      "sources": [
+        {
+          "work": "marsden-journals",
+          "ref": "25 December 1814"
+        }
+      ]
+    }
+  ],
+  "people": [
+    {
+      "person": "abraham",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "jacob",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "joseph-son-of-jacob",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "moses",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "joshua",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "ruth",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "david",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "elijah",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "elisha",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "jonah",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "jeremiah",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "ezekiel",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "daniel",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "ezra",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "nehemiah",
+      "group": "protestantism-old-testament"
+    },
+    {
+      "person": "peter",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "andrew",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "james-son-of-zebedee",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "john",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "philip-the-apostle",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "bartholomew",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "matthew",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "thomas",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "james-son-of-alphaeus",
+      "group": "protestantism-apostles",
+      "summary": "One of the Twelve, of whom the New Testament records little more than his name."
+    },
+    {
+      "person": "jude",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "simon-the-zealot",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "matthias",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "paul",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "barnabas",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "mark",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "mary-magdalene",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "mary-mother-of-jesus",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "james-brother-of-the-lord",
+      "group": "protestantism-apostles",
+      "summary": "Leader of the Jerusalem church. Most Protestants think of him as a younger son of Mary and Joseph."
+    },
+    {
+      "person": "philip-the-evangelist",
+      "group": "protestantism-apostles"
+    },
+    {
+      "person": "athanasius",
+      "group": "protestantism-early-church"
+    },
+    {
+      "person": "jerome",
+      "group": "protestantism-early-church"
+    },
+    {
+      "person": "augustine-of-hippo",
+      "group": "protestantism-early-church",
+      "summary": "North African bishop whose writings on sin and grace shaped Luther and Calvin."
+    },
+    {
+      "person": "patrick",
+      "group": "protestantism-early-church"
+    },
+    {
+      "person": "augustine-of-canterbury",
+      "group": "protestantism-early-church"
+    },
+    {
+      "person": "boniface",
+      "group": "protestantism-early-church"
+    },
+    {
+      "person": "samuel-ajayi-crowther",
+      "group": "protestantism-missionaries",
+      "summary": "From captive boy to first African bishop of the Anglican Church."
+    }
+  ],
+  "journeys": [
+    {
+      "journey": "jonah-goes-to-nineveh",
+      "note": "Tarshish was probably far to the west, perhaps in Spain, but Jonah never arrived. The text does not say where he came ashore. Many scholars read the book as a parable."
+    }
+  ]
+}

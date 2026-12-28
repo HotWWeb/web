@@ -1,0 +1,3153 @@
+[
+  {
+    "id": "waldensians",
+    "title": "Waldo and the Poor of Lyon",
+    "summary": "A rich merchant of Lyon, called Valdes or Peter Waldo, gives away his goods, has parts of the Bible put into the local language and sends lay people out to preach. The Church condemns his followers, who survive in the Alps and join the Reformation in 1532.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1173,
+      "end": 1184
+    },
+    "sequence": 21732,
+    "era": "protestantism-medieval",
+    "region": "western-europe",
+    "place": "Lyon",
+    "locations": [
+      {
+        "place": "lyon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "anonymous-of-laon",
+        "ref": "Year 1173"
+      },
+      {
+        "work": "walter-map",
+        "ref": "1.31"
+      }
+    ]
+  },
+  {
+    "id": "wycliffe-bible",
+    "title": "John Wycliffe and the English Bible",
+    "summary": "The Oxford scholar Wycliffe sets scripture above the pope and denies that bread and wine change their substance in the Mass. His followers, the Lollards, translate the whole Bible into English.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1382,
+      "end": 1395
+    },
+    "sequence": 23822,
+    "era": "protestantism-medieval",
+    "region": "western-europe",
+    "place": "Oxford and Lutterworth",
+    "locations": [
+      {
+        "place": "oxford",
+        "certainty": "known"
+      },
+      {
+        "place": "lutterworth",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "wycliffe-works",
+        "ref": "On the Truth of Holy Scripture"
+      },
+      {
+        "work": "wycliffe-bible-text",
+        "ref": "General Prologue"
+      }
+    ]
+  },
+  {
+    "id": "hus-preaches-in-prague",
+    "title": "Jan Hus preaches in Czech",
+    "summary": "At the Bethlehem Chapel Hus preaches in the people's language against the wealth of the clergy and the sale of indulgences.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1402,
+      "end": 1412
+    },
+    "sequence": 24022,
+    "era": "protestantism-medieval",
+    "region": "eastern-europe",
+    "place": "Prague",
+    "locations": [
+      {
+        "place": "bethlehem-chapel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "hus-on-the-church",
+        "ref": "On the Church"
+      }
+    ]
+  },
+  {
+    "id": "hussite-wars",
+    "title": "The Hussite wars",
+    "summary": "After Hus is burned, Bohemia rises. The Hussites defeat five crusades with farm wagons turned into forts, and win the right to receive both bread and wine at communion.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1419,
+      "end": 1434
+    },
+    "sequence": 24192,
+    "era": "protestantism-medieval",
+    "region": "eastern-europe",
+    "place": "Bohemia",
+    "locations": [
+      {
+        "place": "prague",
+        "certainty": "known"
+      },
+      {
+        "place": "tabor",
+        "certainty": "known"
+      },
+      {
+        "place": "lipany",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "laurence-of-brezova",
+        "ref": "Hussite Chronicle"
+      }
+    ]
+  },
+  {
+    "id": "unity-of-the-brethren",
+    "title": "The Unity of the Brethren",
+    "summary": "Followers of the peace-loving Petr Chelcicky form a church of their own in a Bohemian village. The Moravian Church descends from them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1457,
+      "end": 1457
+    },
+    "sequence": 24572,
+    "era": "protestantism-medieval",
+    "region": "eastern-europe",
+    "place": "Kunvald, Bohemia",
+    "locations": [
+      {
+        "place": "kunvald",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "unitas-fratrum-records",
+        "ref": "Acta Unitatis Fratrum"
+      }
+    ]
+  },
+  {
+    "id": "erasmus-new-testament",
+    "title": "Erasmus prints the Greek New Testament",
+    "summary": "The scholar Erasmus publishes the Greek text with a new Latin version, and hopes that farmers will sing scripture at the plough. Luther and Tyndale translate from it. Erasmus himself stays a Catholic.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1516,
+      "end": 1516
+    },
+    "sequence": 25163,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Basel",
+    "locations": [
+      {
+        "place": "basel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "erasmus-novum-instrumentum",
+        "ref": "Preface (Paraclesis)"
+      }
+    ]
+  },
+  {
+    "id": "zwingli-in-zurich",
+    "title": "Zwingli reforms Zurich",
+    "summary": "Huldrych Zwingli preaches straight through the Gospels. The city council takes down images and in 1525 replaces the Mass with a simple supper.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1519,
+      "end": 1525
+    },
+    "sequence": 25193,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Zurich",
+    "locations": [
+      {
+        "place": "zurich",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "zwingli-articles",
+        "ref": "Sixty-seven Articles (1523)"
+      }
+    ]
+  },
+  {
+    "id": "diet-of-worms",
+    "title": "Luther stands before the emperor",
+    "summary": "Ordered to take back his books at Worms, Luther answers that his conscience is captive to the Word of God. He is declared an outlaw.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1521,
+      "end": 1521
+    },
+    "sequence": 25212,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Worms",
+    "locations": [
+      {
+        "place": "worms",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "luther-at-worms",
+        "ref": "Speech of 18 April 1521"
+      }
+    ],
+    "note": "The words \"Here I stand\" were added in print and may not have been spoken."
+  },
+  {
+    "id": "luther-bible",
+    "title": "Luther translates the Bible into German",
+    "summary": "Hidden in the Wartburg, Luther translates the New Testament in about eleven weeks. The whole Bible follows in 1534 and shapes the German language.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1522,
+      "end": 1534
+    },
+    "sequence": 25222,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Wartburg Castle and Wittenberg",
+    "locations": [
+      {
+        "place": "wartburg",
+        "certainty": "known"
+      },
+      {
+        "place": "wittenberg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "luther-bible-text",
+        "ref": "September Testament (1522); complete Bible (1534)"
+      }
+    ]
+  },
+  {
+    "id": "peasants-war",
+    "title": "The German Peasants' War",
+    "summary": "Peasants quote the Bible as they demand an end to serfdom. Luther first pleads with both sides, then calls on the princes to crush them. Perhaps 100,000 die.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1524,
+      "end": 1525
+    },
+    "sequence": 25242,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Germany",
+    "locations": [
+      {
+        "place": "memmingen",
+        "certainty": "known"
+      },
+      {
+        "place": "frankenhausen",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "twelve-articles",
+        "ref": "Articles 1–12"
+      },
+      {
+        "work": "luther-peasants",
+        "ref": "Against the Murderous, Thieving Hordes of Peasants"
+      }
+    ]
+  },
+  {
+    "id": "anabaptists-begin",
+    "title": "The first Anabaptists",
+    "summary": "Conrad Grebel, Felix Manz and Georg Blaurock baptise one another as adults, holding that faith must come first. Manz is drowned by the city in 1527. Mennonites, Amish and Hutterites descend from the movement.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1525,
+      "end": 1525
+    },
+    "sequence": 25252,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Zurich",
+    "locations": [
+      {
+        "place": "zurich",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "hutterite-chronicle",
+        "ref": "Year 1525"
+      },
+      {
+        "work": "schleitheim-confession",
+        "ref": "Articles 1–7"
+      }
+    ]
+  },
+  {
+    "id": "tyndale-new-testament",
+    "title": "Tyndale's English New Testament",
+    "summary": "William Tyndale prints the New Testament in English and smuggles copies home in bales of cloth. He is strangled and burned near Brussels in 1536, but much of the King James Bible is his wording.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1526,
+      "end": 1526
+    },
+    "sequence": 25263,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Worms",
+    "locations": [
+      {
+        "place": "worms",
+        "certainty": "known"
+      },
+      {
+        "place": "antwerp",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "tyndale-new-testament-text",
+        "ref": "1526 edition"
+      },
+      {
+        "work": "foxe",
+        "ref": "Book 8"
+      }
+    ]
+  },
+  {
+    "id": "sweden-reforms",
+    "title": "Sweden breaks with Rome",
+    "summary": "King Gustav Vasa wins the Diet of Vasteras to take over church property. The preacher Olaus Petri and his circle give Sweden and Finland a Lutheran church with bishops.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1527,
+      "end": 1527
+    },
+    "sequence": 25272,
+    "era": "protestantism-reformation",
+    "region": "scandinavia",
+    "place": "Vasteras",
+    "locations": [
+      {
+        "place": "vasteras",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "vasteras-recess",
+        "ref": "Recess and Ordinance of 1527"
+      }
+    ]
+  },
+  {
+    "id": "marburg-colloquy",
+    "title": "Luther and Zwingli fail to agree",
+    "summary": "The two reformers meet and agree on fourteen points, but not on whether Christ's body is truly present in the bread. Lutheran and Reformed churches go separate ways.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1529,
+      "end": 1529
+    },
+    "sequence": 25294,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Marburg",
+    "locations": [
+      {
+        "place": "marburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "marburg-articles",
+        "ref": "Articles 1–15"
+      }
+    ]
+  },
+  {
+    "id": "augsburg-confession",
+    "title": "The Augsburg Confession",
+    "summary": "Philip Melanchthon sets out the Lutheran faith for Emperor Charles V. It is still the main statement of belief of Lutheran churches.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1530,
+      "end": 1530
+    },
+    "sequence": 25302,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Augsburg",
+    "locations": [
+      {
+        "place": "augsburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "augsburg-confession-text",
+        "ref": "Articles 1–28"
+      }
+    ]
+  },
+  {
+    "id": "munster-rebellion",
+    "title": "The kingdom of Munster",
+    "summary": "Radical Anabaptists seize the city, share all goods and allow many wives, and wait for the end of the world. After the city falls, Menno Simons leads the peaceful Anabaptists.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1534,
+      "end": 1535
+    },
+    "sequence": 25343,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Munster",
+    "locations": [
+      {
+        "place": "munster",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "gresbeck",
+        "ref": "Eyewitness account"
+      }
+    ]
+  },
+  {
+    "id": "calvin-institutes",
+    "title": "Calvin writes the Institutes",
+    "summary": "John Calvin, a young French refugee, publishes a clear guide to the Protestant faith. He expands it all his life, and it becomes the main textbook of the Reformed churches.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1536,
+      "end": 1536
+    },
+    "sequence": 25363,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Basel",
+    "locations": [
+      {
+        "place": "basel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "calvin-institutes-text",
+        "ref": "1536 edition; final edition 1559"
+      }
+    ]
+  },
+  {
+    "id": "denmark-norway-reform",
+    "title": "Denmark and Norway become Lutheran",
+    "summary": "After a civil war Christian III arrests the bishops and takes their lands. A Lutheran church order covers Denmark, Norway and later Iceland.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1536,
+      "end": 1537
+    },
+    "sequence": 25364,
+    "era": "protestantism-reformation",
+    "region": "scandinavia",
+    "place": "Copenhagen",
+    "locations": [
+      {
+        "place": "copenhagen",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "danish-church-ordinance",
+        "ref": "Ordinance of 1537"
+      }
+    ]
+  },
+  {
+    "id": "calvin-in-geneva",
+    "title": "Calvin's Geneva",
+    "summary": "Calvin returns to Geneva and gives it pastors, teachers, elders and deacons. Refugees flock there and carry his model home. In 1553 the city burns Michael Servetus for denying the Trinity.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1541,
+      "end": 1564
+    },
+    "sequence": 25412,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Geneva",
+    "locations": [
+      {
+        "place": "geneva",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "geneva-ordinances",
+        "ref": "Ecclesiastical Ordinances (1541)"
+      },
+      {
+        "work": "calvin-letters",
+        "ref": "Letters"
+      }
+    ]
+  },
+  {
+    "id": "book-of-common-prayer",
+    "title": "The Book of Common Prayer",
+    "summary": "Thomas Cranmer's English service book replaces the Latin ones. Its phrases pass into everyday speech, and Anglicans everywhere build on it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1549,
+      "end": 1549
+    },
+    "sequence": 25493,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "book-of-common-prayer-text",
+        "ref": "1549 and 1662"
+      }
+    ]
+  },
+  {
+    "id": "marian-martyrs",
+    "title": "Protestants burned under Mary I",
+    "summary": "Queen Mary brings England back to Rome and has about 280 Protestants burned, among them Thomas Cranmer. Foxe's Book of Martyrs keeps their memory alive.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1555,
+      "end": 1558
+    },
+    "sequence": 25555,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Oxford and London",
+    "locations": [
+      {
+        "place": "oxford",
+        "certainty": "known"
+      },
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "foxe",
+        "ref": "Books 10–12"
+      }
+    ]
+  },
+  {
+    "id": "peace-of-augsburg",
+    "title": "Each prince chooses his land's religion",
+    "summary": "The empire allows its rulers to be Catholic or Lutheran, and their people must follow or move. Calvinists and Anabaptists are left out.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1555,
+      "end": 1555
+    },
+    "sequence": 25556,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Augsburg",
+    "locations": [
+      {
+        "place": "augsburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "treaty-texts",
+        "ref": "Peace of Augsburg (1555)"
+      }
+    ]
+  },
+  {
+    "id": "elizabethan-settlement",
+    "title": "Elizabeth I settles the English Church",
+    "summary": "The queen restores a Protestant church that keeps bishops and some old ceremony. Those who want it purified further come to be called Puritans.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1559,
+      "end": 1559
+    },
+    "sequence": 25592,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "westminster",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "english-statutes",
+        "ref": "Act of Supremacy and Act of Uniformity (1559)"
+      }
+    ]
+  },
+  {
+    "id": "scottish-reformation",
+    "title": "Scotland becomes Presbyterian",
+    "summary": "Parliament ends the pope's authority and adopts a confession written by John Knox and five others. Church courts of ministers and elders replace bishops, after a long struggle.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1560,
+      "end": 1560
+    },
+    "sequence": 25602,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Edinburgh",
+    "locations": [
+      {
+        "place": "edinburgh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "scots-confession",
+        "ref": "Chapters 1–25"
+      },
+      {
+        "work": "knox-history",
+        "ref": "Books 1–3"
+      }
+    ]
+  },
+  {
+    "id": "heidelberg-catechism",
+    "title": "The Heidelberg Catechism",
+    "summary": "\"What is your only comfort in life and in death?\" So begins the best loved catechism of the Reformed churches, from the Netherlands to South Africa and Korea.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1563,
+      "end": 1563
+    },
+    "sequence": 25633,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Heidelberg",
+    "locations": [
+      {
+        "place": "heidelberg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "heidelberg-catechism-text",
+        "ref": "Question 1"
+      }
+    ]
+  },
+  {
+    "id": "dutch-iconoclasm",
+    "title": "Image breaking and revolt in the Netherlands",
+    "summary": "Crowds smash images in hundreds of churches, and Spain answers with an army. The northern provinces win their freedom and make the Reformed Church their public church.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1566,
+      "end": 1581
+    },
+    "sequence": 25662,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "The Low Countries",
+    "locations": [
+      {
+        "place": "steenvoorde",
+        "certainty": "known"
+      },
+      {
+        "place": "antwerp",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "act-of-abjuration",
+        "ref": "Act of 1581"
+      },
+      {
+        "work": "belgic-confession",
+        "ref": "Article 36"
+      }
+    ]
+  },
+  {
+    "id": "formula-of-concord",
+    "title": "Lutherans agree on what they believe",
+    "summary": "After a generation of quarrels, Lutheran theologians settle their differences. The Book of Concord gathers the Lutheran confessions.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1577,
+      "end": 1580
+    },
+    "sequence": 25772,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Bergen Abbey and Dresden",
+    "locations": [
+      {
+        "place": "dresden",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "book-of-concord",
+        "ref": "Formula of Concord"
+      }
+    ]
+  },
+  {
+    "id": "edict-of-nantes",
+    "title": "The Edict of Nantes",
+    "summary": "Henry IV, a former Protestant who became Catholic to win the throne, lets the Huguenots worship in many places and hold public office.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1598,
+      "end": 1598
+    },
+    "sequence": 25984,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Nantes",
+    "locations": [
+      {
+        "place": "nantes",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "french-laws",
+        "ref": "Edict of Nantes (1598)"
+      }
+    ]
+  },
+  {
+    "id": "first-baptists",
+    "title": "The first Baptists",
+    "summary": "English exiles led by John Smyth baptise themselves as believers. Thomas Helwys leads some of them home and asks the king for freedom of religion for all, \"heretics, Turks, Jews, or whatsoever\".",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1609,
+      "end": 1609
+    },
+    "sequence": 26094,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Amsterdam",
+    "locations": [
+      {
+        "place": "amsterdam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "smyth-works",
+        "ref": "The Character of the Beast (1609)"
+      },
+      {
+        "work": "helwys-mystery",
+        "ref": "A Short Declaration of the Mystery of Iniquity (1612)"
+      }
+    ]
+  },
+  {
+    "id": "king-james-bible",
+    "title": "The King James Bible",
+    "summary": "Some fifty scholars revise earlier English versions for King James. For three centuries it is the Bible of most English-speaking Protestants.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1611,
+      "end": 1611
+    },
+    "sequence": 26112,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "king-james-bible-text",
+        "ref": "1611 edition, dedication and preface"
+      }
+    ]
+  },
+  {
+    "id": "synod-of-dort",
+    "title": "The Synod of Dort",
+    "summary": "Dutch Reformed leaders, with guests from eight other lands, reject the teaching of Arminius that people can accept or refuse grace. They hold that God alone chooses who is saved. The argument has never ended.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1618,
+      "end": 1619
+    },
+    "sequence": 26183,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "Dordrecht",
+    "locations": [
+      {
+        "place": "dordrecht",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "canons-of-dort",
+        "ref": "Heads of Doctrine 1–5"
+      }
+    ]
+  },
+  {
+    "id": "mayflower",
+    "title": "The Pilgrims cross the Atlantic",
+    "summary": "English Separatists who had lived in Leiden sail on the Mayflower and found Plymouth. Half die in the first winter, and Wampanoag people help the rest to survive.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1620,
+      "end": 1620
+    },
+    "sequence": 26202,
+    "era": "protestantism-reformation",
+    "region": "americas",
+    "place": "Plymouth, Massachusetts",
+    "locations": [
+      {
+        "place": "plymouth-devon",
+        "certainty": "known"
+      },
+      {
+        "place": "plymouth-massachusetts",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "bradford",
+        "ref": "Of Plymouth Plantation, chapters 9–11"
+      }
+    ]
+  },
+  {
+    "id": "puritans-in-massachusetts",
+    "title": "Puritans build \"a city upon a hill\"",
+    "summary": "John Winthrop leads some thousand settlers to Massachusetts Bay to build a godly society. They found Harvard and banish those who disagree, such as Anne Hutchinson.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1630,
+      "end": 1630
+    },
+    "sequence": 26302,
+    "era": "protestantism-reformation",
+    "region": "americas",
+    "place": "Boston",
+    "locations": [
+      {
+        "place": "boston",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "winthrop",
+        "ref": "A Model of Christian Charity; Journal"
+      }
+    ]
+  },
+  {
+    "id": "roger-williams-providence",
+    "title": "Roger Williams founds Providence",
+    "summary": "Banished from Massachusetts, Williams buys land from the Narragansett and founds a colony where the state has no say in religion.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1636,
+      "end": 1636
+    },
+    "sequence": 26362,
+    "era": "protestantism-reformation",
+    "region": "americas",
+    "place": "Providence, Rhode Island",
+    "locations": [
+      {
+        "place": "providence",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "roger-williams-tenent",
+        "ref": "The Bloudy Tenent of Persecution (1644)"
+      }
+    ]
+  },
+  {
+    "id": "westminster-confession",
+    "title": "The Westminster Confession",
+    "summary": "In the middle of England's civil war Parliament calls ministers to reform the Church. Their confession and catechisms become the standard of Presbyterian churches.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1643,
+      "end": 1649
+    },
+    "sequence": 26432,
+    "era": "protestantism-reformation",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "westminster",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "westminster-confession-text",
+        "ref": "Chapters 1–33"
+      }
+    ]
+  },
+  {
+    "id": "dutch-reformed-at-the-cape",
+    "title": "The Reformed Church comes to the Cape",
+    "summary": "Jan van Riebeeck opens the Dutch settlement with prayer, and in 1665 it gets its first minister. For over a century no other church may worship there in public.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1652,
+      "end": 1665
+    },
+    "sequence": 26525,
+    "era": "protestantism-dissent",
+    "region": "sub-saharan-africa",
+    "place": "Cape Town",
+    "locations": [
+      {
+        "place": "cape-town",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "van-riebeeck",
+        "ref": "Journal, 1652"
+      },
+      {
+        "work": "cape-church-records",
+        "ref": "First minister, 1665"
+      }
+    ]
+  },
+  {
+    "id": "quakers-begin",
+    "title": "George Fox and the Quakers",
+    "summary": "George Fox preaches to about a thousand people from a rock in the north of England. The Friends worship in silence, refuse oaths and war, and let women preach. Thousands go to prison.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1652,
+      "end": 1652
+    },
+    "sequence": 26526,
+    "era": "protestantism-dissent",
+    "region": "western-europe",
+    "place": "Pendle Hill and Firbank Fell",
+    "locations": [
+      {
+        "place": "firbank-fell",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "fox-journal",
+        "ref": "Chapter 6"
+      }
+    ]
+  },
+  {
+    "id": "pia-desideria",
+    "title": "Spener and the Pietists",
+    "summary": "The Lutheran pastor Philipp Spener calls for Bible study in small groups and a faith of the heart. Pietism gives rise to schools, orphanages and missions.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1675,
+      "end": 1675
+    },
+    "sequence": 26752,
+    "era": "protestantism-dissent",
+    "region": "western-europe",
+    "place": "Frankfurt",
+    "locations": [
+      {
+        "place": "frankfurt",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "spener",
+        "ref": "Pia Desideria, part 3"
+      }
+    ]
+  },
+  {
+    "id": "pilgrims-progress",
+    "title": "Bunyan writes The Pilgrim's Progress",
+    "summary": "John Bunyan, a tinker jailed for preaching without a licence, tells of Christian's journey to the Celestial City. It has been translated into more than 200 languages.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1678,
+      "end": 1678
+    },
+    "sequence": 26782,
+    "era": "protestantism-dissent",
+    "region": "western-europe",
+    "place": "Bedford",
+    "locations": [
+      {
+        "place": "bedford",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "bunyan",
+        "ref": "The Pilgrim's Progress, part 1"
+      }
+    ]
+  },
+  {
+    "id": "pennsylvania-founded",
+    "title": "William Penn's holy experiment",
+    "summary": "The Quaker William Penn founds a colony open to all who believe in one God and signs treaties with the Lenape. Mennonites, Amish, Lutherans and others settle there.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1681,
+      "end": 1682
+    },
+    "sequence": 26812,
+    "era": "protestantism-dissent",
+    "region": "americas",
+    "place": "Philadelphia",
+    "locations": [
+      {
+        "place": "philadelphia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "penn-frame",
+        "ref": "Frame of Government (1682)"
+      }
+    ]
+  },
+  {
+    "id": "nantes-revoked",
+    "title": "Louis XIV outlaws the Huguenots",
+    "summary": "The king cancels the Edict of Nantes. About 200,000 Protestants flee to England, Prussia, the Netherlands and the Cape, and others worship in secret.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1685,
+      "end": 1685
+    },
+    "sequence": 26852,
+    "era": "protestantism-dissent",
+    "region": "western-europe",
+    "place": "Fontainebleau",
+    "locations": [
+      {
+        "place": "fontainebleau",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "french-laws",
+        "ref": "Edict of Fontainebleau (1685)"
+      }
+    ]
+  },
+  {
+    "id": "salem-witch-trials",
+    "title": "The Salem witch trials",
+    "summary": "Nineteen people are hanged and one is pressed to death in Puritan Massachusetts, on the word of accusers. A judge and the jurors later ask forgiveness.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1692,
+      "end": 1693
+    },
+    "sequence": 26922,
+    "era": "protestantism-dissent",
+    "region": "americas",
+    "place": "Salem, Massachusetts",
+    "locations": [
+      {
+        "place": "salem-massachusetts",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "salem-records",
+        "ref": "Court records, 1692–1693"
+      }
+    ],
+    "note": "Catholic and Protestant courts in Europe had executed tens of thousands for witchcraft by then."
+  },
+  {
+    "id": "bach-in-leipzig",
+    "title": "Bach writes for Leipzig's churches",
+    "summary": "Johann Sebastian Bach writes some three hundred cantatas and his Passions for Lutheran worship, built on hymns the congregation knows. He often signs his scores \"to God alone the glory\".",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1723,
+      "end": 1750
+    },
+    "sequence": 27232,
+    "era": "protestantism-dissent",
+    "region": "western-europe",
+    "place": "Leipzig",
+    "locations": [
+      {
+        "place": "leipzig",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "bach-works",
+        "ref": "St John Passion; St Matthew Passion; cantatas"
+      }
+    ]
+  },
+  {
+    "id": "herrnhut-and-moravian-missions",
+    "title": "The Moravians of Herrnhut go out",
+    "summary": "Refugees on Count Zinzendorf's estate begin a prayer watch said to last a hundred years. In 1732 two of them sail to preach to enslaved people on Saint Thomas in the Caribbean.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1727,
+      "end": 1732
+    },
+    "sequence": 27272,
+    "era": "protestantism-dissent",
+    "region": "western-europe",
+    "place": "Herrnhut, Saxony",
+    "locations": [
+      {
+        "place": "herrnhut",
+        "certainty": "known"
+      },
+      {
+        "place": "saint-thomas",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "moravian-records",
+        "ref": "Herrnhut Diary"
+      },
+      {
+        "work": "oldendorp",
+        "ref": "History of the Mission"
+      }
+    ]
+  },
+  {
+    "id": "great-awakening",
+    "title": "The Great Awakening",
+    "summary": "Revival breaks out in Jonathan Edwards' church and spreads through the American colonies. George Whitefield preaches outdoors to tens of thousands, enslaved people among them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1734,
+      "end": 1743
+    },
+    "sequence": 27342,
+    "era": "protestantism-dissent",
+    "region": "americas",
+    "place": "Northampton, Massachusetts",
+    "locations": [
+      {
+        "place": "northampton",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "edwards",
+        "ref": "A Faithful Narrative (1737)"
+      }
+    ]
+  },
+  {
+    "id": "genadendal-mission",
+    "title": "The first mission in South Africa",
+    "summary": "The Moravian Georg Schmidt settles among the Khoikhoi. Told he may not baptise, he leaves in 1744. Missionaries who return in 1792 find Vehettge Tikkuie still reading his New Testament with others.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1737,
+      "end": 1737
+    },
+    "sequence": 27372,
+    "era": "protestantism-dissent",
+    "region": "sub-saharan-africa",
+    "place": "Genadendal, South Africa",
+    "locations": [
+      {
+        "place": "genadendal",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "schmidt-diary",
+        "ref": "Diary of Georg Schmidt"
+      }
+    ]
+  },
+  {
+    "id": "wesley-aldersgate",
+    "title": "John Wesley's heart is \"strangely warmed\"",
+    "summary": "At a meeting in Aldersgate Street the Anglican priest John Wesley feels sure that Christ has forgiven him. He preaches in the fields and forms small groups called Methodists. His brother Charles writes thousands of hymns.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1738,
+      "end": 1738
+    },
+    "sequence": 27382,
+    "era": "protestantism-dissent",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "wesley-journal",
+        "ref": "24 May 1738; 2 April 1739"
+      }
+    ]
+  },
+  {
+    "id": "handels-messiah",
+    "title": "Handel's Messiah is first sung",
+    "summary": "The oratorio, with words taken from the English Bible, is first heard in Dublin to raise money for prisoners and hospitals.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1742,
+      "end": 1742
+    },
+    "sequence": 27423,
+    "era": "protestantism-dissent",
+    "region": "western-europe",
+    "place": "Dublin",
+    "locations": [
+      {
+        "place": "dublin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "messiah",
+        "ref": "Libretto by Charles Jennens"
+      }
+    ]
+  },
+  {
+    "id": "quakers-against-slavery",
+    "title": "Quakers turn against slavery",
+    "summary": "Moved by John Woolman, the Philadelphia Yearly Meeting turns against members who buy or sell people, and sends visitors to urge slaveholders to free them. Quakers go on to lead the early campaigns against the slave trade.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1758,
+      "end": 1758
+    },
+    "sequence": 27582,
+    "era": "protestantism-dissent",
+    "region": "americas",
+    "place": "Philadelphia",
+    "locations": [
+      {
+        "place": "philadelphia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "woolman",
+        "ref": "Journal, chapter 6"
+      }
+    ]
+  },
+  {
+    "id": "amazing-grace",
+    "title": "A former slave trader writes Amazing Grace",
+    "summary": "John Newton, once captain of slave ships and now a priest, writes the hymn for his parish at Olney. He later speaks out against the trade.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1772,
+      "end": 1779
+    },
+    "sequence": 27723,
+    "era": "protestantism-dissent",
+    "region": "western-europe",
+    "place": "Olney, England",
+    "locations": [
+      {
+        "place": "olney",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "olney-hymns",
+        "ref": "Book 1, hymn 41"
+      }
+    ]
+  },
+  {
+    "id": "black-churches-in-america",
+    "title": "Black Americans found their own churches",
+    "summary": "Enslaved Baptists gather at Silver Bluff in South Carolina. In Philadelphia Richard Allen leaves a church that pulled Black worshippers from their knees, and in 1816 founds the African Methodist Episcopal Church.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1773,
+      "end": 1816
+    },
+    "sequence": 27733,
+    "era": "protestantism-dissent",
+    "region": "americas",
+    "place": "Silver Bluff and Philadelphia",
+    "locations": [
+      {
+        "place": "silver-bluff",
+        "certainty": "known"
+      },
+      {
+        "place": "philadelphia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "allen",
+        "ref": "The Life, Experience and Gospel Labours"
+      }
+    ]
+  },
+  {
+    "id": "george-liele-jamaica",
+    "title": "George Liele preaches in Jamaica",
+    "summary": "Once enslaved in Georgia, George Liele goes to Kingston and gathers a Baptist church among enslaved people, ten years before William Carey sails for India.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1783,
+      "end": 1783
+    },
+    "sequence": 27833,
+    "era": "protestantism-dissent",
+    "region": "americas",
+    "place": "Kingston, Jamaica",
+    "locations": [
+      {
+        "place": "kingston",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "liele-letters",
+        "ref": "Baptist Annual Register (1790–1793)"
+      }
+    ]
+  },
+  {
+    "id": "lms-in-tahiti",
+    "title": "The Gospel in the Pacific",
+    "summary": "The ship Duff brings missionaries to Tahiti. King Pomare II is baptised in 1819, and Tahitian and other island teachers carry Christianity across the Pacific.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1797,
+      "end": 1819
+    },
+    "sequence": 27972,
+    "era": "protestantism-missions",
+    "region": "oceania",
+    "place": "Tahiti",
+    "locations": [
+      {
+        "place": "matavai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "lms-records",
+        "ref": "Voyage of the Duff"
+      },
+      {
+        "work": "pomare-code",
+        "ref": "Code of 1819"
+      }
+    ]
+  },
+  {
+    "id": "schleiermacher-speeches",
+    "title": "Schleiermacher speaks to doubters",
+    "summary": "The Reformed preacher Friedrich Schleiermacher tells educated critics that religion is feeling and awareness of the infinite, not rules. Liberal Protestant theology grows from his work.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1799,
+      "end": 1799
+    },
+    "sequence": 27992,
+    "era": "protestantism-missions",
+    "region": "western-europe",
+    "place": "Berlin",
+    "locations": [
+      {
+        "place": "berlin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "schleiermacher",
+        "ref": "On Religion: Speeches to its Cultured Despisers"
+      }
+    ]
+  },
+  {
+    "id": "cane-ridge-revival",
+    "title": "The camp meeting at Cane Ridge",
+    "summary": "Ten thousand or more people camp for a week of preaching, weeping and falling. The Second Great Awakening makes Baptists and Methodists the largest churches in the United States.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1801,
+      "end": 1801
+    },
+    "sequence": 28013,
+    "era": "protestantism-missions",
+    "region": "americas",
+    "place": "Cane Ridge, Kentucky",
+    "locations": [
+      {
+        "place": "cane-ridge",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "stone-biography",
+        "ref": "Biography of Barton Warren Stone, chapter 5"
+      }
+    ]
+  },
+  {
+    "id": "british-foreign-bible-society",
+    "title": "A society to print Bibles for everyone",
+    "summary": "Moved by the story of Mary Jones, a Welsh girl who walked miles to buy a Bible, the society sells scripture cheaply and in many languages. Parts of the Bible now exist in more than 3,700 languages.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1804,
+      "end": 1804
+    },
+    "sequence": 28043,
+    "era": "protestantism-missions",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "bible-society-records",
+        "ref": "Minutes, 7 March 1804"
+      }
+    ]
+  },
+  {
+    "id": "slave-trade-abolished",
+    "title": "Britain bans the slave trade",
+    "summary": "Quakers, evangelicals such as William Wilberforce and Black writers such as Olaudah Equiano win a twenty-year campaign. Slavery itself ends in most British colonies in 1834. Other Christians had defended it from the Bible.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1807,
+      "end": 1807
+    },
+    "sequence": 28074,
+    "era": "protestantism-missions",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "westminster",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "english-statutes",
+        "ref": "Slave Trade Act (1807)"
+      },
+      {
+        "work": "equiano",
+        "ref": "Interesting Narrative"
+      }
+    ]
+  },
+  {
+    "id": "morrison-in-china",
+    "title": "Robert Morrison reaches China",
+    "summary": "The first Protestant missionary in China works in secret on a dictionary and a Chinese Bible, printed in 1823. In 25 years he baptises about ten people.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1807,
+      "end": 1807
+    },
+    "sequence": 28075,
+    "era": "protestantism-missions",
+    "region": "south-china",
+    "place": "Guangzhou",
+    "locations": [
+      {
+        "place": "guangzhou",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "china"
+    ],
+    "sources": [
+      {
+        "work": "morrison-memoirs",
+        "ref": "Volume 1"
+      }
+    ]
+  },
+  {
+    "id": "judsons-in-burma",
+    "title": "The Judsons reach Burma",
+    "summary": "Adoniram and Ann Judson settle in Rangoon. He translates the Bible into Burmese and survives a death prison. Many Karen and other hill people become Baptists.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1813,
+      "end": 1813
+    },
+    "sequence": 28132,
+    "era": "protestantism-missions",
+    "region": "southeast-asia",
+    "place": "Yangon",
+    "locations": [
+      {
+        "place": "yangon",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "judson-letters",
+        "ref": "Knowles, Memoir of Ann H. Judson"
+      }
+    ]
+  },
+  {
+    "id": "latter-day-saints",
+    "title": "Joseph Smith founds a new church",
+    "summary": "Joseph Smith publishes the Book of Mormon as new scripture. After he is killed in 1844, most followers go with Brigham Young to Utah.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1830,
+      "end": 1830
+    },
+    "sequence": 28302,
+    "era": "protestantism-missions",
+    "region": "americas",
+    "place": "Fayette, New York",
+    "locations": [
+      {
+        "place": "fayette-new-york",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "book-of-mormon",
+        "ref": "Title page"
+      },
+      {
+        "work": "doctrine-and-covenants",
+        "ref": "Section 20"
+      }
+    ],
+    "note": "The Church of Jesus Christ of Latter-day Saints does not see itself as Protestant, and most Protestant churches do not count it among them. It is listed here because it began in the revivals of Protestant America."
+  },
+  {
+    "id": "oxford-movement",
+    "title": "The Oxford Movement",
+    "summary": "John Keble, John Henry Newman and others call the Church of England back to its Catholic roots. Newman becomes a Catholic in 1845, but Anglo-Catholic worship stays.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1833,
+      "end": 1833
+    },
+    "sequence": 28334,
+    "era": "protestantism-missions",
+    "region": "western-europe",
+    "place": "Oxford",
+    "locations": [
+      {
+        "place": "oxford",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "tracts-for-the-times",
+        "ref": "Tracts 1 and 90"
+      }
+    ]
+  },
+  {
+    "id": "disruption-of-1843",
+    "title": "A third of Scotland's ministers walk out",
+    "summary": "They give up homes and salaries rather than let landowners choose ministers, and form the Free Church of Scotland.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1843,
+      "end": 1843
+    },
+    "sequence": 28432,
+    "era": "protestantism-missions",
+    "region": "western-europe",
+    "place": "Edinburgh",
+    "locations": [
+      {
+        "place": "edinburgh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "free-church-claim",
+        "ref": "Claim, Declaration and Protest (1842)"
+      }
+    ]
+  },
+  {
+    "id": "great-disappointment",
+    "title": "The day the world did not end",
+    "summary": "The farmer William Miller calculates that Christ will return by October 1844. When he does not, some followers study the Bible again. The Seventh-day Adventist Church, guided by Ellen White, is organised in 1863.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1844,
+      "end": 1863
+    },
+    "sequence": 28444,
+    "era": "protestantism-missions",
+    "region": "americas",
+    "place": "New York State and Battle Creek",
+    "locations": [
+      {
+        "place": "low-hampton",
+        "certainty": "known"
+      },
+      {
+        "place": "battle-creek",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "miller-lectures",
+        "ref": "Evidence from Scripture and History"
+      },
+      {
+        "work": "adventist-records",
+        "ref": "General Conference, 21 May 1863"
+      }
+    ]
+  },
+  {
+    "id": "american-churches-split-over-slavery",
+    "title": "Slavery splits America's churches",
+    "summary": "Methodists and Baptists divide between North and South over whether slaveholders may be leaders. The Southern Baptist Convention, formed to defend them, apologises in 1995.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1844,
+      "end": 1845
+    },
+    "sequence": 28445,
+    "era": "protestantism-missions",
+    "region": "americas",
+    "place": "Augusta, Georgia",
+    "locations": [
+      {
+        "place": "augusta-georgia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "sbc-records",
+        "ref": "Proceedings, May 1845"
+      },
+      {
+        "work": "douglass",
+        "ref": "Narrative, appendix"
+      }
+    ]
+  },
+  {
+    "id": "antoinette-brown-ordained",
+    "title": "A woman is ordained",
+    "summary": "Antoinette Brown becomes pastor of a small Congregational church in New York State, probably the first woman ordained by a mainline American church.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1853,
+      "end": 1853
+    },
+    "sequence": 28533,
+    "era": "protestantism-missions",
+    "region": "americas",
+    "place": "South Butler, New York",
+    "locations": [
+      {
+        "place": "south-butler",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "brown-ordination",
+        "ref": "Luther Lee, Woman's Right to Preach the Gospel"
+      }
+    ]
+  },
+  {
+    "id": "livingstone-crosses-africa",
+    "title": "Livingstone crosses Africa",
+    "summary": "The Scottish missionary David Livingstone walks from coast to coast and wins support against the slave trade. African companions make the journey possible. Traders and colonisers later follow his routes.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1853,
+      "end": 1856
+    },
+    "sequence": 28534,
+    "era": "protestantism-missions",
+    "region": "sub-saharan-africa",
+    "place": "Linyanti, Luanda and Quelimane",
+    "locations": [
+      {
+        "place": "linyanti",
+        "certainty": "known"
+      },
+      {
+        "place": "luanda",
+        "certainty": "known"
+      },
+      {
+        "place": "quelimane",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "livingstone-travels",
+        "ref": "Missionary Travels and Researches"
+      }
+    ]
+  },
+  {
+    "id": "dutch-reformed-mission-church",
+    "title": "Separate churches for Black and white",
+    "summary": "The Dutch Reformed synod at the Cape allows separate worship \"due to the weakness of some\". A separate church for Coloured members follows in 1881. Later the policy is used to defend apartheid.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1857,
+      "end": 1881
+    },
+    "sequence": 28574,
+    "era": "protestantism-missions",
+    "region": "sub-saharan-africa",
+    "place": "Cape Colony",
+    "locations": [
+      {
+        "place": "wellington-south-africa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "cape-church-records",
+        "ref": "Synod of 1857; Mission Church, 1881"
+      }
+    ]
+  },
+  {
+    "id": "nommensen-and-the-batak",
+    "title": "The Batak become Lutherans",
+    "summary": "The German missionary Ludwig Nommensen settles in the Silindung valley of Sumatra. The Batak church grows into one of the largest Lutheran churches in the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1864,
+      "end": 1864
+    },
+    "sequence": 28643,
+    "era": "protestantism-missions",
+    "region": "southeast-asia",
+    "place": "Silindung, Sumatra",
+    "locations": [
+      {
+        "place": "tarutung",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "nommensen-letters",
+        "ref": "Letters to the Rhenish Mission"
+      }
+    ]
+  },
+  {
+    "id": "bishop-crowther",
+    "title": "Samuel Crowther, bishop on the Niger",
+    "summary": "Sold as a boy and freed by a British navy ship, Crowther translates the Bible into Yoruba and becomes the first African Anglican bishop. Young white missionaries later push him aside.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1864,
+      "end": 1864
+    },
+    "sequence": 28644,
+    "era": "protestantism-missions",
+    "region": "sub-saharan-africa",
+    "place": "Canterbury and the Niger",
+    "locations": [
+      {
+        "place": "canterbury",
+        "certainty": "known"
+      },
+      {
+        "place": "onitsha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "crowther-journals",
+        "ref": "Journals of the Niger Mission"
+      }
+    ]
+  },
+  {
+    "id": "china-inland-mission",
+    "title": "Hudson Taylor's China Inland Mission",
+    "summary": "On Brighton beach Hudson Taylor prays for workers for China's inland provinces. His missionaries wear Chinese dress, and many are single women.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1865,
+      "end": 1865
+    },
+    "sequence": 28653,
+    "era": "protestantism-missions",
+    "region": "western-europe",
+    "place": "Brighton",
+    "locations": [
+      {
+        "place": "brighton",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "taylor-retrospect",
+        "ref": "A Retrospect"
+      }
+    ]
+  },
+  {
+    "id": "salvation-army",
+    "title": "The Salvation Army",
+    "summary": "William and Catherine Booth preach in the slums of East London. Their mission takes military ranks and brass bands in 1878, and serves the poor in over a hundred countries.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1865,
+      "end": 1878
+    },
+    "sequence": 28654,
+    "era": "protestantism-missions",
+    "region": "western-europe",
+    "place": "East London",
+    "locations": [
+      {
+        "place": "whitechapel",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "booth-darkest-england",
+        "ref": "In Darkest England and the Way Out"
+      }
+    ]
+  },
+  {
+    "id": "azusa-street",
+    "title": "The Azusa Street revival",
+    "summary": "William Seymour, a Black preacher whose parents had been enslaved, leads meetings where people of all races speak in tongues. Pentecostal missionaries reach dozens of countries within a few years.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1906,
+      "end": 1906
+    },
+    "sequence": 29063,
+    "era": "protestantism-missions",
+    "region": "americas",
+    "place": "Los Angeles",
+    "locations": [
+      {
+        "place": "los-angeles",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "apostolic-faith",
+        "ref": "September 1906"
+      },
+      {
+        "work": "bartleman",
+        "ref": "How Pentecost Came to Los Angeles"
+      }
+    ]
+  },
+  {
+    "id": "edinburgh-1910",
+    "title": "The missions meet in Edinburgh",
+    "summary": "Twelve hundred delegates plan to bring the Gospel to the whole world. Only about twenty come from Asia, and Black Africans are almost absent. The Indian V. S. Azariah asks the missionaries: \"Give us friends.\"",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1910,
+      "end": 1910
+    },
+    "sequence": 29103,
+    "era": "protestantism-modern",
+    "region": "western-europe",
+    "place": "Edinburgh",
+    "locations": [
+      {
+        "place": "edinburgh",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "edinburgh-1910-reports",
+        "ref": "Reports of Commissions 1–8"
+      }
+    ]
+  },
+  {
+    "id": "fundamentals",
+    "title": "Fundamentalists and the Scopes trial",
+    "summary": "Booklets called The Fundamentals defend the Bible against modern criticism. In 1925 the teacher John Scopes is tried for teaching evolution, and America's Protestants divide into two camps.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1910,
+      "end": 1925
+    },
+    "sequence": 29104,
+    "era": "protestantism-modern",
+    "region": "americas",
+    "place": "Los Angeles and Dayton, Tennessee",
+    "locations": [
+      {
+        "place": "los-angeles",
+        "certainty": "known"
+      },
+      {
+        "place": "dayton-tennessee",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "the-fundamentals",
+        "ref": "Volumes 1–12"
+      },
+      {
+        "work": "scopes-trial",
+        "ref": "Transcript, 1925"
+      }
+    ]
+  },
+  {
+    "id": "assemblies-of-god-brazil",
+    "title": "Pentecostals begin in Brazil",
+    "summary": "Two Swedish Baptists from the United States start a small church at Belem. It becomes the Assemblies of God, now the largest Pentecostal church in a country with tens of millions of Protestants.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1911,
+      "end": 1911
+    },
+    "sequence": 29112,
+    "era": "protestantism-modern",
+    "region": "americas",
+    "place": "Belem, Brazil",
+    "locations": [
+      {
+        "place": "belem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "vingren-diary",
+        "ref": "Diary of Gunnar Vingren"
+      }
+    ]
+  },
+  {
+    "id": "prophet-harris",
+    "title": "The prophet Harris walks the coast",
+    "summary": "William Wadé Harris of Liberia, dressed in white with a cross of bamboo, baptises over 100,000 people before the French expel him. He tells them to wait for teachers with Bibles.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1913,
+      "end": 1915
+    },
+    "sequence": 29132,
+    "era": "protestantism-modern",
+    "region": "sub-saharan-africa",
+    "place": "Ivory Coast and Gold Coast",
+    "locations": [
+      {
+        "place": "grand-lahou",
+        "certainty": "known"
+      },
+      {
+        "place": "axim",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "platt-harris",
+        "ref": "An African Prophet"
+      }
+    ]
+  },
+  {
+    "id": "barth-romans",
+    "title": "Karl Barth's Romans",
+    "summary": "Shocked that his teachers backed the war of 1914, the village pastor Karl Barth writes that God is wholly other and stands in judgement over every human cause. It turns Protestant theology around.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1919,
+      "end": 1922
+    },
+    "sequence": 29192,
+    "era": "protestantism-modern",
+    "region": "western-europe",
+    "place": "Safenwil, Switzerland",
+    "locations": [
+      {
+        "place": "safenwil",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "barth-romans-text",
+        "ref": "First edition 1919, second edition 1922"
+      }
+    ]
+  },
+  {
+    "id": "zion-christian-church",
+    "title": "The Zion Christian Church",
+    "summary": "Engenas Lekganyane founds a church that joins healing and prophecy with African custom. Its Easter gathering at Moria draws huge crowds, and it is among the largest churches in South Africa.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1924,
+      "end": 1925
+    },
+    "sequence": 29244,
+    "era": "protestantism-modern",
+    "region": "sub-saharan-africa",
+    "place": "Limpopo, South Africa",
+    "locations": [
+      {
+        "place": "zion-city-moria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "zcc-histories",
+        "ref": "Founding by Engenas Lekganyane"
+      }
+    ]
+  },
+  {
+    "id": "barmen-declaration",
+    "title": "The Barmen Declaration",
+    "summary": "While many Protestants welcome Hitler, and the \"German Christians\" try to purge the Church of its Jewish roots, the Confessing Church declares that it has one Lord, Jesus Christ. The text says nothing about the persecution of the Jews.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1934,
+      "end": 1934
+    },
+    "sequence": 29343,
+    "era": "protestantism-modern",
+    "region": "western-europe",
+    "place": "Barmen, Wuppertal",
+    "locations": [
+      {
+        "place": "barmen",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "barmen-text",
+        "ref": "Theses 1–6"
+      }
+    ]
+  },
+  {
+    "id": "li-tim-oi",
+    "title": "Florence Li Tim-Oi becomes an Anglican priest",
+    "summary": "In wartime no priest can reach Macau, so the bishop of Hong Kong ordains Li Tim-Oi, the first woman priest in the Anglican Communion. She gives up her licence after the war and takes it up again later.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1944,
+      "end": 1944
+    },
+    "sequence": 29442,
+    "era": "protestantism-modern",
+    "region": "south-china",
+    "place": "Zhaoqing",
+    "locations": [
+      {
+        "place": "zhaoqing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "li-tim-oi-memoir",
+        "ref": "Much Beloved Daughter"
+      }
+    ]
+  },
+  {
+    "id": "bonhoeffer-executed",
+    "title": "Dietrich Bonhoeffer is hanged",
+    "summary": "The pastor who wrote of \"costly grace\" joined the resistance to Hitler. He is hanged at Flossenburg a month before the war ends.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1945,
+      "end": 1945
+    },
+    "sequence": 29456,
+    "era": "protestantism-modern",
+    "region": "western-europe",
+    "place": "Flossenburg",
+    "locations": [
+      {
+        "place": "flossenburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "bonhoeffer",
+        "ref": "Letters and Papers from Prison; Discipleship"
+      }
+    ]
+  },
+  {
+    "id": "stuttgart-declaration",
+    "title": "German Protestants confess guilt",
+    "summary": "Church leaders tell visitors from abroad, \"We accuse ourselves for not standing to our beliefs more courageously.\" The statement does not name the Jews. Later church statements do.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1945,
+      "end": 1945
+    },
+    "sequence": 29457,
+    "era": "protestantism-modern",
+    "region": "western-europe",
+    "place": "Stuttgart",
+    "locations": [
+      {
+        "place": "stuttgart",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "stuttgart-text",
+        "ref": "Declaration of 19 October 1945"
+      }
+    ]
+  },
+  {
+    "id": "church-of-south-india",
+    "title": "Anglicans and others unite in South India",
+    "summary": "A month after independence, Anglicans, Methodists, Congregationalists and Presbyterians form one church, the first such union since the Reformation.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1947,
+      "end": 1947
+    },
+    "sequence": 29473,
+    "era": "protestantism-modern",
+    "region": "india",
+    "place": "Chennai",
+    "locations": [
+      {
+        "place": "chennai",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "csi-basis",
+        "ref": "Basis of Union"
+      }
+    ]
+  },
+  {
+    "id": "world-council-of-churches",
+    "title": "The World Council of Churches",
+    "summary": "Delegates of 147 churches, mainly Protestant with some Orthodox, meet at Amsterdam and declare, \"We intend to stay together.\" The Catholic Church works with the council but is not a member.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1948,
+      "end": 1948
+    },
+    "sequence": 29485,
+    "era": "protestantism-modern",
+    "region": "western-europe",
+    "place": "Amsterdam",
+    "locations": [
+      {
+        "place": "amsterdam",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "orthodoxy"
+    ],
+    "sources": [
+      {
+        "work": "wcc-records",
+        "ref": "Amsterdam Assembly, 1948"
+      }
+    ]
+  },
+  {
+    "id": "billy-graham",
+    "title": "Billy Graham fills a tent in Los Angeles",
+    "summary": "A planned three weeks of meetings runs for eight. Graham goes on to preach in person to more than 200 million people, and gives American evangelicals a public voice.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1949,
+      "end": 1949
+    },
+    "sequence": 29492,
+    "era": "protestantism-modern",
+    "region": "americas",
+    "place": "Los Angeles",
+    "locations": [
+      {
+        "place": "los-angeles",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "graham-autobiography",
+        "ref": "Just As I Am, chapter 9"
+      }
+    ]
+  },
+  {
+    "id": "three-self-movement",
+    "title": "China's Protestants cut their foreign ties",
+    "summary": "Missionaries leave and the state gathers Protestants into the Three-Self Patriotic Movement. All churches close in the Cultural Revolution. After 1979 they grow to tens of millions, many in unregistered house churches.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1951,
+      "end": 1954
+    },
+    "sequence": 29513,
+    "era": "protestantism-modern",
+    "region": "north-china",
+    "place": "Beijing",
+    "locations": [
+      {
+        "place": "beijing",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "christian-manifesto",
+        "ref": "Manifesto of 1950"
+      }
+    ]
+  },
+  {
+    "id": "king-and-civil-rights",
+    "title": "Martin Luther King and the Black churches",
+    "summary": "From the pulpits of Montgomery to the march on Washington, Black churches lead the struggle against segregation. From jail the Baptist pastor King answers white clergy who tell him to wait. He is shot in Memphis in 1968.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1955,
+      "end": 1968
+    },
+    "sequence": 29552,
+    "era": "protestantism-modern",
+    "region": "americas",
+    "place": "Montgomery, Birmingham and Memphis",
+    "locations": [
+      {
+        "place": "montgomery",
+        "certainty": "known"
+      },
+      {
+        "place": "birmingham-alabama",
+        "certainty": "known"
+      },
+      {
+        "place": "memphis-tennessee",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "king-works",
+        "ref": "Letter from Birmingham Jail"
+      },
+      {
+        "work": "king-works",
+        "ref": "I Have a Dream"
+      }
+    ]
+  },
+  {
+    "id": "yoido-full-gospel",
+    "title": "A tent church in Seoul",
+    "summary": "Choi Ja-shil and David Yonggi Cho begin with a handful of people. Yoido Full Gospel Church becomes the largest single congregation in the world.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1958,
+      "end": 1958
+    },
+    "sequence": 29582,
+    "era": "protestantism-modern",
+    "region": "korea",
+    "place": "Seoul",
+    "locations": [
+      {
+        "place": "seoul",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "yoido-records",
+        "ref": "Church history"
+      }
+    ]
+  },
+  {
+    "id": "charismatic-renewal",
+    "title": "Speaking in tongues reaches the older churches",
+    "summary": "The Episcopal priest Dennis Bennett tells his parish that he has spoken in tongues. Within ten years the charismatic movement is found among Lutherans, Methodists and Catholics too.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1960,
+      "end": 1960
+    },
+    "sequence": 29603,
+    "era": "protestantism-modern",
+    "region": "americas",
+    "place": "Van Nuys, California",
+    "locations": [
+      {
+        "place": "van-nuys",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "bennett",
+        "ref": "Nine O'Clock in the Morning"
+      }
+    ]
+  },
+  {
+    "id": "lausanne-congress",
+    "title": "The Lausanne Congress",
+    "summary": "About 2,400 evangelicals from 150 countries meet. Latin Americans such as René Padilla and Samuel Escobar insist that the Gospel includes justice for the poor.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1974,
+      "end": 1974
+    },
+    "sequence": 29742,
+    "era": "protestantism-modern",
+    "region": "western-europe",
+    "place": "Lausanne",
+    "locations": [
+      {
+        "place": "lausanne",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "lausanne-covenant",
+        "ref": "Sections 1–15"
+      }
+    ]
+  },
+  {
+    "id": "religious-right",
+    "title": "The Moral Majority enters politics",
+    "summary": "The Baptist preacher Jerry Falwell rallies conservative Christians against abortion and gay rights and for strong defence. White evangelicals become a lasting force in American politics.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1979,
+      "end": 1979
+    },
+    "sequence": 29794,
+    "era": "protestantism-modern",
+    "region": "americas",
+    "place": "Lynchburg, Virginia",
+    "locations": [
+      {
+        "place": "lynchburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "moral-majority",
+        "ref": "Founding documents"
+      }
+    ]
+  },
+  {
+    "id": "belhar-confession",
+    "title": "The Belhar Confession",
+    "summary": "The Dutch Reformed Mission Church declares that to defend apartheid with the Bible is heresy, and confesses the unity of the Church and God's justice.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1982,
+      "end": 1986
+    },
+    "sequence": 29822,
+    "era": "protestantism-modern",
+    "region": "sub-saharan-africa",
+    "place": "Belhar, Cape Town",
+    "locations": [
+      {
+        "place": "belhar",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "belhar-text",
+        "ref": "Articles 1–5"
+      }
+    ]
+  },
+  {
+    "id": "desmond-tutu",
+    "title": "Desmond Tutu, archbishop against apartheid",
+    "summary": "The Anglican leader wins the Nobel Peace Prize, becomes the first Black archbishop of Cape Town and marches for freedom. From 1996 he leads the Truth and Reconciliation Commission.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1984,
+      "end": 1996
+    },
+    "sequence": 29843,
+    "era": "protestantism-modern",
+    "region": "sub-saharan-africa",
+    "place": "Johannesburg and Cape Town",
+    "locations": [
+      {
+        "place": "johannesburg",
+        "certainty": "known"
+      },
+      {
+        "place": "cape-town",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "tutu",
+        "ref": "Nobel lecture (1984); No Future Without Forgiveness"
+      }
+    ]
+  },
+  {
+    "id": "women-bishops",
+    "title": "Barbara Harris becomes a bishop",
+    "summary": "Harris, a Black priest and civil rights campaigner, is the first woman bishop in the Anglican Communion. The Church of England follows in 2015, while many Protestant churches still ordain only men.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1989,
+      "end": 1989
+    },
+    "sequence": 29895,
+    "era": "protestantism-modern",
+    "region": "americas",
+    "place": "Boston",
+    "locations": [
+      {
+        "place": "boston",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "episcopal-records",
+        "ref": "Consecration, 11 February 1989"
+      }
+    ]
+  },
+  {
+    "id": "rustenburg-confession",
+    "title": "A confession at Rustenburg",
+    "summary": "At a meeting of some eighty churches the Dutch Reformed theologian Willie Jonker confesses his own and his church's guilt for apartheid. Desmond Tutu answers with forgiveness.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1990,
+      "end": 1990
+    },
+    "sequence": 29902,
+    "era": "protestantism-modern",
+    "region": "sub-saharan-africa",
+    "place": "Rustenburg, South Africa",
+    "locations": [
+      {
+        "place": "rustenburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "rustenburg-text",
+        "ref": "Declaration of November 1990"
+      }
+    ]
+  },
+  {
+    "id": "joint-declaration-justification",
+    "title": "Lutherans and Catholics agree on grace",
+    "summary": "On Reformation Day the Lutheran World Federation and the Catholic Church declare that they share a basic understanding of how people are made right with God. The curses of the 16th century no longer apply. Methodists, Anglicans and Reformed join later.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1999,
+      "end": 1999
+    },
+    "sequence": 29992,
+    "era": "protestantism-modern",
+    "region": "western-europe",
+    "place": "Augsburg",
+    "locations": [
+      {
+        "place": "augsburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "joint-declaration-text",
+        "ref": "Paragraphs 15 and 40–41"
+      }
+    ]
+  },
+  {
+    "id": "gafcon",
+    "title": "Anglicans divide over sexuality",
+    "summary": "The Episcopal Church makes Gene Robinson, a gay man living with his partner, a bishop. Conservative Anglicans, led by Africans, meet at Jerusalem in 2008 and form a movement of their own.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2003,
+      "end": 2008
+    },
+    "sequence": 30033,
+    "era": "protestantism-modern",
+    "region": "holy-land",
+    "place": "New Hampshire and Jerusalem",
+    "locations": [
+      {
+        "place": "concord-new-hampshire",
+        "certainty": "known"
+      },
+      {
+        "place": "jerusalem",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "gafcon-text",
+        "ref": "Jerusalem Declaration (2008)"
+      }
+    ]
+  },
+  {
+    "id": "reformation-500",
+    "title": "Five hundred years since the Theses",
+    "summary": "Pope Francis and Lutheran leaders open the anniversary year together in Lund Cathedral, with thanks for the gifts of the Reformation and sorrow for the division.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2016,
+      "end": 2017
+    },
+    "sequence": 30165,
+    "era": "protestantism-modern",
+    "region": "scandinavia",
+    "place": "Lund and Wittenberg",
+    "locations": [
+      {
+        "place": "lund",
+        "certainty": "known"
+      },
+      {
+        "place": "wittenberg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism",
+      "catholicism"
+    ],
+    "sources": [
+      {
+        "work": "lund-statement",
+        "ref": "Joint Statement, 31 October 2016"
+      }
+    ]
+  },
+  {
+    "id": "first-woman-archbishop-of-canterbury",
+    "title": "A woman is named archbishop of Canterbury",
+    "summary": "Sarah Mullally, a former nurse, is chosen as the first woman to lead the Church of England, and takes office in 2026. Conservative Anglican leaders in Africa and elsewhere reject the choice.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2025,
+      "end": 2026
+    },
+    "sequence": 30254,
+    "era": "protestantism-modern",
+    "region": "western-europe",
+    "place": "Canterbury",
+    "locations": [
+      {
+        "place": "canterbury",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "protestantism"
+    ],
+    "sources": [
+      {
+        "work": "church-of-england-press",
+        "ref": "Announcement, 3 October 2025"
+      }
+    ]
+  }
+]

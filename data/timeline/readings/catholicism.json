@@ -236,6 +236,74 @@
     {
       "event": "pantheon-becomes-church",
       "era": "early-medieval"
+    },
+    {
+      "event": "waldensians",
+      "era": "age-of-crusades",
+      "summary": "A rich merchant of Lyon gives away his goods and sends lay people out to preach. When his followers preach without permission, the Church condemns them."
+    },
+    {
+      "event": "hussite-wars",
+      "era": "late-medieval"
+    },
+    {
+      "event": "peace-of-augsburg",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "marian-martyrs",
+      "era": "reformation-and-missions",
+      "title": "Mary I brings England back to Rome",
+      "summary": "Queen Mary restores the Catholic Church in England and has about 280 Protestants burned. The burnings turn many English people against Rome for centuries."
+    },
+    {
+      "event": "edict-of-nantes",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "nantes-revoked",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "oxford-movement",
+      "era": "revolutions"
+    },
+    {
+      "event": "joint-declaration-justification",
+      "era": "modern-church"
+    },
+    {
+      "event": "reformation-500",
+      "era": "modern-church"
+    },
+    {
+      "event": "union-of-brest",
+      "era": "reformation-and-missions",
+      "summary": "Most Orthodox bishops in Poland-Lithuania accept the pope while keeping their own liturgy and married priests. The Ukrainian Greek Catholic Church comes from this union."
+    },
+    {
+      "event": "ethiopia-restores-orthodoxy",
+      "era": "reformation-and-missions",
+      "title": "Ethiopia turns away from Rome",
+      "summary": "Jesuits had won Emperor Susenyos for the Catholic Church, but their changes to old customs lead to revolts. He restores the old faith, and his son sends the Jesuits away."
+    },
+    {
+      "event": "antioch-divides",
+      "era": "reformation-and-missions"
+    },
+    {
+      "event": "quarrel-over-the-holy-places",
+      "era": "revolutions"
+    },
+    {
+      "event": "eastern-patriarchs-1848",
+      "era": "revolutions",
+      "summary": "Pius IX invites the eastern churches to join Rome. Four patriarchs reply that papal power and the added words \"and the Son\" are errors."
+    },
+    {
+      "event": "coptic-martyrs-libya",
+      "era": "modern-church",
+      "summary": "Islamic State beheads twenty Coptic workers from Egypt and a Ghanaian who would not leave them. In 2023 Pope Francis adds them to the Catholic list of martyrs, though they were not Catholics."
     }
   ],
   "people": [
