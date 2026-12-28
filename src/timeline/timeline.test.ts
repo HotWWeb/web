@@ -7,13 +7,13 @@ import { buildTicks, carryView, clampView, clusterPoints, fitSpans, placeLabels,
 import { loadTimeline } from "./load.ts";
 import { boundsOf, eventPlaces, groupByPlace, mapLine } from "./map.ts";
 import { mergeBands, stretchesOf } from "./merge.ts";
-import { buildLane, sharedPrologue } from "./placement.ts";
+import { buildLane, shareOpenings } from "./placement.ts";
 import { buildTellings, tellOnce } from "./readings.ts";
 import type { EventDate, Journey, TimelineData, TimelineEvent } from "./types.ts";
 
 const data = loadTimeline();
 const tellings = buildTellings(data);
-const eventsOf = (tradition: string) => [...tellings.byTradition.get(tradition)!.events.values()];
+const eventsOf = (tradition: string) => [...tellings.byTradition.get(tradition)!.events.values()].filter(({ traditions }) => traditions.includes(tradition));
 
 const event = (id: string, sequence: number, date: EventDate, extra: Partial<TimelineEvent> = {}): TimelineEvent => ({
   id, sequence, date, title: id, summary: id, kind: "point", era: "e", region: "r", traditions: ["t"],
@@ -41,14 +41,23 @@ test("undated events sit between their neighbours, and openings come before all 
   assert.equal(lane.prologue?.end, yearToPosition(-100));
 });
 
-test("stories of the beginning line up in every tradition, apart from its first date", () => {
+test("undated openings start together and keep step, whatever each tradition's first date", () => {
   const story = (id: string, first: number) => [event(`${id}1`, 1, undated, { traditions: [id] }), event(`${id}2`, 2, undated, { traditions: [id] }), event(`${id}3`, 3, exact(first), { traditions: [id] })];
   const all = [...story("t", -3000), ...story("u", -600)];
-  const [t, u] = ["t", "u"].map((id) => buildLane(id, all, eras, sharedPrologue(all), `${id}1`)!);
+  const share = (events: TimelineEvent[], ids: string[]) => shareOpenings(ids.map((id) => events.filter(({ traditions }) => traditions.includes(id))));
+  const openings = share(all, ["t", "u"]);
+  const [t, u] = ["t", "u"].map((id) => buildLane(id, all, eras, openings, `${id}1`)!);
   assert.equal(t.dawn!.position, u.dawn!.position);
-  assert.equal(buildLane("t", all, eras, sharedPrologue(all))!.dawn, null, "only an event named as the beginning is one");
+  assert.equal(buildLane("t", all, eras, openings)!.dawn, null, "only an event named as the beginning is one");
+  assert.equal(t.points[1].position, u.points[1].position);
   assert.ok(u.points[1].position < yearToPosition(-3000));
   assert.equal(u.firstDated, yearToPosition(-600));
+
+  const told = (id: string, sequence: number, ...traditions: string[]) => event(id, sequence, undated, { traditions });
+  const { positions } = share([told("a", 1, "t"), told("b", 2, "t"), told("shared", 3, "t", "u"), told("c", 1, "u"), told("d", 4, "u"), event("later", 9, exact(-900), { traditions: ["t", "u"] })], ["t", "u"]);
+  const at = (id: string) => positions.get(id)!;
+  assert.equal(at("a"), at("c"));
+  assert.ok(at("b") < at("shared") && at("shared") < at("d"), "a story both tell waits for the tradition that tells more before it");
 });
 
 test("closed neighbours share a line until they part, with nothing lost or drawn twice", () => {
@@ -95,6 +104,17 @@ test("a joined band can have another joined to it, which hands on what they all 
 test("an event whose date contradicts the story order keeps its date", () => {
   const lane = buildLane("t", [event("late", 1, exact(50)), event("early", 2, exact(-100)), event("next", 3, exact(60))], eras)!;
   assert.deepEqual(lane.points.map((point) => positionToYear(point.position)), [-100, 50, 60]);
+});
+
+test("no tradition's beginning is ahead of another's", () => {
+  const openings = shareOpenings(data.traditions.map(({ id }) => eventsOf(id)));
+  const lanes = data.traditions.map(({ id, beginning }) => buildLane(id, eventsOf(id), data.eras, openings, beginning)!);
+  assert.equal(new Set(lanes.flatMap(({ dawn }) => dawn?.position ?? [])).size, 1);
+  for (const { tradition, points } of lanes) {
+    const opening = points.filter(({ position }) => position < openings.end).map(({ event }) => event);
+    assert.ok(opening.every(({ date }) => date.precision === "undated"), tradition);
+    assert.ok(opening.every(({ sequence }, i) => i === 0 || sequence > opening[i - 1].sequence), `${tradition} keeps its story order`);
+  }
 });
 
 for (const tradition of data.traditions) {
