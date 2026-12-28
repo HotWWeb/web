@@ -25,12 +25,13 @@ const eras = [{ id: "e", name: "Era", tradition: "t" }];
 
 test("1 BC is followed directly by AD 1", () => {
   assert.equal(yearToPosition(1) - yearToPosition(-1), 1);
-  for (const year of [-9001, -5400, -3501, -3500, -3499, -2000, -1, 1, 30]) assert.equal(positionToYear(yearToPosition(year)), year);
+  for (const year of [-75000, -10001, -10000, -9999, -9001, -5400, -3501, -3500, -3499, -2000, -1, 1, 30]) assert.equal(positionToYear(yearToPosition(year)), year);
 });
 
 test("dates read naturally", () => {
   assert.equal(formatDate({ precision: "approximate", start: -6, end: -4 }), "c. 6–4 BC");
   assert.equal(formatDate(exact(-5, 3)), "5 BC – AD 3");
+  assert.equal(formatDate({ precision: "approximate", start: -10950, end: -9000 }), "c. 10,950–9000 BC");
   assert.equal(formatDate(undated), "Undated");
 });
 
@@ -212,7 +213,7 @@ test("every second tick stays the same one as the timeline is dragged", () => {
 test("the earliest years are squeezed, in order and without crowding the ticks", () => {
   assert.ok(yearToPosition(-3500) - yearToPosition(-5400) < 200);
   assert.equal(yearEndToPosition(-3501), yearToPosition(-3500));
-  const scale = { view: { start: yearToPosition(-9000), end: 2000 }, width: 1200 };
+  const scale = { view: { start: yearToPosition(-75000), end: 2000 }, width: 1200 };
   const at = buildTicks(scale, 84).map(({ position }) => toPixel(scale, position));
   assert.ok(at.every((x, i) => i === 0 || x - at[i - 1] >= 80), at.join());
 });
@@ -220,6 +221,10 @@ test("the earliest years are squeezed, in order and without crowding the ticks",
 test("a view stays inside the limits", () => {
   assert.deepEqual(clampView({ start: -50, end: 50 }, { start: 0, end: 1000 }), { start: 0, end: 100 });
   assert.deepEqual(clampView({ start: -50, end: 5000 }, { start: 0, end: 1000 }), { start: 0, end: 1000 });
+  const close = (actual: { start: number; end: number }, start: number, end: number) => assert.ok(Math.abs(actual.start - start) + Math.abs(actual.end - end) < 1e-6, JSON.stringify(actual));
+  close(clampView({ start: -50, end: 50 }, { start: 0, end: 1000 }, 0.1), -10, 90);
+  close(clampView({ start: 990, end: 1000.5 + 9.5 }, { start: 0, end: 1000 }, 0.1), 982, 1002);
+  close(clampView({ start: -5000, end: 5000 }, { start: 0, end: 800 }, 0.1), -100, 900);
 });
 
 test("markers keep their distance and lose no events, and labels never overlap", () => {

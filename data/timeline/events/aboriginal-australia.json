@@ -208,7 +208,9 @@
     "summary": "At least 50,000 and perhaps 65,000 years ago, people arrive by raft or canoe. The oldest site known has ground red ochre, stone axes and hearths. Many Aboriginal people say simply that they have always been here.",
     "kind": "point",
     "date": {
-      "precision": "undated"
+      "precision": "approximate",
+      "start": -63000,
+      "end": -48000
     },
     "sequence": 80,
     "era": "aboriginal-australia-deep-past",
@@ -229,7 +231,7 @@
         "ref": "Main findings"
       }
     ],
-    "note": "The older date is disputed. Entries in this era have no year, because they are far older than the rest of the timeline."
+    "note": "The older date is disputed."
   },
   {
     "id": "mount-eccles-erupts",
@@ -237,9 +239,11 @@
     "summary": "Gunditjmara people tell of four giants who came to land. One crouched down and became the mountain Budj Bim, and the lava is his teeth. The volcano grew about 37,000 years ago, when people already lived near by.",
     "kind": "point",
     "date": {
-      "precision": "undated"
+      "precision": "approximate",
+      "start": -38000,
+      "end": -31800
     },
-    "sequence": 90,
+    "sequence": 100,
     "era": "aboriginal-australia-deep-past",
     "region": "oceania",
     "place": "Budj Bim, Victoria",
@@ -263,12 +267,14 @@
   {
     "id": "lake-mungo",
     "title": "The burials at Lake Mungo",
-    "summary": "About 42,000 years ago a woman is cremated beside a lake, and a man is laid out and sprinkled with red ochre carried from far away. They are among the oldest known funerals on earth.",
+    "summary": "About 40,000 years ago a woman is cremated beside a lake, and a man is laid out and sprinkled with red ochre carried from far away. They are among the oldest known funerals on earth.",
     "kind": "point",
     "date": {
-      "precision": "undated"
+      "precision": "approximate",
+      "start": -40000,
+      "end": -36000
     },
-    "sequence": 100,
+    "sequence": 90,
     "era": "aboriginal-australia-deep-past",
     "region": "oceania",
     "place": "Lake Mungo, New South Wales",
@@ -295,7 +301,9 @@
     "summary": "About 17,300 years ago someone paints a kangaroo two metres long on the roof of a shelter in Balanggarra country. It is the oldest painting in Australia with a firm date. Tall dancing figures in headdresses follow some 5,000 years later.",
     "kind": "point",
     "date": {
-      "precision": "undated"
+      "precision": "approximate",
+      "start": -15500,
+      "end": -15100
     },
     "sequence": 110,
     "era": "aboriginal-australia-deep-past",
@@ -323,7 +331,9 @@
     "summary": "GunaiKurnai elders and scientists find two small fireplaces, 11,000 and 12,000 years old. Each held one trimmed stick smeared with fat. In the 1880s GunaiKurnai healers were seen to use just such sticks in the same way.",
     "kind": "point",
     "date": {
-      "precision": "undated"
+      "precision": "approximate",
+      "start": -10000,
+      "end": -9000
     },
     "sequence": 120,
     "era": "aboriginal-australia-deep-past",

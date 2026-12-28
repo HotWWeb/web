@@ -309,7 +309,9 @@
     "summary": "About 75,000 years ago, people on the southern coast cut crossed lines into red ochre and string shell beads. It is some of the oldest evidence anywhere of people making signs. What the signs meant is unknown.",
     "kind": "point",
     "date": {
-      "precision": "undated"
+      "precision": "approximate",
+      "start": -75000,
+      "end": -70500
     },
     "sequence": 120,
     "era": "africa-beginnings",
@@ -329,8 +331,7 @@
         "work": "henshilwood-2002",
         "ref": "Main findings"
       }
-    ],
-    "note": "Given without a year because it is far older than the rest of the timeline."
+    ]
   },
   {
     "id": "apollo-11-stones",
@@ -338,7 +339,9 @@
     "summary": "About 27,000 years ago, someone paints animals on small slabs of stone. One has hind legs like a person’s, and may show a spirit or a shaman.",
     "kind": "point",
     "date": {
-      "precision": "undated"
+      "precision": "approximate",
+      "start": -25500,
+      "end": -23500
     },
     "sequence": 130,
     "era": "africa-beginnings",
@@ -358,8 +361,7 @@
         "work": "wendt-apollo",
         "ref": "The painted slabs"
       }
-    ],
-    "note": "Given without a year because it is far older than the rest of the timeline."
+    ]
   },
   {
     "id": "tassili-round-heads",

@@ -38,8 +38,6 @@ export interface Lane {
 
 /** The length of the stretch for undated openings, as a share of all the dated years. */
 const PROLOGUE_SHARE = 0.14;
-/** Where in it the stories of the beginning are. */
-const DAWN_SHARE = 0.1;
 const EPILOGUE_YEARS = 10;
 
 const byStoryOrder = (a: TimelineEvent, b: TimelineEvent) => a.sequence - b.sequence;
@@ -86,9 +84,9 @@ export function shareOpenings(tellings: TimelineEvent[][]): Openings {
       }
     }
   }
-  const dawn = end - length * (1 - DAWN_SHARE);
-  const size = (end - dawn) / (Math.max(0, ...steps.values()) + 1);
-  return { start: end - length, end, positions: new Map([...steps].map(([id, step]) => [id, dawn + step * size])) };
+  const start = end - length;
+  const size = length / (Math.max(0, ...steps.values()) + 1);
+  return { start, end, positions: new Map([...steps].map(([id, step]) => [id, start + step * size])) };
 }
 
 /**

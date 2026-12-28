@@ -1,4 +1,4 @@
-import { positionToYear, formatYear, SQUEEZE, SQUEEZED_BEFORE, yearToPosition } from "./dates.ts";
+import { positionToYear, formatYear, SQUEEZES, yearToPosition } from "./dates.ts";
 import type { PlacedPoint, Range } from "./placement.ts";
 
 /** Maps positions on the timeline to pixels for the part in view. */
@@ -15,11 +15,15 @@ export const toPosition = ({ view, width }: Scale, pixel: number) =>
 
 const MIN_VIEW_YEARS = 1;
 
-/** Keeps a view inside the limits, without letting it shrink below one year. */
-export function clampView(view: Range, limits: Range): Range {
-  const size = Math.min(Math.max(view.end - view.start, MIN_VIEW_YEARS), limits.end - limits.start);
+/** Shows everything inside the limits. `margin` is the share of the view left free at each end. */
+export const wholeView = (limits: Range, margin: number): Range => padRange(limits, margin / (1 - 2 * margin));
+
+/** Keeps a view inside the limits, give or take the margin, without letting it shrink below one year. */
+export function clampView(view: Range, limits: Range, margin = 0): Range {
+  const whole = wholeView(limits, margin);
+  const size = Math.min(Math.max(view.end - view.start, MIN_VIEW_YEARS), whole.end - whole.start);
   const middle = (view.start + view.end) / 2;
-  const start = Math.min(Math.max(middle - size / 2, limits.start), limits.end - size);
+  const start = Math.min(Math.max(middle - size / 2, limits.start - margin * size), limits.end - (1 - margin) * size);
   return { start, end: start + size };
 }
 
@@ -39,18 +43,24 @@ export interface Tick {
   odd: boolean;
 }
 
-const TICK_STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000];
+const TICK_STEPS = [1, 2, 5, 10, 20, 50, 100, 200, 500, 1000, 2000, 5000, 10000, 20000, 50000];
 
-/** The squeezed years have their own spacing, and give way to the ticks after them. */
+/** Squeezed years have their own spacing, and give way to the ticks after them. */
 export function buildTicks(scale: Scale, minGap: number): Tick[] {
   const { start, end } = scale.view;
-  const edge = yearToPosition(SQUEEZED_BEFORE);
   const yearsPerGap = ((end - start) / scale.width) * minGap;
-  const ticks = end > edge ? ticksBetween({ start: Math.max(start, edge), end }, yearsPerGap) : [];
-  if (start >= edge) return ticks;
-  const next = ticks.length ? toPixel(scale, ticks[0].position) : Infinity;
-  const squeezed = ticksBetween({ start, end: Math.min(end, edge) }, yearsPerGap * SQUEEZE);
-  return [...squeezed.filter(({ position }) => toPixel(scale, position) <= next - minGap), ...ticks];
+  let ticks: Tick[] = [];
+  let until = Infinity;
+  for (const [i, by] of [1, ...SQUEEZES.map((squeezed) => squeezed.by)].entries()) {
+    const from = i < SQUEEZES.length ? yearToPosition(SQUEEZES[i].before) : -Infinity;
+    if (from < end && until > start) {
+      const next = ticks.length ? toPixel(scale, ticks[0].position) : Infinity;
+      const earlier = ticksBetween({ start: Math.max(start, from), end: Math.min(end, until) }, yearsPerGap * by);
+      ticks = [...earlier.filter(({ position }) => toPixel(scale, position) <= next - minGap), ...ticks];
+    }
+    until = from;
+  }
+  return ticks;
 }
 
 function ticksBetween(range: Range, yearsPerGap: number): Tick[] {
@@ -186,7 +196,7 @@ export function fitSpans<T extends Range>(spans: T[], rank: (span: T) => number,
 /** Moves from showing `from` to showing `to`, unless the view is already a closer look at part of both. */
 export function carryView(view: Range, from: Range, to: Range): Range {
   const closeUp = (whole: Range) =>
-    view.end - view.start < (whole.end - whole.start) * 0.98 && view.start >= whole.start && view.end <= whole.end;
+    view.end - view.start < (whole.end - whole.start) * 0.93 && view.start >= whole.start && view.end <= whole.end;
   return closeUp(from) && closeUp(to) ? view : to;
 }
 

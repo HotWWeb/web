@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState, type CSSProperties, type MouseEvent, type SyntheticEvent } from "react";
-import { formatYear, positionToYear, SQUEEZED_BEFORE, yearToPosition } from "@/timeline/dates";
+import { formatYear, positionToYear, SQUEEZES, yearToPosition } from "@/timeline/dates";
 import { mergeBands } from "@/timeline/merge";
 import { buildTicks, padRange, toPixel } from "@/timeline/layout";
 import type { Lane, Range } from "@/timeline/placement";
@@ -93,7 +93,7 @@ export function TimelineStage(props: Props) {
   const dawnAt = lanes.find((lane) => lane.dawn)?.dawn?.position;
   const dawnX = dawnAt === undefined ? -Infinity : toPixel(scale, dawnAt);
   const ticks = buildTicks(scale, 84).filter(({ position }) => position >= firstDated && toPixel(scale, position) > dawnX + DAWN_LABEL);
-  const squeezed = { start: firstDated, end: yearToPosition(SQUEEZED_BEFORE) };
+  const squeezed = { start: firstDated, end: yearToPosition(SQUEEZES[0].before) };
   const squeezedBox = rangeBox(scale, squeezed);
   // Names the left edge when no tick is near it, so a close view still says when it is.
   const needsStart = !(dawnX >= 0) && !ticks.some(({ position }) => toPixel(scale, position) >= 0 && toPixel(scale, position) < 84);
