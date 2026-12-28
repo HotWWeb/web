@@ -360,8 +360,8 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 <li><i data-precision="traditional" />Traditional date</li>
                 <li><i data-precision="undated" />No agreed date</li>
                 <li>Faint line: no dated events yet</li>
-                <li>Same-date events are spread in story order</li>
-                {index.firstDated < yearToPosition(SQUEEZED_BEFORE) && <li>Years before {formatYear(SQUEEZED_BEFORE)} are squeezed</li>}
+                <li>Same dates spread in story order</li>
+                {index.firstDated < yearToPosition(SQUEEZED_BEFORE) && <li>Squeezed before {formatYear(SQUEEZED_BEFORE)}</li>}
                 {openIds.length < lanes.length && <li>Point at or tap a mark for its name</li>}
               </ul>
             </>

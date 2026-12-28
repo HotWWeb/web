@@ -65,6 +65,54 @@
   --tone: light-dark(#2b0e3f, #e946cc);
 }
 
+[data-tradition="orthodoxy"] {
+  --tone: light-dark(#16324d, #83bbea);
+}
+
+[data-tradition="protestantism"] {
+  --tone: light-dark(#8352fe, #bd49ea);
+}
+
+[data-tradition="jainism"] {
+  --tone: light-dark(#167b26, #59e432);
+}
+
+[data-tradition="sikhism"] {
+  --tone: light-dark(#384aec, #fcee28);
+}
+
+[data-tradition="aboriginal-australia"] {
+  --tone: light-dark(#672830, #c3be79);
+}
+
+[data-tradition="pacific"] {
+  --tone: light-dark(#395049, #0db3a5);
+}
+
+[data-tradition="north-america"] {
+  --tone: light-dark(#43330a, #e5f0aa);
+}
+
+[data-tradition="aztec"] {
+  --tone: light-dark(#911e8c, #f32076);
+}
+
+[data-tradition="maya"] {
+  --tone: light-dark(#012f1c, #87fbd5);
+}
+
+[data-tradition="andes"] {
+  --tone: light-dark(#7e4566, #cda6c4);
+}
+
+[data-tradition="yoruba"] {
+  --tone: light-dark(#431575, #d9eafc);
+}
+
+[data-tradition="africa"] {
+  --tone: light-dark(#6a6753, #8fa37c);
+}
+
 [data-tradition="catholicism"] {
   --tone: light-dark(#a3153c, #f07f98);
 }
