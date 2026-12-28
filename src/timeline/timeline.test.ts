@@ -80,6 +80,10 @@ test("a joined band can have another joined to it, which hands on what they all 
   assert.deepEqual(chainOf(branches, "w").map(({ host }) => host), ["u", "t"]);
   const early = mergeBands(lanes, [link("u", "t", "c"), link("w", "u", "a")], [], new Set(all)).branches;
   assert.deepEqual(chainOf(early, "w").map(({ host }) => host), ["t"], "it leaves the first line itself when it parts before its neighbour does");
+  const either = [link("w", "u", "d"), link("w", "t", "a"), link("u", "t", "c")];
+  const hostOfW = (shown: typeof lanes) => mergeBands(shown, either, [], new Set(all)).branches.get("w")?.host;
+  assert.equal(hostOfW(lanes), "u");
+  assert.equal(hostOfW([lanes[0], lanes[2]]), "t", "it joins another when its first choice is not shown");
 });
 
 test("an event whose date contradicts the story order keeps its date", () => {

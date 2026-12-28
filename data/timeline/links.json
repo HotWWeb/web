@@ -10,6 +10,24 @@
   },
   {
     "tradition": "catholicism",
+    "with": "orthodoxy",
+    "until": "east-west-schism",
+    "label": "One church with Orthodoxy until the split of 1054",
+    "note": "Both churches trace themselves to the one early Church, and neither is a branch of the other. The split was gradual: few saw 1054 as final at the time.",
+    "certainty": "accepted",
+    "sources": [{ "work": "humbert-commemoratio", "ref": "Brief account of events at Constantinople (1054)" }, { "work": "cerularius-edict", "ref": "Synodal edict (1054)" }]
+  },
+  {
+    "tradition": "orthodoxy",
+    "with": "judaism",
+    "until": "herod-rebuilds-temple",
+    "label": "One story with Judaism until the birth of Jesus",
+    "note": "Christianity began among Jews, and keeps the Hebrew scriptures as its Old Testament. The two read these events differently.",
+    "certainty": "accepted",
+    "sources": [{ "work": "orthodox-bible", "ref": "Romans 11:17-24" }]
+  },
+  {
+    "tradition": "catholicism",
     "with": "judaism",
     "until": "herod-rebuilds-temple",
     "label": "One story with Judaism until the birth of Jesus",

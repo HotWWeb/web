@@ -162,11 +162,11 @@ validatePeople(people, groups, checks);
 validateJourneys(journeys, checks);
 validateReadings(readings, { events, people, journeys }, checks);
 const links = load("links");
-/** Whether following a link from band to band leads back to where it started. */
+/** Whether following the links from band to band can lead back to where they started. */
 function goesRound({ tradition }) {
-  const seen = new Set();
-  for (let at = tradition; at && !seen.has(at); at = links.find((link) => link.tradition === at)?.with) seen.add(at);
-  return links.some((link) => seen.has(link.tradition) && link.with === tradition);
+  const reached = new Set([tradition]);
+  for (const id of reached) for (const link of links) if (link.tradition === id) reached.add(link.with);
+  return links.some((link) => reached.has(link.tradition) && link.with === tradition);
 }
 for (const link of links) {
   const fail = (message) => errors.push(`link ${link.tradition} with ${link.with}: ${message}`);
@@ -174,7 +174,6 @@ for (const link of links) {
   const until = lookup.event.get(link.until);
   if (until?.kind !== "point") fail(`until must be a point event, not "${link.until}"`);
   else if (![link.tradition, link.with].every((id) => until.traditions.includes(id))) fail("until must be told by both");
-  if (links.filter(({ tradition }) => tradition === link.tradition).length > 1) fail("a tradition can only join one other");
   if (goesRound(link)) fail("the links go round in a circle");
   if (!link.label || !link.note) fail("label and note are required");
   if (!["accepted", "debated"].includes(link.certainty)) fail(`unknown certainty "${link.certainty}"`);

@@ -12,7 +12,7 @@
 | `people-groups.json` | Headings that people are listed under, each belonging to one tradition |
 | `journeys/<tradition>.json` | Journeys, one file per tradition that introduces them |
 | `readings/<tradition>.json` | How a tradition tells events, people and journeys that another tradition introduced |
-| `links.json` | Traditions whose closed bands run along one line for a time |
+| `links.json` | Traditions whose closed bands run along one line for a time. A tradition can be listed with more than one other: its line joins the first that is next to it on the timeline |
 
 ## Event fields
 

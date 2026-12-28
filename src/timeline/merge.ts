@@ -29,22 +29,27 @@ export function chainOf(branches: MergedBands["branches"], tradition: string): B
   return chain;
 }
 
-/** Joins the lines of closed neighbours for as long as they tell one story. A joined band can have others joined to it. */
+/**
+ * Joins the lines of closed neighbours for as long as they tell one story. A joined band can have others joined to it.
+ * A tradition with several links uses the first that leads to a neighbour.
+ */
 export function mergeBands(lanes: Lane[], links: Link[], openTraditions: string[], visible: ReadonlySet<TimelineEvent>): MergedBands {
   const drawn = [...lanes];
   const branches = new Map<string, Branch>();
   const guests = new Map<TimelineEvent, string>();
   const placeOf = (id: string) => (openTraditions.includes(id) ? -1 : lanes.findIndex(({ tradition }) => tradition === id));
 
+  const isNextTo = (id: string, other: string) => placeOf(id) >= 0 && placeOf(other) >= 0 && Math.abs(placeOf(id) - placeOf(other)) === 1;
+  const joined = new Map<string, Link>();
+  for (const link of links) if (!joined.has(link.tradition) && isNextTo(link.tradition, link.with)) joined.set(link.tradition, link);
   const depthOf = (id: string): number => {
-    const link = links.find(({ tradition }) => tradition === id);
+    const link = joined.get(id);
     return link ? 1 + depthOf(link.with) : 0;
   };
   // The furthest branches first, so that a band hands on what has joined it.
-  for (const link of [...links].sort((a, b) => depthOf(b.tradition) - depthOf(a.tradition))) {
+  for (const link of [...joined.values()].sort((a, b) => depthOf(b.tradition) - depthOf(a.tradition))) {
     const from = placeOf(link.tradition);
     const to = placeOf(link.with);
-    if (from < 0 || to < 0 || Math.abs(from - to) !== 1) continue;
     const branch = drawn[from];
     const until = branch.points.find(({ event }) => event.id === link.until);
     if (!until) continue;
