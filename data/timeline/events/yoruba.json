@@ -1,0 +1,1354 @@
+[
+  {
+    "id": "yoruba-earth-at-ife",
+    "title": "The earth is spread at Ife",
+    "summary": "Below the sky there is only water. Olodumare, the Supreme Being, sends an orisha down a chain with sand in a snail shell and a five toed hen. The hen scatters the sand into dry land, and the spot becomes Ile-Ife.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "yoruba-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Ile-Ife, Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "idowu-olodumare",
+        "ref": "The creation of the world"
+      },
+      {
+        "work": "johnson-yorubas",
+        "ref": "Origin and early history"
+      }
+    ],
+    "note": "Many tell that Obatala was sent, but drank palm wine and fell asleep, so Oduduwa did the work. The two versions are still acted out in Ife’s festivals."
+  },
+  {
+    "id": "obatala-shapes-people",
+    "title": "Obatala shapes people from clay",
+    "summary": "Obatala moulds human bodies and Olodumare breathes life into them. People born with a disability are said to be under his special care, and must never be mocked.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "yoruba-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Ile-Ife, Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "idowu-olodumare",
+        "ref": "Obatala"
+      }
+    ]
+  },
+  {
+    "id": "choosing-a-head",
+    "title": "Choosing a head",
+    "summary": "Before birth each person goes to the house of the potter Ajala and picks an ori, an inner head. The choice holds their destiny, though effort and sacrifice can improve it. No orisha can help someone whose own ori refuses.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "yoruba-beginnings",
+    "region": "world",
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "ifa-verses",
+        "ref": "Ogunda Meji"
+      }
+    ]
+  },
+  {
+    "id": "ogun-clears-the-path",
+    "title": "Ogun cuts a road for the gods",
+    "summary": "When the orisha come down to live on earth a thick forest stops them. Only Ogun, with his iron blade, can open the way. Smiths, hunters and drivers are under his care.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "yoruba-beginnings",
+    "region": "sub-saharan-africa",
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "idowu-olodumare",
+        "ref": "Ogun"
+      }
+    ]
+  },
+  {
+    "id": "orunmila-brings-ifa",
+    "title": "Orunmila leaves the gift of Ifá",
+    "summary": "Orunmila saw Olodumare fix each person’s fate. When he goes back to heaven he leaves sixteen palm nuts, by which his priests, the babalawo, can still ask him. Their answers come from 256 sets of verses learned by heart.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "yoruba-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Ile-Ife, Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "ifa-verses",
+        "ref": "Iwori Meji"
+      },
+      {
+        "work": "bascom-ifa",
+        "ref": "Ifa and its verses"
+      }
+    ]
+  },
+  {
+    "id": "oshun-and-the-sixteen",
+    "title": "The sixteen who left out Oshun",
+    "summary": "Sixteen male orisha try to set the world in order and ignore the one woman among them. Rain stops and nothing works. Olodumare tells them to beg Oshun, giver of sweet water and children, to join them.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "yoruba-beginnings",
+    "region": "sub-saharan-africa",
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "ifa-verses",
+        "ref": "Ose Tura"
+      }
+    ]
+  },
+  {
+    "id": "moremi",
+    "title": "Moremi saves Ife",
+    "summary": "Raiders dressed as spirits in raffia terrify Ife. Moremi lets them capture her, learns their secret and comes home with it. She has promised a river spirit anything, and it asks for her only son. The Edi festival remembers her.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "yoruba-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Ile-Ife, Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "yoruba-oral-history",
+        "ref": "The Edi festival of Ife"
+      },
+      {
+        "work": "johnson-yorubas",
+        "ref": "Moremi"
+      }
+    ]
+  },
+  {
+    "id": "ife-sacred-city",
+    "title": "Ife becomes a sacred city",
+    "summary": "A cluster of villages grows into a walled town with shrines and streets paved with broken pots set on edge. Kings across the region will trace their crowns to its ruler, the Ooni.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 800,
+      "end": 1100
+    },
+    "sequence": 18000,
+    "era": "yoruba-ife",
+    "region": "sub-saharan-africa",
+    "place": "Ile-Ife, Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "blier-ife",
+        "ref": "Ancient Ife"
+      },
+      {
+        "work": "willett-ife",
+        "ref": "The archaeology of Ife"
+      }
+    ]
+  },
+  {
+    "id": "olokun-glass",
+    "title": "Glass beads from the grove of Olokun",
+    "summary": "Ife makes glass by its own method, the first known in West Africa. Beaded crowns, whose fringe hides the face of the king, mark him as second to the gods.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1000,
+      "end": 1400
+    },
+    "sequence": 20000,
+    "era": "yoruba-ife",
+    "region": "sub-saharan-africa",
+    "place": "Igbo Olokun, Ile-Ife, Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "babalola-glass",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "oranmiyan",
+    "title": "Oranmiyan founds two kingdoms",
+    "summary": "A son or grandson of Oduduwa is said to have gone to Benin, fathered its first Oba, and then founded Oyo. A tall carved stone in Ife is called his staff.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1170,
+      "end": 1300
+    },
+    "sequence": 21700,
+    "era": "yoruba-ife",
+    "region": "sub-saharan-africa",
+    "place": "Benin and Oyo, Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "known"
+      },
+      {
+        "place": "benin-city",
+        "certainty": "known"
+      },
+      {
+        "place": "old-oyo",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "johnson-yorubas",
+        "ref": "Oranyan"
+      },
+      {
+        "work": "yoruba-oral-history",
+        "ref": "The line of Oduduwa"
+      }
+    ],
+    "note": "Legend with some history behind it. The dates are guesses."
+  },
+  {
+    "id": "ife-bronze-heads",
+    "title": "The heads of Ife",
+    "summary": "Artists cast heads in copper and brass so lifelike that Europeans later refused to believe Africans had made them. They may have worn real crowns in rites for dead or newly crowned kings.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1300,
+      "end": 1400
+    },
+    "sequence": 23000,
+    "era": "yoruba-ife",
+    "region": "sub-saharan-africa",
+    "place": "Ile-Ife, Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "willett-ife",
+        "ref": "The bronzes"
+      },
+      {
+        "work": "blier-ife",
+        "ref": "The heads"
+      }
+    ]
+  },
+  {
+    "id": "shango",
+    "title": "Shango becomes the god of thunder",
+    "summary": "A fiery king of Oyo brings lightning on his own house, leaves the city and dies. His friends declare: “The king did not hang.” He is worshipped with double headed axes, and his priests attend wherever lightning strikes.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1350,
+      "end": 1500
+    },
+    "sequence": 23500,
+    "era": "yoruba-ife",
+    "region": "sub-saharan-africa",
+    "place": "Oyo-Ile, Nigeria",
+    "locations": [
+      {
+        "place": "old-oyo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "johnson-yorubas",
+        "ref": "Sango, son of Oranyan"
+      }
+    ],
+    "note": "Told as history in Oyo. The date is not known."
+  },
+  {
+    "id": "owo-shrine",
+    "title": "A shrine of clay figures at Owo",
+    "summary": "Between Ife and Benin, a shrine holds clay heads, animals and a basket of offerings in a style that joins the art of both.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1400,
+      "end": 1450
+    },
+    "sequence": 24000,
+    "era": "yoruba-ife",
+    "region": "sub-saharan-africa",
+    "place": "Owo, Nigeria",
+    "locations": [
+      {
+        "place": "owo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "willett-ife",
+        "ref": "Owo"
+      }
+    ]
+  },
+  {
+    "id": "oyo-empire",
+    "title": "The Oyo Empire",
+    "summary": "Horsemen of Oyo rule from the savanna to the sea. The Alaafin, successor of Shango, is sacred, but a council can send him an empty calabash or parrot’s eggs. It means that he must die.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1600,
+      "end": 1836
+    },
+    "sequence": 26000,
+    "era": "yoruba-oyo",
+    "region": "sub-saharan-africa",
+    "place": "Oyo-Ile, Nigeria",
+    "locations": [
+      {
+        "place": "old-oyo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "law-oyo",
+        "ref": "The whole work"
+      }
+    ],
+    "note": "Oyo is older than this, but it became an empire about 1600."
+  },
+  {
+    "id": "egungun",
+    "title": "The dead return in cloth",
+    "summary": "In the Egungun festival ancestors come back as whirling figures covered from head to foot in cloth. They bless their families and settle quarrels. Oyo spreads the custom with its rule.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1550,
+      "end": 1700
+    },
+    "sequence": 25500,
+    "era": "yoruba-oyo",
+    "region": "sub-saharan-africa",
+    "place": "Oyo-Ile, Nigeria",
+    "locations": [
+      {
+        "place": "old-oyo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "johnson-yorubas",
+        "ref": "The Egungun mysteries"
+      },
+      {
+        "work": "law-oyo",
+        "ref": "Religion and the state"
+      }
+    ],
+    "note": "The rite is probably older. It was organised in Oyo at about this time."
+  },
+  {
+    "id": "oldest-ifa-tray",
+    "title": "An Ifá tray reaches Germany",
+    "summary": "A merchant’s collection in Ulm holds a carved wooden tray from the coast of West Africa, edged with the face of the messenger Eshu. It is the oldest Ifá tray known.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1600,
+      "end": 1659
+    },
+    "sequence": 26001,
+    "era": "yoruba-oyo",
+    "region": "western-europe",
+    "place": "Ulm, Germany",
+    "locations": [
+      {
+        "place": "ulm",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "bascom-ifa",
+        "ref": "The divining tray"
+      }
+    ],
+    "note": "It came from Allada, west of the Yoruba, where Ifá was also used."
+  },
+  {
+    "id": "ifa-in-dahomey",
+    "title": "Ifá spreads to Dahomey",
+    "summary": "Yoruba diviners bring their art to the court of Dahomey, where it is called Fa. King and commoner alike keep the signs of their own fate.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1720,
+      "end": 1740
+    },
+    "sequence": 27200,
+    "era": "yoruba-oyo",
+    "region": "sub-saharan-africa",
+    "place": "Abomey, Benin",
+    "locations": [
+      {
+        "place": "abomey",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "bascom-ifa",
+        "ref": "The spread of Ifa"
+      }
+    ]
+  },
+  {
+    "id": "gelede",
+    "title": "Masks to please the mothers",
+    "summary": "In the Gelede festival, men dance in carved headdresses to honour “our mothers”, elderly women whose secret power can give life or take it away.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1750,
+      "end": 1800
+    },
+    "sequence": 27500,
+    "era": "yoruba-oyo",
+    "region": "sub-saharan-africa",
+    "place": "Ketu, Benin",
+    "locations": [
+      {
+        "place": "ketu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "drewal-gelede",
+        "ref": "Origins"
+      },
+      {
+        "work": "unesco-ich",
+        "ref": "Oral heritage of Gelede"
+      }
+    ]
+  },
+  {
+    "id": "osogbo-founded",
+    "title": "A pact with the river goddess",
+    "summary": "Settlers cutting a tree by the river hear a voice cry out that they have broken her pots. They agree to honour Oshun each year, and she promises to protect the town.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1670,
+      "end": 1800
+    },
+    "sequence": 26700,
+    "era": "yoruba-oyo",
+    "region": "sub-saharan-africa",
+    "place": "Osogbo, Nigeria",
+    "locations": [
+      {
+        "place": "osogbo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "yoruba-oral-history",
+        "ref": "The founding of Osogbo"
+      }
+    ],
+    "note": "The date of the founding is disputed."
+  },
+  {
+    "id": "aponte-conspiracy",
+    "title": "Aponte plans a rising in Havana",
+    "summary": "José Antonio Aponte, a free Black carpenter, draws together free and enslaved people to end slavery. He owns a book of pictures of Black kings and gods. Spain hangs him. Some later writers make him a leader of a Lucumí, that is Yoruba, brotherhood.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1812,
+      "end": 1812
+    },
+    "sequence": 28120,
+    "era": "yoruba-atlantic",
+    "region": "americas",
+    "place": "Havana, Cuba",
+    "locations": [
+      {
+        "place": "havana",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "childs-aponte",
+        "ref": "The whole work"
+      }
+    ],
+    "note": "His link with Yoruba religion is not proven."
+  },
+  {
+    "id": "crowther-captured",
+    "title": "Ajayi is captured and freed",
+    "summary": "Raiders burn the town of a boy of about 12 and sell him six times. A British ship stops the slaver, and he is set free in Sierra Leone. He takes the name Samuel Crowther.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1821,
+      "end": 1822
+    },
+    "sequence": 28210,
+    "era": "yoruba-atlantic",
+    "region": "sub-saharan-africa",
+    "place": "Osoogun, Nigeria",
+    "locations": [
+      {
+        "place": "osoogun",
+        "certainty": "approximate"
+      },
+      {
+        "place": "lagos",
+        "certainty": "known"
+      },
+      {
+        "place": "freetown",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "crowther-letter",
+        "ref": "The whole letter"
+      }
+    ]
+  },
+  {
+    "id": "fall-of-oyo",
+    "title": "The fall of Oyo",
+    "summary": "Civil war and the jihad from Sokoto and Ilorin empty the capital. Decades of war follow, and tens of thousands of Yoruba captives are shipped to Cuba and Brazil. They take the orisha with them.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1835,
+      "end": 1836
+    },
+    "sequence": 28350,
+    "era": "yoruba-atlantic",
+    "region": "sub-saharan-africa",
+    "place": "Oyo-Ile, Nigeria",
+    "locations": [
+      {
+        "place": "old-oyo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "johnson-yorubas",
+        "ref": "The fall of Oyo"
+      },
+      {
+        "work": "law-oyo",
+        "ref": "The collapse"
+      }
+    ]
+  },
+  {
+    "id": "casa-branca",
+    "title": "A temple in Bahia",
+    "summary": "African women, by tradition led by Iyá Nassô, found the Casa Branca, one of the oldest houses of Candomblé. Orisha are honoured with drums and dance, and each is paired with a Catholic saint.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1830,
+      "end": 1830
+    },
+    "sequence": 28300,
+    "era": "yoruba-houses",
+    "region": "americas",
+    "place": "Salvador, Brazil",
+    "locations": [
+      {
+        "place": "salvador",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "castillo-nago",
+        "ref": "The founding of the Casa Branca"
+      },
+      {
+        "work": "matory-atlantic",
+        "ref": "The Nagô nation"
+      }
+    ],
+    "note": "Its founding date is not certain."
+  },
+  {
+    "id": "abeokuta-mission",
+    "title": "Missionaries reach Abeokuta",
+    "summary": "Freed Yoruba come home from Sierra Leone, and with them the Anglican mission. Crowther finds the mother whom he lost 25 years before. She is among the first to be baptised.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1846,
+      "end": 1846
+    },
+    "sequence": 28460,
+    "era": "yoruba-houses",
+    "region": "sub-saharan-africa",
+    "place": "Abeokuta, Nigeria",
+    "locations": [
+      {
+        "place": "badagry",
+        "certainty": "known"
+      },
+      {
+        "place": "abeokuta",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "peel-encounter",
+        "ref": "The missions"
+      }
+    ]
+  },
+  {
+    "id": "crowther-and-the-bible",
+    "title": "Crowther gives Yoruba a Bible",
+    "summary": "Bishop Samuel Ajayi Crowther and others finish the Bible in Yoruba. It calls God Olodumare or Olorun, but uses the name of Eshu, messenger of the orisha, for the devil. Yoruba priests still protest.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1884,
+      "end": 1884
+    },
+    "sequence": 28840,
+    "era": "yoruba-houses",
+    "region": "sub-saharan-africa",
+    "place": "Lagos, Nigeria",
+    "locations": [
+      {
+        "place": "lagos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "peel-encounter",
+        "ref": "Bible and language"
+      }
+    ],
+    "note": "A new edition followed in 1900."
+  },
+  {
+    "id": "babalawos-in-cuba",
+    "title": "Ifá priests in Cuba",
+    "summary": "Enslaved babalawo train new priests on the island. Among them is Adechina, Remigio Herrera, who builds a famous house in Regla. Consecrated batá drums are made again as in Oyo.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1830,
+      "end": 1866
+    },
+    "sequence": 28301,
+    "era": "yoruba-houses",
+    "region": "americas",
+    "place": "Havana and Matanzas, Cuba",
+    "locations": [
+      {
+        "place": "regla",
+        "certainty": "known"
+      },
+      {
+        "place": "matanzas",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "brown-santeria",
+        "ref": "The founding of Ifá in Cuba"
+      }
+    ]
+  },
+  {
+    "id": "kiriji-war",
+    "title": "The long Yoruba war ends",
+    "summary": "After sixteen years a peace is signed between Ibadan and its eastern neighbours, with the priest and historian Samuel Johnson as a go-between. The last armies go home in 1893. Britain soon takes the land, and forbids human sacrifice.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1886,
+      "end": 1886
+    },
+    "sequence": 28860,
+    "era": "yoruba-houses",
+    "region": "sub-saharan-africa",
+    "place": "Western Nigeria",
+    "locations": [
+      {
+        "place": "ibadan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "johnson-yorubas",
+        "ref": "The Kiriji war"
+      }
+    ]
+  },
+  {
+    "id": "umbanda",
+    "title": "Umbanda is born in Brazil",
+    "summary": "By its own tradition, a young man named Zélio de Moraes receives a Native Brazilian spirit at a spiritist meeting that had turned away the spirits of slaves. Umbanda mixes orisha, saints, spiritism and the dead.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1908,
+      "end": 1908
+    },
+    "sequence": 29080,
+    "era": "yoruba-houses",
+    "region": "americas",
+    "place": "Niterói, Brazil",
+    "locations": [
+      {
+        "place": "niteroi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "brown-umbanda",
+        "ref": "Origins"
+      }
+    ],
+    "note": "Similar groups may already have existed."
+  },
+  {
+    "id": "opo-afonja",
+    "title": "Mãe Aninha founds a house for Shango",
+    "summary": "Eugênia Anna dos Santos sets up Ilê Axé Opô Afonjá. She later asks President Vargas for the freedom to beat the drums, which police raids had tried to stop.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1910,
+      "end": 1910
+    },
+    "sequence": 29100,
+    "era": "yoruba-houses",
+    "region": "americas",
+    "place": "Salvador, Brazil",
+    "locations": [
+      {
+        "place": "salvador",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "matory-atlantic",
+        "ref": "The great houses"
+      }
+    ]
+  },
+  {
+    "id": "frobenius-at-ife",
+    "title": "A German scholar at Ife",
+    "summary": "Leo Frobenius is so struck by a brass head of Olokun that he thinks he has found lost Atlantis. In 1938 builders find a whole group of heads beside the palace.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1910,
+      "end": 1910
+    },
+    "sequence": 29101,
+    "era": "yoruba-houses",
+    "region": "sub-saharan-africa",
+    "place": "Ile-Ife, Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "willett-ife",
+        "ref": "Frobenius"
+      }
+    ]
+  },
+  {
+    "id": "iemanja-festival",
+    "title": "Gifts for Yemoja in the sea",
+    "summary": "Fishermen of Rio Vermelho, short of fish, take presents out to Iemanjá, mother of waters. Every 2 February crowds in white now fill the beach with flowers.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1923,
+      "end": 1924
+    },
+    "sequence": 29230,
+    "era": "yoruba-houses",
+    "region": "americas",
+    "place": "Salvador, Brazil",
+    "locations": [
+      {
+        "place": "rio-vermelho",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "matory-atlantic",
+        "ref": "The sea goddess"
+      },
+      {
+        "work": "press-yoruba",
+        "ref": "The feast of Iemanjá"
+      }
+    ]
+  },
+  {
+    "id": "aladura-churches",
+    "title": "The praying churches",
+    "summary": "After a deadly influenza Yoruba Christians turn to prayer, visions and healing. Moses Orimolade’s Cherubim and Seraphim is one of the first of the Aladura churches, which fight the orisha but share the Yoruba trust in power and dreams.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1925,
+      "end": 1925
+    },
+    "sequence": 29250,
+    "era": "yoruba-houses",
+    "region": "sub-saharan-africa",
+    "place": "Lagos, Nigeria",
+    "locations": [
+      {
+        "place": "lagos",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "peel-encounter",
+        "ref": "The Aladura"
+      }
+    ]
+  },
+  {
+    "id": "verger-in-ketu",
+    "title": "Bahia and Africa meet again",
+    "summary": "The photographer Pierre Verger carries messages and gifts between the priests of Bahia and of West Africa. He becomes a babalawo in Ketu, with the name Fatumbi.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1948,
+      "end": 1953
+    },
+    "sequence": 29480,
+    "era": "yoruba-modern",
+    "region": "sub-saharan-africa",
+    "place": "Ketu, Benin",
+    "locations": [
+      {
+        "place": "ketu",
+        "certainty": "known"
+      },
+      {
+        "place": "salvador",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "matory-atlantic",
+        "ref": "Pierre Verger"
+      }
+    ]
+  },
+  {
+    "id": "wenger-at-osogbo",
+    "title": "An artist rebuilds Oshun’s grove",
+    "summary": "The Austrian artist Susanne Wenger, now a priestess, and Yoruba sculptors raise great new shrines in the forest and stop it from being cut down.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1958,
+      "end": 1965
+    },
+    "sequence": 29580,
+    "era": "yoruba-modern",
+    "region": "sub-saharan-africa",
+    "place": "Osogbo, Nigeria",
+    "locations": [
+      {
+        "place": "osogbo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "yoruba-oral-history",
+        "ref": "The sacred grove"
+      },
+      {
+        "work": "unesco-whl",
+        "ref": "Osun-Osogbo Sacred Grove"
+      }
+    ]
+  },
+  {
+    "id": "walter-king-initiated",
+    "title": "Orisha return to African Americans",
+    "summary": "Walter King of Detroit is made a priest of Obatala in Cuba, months after the revolution. Cuban exiles soon carry their religion to Miami and New York.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1959,
+      "end": 1959
+    },
+    "sequence": 29590,
+    "era": "yoruba-modern",
+    "region": "americas",
+    "place": "Matanzas, Cuba",
+    "locations": [
+      {
+        "place": "matanzas",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "clarke-mapping",
+        "ref": "The founder of Oyotunji"
+      }
+    ]
+  },
+  {
+    "id": "oyotunji-village",
+    "title": "A Yoruba village in South Carolina",
+    "summary": "King, now Oba Adefunmi, founds a small kingdom with shrines, a palace and its own festivals, and drops the Catholic saints.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1970,
+      "end": 1970
+    },
+    "sequence": 29700,
+    "era": "yoruba-modern",
+    "region": "americas",
+    "place": "Oyotunji, South Carolina",
+    "locations": [
+      {
+        "place": "oyotunji",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "clarke-mapping",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "bahia-frees-candomble",
+    "title": "Bahia ends police control of Candomblé",
+    "summary": "Houses of Candomblé had needed a licence from the police to hold their feasts. The state governor signs a decree that ends this.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1976,
+      "end": 1976
+    },
+    "sequence": 29760,
+    "era": "yoruba-modern",
+    "region": "americas",
+    "place": "Salvador, Brazil",
+    "locations": [
+      {
+        "place": "salvador",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "brazil-laws",
+        "ref": "Bahia, decree of 15 January 1976"
+      }
+    ]
+  },
+  {
+    "id": "orisha-congress",
+    "title": "A world congress of orisha worshippers",
+    "summary": "Priests from Nigeria, Brazil, Cuba, Trinidad and the United States meet at Ife, led by Wande Abimbola and Marta Moreno Vega.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1981,
+      "end": 1981
+    },
+    "sequence": 29810,
+    "era": "yoruba-modern",
+    "region": "sub-saharan-africa",
+    "place": "Ile-Ife, Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "press-yoruba",
+        "ref": "World Orisa Congress"
+      },
+      {
+        "work": "clarke-mapping",
+        "ref": "Global networks"
+      }
+    ]
+  },
+  {
+    "id": "hialeah-case",
+    "title": "A court protects animal sacrifice",
+    "summary": "A Florida city bans ritual sacrifice just as a Santería church plans to open. The Supreme Court rules, without dissent, that the law was aimed at one religion.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1993,
+      "end": 1993
+    },
+    "sequence": 29930,
+    "era": "yoruba-modern",
+    "region": "americas",
+    "place": "Hialeah, Florida",
+    "locations": [
+      {
+        "place": "hialeah",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "us-supreme-court",
+        "ref": "Church of the Lukumi Babalu Aye v. City of Hialeah (1993)"
+      }
+    ]
+  },
+  {
+    "id": "ifa-honoured",
+    "title": "Ifá is honoured by UNESCO",
+    "summary": "The verses of Ifá are named a masterpiece of the world’s oral heritage. Fewer young people now give the years needed to learn them.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2005,
+      "end": 2005
+    },
+    "sequence": 30050,
+    "era": "yoruba-modern",
+    "region": "sub-saharan-africa",
+    "place": "Nigeria",
+    "locations": [
+      {
+        "place": "ife",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "unesco-ich",
+        "ref": "Ifa divination system"
+      }
+    ]
+  },
+  {
+    "id": "osun-grove-listed",
+    "title": "Oshun’s grove becomes a World Heritage Site",
+    "summary": "It is among the last of the sacred forests that once stood by every Yoruba town. Each August a young woman, the Arugba, carries the town’s offering to the river.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2005,
+      "end": 2005
+    },
+    "sequence": 30051,
+    "era": "yoruba-modern",
+    "region": "sub-saharan-africa",
+    "place": "Osogbo, Nigeria",
+    "locations": [
+      {
+        "place": "osogbo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "unesco-whl",
+        "ref": "Osun-Osogbo Sacred Grove"
+      }
+    ]
+  },
+  {
+    "id": "brazil-day-against-intolerance",
+    "title": "Brazil marks a day against religious hatred",
+    "summary": "The date, 21 January, is that of the death in 2000 of the priestess Mãe Gilda, whose temple had been attacked by members of an evangelical church. Attacks on temples continue.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2007,
+      "end": 2007
+    },
+    "sequence": 30070,
+    "era": "yoruba-modern",
+    "region": "americas",
+    "place": "Salvador, Brazil",
+    "locations": [
+      {
+        "place": "salvador",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "brazil-laws",
+        "ref": "Law 11,635 of 2007"
+      }
+    ]
+  },
+  {
+    "id": "isese-day",
+    "title": "A holiday for the old religion",
+    "summary": "Several Yoruba states, Lagos among them, make 20 August a holiday for Ìṣẹ̀ṣe, traditional religion. In mainly Muslim Ilorin that same summer, a planned festival is stopped by threats.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2023,
+      "end": 2023
+    },
+    "sequence": 30230,
+    "era": "yoruba-modern",
+    "region": "sub-saharan-africa",
+    "place": "South-western Nigeria",
+    "locations": [
+      {
+        "place": "lagos",
+        "certainty": "known"
+      },
+      {
+        "place": "ilorin",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "press-yoruba",
+        "ref": "Isese Day, August 2023"
+      }
+    ]
+  }
+]

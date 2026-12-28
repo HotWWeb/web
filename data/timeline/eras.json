@@ -755,6 +755,66 @@
     "name": "Afterlife and revival"
   },
   {
+    "id": "aboriginal-australia-beginnings",
+    "tradition": "aboriginal-australia",
+    "name": "Country and its makers"
+  },
+  {
+    "id": "aboriginal-australia-deep-past",
+    "tradition": "aboriginal-australia",
+    "name": "The longest story"
+  },
+  {
+    "id": "aboriginal-australia-ancient",
+    "tradition": "aboriginal-australia",
+    "name": "Rising seas and living places"
+  },
+  {
+    "id": "aboriginal-australia-contact",
+    "tradition": "aboriginal-australia",
+    "name": "Strangers on the shore"
+  },
+  {
+    "id": "aboriginal-australia-missions",
+    "tradition": "aboriginal-australia",
+    "name": "Missions, reserves and removal"
+  },
+  {
+    "id": "aboriginal-australia-land",
+    "tradition": "aboriginal-australia",
+    "name": "Land, art and law"
+  },
+  {
+    "id": "pacific-beginnings",
+    "tradition": "pacific",
+    "name": "Many islands, many beginnings"
+  },
+  {
+    "id": "pacific-voyagers",
+    "tradition": "pacific",
+    "name": "Gardeners and first voyagers"
+  },
+  {
+    "id": "pacific-sacred-islands",
+    "tradition": "pacific",
+    "name": "Marae, statues and stone cities"
+  },
+  {
+    "id": "pacific-contact",
+    "tradition": "pacific",
+    "name": "Tupaia, Cook and the end of kapu"
+  },
+  {
+    "id": "pacific-missions",
+    "tradition": "pacific",
+    "name": "Missions and prophets"
+  },
+  {
+    "id": "pacific-revival",
+    "tradition": "pacific",
+    "name": "Cargo, revival and return"
+  },
+  {
     "id": "north-america-beginnings",
     "tradition": "north-america",
     "name": "Many peoples, many beginnings"
@@ -908,5 +968,70 @@
     "id": "andes-modern",
     "tradition": "andes",
     "name": "The living mountains"
+  },
+  {
+    "id": "yoruba-beginnings",
+    "tradition": "yoruba",
+    "name": "The orisha and the first people"
+  },
+  {
+    "id": "yoruba-ife",
+    "tradition": "yoruba",
+    "name": "Ife and the sacred kings"
+  },
+  {
+    "id": "yoruba-oyo",
+    "tradition": "yoruba",
+    "name": "Oyo, Ifá and the masks"
+  },
+  {
+    "id": "yoruba-atlantic",
+    "tradition": "yoruba",
+    "name": "Taken across the ocean"
+  },
+  {
+    "id": "yoruba-houses",
+    "tradition": "yoruba",
+    "name": "New houses in Brazil and Cuba"
+  },
+  {
+    "id": "yoruba-modern",
+    "tradition": "yoruba",
+    "name": "A world religion"
+  },
+  {
+    "id": "africa-beginnings",
+    "tradition": "africa",
+    "name": "Many peoples, many beginnings"
+  },
+  {
+    "id": "africa-early",
+    "tradition": "africa",
+    "name": "Rock art, stones and early temples"
+  },
+  {
+    "id": "africa-kush",
+    "tradition": "africa",
+    "name": "Kush, Nok and Aksum"
+  },
+  {
+    "id": "africa-kingdoms",
+    "tradition": "africa",
+    "name": "Sacred kings and stone cities"
+  },
+  {
+    "id": "africa-atlantic",
+    "tradition": "africa",
+    "name": "Kongo, Asante and the slave trade"
+  },
+  {
+    "id": "africa-colonial",
+    "tradition": "africa",
+    "name": "Prophets against empire"
+  },
+  {
+    "id": "africa-modern",
+    "tradition": "africa",
+    "name": "Independence and return"
   }
 ]

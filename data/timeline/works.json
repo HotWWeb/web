@@ -6185,6 +6185,356 @@
     "kind": "modern record"
   },
   {
+    "id": "berndt-speaking-land",
+    "name": "Ronald and Catherine Berndt, The Speaking Land",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "howitt-tribes",
+    "name": "Alfred Howitt, The Native Tribes of South-East Australia (1904)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "parker-euahlayi",
+    "name": "K. Langloh Parker, The Euahlayi Tribe (1905)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "songlines-exhibition",
+    "name": "Songlines: Tracking the Seven Sisters (National Museum of Australia, 2017)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "noongar-culture",
+    "name": "South West Aboriginal Land and Sea Council, Kaartdijin Noongar",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "haddon-reports",
+    "name": "Reports of the Cambridge Anthropological Expedition to Torres Straits",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "clarkson-2017",
+    "name": "Chris Clarkson and others, Human occupation of northern Australia by 65,000 years ago (Nature, 2017)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "bowler-2003",
+    "name": "James Bowler and others, New ages at Lake Mungo (Nature, 2003)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "finch-2021",
+    "name": "Damien Finch and others, Ages for Australia’s oldest rock paintings (Nature Human Behaviour, 2021)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "david-2024",
+    "name": "Bruno David and others, Aboriginal ritual dated to the last Ice Age (Nature Human Behaviour, 2024)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "nunn-reid",
+    "name": "Patrick Nunn and Nicholas Reid, Aboriginal Memories of Inundation (Australian Geographer, 2016)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "matchan-2020",
+    "name": "Erin Matchan and others, Early human occupation of southeastern Australia (Geology, 2020)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "tacon-1996",
+    "name": "Paul Taçon and others, Birth of the Rainbow Serpent (Archaeology in Oceania, 1996)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "flood-dreamtime",
+    "name": "Josephine Flood, Archaeology of the Dreamtime",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "macknight-macassan",
+    "name": "Campbell Macknight, The Voyage to Marege’",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "collins-account",
+    "name": "David Collins, An Account of the English Colony in New South Wales (1798)",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "threlkeld",
+    "name": "Lancelot Threlkeld, Reminiscences and Awabakal translations",
+    "kind": "memoir"
+  },
+  {
+    "id": "swain-strangers",
+    "name": "Tony Swain, A Place for Strangers",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "barwick-coranderrk",
+    "name": "Diane Barwick, Rebellion at Coranderrk",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "ryan-tasmania",
+    "name": "Lyndall Ryan, Tasmanian Aborigines: A History since 1803",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "spencer-gillen",
+    "name": "Baldwin Spencer and Francis Gillen, The Native Tribes of Central Australia (1899)",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "bringing-them-home",
+    "name": "Bringing Them Home, report on the Stolen Generations (1997)",
+    "kind": "report"
+  },
+  {
+    "id": "unaipon",
+    "name": "David Unaipon, Legendary Tales of the Australian Aborigines",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "berndt-adjustment",
+    "name": "Ronald Berndt, An Adjustment Movement in Arnhem Land (1962)",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "bardon-papunya",
+    "name": "Geoffrey Bardon, Papunya: A Place Made after the Story",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "australia-laws",
+    "name": "Laws and parliamentary records of Australia",
+    "kind": "law"
+  },
+  {
+    "id": "australia-courts",
+    "name": "Judgments of Australian courts",
+    "kind": "court judgment"
+  },
+  {
+    "id": "john-paul-alice",
+    "name": "John Paul II, Address at Alice Springs (1986)",
+    "kind": "Church document"
+  },
+  {
+    "id": "juukan-inquiry",
+    "name": "Parliament of Australia, A Way Forward: Juukan Gorge report (2021)",
+    "kind": "report"
+  },
+  {
+    "id": "press-australia",
+    "name": "Press reports from Australia",
+    "kind": "newspaper"
+  },
+  {
+    "id": "grey-polynesian",
+    "name": "George Grey and Wiremu Maihi Te Rangikāheke, Polynesian Mythology (1855)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "henry-ancient-tahiti",
+    "name": "Teuira Henry, Ancient Tahiti",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "kumulipo-text",
+    "name": "Kumulipo, the Hawaiian creation chant",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "westervelt-maui",
+    "name": "Martha Beckwith, Hawaiian Mythology",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "grimble-gilbert",
+    "name": "Arthur Grimble, Migrations, Myth and Magic from the Gilbert Islands",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "safford-guam",
+    "name": "Early Spanish accounts of the CHamoru, in Rodrigue Lévesque, History of Micronesia",
+    "kind": "early colonial account"
+  },
+  {
+    "id": "zegwaard-asmat",
+    "name": "Gerard Zegwaard, Headhunting Practices of the Asmat (1959)",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "hanlon-pohnpei",
+    "name": "Luelen Bernart, The Book of Luelen, and David Hanlon, Upon a Stone Altar",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "golson-kuk",
+    "name": "Jack Golson and others, Ten Thousand Years of Cultivation at Kuk Swamp",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "kirch-road",
+    "name": "Patrick Kirch, On the Road of the Winds",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "bedford-teouma",
+    "name": "Stuart Bedford and others, The Teouma Lapita site (Antiquity, 2006)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "wilmshurst-2011",
+    "name": "Janet Wilmshurst and others, Initial human colonization of East Polynesia (PNAS, 2011)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "smith-tainui",
+    "name": "Te Rangi Hiroa (Peter Buck), The Coming of the Maori",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "hunt-lipo",
+    "name": "Terry Hunt and Carl Lipo, The Statues That Walked",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "van-tilburg",
+    "name": "Jo Anne Van Tilburg, Easter Island: Archaeology, Ecology and Culture",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "routledge-easter",
+    "name": "Katherine Routledge, The Mystery of Easter Island (1919)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "campbell-tonga",
+    "name": "Ian Campbell, Island Kingdom: Tonga Ancient and Modern",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "garanger-roi-mata",
+    "name": "José Garanger, Archaeology of the New Hebrides",
+    "kind": "archaeology"
+  },
+  {
+    "id": "kamakau",
+    "name": "Samuel Kamakau, Ruling Chiefs of Hawaii",
+    "kind": "history"
+  },
+  {
+    "id": "malo-antiquities",
+    "name": "David Malo, Hawaiian Antiquities",
+    "kind": "history"
+  },
+  {
+    "id": "cook-journals",
+    "name": "Journals of James Cook and Joseph Banks",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "salmond-tupaia",
+    "name": "Anne Salmond, Aphrodite’s Island and The Trial of the Cannibal Dog",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "obeyesekere-sahlins",
+    "name": "Marshall Sahlins, How “Natives” Think, and Gananath Obeyesekere, The Apotheosis of Captain Cook",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "garcia-san-vitores",
+    "name": "Francisco García, Life of the Venerable Father Diego Luis de San Vitores (1683)",
+    "kind": "biography"
+  },
+  {
+    "id": "ellis-researches",
+    "name": "William Ellis, Polynesian Researches (1829)",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "williams-narrative",
+    "name": "John Williams, A Narrative of Missionary Enterprises (1837)",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "marsden-journals",
+    "name": "Samuel Marsden, Letters and Journals",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "elsmore-mana",
+    "name": "Bronwyn Elsmore, Mana from Heaven",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "binney-redemption",
+    "name": "Judith Binney, Redemption Songs: A Life of Te Kooti",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "scott-parihaka",
+    "name": "Dick Scott, Ask That Mountain",
+    "kind": "history"
+  },
+  {
+    "id": "nz-laws",
+    "name": "Laws of New Zealand",
+    "kind": "law"
+  },
+  {
+    "id": "waitangi-tribunal",
+    "name": "Reports of the Waitangi Tribunal",
+    "kind": "report"
+  },
+  {
+    "id": "newman-ratana",
+    "name": "Keith Newman, Ratana Revisited",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "kaplan-tuka",
+    "name": "Martha Kaplan, Neither Cargo nor Cult",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "williams-vailala",
+    "name": "F. E. Williams, The Vailala Madness (1923)",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "lindstrom-frum",
+    "name": "Lamont Lindstrom, Knowing Cargo",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "finney-hokulea",
+    "name": "Ben Finney, Hōkūleʻa: The Way to Tahiti",
+    "kind": "eyewitness account"
+  },
+  {
+    "id": "silva-aloha",
+    "name": "Noenoe Silva, Aloha Betrayed",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "mclaren-tjibaou",
+    "name": "Jean-Marie Tjibaou, Kanaké: The Melanesian Way",
+    "kind": "modern publication"
+  },
+  {
+    "id": "press-pacific",
+    "name": "Press reports from the Pacific",
+    "kind": "newspaper"
+  },
+  {
     "id": "haudenosaunee-tradition",
     "name": "Haudenosaunee creation story, as told by David Cusick (1827) and John Arthur Gibson (1899)",
     "kind": "oral tradition"
@@ -6863,5 +7213,355 @@
     "id": "andean-constitutions",
     "name": "Constitutions of Ecuador (2008) and Bolivia (2009)",
     "kind": "law"
+  },
+  {
+    "id": "ifa-verses",
+    "name": "Verses of Ifá (Odù Ifá), as collected by Wande Abimbola and William Bascom",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "yoruba-oral-history",
+    "name": "Oral histories of Ife, Oyo and Osogbo",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "johnson-yorubas",
+    "name": "Samuel Johnson, The History of the Yorubas (written 1897)",
+    "kind": "history"
+  },
+  {
+    "id": "idowu-olodumare",
+    "name": "E. Bolaji Idowu, Olódùmarè: God in Yoruba Belief",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "blier-ife",
+    "name": "Suzanne Preston Blier, Art and Risk in Ancient Yoruba",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "willett-ife",
+    "name": "Frank Willett, Ife in the History of West African Sculpture",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "babalola-glass",
+    "name": "Abidemi Babalola and others, Early glass at Igbo Olokun, Ile-Ife",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "law-oyo",
+    "name": "Robin Law, The Oyo Empire",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "bascom-ifa",
+    "name": "William Bascom, Ifa Divination",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "drewal-gelede",
+    "name": "Henry and Margaret Drewal, Gẹlẹdẹ",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "peel-encounter",
+    "name": "J. D. Y. Peel, Religious Encounter and the Making of the Yoruba",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "crowther-letter",
+    "name": "Samuel Ajayi Crowther, Letter on his capture (1837)",
+    "kind": "autobiography"
+  },
+  {
+    "id": "slave-voyages",
+    "name": "SlaveVoyages, Trans-Atlantic Slave Trade Database",
+    "kind": "modern record"
+  },
+  {
+    "id": "matory-atlantic",
+    "name": "J. Lorand Matory, Black Atlantic Religion",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "castillo-nago",
+    "name": "Lisa Earl Castillo and Luis Nicolau Parés, Marcelina da Silva and Her World",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "brown-santeria",
+    "name": "David H. Brown, Santería Enthroned",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "childs-aponte",
+    "name": "Matt Childs, The 1812 Aponte Rebellion in Cuba",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "brown-umbanda",
+    "name": "Diana Brown, Umbanda: Religion and Politics in Urban Brazil",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "clarke-mapping",
+    "name": "Kamari Clarke, Mapping Yoruba Networks",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "brazil-laws",
+    "name": "Laws and decrees of Brazil and Bahia",
+    "kind": "law"
+  },
+  {
+    "id": "press-yoruba",
+    "name": "Press reports from Nigeria, Brazil and Cuba",
+    "kind": "newspaper"
+  },
+  {
+    "id": "bleek-lloyd",
+    "name": "Wilhelm Bleek and Lucy Lloyd, Specimens of Bushman Folklore (1911)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "callaway-amazulu",
+    "name": "Henry Callaway, The Religious System of the Amazulu (1868–1870)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "griaule-ogotemmeli",
+    "name": "Marcel Griaule, Conversations with Ogotemmêli (1948)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "rattray-ashanti",
+    "name": "R. S. Rattray, Ashanti and Religion and Art in Ashanti",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "torday-bushongo",
+    "name": "Emil Torday and Thomas Athol Joyce, Notes on the Bushongo (1910)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "herskovits-dahomey",
+    "name": "Melville and Frances Herskovits, Dahomean Narrative and Dahomey",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "kenyatta-mount-kenya",
+    "name": "Jomo Kenyatta, Facing Mount Kenya (1938)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "roscoe-baganda",
+    "name": "John Roscoe, The Baganda (1911)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "hollis-masai",
+    "name": "Alfred Claud Hollis, The Masai (1905)",
+    "kind": "oral tradition"
+  },
+  {
+    "id": "schoffeleers-chewa",
+    "name": "Matthew Schoffeleers, Guardians of the Land and River of Blood",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "henshilwood-2002",
+    "name": "Christopher Henshilwood and others, Emergence of Modern Human Behavior (Science, 2002)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "wendt-apollo",
+    "name": "W. E. Wendt, “Art Mobilier” from the Apollo 11 Cave",
+    "kind": "archaeology"
+  },
+  {
+    "id": "hachid-tassili",
+    "name": "Malika Hachid, Le Tassili des Ajjer",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "malville-nabta",
+    "name": "J. McKim Malville and others, Megaliths and Neolithic astronomy in southern Egypt (Nature, 1998)",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "lewis-williams",
+    "name": "David Lewis-Williams, San Spirituality and Believing and Seeing",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "edwards-nubian-past",
+    "name": "David Edwards, The Nubian Past",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "torok-kush",
+    "name": "László Török, The Kingdom of Kush",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "breunig-nok",
+    "name": "Peter Breunig and others, Nok: African Sculpture in Archaeological Context",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "phillipson-aksum",
+    "name": "David Phillipson, Foundations of an African Civilisation: Aksum",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "shaw-igbo-ukwu",
+    "name": "Thurstan Shaw, Igbo-Ukwu",
+    "kind": "archaeology"
+  },
+  {
+    "id": "evers-lydenburg",
+    "name": "T. M. Evers, Excavations at the Lydenburg Heads Site",
+    "kind": "archaeology"
+  },
+  {
+    "id": "huffman-handbook",
+    "name": "Thomas Huffman, Handbook to the Iron Age and Snakes and Crocodiles",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "pikirayi-zimbabwe",
+    "name": "Innocent Pikirayi, The Zimbabwe Culture",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "egharevba-benin",
+    "name": "Jacob Egharevba, A Short History of Benin",
+    "kind": "history"
+  },
+  {
+    "id": "ben-amos-benin",
+    "name": "Paula Ben-Amos Girshick, The Art of Benin",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "doyle-bunyoro",
+    "name": "Shane Doyle and others on the Cwezi of Bunyoro and Bigo",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "bahrey",
+    "name": "Bahrey, History of the Galla (Oromo) (1593)",
+    "kind": "chronicle"
+  },
+  {
+    "id": "thornton-kongo",
+    "name": "John Thornton, The Kongolese Saint Anthony",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "macgaffey-kongo",
+    "name": "Wyatt MacGaffey, Religion and Society in Central Africa",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "bosman-guinea",
+    "name": "Willem Bosman, A New and Accurate Description of the Coast of Guinea (1704)",
+    "kind": "travel account"
+  },
+  {
+    "id": "law-dahomey",
+    "name": "Robin Law, The Slave Coast of West Africa",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "wilks-asante",
+    "name": "Ivor Wilks, Asante in the Nineteenth Century",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "equiano",
+    "name": "Olaudah Equiano, The Interesting Narrative (1789)",
+    "kind": "autobiography"
+  },
+  {
+    "id": "geggus-haiti",
+    "name": "David Geggus, Haitian Revolutionary Studies",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "ramsey-vodou",
+    "name": "Kate Ramsey, The Spirits and the Law: Vodou and Power in Haiti",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "paton-obeah",
+    "name": "Diana Paton, The Cultural Politics of Obeah",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "krige-rain-queen",
+    "name": "Eileen and Jack Krige, The Realm of a Rain-Queen",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "peires-dead",
+    "name": "Jeff Peires, The Dead Will Arise and The House of Phalo",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "ranger-revolt",
+    "name": "Terence Ranger, Revolt in Southern Rhodesia and Voices from the Rocks",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "iliffe-tanganyika",
+    "name": "John Iliffe, A Modern History of Tanganyika",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "johnson-nuer",
+    "name": "Douglas Johnson, Nuer Prophets",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "brantley-giriama",
+    "name": "Cynthia Brantley, The Giriama and Colonial Resistance in Kenya",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "fernandez-bwiti",
+    "name": "James Fernandez, Bwiti",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "martin-kimbangu",
+    "name": "Marie-Louise Martin, Kimbangu",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "gunner-shembe",
+    "name": "Elizabeth Gunner, The Man of Heaven and the Beautiful Ones of God",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "anderson-mau-mau",
+    "name": "David Anderson, Histories of the Hanged",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "hicks-brutish",
+    "name": "Dan Hicks, The Brutish Museums",
+    "kind": "modern scholarship"
+  },
+  {
+    "id": "south-africa-laws",
+    "name": "Constitution (1996) and laws of South Africa",
+    "kind": "law"
+  },
+  {
+    "id": "press-africa",
+    "name": "Press reports from Africa and Haiti",
+    "kind": "newspaper"
   }
 ]

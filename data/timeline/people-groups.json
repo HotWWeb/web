@@ -375,6 +375,21 @@
     "tradition": "roman"
   },
   {
+    "id": "aboriginal-australia-knowledge-holders",
+    "name": "Teachers and defenders",
+    "tradition": "aboriginal-australia"
+  },
+  {
+    "id": "pacific-navigators",
+    "name": "Navigators and founders",
+    "tradition": "pacific"
+  },
+  {
+    "id": "pacific-prophets",
+    "name": "Prophets and rulers",
+    "tradition": "pacific"
+  },
+  {
     "id": "north-america-prophets",
     "name": "Prophets and holy people",
     "tradition": "north-america"
@@ -413,5 +428,25 @@
     "id": "andes-colonial-people",
     "name": "Under Spanish rule",
     "tradition": "andes"
+  },
+  {
+    "id": "yoruba-ancestors",
+    "name": "Kings and ancestors",
+    "tradition": "yoruba"
+  },
+  {
+    "id": "yoruba-keepers",
+    "name": "Priests, prophets and builders",
+    "tradition": "yoruba"
+  },
+  {
+    "id": "africa-founders",
+    "name": "Founders and priests",
+    "tradition": "africa"
+  },
+  {
+    "id": "africa-prophets",
+    "name": "Prophets and resisters",
+    "tradition": "africa"
   }
 ]

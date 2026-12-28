@@ -1,0 +1,1975 @@
+[
+  {
+    "id": "many-beginnings-of-africa",
+    "title": "Many peoples, many beginnings",
+    "summary": "Africa has well over a thousand peoples, each with its own account of the beginning. Many tell of one maker, now far away, and of ancestors and spirits who stay close to the living.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "bleek-lloyd",
+        "ref": "Stories of the Mantis"
+      },
+      {
+        "work": "callaway-amazulu",
+        "ref": "Unkulunkulu"
+      },
+      {
+        "work": "griaule-ogotemmeli",
+        "ref": "The first days"
+      }
+    ],
+    "note": "Each entry here names the people whose belief it is. Yoruba religion has its own band. Most stories were first written down by outsiders in the last two centuries."
+  },
+  {
+    "id": "san-mantis-and-the-eland",
+    "title": "The Mantis makes the eland",
+    "summary": "The ǀXam San tell of ǀKaggen, the Mantis, who makes the first eland and feeds it on honey. When it is killed he weeps, and throws a shoe or a feather into the sky to become the moon.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Northern Cape and Drakensberg, South Africa",
+    "locations": [
+      {
+        "place": "kamberg",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "bleek-lloyd",
+        "ref": "The Mantis and the eland"
+      },
+      {
+        "work": "lewis-williams",
+        "ref": "The eland"
+      }
+    ],
+    "note": "Told in the 1870s by ǀXam men, among them Diä!kwain and ǁKabbo. The language is no longer spoken."
+  },
+  {
+    "id": "unkulunkulu-and-the-reeds",
+    "title": "Unkulunkulu comes out of the reeds",
+    "summary": "Zulu people tell that Unkulunkulu, the first ancestor, breaks off from a bed of reeds and brings out people and cattle. He sends a chameleon to say that they will not die, but it dawdles, and a lizard arrives first with the news of death.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "KwaZulu-Natal, South Africa",
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "callaway-amazulu",
+        "ref": "Unkulunkulu"
+      }
+    ]
+  },
+  {
+    "id": "amma-and-the-nommo",
+    "title": "Amma and the Nommo",
+    "summary": "Dogon people tell of Amma, who makes the earth as a woman out of clay. The Nommo, twins of water and word, come down to give the world speech, weaving and order.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Bandiagara, Mali",
+    "locations": [
+      {
+        "place": "bandiagara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "griaule-ogotemmeli",
+        "ref": "The first days"
+      }
+    ],
+    "note": "This version was told by the blind hunter Ogotemmêli in 1946. Later scholars could not find parts of it among other Dogon."
+  },
+  {
+    "id": "nyame-and-the-pestle",
+    "title": "The sky moves away",
+    "summary": "Akan people tell that the sky god Nyame once lived close above the earth. An old woman pounding yam kept knocking him with her pestle, so he went up high, where he is now.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Ghana",
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "rattray-ashanti",
+        "ref": "Nyame, the Sky God"
+      }
+    ]
+  },
+  {
+    "id": "mbombo-brings-up-the-sun",
+    "title": "Mbombo brings up the sun",
+    "summary": "The Kuba tell that Mbombo, alone in dark water, feels a pain and vomits the sun, moon and stars. The sun dries the water, and he brings up animals and people.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Kasai, DR Congo",
+    "locations": [
+      {
+        "place": "mushenge",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "torday-bushongo",
+        "ref": "The creation"
+      }
+    ]
+  },
+  {
+    "id": "mawu-and-the-serpent",
+    "title": "Mawu shapes the earth with a serpent",
+    "summary": "Fon people tell of Mawu, the moon, joined with Lisa, the sun. Mawu rides over the new earth in the mouth of the rainbow serpent Aido-Hwedo, who then coils beneath it to hold it up. When he shifts, the earth quakes.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Abomey, Benin",
+    "locations": [
+      {
+        "place": "abomey",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "herskovits-dahomey",
+        "ref": "The creation"
+      }
+    ]
+  },
+  {
+    "id": "kintu-and-nambi",
+    "title": "Kintu and Nambi",
+    "summary": "Ganda people tell of Kintu, the first man, who passes the tests of heaven to marry Nambi. She turns back for millet for her hen, and her brother Death follows them down to earth.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Buganda, Uganda",
+    "locations": [
+      {
+        "place": "kampala",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "roscoe-baganda",
+        "ref": "Kintu"
+      }
+    ]
+  },
+  {
+    "id": "enkai-gives-the-cattle",
+    "title": "Enkai gives cattle to the Maasai",
+    "summary": "Maasai people tell how Enkai lets cattle down from the sky on a strip of hide. Ol Doinyo Lengai, the “Mountain of God”, is one of the holy places where people still pray for rain and children.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 90,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Northern Tanzania",
+    "locations": [
+      {
+        "place": "ol-doinyo-lengai",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "hollis-masai",
+        "ref": "The origin of cattle"
+      }
+    ]
+  },
+  {
+    "id": "ngai-on-mount-kenya",
+    "title": "Ngai gives land beneath Mount Kenya",
+    "summary": "Gikuyu people tell that Ngai, who rests on the mountain, shows Gikuyu the land and gives him Mumbi as his wife. Their nine daughters found the clans. Prayers are said under sacred fig trees, facing the peak.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 100,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Mount Kenya",
+    "locations": [
+      {
+        "place": "kere-nyaga",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "kenyatta-mount-kenya",
+        "ref": "The origin of the Gikuyu"
+      }
+    ]
+  },
+  {
+    "id": "kaphirintiwa",
+    "title": "Footprints of the first people",
+    "summary": "Chewa people tell that Chiuta sends people, animals and rain down together onto a soft rock that keeps their footprints. People discover fire by accident, the animals flee, and God climbs back to the sky on a spider’s thread.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 110,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Dzalanyama, Malawi",
+    "locations": [
+      {
+        "place": "kaphirintiwa",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "schoffeleers-chewa",
+        "ref": "The creation myth"
+      }
+    ]
+  },
+  {
+    "id": "blombos-ochre",
+    "title": "Patterns cut in ochre",
+    "summary": "About 75,000 years ago, people on the southern coast cut crossed lines into red ochre and string shell beads. It is some of the oldest evidence anywhere of people making signs. What the signs meant is unknown.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 120,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Blombos Cave, South Africa",
+    "locations": [
+      {
+        "place": "blombos-cave",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "henshilwood-2002",
+        "ref": "Main findings"
+      }
+    ],
+    "note": "Given without a year because it is far older than the rest of the timeline."
+  },
+  {
+    "id": "apollo-11-stones",
+    "title": "Animals painted on stone",
+    "summary": "About 27,000 years ago, someone paints animals on small slabs of stone. One has hind legs like a person’s, and may show a spirit or a shaman.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 130,
+    "era": "africa-beginnings",
+    "region": "sub-saharan-africa",
+    "place": "Apollo 11 Cave, Namibia",
+    "locations": [
+      {
+        "place": "apollo-11-cave",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "wendt-apollo",
+        "ref": "The painted slabs"
+      }
+    ],
+    "note": "Given without a year because it is far older than the rest of the timeline."
+  },
+  {
+    "id": "tassili-round-heads",
+    "title": "The great painted figures of the Sahara",
+    "summary": "When the Sahara was green, hunters paint floating, round headed figures up to five metres tall, some masked or horned. They are often taken to be spirits or rites.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -7500,
+      "end": -5000
+    },
+    "sequence": 140,
+    "era": "africa-early",
+    "region": "north-africa",
+    "place": "Tassili n’Ajjer, Algeria",
+    "locations": [
+      {
+        "place": "tassili",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "hachid-tassili",
+        "ref": "The Round Heads"
+      }
+    ],
+    "note": "The dates are debated."
+  },
+  {
+    "id": "nabta-playa",
+    "title": "Stones for the sun and the cattle",
+    "summary": "Herders in the southern desert set a small ring of stones that points to midsummer sunrise. They bury cattle under mounds. Some think that the cow gods of Egypt began with people like these.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -5500,
+      "end": -4500
+    },
+    "sequence": 150,
+    "era": "africa-early",
+    "region": "egypt",
+    "place": "Nabta Playa, Egypt",
+    "locations": [
+      {
+        "place": "nabta-playa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "malville-nabta",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "drakensberg-paintings",
+    "title": "San painters of the Drakensberg",
+    "summary": "San people paint tens of thousands of images, above all of the eland. Many show the trance dance, in which healers bleed from the nose, sprout hooves and cross into the spirit world to cure and bring rain.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -1000,
+      "end": 1880
+    },
+    "sequence": 170,
+    "era": "africa-early",
+    "region": "sub-saharan-africa",
+    "place": "Drakensberg, South Africa and Lesotho",
+    "locations": [
+      {
+        "place": "kamberg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "lewis-williams",
+        "ref": "The rock art"
+      },
+      {
+        "work": "unesco-whl",
+        "ref": "Maloti-Drakensberg Park"
+      }
+    ],
+    "note": "The oldest dates are uncertain. That trance explains the art is widely, not wholly, accepted."
+  },
+  {
+    "id": "kerma-deffufa",
+    "title": "The great temple of Kerma",
+    "summary": "The first great kingdom south of Egypt builds a massive mud brick temple with a shrine on its roof. Kings are buried with hundreds of cattle, and with people who were sacrificed.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -1750,
+      "end": -1500
+    },
+    "sequence": 160,
+    "era": "africa-early",
+    "region": "sub-saharan-africa",
+    "place": "Kerma, Sudan",
+    "locations": [
+      {
+        "place": "kerma-town",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "edwards-nubian-past",
+        "ref": "Kerma"
+      }
+    ]
+  },
+  {
+    "id": "nok-terracottas",
+    "title": "The clay figures of Nok",
+    "summary": "Farmers in central Nigeria make large clay people with pierced eyes and fine hair. Most were broken and laid near graves, perhaps in rites for the dead.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -900,
+      "end": -300
+    },
+    "sequence": 180,
+    "era": "africa-kush",
+    "region": "sub-saharan-africa",
+    "place": "Nok, Nigeria",
+    "locations": [
+      {
+        "place": "nok",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "breunig-nok",
+        "ref": "The terracottas"
+      }
+    ]
+  },
+  {
+    "id": "yeha-temple",
+    "title": "The moon god’s temple at Yeha",
+    "summary": "In the kingdom of D’mt a stone temple is built to Almaqah, a god shared with Saba across the Red Sea. Its walls still stand over ten metres high.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -700,
+      "end": -700
+    },
+    "sequence": 210,
+    "era": "africa-kush",
+    "region": "sub-saharan-africa",
+    "place": "Yeha, Ethiopia",
+    "locations": [
+      {
+        "place": "yeha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "phillipson-aksum",
+        "ref": "Before Aksum"
+      }
+    ]
+  },
+  {
+    "id": "meroe",
+    "title": "Meroë",
+    "summary": "Kushite kings and ruling queens, the kandakes, are buried under steep pyramids. They still honour Amun and Isis, but in their own writing and their own way.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -300,
+      "end": 350
+    },
+    "sequence": 220,
+    "era": "africa-kush",
+    "region": "sub-saharan-africa",
+    "place": "Meroë, Sudan",
+    "locations": [
+      {
+        "place": "meroe",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "torok-kush",
+        "ref": "The Meroitic kingdom"
+      }
+    ]
+  },
+  {
+    "id": "apedemak",
+    "title": "A temple for the lion god",
+    "summary": "King Arnekhamani builds a temple to Apedemak, lion headed god of war, unknown in Egypt. Elephants are carved on the walls and may have been kept here.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -235,
+      "end": -218
+    },
+    "sequence": 230,
+    "era": "africa-kush",
+    "region": "sub-saharan-africa",
+    "place": "Musawwarat es-Sufra, Sudan",
+    "locations": [
+      {
+        "place": "musawwarat",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "torok-kush",
+        "ref": "Apedemak"
+      }
+    ]
+  },
+  {
+    "id": "natakamani-and-amanitore",
+    "title": "A king and queen build at Naqa",
+    "summary": "Natakamani and Amanitore are shown side by side, each striking down enemies, on the front of a temple to Apedemak. Behind it the god has three heads and four arms.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1,
+      "end": 20
+    },
+    "sequence": 240,
+    "era": "africa-kush",
+    "region": "sub-saharan-africa",
+    "place": "Naqa, Sudan",
+    "locations": [
+      {
+        "place": "naqa",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "torok-kush",
+        "ref": "Natakamani and Amanitore"
+      }
+    ]
+  },
+  {
+    "id": "aksum-stelae",
+    "title": "The giant stones of Aksum",
+    "summary": "Kings are buried beneath single stones carved like many storeyed houses. The largest, 33 metres long, probably fell as it was being raised. These kings called themselves sons of the war god Mahrem.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 300,
+      "end": 340
+    },
+    "sequence": 13000,
+    "era": "africa-kush",
+    "region": "sub-saharan-africa",
+    "place": "Aksum, Ethiopia",
+    "locations": [
+      {
+        "place": "ethiopia",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "phillipson-aksum",
+        "ref": "The stelae"
+      }
+    ]
+  },
+  {
+    "id": "lydenburg-heads",
+    "title": "The Lydenburg Heads",
+    "summary": "Early farmers in South Africa make seven hollow clay heads and bury them with care in a pit. Two are big enough to wear, perhaps when young people became adults.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 500,
+      "end": 500
+    },
+    "sequence": 15000,
+    "era": "africa-kingdoms",
+    "region": "sub-saharan-africa",
+    "place": "Lydenburg, South Africa",
+    "locations": [
+      {
+        "place": "lydenburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "evers-lydenburg",
+        "ref": "The heads"
+      }
+    ]
+  },
+  {
+    "id": "igbo-ukwu",
+    "title": "A priest king is buried at Igbo-Ukwu",
+    "summary": "A man sits upright in his grave in a beaded headdress, with elephant tusks and more than 100,000 beads. Fine bronzes lie near by. He may have been like the Eze Nri, the later Igbo priest kings who cleansed the land.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 850,
+      "end": 1000
+    },
+    "sequence": 18500,
+    "era": "africa-kingdoms",
+    "region": "sub-saharan-africa",
+    "place": "Igbo-Ukwu, Nigeria",
+    "locations": [
+      {
+        "place": "igbo-ukwu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "shaw-igbo-ukwu",
+        "ref": "The burial chamber"
+      }
+    ]
+  },
+  {
+    "id": "great-zimbabwe",
+    "title": "Great Zimbabwe",
+    "summary": "Ancestors of the Shona build walls up to 11 metres high without mortar. Eight soapstone birds from a hilltop enclosure may stand for royal ancestors, who carry prayers for rain to God.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1100,
+      "end": 1450
+    },
+    "sequence": 21000,
+    "era": "africa-kingdoms",
+    "region": "sub-saharan-africa",
+    "place": "Great Zimbabwe",
+    "locations": [
+      {
+        "place": "great-zimbabwe",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "pikirayi-zimbabwe",
+        "ref": "Great Zimbabwe"
+      },
+      {
+        "work": "huffman-handbook",
+        "ref": "Zimbabwe"
+      }
+    ],
+    "note": "Colonial writers claimed that foreigners had built it. Archaeology showed in 1905 and 1929 that this was false."
+  },
+  {
+    "id": "mapungubwe",
+    "title": "The hill of Mapungubwe",
+    "summary": "A king lives apart on a sacred hill, linked with rainmaking, while his people live below. The royal dead are buried with gold, including a small golden rhinoceros.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1220,
+      "end": 1290
+    },
+    "sequence": 22200,
+    "era": "africa-kingdoms",
+    "region": "sub-saharan-africa",
+    "place": "Mapungubwe, South Africa",
+    "locations": [
+      {
+        "place": "mapungubwe",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "huffman-handbook",
+        "ref": "Mapungubwe"
+      }
+    ]
+  },
+  {
+    "id": "benin-kingdom",
+    "title": "The Kingdom of Benin",
+    "summary": "The Edo people’s king, the Oba, is sacred, lord of the land as Olokun is lord of the sea. Each new Oba sets up an altar to his father with brass heads, bells and carved tusks.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1200,
+      "end": 1897
+    },
+    "sequence": 22000,
+    "era": "africa-kingdoms",
+    "region": "sub-saharan-africa",
+    "place": "Benin City, Nigeria",
+    "locations": [
+      {
+        "place": "benin-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "egharevba-benin",
+        "ref": "The whole work"
+      },
+      {
+        "work": "ben-amos-benin",
+        "ref": "The divine king"
+      }
+    ]
+  },
+  {
+    "id": "cwezi-spirits",
+    "title": "The Cwezi vanish and become spirits",
+    "summary": "In Bunyoro and its neighbours people tell of a short line of wonderful kings who left without dying. They come back by possessing mediums, who heal and bless women with children.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1350,
+      "end": 1500
+    },
+    "sequence": 23500,
+    "era": "africa-kingdoms",
+    "region": "sub-saharan-africa",
+    "place": "Bigo, Uganda",
+    "locations": [
+      {
+        "place": "bigo",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "doyle-bunyoro",
+        "ref": "The Cwezi"
+      }
+    ],
+    "note": "Bigo’s great earthworks are real. The link with the Cwezi is tradition."
+  },
+  {
+    "id": "dogon-masks",
+    "title": "The Dogon in the cliffs",
+    "summary": "The Dogon settle along a great cliff, by their own account to keep their religion free from Islam. Masked dancers lead the souls of the dead out of the village. Every 60 years the Sigi feast renews the first ancestor’s mask.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1400,
+      "end": 1500
+    },
+    "sequence": 24000,
+    "era": "africa-kingdoms",
+    "region": "sub-saharan-africa",
+    "place": "Bandiagara, Mali",
+    "locations": [
+      {
+        "place": "bandiagara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "griaule-ogotemmeli",
+        "ref": "The masks"
+      },
+      {
+        "work": "unesco-whl",
+        "ref": "Cliff of Bandiagara"
+      }
+    ]
+  },
+  {
+    "id": "idia-mask",
+    "title": "Queen mother Idia",
+    "summary": "Oba Esigie credits his mother’s mystic powers for his victories, and wears her face in ivory at festivals. A picture of the mask becomes a symbol of African culture in 1977.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1504,
+      "end": 1550
+    },
+    "sequence": 25040,
+    "era": "africa-atlantic",
+    "region": "sub-saharan-africa",
+    "place": "Benin City, Nigeria",
+    "locations": [
+      {
+        "place": "benin-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "ben-amos-benin",
+        "ref": "The queen mother"
+      }
+    ]
+  },
+  {
+    "id": "oromo-gadaa",
+    "title": "The Oromo gather under the gadaa",
+    "summary": "The Oromo, who pray to one God, Waaqa, begin a great expansion. In the gadaa system, a new generation takes over power every eight years, blessed by priestly leaders called qaalluu.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1522,
+      "end": 1522
+    },
+    "sequence": 25220,
+    "era": "africa-atlantic",
+    "region": "sub-saharan-africa",
+    "place": "Madda Walabu, Ethiopia",
+    "locations": [
+      {
+        "place": "madda-walabu",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "bahrey",
+        "ref": "The whole work"
+      },
+      {
+        "work": "unesco-ich",
+        "ref": "Gada system"
+      }
+    ]
+  },
+  {
+    "id": "atlantic-slave-trade",
+    "title": "The Atlantic slave trade",
+    "summary": "European ships carry about 12.5 million Africans across the ocean, and nearly two million die on the way. Their gods and rites cross with them, and take new forms in Haiti, Cuba, Brazil, Jamaica and the United States.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1526,
+      "end": 1867
+    },
+    "sequence": 25260,
+    "era": "africa-atlantic",
+    "region": "sub-saharan-africa",
+    "place": "West and Central Africa to the Americas",
+    "locations": [
+      {
+        "place": "ouidah",
+        "certainty": "known"
+      },
+      {
+        "place": "elmina",
+        "certainty": "known"
+      },
+      {
+        "place": "salvador",
+        "certainty": "known"
+      },
+      {
+        "place": "barbados",
+        "certainty": "known"
+      }
+    ],
+    "route": true,
+    "traditions": [
+      "africa",
+      "yoruba"
+    ],
+    "sources": [
+      {
+        "work": "slave-voyages",
+        "ref": "Estimates"
+      },
+      {
+        "work": "equiano",
+        "ref": "Chapters 1 and 2"
+      }
+    ],
+    "note": "The places marked are examples among hundreds."
+  },
+  {
+    "id": "golden-stool",
+    "title": "The Golden Stool comes down",
+    "summary": "The priest Okomfo Anokye calls a golden stool out of the sky onto the knees of Osei Tutu. It holds the soul of the Asante people. No one may ever sit on it, and it may not touch the ground.",
+    "kind": "point",
+    "date": {
+      "precision": "traditional",
+      "start": 1701,
+      "end": 1701
+    },
+    "sequence": 27010,
+    "era": "africa-atlantic",
+    "region": "sub-saharan-africa",
+    "place": "Kumasi, Ghana",
+    "locations": [
+      {
+        "place": "kumasi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "rattray-ashanti",
+        "ref": "The Golden Stool"
+      },
+      {
+        "work": "wilks-asante",
+        "ref": "The founding of Asante"
+      }
+    ]
+  },
+  {
+    "id": "kimpa-vita",
+    "title": "Kimpa Vita, prophet of Kongo",
+    "summary": "A young noblewoman trained as a healer says that St Anthony has taken over her body. She teaches that Jesus was a Kongolese, leads thousands back to the ruined capital, and is burned for heresy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1704,
+      "end": 1706
+    },
+    "sequence": 27040,
+    "era": "africa-atlantic",
+    "region": "sub-saharan-africa",
+    "place": "Mbanza Kongo, Angola",
+    "locations": [
+      {
+        "place": "mbanza-kongo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "thornton-kongo",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "ouidah-pythons",
+    "title": "Dahomey takes the city of the python",
+    "summary": "The people of Ouidah honour the python Dangbe, and no one may harm one. It is said that they trusted him to hold the river crossing when King Agaja of Dahomey attacked. Dahomey takes the city, and later its god as well.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1727,
+      "end": 1727
+    },
+    "sequence": 27270,
+    "era": "africa-atlantic",
+    "region": "sub-saharan-africa",
+    "place": "Ouidah, Benin",
+    "locations": [
+      {
+        "place": "ouidah",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "law-dahomey",
+        "ref": "The conquest of Whydah"
+      },
+      {
+        "work": "bosman-guinea",
+        "ref": "The religion of Fida"
+      }
+    ]
+  },
+  {
+    "id": "obeah-outlawed",
+    "title": "Jamaica outlaws obeah",
+    "summary": "Akan captives rise under a man named Tacky, whose spiritual guide gives them a powder to turn away bullets. Jamaica then makes the practice of “obeah” punishable by death. Laws against it are still in force on the island.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1760,
+      "end": 1760
+    },
+    "sequence": 27600,
+    "era": "africa-atlantic",
+    "region": "americas",
+    "place": "Jamaica",
+    "locations": [
+      {
+        "place": "port-maria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "paton-obeah",
+        "ref": "Tacky’s Rebellion"
+      }
+    ]
+  },
+  {
+    "id": "equiano-writes",
+    "title": "Equiano tells of his childhood faith",
+    "summary": "A man who bought his own freedom describes the Creator, the ancestors and the healers of an Igbo village. His book helps to turn Britain against the slave trade.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1789,
+      "end": 1789
+    },
+    "sequence": 27890,
+    "era": "africa-atlantic",
+    "region": "western-europe",
+    "place": "London",
+    "locations": [
+      {
+        "place": "london",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "equiano",
+        "ref": "Chapter 1"
+      }
+    ],
+    "note": "One baptism record says that he was born in Carolina. Historians disagree about where he was born."
+  },
+  {
+    "id": "bois-caiman",
+    "title": "The ceremony at Bois Caïman",
+    "summary": "Enslaved people meet at night in a storm. A priest named Boukman and a priestess offer a pig and swear to be free or die. Days later the plantations burn, and in 1804 Haiti becomes the first Black republic. Vodou joins gods of the Fon, Kongo and others.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1791,
+      "end": 1791
+    },
+    "sequence": 27910,
+    "era": "africa-atlantic",
+    "region": "americas",
+    "place": "Northern Haiti",
+    "locations": [
+      {
+        "place": "bois-caiman",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "geggus-haiti",
+        "ref": "The Bois Caïman ceremony"
+      },
+      {
+        "work": "ramsey-vodou",
+        "ref": "Origins"
+      }
+    ],
+    "note": "Details come from later accounts, some of them hostile."
+  },
+  {
+    "id": "rain-queen",
+    "title": "The Rain Queen of the Lobedu",
+    "summary": "Women now rule the Balobedu, each with the name Modjadji. The queen can bring or hold back rain, so even strong neighbours leave her in peace. She lives apart, near a forest of ancient cycads.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1800,
+      "end": 1800
+    },
+    "sequence": 28000,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Modjadjiskloof, South Africa",
+    "locations": [
+      {
+        "place": "modjadji",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "krige-rain-queen",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "makhanda-attacks-grahamstown",
+    "title": "Makhanda attacks Grahamstown",
+    "summary": "The Xhosa prophet Nxele, or Makhanda, teaches that Mdalidiphu, god of the deep, will defeat Thixo, the god of the whites, and that bullets will turn to water. After defeat he gives himself up, and drowns in an escape from Robben Island in 1820. Grahamstown now bears his name.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1819,
+      "end": 1819
+    },
+    "sequence": 28190,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Makhanda, South Africa",
+    "locations": [
+      {
+        "place": "makhanda",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "peires-dead",
+        "ref": "Nxele and Ntsikana"
+      }
+    ]
+  },
+  {
+    "id": "cattle-killing",
+    "title": "The Xhosa cattle killing",
+    "summary": "A girl named Nongqawuse says that strangers by the river told her that the dead will rise if the people kill their cattle and burn their grain. Around 400,000 cattle die, and then about 40,000 people. The Cape Colony takes much of the land.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1856,
+      "end": 1857
+    },
+    "sequence": 28560,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Gxarha River, South Africa",
+    "locations": [
+      {
+        "place": "gxarha",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "peires-dead",
+        "ref": "The cattle killing"
+      }
+    ],
+    "note": "Lung disease was already killing the herds. What part the colony played is still argued."
+  },
+  {
+    "id": "ngundeng-pyramid",
+    "title": "A prophet builds a mound",
+    "summary": "The Nuer prophet Ngundeng, seized by the sky divinity Deng, preaches peace and has a great mound raised to bury disease and evil. British forces blow up part of it in 1928. His songs are still searched for prophecies.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1890,
+      "end": 1906
+    },
+    "sequence": 28900,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Dengkur, South Sudan",
+    "locations": [
+      {
+        "place": "ngundeng-mound",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "johnson-nuer",
+        "ref": "Ngundeng Bong"
+      }
+    ]
+  },
+  {
+    "id": "first-chimurenga",
+    "title": "Spirit mediums lead a rising",
+    "summary": "Ndebele and Shona fight the settlers of Cecil Rhodes. Mediums of the ancestors, among them Nehanda and Kaguvi, give the call. Nehanda is hanged in 1898. It is said that her last words were: “My bones will rise again.”",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1896,
+      "end": 1897
+    },
+    "sequence": 28960,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Zimbabwe",
+    "locations": [
+      {
+        "place": "matobo",
+        "certainty": "known"
+      },
+      {
+        "place": "mazowe",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "ranger-revolt",
+        "ref": "The whole work"
+      }
+    ],
+    "note": "How much the mediums led the war is debated."
+  },
+  {
+    "id": "benin-bronzes-taken",
+    "title": "Britain sacks Benin",
+    "summary": "After a British party is killed on the way to the city during a sacred festival, troops burn it. They carry off thousands of brasses and ivories from the altars of the kings.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1897,
+      "end": 1897
+    },
+    "sequence": 28970,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Benin City, Nigeria",
+    "locations": [
+      {
+        "place": "benin-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "hicks-brutish",
+        "ref": "The sack of Benin"
+      },
+      {
+        "work": "ben-amos-benin",
+        "ref": "The conquest"
+      }
+    ]
+  },
+  {
+    "id": "yaa-asantewaa",
+    "title": "War for the Golden Stool",
+    "summary": "The British governor demands to sit on the Golden Stool. Yaa Asantewaa, queen mother of Ejisu, leads the Asante to war. They lose, but the stool is hidden and never handed over.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1900,
+      "end": 1900
+    },
+    "sequence": 29000,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Kumasi, Ghana",
+    "locations": [
+      {
+        "place": "kumasi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "wilks-asante",
+        "ref": "The last war"
+      },
+      {
+        "work": "rattray-ashanti",
+        "ref": "The Golden Stool"
+      }
+    ]
+  },
+  {
+    "id": "maji-maji",
+    "title": "The Maji Maji war",
+    "summary": "Kinjikitile Ngwale, possessed by the spirit Hongo, gives out holy water, maji, to protect against German bullets. It unites some twenty peoples. War and the famine that Germany causes kill perhaps 200,000 or more.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1905,
+      "end": 1907
+    },
+    "sequence": 29050,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Southern Tanzania",
+    "locations": [
+      {
+        "place": "ngarambe",
+        "certainty": "approximate"
+      },
+      {
+        "place": "songea",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "iliffe-tanganyika",
+        "ref": "The Maji Maji rebellion"
+      }
+    ]
+  },
+  {
+    "id": "shembe-nazareth-church",
+    "title": "Isaiah Shembe’s Nazareth Baptist Church",
+    "summary": "A Zulu healer and preacher gathers those who have lost their land. His followers keep the Sabbath, dance in Zulu dress, honour the ancestors and climb the holy mountain Nhlangakazi each January.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1910,
+      "end": 1910
+    },
+    "sequence": 29100,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "KwaZulu-Natal, South Africa",
+    "locations": [
+      {
+        "place": "ekuphakameni",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "gunner-shembe",
+        "ref": "The founding of the church"
+      }
+    ]
+  },
+  {
+    "id": "mekatilili",
+    "title": "Mekatilili and the oath of the Giriama",
+    "summary": "A widow dances from village to village to call the Giriama of the Kenyan coast back to the sacred kaya forest, where they swear not to help the British. She is exiled 700 kilometres away and, by tradition, walks home.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1913,
+      "end": 1913
+    },
+    "sequence": 29130,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Kaya Fungo, Kenya",
+    "locations": [
+      {
+        "place": "kaya-fungo",
+        "certainty": "approximate"
+      },
+      {
+        "place": "mombasa",
+        "certainty": "known"
+      },
+      {
+        "place": "kisii",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "brantley-giriama",
+        "ref": "The oaths"
+      }
+    ]
+  },
+  {
+    "id": "bwiti",
+    "title": "Bwiti grows in Gabon",
+    "summary": "Fang people take up a rite of forest peoples in which a root bark, iboga, lets initiates meet their ancestors. They add Christian figures. French officials and missionaries attack it as it spreads.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1910,
+      "end": 1945
+    },
+    "sequence": 29101,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Gabon",
+    "locations": [
+      {
+        "place": "libreville",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "fernandez-bwiti",
+        "ref": "History"
+      }
+    ]
+  },
+  {
+    "id": "kimbangu",
+    "title": "Simon Kimbangu heals at Nkamba",
+    "summary": "Crowds leave work to see a Kongo Baptist who heals in the name of Jesus. He tells them to give up charms, and drums. Belgium locks him up for 30 years, until his death. His church has millions of members today.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1921,
+      "end": 1921
+    },
+    "sequence": 29210,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Nkamba, DR Congo",
+    "locations": [
+      {
+        "place": "nkamba",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "martin-kimbangu",
+        "ref": "The ministry of 1921"
+      }
+    ]
+  },
+  {
+    "id": "vodou-persecuted",
+    "title": "Haiti’s campaign against Vodou",
+    "summary": "The Catholic Church, with help from the state, burns drums and sacred objects, cuts down holy trees and makes people swear to give up the spirits.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1941,
+      "end": 1942
+    },
+    "sequence": 29410,
+    "era": "africa-colonial",
+    "region": "americas",
+    "place": "Haiti",
+    "locations": [
+      {
+        "place": "port-au-prince",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "ramsey-vodou",
+        "ref": "The antisuperstition campaign"
+      }
+    ]
+  },
+  {
+    "id": "ogotemmeli-speaks",
+    "title": "Ogotemmêli speaks for 33 days",
+    "summary": "A Dogon elder explains his people’s view of the universe to the French scholar Marcel Griaule. The book shows Europe that African religion holds a whole philosophy.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1946,
+      "end": 1946
+    },
+    "sequence": 29460,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Bandiagara, Mali",
+    "locations": [
+      {
+        "place": "bandiagara",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "griaule-ogotemmeli",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "mau-mau-oaths",
+    "title": "The oaths of Mau Mau",
+    "summary": "Gikuyu fighters swear by Ngai and the soil to win back their land. Britain, which calls the oaths black magic, holds hundreds of thousands in camps and tries to undo them with cleansing rites.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1952,
+      "end": 1960
+    },
+    "sequence": 29520,
+    "era": "africa-colonial",
+    "region": "sub-saharan-africa",
+    "place": "Central Kenya",
+    "locations": [
+      {
+        "place": "kere-nyaga",
+        "certainty": "known"
+      },
+      {
+        "place": "nairobi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "anderson-mau-mau",
+        "ref": "Oathing"
+      },
+      {
+        "work": "kenyatta-mount-kenya",
+        "ref": "Sacrifice and oaths"
+      }
+    ]
+  },
+  {
+    "id": "nehanda-and-the-second-chimurenga",
+    "title": "Nehanda’s bones rise",
+    "summary": "Guerrillas fighting white rule seek the blessing of spirit mediums, who teach them to respect the forest and its animals. An old medium of Nehanda is carried to Mozambique for safety. In 1980 Zimbabwe names itself after the stone city and puts the bird on its flag.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1972,
+      "end": 1979
+    },
+    "sequence": 29720,
+    "era": "africa-modern",
+    "region": "sub-saharan-africa",
+    "place": "Northern Zimbabwe",
+    "locations": [
+      {
+        "place": "mazowe",
+        "certainty": "approximate"
+      },
+      {
+        "place": "harare",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "ranger-revolt",
+        "ref": "The second war"
+      }
+    ]
+  },
+  {
+    "id": "vodun-day",
+    "title": "Benin makes a holiday for Vodun",
+    "summary": "Vodun had been attacked under the Marxist state of the 1970s. Now it gets a national day, 10 January, when crowds gather on the beach from which slaves were shipped. In 1996 the state recognises it as a religion beside Christianity and Islam.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1993,
+      "end": 1993
+    },
+    "sequence": 29930,
+    "era": "africa-modern",
+    "region": "sub-saharan-africa",
+    "place": "Ouidah, Benin",
+    "locations": [
+      {
+        "place": "ouidah",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "press-africa",
+        "ref": "The Vodun festival of Ouidah"
+      }
+    ]
+  },
+  {
+    "id": "south-africa-constitution",
+    "title": "South Africa protects every belief",
+    "summary": "The new constitution guards freedom of religion and allows marriages under African tradition. In 2007 a law recognises traditional healers, among them sangomas, who are called to their work by the ancestors.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1996,
+      "end": 1996
+    },
+    "sequence": 29960,
+    "era": "africa-modern",
+    "region": "sub-saharan-africa",
+    "place": "Pretoria, South Africa",
+    "locations": [
+      {
+        "place": "pretoria",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "south-africa-laws",
+        "ref": "Constitution, section 15"
+      },
+      {
+        "work": "south-africa-laws",
+        "ref": "Traditional Health Practitioners Act, 2007"
+      }
+    ]
+  },
+  {
+    "id": "vodou-recognised",
+    "title": "Haiti recognises Vodou",
+    "summary": "A decree lets Vodou priests register births, marriages and deaths. Laws against “spells” had stayed on the books until 1987.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2003,
+      "end": 2003
+    },
+    "sequence": 30030,
+    "era": "africa-modern",
+    "region": "americas",
+    "place": "Port-au-Prince, Haiti",
+    "locations": [
+      {
+        "place": "port-au-prince",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "ramsey-vodou",
+        "ref": "Recognition"
+      }
+    ]
+  },
+  {
+    "id": "gule-wamkulu",
+    "title": "The Great Dance of the Chewa",
+    "summary": "UNESCO honours the masked dance of the Nyau society. Dancers become spirits and wild animals at funerals and after harvest. Missions had tried for decades to stop it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2005,
+      "end": 2005
+    },
+    "sequence": 30050,
+    "era": "africa-modern",
+    "region": "sub-saharan-africa",
+    "place": "Malawi, Zambia and Mozambique",
+    "locations": [
+      {
+        "place": "kaphirintiwa",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "unesco-ich",
+        "ref": "Gule Wamkulu"
+      },
+      {
+        "work": "schoffeleers-chewa",
+        "ref": "The Nyau"
+      }
+    ]
+  },
+  {
+    "id": "mapungubwe-reburial",
+    "title": "The dead of Mapungubwe go home",
+    "summary": "Bones that a university had kept for some 70 years are given back to descendants and buried again on the hill with prayers to the ancestors.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2007,
+      "end": 2007
+    },
+    "sequence": 30070,
+    "era": "africa-modern",
+    "region": "sub-saharan-africa",
+    "place": "Mapungubwe, South Africa",
+    "locations": [
+      {
+        "place": "mapungubwe",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "press-africa",
+        "ref": "The reburial at Mapungubwe, November 2007"
+      }
+    ]
+  },
+  {
+    "id": "kaya-forests",
+    "title": "The sacred kaya forests are listed",
+    "summary": "Eleven forests that hide the remains of the villages of the Mijikenda peoples become a World Heritage Site. Elders still pray there, and no tree may be cut.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2008,
+      "end": 2008
+    },
+    "sequence": 30080,
+    "era": "africa-modern",
+    "region": "sub-saharan-africa",
+    "place": "Kenyan coast",
+    "locations": [
+      {
+        "place": "kaya-fungo",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "unesco-whl",
+        "ref": "Sacred Mijikenda Kaya Forests"
+      }
+    ]
+  },
+  {
+    "id": "irreecha",
+    "title": "Disaster at the Oromo thanksgiving",
+    "summary": "At Irreecha the Oromo thank Waaqa for the end of the rains beside a lake. Police fire tear gas at protesters in the crowd, and at least 55 people die in the crush. Weeks later UNESCO lists the gadaa system.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2016,
+      "end": 2016
+    },
+    "sequence": 30160,
+    "era": "africa-modern",
+    "region": "sub-saharan-africa",
+    "place": "Bishoftu, Ethiopia",
+    "locations": [
+      {
+        "place": "bishoftu",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "press-africa",
+        "ref": "Irreecha, October 2016"
+      },
+      {
+        "work": "unesco-ich",
+        "ref": "Gada system"
+      }
+    ]
+  },
+  {
+    "id": "benin-bronzes-return",
+    "title": "The bronzes begin to go home",
+    "summary": "Germany signs over more than 1,000 works taken from Benin’s altars and hands back the first. In 2023 Nigeria names the Oba as their owner. The British Museum still keeps some 900.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2022,
+      "end": 2022
+    },
+    "sequence": 30220,
+    "era": "africa-modern",
+    "region": "western-europe",
+    "place": "Berlin",
+    "locations": [
+      {
+        "place": "berlin",
+        "certainty": "known"
+      },
+      {
+        "place": "benin-city",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "africa"
+    ],
+    "sources": [
+      {
+        "work": "press-africa",
+        "ref": "Germany returns the Benin bronzes, 2022"
+      }
+    ]
+  }
+]

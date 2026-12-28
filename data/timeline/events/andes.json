@@ -210,7 +210,7 @@
     "id": "chinchorro-mummies",
     "title": "The Chinchorro make the first mummies",
     "summary": "Fishing people of the desert coast take apart their dead, rebuild them with sticks and clay, and give them masks and wigs. Even babies are kept in this way. It begins 2,000 years before the mummies of Egypt.",
-    "kind": "point",
+    "kind": "span",
     "date": {
       "precision": "approximate",
       "start": -5050,

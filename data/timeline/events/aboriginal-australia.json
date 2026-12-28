@@ -1,0 +1,1264 @@
+[
+  {
+    "id": "many-dreamings",
+    "title": "Ancestors make the land",
+    "summary": "More than 250 peoples lived in Australia, each with its own law and stories. Many tell of ancestor beings who rose from the ground or sea, travelled and shaped the hills, waters, animals and people. Their power is still in the land. English calls this the Dreaming, and each people has its own word.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 10,
+    "era": "aboriginal-australia-beginnings",
+    "region": "oceania",
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "berndt-speaking-land",
+        "ref": "Introduction"
+      },
+      {
+        "work": "spencer-gillen",
+        "ref": "The ancestors"
+      }
+    ],
+    "note": "This is not a time long past but one that goes on. Only stories shared openly in print are used here, for some are secret. Aboriginal and Torres Strait Islander readers should know that these pages name people who have died."
+  },
+  {
+    "id": "rainbow-serpent",
+    "title": "The Rainbow Serpent",
+    "summary": "In Arnhem Land and many other places a great snake lives in deep water. It makes rivers and brings the rains, and it may swallow or drown those who break the law. It has many names, such as Ngalyod among the Kunwinjku.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 20,
+    "era": "aboriginal-australia-beginnings",
+    "region": "oceania",
+    "place": "Arnhem Land, Northern Territory",
+    "locations": [
+      {
+        "place": "arnhem-land",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "berndt-speaking-land",
+        "ref": "The Rainbow Snake"
+      },
+      {
+        "work": "tacon-1996",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "seven-sisters",
+    "title": "The Seven Sisters run across the land",
+    "summary": "Martu, Ngaanyatjarra and Anangu people tell of sisters chased by a man who can change his shape. Their flight makes rock holes and hills, until they rise into the sky as the Pleiades. The track runs for thousands of kilometres.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 30,
+    "era": "aboriginal-australia-beginnings",
+    "region": "oceania",
+    "place": "APY Lands and Western Desert",
+    "locations": [
+      {
+        "place": "apy-lands",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "songlines-exhibition",
+        "ref": "The Seven Sisters"
+      }
+    ]
+  },
+  {
+    "id": "baiame-and-the-fish-traps",
+    "title": "Baiame and the fish traps",
+    "summary": "Ngemba and neighbouring peoples tell how Baiame, the sky father, throws his net over the dry river and his two sons build stone traps in its shape. The traps, half a kilometre long, may be among the oldest human structures on earth.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 40,
+    "era": "aboriginal-australia-beginnings",
+    "region": "oceania",
+    "place": "Brewarrina, New South Wales",
+    "locations": [
+      {
+        "place": "brewarrina",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "parker-euahlayi",
+        "ref": "Byamee"
+      },
+      {
+        "work": "howitt-tribes",
+        "ref": "Baiame"
+      }
+    ],
+    "note": "Their age has not been measured."
+  },
+  {
+    "id": "bunjil",
+    "title": "Bunjil the eaglehawk",
+    "summary": "Kulin peoples tell of Bunjil, the wedge tailed eagle, who made the land and gave people their law. When his work was done he had Crow open a bag of wind, and was blown up to the sky.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 50,
+    "era": "aboriginal-australia-beginnings",
+    "region": "oceania",
+    "place": "Gariwerd (Grampians), Victoria",
+    "locations": [
+      {
+        "place": "gariwerd",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "howitt-tribes",
+        "ref": "Bunjil"
+      }
+    ]
+  },
+  {
+    "id": "waugal",
+    "title": "The Waugal makes the Swan River",
+    "summary": "Noongar people tell of a great snake that carved out the rivers and waterholes of the southwest, and still guards fresh water.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 60,
+    "era": "aboriginal-australia-beginnings",
+    "region": "oceania",
+    "place": "Perth, Western Australia",
+    "locations": [
+      {
+        "place": "swan-river",
+        "certainty": "traditional"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "noongar-culture",
+        "ref": "The Waugal"
+      }
+    ]
+  },
+  {
+    "id": "tagai",
+    "title": "Tagai in the stars",
+    "summary": "Torres Strait Islanders tell of Tagai, a fisherman who throws his crew into the sky for stealing his water. He stands in the southern stars in his canoe. His hand, the Southern Cross, tells when to plant and when to sail.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 70,
+    "era": "aboriginal-australia-beginnings",
+    "region": "oceania",
+    "place": "Torres Strait",
+    "locations": [
+      {
+        "place": "mer",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "haddon-reports",
+        "ref": "Volume 5"
+      }
+    ]
+  },
+  {
+    "id": "people-reach-australia",
+    "title": "The first people cross the sea",
+    "summary": "At least 50,000 and perhaps 65,000 years ago, people arrive by raft or canoe. The oldest site known has ground red ochre, stone axes and hearths. Many Aboriginal people say simply that they have always been here.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 80,
+    "era": "aboriginal-australia-deep-past",
+    "region": "oceania",
+    "place": "Madjedbebe, Northern Territory",
+    "locations": [
+      {
+        "place": "madjedbebe",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "clarkson-2017",
+        "ref": "Main findings"
+      }
+    ],
+    "note": "The older date is disputed. Entries in this era have no year, because they are far older than the rest of the timeline."
+  },
+  {
+    "id": "mount-eccles-erupts",
+    "title": "A volcano that people may have seen",
+    "summary": "Gunditjmara people tell of four giants who came to land. One crouched down and became the mountain Budj Bim, and the lava is his teeth. The volcano grew about 37,000 years ago, when people already lived near by.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 90,
+    "era": "aboriginal-australia-deep-past",
+    "region": "oceania",
+    "place": "Budj Bim, Victoria",
+    "locations": [
+      {
+        "place": "budj-bim",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "matchan-2020",
+        "ref": "Main findings"
+      }
+    ],
+    "note": "That the story is a memory of the eruption is possible but cannot be proved."
+  },
+  {
+    "id": "lake-mungo",
+    "title": "The burials at Lake Mungo",
+    "summary": "About 42,000 years ago a woman is cremated beside a lake, and a man is laid out and sprinkled with red ochre carried from far away. They are among the oldest known funerals on earth.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 100,
+    "era": "aboriginal-australia-deep-past",
+    "region": "oceania",
+    "place": "Lake Mungo, New South Wales",
+    "locations": [
+      {
+        "place": "lake-mungo",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "bowler-2003",
+        "ref": "Main findings"
+      }
+    ],
+    "note": "Taken by scientists after 1968, she was given back in 1992 and he in 2017. They were buried again in 2022."
+  },
+  {
+    "id": "kimberley-kangaroo",
+    "title": "A kangaroo in red ochre",
+    "summary": "About 17,300 years ago someone paints a kangaroo two metres long on the roof of a shelter in Balanggarra country. It is the oldest painting in Australia with a firm date. Tall dancing figures in headdresses follow some 5,000 years later.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 110,
+    "era": "aboriginal-australia-deep-past",
+    "region": "oceania",
+    "place": "Drysdale River, Western Australia",
+    "locations": [
+      {
+        "place": "drysdale",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "finch-2021",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "cloggs-cave",
+    "title": "A rite kept for 12,000 years",
+    "summary": "GunaiKurnai elders and scientists find two small fireplaces, 11,000 and 12,000 years old. Each held one trimmed stick smeared with fat. In the 1880s GunaiKurnai healers were seen to use just such sticks in the same way.",
+    "kind": "point",
+    "date": {
+      "precision": "undated"
+    },
+    "sequence": 120,
+    "era": "aboriginal-australia-deep-past",
+    "region": "oceania",
+    "place": "Cloggs Cave, Victoria",
+    "locations": [
+      {
+        "place": "cloggs-cave",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "david-2024",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "rising-seas-remembered",
+    "title": "The sea takes the land",
+    "summary": "As the ice age ends, the sea covers a quarter of the continent. In 21 places around the coast, peoples such as the Boonwurrung, Narungga and Ngarrindjeri tell of a time when bays were hunting grounds and islands could be reached on foot.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -7000,
+      "end": -5000
+    },
+    "sequence": 140,
+    "era": "aboriginal-australia-ancient",
+    "region": "oceania",
+    "place": "Coasts of Australia",
+    "locations": [
+      {
+        "place": "port-phillip",
+        "certainty": "known"
+      },
+      {
+        "place": "swan-river",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "nunn-reid",
+        "ref": "The stories"
+      }
+    ],
+    "note": "Whether stories can last 7,000 years is debated."
+  },
+  {
+    "id": "crater-lakes-story",
+    "title": "The lakes that boiled up",
+    "summary": "Ngadjon and Yidiny people tell that two young men broke the law, and the ground roared, split and sank into lakes. They say that the rainforest was open bush then. Pollen shows that this was so.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -7000,
+      "end": -7000
+    },
+    "sequence": 130,
+    "era": "aboriginal-australia-ancient",
+    "region": "oceania",
+    "place": "Lake Eacham, Queensland",
+    "locations": [
+      {
+        "place": "lake-eacham",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "flood-dreamtime",
+        "ref": "Stories of volcanoes"
+      }
+    ],
+    "note": "The date is that of the eruptions, roughly 9,000 years ago."
+  },
+  {
+    "id": "rainbow-serpent-painted",
+    "title": "The first painted Rainbow Serpents",
+    "summary": "As the sea rises, snakes with animal heads and trailing tails appear on the rocks of Arnhem Land. The belief may be one of the oldest still held anywhere.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -6000,
+      "end": -4000
+    },
+    "sequence": 150,
+    "era": "aboriginal-australia-ancient",
+    "region": "oceania",
+    "place": "Arnhem Land, Northern Territory",
+    "locations": [
+      {
+        "place": "arnhem-land",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "tacon-1996",
+        "ref": "Main findings"
+      }
+    ]
+  },
+  {
+    "id": "budj-bim-eel-traps",
+    "title": "The eel channels of Budj Bim",
+    "summary": "The Gunditjmara cut channels through the old lava to trap and store eels, and build round stone houses. In 2019 it becomes the first Australian World Heritage Site listed for Aboriginal culture alone.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -4700,
+      "end": -4500
+    },
+    "sequence": 160,
+    "era": "aboriginal-australia-ancient",
+    "region": "oceania",
+    "place": "Budj Bim, Victoria",
+    "locations": [
+      {
+        "place": "budj-bim",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "unesco-whl",
+        "ref": "Budj Bim Cultural Landscape"
+      }
+    ]
+  },
+  {
+    "id": "wandjina",
+    "title": "The Wandjina of the Kimberley",
+    "summary": "Worrorra, Ngarinyin and Wunambal people keep paintings of cloud and rain spirits with great eyes, haloes and no mouth. They say that the Wandjina painted themselves. People renew the paint so that the rains will come.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": -2000,
+      "end": -1000
+    },
+    "sequence": 180,
+    "era": "aboriginal-australia-ancient",
+    "region": "oceania",
+    "place": "Kimberley, Western Australia",
+    "locations": [
+      {
+        "place": "wandjina-country",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "berndt-speaking-land",
+        "ref": "The Wandjina"
+      },
+      {
+        "work": "flood-dreamtime",
+        "ref": "Kimberley art"
+      }
+    ]
+  },
+  {
+    "id": "xray-paintings",
+    "title": "Paintings that see inside",
+    "summary": "Painters in western Arnhem Land show fish and kangaroos with their bones and organs. At Ubirr they paint the Rainbow Serpent, and thin Mimi spirits, who are said to have taught people to paint.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": -2000,
+      "end": 1900
+    },
+    "sequence": 170,
+    "era": "aboriginal-australia-ancient",
+    "region": "oceania",
+    "place": "Ubirr, Northern Territory",
+    "locations": [
+      {
+        "place": "ubirr",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "flood-dreamtime",
+        "ref": "Arnhem Land art"
+      }
+    ]
+  },
+  {
+    "id": "bora-rings",
+    "title": "Rings for making men",
+    "summary": "In the southeast, two rings of earth joined by a path mark a bora ground. Boys are taken from their mothers in one and led to the other to learn the law. Hundreds were known, and most have been ploughed under.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1000,
+      "end": 1850
+    },
+    "sequence": 20000,
+    "era": "aboriginal-australia-ancient",
+    "region": "oceania",
+    "place": "Southeast Queensland and New South Wales",
+    "locations": [
+      {
+        "place": "nudgee",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "howitt-tribes",
+        "ref": "Initiation ceremonies"
+      }
+    ],
+    "note": "Few have been dated. What is taught there is not for outsiders."
+  },
+  {
+    "id": "macassans",
+    "title": "Visitors from Makassar",
+    "summary": "Each year Muslim fishermen from Sulawesi come with the wet season wind to gather sea cucumbers. The Yolngu take in words, dugout canoes and songs. Some scholars hear “Allah” in Walitha’walitha, a figure of Yolngu funeral songs.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1720,
+      "end": 1907
+    },
+    "sequence": 27200,
+    "era": "aboriginal-australia-contact",
+    "region": "oceania",
+    "place": "Arnhem Land, Northern Territory",
+    "locations": [
+      {
+        "place": "melville-bay",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "macknight-macassan",
+        "ref": "The whole work"
+      },
+      {
+        "work": "swain-strangers",
+        "ref": "The Macassans"
+      }
+    ]
+  },
+  {
+    "id": "invasion-of-sydney-cove",
+    "title": "The British land at Sydney Cove",
+    "summary": "Britain founds a prison colony on Gadigal land and claims the country as if no one owned it. Within 16 months smallpox kills perhaps half of the people around the harbour. The British report that they can see no religion.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1788,
+      "end": 1788
+    },
+    "sequence": 27880,
+    "era": "aboriginal-australia-contact",
+    "region": "oceania",
+    "place": "Sydney, New South Wales",
+    "locations": [
+      {
+        "place": "sydney",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "collins-account",
+        "ref": "The first year"
+      }
+    ]
+  },
+  {
+    "id": "last-sydney-initiation",
+    "title": "An initiation at Farm Cove",
+    "summary": "David Collins watches as boys of the harbour peoples have a front tooth struck out, after men have danced as dogs and kangaroos. It is one of the last such ceremonies held in Sydney.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1795,
+      "end": 1795
+    },
+    "sequence": 27950,
+    "era": "aboriginal-australia-contact",
+    "region": "oceania",
+    "place": "Sydney, New South Wales",
+    "locations": [
+      {
+        "place": "sydney",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "collins-account",
+        "ref": "Appendix 6"
+      }
+    ]
+  },
+  {
+    "id": "biraban-and-threlkeld",
+    "title": "Biraban teaches a missionary",
+    "summary": "The Awabakal leader Biraban and Lancelot Threlkeld put the Gospel of Luke into Awabakal. Biraban also tells of Koin, a being who gives songs in dreams. The mission closes without a convert.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1825,
+      "end": 1841
+    },
+    "sequence": 28250,
+    "era": "aboriginal-australia-missions",
+    "region": "oceania",
+    "place": "Lake Macquarie, New South Wales",
+    "locations": [
+      {
+        "place": "newcastle-nsw",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "threlkeld",
+        "ref": "The language of the Awabakal"
+      }
+    ]
+  },
+  {
+    "id": "wybalenna",
+    "title": "Exile on Flinders Island",
+    "summary": "After a war that kills most Tasmanian Aboriginal people, about 200 are taken to an island on the promise that they may go home. They are taught the catechism, and most die. Their descendants, the Palawa, live on.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1833,
+      "end": 1847
+    },
+    "sequence": 28330,
+    "era": "aboriginal-australia-missions",
+    "region": "oceania",
+    "place": "Flinders Island, Tasmania",
+    "locations": [
+      {
+        "place": "wybalenna",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "ryan-tasmania",
+        "ref": "Wybalenna"
+      }
+    ]
+  },
+  {
+    "id": "coranderrk",
+    "title": "Coranderrk",
+    "summary": "Kulin people led by Simon Wonga and William Barak walk over the mountains to claim a piece of their own land. They farm it well, fight for it in letters and marches, and lose it in the end.",
+    "kind": "span",
+    "date": {
+      "precision": "exact",
+      "start": 1863,
+      "end": 1924
+    },
+    "sequence": 28630,
+    "era": "aboriginal-australia-missions",
+    "region": "oceania",
+    "place": "Coranderrk, Victoria",
+    "locations": [
+      {
+        "place": "coranderrk-station",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "barwick-coranderrk",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "coming-of-the-light",
+    "title": "The Coming of the Light",
+    "summary": "On 1 July the London Missionary Society lands at Erub, where the elder Dabad welcomes it. Islanders still keep the day with hymns, dance and feasts. Many hold to both the Church and older ways.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1871,
+      "end": 1871
+    },
+    "sequence": 28710,
+    "era": "aboriginal-australia-missions",
+    "region": "oceania",
+    "place": "Erub, Torres Strait",
+    "locations": [
+      {
+        "place": "erub",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "haddon-reports",
+        "ref": "Volume 6"
+      }
+    ]
+  },
+  {
+    "id": "hermannsburg-mission",
+    "title": "Lutherans among the Arrernte",
+    "summary": "German missionaries settle at a sacred site of the Western Arrernte. They shelter people from killers but forbid ceremonies. Sacred stones are later taken away to museums, and many have still to come home.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1877,
+      "end": 1877
+    },
+    "sequence": 28770,
+    "era": "aboriginal-australia-missions",
+    "region": "oceania",
+    "place": "Ntaria, Northern Territory",
+    "locations": [
+      {
+        "place": "hermannsburg",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "swain-strangers",
+        "ref": "Central Australia"
+      }
+    ]
+  },
+  {
+    "id": "mulunga-ceremony",
+    "title": "A dance crosses the continent",
+    "summary": "A new ceremony, the Mulunga, passes from people to people for some 1,500 kilometres, from Queensland to the Great Australian Bight. Some see in it a promise to be rid of the whites.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1893,
+      "end": 1918
+    },
+    "sequence": 28930,
+    "era": "aboriginal-australia-missions",
+    "region": "oceania",
+    "place": "Western Queensland to the southern coast",
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "swain-strangers",
+        "ref": "The Mulunga"
+      }
+    ],
+    "note": "What it meant to the dancers is uncertain."
+  },
+  {
+    "id": "arrernte-and-the-dreamtime",
+    "title": "“Dreamtime” enters English",
+    "summary": "Baldwin Spencer and Francis Gillen watch Arrernte ceremonies for months. They turn the word altyerre, which means both the eternal and dreams, into “dream times”. The name spreads to all Aboriginal belief, and many find it misleading.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1896,
+      "end": 1899
+    },
+    "sequence": 28960,
+    "era": "aboriginal-australia-missions",
+    "region": "oceania",
+    "place": "Alice Springs, Northern Territory",
+    "locations": [
+      {
+        "place": "alice-springs",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "spencer-gillen",
+        "ref": "The Engwura ceremony"
+      }
+    ]
+  },
+  {
+    "id": "unaipon-tells-the-legends",
+    "title": "David Unaipon writes down the stories",
+    "summary": "A Ngarrindjeri preacher and inventor becomes the first Aboriginal author in print. A publisher sells his collected legends to a white doctor, who puts his own name to them in 1930. Unaipon’s face is now on the 50 dollar note.",
+    "kind": "point",
+    "date": {
+      "precision": "approximate",
+      "start": 1924,
+      "end": 1929
+    },
+    "sequence": 29240,
+    "era": "aboriginal-australia-missions",
+    "region": "oceania",
+    "place": "Raukkan and Adelaide, South Australia",
+    "locations": [
+      {
+        "place": "raukkan",
+        "certainty": "known"
+      },
+      {
+        "place": "adelaide",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "unaipon",
+        "ref": "The whole work"
+      }
+    ]
+  },
+  {
+    "id": "stolen-generations",
+    "title": "The Stolen Generations",
+    "summary": "Governments and missions take between one in ten and one in three Aboriginal children from their families. Cut off from language and Country, many never learn their people’s law. Parliament apologises in 2008.",
+    "kind": "span",
+    "date": {
+      "precision": "approximate",
+      "start": 1910,
+      "end": 1970
+    },
+    "sequence": 29100,
+    "era": "aboriginal-australia-missions",
+    "region": "oceania",
+    "place": "Australia",
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "bringing-them-home",
+        "ref": "The whole report"
+      }
+    ]
+  },
+  {
+    "id": "elcho-island-memorial",
+    "title": "Sacred objects are shown to all",
+    "summary": "Yolngu leaders set up their hidden sacred emblems beside the church, one of them topped with a cross. They want the two laws to stand together, and the whites to see the worth of theirs.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1957,
+      "end": 1957
+    },
+    "sequence": 29570,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Galiwin’ku, Northern Territory",
+    "locations": [
+      {
+        "place": "galiwinku",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "berndt-adjustment",
+        "ref": "The memorial"
+      }
+    ]
+  },
+  {
+    "id": "yirrkala-bark-petitions",
+    "title": "The Yirrkala bark petitions",
+    "summary": "A mine is planned on Yolngu land without a word to its owners. They send Parliament typed petitions framed by the clan designs that prove their title. In 1971 a judge agrees that they have a system of law, but not that it gives them the land.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1963,
+      "end": 1963
+    },
+    "sequence": 29630,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Yirrkala, Northern Territory",
+    "locations": [
+      {
+        "place": "melville-bay",
+        "certainty": "known"
+      },
+      {
+        "place": "canberra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "australia-laws",
+        "ref": "Yirrkala petitions, August 1963"
+      }
+    ]
+  },
+  {
+    "id": "wave-hill-walk-off",
+    "title": "The Gurindji walk off Wave Hill",
+    "summary": "Vincent Lingiari leads stockmen and their families off a cattle station to sit down near their sacred places. In 1975 the prime minister pours soil into his hand. A year later comes the first law to grant land by proof of sacred ties.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1966,
+      "end": 1966
+    },
+    "sequence": 29660,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Kalkaringi, Northern Territory",
+    "locations": [
+      {
+        "place": "kalkaringi",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "press-australia",
+        "ref": "The Wave Hill walk-off"
+      }
+    ]
+  },
+  {
+    "id": "papunya-mural",
+    "title": "The Honey Ant mural at Papunya",
+    "summary": "Men of several desert peoples paint the Honey Ant story on the school wall. They go on to boards and canvas, and learn to hide secret signs under dots. A world famous art movement begins.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1971,
+      "end": 1971
+    },
+    "sequence": 29710,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Papunya, Northern Territory",
+    "locations": [
+      {
+        "place": "papunya",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "bardon-papunya",
+        "ref": "The Honey Ant mural"
+      }
+    ]
+  },
+  {
+    "id": "uluru-handed-back",
+    "title": "Uluru is handed back",
+    "summary": "The Anangu receive title to the great rock, where the Mala, the hare wallaby people, and the snake woman Kuniya left their marks. They lease it back as a national park.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1985,
+      "end": 1985
+    },
+    "sequence": 29850,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Uluru, Northern Territory",
+    "locations": [
+      {
+        "place": "uluru",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "australia-laws",
+        "ref": "Transfer of title to Uluru, 26 October 1985"
+      }
+    ]
+  },
+  {
+    "id": "pope-at-alice-springs",
+    "title": "A pope speaks of the Dreaming",
+    "summary": "John Paul II tells a large Aboriginal crowd that the Spirit of God has always been with them in their Dreaming, and that the Church will not be fully itself until they have made their gift to it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1986,
+      "end": 1986
+    },
+    "sequence": 29860,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Alice Springs, Northern Territory",
+    "locations": [
+      {
+        "place": "alice-springs",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "john-paul-alice",
+        "ref": "The whole address"
+      }
+    ]
+  },
+  {
+    "id": "mabo-decision",
+    "title": "The Mabo decision",
+    "summary": "Eddie Koiki Mabo and other Meriam people prove that their gardens passed down under Malo’s Law, given by an octopus god: “Keep your hands to yourself.” The High Court throws out the idea that Australia belonged to no one.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1992,
+      "end": 1992
+    },
+    "sequence": 29920,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Mer, Torres Strait, and Canberra",
+    "locations": [
+      {
+        "place": "mer",
+        "certainty": "known"
+      },
+      {
+        "place": "canberra",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "australia-courts",
+        "ref": "Mabo v Queensland (No 2), 3 June 1992"
+      }
+    ]
+  },
+  {
+    "id": "hindmarsh-island",
+    "title": "The Hindmarsh Island bridge",
+    "summary": "Ngarrindjeri women say that a bridge would harm a place of secret women’s knowledge. A state inquiry calls this a fabrication. In 2001 a federal judge is not convinced that it was. The bridge stands.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 1994,
+      "end": 2001
+    },
+    "sequence": 29940,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Hindmarsh Island, South Australia",
+    "locations": [
+      {
+        "place": "raukkan",
+        "certainty": "approximate"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "australia-courts",
+        "ref": "Chapman v Luminis (2001)"
+      }
+    ]
+  },
+  {
+    "id": "uluru-climb-closed",
+    "title": "The climb at Uluru is closed",
+    "summary": "The Anangu had asked visitors for decades not to climb the path of the ancestral Mala men. The last climbers come down 34 years to the day after the handback.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2019,
+      "end": 2019
+    },
+    "sequence": 30190,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Uluru, Northern Territory",
+    "locations": [
+      {
+        "place": "uluru",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "press-australia",
+        "ref": "Uluru, 26 October 2019"
+      }
+    ]
+  },
+  {
+    "id": "juukan-gorge",
+    "title": "A mine destroys Juukan Gorge",
+    "summary": "Rio Tinto blasts a shelter that people had used for 46,000 years, to reach iron ore. A plait of hair 4,000 years old had linked it to the Puutu Kunti Kurrama and Pinikura people of today. The law had allowed it.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2020,
+      "end": 2020
+    },
+    "sequence": 30200,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Juukan Gorge, Western Australia",
+    "locations": [
+      {
+        "place": "juukan",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "juukan-inquiry",
+        "ref": "Findings"
+      }
+    ]
+  },
+  {
+    "id": "murujuga-listed",
+    "title": "The rock carvings of Murujuga",
+    "summary": "About a million carvings, some perhaps 50,000 years old, become a World Heritage Site at the request of their Ngarda-Ngarli keepers. Gas plants stand near by, and their effect on the rock is argued over.",
+    "kind": "point",
+    "date": {
+      "precision": "exact",
+      "start": 2025,
+      "end": 2025
+    },
+    "sequence": 30250,
+    "era": "aboriginal-australia-land",
+    "region": "oceania",
+    "place": "Murujuga, Western Australia",
+    "locations": [
+      {
+        "place": "murujuga",
+        "certainty": "known"
+      }
+    ],
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "sources": [
+      {
+        "work": "unesco-whl",
+        "ref": "Murujuga Cultural Landscape"
+      }
+    ]
+  }
+]

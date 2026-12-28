@@ -75,6 +75,16 @@
     "beginning": "izanagi-and-izanami"
   },
   {
+    "id": "aboriginal-australia",
+    "name": "Aboriginal Australia: peoples and beliefs",
+    "beginning": "many-dreamings"
+  },
+  {
+    "id": "pacific",
+    "name": "Pacific islands: peoples and beliefs",
+    "beginning": "many-beginnings-of-the-pacific"
+  },
+  {
     "id": "north-america",
     "name": "North America: peoples and beliefs",
     "beginning": "many-beginnings-of-turtle-island"
@@ -93,5 +103,15 @@
     "id": "andes",
     "name": "Andean religion and the Inca",
     "beginning": "viracocha-makes-the-world"
+  },
+  {
+    "id": "yoruba",
+    "name": "Yoruba religion and its branches",
+    "beginning": "yoruba-earth-at-ife"
+  },
+  {
+    "id": "africa",
+    "name": "Africa: peoples and beliefs",
+    "beginning": "many-beginnings-of-africa"
   }
 ]

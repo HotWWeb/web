@@ -3006,7 +3006,8 @@
     "group": "egypt-kings",
     "sequence": 9080,
     "traditions": [
-      "egypt"
+      "egypt",
+      "africa"
     ],
     "summary": "King of Kush who conquered Egypt in the name of Amun."
   },
@@ -3472,6 +3473,126 @@
     "summary": "A pagan nobleman of Gaul whose poem describes one of the last pagan views of Rome."
   },
   {
+    "id": "biraban",
+    "name": "Biraban",
+    "group": "aboriginal-australia-knowledge-holders",
+    "sequence": 10,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "summary": "The Awabakal leader who taught Lancelot Threlkeld his language."
+  },
+  {
+    "id": "truganini",
+    "name": "Truganini",
+    "group": "aboriginal-australia-knowledge-holders",
+    "sequence": 20,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "summary": "A Nuenonne woman of Bruny Island who lived through the war in Tasmania and the exile that followed."
+  },
+  {
+    "id": "william-barak",
+    "name": "William Barak",
+    "group": "aboriginal-australia-knowledge-holders",
+    "sequence": 30,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "summary": "The Wurundjeri leader of Coranderrk, who painted the ceremonies he had seen as a boy."
+  },
+  {
+    "id": "david-unaipon",
+    "name": "David Unaipon",
+    "group": "aboriginal-australia-knowledge-holders",
+    "sequence": 40,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "summary": "Ngarrindjeri writer, preacher and inventor."
+  },
+  {
+    "id": "eddie-mabo",
+    "name": "Eddie Koiki Mabo",
+    "group": "aboriginal-australia-knowledge-holders",
+    "sequence": 50,
+    "traditions": [
+      "aboriginal-australia"
+    ],
+    "summary": "The Meriam man whose case won recognition of native title."
+  },
+  {
+    "id": "kupe",
+    "name": "Kupe",
+    "group": "pacific-navigators",
+    "sequence": 10,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "The voyager who, in many Māori traditions, found Aotearoa."
+  },
+  {
+    "id": "hotu-matua",
+    "name": "Hotu Matuʻa",
+    "group": "pacific-navigators",
+    "sequence": 20,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "The first king of Rapa Nui in legend."
+  },
+  {
+    "id": "paao",
+    "name": "Paʻao",
+    "group": "pacific-navigators",
+    "sequence": 30,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "The priest said to have brought new gods and laws to Hawaiʻi."
+  },
+  {
+    "id": "tupaia",
+    "name": "Tupaia",
+    "group": "pacific-navigators",
+    "sequence": 40,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "Priest and navigator of Raiatea who sailed with Captain Cook."
+  },
+  {
+    "id": "mau-piailug",
+    "name": "Mau Piailug",
+    "group": "pacific-navigators",
+    "sequence": 50,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "The Micronesian master who taught Hawaiians to sail by the stars again."
+  },
+  {
+    "id": "john-williams",
+    "name": "John Williams",
+    "group": "pacific-prophets",
+    "sequence": 60,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "The missionary who sailed the South Seas with island teachers."
+  },
+  {
+    "id": "te-kooti",
+    "name": "Te Kooti Arikirangi",
+    "group": "pacific-prophets",
+    "sequence": 70,
+    "traditions": [
+      "pacific"
+    ],
+    "summary": "Founder of the Ringatū faith, and a feared war leader."
+  },
+  {
     "id": "peacemaker",
     "name": "The Peacemaker",
     "group": "north-america-prophets",
@@ -3871,5 +3992,155 @@
       "andes"
     ],
     "summary": "The priest of Huarochirí who began the campaigns against idols."
+  },
+  {
+    "id": "oranmiyan-of-ife",
+    "name": "Oranmiyan",
+    "group": "yoruba-ancestors",
+    "sequence": 10,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "The warrior prince to whom Benin and Oyo trace their kings."
+  },
+  {
+    "id": "shango-of-oyo",
+    "name": "Shango",
+    "group": "yoruba-ancestors",
+    "sequence": 20,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "The king of Oyo who is worshipped as the god of thunder."
+  },
+  {
+    "id": "samuel-ajayi-crowther",
+    "name": "Samuel Ajayi Crowther",
+    "group": "yoruba-keepers",
+    "sequence": 30,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "Sold as a boy, he became the first African Anglican bishop and gave Yoruba its Bible."
+  },
+  {
+    "id": "iya-nasso",
+    "name": "Iyá Nassô",
+    "group": "yoruba-keepers",
+    "sequence": 40,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "The African priestess remembered as founder of the Casa Branca in Bahia."
+  },
+  {
+    "id": "adechina",
+    "name": "Adechina (Remigio Herrera)",
+    "group": "yoruba-keepers",
+    "sequence": 50,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "One of the first Ifá priests in Cuba."
+  },
+  {
+    "id": "mae-aninha",
+    "name": "Mãe Aninha",
+    "group": "yoruba-keepers",
+    "sequence": 60,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "Eugênia Anna dos Santos, founder of Ilê Axé Opô Afonjá."
+  },
+  {
+    "id": "oba-adefunmi",
+    "name": "Oba Adefunmi (Walter King)",
+    "group": "yoruba-keepers",
+    "sequence": 70,
+    "traditions": [
+      "yoruba"
+    ],
+    "summary": "Founder of Oyotunji, the Yoruba village in South Carolina."
+  },
+  {
+    "id": "osei-tutu-and-anokye",
+    "name": "Osei Tutu and Okomfo Anokye",
+    "group": "africa-founders",
+    "sequence": 10,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The king and the priest who founded the Asante nation."
+  },
+  {
+    "id": "kimpa-vita-of-kongo",
+    "name": "Kimpa Vita",
+    "group": "africa-prophets",
+    "sequence": 20,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The young prophet of Kongo who spoke as St Anthony."
+  },
+  {
+    "id": "olaudah-equiano",
+    "name": "Olaudah Equiano",
+    "group": "africa-prophets",
+    "sequence": 30,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The writer whose life story recalls Igbo religion and slavery."
+  },
+  {
+    "id": "makhanda-nxele",
+    "name": "Makhanda (Nxele)",
+    "group": "africa-prophets",
+    "sequence": 40,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The Xhosa prophet and war leader."
+  },
+  {
+    "id": "nehanda",
+    "name": "Nehanda (Charwe)",
+    "group": "africa-prophets",
+    "sequence": 50,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The Shona medium hanged in 1898, now honoured as a mother of Zimbabwe."
+  },
+  {
+    "id": "mekatilili-wa-menza",
+    "name": "Mekatilili wa Menza",
+    "group": "africa-prophets",
+    "sequence": 60,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "The Giriama woman who led an oath against the British."
+  },
+  {
+    "id": "isaiah-shembe",
+    "name": "Isaiah Shembe",
+    "group": "africa-prophets",
+    "sequence": 70,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "Zulu prophet and founder of the Nazareth Baptist Church."
+  },
+  {
+    "id": "simon-kimbangu",
+    "name": "Simon Kimbangu",
+    "group": "africa-prophets",
+    "sequence": 80,
+    "traditions": [
+      "africa"
+    ],
+    "summary": "Kongo healer and founder of the largest African independent church."
   }
 ]
