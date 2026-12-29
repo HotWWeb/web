@@ -1,6 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
+import Link from "next/link";
 import { useCallback, useEffect, useEffectEvent, useMemo, useState } from "react";
 import { filterEvents, isNarrowing, isTold, NO_FILTERS, type Filters } from "@/timeline/filter";
 import { coveringRange, journeyRange, BASES, keepFollowed, toggleFollowed } from "@/timeline/journeys";
@@ -16,14 +17,18 @@ import { EventPanel } from "./EventPanel";
 import { FilterBar } from "./FilterBar";
 import { JourneyPanel } from "./JourneyPanel";
 import { BASIS_NOTES } from "./notes";
+import { usePageZoomed, useSteadyBars } from "./pageZoom";
 import { PeoplePanel } from "./PeoplePanel";
 import { buildTrack } from "./PeopleTracks";
 import { PlacePanel } from "./PlacePanel";
 import { ReligionFilter } from "./ReligionFilter";
 import { readReligions, saveReligions } from "./savedReligions";
+import { TabIcon } from "./TabIcon";
 import { TimelineControls } from "./TimelineControls";
 import { TimelineStage, frameRange } from "./TimelineStage";
+import { useBackGesture } from "./useBackGesture";
 import { useFollowedPeople } from "./useFollowedPeople";
+import { usePhone } from "./usePhone";
 import { useEdgeMargin, useTimelineView } from "./useTimelineView";
 import styles from "./TimelineExplorer.module.css";
 
@@ -33,6 +38,8 @@ const EventMap = dynamic(() => import("./EventMap"), { ssr: false, loading: () =
 const MAP_LABELS = {
   less: "More years", lessHint: "Show more years", more: "Fewer years", moreHint: "Show fewer years", all: "All years",
 };
+/** A phone has no room for the words beside the strip. */
+const PHONE_MAP_LABELS = { ...MAP_LABELS, less: "−", more: "+" };
 
 /** An event nearer the edge than this share of the view is brought in. Less than the room frameRange leaves. */
 const EDGE = 0.05;
@@ -115,6 +122,9 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     return coveringRange([lane ? lane.range : index.range, ...journeys])!;
   };
   const margin = useEdgeMargin();
+  const phone = usePhone();
+  const zoomed = usePageZoomed();
+  useSteadyBars(phone);
   const shownJourneys = useMemo(() => data.journeys.filter(({ traditions }) => isTold(traditions, chosen)), [data, chosen]);
   const { followed, setFollowed, bases, toggleBasis, journeys, journeysOf, include } = useFollowedPeople(shownJourneys, index.tellings);
   const following = followed.length > 0;
@@ -271,11 +281,17 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
     return () => window.removeEventListener("hashchange", onHashChange);
   }, []);
 
+  const panelOpen = Boolean(selected ?? journey ?? placeGroup) || peopleOpen;
+  const filled = phone && mode === "timeline" && chosen.length !== 1 && openIds.length > 0;
+  useBackGesture(phone && (panelOpen || filled), () => (panelOpen ? close() : setOpenedIds([])));
+
   useEffect(() => {
+    // It handles Escape too.
+    if (phone && "CloseWatcher" in window) return;
     const onKey = (event: KeyboardEvent) => event.key === "Escape" && !document.querySelector(":popover-open") && close();
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [close]);
+  }, [close, phone]);
 
   const changeFilters = (changed: Filters) => {
     const { traditions } = changed;
@@ -308,30 +324,46 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   };
   const showMap = mode === "map" ? undefined : () => setMode("map");
   const journeyKey = BASES.map((basis) => <li key={basis}><BasisLine basis={basis} />{BASIS_NOTES[basis].name}</li>);
+  const narrowing = isNarrowing(filters);
+  const peopleLabel = following ? `People (${followed.length})` : "People";
+  const status = (
+    <>
+      {chosen.length ? `${chosen.length} of ${data.traditions.length}` : `All ${data.traditions.length}`} shown, with {events.length} {events.length === 1 ? "event" : "events"}
+      {hidden > 0 && `. ${hidden} more ${hidden === 1 ? "matches" : "match"} in religions not shown`}
+      {!events.length && !hidden && ". Nothing matches. Try fewer words or clear the filters."}
+    </>
+  );
+  const openMode = (id: Mode) => {
+    // Pressed again, the timeline goes back to all the traditions.
+    if (filled && id === mode) setOpenedIds([]);
+    setMode(id);
+  };
 
   return (
     <>
-      <header className={styles.header} data-panel-open={Boolean(selected ?? journey ?? placeGroup) || peopleOpen}>
+      <header className={styles.header} data-bar data-panel-open={panelOpen} data-zoomed={zoomed}>
         <h1>History of the World</h1>
-        <FilterBar filters={filters} traditions={data.traditions} eras={data.eras} regions={data.regions} onChange={changeFilters}>
-          <button type="button" aria-expanded={peopleOpen} onClick={togglePeople}>{following ? `People (${followed.length})` : "People"}</button>
-        </FilterBar>
+        <button type="button" className={styles.keyButton} popoverTarget="key">Key</button>
+        <div id="filters" popover="auto" className={styles.filterSheet}>
+          <FilterBar filters={filters} traditions={data.traditions} eras={data.eras} regions={data.regions} onChange={changeFilters}>
+            <button type="button" className={styles.people} aria-expanded={peopleOpen} onClick={togglePeople}>{peopleLabel}</button>
+          </FilterBar>
+          <p className={styles.found}>{status}</p>
+        </div>
         <div className={styles.modes} role="group" aria-label="View">
           {MODES.map(({ id, name }) => (
-            <button key={id} type="button" aria-pressed={mode === id} onClick={() => setMode(id)}>{name}</button>
+            <button key={id} type="button" aria-pressed={mode === id} onClick={() => openMode(id)}><TabIcon shape={id} />{name}</button>
           ))}
+          <button type="button" className={styles.tab} onClick={togglePeople}><TabIcon shape="people" />{peopleLabel}</button>
+          <button type="button" className={styles.tab} data-on={narrowing} popoverTarget="filters"><TabIcon shape="search" />Search</button>
         </div>
       </header>
 
-      <main className={styles.main}>
+      <main className={styles.main} data-zoomed={zoomed}>
         <div className={styles.content}>
           <div className={styles.above}>
             <ReligionFilter traditions={data.traditions} chosen={chosen} onChange={(traditions) => changeFilters({ ...filters, traditions })} />
-            <p className={styles.status} role="status">
-              {chosen.length ? `${chosen.length} of ${data.traditions.length}` : `All ${data.traditions.length}`} shown, with {events.length} {events.length === 1 ? "event" : "events"}
-              {hidden > 0 && `. ${hidden} more ${hidden === 1 ? "matches" : "match"} in religions not shown`}
-              {!events.length && !hidden && ". Nothing matches. Try fewer words or clear the filters."}
-            </p>
+            <p className={styles.status} role="status" data-narrowing={narrowing}>{status}</p>
           </div>
           {mode === "map" && (
             <>
@@ -346,12 +378,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
               <p className={styles.years}>
                 {following ? `${mapJourneys.length} ${mapJourneys.length === 1 ? "journey" : "journeys"}` : `${mappedCount} events`}, {yearAt(view.start)} to {yearAt(Math.min(view.end, index.lastYear))}
               </p>
-              <TimelineControls lanes={lanes} limits={home} view={view} jump={jump} glide={glide} labels={MAP_LABELS} />
-              {following ? (
-                <ul className={styles.key}>{journeyKey}<li>Faint lines start from an assumed place.</li></ul>
-              ) : (
-                <p className={styles.key}>Drag along the strip to move through time. Circles show how many events happened at each place.</p>
-              )}
+              <TimelineControls lanes={lanes} limits={home} view={view} jump={jump} glide={glide} labels={phone ? PHONE_MAP_LABELS : MAP_LABELS} />
             </>
           )}
           {mode === "timeline" && (
@@ -367,7 +394,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 links={data.links}
                 onToggleTradition={single ? undefined : toggleTradition}
                 visible={visible}
-                filtering={isNarrowing(filters)}
+                filtering={narrowing}
                 ranks={index.ranks}
                 selectedId={selectedId}
                 onSelect={select}
@@ -376,10 +403,22 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 selectedJourneyId={journeyId}
                 onSelectJourney={selectJourney}
               />
-              {following && (
-                <ul className={styles.key}>{journeyKey}<li>Bars cover the likely years, not how long a journey took.</li></ul>
-              )}
-              <ul className={styles.key} data-following={following}>
+            </>
+          )}
+          {mode === "list" && (
+            <EventList lanes={lanes} traditionNames={index.traditionNames} visible={visible} selectedId={selectedId} onSelect={select} />
+          )}
+          <div id="key" popover="auto" className={styles.keySheet}>
+            {mode === "map" && (following ? (
+              <ul className={styles.key}>{journeyKey}<li>Faint lines start from an assumed place.</li></ul>
+            ) : (
+              <p className={styles.key}>Drag along the strip to move through time. Circles show how many events happened at each place.</p>
+            ))}
+            {mode === "timeline" && following && (
+              <ul className={styles.key}>{journeyKey}<li>Bars cover the likely years, not how long a journey took.</li></ul>
+            )}
+            {mode === "timeline" && (
+              <ul className={styles.key}>
                 <li><i data-precision="dawn" />Dawn of time</li>
                 <li><i data-precision="exact" />Dated</li>
                 <li><i data-precision="traditional" />Traditional date</li>
@@ -389,14 +428,18 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
                 <li>Squeezed before {SQUEEZES.map(({ before }) => formatYear(before)).join(", and more before ")}</li>
                 {openIds.length < lanes.length && <li>Point at or tap a mark for its name</li>}
               </ul>
-            </>
-          )}
-          {mode === "list" && (
-            <EventList lanes={lanes} traditionNames={index.traditionNames} visible={visible} selectedId={selectedId} onSelect={select} />
-          )}
+            )}
+            <ul className={styles.gestures}>
+              {mode === "timeline" && <li>Drag to move through time, and pinch to zoom.</li>}
+              {mode === "timeline" && <li>Tap a religion to fill the screen with it.</li>}
+              <li>Drag the details up for more, or down to close them. Swipe them sideways for the next event.</li>
+            </ul>
+            <nav className={styles.legal}><Link href="/about#credits">Credits</Link><Link href="/about#terms">Terms</Link><Link href="/about#privacy">Privacy</Link></nav>
+          </div>
         </div>
         {selected && (
           <EventPanel
+            key={mode}
             event={selected}
             teller={tellerOf(selected)}
             names={{
@@ -414,6 +457,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
         )}
         {!selected && journey && (
           <JourneyPanel
+            key={mode}
             journey={journey}
             slot={journeys[journeyPlace]?.slot ?? 0}
             names={{ places: index.placeNames, works: index.workNames }}

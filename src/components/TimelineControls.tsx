@@ -16,7 +16,7 @@ interface Props {
 export function TimelineControls({ lanes, limits, view, jump, glide, labels }: Props) {
   const zoom = (factor: number) => glide((from) => zoomView(from, factor, (from.start + from.end) / 2));
   return (
-    <div className={styles.controls}>
+    <div className={styles.controls} data-bar>
       <button type="button" onClick={() => zoom(0.5)} aria-label={labels.lessHint}>{labels.less}</button>
       <button type="button" onClick={() => zoom(2)} aria-label={labels.moreHint}>{labels.more}</button>
       <button type="button" onClick={() => glide(() => limits)}>{labels.all}</button>

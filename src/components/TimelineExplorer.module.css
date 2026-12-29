@@ -248,44 +248,162 @@
   border-style: dotted;
 }
 
-@media (max-width: 900px) {
+/* On a larger screen these are part of the page. On a smaller one they open over it. */
+.filterSheet,
+.keySheet {
+  display: contents;
+  color: inherit;
+}
+
+.keyButton,
+.tab,
+.found,
+.gestures,
+.legal,
+.modes svg {
+  display: none;
+}
+
+@media (max-width: 900px) and (min-height: 501px) {
   .main {
     flex-direction: column;
   }
 }
 
-@media (max-width: 700px) {
-  /* The details take the lower half, so the filters make way for the timeline or map. */
-  .header[data-panel-open="true"] .filters,
-  .header[data-panel-open="true"] + .main .key {
+/* A phone, upright or on its side, or a small tablet. */
+@media (max-width: 900px), (max-height: 500px) {
+  body:has(.main) {
+    height: 100dvh;
+    overflow: hidden;
+    overscroll-behavior: none;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body:has(.main) > footer,
+  .people {
     display: none;
   }
 
   .header {
-    gap: 10px;
-    padding: 12px 16px;
+    flex-wrap: nowrap;
+    gap: 6px;
+    padding: calc(6px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) 6px calc(14px + env(safe-area-inset-left));
+  }
+
+  /* A pinch here would magnify the page by accident. The details, list and sheets can be magnified to read them. */
+  .header[data-zoomed="false"],
+  .main[data-zoomed="false"] .years {
+    touch-action: pan-x pan-y;
   }
 
   .header h1 {
-    font-size: 21px;
+    margin-right: 0;
+    font-size: 20px;
+    white-space: nowrap;
   }
 
-  .modes button {
-    padding: 0 8px;
+  .keyButton {
+    display: block;
+    height: 40px;
+    margin-right: auto;
+    padding: 0 10px;
+    border: 0;
+    background: none;
+    color: var(--ink-soft);
+    text-decoration: underline;
+    text-underline-offset: 3px;
   }
 
-  .filters {
-    order: 1;
-    width: 100%;
+  .above {
+    padding: 0;
   }
 
-  /* Leaves room beside it for the two buttons only. */
+  .religions {
+    position: absolute;
+    z-index: 1;
+    top: calc(8px + env(safe-area-inset-top));
+    right: calc(12px + env(safe-area-inset-right));
+    text-transform: capitalize;
+  }
+
+  .religions span span {
+    display: none;
+  }
+
+  /* Said by the choices themselves until something is filtered out. */
+  .status[role="status"] {
+    padding: 0 14px 8px;
+    font-size: 15px;
+  }
+
+  .status[data-narrowing="false"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+
+  .filterSheet:not(:popover-open),
+  .keySheet:not(:popover-open) {
+    display: none;
+  }
+
+  .filterSheet,
+  .keySheet,
+  .religionList {
+    display: block;
+    position: fixed;
+    inset: auto 0 0;
+    width: auto;
+    max-width: 560px;
+    max-height: 82dvh;
+    margin: 0 auto;
+    padding: 18px 16px calc(18px + env(safe-area-inset-bottom));
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    border: 0;
+    border-radius: 18px 18px 0 0;
+    background: var(--bg);
+    color: var(--ink);
+    box-shadow: 0 0 40px rgb(0 0 0 / 0.35);
+    position-area: none;
+  }
+
+  .religionList:not(:popover-open) {
+    display: none;
+  }
+
+  /* So that a tap that closes a sheet does nothing else. A search is left open to its results. */
+  .main:has(:popover-open)::after {
+    content: "";
+    position: fixed;
+    z-index: 3;
+    inset: 0;
+  }
+
+  /* At the top, where the keyboard does not cover it. */
+  .filterSheet {
+    inset: 0 0 auto;
+    padding: calc(14px + env(safe-area-inset-top)) 16px 14px;
+    border-radius: 0 0 18px 18px;
+  }
+
+  .filterSheet::backdrop {
+    background: none;
+  }
+
+  .keySheet::backdrop,
+  .religionList::backdrop {
+    background: rgb(0 0 0 / 0.4);
+  }
+
   .filters input[type="search"] {
-    flex: 1 0 calc(100% - 185px);
+    flex: 1 0 60%;
     width: 0;
   }
 
-  /* The choices take a row of their own. */
   .filters select {
     order: 1;
     flex: 1 0 40%;
@@ -293,17 +411,172 @@
     padding: 0 8px;
   }
 
-  .above,
-  .years,
-  .key {
-    padding-inline: 16px;
+  .found {
+    display: block;
+    margin: 10px 0 0;
+    color: var(--ink-soft);
   }
 
-  .key[data-following="true"] {
+  .presets {
+    position: sticky;
+    top: -18px;
+    margin: -18px -16px 4px;
+    padding: 18px 16px 8px;
+    background: var(--bg);
+  }
+
+  .presets button {
+    height: 46px;
+  }
+
+  .religion label {
+    min-height: 46px;
+    padding-left: 4px;
+  }
+
+  .key {
+    padding: 0 0 14px;
+  }
+
+  .gestures {
+    display: grid;
+    gap: 6px;
+    margin: 0;
+    padding: 14px 0;
+    border-block: 1px solid var(--line);
+    list-style: none;
+  }
+
+  .legal {
+    display: flex;
+    gap: 22px;
+    padding-top: 8px;
+  }
+
+  .legal a {
+    color: var(--ink);
+    padding: 10px 0;
+    text-underline-offset: 3px;
+  }
+
+  .years {
+    padding: 8px 14px 0;
+    font-size: 15px;
+  }
+
+  .tab {
+    display: block;
+  }
+
+  .tab[data-on="true"] {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+}
+
+/* Upright, the views are tabs within reach of a thumb. */
+@media (max-width: 700px) and (min-height: 501px) {
+  .main {
+    padding-bottom: calc(56px + env(safe-area-inset-bottom));
+  }
+
+  .modes {
+    position: fixed;
+    z-index: 1;
+    inset: auto 0 0;
+    border-width: 1px 0 0;
+    border-color: var(--line);
+    border-radius: 0;
+    background: var(--bg);
+    padding: 0 4px env(safe-area-inset-bottom);
+  }
+
+  .modes button {
+    flex: 1;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    gap: 2px;
+    height: 55px;
+    padding: 0;
+    color: var(--ink-soft);
+    font-size: 13px;
+    line-height: 1;
+  }
+
+  .modes button[aria-pressed="true"] {
+    background: none;
+    color: var(--ink);
+    font-weight: 700;
+  }
+
+  .modes svg {
+    display: block;
+    width: 34px;
+    height: 24px;
+    padding: 1px 0;
+    border-radius: 12px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .modes button[aria-pressed="true"] svg {
+    background: var(--ink);
+    color: var(--bg);
+  }
+
+  /* The details take the lower part, with the timeline or map above them. */
+  .header[data-panel-open="true"] .modes {
     display: none;
   }
 
-  .key li:last-child {
+  .header[data-panel-open="true"] + .main {
+    --controls: none;
+    padding-bottom: 0;
+  }
+
+  .header[data-panel-open="true"] + .main .years {
+    padding-bottom: 8px;
+  }
+}
+
+/* On its side, or on a tablet, everything is in one row. */
+@media (min-width: 701px) and (max-width: 900px), (max-height: 500px) {
+  .header {
+    padding-right: calc(134px + env(safe-area-inset-right));
+  }
+
+  .content {
+    padding-left: env(safe-area-inset-left);
+  }
+
+  .modes button {
+    height: 38px;
+    padding: 0 11px;
+  }
+
+  .modes {
+    flex: none;
+  }
+
+  .header[data-panel-open="true"] + .main {
+    --controls: none;
+  }
+}
+
+/* Leaves the details their side of the screen. */
+@media (max-height: 500px) {
+  .header[data-panel-open="true"] + .main {
+    padding-right: min(46vw, 370px);
+  }
+}
+
+@media (max-height: 500px) and (max-width: 740px) {
+  .header h1 {
     display: none;
   }
 }

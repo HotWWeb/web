@@ -8,6 +8,8 @@ import styles from "./Timeline.module.css";
 const BAR_ROW = 28;
 const PADDING = 6;
 const MIN_BAR = 10;
+/** The row for the name on a phone, where it is above the bars and not beside them. */
+const NAME_ROW = 22;
 
 /** One followed person's journeys, stacked where their years overlap. */
 export interface Track {
@@ -22,21 +24,22 @@ export const buildTrack = (person: Person, slot: number, journeys: FollowedJourn
   rows: stackSpans(journeys.filter(({ journey }) => journey.people.includes(person.id)).sort((a, b) => a.start - b.start)),
 });
 
-const trackHeight = ({ rows }: Track) => Math.max(1, rows.length) * BAR_ROW + 2 * PADDING - 4;
+const trackHeight = ({ rows }: Track, phone: boolean) => Math.max(1, rows.length) * BAR_ROW + 2 * PADDING - 4 + (phone ? NAME_ROW : 0);
 
-export const tracksHeight = (tracks: Track[]) => tracks.reduce((sum, track) => sum + trackHeight(track), 0);
+export const tracksHeight = (tracks: Track[], phone: boolean) => tracks.reduce((sum, track) => sum + trackHeight(track, phone), 0);
 
 interface Props {
   tracks: Track[];
+  phone: boolean;
   scale: Scale;
   selectedId: string | null;
   onSelect: (journey: Journey) => void;
 }
 
 /** The followed people's journeys, on the same scale as the events below them. */
-export function PeopleTracks({ tracks, scale, selectedId, onSelect }: Props) {
+export function PeopleTracks({ tracks, phone, scale, selectedId, onSelect }: Props) {
   return tracks.map((track) => (
-    <section key={track.person.id} className={styles.track} data-person={track.slot} style={{ height: trackHeight(track) }} aria-label={`Journeys of ${track.person.name}`}>
+    <section key={track.person.id} className={styles.track} data-person={track.slot} style={{ height: trackHeight(track, phone) }} aria-label={`Journeys of ${track.person.name}`}>
       <h3 title={track.person.name}><span>{track.person.name}</span></h3>
       <div className={styles.plot}>
         {track.rows.flatMap((row, i) =>
@@ -57,7 +60,7 @@ export function PeopleTracks({ tracks, scale, selectedId, onSelect }: Props) {
                 data-selected={journey.id === selectedId}
                 data-tip={text}
                 aria-label={text}
-                style={{ left, width, top: PADDING + i * BAR_ROW }}
+                style={{ left, width, top: PADDING + (phone ? NAME_ROW : 0) + i * BAR_ROW }}
                 onClick={() => onSelect(journey)}
               >
                 {width > 40 && journey.title}

@@ -16,7 +16,7 @@ export function ReligionFilter({ traditions, chosen, onChange }: Props) {
   const isFirst = chosen.length === first.length && first.every((id) => chosen.includes(id));
   return (
     <>
-      <button type="button" className={styles.religions} popoverTarget="religion-filter">Choose religions</button>
+      <button type="button" className={styles.religions} popoverTarget="religion-filter"><span><span>Choose </span>religions</span></button>
       <div id="religion-filter" popover="auto" className={styles.religionList} role="group" aria-label="Religions to show">
         <div className={styles.presets}>
           <button type="button" disabled={isFirst} onClick={() => onChange(first)}>Main {first.length}</button>

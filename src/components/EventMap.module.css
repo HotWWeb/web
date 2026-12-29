@@ -11,6 +11,11 @@
   color: #21161a;
 }
 
+/* While the page is magnified, a pinch puts the page back and does not zoom the map. */
+[data-zoomed="true"] .map {
+  pointer-events: none;
+}
+
 .message {
   flex: 1;
   display: grid;

@@ -12,8 +12,9 @@ import { PeopleTracks, tracksHeight, type Track } from "./PeopleTracks";
 import { layOutBands, TimelineBand } from "./TimelineBand";
 import { TimelineLane, laneMinHeight } from "./TimelineLane";
 import { TimelineControls } from "./TimelineControls";
-import { useElementSize } from "./useElementSize";
+import { INITIAL, useElementSize } from "./useElementSize";
 import { usePanAndZoom } from "./usePanAndZoom";
+import { usePhone } from "./usePhone";
 import styles from "./Timeline.module.css";
 
 interface Props {
@@ -43,6 +44,8 @@ interface Props {
 const GUTTER = 214;
 const NARROW_GUTTER = 112;
 const NARROW = 700;
+/** The bar with the name of a tradition that fills a phone. */
+const NAME_BAR = 46;
 /** The border between traditions. */
 const GAP = 2;
 /** The room the name of the dawn takes on the scale. */
@@ -57,11 +60,17 @@ interface Tip {
 }
 
 export function TimelineStage(props: Props) {
-  const { lanes, limits, view, jump, glide, traditionNames, openTraditions, links, onToggleTradition, visible, filtering, ranks, selectedId, onSelect, onSelectEra, tracks, selectedJourneyId, onSelectJourney } = props;
+  const { limits, view, jump, glide, traditionNames, openTraditions, links, onToggleTradition, visible, filtering, ranks, selectedId, onSelect, onSelectEra, tracks, selectedJourneyId, onSelectJourney } = props;
   const viewport = useRef<HTMLDivElement>(null);
   const size = useElementSize(viewport);
   const narrow = size.width <= NARROW;
-  const gutter = narrow ? NARROW_GUTTER : GUTTER;
+  const phone = usePhone();
+  const gutter = phone ? 0 : narrow ? NARROW_GUTTER : GUTTER;
+  // A phone has room for one tradition in full or for all of them in brief, not both.
+  const lanes = useMemo(
+    () => (phone && openTraditions.length ? props.lanes.filter(({ tradition }) => openTraditions.includes(tradition)) : props.lanes),
+    [phone, openTraditions, props.lanes],
+  );
   const width = size.width - gutter;
   const [scrolled, setScrolled] = useState(0);
   const [tip, setTip] = useState<Tip | null>(null);
@@ -71,17 +80,17 @@ export function TimelineStage(props: Props) {
   const merged = useMemo(() => mergeBands(lanes, links, openTraditions, visible), [lanes, links, openTraditions, visible]);
   const bands = merged.lanes.filter(({ tradition }) => !openTraditions.includes(tradition));
   const opened = lanes.length - bands.length;
-  const space = size.height - tracksHeight(tracks) - GAP * (lanes.length - 1);
+  const space = size.height - tracksHeight(tracks, phone) - GAP * (lanes.length - 1);
   // Closed bands make way for what is open.
-  const band = layOutBands(opened ? 0 : space, bands.length, narrow);
+  const band = layOutBands(opened ? 0 : space, bands.length, narrow, phone);
   const openSpace = space - bands.length * band.height;
-  const openHeight = (lane: Lane) => Math.max(laneMinHeight(lane), openSpace / opened);
+  const openHeight = (lane: Lane) => Math.max(laneMinHeight(lane), openSpace / opened - (phone ? NAME_BAR : 0));
   const isOpen = ({ tradition }: Lane) => openTraditions.includes(tradition);
   /** The middle of a closed band's line, from the top of everything that scrolls. */
   const lineOf = (tradition: string) => {
     const above = merged.lanes.slice(0, merged.lanes.findIndex((lane) => lane.tradition === tradition));
     const heights = above.map((lane) => (isOpen(lane) ? openHeight(lane) : band.height) + GAP);
-    return heights.reduce((sum, height) => sum + height, tracksHeight(tracks)) + band.line;
+    return heights.reduce((sum, height) => sum + height, tracksHeight(tracks, phone)) + band.line;
   };
   const paths = buildPaths(merged, scale, lineOf);
   const bottoms = merged.lanes.map((lane) => lineOf(lane.tradition) - band.line + (isOpen(lane) ? openHeight(lane) : band.height));
@@ -130,11 +139,16 @@ export function TimelineStage(props: Props) {
   };
 
   return (
-    <div className={styles.stage} style={{ "--gutter": `${gutter}px` } as CSSProperties}>
+    <div className={styles.stage} data-measured={size !== INITIAL} style={{ "--gutter": `${gutter}px` } as CSSProperties}>
       <div
         ref={viewport}
         className={styles.viewport}
-        onScroll={({ currentTarget }) => setScrolled(currentTarget.scrollTop)}
+        onScroll={({ currentTarget }) => {
+          setScrolled(currentTarget.scrollTop);
+          setTip(null);
+        }}
+        // A finger that moves is dragging, not pointing.
+        onPointerMove={({ pointerType }) => pointerType === "touch" && setTip(null)}
         onPointerOver={showTip}
         onPointerLeave={({ pointerType }) => pointerType !== "touch" && setTip(null)}
         onClickCapture={nameFirst}
@@ -142,7 +156,7 @@ export function TimelineStage(props: Props) {
         onBlur={() => setTip(null)}
       >
         <div className={styles.lanes}>
-          <PeopleTracks tracks={tracks} scale={scale} selectedId={selectedJourneyId} onSelect={onSelectJourney} />
+          <PeopleTracks tracks={tracks} phone={phone} scale={scale} selectedId={selectedJourneyId} onSelect={onSelectJourney} />
           {lanes.map((lane, i) => {
             const { tradition } = lane;
             const name = traditionNames.get(tradition) ?? tradition;
@@ -160,9 +174,9 @@ export function TimelineStage(props: Props) {
             return (
               <section key={tradition} className={styles.tradition} data-tradition={tradition} aria-label={`${name} timeline`}>
                 {onToggleTradition ? (
-                  <button type="button" className={styles.heading} style={{ height: open ? undefined : 2 * band.line }} aria-expanded={open} onClick={({ metaKey, ctrlKey }) => onToggleTradition(tradition, metaKey || ctrlKey)}>{heading}</button>
+                  <button type="button" className={styles.heading} style={{ height: open ? (phone ? NAME_BAR : undefined) : band.name }} aria-expanded={open} onClick={({ metaKey, ctrlKey }) => onToggleTradition(tradition, metaKey || ctrlKey)}>{heading}</button>
                 ) : (
-                  <div className={styles.heading}>{heading}</div>
+                  <div className={styles.heading} style={{ height: phone ? NAME_BAR : undefined }}>{heading}</div>
                 )}
                 {onToggleTradition && !open && opened > 0 && (
                   <button type="button" className={styles.alongside} aria-label={`Open ${name} alongside`} title="Open alongside. ⌘-click or Ctrl-click a band does the same." onClick={() => onToggleTradition(tradition, true)}>
@@ -187,7 +201,7 @@ export function TimelineStage(props: Props) {
         )}
       </div>
 
-      <div className={styles.foot}>
+      <div className={styles.foot} data-bar>
         {below > 0 && (
           <button type="button" className={styles.below} onClick={() => viewport.current?.scrollBy({ top: size.height - band.height, behavior: "smooth" })}>
             ↓ {below} more

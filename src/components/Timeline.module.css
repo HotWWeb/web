@@ -162,6 +162,11 @@
   pointer-events: none;
 }
 
+/* So that what is beneath it, the name's button, gets the click. */
+.plot:has(> .band) {
+  pointer-events: none;
+}
+
 /* Marks on a line between two bands reach over the band above. */
 .plot:has(> .band),
 .band {
@@ -531,7 +536,7 @@
 }
 
 .controls {
-  display: flex;
+  display: var(--controls, flex);
   gap: 8px;
   padding: 10px 20px 0;
   border-top: 1px solid var(--line);
@@ -583,45 +588,6 @@
   border: 2px solid var(--ink);
   border-radius: 5px;
   background: color-mix(in oklab, var(--ink) 9%, transparent);
-}
-
-@media (max-width: 700px) {
-  .heading,
-  .track h3 {
-    padding-left: 10px;
-    font-size: 13px;
-  }
-
-  .heading[aria-expanded="false"] strong {
-    display: -webkit-box;
-    -webkit-box-orient: vertical;
-    -webkit-line-clamp: 2;
-    font-size: 12px;
-    line-height: 13px;
-    white-space: normal;
-  }
-
-  /* Leaves the room to the name. */
-  .heading[aria-expanded="false"]::before {
-    display: none;
-  }
-
-  .heading:not([aria-expanded="false"]) {
-    font-size: 14px;
-  }
-
-  .below {
-    left: 8px;
-  }
-
-  .controls {
-    flex-wrap: wrap;
-    padding-inline: 16px;
-  }
-
-  .overview {
-    flex-basis: 150px;
-  }
 }
 
 .track {
@@ -692,4 +658,149 @@
 .journey[data-selected="true"] {
   background: var(--tone);
   color: var(--on-tone);
+}
+
+/* The timeline beside details, or on a small tablet. */
+@media (max-width: 700px) {
+  .heading,
+  .track h3 {
+    padding-left: 10px;
+    font-size: 13px;
+  }
+
+  .heading[aria-expanded="false"] strong {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    font-size: 12px;
+    line-height: 13px;
+    white-space: normal;
+  }
+
+  /* Leaves the room to the name. */
+  .heading[aria-expanded="false"]::before {
+    display: none;
+  }
+
+  .heading:not([aria-expanded="false"]) {
+    font-size: 14px;
+  }
+
+  .below {
+    left: 8px;
+  }
+
+  .controls {
+    padding-inline: 16px;
+  }
+}
+
+@media (max-width: 900px), (max-height: 500px) {
+  /* Laid out for a larger screen until it is measured. */
+  .stage[data-measured="false"] :is(.lanes, .axis) {
+    visibility: hidden;
+  }
+
+  .viewport {
+    overscroll-behavior: contain;
+    -webkit-touch-callout: none;
+  }
+
+  .foot,
+  .controls {
+    touch-action: pan-x pan-y;
+  }
+
+  /* While the page is magnified, a pinch or drag anywhere moves the page, so there is always a way back. */
+  [data-zoomed="true"] :is(.viewport, .foot, .controls, .overview) {
+    touch-action: auto;
+  }
+
+  .controls {
+    gap: 6px;
+    padding: 6px 12px;
+  }
+
+  .controls button {
+    height: 40px;
+    min-width: 40px;
+    padding: 0 10px;
+  }
+
+  .overview {
+    height: 40px;
+  }
+}
+
+/* A phone held upright: names go inside the bands, so the years run from edge to edge. */
+@media (max-width: 700px) and (min-height: 501px) {
+  .heading[aria-expanded="false"] {
+    width: 100%;
+    padding: 5px 12px 0;
+  }
+
+  .heading[aria-expanded="false"] strong {
+    flex: none;
+    max-width: 75%;
+    display: block;
+    font-size: 13px;
+    white-space: nowrap;
+    /* Stands out from any line that crosses it. */
+    text-shadow: 0 0 2px var(--band), 0 0 2px var(--band), 0 0 3px var(--band), 0 0 4px var(--band);
+  }
+
+  .heading[aria-expanded="false"] span {
+    font-size: 13px;
+  }
+
+  /* One tradition fills the screen, under a bar that goes back to them all. */
+  .heading:not([aria-expanded="false"]) {
+    float: none;
+    z-index: 2;
+    width: 100%;
+    flex-wrap: nowrap;
+    gap: 10px;
+    padding: 0 14px;
+    background: var(--band);
+    font-size: 18px;
+  }
+
+  .heading:not([aria-expanded="false"]) span {
+    flex: none;
+    font-size: 15px;
+  }
+
+  .heading[aria-expanded="true"]::before {
+    width: 10px;
+    height: 10px;
+    margin-left: 4px;
+    transform: rotate(135deg);
+  }
+
+  .caption {
+    font-size: 13px;
+  }
+
+  .track h3 {
+    float: none;
+    position: absolute;
+    width: 100%;
+    height: 26px;
+    padding: 4px 12px 0;
+  }
+
+  /* Easier to touch than they look. */
+  .band .marker::after {
+    content: "";
+    position: absolute;
+    inset: -8px -2px;
+  }
+
+  .below {
+    top: -34px;
+    left: 50%;
+    height: 28px;
+    border-radius: 14px;
+    transform: translateX(-50%);
+  }
 }
