@@ -251,6 +251,10 @@
     touch-action: none;
   }
 
+  [data-zoomed="true"] :is(.top, .body) {
+    touch-action: auto;
+  }
+
   .grip {
     display: grid;
     place-items: center;
@@ -276,7 +280,7 @@
   .body {
     padding: 8px 18px calc(28px + env(safe-area-inset-bottom));
     overscroll-behavior: contain;
-    touch-action: pan-y;
+    touch-action: pan-y pinch-zoom;
   }
 
   .body h2 {

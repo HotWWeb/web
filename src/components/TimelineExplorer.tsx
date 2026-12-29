@@ -17,6 +17,7 @@ import { EventPanel } from "./EventPanel";
 import { FilterBar } from "./FilterBar";
 import { JourneyPanel } from "./JourneyPanel";
 import { BASIS_NOTES } from "./notes";
+import { usePageZoomed, useSteadyBars } from "./pageZoom";
 import { PeoplePanel } from "./PeoplePanel";
 import { buildTrack } from "./PeopleTracks";
 import { PlacePanel } from "./PlacePanel";
@@ -122,6 +123,8 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
   };
   const margin = useEdgeMargin();
   const phone = usePhone();
+  const zoomed = usePageZoomed();
+  useSteadyBars(phone);
   const shownJourneys = useMemo(() => data.journeys.filter(({ traditions }) => isTold(traditions, chosen)), [data, chosen]);
   const { followed, setFollowed, bases, toggleBasis, journeys, journeysOf, include } = useFollowedPeople(shownJourneys, index.tellings);
   const following = followed.length > 0;
@@ -338,7 +341,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
 
   return (
     <>
-      <header className={styles.header} data-panel-open={panelOpen}>
+      <header className={styles.header} data-bar data-panel-open={panelOpen} data-zoomed={zoomed}>
         <h1>History of the World</h1>
         <button type="button" className={styles.keyButton} popoverTarget="key">Key</button>
         <div id="filters" popover="auto" className={styles.filterSheet}>
@@ -356,7 +359,7 @@ export function TimelineExplorer({ data }: { data: TimelineData }) {
         </div>
       </header>
 
-      <main className={styles.main}>
+      <main className={styles.main} data-zoomed={zoomed}>
         <div className={styles.content}>
           <div className={styles.above}>
             <ReligionFilter traditions={data.traditions} chosen={chosen} onChange={(traditions) => changeFilters({ ...filters, traditions })} />

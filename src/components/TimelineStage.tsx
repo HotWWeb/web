@@ -201,7 +201,7 @@ export function TimelineStage(props: Props) {
         )}
       </div>
 
-      <div className={styles.foot}>
+      <div className={styles.foot} data-bar>
         {below > 0 && (
           <button type="button" className={styles.below} onClick={() => viewport.current?.scrollBy({ top: size.height - band.height, behavior: "smooth" })}>
             ↓ {below} more

@@ -1,4 +1,5 @@
 import { useRef, useState, type MouseEvent, type PointerEvent } from "react";
+import { isPageZoomed } from "./pageZoom";
 
 const DRAG_THRESHOLD = 6;
 /** A flick, in pixels a millisecond, counts even when it is short. */
@@ -37,7 +38,7 @@ export function useSheet({ onClose, onPrevious, onNext }: Options) {
     onPointerDown: (event: PointerEvent) => {
       dragged.current = false;
       // Beside the view, on a larger screen, there is nothing to drag.
-      if (!sheet.current || getComputedStyle(sheet.current).position !== "absolute") return;
+      if (!sheet.current || isPageZoomed() || getComputedStyle(sheet.current).position !== "absolute") return;
       start.current = { y: event.clientY, time: event.timeStamp, height: sheet.current.offsetHeight, moved: false };
     },
     onPointerMove: (event: PointerEvent) => {
@@ -61,7 +62,7 @@ export function useSheet({ onClose, onPrevious, onNext }: Options) {
 
   const swipe = {
     onPointerDown: (event: PointerEvent) => {
-      touch.current = event.pointerType === "touch" && event.isPrimary ? { x: event.clientX, y: event.clientY } : null;
+      touch.current = event.pointerType === "touch" && event.isPrimary && !isPageZoomed() ? { x: event.clientX, y: event.clientY } : null;
     },
     onPointerUp: (event: PointerEvent) => {
       if (!touch.current || !event.isPrimary) return;

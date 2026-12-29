@@ -290,6 +290,12 @@
     padding: calc(6px + env(safe-area-inset-top)) calc(14px + env(safe-area-inset-right)) 6px calc(14px + env(safe-area-inset-left));
   }
 
+  /* A pinch here would magnify the page by accident. The details, list and sheets can be magnified to read them. */
+  .header[data-zoomed="false"],
+  .main[data-zoomed="false"] .years {
+    touch-action: pan-x pan-y;
+  }
+
   .header h1 {
     margin-right: 0;
     font-size: 20px;

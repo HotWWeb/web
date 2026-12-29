@@ -1,6 +1,7 @@
 import { useEffect, type RefObject } from "react";
 import { toPosition, zoomView } from "@/timeline/layout";
 import type { Range } from "@/timeline/placement";
+import { isPageZoomed } from "./pageZoom";
 
 const DRAG_THRESHOLD = 5;
 /** How long a flicked timeline keeps moving, and the speeds, in pixels a millisecond, at which that starts and stops. */
@@ -10,7 +11,7 @@ const STOPPED = 0.02;
 /** A finger that rests this long before lifting is not a flick. */
 const REST_MS = 60;
 
-/** Works on the part of an element right of its names, if they are beside it. Drag or scroll sideways to move; pinch, or Ctrl/⌘ and scroll, to zoom. Vertical scrolling is left alone. */
+/** Works on the part of an element right of its names, if they are beside it. Drag or scroll sideways to move; pinch, or Ctrl/⌘ and scroll, to zoom. Vertical scrolling is left alone, and so is everything while the page is magnified, so that it can be put back. */
 export function usePanAndZoom(ref: RefObject<HTMLElement | null>, jump: (change: (view: Range) => Range) => void, gutter: number) {
   useEffect(() => {
     const element = ref.current;
@@ -53,6 +54,7 @@ export function usePanAndZoom(ref: RefObject<HTMLElement | null>, jump: (change:
 
     const onWheel = (event: WheelEvent) => {
       stop();
+      if (isPageZoomed()) return;
       if (event.ctrlKey || event.metaKey) {
         event.preventDefault();
         zoom(Math.exp(-Math.max(-60, Math.min(60, event.deltaY)) * 0.01), localX(event.clientX));
@@ -66,7 +68,7 @@ export function usePanAndZoom(ref: RefObject<HTMLElement | null>, jump: (change:
     };
 
     const onPointerDown = (event: PointerEvent) => {
-      if (event.pointerType === "mouse" && event.button !== 0) return;
+      if (event.pointerType === "mouse" ? event.button !== 0 : isPageZoomed()) return;
       if (!pointers.size) {
         travelled = 0;
         // A tap that stops a moving timeline does nothing else.
