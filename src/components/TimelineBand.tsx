@@ -17,6 +17,10 @@ const OVERLAP = 2;
 /** A band at least this high has room for a second row of periods. */
 const TWO_ROWS = 40;
 const MAX_BAND = 62;
+/** On a phone the name is above the line and not beside it. */
+const NAME_ROW = 18;
+const MIN_NAMED_BAND = 48;
+const MAX_NAMED_BAND = 92;
 
 const CAPTION_LEFT = 12;
 /** Half the height of a caption and a little more, and about how wide one is. */
@@ -35,14 +39,23 @@ export interface BandLayout {
   /** The size of a count. */
   mark: number;
   spanRows: number;
+  /** The height of its name, inside the band or beside it. */
+  name: number;
 }
 
 /** Shares the space between the bands, as far as they stay readable. Bands that do not fit are scrolled to. */
-export function layOutBands(space: number, count: number, touch: boolean): BandLayout {
+export function layOutBands(space: number, count: number, touch: boolean, named: boolean): BandLayout {
+  if (named) {
+    const height = Math.min(MAX_NAMED_BAND, Math.max(MIN_NAMED_BAND, Math.floor(space / Math.max(1, count))));
+    const spanRows = height >= NAME_ROW + TWO_ROWS ? 2 : 1;
+    const markRow = height - NAME_ROW - spanRows * SPAN_ROW - 1 + OVERLAP;
+    return { height, spanRows, name: NAME_ROW, line: NAME_ROW + Math.round(markRow / 2), mark: Math.min(MAX_MARK, markRow) };
+  }
   const height = Math.min(MAX_BAND, Math.max(touch ? 30 : 22, Math.floor(space / Math.max(1, count))));
   const spanRows = height >= TWO_ROWS ? 2 : 1;
   const markRow = height - spanRows * SPAN_ROW - 1 + OVERLAP;
-  return { height, spanRows, line: Math.round(markRow / 2), mark: Math.min(MAX_MARK, markRow) };
+  const line = Math.round(markRow / 2);
+  return { height, spanRows, name: 2 * line, line, mark: Math.min(MAX_MARK, markRow) };
 }
 
 interface Props {

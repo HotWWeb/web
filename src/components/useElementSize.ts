@@ -1,7 +1,7 @@
 import { useEffect, useState, type RefObject } from "react";
 
 /** The size before the browser has measured the element, used for the first render. */
-const INITIAL = { width: 1200, height: 560 };
+export const INITIAL = { width: 1200, height: 560 };
 
 export function useElementSize(ref: RefObject<HTMLElement | null>) {
   const [size, setSize] = useState(INITIAL);

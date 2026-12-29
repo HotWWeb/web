@@ -8,7 +8,7 @@ export function Columns({ ticks, scale }: { ticks: Tick[]; scale: Scale }) {
   const columns = [{ from: 0, odd: !edges[0].odd }, ...edges];
   return (
     <div className={styles.columns} aria-hidden="true">
-      {columns.map(({ from, odd }, i) => odd && <i key={i} style={{ left: from, width: (columns[i + 1]?.from ?? scale.width) - from }} />)}
+      {columns.map(({ from, odd }, i) => odd && <i key={i} style={{ left: from, width: Math.max(0, (columns[i + 1]?.from ?? scale.width) - from) }} />)}
     </div>
   );
 }
