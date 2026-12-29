@@ -4,7 +4,7 @@ An interactive timeline and map of the world's religions and beliefs, built with
 
 ## Run it
 
-Needs Node 22.18 or newer.
+Needs Node 22.18 or newer. ...
 
 ```bash
 npm install
